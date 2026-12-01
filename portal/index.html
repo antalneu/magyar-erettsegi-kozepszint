@@ -154,11 +154,13 @@ footer p{margin:.4em auto;max-width:42rem}
   var hr = new Date().getHours(), greet = hr >= 5 && hr < 10 ? 'Jó reggelt' : hr >= 10 && hr < 18 ? 'Szép napot' : hr >= 18 && hr < 23 ? 'Jó estét' : 'Szia';
   /* magyar: mner1:state – lessons[id].done, .st, .steps; last */
   var ms = read('mner1:state') || {}, mls = ms.lessons && typeof ms.lessons === 'object' ? ms.lessons : {};
-  var mDone = 0, mDoing = 0; Object.keys(D.m.lessons).forEach(function (id) { var p = mls[id]; if (!p || typeof p !== 'object') return; if (p.done) mDone++; else if (p.st === 't' || (Array.isArray(p.steps) && p.steps.length > 1)) mDoing++; });
+  /* fejezetenkénti haladás: mner1:learn – ch[id] = végigolvasott fejezetek */
+  var mlr = read('mner1:learn') || {}, mch = mlr.ch && typeof mlr.ch === 'object' ? mlr.ch : {};
+  var mDone = 0, mDoing = 0; Object.keys(D.m.lessons).forEach(function (id) { var p = mls[id], c = Array.isArray(mch[id]) && mch[id].length; if ((!p || typeof p !== 'object') && !c) return; p = p || {}; if (p.done) mDone++; else if (p.st === 't' || (Array.isArray(p.steps) && p.steps.length > 1) || c) mDoing++; });
   var mLast = ms.last && D.m.lessons[ms.last] && !(mls[ms.last] || {}).done ? D.m.lessons[ms.last] : '';
-  /* töri: tortkozep.v1.lessons – [id].steps (7 = kész), .last időbélyeg */
+  /* töri: tortkozep.v1.lessons – [id].steps (7 = kész), .ch (végigolvasott fejezetek), .last időbélyeg */
   var tl = read('tortkozep.v1.lessons') || {}, tDone = 0, tDoing = 0, tLast = '', tLastTs = 0;
-  Object.keys(D.t.lessons).forEach(function (id) { var p = tl[id]; if (!p || !Array.isArray(p.steps)) return; if (p.steps.length >= 7) tDone++; else if (p.steps.length) { tDoing++; if ((p.last || 0) > tLastTs) { tLastTs = p.last || 0; tLast = D.t.lessons[id]; } } });
+  Object.keys(D.t.lessons).forEach(function (id) { var p = tl[id]; if (!p || typeof p !== 'object') return; var n = Array.isArray(p.steps) ? p.steps.length : 0; if (n >= 7) tDone++; else if (n || (Array.isArray(p.ch) && p.ch.length)) { tDoing++; if ((p.last || 0) > tLastTs) { tLastTs = p.last || 0; tLast = D.t.lessons[id]; } } });
   var subj = [
     { k: 'm', d: D.m, done: mDone, doing: mDoing, last: mLast },
     { k: 't', d: D.t, done: tDone, doing: tDoing, last: tLast }
