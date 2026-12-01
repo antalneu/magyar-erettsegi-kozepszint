@@ -76,6 +76,11 @@ for (const sub of ['latin', 'latin-ext']) for (const st of ['normal', 'italic'])
   const f = P('assets/fonts', `inter-${sub}-wght-${st}.woff2`); if (!fs.existsSync(f)) continue;
   fontCSS += `@font-face{font-family:"Inter";font-style:${st};font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
 }
+// Instrument Serif – megjelenítő címbetű; Geist Mono – metaadat, számok
+for (const sub of ['latin', 'latin-ext']) {
+  for (const st of ['normal', 'italic']) { const f = P('assets/fonts', `instrument-serif-${sub}-400-${st}.woff2`); if (fs.existsSync(f)) fontCSS += `@font-face{font-family:"Instrument Serif";font-style:${st};font-weight:400;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`; }
+  const g = P('assets/fonts', `geist-mono-${sub}-wght-normal.woff2`); if (fs.existsSync(g)) fontCSS += `@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(g).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
+}
 // Literata – csak irodalmi szövegekhez (versek, idézetek, mintadolgozatok)
 for (const sub of ['latin', 'latin-ext']) for (const w of ['400-normal', '400-italic', '600-normal']) {
   const f = P('assets/fonts', `literata-${sub}-${w}.woff2`); if (!fs.existsSync(f)) continue;

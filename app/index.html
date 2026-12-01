@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4eee4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Felkészítő oldal a magyar nyelv és irodalom középszintű érettségihez: leckék, gyakorlás, hivatalos feladatok, szóbeli tételvázlatok.">
 <title>Magyar érettségi – középszint</title>
 <script>/* téma villanás nélkül */(function(){try{var s=JSON.parse(localStorage.getItem('mner1:state')||'{}');var t=(s.settings||{}).theme||'auto';var d=t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
@@ -14,11 +14,15 @@
 <body>
 <a class="skip" href="#main" onclick="event.preventDefault();var m=document.getElementById('main');var h=m.querySelector('h1');(h||m).setAttribute('tabindex','-1');(h||m).focus();">Ugrás a tartalomra</a>
 <header class="topbar">
+  <div class="capsule">
   <button class="iconbtn menubtn" id="menubtn" data-act="menu" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="drawer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8.5h16M4 15.5h16"/></svg></button>
-  <a class="brand" href="#/" aria-label="Magyar érettségi, középszint – kezdőlap"><span class="logo" aria-hidden="true">M</span><span class="brand-t"><b>Érettségi</b><span class="brand-s">Magyar nyelv és irodalom</span></span></a>
-  <span class="spacer"></span><div class="topsearch" role="search"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="topq" role="combobox" aria-expanded="false" aria-controls="topsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Keresés" autocomplete="off"><div class="topsuggest" id="topsuggest" role="listbox" aria-label="Javaslatok" hidden></div></div>
+  <a class="brand" href="#/" aria-label="Magyar érettségi, középszint – kezdőlap"><span class="logo" aria-hidden="true">é</span><span class="brand-t"><b>érettségi</b><span class="brand-s">Magyar</span></span></a>
+  <nav class="topnav" id="topnav" aria-label="Fő menü"></nav>
+  <span class="spacer"></span>
+  <div class="topsearch" role="search"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="topq" role="combobox" aria-expanded="false" aria-controls="topsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Keresés" autocomplete="off"><div class="topsuggest" id="topsuggest" role="listbox" aria-label="Javaslatok" hidden></div></div>
   <button class="iconbtn searchbtn" type="button" data-act="opensearch" aria-label="Keresés" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
   <button class="iconbtn" id="themebtn" data-act="theme" aria-label="Téma váltása"></button>
+  </div>
 </header>
 <div class="notice bad" id="storagewarn" role="alert" hidden >A böngésződ nem engedi menteni a haladást (pl. privát mód). Amit most csinálsz, az oldal bezárásakor elveszik – a Haladás oldalon kódként mentheted.</div>
 <div class="layout">
