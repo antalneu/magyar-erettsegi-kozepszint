@@ -550,7 +550,7 @@ function viewHome() {
   h += '<section class="split wide rv" aria-labelledby="qlh"><div class="split-l"><h2 id="qlh">Kézikönyv</h2><p>Gyors elérés a gyakorláshoz és a háttéranyagokhoz.</p></div><div class="split-r"><ol class="rows">' + QL.map(function (x, i) { return row(x[0], String(i + 1).padStart(2, '0'), esc(x[1]), esc(x[2]), ''); }).join('') + '</ol></div></section>';
   /* vizsga */
   var ef = D.meta.examFacts;
-  if (ef) h += '<section class="split band wide rv" aria-labelledby="exh"><div class="split-l"><h2 id="exh">A vizsga</h2><p>' + esc(ef.total) + '</p><a class="btn secondary" href="#/vizsga">Vizsgastratégia</a></div><div class="split-r"><dl class="spec">' +
+  if (ef) h += '<section class="split band tint wide rv" aria-labelledby="exh"><div class="split-l"><h2 id="exh">A vizsga</h2><p>' + esc(ef.total) + '</p><a class="btn secondary" href="#/vizsga">Vizsgastratégia</a></div><div class="split-r"><dl class="spec">' +
     ef.rows.map(function (r) { return '<div><dt>' + esc(r.time) + '</dt><dd>' + esc(r.part) + '<br><small>' + esc(r.note) + '</small></dd><span class="small muted">' + esc(r.points) + '</span></div>'; }).join('') + '</dl><p class="small muted" style="margin-top:14px">' + esc(ef.extra) + ' ' + esc(ef.source) + '</p></div></section>';
   /* gyakori kérdések */
   h += '<section class="split wide rv" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">' +
