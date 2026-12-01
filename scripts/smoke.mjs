@@ -226,7 +226,7 @@ if (!quick) {
   await page.goto('file://' + path.join(ROOT, 'build/erettsegi-kozep-offline.html') + (T0 ? '#/erettsegi/' + T0.id : '#/'));
   await page.waitForSelector('main h1');
   if (T0) { const ok = await page.evaluate(() => [...document.querySelectorAll('.offimg img')].filter(i => !i.closest('details:not([open])')).every(i => i.complete && i.naturalWidth > 0)); if (!ok) F('Offline: a feladatkép nem töltődött be'); }
-  const fontOk = await page.evaluate(async () => { await document.fonts.ready; await Promise.all([document.fonts.load('600 16px "Literata"'), document.fonts.load('16px "Inter"')]); return document.fonts.check('600 16px "Literata"') && document.fonts.check('16px "Inter"'); }); if (!fontOk) F('Offline: betűtípus nem érhető el');
+  const fontOk = await page.evaluate(async () => { await document.fonts.ready; await Promise.all([document.fonts.load('600 16px "Literata"'), document.fonts.load('16px "Geist"')]); return document.fonts.check('600 16px "Literata"') && document.fonts.check('16px "Geist"'); }); if (!fontOk) F('Offline: betűtípus nem érhető el');
   if (reqs.length) F('Offline: külső kérés: ' + reqs.slice(0, 3).join(', '));
   if (errs.length) F('Offline: hibák ' + errs[0]);
   await ctx.close();
