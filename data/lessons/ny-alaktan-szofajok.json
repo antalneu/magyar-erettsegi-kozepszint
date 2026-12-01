@@ -1,0 +1,379 @@
+{
+  "id": "ny-alaktan-szofajok",
+  "title": "A nyelvi rendszer II.: szóelemek és szófajok",
+  "topic": "ny-t4",
+  "overview": {
+    "goal": "Megtanulod szóelemeire bontani a szóalakot (szótő + képző + jel + rag), felismerni a szóalkotási módokat (szóösszetétel, szóképzés és a ritkább módok), és biztosan meghatározni a szavak szófaját a magyar szófaji rendszer három nagy csoportjában: alapszófajok, viszonyszók, mondatszók. Külön figyelmet kapnak azok a „csapdák”, amelyeken a legtöbben pontot veszítenek: igenév vagy ige, képző vagy jel, névmás vagy névelő.",
+    "examUse": "**Írásbeli, I. feladatlap:** a „keressen egy-egy példát a szövegből” típusú nyelvi feladatok szinte mindig kérnek alaktani vagy szófaji elemet.\n\nAz eddigi példák: *befejezett melléknévi igenév* (2024. május, 2025. október), *szótő + főnévi igenév képzője* (2024. május), *határozóragos összetett szó* (2024. május), *általános névmás* (2024. október), *mutató névmás* (2025. október), *szótő + feltételes mód jele + igei személyrag* (2025. október), valamint saját mondat írása *főnévi igenévvel* (2025. május).\n\nEgy helyes példa jellemzően 1 pont.\n\n**Írásbeli – szövegalkotás:** a szóalakok helyes használata (toldalékok, egyeztetés) a nyelvi igényesség része.\n\n**Szóbeli:** a szóelemek és a szófaji rendszer önálló nyelvi tétel lehet, a tételhez kapott szövegből vett példákkal.",
+    "prereq": [
+      "ny-hangtan"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szóelem (morféma)",
+      "def": "A nyelv **legkisebb jelentéssel vagy nyelvtani szereppel bíró** egysége. Fajtái: **szótő** (a szó jelentésének hordozója: *kert*) és **toldalékok** (*-ész, -ek, -ben*). A szóalak felépítése: **szótő + képző(k) + jel(ek) + rag** – ebben a sorrendben. A rag után – ritka kivételektől eltekintve – már nem állhat másik toldalék."
+    },
+    {
+      "term": "szótő és tőváltozatok",
+      "def": "A szótő lehet **egyalakú** (*ház – házak, kert – kertek*) vagy **többalakú**, amikor toldalékoláskor megváltozik: *alma – almát* (tővégi magánhangzó nyúlik), *bokor – bokrot* (magánhangzó kiesik), *kéz – kezet* (magánhangzó rövidül), *ló – lovat*, *tó – tavak* (*v*-s tő). Az összetett szónak több töve van (*Német-ország*). A hangtani háttérről: [[ny-hangtan]]."
+    },
+    {
+      "term": "képző",
+      "def": "Olyan toldalék, amellyel **új szót** hozunk létre: megváltoztatja a szó jelentését, gyakran a szófaját is (*ír → író, írás; barát → barátság → barátságos*). Fajtái a létrejövő szó szerint: **igeképző** (*-gat/-get, -hat/-het, -ít*), **névszóképző** (*-ság/-ség, -ás/-és, -s, -i, -talan/-telen*), **igenévképző** (*-ni, -ó/-ő, -t/-tt, -andó/-endő, -va/-ve, -ván/-vén*). Egy szóban több képző is lehet."
+    },
+    {
+      "term": "jel",
+      "def": "Nem hoz létre új szót, hanem **árnyalja** a jelentést. **Igei jelek:** a mód és az idő jele – feltételes mód *-na/-ne, -ná/-né* (*látnánk*), felszólító mód *-j* (*lássuk*), múlt idő *-t/-tt* (*látott*). **Névszói jelek:** többes szám *-k* (*házak*), birtokos személyjel (*kertem, kerted, kertje*), birtoktöbbesítő jel *-i* (*kertjeim*), birtokjel *-é* (*Péteré*), középfok *-bb* (*szebb*), felsőfok *leg-…-bb* (*legszebb*)."
+    },
+    {
+      "term": "rag",
+      "def": "A szó **mondatbeli viszonyát** jelöli; mindig a szóalak végén áll. **Névszóragok:** tárgyrag *-t* (*könyvet*), határozóragok (*-ban/-ben, -ból/-ből, -ra/-re, -val/-vel, -ért, -ig* stb.), a birtokos jelző ragja *-nak/-nek* (*a fiúnak a könyve*). **Igei személyragok:** a cselekvő személyét és számát jelölik (*lát-ok, lát-sz, lát-unk*); kétféle ragozás van: alanyi (*látok egy házat*) és tárgyas (*látom a házat*)."
+    },
+    {
+      "term": "szóalkotási módok",
+      "def": "**Szóösszetétel:** két (vagy több) önálló szó összekapcsolása; az **alárendelő** összetételben az előtag az utótag bővítménye: alanyos (*ebadta*), tárgyas (*favágó, egérfogó*), határozós (*partraszállás*), jelzős (*hangosfilm, vasút*); a **mellérendelő** összetétel tagjai egyenrangúak (*ágbog* ~ *ág-bog, fel-alá*), ide tartozik az **ikerszó** (*csigabiga, ákombákom*) és az **ismétléses** forma (*körös-körül*). **Szóképzés:** képzővel új szó (*tanul → tanuló*). **Ritkább módok:** szórövidülés (*labor, fagyi*), mozaikszó – betűszó (*ENSZ*) és szóösszevonás (*matfiz*) –, szóelvonás (*busz* az *autóbusz*ból), szóhasadás (*ebédelő ~ ebédlő*)."
+    },
+    {
+      "term": "a szófaji rendszer",
+      "def": "**Alapszófajok** – önálló jelentésűek, mondatrészek lehetnek, általában toldalékolhatók: **ige, főnév, melléknév, számnév, határozószó**; ezek mellett az **igenevek** (átmeneti szófajok) és a **névmások** (helyettesítő szófajok). **Viszonyszók** – nem mondatrészek, nyelvtani viszonyt fejeznek ki: **névelő, névutó, kötőszó, segédige, igekötő, tagadószó** (és egyes rendszerekben a *módosítószó*). **Mondatszók** – önálló mondatértékűek, nem mondatrészek: **indulatszó** (*jaj, hű*), hangutánzó mondatszó (*bumm*), interakciós mondatszó (*szia, igen*); a Magyar grammatika ide sorolja a **módosítószót** is (*talán, valószínűleg*)."
+    },
+    {
+      "term": "igenevek",
+      "def": "Az ige és a névszók határán álló szófajok: igei tulajdonságuk, hogy bővíthetők tárggyal, határozóval (*könyvet olvasni*), névszói, hogy jelzők vagy határozók lehetnek. **Főnévi igenév:** *-ni* (*olvasni*; személyragos: *olvasnom*). **Melléknévi igenév:** folyamatos *-ó/-ő* (*olvasó diák*), befejezett *-t/-tt* (*olvasott könyv, nyomtatott lap*), beálló *-andó/-endő* (*olvasandó mű*). **Határozói igenév:** *-va/-ve, -ván/-vén* (*olvasva, mondván*)."
+    },
+    {
+      "term": "névmások",
+      "def": "Más szófajú szavakat helyettesítenek. Jelentésük szerint: **személyes** (*én, te, ő*), **birtokos** (*enyém, tiéd*), **visszaható** (*magam, magad*), **kölcsönös** (*egymás*), **mutató** (*ez, az, ilyen, olyan, itt, ott, akkor*), **kérdő** (*ki? mi? milyen? hol?*), **vonatkozó** (*aki, ami, amely, ahol*), **határozatlan** (*valaki, valami, néhány*), **általános** (*mindenki, minden, senki, semmi, bárki*). Az érettségin gyakran kérik a mutató és az általános névmást."
+    },
+    {
+      "term": "a szófaj megállapítása",
+      "def": "Három szempontot vizsgálj együtt: **jelentés** (mit fejez ki? cselekvést, létezést – ige; élőlényt, tárgyat, fogalmat – főnév; tulajdonságot – melléknév; mennyiséget – számnév; körülményt – határozószó), **alak** (milyen toldalékot vehet fel?), **mondatbeli szerep** (lehet-e mondatrész, minek a bővítménye?). A szófaj a szövegben is változhat: *a szegények* (melléknév főnevesülése), *Az író beszélt* (folyamatos melléknévi igenévből lett főnév)."
+    },
+    {
+      "term": "egyalakú, de többféle toldalék",
+      "def": "Ugyanaz a hangsor más-más szóelem lehet: **-t** = tárgyrag (*almát*), a múlt idő jele (*látott*), befejezett melléknévi igenév képzője (*a látott film*); **-k** = többes szám jele (*házak*) vagy igei személyrag (*látok*); **-i** = melléknévképző (*budai*) vagy birtoktöbbesítő jel (*házai*); **-é** = birtokjel (*Annáé*). Mindig a szóalak egészéből és a mondatbeli szerepből dönts!"
+    }
+  ],
+  "method": "**Szóelemzés – lépésről lépésre**\n\n1. **Keresd meg a szótövet:** vágd le a toldalékokat jobbról balra, amíg önálló jelentésű szót kapsz (*barátságosabban* → *barát*). Összetett szónál jelöld mindkét tövet (*Német + ország*).\n2. **Haladj balról jobbra a toldalékokon**, és mindegyikről kérdezd meg:\n   - Új szót hoz létre, változik a jelentés vagy a szófaj? → **képző** (*barát → barátság → barátságos*).\n   - Csak árnyalja a jelentést (mód, idő, szám, birtokos, fok)? → **jel** (*-abb*: középfok).\n   - A mondatbeli viszonyt jelöli, és a szó végén áll? → **rag** (*-an*: módhatározó rag).\n3. **Írd le jelölve:** *barát* (tő) + *-ság* (képző) + *-os* (képző) + *-abb* (jel) + *-an* (rag). A kötőhangzót (*ház-a-k*) a toldalék részének tekintheted.\n4. **Ellenőrizd a sorrendet:** képző – jel – rag. Ha rag után még toldalékot találtál, valamit rosszul azonosítottál.\n\n**Szófaj-meghatározás – a gyakori érettségi kérdésekre szabva**\n\n1. **Olvasd el a teljes mondatot**, mert a szófaj a szerepből derül ki.\n2. **Kérdezz rá a szóra:** ki? mi? → főnév; milyen? melyik? → melléknév; hány? hányadik? → számnév; mit csinál? mi történik? → ige; hol? mikor? hogyan? (ragtalanul) → határozószó.\n3. **Igenév vagy ige?** Ha a szó jelzőként egy főnév előtt áll, **melléknévi igenév** (*a tisztelt író, a nyomtatott könyv*); ha a mondat állítmánya és múlt időt fejez ki, **ige** (*Az író megőszült.*). A *-t/-tt* végű alak tehát lehet mindkettő!\n4. **Névmás?** Helyettesíti-e más szófajú szót? Ha igen, határozd meg a fajtáját (*mindenki* – általános, *az* + főnév nélkül vagy *azt, ott* – mutató).\n5. **Névelő vagy névmás?** Az *a, az, egy* főnév előtt, hangsúlytalanul névelő (*az ablak*); önállóan, mondatrészként mutató névmás (*Az nem igaz.*), az *egy* pedig számnév is lehet (*egy alma, nem kettő*).\n6. **Az érettségi rovatba** egy szót írj, a szövegből betűhíven kimásolva; ha összetett elemet kérnek (pl. *szótő + feltételes mód jele + igei személyrag*), olyan szót keress, amelyben **pontosan** ezek az elemek vannak, más nincs (*látnánk*: lát + ná + nk).",
+  "examples": [
+    {
+      "title": "Szóelemzés: barátságosabban, olvasnátok, kertünkből",
+      "task": "Bontsd szóelemeire, és nevezd meg az elemeket! a) *barátságosabban* b) *olvasnátok* c) *kertünkből*",
+      "solution": "a) *barát* (szótő) + *-ság* (főnévképző) + *-os* (melléknévképző) + *-abb* (középfok jele, *a* kötőhanggal) + *-an* (módhatározó rag).\nb) *olvas* (szótő) + *-ná-* (feltételes mód jele) + *-tok* (igei személyrag, T/2).\nc) *kert* (szótő) + *-ünk* (birtokos személyjel, T/1) + *-ből* (helyhatározó rag).\n\nFigyeld meg: a sorrend mindhárom szóban képző → jel → rag."
+    },
+    {
+      "title": "Igenév vagy ige? A -t/-tt csapda",
+      "task": "Melyik mondatban befejezett melléknévi igenév a kiemelt szó? a) *A **festett** képet a múzeum vásárolta meg.* b) *A művész egész télen **festett**.* c) *A **festett** képek közül ez a legrégebbi.*",
+      "solution": "- a) és c): **befejezett melléknévi igenév** – a *kép* főnév jelzője (milyen kép? festett), a *-tt* itt igenévképző.\n- b): **ige**, múlt idejű (a *-tt* a múlt idő jele), a mondat állítmánya.\n\nÉrettségi tanulság: ha befejezett melléknévi igenevet kérnek, olyan szót válassz, amely egyértelműen jelzői szerepű (*nyomtatott könyv, tisztelt tanár*). A múlt idejű igét nem fogadják el."
+    },
+    {
+      "title": "Szóalkotási mód és szófaj egy mondatban",
+      "task": "Határozd meg a kiemelt szavak szófaját és szóalkotási módját! *A **napsütésben** **mindenki** a **játszótérre** ment, de a gyerekek **csigabigát** kerestek.*",
+      "solution": "- *napsütésben*: főnév; **alárendelő (alanyos) összetétel** (*a nap süt* → *napsütés*), az utótag képzett szó (*süt + -és*), a végén határozórag (*-ben*) – tehát **határozóragos összetett szó**.\n- *mindenki*: **általános névmás** (főnévi), alkotásmódja szerint összetett szó (*minden + ki*).\n- *játszótérre*: főnév; **alárendelő jelzős összetétel** (*játszó + tér*: milyen tér? – az előtag folyamatos melléknévi igenév), + *-re* határozórag – ez is határozóragos összetett szó.\n- *csigabigát*: főnév; **mellérendelő összetétel: ikerszó** (*csiga + biga*, a második tag önállóan nem él), + *-t* tárgyrag."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Befejezett melléknévi igenévként múlt idejű igét ír be (*Ő **tisztelte** a tanárát* → *tisztelte*), vagy fordítva.",
+      "fix": "A befejezett melléknévi igenév jellemzően egy főnév előtt áll jelzőként (*a tisztelt tanár*); a múlt idejű ige állítmány, és van rajta igei személyrag. Az útmutatók kifejezetten kizárják a múlt idejű igét."
+    },
+    {
+      "mistake": "A *-t* toldalékot mindig tárgyragnak nevezi.",
+      "fix": "A *-t* lehet tárgyrag (*könyvet*), a múlt idő jele (*írt*), vagy a befejezett melléknévi igenév képzője (*írt levél*). Kérdezz rá: mit? → tárgyrag; mikor (múltban) történt? → idő jele; milyen? → igenévképző."
+    },
+    {
+      "mistake": "Összekeveri a képzőt és a jelet (pl. a *-hat/-het*-et jelnek, a birtokos személyjelet ragnak tekinti).",
+      "fix": "A *-hat/-het* képző (új ige jön létre: *ír → írhat*), a birtokos személyjel (*kertem*) jel, mert nem a mondatbeli viszonyt fejezi ki – utána még rag is jöhet (*kertemben*)."
+    },
+    {
+      "mistake": "Az *az* szót mindig mutató névmásnak, az *egy* szót mindig számnévnek mondja.",
+      "fix": "Főnév előtt, hangsúlytalanul *a/az* határozott névelő, *egy* határozatlan névelő (*egy ember jött*). Mutató névmás, ha önállóan mondatrész (*Azt mondta…*), számnév, ha a mennyiséget hangsúlyozza (*egy alma, nem kettő*)."
+    },
+    {
+      "mistake": "„Határozóragos összetett szó” helyett határozóragos képzett szót (*barátságban*) vagy ragtalan összetett szót (*Németország*) ír.",
+      "fix": "Két feltétel kell: a szó összetett legyen (két önálló szó: *Német + ország*), ÉS határozórag legyen a végén (*Németországban, évezredben*)."
+    },
+    {
+      "mistake": "Többtagú kérésnél (pl. *szótő + feltételes mód jele + igei személyrag*) olyan szót ír, amelyben más elem is van: igekötő (*meglátnánk*), képző (*olvasgatnánk*) vagy további toldalék.",
+      "fix": "Pontosan a kért elemekből álló szót keress: *látnánk* = lát + ná + nk. Ha a szóban igekötő vagy képző is van, a válasz vitatható, ezért inkább igekötő nélküli, képzetlen igét válassz."
+    }
+  ],
+  "summary": [
+    "A szóalak felépítése: szótő + képző + jel + rag; a sorrend kötött, a rag a szó végén áll.",
+    "A képző új szót hoz létre, a jel árnyalja a jelentést (mód, idő, szám, birtokos, fok), a rag a mondatbeli viszonyt fejezi ki.",
+    "A fő szóalkotási módok a szóösszetétel (alárendelő és mellérendelő, ikerszó) és a szóképzés; ritkábbak a szórövidülés, a mozaikszó, a szóelvonás és a szóösszevonás.",
+    "A szófaji rendszer három csoportja: alapszófajok (ige, főnév, melléknév, számnév, határozószó, igenevek, névmások), viszonyszók (névelő, névutó, kötőszó, segédige, igekötő, tagadószó), mondatszók (indulatszó, hangutánzó és interakciós mondatszók, módosítószó – rendszertől függően).",
+    "Az igenevek: főnévi (-ni), melléknévi – folyamatos (-ó/-ő), befejezett (-t/-tt), beálló (-andó/-endő) –, határozói (-va/-ve, -ván/-vén).",
+    "A névmások fajtái: személyes, birtokos, visszaható, kölcsönös, mutató, kérdő, vonatkozó, határozatlan, általános.",
+    "A szófajt mindig a mondatbeli szerepből határozd meg: ugyanaz a -t/-tt végű szó lehet ige és melléknévi igenév is.",
+    "Az érettségin a kért elemre egyetlen, a szövegből betűhíven kimásolt szót írj, amely pontosan a kért szóelemeket tartalmazza."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mi a toldalékok helyes sorrendje a magyar szóalakban?",
+        "options": [
+          "rag – jel – képző",
+          "jel – képző – rag",
+          "képző – jel – rag",
+          "képző – rag – jel"
+        ],
+        "answer": 2,
+        "explain": "Először a képző(k) állnak (új szót hoznak létre), utánuk a jel(ek), végül a rag, amely lezárja a szóalakot."
+      },
+      {
+        "q": "Melyik mondatban befejezett melléknévi igenév az *olvasott* szó?",
+        "options": [
+          "Az olvasott könyvet visszavitte.",
+          "Tegnap este olvasott egy verset.",
+          "Olvasott volna, ha lett volna ideje.",
+          "Sokat olvasott a gyerekkorában."
+        ],
+        "answer": 0,
+        "explain": "Az *olvasott könyvet* szerkezetben a szó a főnév jelzője (milyen könyvet?), ezért befejezett melléknévi igenév. A többi mondatban múlt idejű ige, a mondat állítmánya."
+      },
+      {
+        "q": "Milyen névmás a *mindenki*?",
+        "options": [
+          "határozatlan",
+          "általános",
+          "mutató",
+          "vonatkozó"
+        ],
+        "answer": 1,
+        "explain": "A *mindenki, minden, senki, semmi, bárki* általános névmások: a teljes kört (vagy annak tagadását) fejezik ki. A határozatlan névmás pl. *valaki, valami*."
+      },
+      {
+        "q": "Melyik szóban van feltételes mód jele?",
+        "options": [
+          "látják",
+          "lássunk",
+          "láttunk",
+          "látnánk"
+        ],
+        "answer": 3,
+        "explain": "*lát + ná + nk*: a *-ná* a feltételes mód jele. A *lássunk* felszólító módú, a *láttunk* múlt idejű, a *látják* kijelentő módú jelen idejű."
+      },
+      {
+        "q": "Melyik szó határozóragos összetett szó?",
+        "options": [
+          "barátságban",
+          "Németországot",
+          "napfényben",
+          "kertjeinket"
+        ],
+        "answer": 2,
+        "explain": "A *napfényben* összetett szó (*nap + fény*), és *-ben* helyhatározó rag zárja. A *barátságban* képzett szó, a *Németországot* összetett, de tárgyrag van a végén, a *kertjeinket* nem összetett és tárgyragos."
+      },
+      {
+        "q": "Melyik szóalkotási mód példája a *csigabiga*?",
+        "options": [
+          "szóképzés",
+          "ikerszó",
+          "jelzős összetétel",
+          "mozaikszó"
+        ],
+        "answer": 1,
+        "explain": "Az ikerszóban egy önálló szóhoz egy hangalakilag hasonló, önállóan nem élő elem kapcsolódik (*csiga + biga*); ez a mellérendelő összetétel egyik fajtája."
+      },
+      {
+        "q": "Melyik viszonyszó a felsoroltak közül?",
+        "options": [
+          "három",
+          "hűha",
+          "ott",
+          "alatt"
+        ],
+        "answer": 3,
+        "explain": "Az *alatt* névutó (viszonyszó). Az *ott* mutató névmás (határozói), a *hűha* indulatszó (mondatszó), a *három* számnév (alapszófaj). (A *talán* típusú módosítószót egyes rendszerek viszonyszónak, mások mondatszónak tekintik – ezért nem szerepel itt.)"
+      },
+      {
+        "q": "A *házai* szóban mi a *-i*?",
+        "options": [
+          "melléknévképző",
+          "birtoktöbbesítő jel",
+          "többes számú tárgyrag",
+          "birtokos személyjel"
+        ],
+        "answer": 1,
+        "explain": "*ház + a + i*: a birtokos személyjel (*-a*) után álló *-i* a birtok többségét jelöli (több háza van). A *budai* szóban viszont az *-i* melléknévképző."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Bontsd szóelemekre a szavakat, és nevezd meg az elemeket (szótő, képző, jel, rag)! a) *tanulóknak* b) *szebben* c) *házunkat* d) *írhatnék*",
+        "hints": [
+          "Kezdd a szótővel: *tanul, szép, ház, ír*.",
+          "A *-hat/-het* képző, a *-nék* két elemből áll: feltételes mód jele + személyrag."
+        ],
+        "solution": "a) *tanul* (tő) + *-ó* (folyamatos melléknévi igenév képzője, itt főnevesült) + *-k* (többes szám jele) + *-nak* (részeshatározó rag).\nb) *szép* (tő, itt rendhagyó, rövidült *sze-* tőváltozatban) + *-bb* (középfok jele) + *-en* (módhatározó rag, *e* kötőhangzóval).\nc) *ház* (tő) + *-unk* (birtokos személyjel, T/1) + *-at* (tárgyrag, *a* kötőhanggal).\nd) *ír* (tő) + *-hat* (képző) + *-né* (feltételes mód jele) + *-k* (igei személyrag, E/1)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Határozd meg a kiemelt szavak szófaját! *A **fiatal** költő **gyorsan** leírta **három** új versét, **de** **senki** **nem** olvasta el **őket**.*",
+        "hints": [
+          "Kérdezz rá: milyen? hogyan? hány?",
+          "A *de* és a *nem* nem mondatrészek – viszonyszók."
+        ],
+        "solution": "- *fiatal*: melléknév\n- *gyorsan*: a *gyors* melléknév módhatározó ragos alakja (mondatrészként módhatározó)\n- *három*: számnév\n- *de*: kötőszó (viszonyszó)\n- *senki*: általános névmás\n- *nem*: tagadószó (viszonyszó)\n- *őket*: személyes névmás (tárgyragos)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Határozd meg a szóalkotási módot! Összetett szónál add meg a típust is! a) *favágó* b) *ágas-bogas* c) *ENSZ* d) *fagyi* e) *hangosfilm* f) *partraszállás* g) *tanulság*",
+        "hints": [
+          "Alárendelő összetételnél alakítsd szószerkezetté: *fát vág* → tárgyas.",
+          "A *fagyi* és a *labor* ugyanabba a csoportba tartozik."
+        ],
+        "solution": "a) *favágó*: alárendelő, **tárgyas** összetétel (*fát vágó*).\nb) *ágas-bogas*: **mellérendelő** összetétel (ikerszó jellegű, szóismétlés-szerű forma).\nc) *ENSZ*: **mozaikszó – betűszó** (Egyesült Nemzetek Szervezete).\nd) *fagyi*: **szórövidülés** (*fagylalt*).\ne) *hangosfilm*: alárendelő, **jelzős** (minőségjelzős) összetétel.\nf) *partraszállás*: alárendelő, **határozós** összetétel (*partra száll*).\ng) *tanulság*: **szóképzés** (*tanul + -ság*)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Döntsd el, mi a kiemelt toldalék szerepe (képző, jel vagy rag)!\n\na) *Láttál már ilyet?* – a *-t*\nb) *a látott helyeken* – az *-ott*\nc) *Látott egy őzet.* – az *-ott*\nd) *A kert a szomszédé.* – az *-é*\ne) *pesti* – az *-i*\nf) *kertjei* – az *-i*",
+        "hints": [
+          "A *-t/-tt* háromféle lehet: tárgyrag, múlt idő jele, igenévképző.",
+          "Az *-i* lehet melléknévképző vagy birtoktöbbesítő jel."
+        ],
+        "solution": "a) *-t*: **tárgyrag** (mit láttál?).\nb) *-ott*: **képző** – befejezett melléknévi igenév (milyen helyeken?).\nc) *-ott*: **jel** – a múlt idő jele (állítmány).\nd) *-é*: **jel** – birtokjel (kié a kert?).\ne) *-i*: **képző** – melléknévképző.\nf) *-i*: **jel** – birtoktöbbesítő jel (több kertje van)."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat (saját szöveg). Keressen egy-egy példát az alábbi szövegrészből! (5 pont)\n\n*„A régi nyomdák munkásai kézzel rakták ki a betűket. Mindenki tudta, hogy egyetlen elrontott sor is napokat vehet el. Ha ma látnánk egy ilyen műhelyt, alig hinnénk el, mennyi türelmet igényelt a könyvkészítés. A könyvtárakban őrzött kötetek ezt a munkát dicsérik.”*\n\n- befejezett melléknévi igenév: ______\n- általános névmás: ______\n- határozóragos összetett szó: ______\n- szótő + feltételes mód jele + igei személyrag: ______\n- mutató névmás: ______",
+        "hints": [
+          "Befejezett melléknévi igenév: *-t/-tt* végű szó főnév előtt, jelzőként – kettő is van.",
+          "Határozóragos összetett szó: két önálló szóból álló főnév határozóraggal a végén.",
+          "Mutató névmás: *ez, az, ilyen, olyan* – de ügyelj, hogy ne névelőt válassz!"
+        ],
+        "solution": "- befejezett melléknévi igenév: *elrontott* vagy *őrzött* (a *rakták, igényelt* múlt idejű ige, nem fogadható el)\n- általános névmás: *Mindenki*\n- határozóragos összetett szó: *könyvtárakban* (*könyv + tár*, *-ban* helyhatározó rag)\n- szótő + feltételes mód jele + igei személyrag: *látnánk* (lát + ná + nk); a *hinnénk* is elfogadható (a *hisz* ige tőváltozata + a feltételes mód jele + *-nk*)\n- mutató névmás: *ilyen* vagy *ezt* (az *a betűket, a munkát* névelője nem névmás)\n\n**Pontozás (saját):** helyes példánként 1 pont, összesen 5 pont. Több szó beírása vagy múlt idejű ige igenévként 0 pont."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú szövegalkotó feladat. Fogalmazzon meg két mondatot arról, miért érdemes könyvtárba járni! a) Az 1. mondat tartalmazzon **főnévi igenevet**! b) A 2. mondat tartalmazzon **határozói igenevet**! (4 pont: 1-1 pont a tartalomra, 1-1 a nyelvi követelményre)",
+        "hints": [
+          "Főnévi igenév: *-ni* képzős alak (*olvasni, kutatni*).",
+          "Határozói igenév: *-va/-ve* vagy *-ván/-vén* (*böngészve, kutatva*). Ellenőrizd, hogy a mondat tartalmilag is megfelel-e a kérdésnek!"
+        ],
+        "solution": "Lehetséges válaszok:\n\na) *A könyvtárban ingyen lehet **kutatni** olyan forrásokban is, amelyek az interneten nem érhetők el.* (főnévi igenév: *kutatni*)\nb) *A polcok között **böngészve** sokszor olyan könyvre bukkanunk, amelyet magunktól nem kerestünk volna.* (határozói igenév: *böngészve*)\n\nA nyelvi pont csak akkor jár, ha a kért szófaj valóban szerepel; a tartalmi pont akkor, ha a mondat a kérdésre felel. Érdemes a kért elemet a válaszban magadnak aláhúzni (piszkozatban), hogy biztosan ne maradjon ki."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A szóalak felépítése",
+      "back": "szótő + képző + jel + rag (kötött sorrend; a rag zárja a szót)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Képző, jel, rag – a különbség",
+      "back": "Képző: új szót hoz létre. Jel: árnyalja a jelentést (mód, idő, szám, birtokos, fok). Rag: a mondatbeli viszonyt jelöli."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Igei jelek",
+      "back": "feltételes mód: -na/-ne, -ná/-né; felszólító mód: -j; múlt idő: -t/-tt"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Névszói jelek",
+      "back": "többes szám -k; birtokos személyjel (-m, -d, -ja/-je…); birtoktöbbesítő -i; birtokjel -é; középfok -bb; felsőfok leg-…-bb"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A melléknévi igenév három fajtája",
+      "back": "folyamatos -ó/-ő (olvasó), befejezett -t/-tt (olvasott), beálló -andó/-endő (olvasandó)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Főnévi és határozói igenév képzője",
+      "back": "főnévi: -ni (olvasni); határozói: -va/-ve, -ván/-vén (olvasva, mondván)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A szófaji rendszer három csoportja",
+      "back": "alapszófajok (ige, főnév, melléknév, számnév, határozószó + igenevek, névmások); viszonyszók (névelő, névutó, kötőszó, segédige, igekötő, tagadószó); mondatszók (indulatszó, hangutánzó, interakciós; módosítószó)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A névmások fajtái",
+      "back": "személyes, birtokos, visszaható, kölcsönös, mutató, kérdő, vonatkozó, határozatlan, általános"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Általános vagy határozatlan névmás?",
+      "back": "Általános: mindenki, minden, senki, semmi, bárki. Határozatlan: valaki, valami, néhány, egyes."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Alárendelő összetétel típusai",
+      "back": "alanyos (ebadta), tárgyas (favágó), határozós (partraszállás), jelzős (hangosfilm)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Ritkább szóalkotási módok",
+      "back": "szórövidülés (labor, fagyi), mozaikszó: betűszó (ENSZ) és szóösszevonás (matfiz), szóelvonás (busz), szóhasadás (ebédelő ~ ebédlő)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Befejezett melléknévi igenév vagy múlt idejű ige?",
+      "back": "Igenév: jelző a főnév előtt (a nyomtatott könyv). Ige: állítmány, személyraggal (Kinyomtatta a könyvet)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Szegedi Tudományegyetem, elektronikus tananyag: Morfológia – A szófaji rendszer (a Magyar grammatika felosztása alapján)",
+      "url": "https://eta.bibl.u-szeged.hu/1490/7/morfologiaeaszofaj1ea3.pdf"
+    },
+    {
+      "title": "Szegedi Tudományegyetem, elektronikus tananyag: Szóösszetétel",
+      "url": "https://eta.bibl.u-szeged.hu/1490/12/szoosszetetelea9.pdf"
+    },
+    {
+      "title": "Szegedi Tudományegyetem, elektronikus tananyag: Ritkább szóalkotási módok",
+      "url": "https://eta.bibl.u-szeged.hu/1490/10/ritkabbszoalkotasea10.pdf"
+    },
+    {
+      "title": "Debreceni Egyetem: A magánhangzó-törvények (tőváltozatok, illeszkedés)",
+      "url": "https://mnytud.arts.unideb.hu/tananyag/fongyak/07fongyak-mghtorv.pdf"
+    }
+  ],
+  "unverified": [
+    "A szófaji rendszer felosztása tankönyvenként eltér: a Magyar grammatika (és a szegedi tananyag) a számnevet a melléknévhez, a módosítószót a mondatszókhoz, a névmásokat helyettesítő alapszófajként sorolja; több iskolai tankönyv a számnevet külön alapszófajnak, a módosítószót viszonyszónak tekinti. A lecke az iskolai gyakorlatot követi, és jelzi az eltérést.",
+    "A névmások jelentés szerinti kilenc csoportját (személyes … általános) az iskolai hagyomány alapján adtuk meg; a megnyitott forrás más szempontú (főnévi, melléknévi, határozói névmás) felosztást közöl."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A szóalak felépítése: szótő + képző + jel + rag, ebben a kötött sorrendben.",
+    "A képző új szót hoz létre, a jel árnyalja a jelentést, a rag a mondatbeli viszonyt jelöli.",
+    "A fő szóalkotási módok a szóösszetétel és a szóképzés; ritkábbak a szórövidülés, a mozaikszó, a szóelvonás és a szóösszevonás.",
+    "A szófaji rendszer három nagy csoportja: alapszófajok, viszonyszók, mondatszók.",
+    "A szófajt a mondatbeli szerep dönti el: a -t/-tt végű szó lehet ige és melléknévi igenév is."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Pontosan a kért elemek",
+      "text": "Az I. feladatlap szinte mindig kér alaktani vagy szófaji példát (pl. *befejezett melléknévi igenév*, *mutató névmás*, *szótő + feltételes mód jele + igei személyrag*). Egy szót írj, amely **pontosan** a kért elemekből áll (*látnánk* = lát + ná + nk) – egy jó példa jellemzően 1 pont."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "A -t háromféle lehet",
+      "text": "- tárgyrag: *könyvet*\n- a múlt idő jele: *írt*\n- a befejezett melléknévi igenév képzője: *írt levél*"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Kérdezz rá a szóra",
+      "text": "*Milyen?* → melléknév vagy melléknévi igenév; *mit csinál?* → ige; *hol? mikor? hogyan?* (ragtalanul) → határozószó. A kérdés a toldalék szerepét is eldönti: *mit?* → tárgyrag."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Igenév helyett múlt idejű ige",
+      "text": "*a tisztelt tanár* → melléknévi igenév (jelző); *Ő tisztelte a tanárát* → múlt idejű ige (állítmány, személyraggal). Igenévként a múlt idejű igét nem fogadják el."
+    }
+  ]
+}

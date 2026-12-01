@@ -1,0 +1,152 @@
+{
+ "id": "ir-hataron-tul",
+ "goals": [
+  "Elhelyezed a követelmény határon túli szerzőit a megfelelő régióban (Erdély, Délvidék, Kárpátalja), és mindegyikhez megnevezel egy jellemző témát.",
+  "Megmagyarázod a kisebbségi irodalom, a transzszilvanizmus és a Végvári versek jelentőségét Trianon után.",
+  "Értelmezed Dsida Nagycsütörtökét vagy Tamási Ábel a rengetegben című művét a téma, a motívumok és a világlátás mentén.",
+  "Megfogalmazod egy mű etikai kérdését (maradni vagy elmenni, méltóság a diktatúrában), tárgyilagos hangon.",
+  "Előadod szöveghűen és kifejezően a memoritert, és elmondod, mi a részlet helye a műben."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Miért gyakori a burkolt, parabolisztikus beszéd a háború utáni határon túli irodalomban?",
+   "options": [
+    "a szocialista diktatúrák cenzúrája miatt",
+    "az írók csak gyerekeknek írtak",
+    "a Helikon folyóirat ezt kötelezővé tette",
+    "a népköltészet szokása miatt"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a második világháború utáni diktatúrák korlátozták a kisebbségi irodalmat, a cenzúra miatt gyakori lett a burkolt beszéd.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mit hangsúlyoz a transzszilvanizmus?",
+   "options": [
+    "a teljes elszakadást Erdély minden szomszéd népétől",
+    "az emigráció és a tengerentúli élet dicséretét",
+    "Erdély több nemzetiségű egységét, a népek együttélését",
+    "a nagyvárosi, modern élet elsőbbségét a faluval szemben"
+   ],
+   "answer": 2,
+   "explain": "A transzszilvanizmus Erdély sajátos, több nemzetiségű egységének tudata, az ott élő népek egymás mellett élésének hangsúlyozása.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mire utal Reményik Végvári álneve?",
+   "options": [
+    "a török elleni végvárakra",
+    "egy régi kolozsvári utcanévre",
+    "Kemény János kastélyára",
+    "egy erdélyi folyóiratra"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint az álnév a török elleni végvárakra utal, és a versek a lelki ellenállás jelképévé váltak.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik etikai kérdést kapcsolja a módszer Reményik Eredj, ha tudsz! című verséhez?",
+   "options": [
+    "mit jelent otthon lenni a világban",
+    "lehet-e méltóság a diktatúrában",
+    "maradni vagy elmenni",
+    "szabad-e hallgatni a zsarnok előtt"
+   ],
+   "answer": 2,
+   "explain": "A módszer 5. lépése a maradás vagy elmenés kérdését Reményik versével szemlélteti; a többi kérdés Tamásihoz, Sütőhöz kötődik.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Melyik szerzőhöz illik a példa szerint: a szülőfalu többnemzetiségű világa és a 20. századi impériumváltások?",
+   "options": [
+    "Reményik Sándor",
+    "Gion Nándor",
+    "Dsida Jenő",
+    "Áprily Lajos"
+   ],
+   "answer": 1,
+   "explain": "Az 1. példa szerint Gion Nándor témája szülőfaluja, Szenttamás többnemzetiségű világa és a 20. század impériumváltásai.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Melyik bibliai jelenetet idézi fel Dsida Nagycsütörtökében a vasúti váróterem magánya?",
+   "options": [
+    "a tékozló fiú hazatérését az apjához",
+    "Jónást a hal gyomrában",
+    "Káin és Ábel történetét",
+    "a Getsemáné-kert virrasztását"
+   ],
+   "answer": 3,
+   "explain": "A 2. példa szerint a váróterem magánya a Getsemáné-jelenetet idézi: a barátok alszanak, a beszélő egyedül virraszt.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3c",
+   "q": "Mi teszi a 3. példa szerint az Ábel a rengetegben című művet egyetemessé?",
+   "options": [
+    "a pontos térképek és a Hargita földrajzi leírása",
+    "a városi, értelmiségi szereplők hosszú vitái",
+    "a felnőtté válás és az otthonteremtés története",
+    "a tengerentúli kalandok és az emigráció leírása"
+   ],
+   "answer": 2,
+   "explain": "Ábel a székely világban él, de élményei révén felnőtté érik; ezért a mű egyszerre regionális és egyetemes.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik állítás helyes Áprily és Reményik életútjáról?",
+   "options": [
+    "Áprily 1929-ben Magyarországra költözött",
+    "Reményik 1929-ben Magyarországra költözött",
+    "Áprily Kolozsvárott született és ott halt meg",
+    "Reményik Brassóban született, Nagyenyeden tanított"
+   ],
+   "answer": 0,
+   "explain": "Reményik Kolozsvárott született és halt meg; Áprily Brassóban született, Nagyenyeden tanított, 1929-ben Magyarországra költözött.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Hogyan mutasd be Wass Albertet a lecke szerint?",
+   "options": [
+    "csak a személyéről szóló vitákat részletezve, művek nélkül",
+    "egyoldalú értékítélettel, a jó vagy rossz oldal mellett",
+    "úgy, mintha délvidéki szerző lett volna Szenttamásról",
+    "tárgyilagosan: műveivel, a vitatott megítélés említésével"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint tárgyilagosan kell fogalmazni: művei az emigrációról és a szülőföld elvesztéséről szólnak, megítélése ma is vitatott.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Hogyan ível Kányádi Sándor lírája az összefoglalás szerint?",
+   "options": [
+    "a modern formáktól a népdalokig",
+    "a népköltészettől a modern formákig",
+    "a szonettektől a drámákig",
+    "a gyermekverstől a nagy történelmi regényig"
+   ],
+   "answer": 1,
+   "explain": "Az összefoglalás szerint Kányádi lírája a népköltészettől a modern formákig ível.",
+   "basis": "summary[4]"
+  }
+ ]
+}

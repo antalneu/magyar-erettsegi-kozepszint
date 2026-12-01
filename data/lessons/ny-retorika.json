@@ -1,0 +1,372 @@
+{
+  "id": "ny-retorika",
+  "title": "A retorika alapjai: a beszéd felépítése és az érvelés",
+  "topic": "ny-t6",
+  "overview": {
+    "goal": "Megismered a retorikát mint a meggyőzés tudományát és gyakorlatát: a szónoki beszéd fajtáit, a beszédkészítés öt szakaszát az anyaggyűjtéstől az előadásig, a beszéd klasszikus részeit, valamint az érvelés elemeit (tétel, érv, bizonyítás, ellenérv, cáfolat), az érvtípusokat, az érvek elrendezését és a leggyakoribb érvelési hibákat. Gyakorlati célod: hatásos **kiselőadást, vizsgafeleletet** tudj felépíteni, felkészülj egy **állásinterjúra**, és a vitában kulturáltan, logikusan érvelj. A szöveg szerkezetéről a [[ny-szoveg]], a kommunikációs helyzetről és a manipulációról a [[ny-kommunikacio]] lecke szól.",
+    "examUse": "**Írásbeli, I. feladatlap:** visszatérő feladattípus, hogy a bázisszövegből **érveket** kell kiemelni és saját szavaiddal megfogalmazni, például:\n\n- egy-egy érv két különböző szövegegységből, illetve két különböző érv a szerző álláspontjának igazolására (2026. május);\n- két szövegbeli érvvel igazolni egy állítást (2025. október).\n\nIlyenkor az érv **az állítást alátámasztó ok, tény vagy példa** – nem a téma ismétlése.\n\n**II. feladatlap:** a témakifejtő és a műértelmező szöveg is érvelő jellegű: állítás (tézis) + szövegbeli bizonyíték + értelmezés; a szövegszerkezet pontjai a logikus gondolatmenetet értékelik (ld. [[sz-szovegalkotas-alapjai]]).\n\n**Szóbeli:** a 6. témakörből 2–4 tétel szerepel a tételsorban (retorika, érvelés, beszédfajták); emellett **maga a felelet is retorikai teljesítmény**: a nyelvi minőség (10 pont) a rendszerezést, a logikus gondolatmenetet és az érthető előadásmódot értékeli (ld. [[sz-szobeli]]).",
+    "prereq": [
+      "ny-szoveg"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "retorika",
+      "def": "A **meggyőzés** művészete és tudománya: hogyan lehet egy közönséget szóban (és írásban) egy álláspont elfogadására, egy döntés meghozatalára vagy egy érzelem átélésére késztetni. Az ókori görögöknél alakult ki (Arisztotelész *Rétorika* című műve rendszerezte), a rómaiaknál Cicero és Quintilianus fejlesztette tovább. Ma a nyilvános beszéd minden formájában jelen van: politikai beszédben, reklámban, vitában, kiselőadásban, állásinterjún."
+    },
+    {
+      "term": "ethosz, pathosz, logosz",
+      "def": "A meggyőzés három forrása Arisztotelész nyomán. **Ethosz:** a szónok hitelessége, jelleme, felkészültsége – azért hiszünk neki, mert megbízhatónak látjuk. **Pathosz:** a hallgatóság érzelmeinek megmozgatása (együttérzés, felháborodás, lelkesedés). **Logosz:** a logikus érvelés, a tények és bizonyítékok ereje. A jó beszéd mindhármat használja; ha csak a pathosz működik, könnyen manipulációvá válik."
+    },
+    {
+      "term": "a szónoki beszéd fajtái",
+      "def": "Arisztotelész három beszédfajtát különített el: **tanácsadó (tanácskozó) beszéd** – a **jövőre** vonatkozik, valaminek a megtételére vagy elutasítására buzdít (népgyűlés, parlamenti felszólalás, ma: kampánybeszéd, javaslat az osztályfőnöki órán); **törvényszéki beszéd** – a **múltbeli** tettet vádolja vagy védi (vádbeszéd, védőbeszéd); **bemutató (alkalmi, ünnepi) beszéd** – a **jelenben** dicsér vagy gáncsol (ünnepi beszéd, köszöntő, gyászbeszéd, ballagási beszéd). A követelmény az alkalmi beszédet nevezi meg a harmadik típusként."
+    },
+    {
+      "term": "a beszédkészítés öt szakasza",
+      "def": "1. **Anyaggyűjtés, a téma feltalálása (inventio):** mit mondjak? – a tétel megfogalmazása, érvek, példák, adatok gyűjtése, a közönség és a helyzet felmérése. 2. **Elrendezés (dispositio):** milyen sorrendben? – vázlat, a beszéd részei, az érvek sorrendje. 3. **Nyelvi megformálás (elocutio):** hogyan fogalmazzak? – stílus, szóválasztás, szóképek, alakzatok (ld. [[ny-stiluseszkozok]]). 4. **Emlékezetbe vésés (memoria):** a gondolatmenet megtanulása, kulcsszavas vázlat. 5. **Előadás (pronuntiatio / actio):** hangerő, tempó, hangsúly, szünet, testtartás, gesztusok, szemkontaktus."
+    },
+    {
+      "term": "a beszéd részei",
+      "def": "A klasszikus elrendezés: **bevezetés (exordium)** – figyelemfelkeltés, a hallgatóság jóindulatának megnyerése, a téma megjelölése; **elbeszélés (narratio)** – a tényállás, a háttér ismertetése; **a tétel kijelölése (propositio)** – mit akarok bizonyítani; **bizonyítás (argumentatio)** – az érvek kifejtése; **cáfolat (refutatio)** – az ellenérvek gyengítése; **befejezés (peroratio)** – összegzés, érzelmi nyomatékosítás, felhívás. Egy rövid felszólalásban ezek összevonódhatnak, de a **bevezetés – tárgyalás – befejezés** hármas mindig megmarad."
+    },
+    {
+      "term": "tétel, érv, bizonyítás, ellenérv, cáfolat",
+      "def": "**Tétel (tézis):** az állítás, amelyet igazolni akarunk (*A kötelező olvasmányok listáját bővíteni kell kortárs művekkel.*). **Érv:** a tételt alátámasztó ok, tény, példa, tekintély (*mert a diákok jobban azonosulnak a saját koruk problémáival*). **Bizonyítás:** az érvek összekapcsolása a tétellel – a gondolatmenet egésze. **Ellenérv:** a tétellel szembeni érv. **Cáfolat:** az ellenérv gyengítése vagy megdöntése – kimutatjuk, hogy hamis, nem bizonyított, nem tartozik a tárgyhoz, vagy a következményei nem fogadhatók el. Tipikus forma: *Igaz ugyan, hogy…, de…*"
+    },
+    {
+      "term": "érvtípusok",
+      "def": "**Logikai (észérv):** ok–okozati összefüggésre, következtetésre épül (*ha…, akkor…*). **Tényeken, adatokon alapuló érv:** statisztika, kutatási eredmény (forrással!). **Példa, tapasztalati érv:** konkrét eset, saját élmény. **Tekintélyi érv:** elismert szakértő, intézmény véleménye. **Analógia (hasonlóságon alapuló érv):** ami az egyik esetben igaz, a hasonlóban is az. **Definícióból eredő érv:** a fogalom meghatározásából következik. **Érzelmi érv:** az együttérzésre, félelemre, büszkeségre hat (pathosz). Az érettségin az érvelő szövegben **érvenként egy bekezdés** és érvenként **konkrét példa** a jó megoldás."
+    },
+    {
+      "term": "az érvek elrendezése",
+      "def": "Az érvek sorrendje is meggyőző erő. Gyakran ajánlott a **„homéroszi elrendezés”** – az elnevezést már Quintilianus római szónoktanár használta, az Iliász csatarendjére utalva: **erős érv elöl** (megnyeri a figyelmet), **a gyengébbek középen** (itt a szomszédos erős érvek erősítik őket), a **legerősebb a végén** (ez marad meg a hallgatóban). Másik lehetőség az **erősödő sor** (a leggyengébbtől a legerősebbig) – ez fokozást teremt. A cáfolatot általában a saját érvek **után**, a befejezés előtt helyezzük el, de ha a közönség eleve az ellenvéleményt képviseli, érdemes előbb azt gyengíteni."
+    },
+    {
+      "term": "érvelési hibák",
+      "def": "Olyan érvelés, amely meggyőzőnek látszik, de logikailag hibás. A leggyakoribbak: **személyeskedés (ad hominem)** – az érv helyett a vitapartner személyét támadja; **szalmabáb** – az ellenfél álláspontját eltorzítja, és a torzított változatot cáfolja; **hamis dilemma** – csak két lehetőséget kínál, holott több is van; **elhamarkodott általánosítás** – egy-két esetből vonja le a szabályt; **hamis ok (post hoc)** – az időbeli egymásutánt ok–okozatnak veszi; **csúszós lejtő** – bizonyítás nélkül láncszerű katasztrófát jósol; **téves tekintélyre hivatkozás** – nem szakértő véleményét hozza fel; **körben forgó érvelés** – a bizonyítandót előfeltételezi. A hibák felismerése a **manipuláció** elleni védekezés alapja."
+    },
+    {
+      "term": "a kulturált vita szabályai",
+      "def": "A vita célja nem az ellenfél legyőzése, hanem a jobb megoldás megtalálása. Szabályok: **a tárgynál maradunk**, **a másikat végighallgatjuk**, nem vágunk közbe; **az állítást támadjuk, nem a személyt**; **pontosan idézzük** a másik véleményét (nem torzítjuk); **állításainkat érvekkel, tényekkel támasztjuk alá**; elismerjük, ha a másiknak igaza van; **udvarias, a helyzethez illő** nyelvet használunk; betartjuk az időkeretet és a moderátor utasításait."
+    },
+    {
+      "term": "a hatásos előadásmód eszközei",
+      "def": "**Nyelvi:** világos szerkezet, bejelentő és összegző mondatok (*Három érvet hozok fel… Először… Végül…*), szemléletes példa, szóképek, alakzatok (költői kérdés, ismétlés, fokozás, ellentét). **Hangzásbeli (a beszéd zenei eszközei):** artikuláció, tempó, hangerő, hangsúly, hanglejtés, szünet. **Nem nyelvi:** szemkontaktus, testtartás, gesztusok, mimika, térköz, megjelenés. **Szemléltetés:** tárgy, kép, prezentáció (ld. [[ny-digitalis]]). A beszéd zenei eszközeinek tudatos használatát a [[sz-szobeli]] lecke gyakoroltatja."
+    },
+    {
+      "term": "kiselőadás, vizsgafelelet, állásinterjú",
+      "def": "**Kiselőadás:** néhány perces, egy témát szakszerűen, de érthetően bemutató szóbeli műfaj; felépítése: figyelemfelkeltő bevezetés és témamegjelölés → 2–4 tagolt fő gondolat példákkal → összegzés, esetleg kérdések. **Vizsgafelelet:** a tétel címének és feladatának megfelelő, önálló, tagolt kifejtés; bevezetésben a feladat értelmezése, a tárgyalásban a kiemelt szempontok, a befejezésben összegzés. **Állásinterjú:** kétirányú, intézményes beszélgetés; felkészülés a cégből és a munkakörből, ápolt megjelenés, pontos érkezés, rövid önbemutatás, a kérdésekre konkrét, tapasztalatokra épülő válaszok, saját kérdések a végén; a hangnem udvarias, magázó, tárgyszerű."
+    }
+  ],
+  "method": "**A) Érvelő beszéd vagy szöveg felépítése – lépésről lépésre**\n\n1. **Elemezd a helyzetet:** ki a közönség, mennyi az idő, mi a cél (meggyőzni, tájékoztatni, ünnepelni)? Ebből következik a beszédfajta és a hangnem.\n2. **Fogalmazd meg a tételt egyetlen kijelentő mondatban.** Ha nem tudod egy mondatban megfogalmazni, még nem tudod, mit akarsz bizonyítani.\n3. **Gyűjts érveket (legalább hármat)**, különböző típusokból: logikai, tényalapú, példa, tekintély. Minden érvhez rendelj **konkrét bizonyítékot**.\n4. **Gyűjts ellenérveket** is, és készíts hozzájuk **cáfolatot** (*Igaz ugyan…, de…*; *Ez az érv csak akkor állná meg a helyét, ha…*).\n5. **Rendezd el az érveket** (pl. erős – gyengébb – legerősebb).\n6. **Írd meg a bevezetést** (figyelemfelkeltés: kérdés, meglepő adat, rövid történet) és a **befejezést** (összegzés + felhívás vagy gondolatébresztő zárás).\n7. **Készíts kulcsszavas vázlatot**, és gyakorold hangosan, időre.\n\n**B) Érv kiemelése egy szövegből (I. feladatlap)**\n\n1. Keresd meg a **szerző állítását** (gyakran a bekezdés első vagy utolsó mondata).\n2. Kérdezd meg: **miért** gondolja ezt? A válasz az érv – keress utalószavakat: *mert, hiszen, ugyanis, ezért, ennek oka, bizonyítja, például*.\n3. **Saját szavaiddal**, tömören fogalmazd meg; ha két érvet kérnek, legyenek **tartalmilag különbözők** (ne ugyanaz kétszer).\n4. Ha a feladat engedi, **idézhetsz** is, de az idézet legyen pontos, idézőjelben.\n\n**C) Érvelési hiba felismerése**\n\n1. Különítsd el az **állítást** és az **indoklást**.\n2. Kérdezd meg: az indoklás **a tárgyról** szól vagy a személyről? (személyeskedés)\n3. **Pontosan** adja vissza a másik véleményét? (szalmabáb)\n4. Tényleg **csak két lehetőség** van? (hamis dilemma)\n5. **Elég eset** alapján általánosít? Tényleg **ok–okozat**, vagy csak egymásután? (általánosítás, post hoc)",
+  "examples": [
+    {
+      "title": "Egy rövid felszólalás retorikai elemzése",
+      "task": "Elemezd a (saját) diákönkormányzati felszólalást: mi a tétel, milyen érveket hoz a szónok, van-e ellenérv és cáfolat? Melyik beszédfajtába tartozik?\n\n*„Kedves Diáktársaim! Gondoljatok bele: hányszor álltatok már sorban tíz percig a büfénél, miközben a szünet csak tíz perces? Javaslom, hogy a nagyszünet legyen húsz perc. Először is: aki nem tud nyugodtan enni, az a következő órán sem tud figyelni – ezt az iskolaorvosunk is megerősítette. Másodszor: a szomszéd gimnáziumban tavaly vezették be a hosszabb szünetet, és a tanárok szerint nyugodtabbak lettek az órák. Tudom, sokan attól tartanak, hogy így később érünk haza. Igaz, de csak tíz perccel – ennyit megér a nyugodtabb nap. Szavazzatok a javaslatra!”*",
+      "solution": "- **Beszédfajta:** **tanácsadó beszéd** – a jövőre vonatkozó döntésre (szavazás) buzdít.\n- **Bevezetés:** megszólítás + **költői kérdés** (*hányszor álltatok már sorban…?*) – figyelemfelkeltés, a közös tapasztalatra építve (pathosz).\n- **Tétel:** *a nagyszünet legyen húsz perc.*\n- **1. érv:** logikai (ok–okozati) érv + **tekintélyi érv** (*az iskolaorvosunk is megerősítette*).\n- **2. érv:** **példa / analógia** (*a szomszéd gimnáziumban… nyugodtabbak lettek az órák*).\n- **Ellenérv:** *később érünk haza.* **Cáfolat:** részleges elismerés + a következmény jelentéktelenségének kimutatása (*Igaz, de csak tíz perccel…*).\n- **Befejezés:** felhívás (*Szavazzatok…!*).\n\nÉrtékelés: a beszéd rövid, de teljes szerkezetű; az érveket felvezető szavak (*Először is, Másodszor*) tagolják – ez könnyíti a hallgató dolgát."
+    },
+    {
+      "title": "Érvelési hibák felismerése",
+      "task": "Nevezd meg, milyen érvelési hiba van a (saját) mondatokban!\n\na) *Péter szerint több zöldterület kell a városba. De hát Péter még jogosítványt sem tudott szerezni, mit ért ő a várostervezéshez?*\nb) *Vagy betiltjuk a telefonokat az iskolában, vagy a diákok soha többé nem fognak könyvet olvasni.*\nc) *Az ellenzék azt javasolja, hogy csökkentsük a buszjáratok számát este. Vagyis azt akarják, hogy az emberek ne jussanak haza!* (Valójában csak a kihasználatlan éjszakai járatok ritkítását javasolták.)\nd) *Tegnap fekete macska ment át előttem az úton, ezért írtam rossz dolgozatot.*\ne) *Ha megengedjük a szünetben a zenehallgatást, utána az órán is zenét akarnak majd hallgatni, aztán senki nem fog tanulni, és bezárhatjuk az iskolát.*",
+      "solution": "a) **személyeskedés (ad hominem)** – a javaslat helyett Péter személyét támadja; a jogosítványnak semmi köze a zöldterülethez.\nb) **hamis dilemma** – csak két végletet kínál, holott számos köztes megoldás van (pl. telefonhasználat szabályozása).\nc) **szalmabáb** – eltorzítja a másik fél javaslatát, és a torzított változatot támadja.\nd) **hamis ok (post hoc)** – az időbeli egymásutánból ok–okozati viszonyt következtet.\ne) **csúszós lejtő** – bizonyítás nélkül, láncszerűen egyre súlyosabb következményeket jósol."
+    },
+    {
+      "title": "Háromperces kiselőadás vázlata",
+      "task": "Készíts kulcsszavas vázlatot egy háromperces kiselőadáshoz ezzel a címmel: **„Miért érdemes nyelvjárásban is beszélni?”** Jelöld a beszéd részeit és az alkalmazott retorikai eszközöket!",
+      "solution": "**Bevezetés (kb. 30 mp)** – figyelemfelkeltés: rövid személyes élmény (a nagymama tájszavai), költői kérdés: *Szégyellni kell, ha valaki „másképp” beszél?* – **Tétel:** a nyelvjárás érték, nem hiba.\n\n**Tárgyalás (kb. 2 perc)**\n1. **Logikai érv:** a nyelvjárás is szabályos nyelvi rendszer, a köznyelvvel egyenrangú változat (ld. [[ny-nyelv-tarsadalom]]).\n2. **Példa:** a tájszavak sokszor olyan árnyalatot fejeznek ki, amire a köznyelvnek nincs szava – egy-két saját példa.\n3. **Érzelmi érv / identitás:** a nyelvjárás a családhoz, szülőföldhöz kötődés jele.\n4. **Ellenérv + cáfolat:** *„De hát iskolában a köznyelvet kell használni!”* – Igaz, a hivatalos helyzetben a köznyelv a megfelelő; a cél a **kétnyelvjárásúság**: a helyzethez illő változat kiválasztása.\n\n**Befejezés (kb. 30 mp)** – összegzés egy mondatban + felhívás: *Ne javítsuk ki, hanem kérdezzük meg, mit jelent!*\n\n**Retorikai eszközök:** költői kérdés, személyes példa (ethosz és pathosz), felsorolást tagoló szavak (*először, másodszor*), cáfolat a „Igaz…, de…” szerkezettel, felhívó zárás. Előadás: szemkontaktus, szünet a tétel után, hangsúly a kulcsszavakon."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Az érv helyett a tételt ismétli meg más szavakkal („A szünet legyen hosszabb, mert a rövid szünet nem elég hosszú.”).",
+      "fix": "Az érv **ok, tény vagy példa**, amely új információval támasztja alá az állítást. Próba: a *mert* utáni rész mond-e valami mást, mint az állítás?"
+    },
+    {
+      "mistake": "Az I. feladatlapon „két érv” helyett kétszer ugyanazt írja le, vagy saját véleményt ír a szövegbeli érv helyett.",
+      "fix": "A feladat a **szövegből** kér érvet: keresd meg a szerző indoklásait (*mert, hiszen, például*), és válassz két tartalmilag különbözőt; ha kérik, jelöld, melyik szövegegységből valók."
+    },
+    {
+      "mistake": "Összekeveri a beszédfajtákat: az ünnepi beszédet tanácsadónak nevezi.",
+      "fix": "Időirány-próba: jövő → tanácsadó (döntésre buzdít); múlt → törvényszéki (vádol/véd); jelen → bemutató/alkalmi (ünnepel, dicsér, emlékezik)."
+    },
+    {
+      "mistake": "A cáfolat helyett személyeskedik vagy egyszerűen tagad („Ez butaság.”).",
+      "fix": "A cáfolat érvel: elismeri, ami igaz belőle, majd megmutatja a gyenge pontot (*Igaz ugyan…, de…*; *Ez csak akkor lenne így, ha…*)."
+    },
+    {
+      "mistake": "A szóbelin vázlat nélkül, felolvasva vagy szerkezet nélkül felel.",
+      "fix": "Készíts kulcsszavas vázlatot, jelezd a szerkezetet (*Először…, Másodszor…, Összegezve…*), nézz a vizsgabizottságra, tarts szünetet a fő gondolatok között."
+    }
+  ],
+  "summary": [
+    "A retorika a meggyőzés tudománya; a meggyőzés három forrása az ethosz (hitelesség), a pathosz (érzelmek) és a logosz (logikus érvelés).",
+    "A szónoki beszéd fajtái: tanácsadó (jövő, döntésre buzdít), törvényszéki (múlt, vádol vagy véd), bemutató/alkalmi (jelen, ünnepel, dicsér).",
+    "A beszédkészítés öt szakasza: anyaggyűjtés (inventio), elrendezés (dispositio), nyelvi megformálás (elocutio), emlékezetbe vésés (memoria), előadás (pronuntiatio).",
+    "A beszéd klasszikus részei: bevezetés, elbeszélés, a tétel kijelölése, bizonyítás, cáfolat, befejezés.",
+    "Az érvelés elemei: tétel, érv, bizonyítás, ellenérv, cáfolat; az érv új információval (ok, tény, példa, tekintély) támasztja alá a tételt.",
+    "Az érvtípusok: logikai, tényalapú, példa, tekintélyi, analógia, definíciós, érzelmi; az érvek sorrendje (pl. erős – gyengébb – legerősebb) is hat.",
+    "Gyakori érvelési hibák: személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás, hamis ok, csúszós lejtő, körben forgó érvelés.",
+    "A hatásos előadás nyelvi, hangzásbeli (tempó, hangerő, hangsúly, szünet) és nem nyelvi (szemkontaktus, gesztus, testtartás) eszközökre épül."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik beszédfajtába tartozik egy ballagási búcsúbeszéd?",
+        "options": [
+          "tanácsadó",
+          "törvényszéki",
+          "bemutató (alkalmi)",
+          "egyik sem, mert nem nyilvános"
+        ],
+        "answer": 2,
+        "explain": "Az ünnepi, alkalmi beszéd a jelenre irányul: emlékezik, méltat, búcsúzik – bemutató (alkalmi) beszéd."
+      },
+      {
+        "q": "Mit jelent a pathosz?",
+        "options": [
+          "a hallgatóság érzelmi megmozdítását",
+          "a szónok hitelességét, jellemét",
+          "a logikus, észszerű bizonyítást",
+          "a beszéd szó szerinti megtanulását"
+        ],
+        "answer": 0,
+        "explain": "Ethosz = hitelesség, pathosz = érzelmi hatás, logosz = logikus érvelés."
+      },
+      {
+        "q": "Melyik a beszédkészítés helyes sorrendje?",
+        "options": [
+          "előadás – anyaggyűjtés – elrendezés – megformálás – memorizálás",
+          "megformálás – anyaggyűjtés – memorizálás – elrendezés – előadás",
+          "elrendezés – megformálás – anyaggyűjtés – előadás – memorizálás",
+          "anyaggyűjtés – elrendezés – megformálás – memorizálás – előadás"
+        ],
+        "answer": 3,
+        "explain": "Inventio – dispositio – elocutio – memoria – pronuntiatio (actio)."
+      },
+      {
+        "q": "„Ne hallgassunk rá a környezetvédelemről, hiszen ő is autóval jár!” Milyen érvelési hiba?",
+        "options": [
+          "hamis dilemma",
+          "személyeskedés",
+          "csúszós lejtő",
+          "körben forgó érvelés"
+        ],
+        "answer": 1,
+        "explain": "Az érvek helyett a beszélő személyes életvitelét támadja – személyeskedés (ad hominem)."
+      },
+      {
+        "q": "Mi a cáfolat?",
+        "options": [
+          "a saját tétel megismétlése a végén",
+          "a beszéd bevezető, figyelemkeltő része",
+          "az ellenérv gyengítése érvekkel",
+          "a hallgatóság megszólítása, üdvözlése"
+        ],
+        "answer": 2,
+        "explain": "A cáfolat (refutatio) az ellenérvekkel foglalkozik: kimutatja, hogy hamisak, gyengék vagy nem tartoznak a tárgyhoz."
+      },
+      {
+        "q": "Melyik tekintélyi érv?",
+        "options": [
+          "A WHO szerint a fiataloknak naponta legalább egy óra mozgás kell.",
+          "Én is rendszeresen sportolok, és sosem vagyok beteg, tehát működik.",
+          "Ha nem mozgunk, el fogunk hízni, mert kevesebb energiát égetünk el.",
+          "Vagy minden nap sportolsz, vagy előbb-utóbb biztosan beteg leszel."
+        ],
+        "answer": 0,
+        "explain": "Elismert szakmai szervezet véleményére hivatkozik. A második tapasztalati (és általánosító), a harmadik logikai érv, a negyedik hamis dilemma."
+      },
+      {
+        "q": "Mi a „homéroszi elrendezés” lényege?",
+        "options": [
+          "A leggyengébb érvvel kezdünk, és fokozatosan erősítünk.",
+          "Egyetlen erős érvet hozunk, és azt többször megismételjük.",
+          "Az ellenérveket és cáfolatukat a bevezetésbe tesszük.",
+          "Erős érv az elején és a végén, a gyengébbek középen."
+        ],
+        "answer": 3,
+        "explain": "Az elején és a végén elhangzó érvekre emlékszik leginkább a hallgató, ezért oda kerülnek az erős érvek."
+      },
+      {
+        "q": "Mi illik egy állásinterjúhoz?",
+        "options": [
+          "tegeződés, hogy oldódjon a hangulat",
+          "konkrét példák a tapasztalataidról",
+          "részletes beszámoló a családi életedről",
+          "a korábbi munkahely őszinte kritizálása"
+        ],
+        "answer": 1,
+        "explain": "Az állásinterjú intézményes helyzet: udvarias, magázó, tárgyszerű hangnem, konkrét példák a tapasztalatokra, érdeklődő kérdések."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Melyik beszédfajtába tartoznak a következő megszólalások? Indokold egy-egy szóval (időirány, cél)!\n\na) egy ügyvéd védőbeszéde\nb) egy polgármester beszéde arról, hogy épüljön-e új uszoda\nc) köszöntő egy nagyszülő 80. születésnapján\nd) egy osztálytitkár felszólalása, hogy hová menjen az osztálykirándulás",
+        "hints": [
+          "Döntéshozatal a jövőről → tanácsadó.",
+          "Múltbeli tett megítélése → törvényszéki.",
+          "Ünneplés, méltatás → bemutató/alkalmi."
+        ],
+        "solution": "a) **törvényszéki** – múltbeli tett, védés.\nb) **tanácsadó** – jövőbeli döntés (épüljön-e).\nc) **bemutató (alkalmi, ünnepi)** – jelen, méltatás.\nd) **tanácsadó** – jövőbeli döntésre buzdít."
+      },
+      {
+        "level": "alap",
+        "prompt": "Rendezd a beszéd klasszikus részeinek sorrendjébe, és nevezd meg őket!\n\nA) *Tudom, sokan mondják, hogy ez túl drága. De ha kiszámoljuk…*\nB) *Kedves Hallgatóim! Képzeljék el, hogy egy reggel nem indul a busz…*\nC) *Ezért arra kérem Önöket: támogassák a javaslatot!*\nD) *Állítom: a városnak saját kerékpáros hálózatra van szüksége.*\nE) *Először is: a kerékpározás olcsóbb… Másodszor: …*\nF) *Tavaly óta háromszor drágult a bérlet, és…*",
+        "hints": [
+          "A beszéd megszólítással és figyelemfelkeltéssel kezdődik.",
+          "A háttér (tényállás) megelőzi a tételt, a tétel a bizonyítást.",
+          "A cáfolat a saját érvek után, a befejezés előtt áll."
+        ],
+        "solution": "**B – F – D – E – A – C**\n\nB) bevezetés (exordium) → F) elbeszélés, tényállás (narratio) → D) a tétel kijelölése (propositio) → E) bizonyítás (argumentatio) → A) cáfolat (refutatio) → C) befejezés, felhívás (peroratio)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj a tételhez **három különböző típusú érvet** és **egy ellenérvet cáfolattal**! Nevezd meg az érvek típusát!\n\nTétel: *„Az iskolában minden diáknak kötelező legyen legalább egy művészeti tevékenység (ének, rajz, színjátszás, tánc).”*",
+        "hints": [
+          "Lehet egy logikai (ok–okozati), egy példán alapuló és egy tekintélyi vagy tényalapú érv.",
+          "Gondolj egy valószínű ellenvetésre: idő, terhelés, tehetség.",
+          "A cáfolat szerkezete: *Igaz ugyan…, de…*"
+        ],
+        "solution": "Egy lehetséges megoldás:\n\n1. **Logikai érv:** a művészeti tevékenység fejleszti a kreativitást és az önkifejezést, amelyekre minden szakmában szükség van – tehát nemcsak a „tehetségeseknek” hasznos.\n2. **Példa (tapasztalati érv):** az iskolai színjátszó csoportban a félénk diákok is megtanulnak közönség előtt beszélni – ez a szóbeli érettségin és az állásinterjún is előny.\n3. **Tekintélyi / tényalapú érv:** pedagógiai kutatók és tanárok sokszor hangsúlyozzák, hogy a közös alkotás javítja a közösségi kapcsolatokat (konkrét szövegben itt forrást kell megnevezni!).\n\n**Ellenérv:** *A diákok így is túlterheltek, nincs idejük még egy foglalkozásra.*\n**Cáfolat:** *Igaz ugyan, hogy sok a tanóra, de a művészeti tevékenység éppen a terhelés ellensúlyozására alkalmas: kikapcsol, feltölt – és ha a meglévő ének- vagy rajzórák keretében választhatnak a diákok, nem jár többletórával.*\n\nÉrtékelés: típusonként helyes érv + megnevezés; a cáfolat ne tagadás, hanem érvelés legyen."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Javítsd ki a (saját) vitarészletet úgy, hogy a felszólalás a kulturált vita szabályainak megfeleljen! Írd le, milyen hibákat javítottál!\n\n*„Te ezt nem értheted, mert te mindig mindenre azt mondod, hogy nem! Szerinted akkor maradjon minden úgy, ahogy van, és rohadjon szét az egész iskola? Na ugye.”*",
+        "hints": [
+          "Keresd a személyeskedést és az általánosítást (*mindig, mindenre*).",
+          "A *maradjon minden úgy… rohadjon szét* torzítás: szalmabáb / csúszós lejtő jelleg.",
+          "A javított változatban jelenjen meg a másik véleményének pontos visszaadása és egy érv."
+        ],
+        "solution": "Egy lehetséges javított változat: *„Értem, hogy szerinted most nincs pénz a felújításra, és ez valós szempont. Én mégis úgy gondolom, hogy legalább a mosdókat érdemes idén rendbe hozni, mert ezek állapota mindenkit érint, és a halogatással a javítás csak drágább lesz. Mit szólnál, ha megnéznénk, mennyibe kerülne csak ez az egy rész?”*\n\n**Javított hibák:**\n- **személyeskedés** és **általánosítás** (*te ezt nem értheted, mindig mindenre*) → a másik véleményét pontosan, tisztelettel visszaadjuk;\n- **szalmabáb / túlzó következtetés** (*maradjon minden úgy… rohadjon szét*) → konkrét, mérsékelt javaslat;\n- **érv hiánya** → ok–okozati érv (*mert… a halogatással drágább lesz*);\n- **lekezelő hangnem** (*Na ugye*) → együttműködő zárás, kérdés."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú (szóbeli) feladat. Az iskolád fenntartható-iskola napot szervez. Készíts **3–4 perces alkalmi (bemutató) beszédet** a megnyitóra, vagy annak részletes vázlatát! A vázlatban jelöld:\n\na) a beszéd részeit (bevezetés, tárgyalás, befejezés – és ha van, cáfolat);\nb) a tételt egy mondatban;\nc) legalább három különböző típusú érvet vagy gondolatot;\nd) legalább három retorikai/stilisztikai eszközt, amelyet tudatosan alkalmazol;\ne) két előadásmódbeli (hangzásbeli vagy nem nyelvi) eszközt.",
+        "hints": [
+          "Az alkalmi beszéd a jelenre irányul: köszönt, méltat, kedvet csinál – de lehet benne felhívás is.",
+          "A bevezetés figyelemfelkeltő legyen: kérdés, adat vagy kép.",
+          "Retorikai eszközök: költői kérdés, hármas ismétlés/fokozás, ellentét, megszólítás; előadásmód: szünet, hangsúly, szemkontaktus."
+        ],
+        "solution": "Mintavázlat:\n\n**Bevezetés:** megszólítás (*Kedves Tanáraink, Diáktársaim!*) + figyelemfelkeltő kérdés: *Mennyi idő alatt telik meg egy osztályterem kukája?* – rövid szünet. **Tétel:** *A fenntarthatóság nem nagy tetteken, hanem napi apró döntéseinken múlik.*\n\n**Tárgyalás:**\n1. **Tényalapú érv:** a saját iskolai felmérés (pl. egy hét alatt összegyűjtött műanyag palackok száma – valós adat, forrással).\n2. **Példa:** a tavalyi ruhacsere-börze sikere – konkrét diákszereplők, eredmény.\n3. **Érzelmi érv / felelősség:** *A világot, amelyet átadunk, a saját gyerekeink fogják lakni.*\n4. **Ellenérv + cáfolat:** *„Egy ember úgysem számít.”* – *Igaz, egy palack nem sok. De hétszáz diák hétszáz palackja már egy egész szeméthegy.*\n\n**Befejezés:** összegzés + felhívás: *Ma nem nagy fogadalmat kérek, csak egyet: hozzatok kulacsot!* – köszönet, a nap programjának megnyitása.\n\n**Retorikai eszközök:** megszólítás; költői kérdés; **ellentét** (*egy palack – hétszáz palack*); **hármas fokozás** (*holnap, jövőre, egy életen át*); személyes példa (ethosz).\n\n**Előadásmód:** **szünet** a figyelemfelkeltő kérdés és a tétel után; **hangsúly** a kulcsszavakon; **szemkontaktus** a teremmel, nyitott testtartás; tempóváltás a felhívásnál.\n\nÉrtékelés (a szóbeli szempontjai alapján): a feladat teljesítése és kifejtettsége, logikus felépítés, helyzethez illő stílus, érthető, élőszerű előadás."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Ethosz, pathosz, logosz",
+      "back": "A meggyőzés három forrása: a szónok hitelessége, az érzelmekre hatás, a logikus érvelés."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A szónoki beszéd fajtái",
+      "back": "Tanácsadó (jövő, döntés), törvényszéki (múlt, vád/védelem), bemutató/alkalmi (jelen, ünneplés, méltatás)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A beszédkészítés öt szakasza",
+      "back": "Inventio (anyaggyűjtés), dispositio (elrendezés), elocutio (megformálás), memoria (megtanulás), pronuntiatio/actio (előadás)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A beszéd részei",
+      "back": "Bevezetés – elbeszélés – a tétel kijelölése – bizonyítás – cáfolat – befejezés."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tétel és érv",
+      "back": "Tétel: a bizonyítandó állítás. Érv: az alátámasztó ok, tény, példa vagy tekintély – új információ, nem a tétel ismétlése."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Cáfolat",
+      "back": "Az ellenérv gyengítése, megdöntése érvekkel. Tipikus szerkezet: „Igaz ugyan…, de…”."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Érvtípusok",
+      "back": "Logikai (ok–okozat), tényalapú, példa, tekintélyi, analógia, definíciós, érzelmi."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Homéroszi elrendezés",
+      "back": "Erős érv elöl – gyengébbek középen – a legerősebb a végén."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Személyeskedés és szalmabáb",
+      "back": "Személyeskedés: a személyt támadja az érv helyett. Szalmabáb: a másik álláspontját eltorzítja, és azt cáfolja."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hamis dilemma, post hoc, csúszós lejtő",
+      "back": "Csak két végletet kínál; az egymásutánt okságnak veszi; bizonyítás nélküli katasztrófaláncot jósol."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A kulturált vita szabályai",
+      "back": "Tárgynál maradás, végighallgatás, a másik pontos idézése, érvekkel alátámasztott állítás, a személy helyett az állítás bírálata, udvarias nyelv."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Előadásvázlatok a Retorika alapjai c. tantárgyból (II. Rákóczi Ferenc Kárpátaljai Magyar Főiskola, 2020) – beszédfajták, a beszédkészítés szakaszai, a beszéd részei, ethosz–pathosz–logosz, érvtípusok",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/retorika_eloadasvazlatok_web.pdf"
+    },
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Szemináriumi feladatok gyűjteménye a Retorika alapjai c. tantárgyból (2020)",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/retorika_szeminariumi_feladatok_web.pdf"
+    },
+    {
+      "title": "Adamikné Jászó Anna: Retorikai gondolkodás és szövegértő olvasás II. Anyanyelv-pedagógia, 2009/4",
+      "url": "https://ojs.elte.hu/anyanyelv-pedagogia/article/download/12133/10156/31359"
+    },
+    {
+      "title": "Informal fallacy (Wikipedia) – az informális érvelési hibák áttekintése",
+      "url": "https://Www.Wikipedia.org/wiki/Informal_fallacy"
+    },
+    {
+      "title": "Quintilianus: Institutio oratoria V. 12. 14 (angol fordítás, LacusCurtius) – a „homéroszi” elrendezés",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Quintilian/Institutio_Oratoria/5C*.html"
+    }
+  ],
+  "unverified": [
+    "A cáfolat módszereinek felsorolása (hamisság, bizonyítatlanság, tárgyhoz nem tartozás, elfogadhatatlan következmény) általános retorikai ismeret, külön forrással nem ellenőriztem."
+  ],
+  "minutes": 38,
+  "oneMinute": [
+    "A retorika a meggyőzés tudománya: ethosz (hitelesség), pathosz (érzelem), logosz (logika).",
+    "A beszédfajták: tanácsadó (jövő), törvényszéki (múlt), bemutató vagy alkalmi (jelen).",
+    "A beszéd öt lépésben készül: anyaggyűjtés, elrendezés, megformálás, emlékezetbe vésés, előadás.",
+    "Az érv ok, tény, példa vagy tekintély, amely új információval támasztja alá a tételt.",
+    "Kerüld az érvelési hibákat: személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érv kiemelése a szövegből",
+      "text": "Az I. feladatlapon visszatérő feladat: a szövegből kell érveket kiemelni, saját szavaiddal. Ha kettőt kérnek, legyenek **tartalmilag különbözők**, és mindkettő a szerző indoklása legyen, ne a saját véleményed."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Beszédfajták időirány szerint",
+      "text": "- **tanácsadó** → jövő (döntésre buzdít)\n- **törvényszéki** → múlt (vádol vagy véd)\n- **bemutató, alkalmi** → jelen (ünnepel, méltat, búcsúzik)"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "A felelet is retorika",
+      "text": "A szóbelin kulcsszavas vázlatból beszélj, és jelezd a szerkezetet: *Először…, Másodszor…, Összegezve…* Nézz a bizottságra, és tarts szünetet a fő gondolatok között."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Érv helyett a tétel ismétlése",
+      "text": "*„Legyen hosszabb a szünet, mert a rövid szünet nem elég hosszú.”* – ez nem érv. Próba: a *mert* utáni rész mond-e újat az állításhoz képest?"
+    }
+  ]
+}

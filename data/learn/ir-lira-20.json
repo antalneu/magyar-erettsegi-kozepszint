@@ -1,0 +1,152 @@
+{
+ "id": "ir-lira-20",
+ "goals": [
+  "Elhelyezed Szabó Lőrincet, Illyés Gyulát és Radnóti Miklóst a Nyugat második nemzedékében és a korszak történelmi hátterében.",
+  "Megnevezed mindhárom költő alapkérdését, és egy-egy versen megmutatod, hogyan kapcsolódik a forma a jelentéshez.",
+  "Felismered és megmagyarázod a műfajneveket: ecloga, razglednica, létösszegző vers, szociográfia.",
+  "Értelmezed Radnóti háborús verseiben az antik forma és a láger valóságának ellentétét.",
+  "Elmondod szóban egy választható szerző tételét 1–3 mű lényegre törő értelmezésével és memoriterrel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Milyen versbeszéd erősödik meg a második nemzedéknél az első nemzedékhez képest?",
+   "options": [
+    "Díszítő, szecessziós, burjánzó képi nyelv",
+    "Avantgárd, szabadverses formabontás",
+    "Népdalutánzó, naiv, egyszerű dalforma",
+    "Tárgyiasabb, gondolatibb beszédmód"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint az első nemzedék díszítő, szecessziós nyelve helyett tárgyiasabb, gondolatibb beszédmód (újklasszicizmus, tárgyias líra) erősödik meg.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Milyen címmel folytatta Illyés Gyula a Nyugatot Babits halála után?",
+   "options": [
+    "Szép Szó címmel",
+    "Magyar Csillag címmel",
+    "A Holnap címmel",
+    "Változatlanul Nyugat néven"
+   ],
+   "answer": 1,
+   "explain": "A Nyugat név használatát megtiltották, ezért Illyés Magyar Csillag címmel folytatta a lapot.",
+   "basis": "literature.career"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Hogyan fejezi ki az érzelmeket a tárgyias (objektív) líra?",
+   "options": [
+    "Tárgyakon, helyzeteken, gondolatmeneteken át",
+    "Közvetlen, felkiáltásos érzelmi vallomással",
+    "Kizárólag zenei hangzással, értelem nélkül",
+    "Népdalokból átvett állandó fordulatokkal"
+   ],
+   "answer": 0,
+   "explain": "A tárgyias líra nem közvetlenül vallja meg az érzelmeket, hanem tárgyakon, helyzeteken, gondolatmeneteken keresztül mutatja meg őket.",
+   "basis": "concepts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Hogyan használja Radnóti az ecloga idilli, pásztori világát?",
+   "options": [
+    "A falusi élet derűs, gondtalan dicséretére",
+    "Egy szerelmi évődés könnyed kereteként",
+    "A háború és az üldöztetés ellenpontjaként",
+    "A politikai ellenfelek nyílt kigúnyolására"
+   ],
+   "answer": 2,
+   "explain": "Radnóti a műfaj idilli világát a háború és az üldöztetés ellenpontjaként használja: a pusztulás közepén keresi az emberi méltóságot.",
+   "basis": "concepts[6]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "A módszer szerint melyik „alapkérdés” illik Szabó Lőrinchez?",
+   "options": [
+    "Hogyan maradhat ember az ember a kiszolgáltatottságban?",
+    "Megőrizhető-e a személyiség szabadsága?",
+    "Mi lesz a nép és a nemzet sorsa a zsarnokságban?",
+    "Hogyan emelhető a népdal a magas irodalomba?"
+   ],
+   "answer": 1,
+   "explain": "Szabó Lőrinc alapkérdése a személyiség szabadsága (én és világ, én és társ). Az első Radnóti, a harmadik Illyés kérdése.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mit jelképez az Egy mondat a zsarnokságról formája?",
+   "options": [
+    "A szigorú szonettforma a világ rendjét",
+    "A párbeszédes szerkezet a nyilvános vitát",
+    "A visszatérő refrén az ünnepi hangulatot",
+    "A véget nem érő mondat a kilátástalanságot"
+   ],
+   "answer": 3,
+   "explain": "A vers egyetlen hosszú, felsorolásokra épülő mondat; az, hogy a mondat soha nem ér véget, maga is a kilátástalanság jelképe.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi adja a Hetedik ecloga erejét a kidolgozott példa szerint?",
+   "options": [
+    "Az antik forma és a pokoli helyzet ellentéte",
+    "A pásztori idill töretlen, derűs nyugalma",
+    "A gúnyos, ironikus hang a foglyokkal szemben",
+    "A teljesen kötetlen, rím nélküli szabadvers"
+   ],
+   "answer": 0,
+   "explain": "A szigorú antik forma (ecloga, hexameter) és a lágerbeli helyzet ellentéte adja az erejét: a kultúra rendje szembeszegül a barbársággal.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mit fejez ki a Nem tudhatom… elején a törzs–ág hasonlat?",
+   "options": [
+    "A haza és a beszélő közti nagy távolságot",
+    "A beszélő elszakadási vágyát a tájtól",
+    "Az elszakíthatatlan, szerves összetartozást",
+    "A háború pusztításának hadászati képét"
+   ],
+   "answer": 2,
+   "explain": "A kidolgozott példa szerint a fa-hasonlat (törzs – ág) az elszakíthatatlan, organikus összetartozást fejezi ki a hazával.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Mivel egészítsd ki, ha Illyés Gyulát csak költőként mutatnád be?",
+   "options": [
+    "Azzal, hogy a Nyugat első nemzedékének tagja volt",
+    "Azzal, hogy az eclogák mestere volt Radnóti előtt",
+    "Azzal, hogy főként gyermekverseket írt Lóciról",
+    "Azzal, hogy prózát és drámát is írt, például a Fáklyalángot"
+   ],
+   "answer": 3,
+   "explain": "Illyés jelentős prózaíró (Puszták népe) és drámaíró is volt (Fáklyaláng, 1953). A Lóci-versek Szabó Lőrinchez, az eclogák Radnótihoz tartoznak.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik Arany-mű számvető hangját rokonítja a lecke Szabó Lőrinc lírájával?",
+   "options": [
+    "Az Epilógusét",
+    "A Toldiét",
+    "A walesi bárdokét",
+    "A Családi körét"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint Arany létösszegző hangja (Epilógus) Szabó Lőrinc Mozart hallgatása közben című versében él tovább.",
+   "basis": "literature.connections"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "sz-szovegertes",
+ "goals": [
+  "Váltogatod az átfutó, a keresgélő és a részletező olvasást a kérdés típusa szerint.",
+  "A zárójeles szám alapján megtalálod a megadott szövegegységet, és csak abból válaszolsz, háttértudás nélkül.",
+  "Pontosan annyi válaszelemet adsz, amennyit a feladat kér, és az idézetet szó szerint, idézőjelben írod le.",
+  "Igaz/hamis döntésnél a hamis állítást teljes, igaz mondattá javítod a szöveg alapján.",
+  "Megfogalmazod egy szöveg témáját egy összetett mondatban, és megnevezed két mondat logikai viszonyát."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi igaz az I. feladatlap pontozására a lecke szerint?",
+   "options": [
+    "A rossz válasz pontlevonással jár, ezért jobb kihagyni.",
+    "Fél pont nincs, az üresen hagyott kérdés 0 pont.",
+    "Csak a kulccsal szó szerint egyező válasz ér pontot.",
+    "A részben jó válasz mindig fél pontot ér a javítónál."
+   ],
+   "answer": 1,
+   "explain": "Fél pont nincs, és az üresen hagyott kérdés biztosan 0 pont. A tartalmában egyező, saját megfogalmazású válasz is pontot ér.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Miért javasolnak a feladatlapok kb. 60 percet a szövegértési-nyelvi részre?",
+   "options": [
+    "mert a szövegértés után kötelező szünet következik",
+    "mert a szöveggyűjtemény csak 60 percig használható",
+    "mert a szótárt csak ennyi időre kapod meg",
+    "mert így az irodalmi részre kb. 30 perc marad"
+   ],
+   "answer": 3,
+   "explain": "A 90 perces feladatlapon a 20 pontos irodalmi részre kb. 30 percnek kell maradnia. Szöveggyűjtemény az I. feladatlaphoz nem is használható.",
+   "basis": "method (időterv), examUse"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik implicit információ a lecke szerint?",
+   "options": [
+    "egy évszám, amely szó szerint áll a szöveg egyik mondatában",
+    "egy név, amelyet a szöveg kifejezetten említ",
+    "a szerző álláspontja, több hely összekapcsolásával",
+    "egy adat, amely egy mondatban olvasható"
+   ],
+   "answer": 2,
+   "explain": "Az implicit információt a szöveg több pontjának összekapcsolásával kell kikövetkeztetni, pl. a szerző álláspontját. Az adat, név, évszám explicit.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik kérdésnél használod elsősorban a részletező olvasást?",
+   "options": [
+    "egy indokló vagy következtető kérdésnél",
+    "a cím és a forrás gyors áttekintésekor",
+    "egy név gyors megkeresésekor kulcsszóval",
+    "a szöveg hosszának első felmérésekor"
+   ],
+   "answer": 0,
+   "explain": "A részletező olvasás lassú, mondatról mondatra haladó olvasás az indokló, következtető, összevető kérdéseknél. A többi az átfutó és a keresgélő olvasás.",
+   "basis": "concepts[3]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit árulhat el a tájékozódáskor a forrásmegjelölés és a lábjegyzet?",
+   "options": [
+    "a megoldókulcs helyes válaszait előre",
+    "a műfajt, a megjelenés helyét és a témát",
+    "az egyes kérdések pontos pontszámát",
+    "a szerző személyes véleményét a feladatról"
+   ],
+   "answer": 1,
+   "explain": "A módszer első lépése szerint a cím, a forrásmegjelölés és a lábjegyzetek elárulják a műfajt, a megjelenés helyét és a témát.",
+   "basis": "method 1."
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Táblázatkitöltésnél egy rovathoz a szöveg nem ad adatot. Mit tegyél?",
+   "options": [
+    "Írj be egy valószínű adatot a saját tudásodból.",
+    "Hagyd üresen, mert az üres rovat nem számít.",
+    "Másold be a szomszédos rovat adatát is.",
+    "Írd be, hogy a szöveg erről nem ad adatot."
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint előfordul olyan rovat, amelyhez a szöveg nem ad adatot: ilyenkor ezt kell beírni, nem kitalálni.",
+   "basis": "method (feladattípusok)"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Az olvasókör-példában miért nem elég javításnak annyi, hogy „nem a kötelezők miatt”?",
+   "options": [
+    "Mert a javítás teljes, igaz állítás legyen az okkal.",
+    "Mert a hamis állítást egyáltalán nem kell kijavítani.",
+    "Mert a kötelező olvasmányok valóban a növekedés okai.",
+    "Mert a javításba a saját véleményedet is bele kell írni."
+   ],
+   "answer": 0,
+   "explain": "A javítás teljes, igaz állítás legyen: meg kell nevezni a valódi okot, hogy a tagok maguk javasolhatják a következő könyvet.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "A városi méhészetről szóló példában miért jó a téma megfogalmazása?",
+   "options": [
+    "Egyetlen szó, ezért rövid és nagyon tömör.",
+    "Csak az első két szövegegységet foglalja össze.",
+    "Összetett mondat, és a szöveg egészét lefedi.",
+    "Tulajdonnevet is tartalmaz, ezért pontosabb."
+   ],
+   "answer": 2,
+   "explain": "A téma megfogalmazása összetett mondat (több tagmondat), és a szöveg egészét lefedi, nem csak az elejét.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "„Azért igaz, mert a szöveg ezt írja.” Mi a hiba ebben az indoklásban?",
+   "options": [
+    "Túl sok szövegbeli adatot sorol fel egyszerre.",
+    "Idézőjel nélkül idéz egy hosszú szövegrészt.",
+    "Saját véleményt fogalmaz meg a szerzőéről.",
+    "Nem nevezi meg a konkrét okot vagy adatot."
+   ],
+   "answer": 3,
+   "explain": "Ez az állítás megismétlése, nem indoklás. Nevezd meg a konkrét okot vagy adatot a szövegből, és kapcsold össze az állítással.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mi igaz az I. feladatlapon adott válaszok helyesírására?",
+   "options": [
+    "Javítják, és a hiba beszámít a −8 pontos levonásba.",
+    "Nem javítják, mert itt csak a tartalom számít.",
+    "Csak az irodalmi rész válaszait javítják ki.",
+    "Külön, csak erre a feladatlapra vonatkozó levonás jár."
+   ],
+   "answer": 0,
+   "explain": "A válaszok helyesírását is javítják, és a hibák beszámítanak az egész írásbelire vonatkozó −8 pontos levonásba.",
+   "basis": "summary[7]"
+  }
+ ]
+}

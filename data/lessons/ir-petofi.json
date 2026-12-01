@@ -1,0 +1,461 @@
+{
+  "id": "ir-petofi",
+  "title": "Petőfi Sándor",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Áttekinted Petőfi Sándor rövid, de rendkívül gazdag pályáját (1842–1849), megismered költészetének fő témaköreit – népies dal, tájköltészet, szerelmi és hitvesi líra, ars poetica, forradalmi líra, elbeszélő költemények –, és 8 kulcsmű értelmezési szempontjait. A lecke végére egy Petőfi-verset el tudsz helyezni a pályán, és szóbeli tételben is bemutatod az életmű egy szeletét.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a szerző–cím–műfaj–keletkezési év táblázat (pl. a 2024. októberi feladatsorban *Az apostol* – elbeszélő költemény – 1848), a versek tematikus csoportosítása (pl. *Minek nevezzelek?* a szerelmi költészethez), idézetfelismerés.\n- **Írásbeli II.:** Petőfi-vers műértelmezésre is kijöhet; a témakifejtő esszében táj, szerelem, költői hivatás vagy forradalom témájában jó példa.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. táj és szerelem, a költői szerep, forradalmi líra) memoriterrel.",
+    "prereq": [
+      "ir-romantika",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "népiesség",
+      "def": "A 19. század közepének irodalmi programja: a népköltészet nyelvét, formáit (dal, életkép, népmese) és a nép szemléletét emeli a magas irodalomba. Petőfinél nem utánzás, hanem demokratikus program: a nép legyen az irodalom és a politika főszereplője."
+    },
+    {
+      "term": "dal",
+      "def": "Rövid, zenei, egyszerű szerkezetű lírai műfaj, egyetlen érzés vagy hangulat kifejezésére. Petőfi népies dalai (pl. *A virágnak megtiltani nem lehet*) és bordalai a népdalok közvetlenségét idézik."
+    },
+    {
+      "term": "tájköltészet (tájleíró költemény)",
+      "def": "A tájat nem díszletként, hanem a lírai én érzelmeinek, értékrendjének kifejezőjeként ábrázolja. Petőfi fedezte fel a magyar irodalom számára az **Alföldet** mint a szabadság tájszimbólumát (*Az Alföld*, *A Tisza*)."
+    },
+    {
+      "term": "hitvesi líra",
+      "def": "A házastárshoz írt szerelmes vers. Petőfi a magyar hitvesi költészet megteremtője: a Szendrey Júliához írt versek (*Szeptember végén*, *Minek nevezzelek?*) a házasságot a szerelem beteljesüléseként mutatják."
+    },
+    {
+      "term": "ars poetica, programvers",
+      "def": "A költészet céljáról, a költő feladatáról szóló vers. *A XIX. század költői* (1847) Petőfi programja: a költő a nép vezetője, „lángoszlop”, aki a társadalmi igazság (a „Kánaán”) felé vezet."
+    },
+    {
+      "term": "látomásos (vátesz) költőszerep",
+      "def": "A romantikus költő mint próféta, a nép vezére és a jövő látnoka. Petőfinél a világszabadság eszméjéhez kapcsolódik (*Egy gondolat bánt engemet…*)."
+    },
+    {
+      "term": "elbeszélő költemény",
+      "def": "Verses epikai mű, rövidebb és kevesebb szereplős, mint az eposz. Petőfitől: *János vitéz* (népies, meseszerű), *Az apostol* (tragikus, társadalmi). Arany *Toldi*ja is ide tartozik."
+    },
+    {
+      "term": "komikus eposz",
+      "def": "Az eposz kellékeit (invokáció, seregszemle, csodás elemek, hősi harc) jelentéktelen, hétköznapi tárgyra alkalmazó, parodisztikus mű. Petőfinél: *A helység kalapácsa* (1844)."
+    },
+    {
+      "term": "Felhők-ciklus",
+      "def": "Petőfi rövid, töredékszerű, sokszor epigrammatikus verseinek ciklusa, a világfájdalom (romantikus kiábrándultság, pesszimizmus) korszakából. A népies hangtól eltérő, sötét, gondolati líra."
+    },
+    {
+      "term": "Tízek Társasága",
+      "def": "Az 1846-ban Petőfi szervezte fiatal írócsoport (köztük Jókai Mór), amely az írói függetlenséget és a kiadókkal szembeni érdekvédelmet tűzte ki célul."
+    }
+  ],
+  "method": "**Így dolgozz egy Petőfi-verssel (írásban és szóban):**\n\n1. **Helyezd el a pályán.** Mikor írta? Durván három szakasz: *népies korszak* (1842–1845: dalok, életképek, *János vitéz*), *válság és gondolati líra* (1845–1846: *Felhők*), *forradalmi korszak* (1846–1849: világszabadság, *Nemzeti dal*, *Az apostol*). A hitvesi líra 1847–1849 között születik.\n2. **Nevezd meg a témakört:** táj, szerelem/hitves, ars poetica, forradalom, család, bordal, életkép. Sok vers kettőt is összekapcsol (pl. *Szeptember végén*: táj + szerelem + halál).\n3. **Figyeld a beszélőt.** Petőfi lírai énje erősen személyes, gyakran önéletrajzi – de mindig *szerep* is: a nép fia, a szerelmes férj, a forradalmár próféta.\n4. **Keresd az ellentéteket.** Petőfi kedvelt szerkezete a szembeállítás: hegyvidék – Alföld, jelen – jövő, ifjúság – öregség, rabság – szabadság, „ál-próféták” – igaz költők.\n5. **Nézd meg a formát.** Népies dalforma, felező nyolcas, ütemhangsúlyos verselés; a forradalmi versekben refrén, felszólítás, kérdés–felelet.\n6. **Kapcsold a korhoz.** Reformkor, népiesség, 1848. március 15., szabadságharc. Lásd: [[ir-romantika]].\n7. **Fogalmazz tézist** egy mondatban, és támaszd alá 2–3 szöveghellyel.\n\n**Szóbeli tételnél:** életrajzi keret (3–4 mondat) → a téma helye a pályán → 2 vers részletesen → memoriter → összegzés, kitekintés (pl. Arany, Ady). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Szeptember végén* – teljes vers (a leggyakoribb Petőfi-memoriter).\n- *Nemzeti dal* – legalább az első versszak a refrénnel.\n- *Az Alföld* – első két versszak.\n- *A XIX. század költői* – első versszak.\n- *János vitéz* – egy szabadon választott részlet (pl. az első fejezet kezdete).\n\n> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n> De látod amottan a téli világot?\n> Már hó takará el a bérci tetőt.\n— Petőfi Sándor: Szeptember végén (1847)",
+  "examples": [
+    {
+      "title": "1. Táblázat: szerző, cím, műfaj, keletkezés",
+      "task": "Töltsd ki a táblázatot! Művek: *János vitéz*, *A helység kalapácsa*, *Nemzeti dal*, *Az apostol*. Műfajok: komikus eposz, elbeszélő költemény (kétszer), dal/forradalmi vers. Évszámok: 1844, 1845 (megjelenés), 1848 (kétszer).",
+      "solution": "- *A helység kalapácsa* – komikus eposz (hősköltemény) – 1844\n- *János vitéz* – elbeszélő költemény (népies) – írta 1844-ben, megjelent 1845-ben\n- *Nemzeti dal* – forradalmi dal, közéleti vers – 1848. március 13.\n- *Az apostol* – elbeszélő költemény – 1848\n\n*Tipp:* az érettségin a keletkezési év sokszor a műfajjal együtt dönthető el: a forradalmi versek mind 1848 körüliek, a népies epika 1844–1845-ös."
+    },
+    {
+      "title": "2. Részletértelmezés: idősíkok a Szeptember végénben",
+      "task": "Olvasd el a vers első versszakát (lásd a memoriter-részletet)! Milyen idősíkok és milyen ellentétek szervezik a versszakot? Hogyan kapcsolódik a táj a lírai én helyzetéhez?",
+      "solution": "**Idősíkok:** a jelen (még nyílnak a virágok, még zöld a nyárfa) és a közelgő jövő (tél, hó a bérci tetőn). A „még” – „már” szópár jelzi az átmenetet.\n\n**Ellentétek:** völgy – bérc, nyár – tél, virág – hó; ezek a fiatalság – öregség, élet – halál ellentétét vetítik előre.\n\n**Táj és lírai én:** a táj az emberi élet évszakai szerint olvasható (a versszak második felében a lírai én saját „nyarára” és őszülő fejére tér rá). A táj tehát **metafora**: a természet változása az emberi elmúlás képe. A lírai én a feleségéhez fordul („látod…?”), ezért a vers egyszerre elmúlásvers és hitvesi vers."
+    },
+    {
+      "title": "3. Gondolattérkép: Petőfi és a táj",
+      "task": "Hasonlítsd össze *Az Alföld* (1844) és *A Tisza* (1847) tájszemléletét! Mi a közös bennük, és miben más a két vers?",
+      "solution": "**Közös:** mindkettő alföldi tájat mutat, a táj a lírai én otthona és értékrendjének kifejezője.\n\n**Az Alföld:** a vers elején a Kárpátok romantikus, vadregényes tájával szemben vállalja az Alföldet („Tán csodállak, ámde nem szeretlek”). A róna a **szabadság** képe (a börtönéből szabadult lélek „sas”-ként repül fölötte). Szerkezete: elutasítás → panorámaszerű tájkép (közelítés: puszta, csárda, tanyák) → személyes vallomás (szülőföld, sírhely).\n\n**A Tisza:** egy esti, nyugodt folyóparti kép után a vers második felében **megárad** a folyó: a csendes tájból pusztító erő lesz. Ez a táj már **jelképes**: a nép türelmének és kitörő erejének képe – a forradalmi korszak előérzete.\n\n**Összegzés:** az első versben a táj a szabadság és szülőföld idillje, a másodikban dinamikus, fenyegető erő. A változás a pálya változását is mutatja (népies korszak → forradalmi gondolkodás)."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Petőfi verseit csak „népiesnek” tartani.",
+      "fix": "A népiesség csak egy korszak és stílusréteg. Van gondolati, világfájdalmas (*Felhők*), látomásos-prófétai (*Egy gondolat bánt engemet…*) és tragikus epikai (*Az apostol*) vonulata is."
+    },
+    {
+      "mistake": "A *János vitézt* eposznak nevezni.",
+      "fix": "Műfaja **elbeszélő költemény** (népies, meseszerű). Az eposz hosszabb, nemzeti-történelmi tárgyú, kötelező kellékekkel; Petőfi „komikus eposza” pedig *A helység kalapácsa*."
+    },
+    {
+      "mistake": "Összekeverni a nőalakokat: Csapó Etelke, Mednyánszky Berta, Szendrey Júlia.",
+      "fix": "**Etelke** halála ihlette a *Cipruslombok Etelke sírjáról* ciklust (1845); **Mednyánszky Berta** reménytelen szerelme a *Szerelem gyöngyei* (1845) időszaka; **Szendrey Júlia** a feleség (1847. szeptember 8.), hozzá szólnak a hitvesi versek."
+    },
+    {
+      "mistake": "A *Szeptember végént* „boldog szerelmes versként” elemezni.",
+      "fix": "A vers a boldog házasság idején született, de fő témája az **elmúlás és a halál utáni hűség** kérdése; a hangulat elégikus, a zárlat a halálon túli szerelem képével él."
+    },
+    {
+      "mistake": "Petőfi halálát „Segesváron, 1849. július 31-én, a csatatéren elesett” tényként kezelni.",
+      "fix": "Pontosan: 1849. július 31-én a Segesvár melletti (fehéregyházi) csatában tűnt el, holttestét nem találták meg; a források a halál helyét Fehéregyházához kötik."
+    }
+  ],
+  "summary": [
+    "Petőfi Sándor (1823–1849) a magyar romantika és népiesség legnagyobb lírikusa; pályája alig hét év alatt bontakozott ki.",
+    "A népiesség nála demokratikus program: a nép nyelve, formái és szemlélete az irodalom középpontjába kerül.",
+    "Tájköltészete az Alföldet a szabadság és a szülőföld szimbólumává emelte (*Az Alföld*, *A Tisza*).",
+    "A magyar hitvesi líra megteremtője: a Szendrey Júliához írt versek a szerelem beteljesülését és a hűséget mutatják (*Szeptember végén*, *Minek nevezzelek?*).",
+    "*A XIX. század költői* (1847) programverse a költőt a nép vezetőjeként, „lángoszlopként” határozza meg.",
+    "Forradalmi költészete a világszabadság eszméjét hirdeti; a *Nemzeti dal* (1848. március 13.) a március 15-i forradalom jelképe lett.",
+    "Elbeszélő költeményei közül a *János vitéz* népmesei, *Az apostol* tragikus-társadalmi szemléletű; *A helység kalapácsa* komikus eposz.",
+    "1849. július 31-én a fehéregyházi (segesvári) csatában tűnt el; életműve Arany János, Ady Endre és a 20. század költői számára is mérce lett."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik évben született Petőfi Sándor, és hol?",
+        "options": [
+          "1817, Nagyszalonta",
+          "1800, Pusztanyék",
+          "1823, Kiskőrös",
+          "1823, Kiskunfélegyháza"
+        ],
+        "answer": 2,
+        "explain": "1823. január 1-jén született Kiskőrösön. Kiskunfélegyházát ő maga sokszor szülőhelyének vallotta (a család 1824-ben oda költözött), de a születés helye Kiskőrös."
+      },
+      {
+        "q": "Melyik mű komikus eposz?",
+        "options": [
+          "A XIX. század költői",
+          "János vitéz",
+          "Az apostol",
+          "A helység kalapácsa"
+        ],
+        "answer": 3,
+        "explain": "*A helység kalapácsa* (1844) az eposzi kellékeket egy falusi kocsmai verekedésre alkalmazza – ez a komikus eposz (hősköltemény)."
+      },
+      {
+        "q": "Kihez szól a *Minek nevezzelek?* (1848)?",
+        "options": [
+          "Szendrey Júliához",
+          "Csapó Etelkéhez",
+          "Mednyánszky Bertához",
+          "Az édesanyjához"
+        ],
+        "answer": 0,
+        "explain": "A vers a feleséghez, Szendrey Júliához írt hitvesi vallomás; a lírai én nem talál elég szép nevet a szeretett nő megszólítására. Csapó Etelke halála a *Cipruslombok*, Mednyánszky Berta a *Szerelem gyöngyei* ihletője."
+      },
+      {
+        "q": "Melyik állítás igaz *Az Alföld* című versre?",
+        "options": [
+          "A Kárpátok vadregényes tájának lelkes dicsérete.",
+          "A rónát a szabadság és az otthon tájaként vállalja.",
+          "1848 tavaszán, a forradalom napjaiban született.",
+          "Az áradó folyót a nép kitörő erejeként mutatja."
+        ],
+        "answer": 1,
+        "explain": "*Az Alföld* (Pest, 1844. július) a Kárpátok vadregényes tájával szemben az alföldi rónát vállalja, amely a szabadság és az otthon képe. Az áradó folyó *A Tisza* (1847) képe."
+      },
+      {
+        "q": "Mit jelent a „lángoszlop” *A XIX. század költői* című versben?",
+        "options": [
+          "A forradalom tüzét, amely a régi rendet elpusztítja.",
+          "A szerelmi szenvedély el nem múló, égő jelképét.",
+          "A költő vezető szerepét: népét a Kánaán felé vezeti.",
+          "A haldokló költő utolsó, fényes fellobbanását."
+        ],
+        "answer": 2,
+        "explain": "A bibliai kép (Mózes népét tűzoszlop vezette a pusztában) szerint a költő a nép vezetője, aki a „Kánaán”, az igazságos társadalom felé mutat utat."
+      },
+      {
+        "q": "Mi *A Felhők* ciklus jellemző hangulata?",
+        "options": [
+          "Világfájdalom, kiábrándult, töredékes gondolati versek",
+          "Derűs, népies életképek és bordalok a falusi életről",
+          "Forradalmi lelkesedés, buzdító, szónoki hangú versek",
+          "Idillikus hitvesi boldogság, a házasság ünneplése"
+        ],
+        "answer": 0,
+        "explain": "A *Felhők* rövid, gyakran epigrammaszerű versei egy válságos időszak termései: a romantikus világfájdalom, pesszimizmus jellemzi őket."
+      },
+      {
+        "q": "Mikor írta Petőfi a *Nemzeti dal*t?",
+        "options": [
+          "1847. szeptember 8.",
+          "1848. március 15.",
+          "1849. július 31.",
+          "1848. március 13."
+        ],
+        "answer": 3,
+        "explain": "A MEK kiadás keltezése szerint Pest, 1848. március 13.; két nappal később, március 15-én szavalta el a forradalmi napon."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a megfelelő témakörrel! Művek: *Szeptember végén*, *Az Alföld*, *Nemzeti dal*, *A XIX. század költői*, *János vitéz*. Témakörök: táj, hitvesi szerelem és elmúlás, forradalom, ars poetica, népies epika.",
+        "hints": [
+          "Egy-egy műhöz egy témakör tartozik.",
+          "Az ars poetica a költő feladatáról szól."
+        ],
+        "solution": "- *Szeptember végén* – hitvesi szerelem és elmúlás\n- *Az Alföld* – táj\n- *Nemzeti dal* – forradalom\n- *A XIX. század költői* – ars poetica\n- *János vitéz* – népies epika (elbeszélő költemény)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe a következő eseményeket: a) házasság Szendrey Júliával; b) a *Nemzeti dal* megírása; c) a *János vitéz* megjelenése; d) a Tízek Társaságának megszervezése; e) eltűnés a fehéregyházi csatában.",
+        "hints": [
+          "Két esemény 1848-as vagy 1849-es, egy 1845-ös.",
+          "A Tízek Társasága 1846-os, a házasság 1847-es."
+        ],
+        "solution": "c) 1845 (*János vitéz*, megjelent márciusban) → d) 1846 (Tízek Társasága) → a) 1847. szeptember 8. (házasság) → b) 1848. március 13. (*Nemzeti dal*) → e) 1849. július 31. (eltűnés)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be röviden (6–8 mondatban) a *János vitéz* népmesei és eposzi vonásait!",
+        "hints": [
+          "Népmese: hősi út, próbák, csodás lények, jutalom.",
+          "Eposz/epika: kalandsor, hősi harc (francia hadjárat), verses forma (felező tizenkettes)."
+        ],
+        "solution": "**Mintamegoldás:** A *János vitéz* (1845) népies elbeszélő költemény, amely a népmese és a hősi epika elemeit ötvözi. Népmesei a szegény árva hős, a gonosz mostoha, a próbatételek sora és a csodás világ (óriások, boszorkányok, Tündérország). A jó elnyeri jutalmát: Iluska a rózsából feltámad, és Jancsi Tündérország királya lesz. A hősi epika felé mutat a huszárok és a francia hadjárat kalandja, amelyben Jancsi hősiesen harcol. A szöveg felező tizenkettesben, népies nyelven szól; az elbeszélő humoros, közvetlen. A mű főszereplője egyszerű parasztlegény – ez a népiesség programja: a nép fia is lehet hős. A mese azonban nem naiv: a hűség és a szerelem a halálnál is erősebb érték."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze a *Szeptember végén* és a *Minek nevezzelek?* szerelemképét!",
+        "hints": [
+          "Melyik szól a jövőről, a halálról?",
+          "Melyik a jelen boldogságát, a szeretett nő szépségét keresi szavakkal?"
+        ],
+        "solution": "Mindkettő **hitvesi vers**, Szendrey Júliához szól. A *Minek nevezzelek?* (1848. január) a jelen boldogságának himnikus vallomása: a lírai én nem talál elég szép nevet, egyre fokozódó metaforákkal (szem, hang, csók, ölelés) keresi a kifejezést, a szerelem kimondhatatlan. A *Szeptember végén* (1847. szeptember) a boldogság közepén is az **elmúlásra** gondol: a táj képeiből az öregedés, a halál és a hűség kérdése következik (elfelejti-e a feleség halála után). Az egyik a szerelem teljességét, a másik a szerelem időbeliségét és törékenységét mutatja."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat:** *Táj és szerelem Petőfi Sándor lírájában* (*Az Alföld*, *Szeptember végén*). Készíts kb. 10 pontos vázlatot, jelöld a memoritert is!",
+        "hints": [
+          "Kezdd a pályaszakaszokkal és a népiességgel.",
+          "Mindkét versnél: szerkezet, képek, a táj szerepe.",
+          "Zárd összevetéssel: hogyan lesz a táj a lelkiállapot kifejezője?"
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Petőfi (1823–1849) a magyar romantika és népiesség költője; a táj és a szerelem két fő témaköre.\n2. A népiesség programja – a táj mint otthon és szabadság.\n3. *Az Alföld* (1844): elutasítás (Kárpátok) → vallomás (Alföld).\n4. Szerkezet: távoli panorámától a közeli képekig (puszta, csárda, tanyák), majd személyes zárás (szülőföld, sír).\n5. Értelmezés: a róna a szabadság és a demokratikus értékrend tája.\n6. Hitvesi líra – Szendrey Júlia, házasság 1847.\n7. *Szeptember végén* (1847): táj → emberi élet évszakai → halál utáni hűség kérdése.\n8. Képek: völgy–bérc, nyár–tél, virág–hó; özvegyi fátyol; a sírból kilépő halott képe.\n9. **Memoriter:** a *Szeptember végén* első versszaka (vagy a teljes vers).\n10. Összevetés: az első versben a táj a szabadság idillje, a másodikban az elmúlás metaforája.\n11. Kitekintés: Arany és Ady tájszemlélete, vagy Ady szerelmi lírája ([[ir-ady]]).\n\n*Értékelés:* fontos a szövegismeret (konkrét képek), a fogalmak (tájlíra, hitvesi líra, metafora) és a logikus felépítés. Lásd: [[sz-szobeli]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat:** *A költő szerepe Petőfi Sándor lírájában* – mutasd be legalább három vers alapján, hogyan látja Petőfi a költő feladatát!",
+        "hints": [
+          "*A XIX. század költői* a kiinduló pont: lángoszlop, Kánaán, ál-próféták.",
+          "Egy gondolat bánt engemet…: a hősi halál a világszabadságért.",
+          "Nemzeti dal: a költő mint szónok, a tömeg vezetője."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Tézis: Petőfinél a költő nem magányos művész, hanem a közösség vezetője és a szabadság harcosa.\n2. Romantikus háttér: a vátesz-költő szerepe ([[ir-romantika]]).\n3. *A XIX. század költői* (1847): figyelmeztetés („Ne fogjon senki könnyelműen…”); a költő = lángoszlop, Mózes-párhuzam; az ál-próféták elítélése; a cél a „Kánaán”, az egyenlőség és jólét.\n4. *Egy gondolat bánt engemet…*: a költő nem ágyban, hanem a világszabadságért vívott csatában akar meghalni; látomásos képsor.\n5. *Nemzeti dal* (1848): a költő mint népszónok; felszólítás, kérdés–felelet, refrén – a szöveg cselekvésre szólít.\n6. Fogalmak: ars poetica, programvers, látomás, refrén.\n7. Összevetés: az elvek egyre inkább tettekké válnak (program → forradalom).\n8. Kitekintés: Ady messianizmusa vagy Vörösmarty kétségei a költő szerepéről ([[ir-vorosmarty]]).\n9. Zárás: Petőfi az életével is igazolta költői programját.\n\nLásd még: [[sz-temakifejto-eletmu]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Petőfi a **reformkor** végének és az **1848–49-es forradalom és szabadságharc** költője. A reformkori közgondolkodás célja a polgári átalakulás, a jobbágyfelszabadítás és a nemzeti függetlenség volt. Az irodalomban ekkor erősödött meg a **népiesség**: a népdalok, népmesék gyűjtése és a népköltészet formáinak irodalmi felhasználása. Petőfi és barátja, **Arany János** e program csúcsát jelentik ([[ir-arany]]).\n\nEurópában a romantika uralkodott (Byron, Heine, Shelley), a költő szerepe a nemzet és az emberiség jövőjét látó próféta lett. Petőfi a romantikus szabadságeszményt demokratikus programmal kapcsolta össze. A pesti irodalmi életben a Vörösmarty-nemzedék után ő és a Tízek Társasága fiataljai (Jókai Mór, [[ir-jokai]]) képviselték az új nemzedéket. Korszakháttér: [[ir-romantika]].",
+    "career": "- **1823. január 1.:** születik Kiskőrösön (Petrovics Sándor néven); a család 1824-ben Kiskunfélegyházára költözik.\n- Iskolák sűrű váltással: Kecskemét, Sárszentlőrinc, Pest, Aszód, Selmecbánya, később Pápa (1841–42).\n- **1839:** a pesti Nemzeti Színháznál statiszta, majd katonának áll Sopronban; 1841-ben leszerelik. Vándorszínész lesz.\n- **1842:** első megjelent verse (*A borozó*) az *Athenaeum*ban.\n- **1844:** gyalog Pestre megy, **Vörösmarty** közbenjárására a Nemzeti Kör kiadja verseit (*Versek 1842–1844*). A *Pesti Divatlap* segédszerkesztője (1845 márciusáig). Ebben az évben született *Az Alföld* és *A helység kalapácsa*.\n- **1845:** megjelenik a *János vitéz*; *Cipruslombok Etelke sírjáról*, *Szerelem gyöngyei*; felvidéki utazás.\n- **1845–1846:** válságos időszak, a *Felhők* versei; 1846-ban szervezi a **Tízek Társaságát**. Megismeri Szendrey Júliát.\n- **1847:** *Összes költeményei*; barátság **Arany Jánossal** (a *Toldi* olvasása után levelet és verset küld neki). **Szeptember 8.:** házasság Szendrey Júliával; mézeshetek Koltón, Teleki Sándor kastélyában (*Szeptember végén*).\n- **1848. március 15.:** a pesti forradalom egyik vezetője (*Nemzeti dal*); nyáron sikertelenül indul a képviselőválasztáson; *Az apostol*. **December 15.:** megszületik fia, Zoltán.\n- **1849:** januártól **Bem József** segédtisztje Erdélyben. **Július 31.:** a Segesvár melletti fehéregyházi csatában eltűnik; holttestét nem találták meg.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Népiesség és dal:** a korai versekben a népdal közvetlensége, humor, életképek (pl. *Egy estém otthon* – 1844, bordalok). A népiesség nem egzotikum: a nép mint esztétikai és politikai érték.\n- **Táj:** az Alföld a szabadság és az otthon képe (*Az Alföld*); később jelképes erő (*A Tisza* áradása = a nép kitörő ereje).\n- **Szerelem:** a reménytelen és gyászoló szerelemtől (*Cipruslombok*, *Szerelem gyöngyei*) a hitvesi líráig. A *Szeptember végén* a szerelem és elmúlás nagy verse; a *Minek nevezzelek?* a kimondhatatlan boldogságé.\n- **Költői szerep:** a vátesz-költő, a nép vezetője (*A XIX. század költői*); a „Szabadság, szerelem!” értékrend (1847. január 1.): a szabadság a legfőbb érték.\n- **Forradalom, világszabadság:** látomásos versek (*Egy gondolat bánt engemet…*), a *Nemzeti dal* szónoki szerkezete (felszólítás, kérdés, eskü-refrén).\n- **Epika:** a *János vitéz* népmesei optimizmusa és *Az apostol* tragikus világképe között a pálya íve rajzolódik ki: a kitaszított, a népért élő Szilveszter sorsa a forradalmár magányát mutatja.\n- **Forma:** ütemhangsúlyos népies formák (felező nyolcas, felező tizenkettes), egyszerű, élőbeszédszerű nyelv; erős zeneiség.",
+    "motifs": [
+      "Alföld, puszta, róna",
+      "szabadság",
+      "szerelem és hűség",
+      "ősz, tél – elmúlás",
+      "lángoszlop, próféta",
+      "vihar, árvíz (A Tisza)",
+      "csárda, tanya, gólya",
+      "szülőföld, család (anya, apa)",
+      "világszabadság, csatatér",
+      "rózsa, virág"
+    ],
+    "connections": "- **Vörösmarty** segítette pályakezdését; a romantikus költőszerep közös, de Vörösmarty kései költészete kétkedőbb ([[ir-vorosmarty]]).\n- **Arany János** barátja és pályatársa: a *Toldi* után kezdődött levelezésük a népiesség programjáról szólt ([[ir-arany]]).\n- **Jókai Mór** a Tízek Társaságának tagja és Petőfi barátja ([[ir-jokai]]).\n- **Ady Endre** a forradalmár Petőfit tekintette elődjének; Ady szerelmi lírája éles ellentétben áll Petőfi hitvesi idilljével ([[ir-ady]]).\n- Témakifejtő esszéhez: táj (Petőfi – Ady *A magyar Ugaron*), ars poetica (Petőfi – Arany – Babits), szerelmi líra (Balassi – Csokonai – Petőfi – Ady). Lásd [[sz-temakifejto-motivum]], [[sz-temakifejto-eletmu]].",
+    "authors": [
+      "petofi-sandor"
+    ],
+    "works": [
+      "petofi-sandor--az-alfold",
+      "petofi-sandor--janos-vitez",
+      "petofi-sandor--a-xix-szazad-koltoi",
+      "petofi-sandor--a-tisza",
+      "petofi-sandor--szeptember-vegen",
+      "petofi-sandor--minek-nevezzelek",
+      "petofi-sandor--nemzeti-dal",
+      "petofi-sandor--az-apostol"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Petőfi születése és halála",
+      "back": "1823. január 1., Kiskőrös – 1849. július 31., eltűnt a fehéregyházi (segesvári) csatában"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az Alföld* – keletkezés és fő gondolat",
+      "back": "Pest, 1844. július; a Kárpátokkal szemben az Alföld a szabadság és a szülőföld tája"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*János vitéz* – műfaj, év",
+      "back": "Népies elbeszélő költemény; 1844-ben írta, 1845-ben jelent meg"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A helység kalapácsa* – műfaj",
+      "back": "Komikus eposz (hősköltemény), 1844"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A XIX. század költői* – év, központi kép",
+      "back": "1847. január; a költő mint „lángoszlop”, aki a népet a Kánaán felé vezeti"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Szeptember végén* – keletkezés",
+      "back": "1847. szeptember, a koltói mézeshetek idején; táj, szerelem, elmúlás"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Nemzeti dal* – keltezés",
+      "back": "Pest, 1848. március 13.; elhangzott 1848. március 15-én"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az apostol* – műfaj, év",
+      "back": "Elbeszélő költemény, 1848; főhőse Szilveszter, a kitaszított forradalmár"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hitvesi líra",
+      "back": "A házastárshoz írt szerelmes vers; Petőfi a megteremtője (Szendrey Júlia-versek)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tízek Társasága",
+      "back": "1846, Petőfi szervezte fiatal írói csoport (pl. Jókai) az írói függetlenségért"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Petőfi felesége, házasságkötés",
+      "back": "Szendrey Júlia, 1847. szeptember 8.; fiuk, Zoltán 1848. december 15-én született"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magyar életrajzi lexikon: Petőfi Sándor (MEK)",
+      "url": "https://mek.oszk.hu/00300/00355/html/ABC11587/12155.htm"
+    },
+    {
+      "title": "Sándor Petőfi – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Pet%C5%91fi"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1844. június–augusztus (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184403.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1844. augusztus: A helység kalapácsa (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184404.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1847. január–március (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184701.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1847. szeptember–október (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184707.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1848. január–február (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184801.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1848. március (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184802.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1846 (MEK): Egy gondolat bánt engemet…",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184607.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1844 (MEK, tartalomjegyzék: Egy estém otthon, János vitéz)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vrsk1844.htm"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1848: Az apostol (MEK)",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184806.htm"
+    }
+  ],
+  "unverified": [
+    "A *Felhők* ciklus 1845–1846-os időszakhoz kötése saját ismeret; a MEK-lexikon évszám nélkül, a válságkorszakhoz kötve említi, a MEK összkiadás pedig a verseket egyenként, évek szerint közli."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Petőfi Sándor (1823–1849) a magyar romantika és népiesség legnagyobb lírikusa; pályája alig hét év alatt bontakozott ki.",
+    "Nála a népiesség demokratikus program: a nép nyelve, formái és szemlélete kerül az irodalom középpontjába.",
+    "Fő témái: az Alföld mint a szabadság tája, a hitvesi szerelem, a költő mint a nép vezetője és a forradalom.",
+    "Kulcsművei: *János vitéz*, *Az Alföld*, *Szeptember végén*, *A XIX. század költői*, *Nemzeti dal*, *Az apostol*.",
+    "1849. július 31-én a fehéregyházi (segesvári) csatában tűnt el."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–műfaj–év táblázat (pl. *Az apostol* – elbeszélő költemény – 1848), versek témakörök szerinti csoportosítása, idézetfelismerés.\n- **Szóbeli:** életmű-tétel (táj és szerelem, költői szerep, forradalom) memoriterrel."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsévszámok",
+      "text": "- 1823. január 1.: születés, Kiskőrös\n- 1844: *Az Alföld*, *A helység kalapácsa*; 1845: a *János vitéz* megjelenése\n- 1847: *A XIX. század költői*; szeptember 8.: házasság Szendrey Júliával; *Szeptember végén*\n- 1848. március 13.: *Nemzeti dal*; 1849. július 31.: eltűnés"
+    },
+    {
+      "kind": "memoriter",
+      "step": 2,
+      "title": "Memoriter: Szeptember végén",
+      "text": "> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n> De látod amottan a téli világot?\n> Már hó takará el a bérci tetőt.\n— Petőfi Sándor: Szeptember végén (1847)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: műfajok",
+      "text": "A *János vitéz* nem eposz, hanem **népies elbeszélő költemény**. Petőfi komikus eposza *A helység kalapácsa* (1844)."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Szeptember végén",
+      "author": "Petőfi Sándor",
+      "authorDied": 1849,
+      "text": "Még nyílnak a völgyben a kerti virágok,\nMég zöldel a nyárfa az ablak előtt,\nDe látod amottan a téli világot?\nMár hó takará el a bérci tetőt.\nMég ifju szivemben a lángsugarú nyár\nS még benne virít az egész kikelet,\nDe íme sötét hajam őszbe vegyűl már,\nA tél dere már megüté fejemet.\n\nElhull a virág, eliramlik az élet...\nŰlj, hitvesem, űlj az ölembe ide!\nKi most fejedet kebelemre tevéd le,\nHolnap nem omolsz-e sirom fölibe?\nOh mondd: ha előbb halok el, tetemimre\nKönnyezve borítasz-e szemfödelet?\nS rábírhat-e majdan egy ifju szerelme,\nHogy elhagyod érte az én nevemet?\n\nHa eldobod egykor az özvegyi fátyolt,\nFejfámra sötét lobogóul akaszd,\nÉn feljövök érte a síri világból\nAz éj közepén, s oda leviszem azt,\nLetörleni véle könyűimet érted,\nKi könnyeden elfeledéd hivedet,\nS e szív sebeit bekötözni, ki téged\nMég akkor is, ott is, örökre szeret!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Petőfi Sándor összes versei (MEK 01006), eredeti helyesírással"
+    },
+    {
+      "title": "Az Alföld",
+      "author": "Petőfi Sándor",
+      "authorDied": 1849,
+      "text": "Mit nekem te zordon Kárpátoknak\nFenyvesekkel vadregényes tája!\nTán csodállak, ámde nem szeretlek,\nS képzetem hegyvölgyedet nem járja.\n\nLenn az alföld tengersík vidékin\nOtt vagyok honn, ott az én világom;\nBörtönéből szabadúlt sas lelkem,\nHa a rónák végtelenjét látom.\n\nFelröpűlök ekkor gondolatban\nTúl a földön felhők közelébe,\nS mosolyogva néz rám a Dunától\nA Tiszáig nyúló róna képe.\n\nDélibábos ég alatt kolompol\nKis-Kunságnak száz kövér gulyája;\nDeleléskor hosszu gémü kútnál\nSzéles vályu kettős ága várja.\n\nMéneseknek nyargaló futása\nZúg a szélben, körmeik dobognak,\nS a csikósok kurjantása hallik\nS pattogása hangos ostoroknak.\n\nA tanyáknál szellők lágy ölében\nRingatózik a kalászos búza,\nS a smaragdnak eleven szinével\nA környéket vígan koszorúzza.\n\nIdejárnak szomszéd nádasokból\nA vadlúdak esti szürkületben,\nÉs ijedve kelnek légi útra,\nHogyha a nád a széltől meglebben.\n\nA tanyákon túl a puszta mélyén\nÁll magányos, dőlt kéményü csárda;\nLátogatják a szomjas betyárok,\nKecskemétre menvén a vásárra.\n\nA csárdánál törpe nyárfaerdő\nSárgul a királydinnyés homokban;\nOdafészkel a visító vércse,\nGyermekektől nem háborgatottan.\n\nOtt tenyészik a bús árvalyányhaj\nS kék virága a szamárkenyérnek;\nHűs tövéhez déli nap hevében\nMegpihenni tarka gyíkok térnek.\n\nMessze, hol az ég a földet éri,\nA homályból kék gyümölcsfák orma\nNéz, s megettök, mint halvány ködoszlop,\nEgy-egy város templomának tornya. -\n\nSzép vagy, alföld, legalább nekem szép!\nItt ringatták bölcsőm, itt születtem.\nItt borúljon rám a szemfödél, itt\nDomborodjék a sír is fölöttem.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Petőfi Sándor összes versei (MEK 01006), eredeti helyesírással"
+    },
+    {
+      "title": "A XIX. század költői",
+      "author": "Petőfi Sándor",
+      "authorDied": 1849,
+      "text": "Ne fogjon senki könnyelműen\nA húrok pengetésihez!\nNagy munkát vállal az magára,\nKi most kezébe lantot vesz.\nHa nem tudsz mást, mint eldalolni\nSaját fájdalmad s örömed:\nNincs rád szüksége a világnak,\nS azért a szent fát félretedd.\n\nPusztában bujdosunk, mint hajdan\nNépével Mózes bujdosott,\nS követte, melyet isten külde\nVezérül, a lángoszlopot.\nUjabb időkben isten ilyen\nLángoszlopoknak rendelé\nA költőket, hogy ők vezessék\nA népet Kánaán felé.\n\nElőre hát mind, aki költő,\nA néppel tűzön-vízen át!\nÁtok reá, ki elhajítja\nKezéből a nép zászlaját.\nÁtok reá, ki gyávaságból\nVagy lomhaságból elmarad,\nHogy, míg a nép küzd, fárad, izzad,\nPihenjen ő árnyék alatt!\n\nVannak hamis próféták, akik\nAzt hirdetik nagy gonoszan,\nHogy már megállhatunk, mert itten\nAz ígéretnek földe van.\nHazugság, szemtelen hazugság,\nMit milliók cáfolnak meg,\nKik nap hevében, éhen-szomjan,\nKétségbeesve tengenek.\n\nHa majd a bőség kosarából\nMindenki egyaránt vehet,\nHa majd a jognak asztalánál\nMind egyaránt foglal helyet,\nHa majd a szellem napvilága\nRagyog minden ház ablakán:\nAkkor mondhatjuk, hogy megálljunk,\nMert itt van már a Kánaán!\n\nÉs addig? addig nincs megnyugvás,\nAddig folyvást küszködni kell. -\nTalán az élet, munkáinkért,\nNem fog fizetni semmivel,\nDe a halál majd szemeinket\nSzelíd, lágy csókkal zárja be,\nS virágkötéllel, selyempárnán\nBocsát le a föld mélyibe.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Petőfi Sándor összes versei (MEK 01006), eredeti helyesírással"
+    },
+    {
+      "title": "Nemzeti dal",
+      "author": "Petőfi Sándor",
+      "authorDied": 1849,
+      "text": "Talpra magyar, hí a haza!\nItt az idő, most vagy soha!\nRabok legyünk, vagy szabadok?\nEz a kérdés, válasszatok! -\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!\n\nRabok voltunk mostanáig,\nKárhozottak ősapáink,\nKik szabadon éltek-haltak,\nSzolgaföldben nem nyughatnak.\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!\n\nSehonnai bitang ember,\nKi most, ha kell, halni nem mer,\nKinek drágább rongy élete,\nMint a haza becsülete.\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!\n\nFényesebb a láncnál a kard,\nJobban ékesíti a kart,\nÉs mi mégis láncot hordunk!\nIde veled, régi kardunk!\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!\n\nA magyar név megint szép lesz,\nMéltó régi nagy hiréhez;\nMit rákentek a századok,\nLemossuk a gyalázatot!\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!\n\nHol sírjaink domborulnak,\nUnokáink leborulnak,\nÉs áldó imádság mellett\nMondják el szent neveinket.\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Petőfi Sándor összes versei (MEK 01006), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Petőfi Sándor: Szeptember végén",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Petőfi Sándor* Szeptember végén *című versét! Mutassa be, hogyan kapcsolódik össze a tájkép és a lírai én helyzete, milyen szerepe van a vers idősíkjainak, és fogalmazza meg véleményét a zárlatról!*\n\nAki igazán szeret, előbb-utóbb arra is gondol, mi lesz a szerelemmel, ha ő már nem lesz. Petőfi Sándor 1847-ben, házasságuk első heteiben írta *Szeptember végén* című versét Szendrey Júliához. A boldog élethelyzet ellenére a költemény a mulandóságról és a halálon túli hűségről szól. Tézisem az, hogy a vers a természet évszakváltását az emberi élet egészére vetíti, és a jelen boldogságából a jövő bizonytalansága felé haladva jut el a halál után is érvényes szerelem igényéig.\n\nA vers első versszaka egy valóságos táj képével indul, de a kép kettős. A völgyben „Még nyílnak” a „kerti virágok”, a hegytetőt azonban már hó takarja. A „még” és a „már” ellentéte egyszerre mutatja a nyarat és a közelgő telet. A versszak második felében ugyanez az ellentét a lírai énre vonatkozik: a szívében még „lángsugarú nyár” van, de „sötét hajam őszbe vegyűl már”. A párhuzam teszi a tájat az emberi élet metaforájává: a természet évszakai az életkorokat jelentik. A szabályos ritmusú, keresztrímes sorok nyugodt, elmélkedő hangot adnak ennek a felismerésnek.\n\nA második versszak egy általános igazsággal indul: „Elhull a virág, eliramlik az élet...” Ezután a beszélő a feleségét szólítja meg, és a jövőre kérdez rá: megsiratja-e, ha ő hal meg előbb, és rábírhatja-e majd „egy ifju szerelme”, hogy elhagyja „az én nevemet”. Az idősík itt a jövő felé tolódik, a hang pedig szorongóbbá válik, mert a hűség már nem bizonyos, csak remélt.\n\nA harmadik versszak a vers csúcspontja. A lírai én azt kéri, hogy ha az özvegy egyszer eldobja „az özvegyi fátyolt”, akassza a fejfájára, ő pedig feljön érte „a síri világból”, hogy azzal törölje le könnyeit, és kösse be szíve sebeit. A kép romantikusan túlzó és megrendítő: a halál nem véget vet a szerelemnek, hanem próbára teszi. A zárósor („Még akkor is, ott is, örökre szeret!”) a szerelem végtelenségét állítja, a háromszor ismétlődő időhatározó pedig fokozással hangsúlyozza a halálon túli hűséget.\n\nA vers hangzása és mondatszerkezete is a jelentést szolgálja. Az első versszakban a „Még” és a „Már” szavak a sorok elején ismétlődnek, és ez az anafora szinte ritmikusan váltogatja a nyár és a tél, az ifjúság és az öregség képeit. A második versszakban a kijelentő mondatokat kérdések váltják fel, a harmadikban pedig egyetlen hosszú, feltételes mondat ível át a versszakon. A mondatok tehát a bizonyosságtól a kérdésen át a látomásig haladnak, ahogy a lírai én is a jelen nyugalmától a halál utáni jövő elképzeléséig jut el. Fontos az is, hogy a beszélő végig a feleségéhez szól: a vers párbeszéd-helyzete személyessé és bensőségessé teszi a nagy kérdéseket. A „hitvesem” megszólítás a házasság komolyságát és a hűség igényét előre jelzi, így a zárlat vallomása nem váratlan, hanem a vers egész menetéből következik.\n\nVéleményem szerint a zárlat azért erős, mert nem kéri számon a feleségen a hűséget, hanem a lírai én saját szerelmét mondja ki feltétel nélkülinek. A vers így a féltékenységből indul, de az önfeláldozó szeretet vallomásával zárul. Ma, amikor a kapcsolatok gyakran rövid életűek, ez az örök hűségről szóló vallomás különösen meggyőzőnek hat, mert nem tagadja le a halál és a változás tényét, hanem szembenéz velük."
+    },
+    {
+      "title": "A táj szerepe Petőfi Sándor költészetében",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, milyen szerepet tölt be a táj Petőfi Sándor költészetében! Elemzését legalább három, különböző időszakban írt versre alapozza!*\n\nA tájleírás régi hagyománya a költészetnek, Petőfi Sándornál azonban a táj soha nem csupán háttér. Az alföldi síkság, a folyó vagy az őszi kert nála mindig valamilyen értéket, érzést vagy gondolatot hordoz. Tézisem az, hogy Petőfi tájversei pályája során egyre gazdagabb jelentést kapnak: az *Az Alföld* (1844) a szabadság és a szülőföld vallomása, *A Tisza* (1847) a természet mögötti erőket mutatja meg, a *Szeptember végén* (1847) pedig a tájat az emberi élet metaforájává teszi.\n\n*Az Alföld* című versben a lírai én tudatosan választ a romantika kedvelt tájai és a saját szülőföldje között. A vers ellentéttel indul: a „zordon Kárpátok” fenyveseit csak bámulja, de nem szereti, igazi otthona az alföld „tengersík vidékin” van. A versszakok sorra veszik az alföldi élet képeit: a gulyát, a ménest, a tanyákat, a délibábot. A felsorolás egyszerre leíró és vallomásos, a táj pedig a végtelen tér és a szabadság jelképévé válik. A zárlatban a beszélő azt kéri, itt temessék el, vagyis az Alföld nemcsak szép táj, hanem az élet és a halál helye is.\n\n*A Tisza* három évvel később már nem egyszerű vallomás. A vers első része nyugodt nyári estét fest: a folyó szelíden kanyarog, a táj békés, a lírai én szemlélődő. A zárlatban azonban fordulat következik: a beszélő felidézi, milyen a Tisza tavaszi áradáskor, amikor a folyó elszabadulva pusztít. A két kép ellentéte azt mutatja, hogy a látszólag nyugodt természetben is ott rejlik egy hatalmas, megfékezhetetlen erő. Sok értelmező ezt a forradalom előtti társadalom jelképeként olvassa: a csendes nép is felkelhet.\n\nA *Szeptember végén* című versben a táj teljesen a lírai én belső világát fejezi ki. A völgyben még virágok nyílnak, a hegytetőn már hó van; ez a kettősség a költő életkorát és a halál közelségét jelenti. A táj itt már metafora: a természet évszakai az élet szakaszait jelölik, a tél a halál előképe. A tájleírásból így gondolati, szerelmi vers lesz, amelyben a halál utáni hűség kérdése kerül előtérbe.\n\nA tájversek nyelve is sokat elárul Petőfi szemléletéről. *Az Alföld* felsorolásai konkrétak és érzékletesek: hallani a kolompot, a csikósok kurjantását, látni a délibábot és a „kék gyümölcsfák” ormát. A költő nem válogat a „költőietlen” elemek között, a csárda, a betyár vagy a gyík ugyanolyan természetesen kerül a versbe, mint a róna végtelensége. Ez a népies szemlélet lényege: a hétköznapi, egyszerű világ is méltó a költészetre. *A Tisza* nyugodt képeit hosszabb, áradó mondatok festik meg, a zárlatban pedig a felfokozott jelzők és hasonlatok a pusztító erőt érzékeltetik. A *Szeptember végén* képei már kevésbé részletezők, inkább jelképesek: a virág, a hó, a fátyol mind a gondolatot hordozza. A nyelv tehát a leírástól a szimbolikus kifejezés felé halad, ahogy a tájversek jelentése is egyre mélyebb lesz.\n\nA három vers összevetéséből kiderül, hogy Petőfi tájköltészete egyre elvontabbá és egyre személyesebbé válik. Az *Az Alföld* még a szülőföld és a szabadság nyílt vallomása, *A Tisza* már a természet mögötti rejtett erőkre figyel, a *Szeptember végén* pedig az emberi élet egészét látja a tájban. Véleményem szerint ez a fejlődés jól mutatja, hogy Petőfi népies, egyszerűnek tűnő nyelve mögött mély gondolati tartalom van, és ezért tájversei ma is hatnak: nem egy vidéket mutatnak meg, hanem azt, hogyan tükröződik a táj az emberben."
+    }
+  ]
+}

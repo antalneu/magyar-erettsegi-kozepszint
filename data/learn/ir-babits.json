@@ -1,0 +1,152 @@
+{
+ "id": "ir-babits",
+ "goals": [
+  "Bemutatod Babits ars poeticájának változását legalább három pályaszakasz egy-egy művével.",
+  "Szembeállítod az In Horatium és A lírikus epilógja költői programját a kötet keretében.",
+  "Elemzed az Esti kérdés gondolatmenetét az este képétől a megválaszolhatatlan létkérdésekig.",
+  "Megindokolod, miért szellemi önéletrajz a Jónás könyve, és miért ószövetségi a története.",
+  "Elmondod szóban egy Babits-tétel vázlatát a pályaszakaszokkal, két művel és memoriterrel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Milyen volt Babits korai lírája a lecke szerint?",
+   "options": [
+    "népies, dalszerű, közvetlen",
+    "intellektuális, klasszicizáló",
+    "naturalista, szociografikus",
+    "avantgárd, szabadverses, laza"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint több irányzat hatott rá, de korai lírája elsősorban intellektuális és klasszicizáló.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik kép fejezi ki A lírikus epilógjában az énbe zártságot?",
+   "options": [
+    "a vak dió",
+    "a cethal gyomra",
+    "az alkonyi fátyol",
+    "a babérkoszorú"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a lírikus csak önmagáig jut, a vers képe szerint „vak dióként” zárva önmagába.",
+   "basis": "concepts[3]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit fogalmazz meg a módszer 2. lépése szerint egy Babits-versről?",
+   "options": [
+    "a vers keletkezésének pontos dátumát és helyét",
+    "a vers összes rímét és szótagszámát egy táblázatban",
+    "a vers gondolati alapkérdését, egy kérdő mondatban",
+    "a költő legfontosabb életrajzi adatait röviden"
+   ],
+   "answer": 2,
+   "explain": "Babits verseinek szinte mindig van filozófiai alapkérdése; a módszer szerint ezt egy kérdő mondatban kell megfogalmazni.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mit mintáznak az Esti kérdés hosszan hömpölygő mondatai a módszer szerint?",
+   "options": [
+    "az elmélkedés folyamatát",
+    "a háborús menetelés ritmusát",
+    "a tenger viharos hullámait",
+    "az ima megszokott rendjét"
+   ],
+   "answer": 0,
+   "explain": "A módszer szerint Babitsnál a forma gyakran jelentést hordoz: a hosszú mondatok az elmélkedés folyamatát követik.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Hogyan viszonyul egymáshoz a két keretvers a Levelek Iris koszorújából kötetben?",
+   "options": [
+    "a két vers ugyanazt a derűs programot ismétli meg",
+    "a záróvers a háború elleni tiltakozást fogalmazza meg",
+    "a záróvers kudarcként értékeli a nyitóvers vállalását",
+    "a nyitóvers panaszos, a záróvers magabiztos program"
+   ],
+   "answer": 2,
+   "explain": "Az In Horatium derűs program, A lírikus epilógja panaszos: a nyitóvers vállalását a záróvers kudarcként értékeli.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Milyen szerepe van az estének az Esti kérdésben a 2. példa szerint?",
+   "options": [
+    "a háborús pusztulás félelmetes jelképe",
+    "a befelé fordulás, az elmélkedés ideje",
+    "a szerelmes találkozás meghitt órája",
+    "a munkanap végi pihenés és mulatság"
+   ],
+   "answer": 1,
+   "explain": "Az este lágy fátyolként borul a világra, a lírai én elmélkedni kezd: a befelé fordulás napszaka.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3c",
+   "q": "Miért nevezik a Jónás könyvét szellemi önéletrajznak?",
+   "options": [
+    "mert Babits gyermekkorának eseményeit meséli el",
+    "mert a mű a tengeri utazásairól szóló napló",
+    "mert Babits benne a Nyugat történetét írja meg",
+    "mert Babits a saját megszólalási dilemmáját rejti bele"
+   ],
+   "answer": 3,
+   "explain": "A bibliai történet mögött Babits dilemmája áll: kötelessége-e a költőnek megszólalni a 30-as évek erőszakos világában.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Egy diák egymás után sorolja Babits ars poeticáit. Mi hiányzik a tételéből?",
+   "options": [
+    "a versek pontos sorainak száma",
+    "Babits összes fordításának listája",
+    "a fejlődés, a változás bemutatása",
+    "a Nyugat munkatársainak felsorolása"
+   ],
+   "answer": 2,
+   "explain": "A Babits-tétel lényege a fejlődés: elefántcsonttorony → kudarc → közösségi felelősség → prófétai küldetés.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Mi a javítás, ha valaki Babitsot csak „hideg, érthetetlen” formaművésznek mutatja be?",
+   "options": [
+    "Babits a háborútól erkölcsi és közösségi kérdésekben is szól",
+    "Babits valójában csak népies dalokat írt egész pályáján",
+    "Babits soha nem használt kötött versformát a verseiben",
+    "Babits csak prózát írt, verseket egyáltalán nem"
+   ],
+   "answer": 0,
+   "explain": "A korai versek valóban intellektuálisak, de a háborútól Babits erkölcsi kérdésekben is megszólal, kései versei pedig személyesek.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Hogyan állítja szembe a lecke Babitsot Kosztolányival?",
+   "options": [
+    "Babits inkább a homo aestheticus költője",
+    "Kosztolányi a prófétai szerep költője",
+    "Kosztolányi Babits tanára volt Pécsen",
+    "Babits inkább a homo moralis költője"
+   ],
+   "answer": 3,
+   "explain": "A kapcsolódások szerint Kosztolányi homo aestheticus-felfogásával szemben Babits az erkölcsi felelősség (homo moralis) költője.",
+   "basis": "literature.connections"
+  }
+ ]
+}

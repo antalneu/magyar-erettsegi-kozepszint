@@ -1,0 +1,152 @@
+{
+  "id": "ny-stiluseszkozok",
+  "goals": [
+    "Kiválasztod egy kiemelt versrészlethez a megadott listából a legpontosabb szóképet vagy alakzatot, ahogy az I. feladatlap irodalmi része kéri.",
+    "Megkülönbözteted a hasonlatot, a metaforát, a megszemélyesítést, a szinesztéziát, a metonímiát és a szinekdochét a döntési lépések alapján.",
+    "Megmagyarázod egy stíluseszköz funkcióját az „eszköz + idézet + jelentés + hatás” sablonnal, nem állsz meg a címkénél.",
+    "Elkülöníted az allegóriát a szimbólumtól, és felismered a gyakori alakzatokat (anafora, párhuzam, ellentét, halmozás, fokozás).",
+    "Felismered a verbális és a nominális stílust, valamint a körmondatot, és megnevezed a hatásukat."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "A lecke szerint mi a legfontosabb, amikor a II. feladatlapon egy költői képről írsz?",
+      "options": [
+        "Csak megnevezed az eszközt, a magyarázat felesleges.",
+        "Elmagyarázod, mit tesz hozzá a szöveg jelentéséhez.",
+        "Minél több képet felsorolsz, magyarázat nélkül.",
+        "A képet köznyelvre fordítod, és ott megállsz."
+      ],
+      "answer": 1,
+      "explain": "A II. feladatlapon és a szóbelin nem a címke, hanem az eszköz funkciójának magyarázata ér pontot.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mi az alapvető különbség a szókép és az alakzat között?",
+      "options": [
+        "A szókép csak versben, az alakzat csak prózában fordul elő.",
+        "A szókép mindig egy szó, az alakzat mindig egy egész versszak.",
+        "Az alakzat jelentésátvitel, a szókép a szavak elrendezése.",
+        "A szókép jelentésátvitel, az alakzat a szavak elrendezése."
+      ],
+      "answer": 3,
+      "explain": "A szókép a jelentés átvitelén alapul, az alakzat a szöveg elrendezésén, formáján: ismétlésen, felsoroláson, szembeállításon.",
+      "basis": "oneMinute[0]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "„Száz vitorla küzd a tengeren.” Melyik szókép ez, ha a vitorla a hajót jelenti?",
+      "options": [
+        "szinekdoché",
+        "szinesztézia",
+        "allegória",
+        "hasonlat"
+      ],
+      "answer": 0,
+      "explain": "A szinekdoché rész–egész cseréje: a vitorla a hajó része. Nincs benne viszonyítószó, érzékterület-kapcsolás vagy végigvitt képsor.",
+      "basis": "concepts[6]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mi jellemzi a körmondatot (periódust)?",
+      "options": [
+        "Rövid, tőmondatokból álló, pattogó ritmusú mondat.",
+        "Főnevekből álló, ige nélküli, állapotszerű leírás.",
+        "Első fele feszültséget kelt, második fele feloldja.",
+        "Versszakonként visszatérő, változatlan sor a versben."
+      ],
+      "answer": 2,
+      "explain": "A körmondat hosszú, gondosan megszerkesztett mondat: az első fele feszültséget kelt, a második feloldja. Ünnepélyes, retorikus hatású.",
+      "basis": "concepts[11]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A listában a metafora és a megszemélyesítés is szerepel, az idézetben emberi cselekvés van. Melyiket válaszd?",
+      "options": [
+        "a metaforát, mert az a tágabb fogalom",
+        "mindkettőt, mert egyformán igazak",
+        "a megszemélyesítést, mert pontosabb",
+        "a hasonlatot, mert kép van benne"
+      ],
+      "answer": 2,
+      "explain": "A megszemélyesítés a metafora fajtája. A módszer szerint emberi cselekvésnél a megszemélyesítés a pontosabb választás.",
+      "basis": "method (C) 3."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "„Mint tanár mondom, ez fontos.” Miért nem hasonlat ez?",
+      "options": [
+        "A mint itt állapothatározó, nincs benne kép.",
+        "Hasonlatban mindig -ként ragnak kell állnia.",
+        "Hasonlat csak verses szövegben fordulhat elő.",
+        "A mint után mindig metafora következik."
+      ],
+      "answer": 0,
+      "explain": "A módszer figyelmeztet: a mint nem mindig hasonlat. Itt állapothatározó, nincs benne összevetés, kép.",
+      "basis": "method (C) 4."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "„Ez a hír hideg zuhanyként érte.” Miért hasonlat ez a kidolgozott példa szerint?",
+      "options": [
+        "Két érzékterületet, a tapintást és a hallást kapcsolja össze.",
+        "A hely nevét használja az ott működő intézmény helyett.",
+        "Végigvitt képsor, amelynek minden eleme megfejthető.",
+        "A -ként rag viszonyító elemként kapcsolja össze a két dolgot."
+      ],
+      "answer": 3,
+      "explain": "A hasonlatban kitett viszonyító elem van: itt a -ként rag. A többi opció a szinesztézia, a metonímia és az allegória leírása.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "A Szeptember végén elemzett versszakában mi a még – már szópár szerepe?",
+      "options": [
+        "Hangutánzó szavak, amelyek a természet hangjait idézik fel.",
+        "A jelen törékenységét és a közelgő elmúlást állítják szembe.",
+        "Szinesztéziák, amelyek két érzékterületet kapcsolnak össze.",
+        "Allegória, amelyben minden elem az államot jelenti."
+      ],
+      "answer": 1,
+      "explain": "A kidolgozott példa szerint a még a jelen pillanat törékenységét hangsúlyozza, a már az ellenpontja. Ez az ellentétet készíti elő.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Egy diák a „Parlament döntött” kifejezést metaforának nevezi. Mi a helyes javítás?",
+      "options": [
+        "Metonímia, mert a hely és a testület összetartozik.",
+        "Hasonlat, mert az épület hasonlít a képviselőkre.",
+        "Szinesztézia, mert két érzékterületet kapcsol össze.",
+        "Allegória, mert végigvitt, megfejthető képsor."
+      ],
+      "answer": 0,
+      "explain": "Az épület nem hasonlít a képviselőkre, hanem ott ülésezik a testület. Ez érintkezés, tehát metonímia.",
+      "basis": "mistakes[1]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Melyik példa tartó–tartalom típusú metonímia?",
+      "options": [
+        "a ház elcsendesedett",
+        "vasat ragadott",
+        "megivott egy pohárral",
+        "a század ünnepelte"
+      ],
+      "answer": 2,
+      "explain": "A pohár a tartó, a benne lévő ital a tartalom. A ház térbeli, a vas anyagbeli, a század időbeli metonímia.",
+      "basis": "summary[3], concepts[5]"
+    }
+  ]
+}

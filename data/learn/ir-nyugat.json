@@ -1,0 +1,166 @@
+{
+  "id": "ir-nyugat",
+  "goals": [
+    "Elmondod a Nyugat alapadatait: alapítók, szerkesztők, a három nemzedék és a lap egyetlen mércéje.",
+    "Felismered egy versrészletben az impresszionizmus jegyeit (alkony, fény–árnyék, szinesztézia), és elkülöníted a szimbolizmustól.",
+    "Párosítod Juhász Gyula, Tóth Árpád és Karinthy Frigyes fő műveit a témájukkal és műfajukkal.",
+    "Értelmezed egy Nyugat-vers zárlatának hangulatát (pl. a Tiszai csönd kettős zárlatát) szöveghelyre hivatkozva.",
+    "Megindokolod, miért gondolkodó humor Karinthy humora, egy novella szerkezetének elemzésével."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi volt a Nyugat egyetlen mércéje a lecke szerint?",
+      "options": [
+        "A szerzők politikai hűsége",
+        "Az irodalmi érték",
+        "A nemzeti hagyomány őrzése",
+        "A népies stílus követése"
+      ],
+      "answer": 1,
+      "explain": "A Nyugat egyetlen szempontot ismert: az irodalmi értéket. Ezért kaphatott helyet benne több stílusirányzat is.",
+      "basis": "oneMinute[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "A Nyugat melyik nemzedékéhez tartozik József Attila?",
+      "options": [
+        "Az első nemzedékhez",
+        "A harmadik nemzedékhez",
+        "A második nemzedékhez",
+        "Egyikhez sem, ellenfele volt"
+      ],
+      "answer": 2,
+      "explain": "A második nemzedék (Szabó Lőrinc, Illyés, József Attila, Márai, Németh László) már a két világháború között indult.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Melyik kép szinesztézia az Esti sugárkoszorú lecke szerinti elemzésében?",
+      "options": [
+        "A fény illattá és csenddé szűrődik át",
+        "Az árnyékok ráborulnak az esti parkra",
+        "Az út hamuszürkévé válik az alkonyban",
+        "A kedves haján megcsillan az utolsó fény"
+      ],
+      "answer": 0,
+      "explain": "A szinesztézia különböző érzékterületeket kapcsol össze: a fény (látás) illattá és csenddé alakul. A többi kép csak látványt rögzít.",
+      "basis": "concepts[4]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mit jelent a rezignáció, Tóth Árpád lírájának alaphangja?",
+      "options": [
+        "Lázadó, harcos, forradalmi lelkesedést",
+        "Eksztatikus, ujjongó, mámoros életörömöt",
+        "Gúnyos, ironikus, fölényes távolságtartást",
+        "Lemondó, beletörődő, csendes fájdalmat"
+      ],
+      "answer": 3,
+      "explain": "A rezignáció lemondó, beletörődő, csendesen fájdalmas lelkiállapot; Tóth Árpád kedvelt szavai is ezt tükrözik (bús, fáradt, bágyadt).",
+      "basis": "concepts[5]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint melyik jegycsoport utal impresszionizmusra egy versrészletben?",
+      "options": [
+        "Rejtett, többértelmű jelképek, látomásos hang",
+        "Díszítő, ornamentális, burjánzó képek sora",
+        "Alkony, átmenetek, fény–árnyék, szinesztézia",
+        "Tárgyszerű társadalomrajz, hétköznapi alakok"
+      ],
+      "answer": 2,
+      "explain": "A módszer szerint az alkony, az átmenetek, a fény–árnyék játéka és a szinesztézia az impresszionizmus jegyei; a rejtett jelképek inkább a szimbolizmusra utalnak.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mit vizsgálj a módszer szerint Karinthy prózájában?",
+      "options": [
+        "A humor funkcióját, a mögötte álló komoly kérdést",
+        "A szonettforma szabályosságát és rímképletét",
+        "A tájleírások festői pontosságát és színeit",
+        "A népdalokból átvett fordulatok számát"
+      ],
+      "answer": 0,
+      "explain": "Karinthynál a nevetés mögött gyakran komoly kérdés áll (történelem, tudomány, kiszolgáltatottság), ezért a humor funkcióját kell keresni.",
+      "basis": "method"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Miért kettős (ambivalens) a Tiszai csönd zárlata?",
+      "options": [
+        "Mert egyszerre lázadás és nyílt harc",
+        "Mert egyszerre megnyugvás és lemondás",
+        "Mert egyszerre szerelem és féltékenység",
+        "Mert egyszerre utazás és kalandvágy"
+      ],
+      "answer": 1,
+      "explain": "A kikötés egyszerre béke (otthon vagyunk) és lemondás (a távolok már nem hívnak) – ez a vidéki elszigeteltség csendes beletörődése.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Mi bizonyul igaznak Az olasz fagylaltos végén?",
+      "options": [
+        "Az elbeszélő tudományos, lélektani magyarázata",
+        "Hogy B. operája nagy sikert aratott Padovában",
+        "Hogy a fagylaltos sosem harcolt a háborúban",
+        "A zeneszerző ösztönös, rossz előérzete"
+      ],
+      "answer": 3,
+      "explain": "A két rész egymásra vetülése megmutatja: a művész előérzete igaz volt, az elbeszélő lélektani magyarázata kevésnek bizonyult.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Melyik a helyes értelmezés Juhász Gyula Anna-verseiről?",
+      "options": [
+        "A viszonzatlan szerelem emlékké, eszménnyé válik",
+        "A boldog, beteljesült házasság ünneplései",
+        "Egy kitalált nőalak gúnyos, humoros paródiái",
+        "Politikai allegóriák, Anna a hazát jelképezi"
+      ],
+      "answer": 0,
+      "explain": "Az Anna-versekben a szerelem viszonzatlan, és idővel emlékké, eszménnyé válik; témájuk az idő és a múlandóság is.",
+      "basis": "mistakes[3]"
+    },
+    {
+      "step": 4,
+      "id": "s4b",
+      "q": "Miért hiba a Nyugatot egyetlen irányzat, például a szimbolizmus lapjának nevezni?",
+      "options": [
+        "Mert a lap csak realista prózát közölt",
+        "Mert a Nyugat kizárólag fordításokat adott ki",
+        "Mert több irányzat kapott benne helyet, a mérce a minőség",
+        "Mert a szimbolizmust a lap kifejezetten tiltotta"
+      ],
+      "answer": 2,
+      "explain": "A Nyugat a minőség lapja volt: szimbolizmus, impresszionizmus, szecesszió, klasszicizálás és realizmus is helyet kapott benne.",
+      "basis": "mistakes[0]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Melyik irány állt a lecke szerint a Nyugattal szemben?",
+      "options": [
+        "A Holnap nagyváradi köre",
+        "A nemzeti-konzervatív irány",
+        "A Nyugat harmadik nemzedéke",
+        "A francia szimbolisták köre"
+      ],
+      "answer": 1,
+      "explain": "A kapcsolódások szerint a Nyugattal szemben a nemzeti-konzervatív irány állt (Herczeg Ferenc); A Holnap Ady és Juhász szövetséges köre volt.",
+      "basis": "literature.connections"
+    }
+  ]
+}

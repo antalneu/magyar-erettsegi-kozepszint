@@ -1,0 +1,439 @@
+[
+ {
+  "id": "babits-mihaly--in-horatium",
+  "author": "babits-mihaly",
+  "title": "In Horatium",
+  "published": "1904 (kötetben: Levelek Iris koszorújából, 1909 – prológus)",
+  "genre": "lírai költemény – ars poetica",
+  "theme": "Horatius mértékletesség-eszményével szemben a folytonos változás és a soha meg nem elégedés programja; a költő a múzsák papja, aki új, sosem hallott verseket akar írni.",
+  "structure": "Kötetnyitó prológus; a beszélő előbb kizárja a „tömeget”, majd a beavatott befogadókhoz fordul, végül első személyben összegzi hitvallását; a záró koszorú-kép a hagyomány és az újítás egysége.",
+  "keys": [
+   "ars poetica, kötetnyitó prológus",
+   "vita Horatiusszal",
+   "változás, újdonság programja",
+   "a „szabad szolgájuk” oximoron: hagyomány és újítás"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "babits-mihaly--a-lirikus-epilogja",
+  "author": "babits-mihaly",
+  "title": "A lírikus epilógja",
+  "published": "1903 (kötetben: Levelek Iris koszorújából, 1909 – epilógus)",
+  "genre": "lírai költemény – ars poetica",
+  "theme": "A költő a mindenséget akarná versbe foglalni, de csak önmagáig jut: az énbe zártság (szolipszizmus) kudarcélménye.",
+  "structure": "A kötet záróverse, az *In Horatium* párverse; egyes szám első személyű, panaszos vallomás; központi kép a börtön és a „vak dió”.",
+  "keys": [
+   "ars poetica, kötetzáró epilógus",
+   "énbe zártság, megismerés korlátai",
+   "az *In Horatium* programjának kudarca",
+   "„a mindenséget vágyom versbe venni”"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "babits-mihaly--esti-kerdes",
+  "author": "babits-mihaly",
+  "title": "Esti kérdés",
+  "published": "1909 (kötetben: Herceg, hátha megjön a tél is!, 1911)",
+  "genre": "gondolati (filozófiai) költemény",
+  "theme": "Az esti szemlélődésből kinövő, megválaszolhatatlan kérdések a lét értelméről és céljáról.",
+  "structure": "Két nagy egység: az este hangulatos, képszerű leírása, majd a kérdések halmozása, amely a végtelen felé tágítja a verset; a lét paradoxona (a fű nő és elszárad).",
+  "keys": [
+   "este mint az elmélkedés napszaka",
+   "kérdések halmozása, paradoxon",
+   "létbizonytalanság",
+   "motívumos esszé: este/éjszaka"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "babits-mihaly--husvet-elott",
+  "author": "babits-mihaly",
+  "title": "Húsvét előtt",
+  "published": "1916 (felolvasva a Zeneakadémián, 1916 márciusában)",
+  "genre": "lírai költemény – háborúellenes vers",
+  "theme": "A háborúba belefáradt közösség békevágya; a költő kilép a magányból, és nyilvánosan az emberség és a béke mellett szól.",
+  "structure": "Fokozatosan felerősödő, sodró ritmusú szöveg, amely a háborús zaj és a vágyott béke ellentétére épül; a húsvét a feltámadás, megújulás reményét hordozza.",
+  "keys": [
+   "háborúellenes líra",
+   "közösségi megszólalás",
+   "húsvét: feltámadás, megújulás",
+   "kilépés az elefántcsonttoronyból"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_Babits"
+ },
+ {
+  "id": "babits-mihaly--fortissimo",
+  "author": "babits-mihaly",
+  "title": "Fortissimo",
+  "published": "1917 (kötetben: Nyugtalanság völgye, 1920)",
+  "genre": "lírai költemény – háborúellenes vers",
+  "theme": "A háború szenvedése közben a közönyös, „alvó” Istent kell felébreszteni, hogy véget vessen a pusztulásnak; a vers miatt vallás elleni vétség vádjával eljárás indult a költő ellen.",
+  "structure": "A cím zenei műszó (nagyon erősen): a vers egyre hangosabb felszólításokra épül; Isten-perlés, lázadó hang.",
+  "keys": [
+   "háborúellenes líra",
+   "Isten-perlés, alvó Isten",
+   "zenei cím: fortissimo",
+   "botrány és eljárás (1917)"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Babits_Mihály"
+ },
+ {
+  "id": "babits-mihaly--cigany-a-siralomhazban",
+  "author": "babits-mihaly",
+  "title": "Cigány a siralomházban",
+  "published": "1926 (kötetben: Az istenek halnak, az ember él, 1929)",
+  "genre": "lírai költemény – létösszegző ars poetica",
+  "theme": "Visszatekintés a költői pálya szakaszaira és költőszerepeire: a korai öncélú szépségkereséstől a háborúellenes hangon át a részvét és a panasz kifejezéséig.",
+  "structure": "Egyes szám első személyű pályaösszegzés; a cím képe (a halálraítélt, aki még utoljára muzsikál) a halálközelségben is szóló költőt idézi.",
+  "keys": [
+   "pályaösszegzés",
+   "költőszerepek változása",
+   "a költészet mint panasz és részvét",
+   "halálközelség"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "babits-mihaly--jonas-konyve",
+  "author": "babits-mihaly",
+  "title": "Jónás könyve",
+  "published": "1937–38 (Nyugat, 1938; könyvként 1939)",
+  "genre": "elbeszélő költemény",
+  "theme": "Az ószövetségi Jónás próféta története: a küldetés elől menekülő, majd azt vállaló ember; szellemi önéletrajz az értelmiség felelősségéről („vétkesek közt cinkos aki néma”).",
+  "structure": "Négy rész: menekülés és a hal gyomra – Ninive és a prófétálás kudarca – Jónás haragja – Isten tanítása a tök példázatával; páros rímű sorok, harmadik személyű elbeszélés, önirónia.",
+  "keys": [
+   "ószövetségi (nem újszövetségi!) forrás",
+   "prófétai költőszerep",
+   "értelmiségi felelősség",
+   "önirónia, szellemi önéletrajz"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "babits-mihaly--jonas-imaja",
+  "author": "babits-mihaly",
+  "title": "Jónás imája",
+  "published": "1939 (a Jónás könyve utóhangjaként)",
+  "genre": "lírai költemény – ima, ars poetica",
+  "theme": "A költő első személyben vállalja a prófétaszerepet: Isten (a Gazda) szavának hírnöke akar lenni, amíg ereje engedi.",
+  "structure": "Rövid, egyetlen nagy mondatfolyamba sűrített ima; a *Jónás könyvé*nek személyes, első személyű lezárása.",
+  "keys": [
+   "teljes azonosulás a prófétaszereppel",
+   "ima műfaj",
+   "Babits utolsó ars poeticája",
+   "a beszédmód: 3. személy → 1. személy"
+  ],
+  "lessons": [
+   "ir-babits"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/39.html"
+ },
+ {
+  "id": "kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai",
+  "author": "kosztolanyi-dezso",
+  "title": "A szegény kisgyermek panaszai",
+  "published": "1910",
+  "genre": "verseskötet (versciklus) – szerepversek",
+  "theme": "Egy érzékeny, szorongó kisgyermek nézőpontjából megjelenített világ: vidéki kisváros, családi emlékek, betegség, halálfélelem.",
+  "structure": "Rövid, hangulatfestő versek füzére; impresszionista képek (színek, hangok, illatok), a gyermeki nézőpontot a felnőtt emlékező tudat szűri.",
+  "keys": [
+   "szerepvers, gyermeki nézőpont",
+   "impresszionizmus",
+   "halálfélelem",
+   "emlékezés"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f13.htm"
+ },
+ {
+  "id": "kosztolanyi-dezso--boldog-szomoru-dal",
+  "author": "kosztolanyi-dezso",
+  "title": "Boldog, szomorú dal",
+  "published": "1917 (kötetben: Kenyér és bor, 1920)",
+  "genre": "lírai költemény (dal)",
+  "theme": "A polgári jólét és biztonság elérése mögött tátongó lelki hiány: a lírai én „itthon” van a világban, de már nem „otthon az égben”.",
+  "structure": "Kéttagú szerkezet: leltárszerű felsorolás (amit elért), majd fordulat a hiány felé; a cím oximoron.",
+  "keys": [
+   "oximoron a címben",
+   "polgári lét kettőssége",
+   "leltár – fordulat szerkezet",
+   "itthon – otthon ellentét"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/40.html"
+ },
+ {
+  "id": "kosztolanyi-dezso--hajnali-reszegseg",
+  "author": "kosztolanyi-dezso",
+  "title": "Hajnali részegség",
+  "published": "1933 (Számadás-ciklus, 1935)",
+  "genre": "lírai költemény – gondolati, létösszegző vers",
+  "theme": "Az álmatlan hajnali órán a csillagos ég látványa eksztatikus felismerést hoz: az élet ünnep, a lírai én egy ismeretlen Úr vendége volt a világban.",
+  "structure": "Beszélgető, kötetlen indítás (barát megszólítása) → az ablakból látott szemközti házak → a csillagos ég mint bál → gyermekkori emlék → számvetés; hosszú, hömpölygő mondatok, gazdag rímelés.",
+  "keys": [
+   "az élet értelme maga az élet",
+   "számvetés ötven év körül",
+   "éjszaka/hajnal, csillagos ég",
+   "a hétköznapitól a transzcendensig"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi"
+ },
+ {
+  "id": "kosztolanyi-dezso--halotti-beszed",
+  "author": "kosztolanyi-dezso",
+  "title": "Halotti beszéd",
+  "published": "1933 (Számadás-ciklus, 1935)",
+  "genre": "lírai költemény – gyászbeszéd-parafrázis",
+  "theme": "Egy hétköznapi ember halála: minden ember megismételhetetlen, „egyedüli példány”; a halál végleges, túlvilági vigasz nélkül.",
+  "structure": "A középkori *Halotti beszéd és könyörgés* kezdősorát idéző megszólítás; a halott apró szokásainak, emlékeinek felidézése; ünnepélyes, régies nyelvi elemek és modern mondanivaló.",
+  "keys": [
+   "intertextualitás: Halotti beszéd és könyörgés",
+   "az ember egyszerisége",
+   "transzcendencia hiánya",
+   "közösségi gyász – egyéni tragédia"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://mta.hu/data/dokumentumok/i_osztaly/1_Eloadasok_tara/Kosztolanyi_Ady_VeresA.pdf"
+ },
+ {
+  "id": "kosztolanyi-dezso--pacsirta",
+  "author": "kosztolanyi-dezso",
+  "title": "Pacsirta",
+  "published": "1924",
+  "genre": "regény (lélektani regény)",
+  "theme": "Egy vidéki (sárszegi) család élethazugsága: a szülők szeretik, de titkon tehernek érzik csúnya, magányos, vénlány lányukat, Pacsirtát; amikor egy hétre elutazik, rádöbbennek elfojtott vágyaikra.",
+  "structure": "Rövid időtartam (egy hét) köré szerkesztett regény; a szülők felszabadult napjai és a lány visszatérése; lélektani ábrázolás, finom irónia.",
+  "keys": [
+   "élethazugság",
+   "kisvárosi (Sárszeg) világ",
+   "szeretet és teher kettőssége",
+   "lélektani realizmus"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f13.htm"
+ },
+ {
+  "id": "kosztolanyi-dezso--edes-anna",
+  "author": "kosztolanyi-dezso",
+  "title": "Édes Anna",
+  "published": "1926 (előtte folytatásokban a Nyugatban)",
+  "genre": "regény (lélektani regény)",
+  "theme": "A mintacseléd Édes Anna egy éjszaka megöli gazdáit, Vizyéket: a gyilkosság okai a megalázottság, a szeretethiány, az elszigeteltség és az elfojtás; társadalom- és lélekrajz.",
+  "structure": "Keret: a Tanácsköztársaság bukása (1919, Kun Béla menekülése) és az azt követő évek; Anna szolgálata Vizyéknél, Jancsi csábítása, az estély utáni gyilkosság, a tárgyalás (Moviszter doktor védőbeszéde).",
+  "keys": [
+   "lélektani motiváció, tudattalan",
+   "úr–cseléd viszony embertelensége",
+   "Moviszter doktor: a humánum mércéje",
+   "történelmi háttér: 1919"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/40.html"
+ },
+ {
+  "id": "kosztolanyi-dezso--esti-kornel",
+  "author": "kosztolanyi-dezso",
+  "title": "Esti Kornél",
+  "published": "1933/1934",
+  "genre": "novellafüzér (novellaciklus)",
+  "theme": "Az író alteregójának, Esti Kornélnak kalandjai, utazásai, emlékei; az író szabadabb, kalandosabb, felelőtlenebb énje szólal meg.",
+  "structure": "Önálló, de összefüggő fejezetek (novellák); az elsőben az író és hasonmása találkozik; játékos nyelvi bravúrok, irónia (pl. a bolgár kalauzzal folytatott beszélgetés).",
+  "keys": [
+   "alteregó, hasonmás",
+   "játék és nyelv",
+   "irónia",
+   "a modern próza előfutára"
+  ],
+  "lessons": [
+   "ir-kosztolanyi"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi"
+ },
+ {
+  "id": "jozsef-attila--tiszta-szivvel",
+  "author": "jozsef-attila",
+  "title": "Tiszta szívvel",
+  "published": "1925",
+  "genre": "lírai költemény (dal)",
+  "theme": "A mindenből kifosztott, gyökértelen fiatal lázadó dacos vallomása; a vers miatt Horger Antal kizárta a tanári pályáról.",
+  "structure": "Négy rövid versszak páros rímekkel; tagadó felsorolás („nincsen apám, se anyám…”), majd a lázadás és a bűn lehetőségének felvetése; népdalszerű egyszerűség.",
+  "keys": [
+   "lázadás, gyökértelenség",
+   "Villon-hagyomány",
+   "a szegedi kizárás",
+   "népdalszerű forma"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+ },
+ {
+  "id": "jozsef-attila--kulvarosi-ej",
+  "author": "jozsef-attila",
+  "title": "Külvárosi éj",
+  "published": "1932 (azonos című kötet)",
+  "genre": "lírai költemény – táj- és szociális líra",
+  "theme": "Az éjszakai külváros képein át a proletárlét kilátástalansága; a táj egyben társadalmi és lelki állapot.",
+  "structure": "Lassan sötétedő, éjszakába forduló képsor: udvar, gyárak, kocsma, a szegények otthonai; tárgyias, pontos képek, szorongató hangulat.",
+  "keys": [
+   "tájlíra és szociális líra egysége",
+   "éjszaka mint létállapot",
+   "tárgyias képalkotás",
+   "motívumos esszé: éjszaka, külváros"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+ },
+ {
+  "id": "jozsef-attila--oda",
+  "author": "jozsef-attila",
+  "title": "Óda",
+  "published": "1933",
+  "genre": "óda (szerelmi költemény)",
+  "theme": "A szerelem kozmikus méretűvé tágul: a kedves teste, lénye az egész világegyetemet tükrözi; testi és lelki egység.",
+  "structure": "Hat számozott rész: a természeti helyzet (sziklafal, nyár) → a szerelem megvallása → a kedves testének „belső” világa → a beteljesülés vágya; a hatodik, záró rész a *Mellékdal*.",
+  "keys": [
+   "szerelem mint kozmikus élmény",
+   "óda műfaj",
+   "test és világegyetem",
+   "Mellékdal mint zárlat"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Attila_J%C3%B3zsef"
+ },
+ {
+  "id": "jozsef-attila--remenytelenul",
+  "author": "jozsef-attila",
+  "title": "Reménytelenül (Lassan, tűnődve)",
+  "published": "1933",
+  "genre": "lírai költemény – gondolati vers",
+  "theme": "A reménytelenség, a kiábrándulás tudomásulvétele: az ember végül egy sivár, homokos, vizes síkra ér, ahol már nincs mit remélni.",
+  "structure": "Az általános emberi tapasztalattól (az ember végül…) a személyes állapotig; a tájkép (sík, homok) lelki állapotot fejez ki; csendes, tűnődő hangnem.",
+  "keys": [
+   "táj mint lelkiállapot",
+   "reménytelenség, belenyugvás",
+   "általános → személyes",
+   "éjszaka-motívum"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+ },
+ {
+  "id": "jozsef-attila--eszmelet",
+  "author": "jozsef-attila",
+  "title": "Eszmélet",
+  "published": "1933–34",
+  "genre": "gondolati költemény (versciklus)",
+  "theme": "A felnőtté válás és a világ megismerésének folyamata: rend és szabadság, törvény és egyén, a társadalmi kötöttségek felismerése.",
+  "structure": "Számozott, rövid strófákból álló ciklus; minden rész egy-egy gondolati felismerés, sűrített, aforisztikus képekkel.",
+  "keys": [
+   "gondolati líra",
+   "rend és szabadság",
+   "felnőtté válás, eszmélés",
+   "éjszaka, külváros képei"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_a-j.htm"
+ },
+ {
+  "id": "jozsef-attila--mama",
+  "author": "jozsef-attila",
+  "title": "Mama",
+  "published": "1934",
+  "genre": "lírai költemény",
+  "theme": "Gyermekkori emlék a dolgozó (mosó, teregető) anyáról; a figyelemre vágyó gyermek és a túlterhelt anya; a felnőtt fiú utólagos megértése.",
+  "structure": "Emlékező indítás → az emlékjelenet (a padlásra induló anya) → mitizáló zárókép: az anya óriássá nő, haja az égen lebben, kékítőt old az ég vizében.",
+  "keys": [
+   "anya-motívum",
+   "szegénység, szeretethiány",
+   "mitizálás, kozmikus kép",
+   "emlékezés"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+ },
+ {
+  "id": "jozsef-attila--a-dunanal",
+  "author": "jozsef-attila",
+  "title": "A Dunánál",
+  "published": "1936",
+  "genre": "óda (közösségi, gondolati óda)",
+  "theme": "A folyó partján ülő költő a személyes emlékezéstől az ősökön át a népek közös jövőjéig jut: a múlt harcait az emlékezés békévé oldja, a közös dolgaink rendezése a mi feladatunk.",
+  "structure": "Három rész: I. személyes élmény (rakodópart, dinnyehéj, anyai emlék) – II. az ősök a lírai énben – III. közösségi-történelmi feladat; a Duna az idő és az egység jelképe.",
+  "keys": [
+   "személyes → történelmi → közösségi ív",
+   "Duna: idő, összekötő jelkép",
+   "emlékezés és megbékélés",
+   "óda műfaj"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_a-j.htm"
+ },
+ {
+  "id": "jozsef-attila--szuletesnapomra",
+  "author": "jozsef-attila",
+  "title": "Születésnapomra",
+  "published": "1937",
+  "genre": "lírai költemény – ironikus számvetés",
+  "theme": "A harminckét éves költő játékos-keserű számvetése; visszautal a szegedi kizárásra, és vállalja, hogy egész népének tanítója lesz – nem iskolai keretek között.",
+  "structure": "Rövid versszakok, két hosszabb és két kétszótagos sorral (csecse – becse); a zárás a „taní- / tani!” szótagolással játékosan hangsúlyos.",
+  "keys": [
+   "számvetés, ironikus hangnem",
+   "a *Tiszta szívvel*-ügy felidézése",
+   "költőszerep: a nép tanítója",
+   "rím- és sortörés-játék"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+ }
+]

@@ -1,0 +1,415 @@
+{
+ "id": "ir-poetika",
+ "title": "Műnemek, műfajok, verstan és poétikai alapfogalmak",
+ "topic": "ir-t9",
+ "overview": {
+  "goal": "Megtanulod biztosan felismerni a három műnemet és a legfontosabb műfajokat, kiismered a magyar költészet három verselési rendszerét (időmértékes, ütemhangsúlyos, szimultán) és a szabadverset, be tudod jelölni a szótagok hosszúságát, felírod egy versszak rímképletét, és megnevezed a gyakori strófaszerkezeteket (szonett, tercina, Balassi-strófa, Zrínyi-strófa, disztichon, szapphói strófa). Közben megtanulod a műelemzés alapfogalmait is (lírai én, beszédhelyzet, motívum, toposz, kompozíció), hogy pontosan, szaknyelven tudj fogalmazni.",
+  "examUse": "- **Írásbeli I. – irodalmi feladatlap (20 pont):** a vizsgaleírás szerint verstani ismereteket *felismerés szintjén* kérnek, és szinte minden feladatlapon van műnemi-műfaji kérdés. A 2024–2026-os feladatlapokon például ilyen típusok fordultak elő:\n  - műfaj megnevezése meghatározás alapján (eposz, dal, szonett);\n  - egy idézett részlet verselési rendszerének és műfajának kiválasztása táblázatból;\n  - annak eldöntése, melyik részlet tercina, és a rímképlet felírása;\n  - művek és műfajok besorolása műnemek szerint;\n  - egy strófaszerkezet azonosítása a rímképletéből (aab ccb ddb → Balassi-strófa).\n- **Írásbeli II.:** a műértelmező szövegben a forma (versforma, rím, strófa, kompozíció) értelmező bemutatása tartalmi pontot ér – nem elég megnevezni, meg kell mutatni, mit tesz hozzá a jelentéshez.\n- **Szóbeli:** a fogalmak pontos használata a nyelvi minőség és a tárgyi tudás része.",
+  "prereq": []
+ },
+ "concepts": [
+  {
+   "term": "műnem",
+   "def": "Az irodalmi művek három alapvető csoportja a megszólalás módja szerint. **Líra:** az érzelmek, gondolatok, hangulatok közvetlen kifejezése, középpontjában a lírai én áll. **Epika:** történetet mond el egy elbeszélő; a cselekmény múlt időben, időrendben vagy visszatekintésekkel bomlik ki. **Dráma:** színpadra szánt mű, amelyben a szereplők párbeszédei és tettei viszik előre a cselekményt, elbeszélő nélkül (csak szerzői utasítások vannak)."
+  },
+  {
+   "term": "lírai műfajok",
+   "def": "**Dal:** rövid, egyszerű szerkezetű vers egynemű érzéssel, hangulattal; az egyik legősibb lírai műfaj. **Óda:** emelkedett hangú, magasztos tárgyú (haza, szabadság, eszmék) ünnepélyes vers. **Himnusz:** istenséghez szóló dicsőítő, könyörgő ének. **Elégia:** mérsékelten fájdalmas, veszteségen, elmúláson merengő vers. **Epigramma:** rövid, tömör, csattanóra kifutó vers, eredetileg sírfelirat; gyakran disztichonban. **Rapszódia:** szenvedélyes, csapongó, hangulatváltásokkal teli vers. **Episztola:** verses levél, általában megszólított személlyel. Az *ars poetica* (költői hitvallás) **téma, nem műfaj**: lehet óda, elégia vagy dal is."
+  },
+  {
+   "term": "epikai műfajok",
+   "def": "**Eposz:** verses nagyepika, kiemelkedő hős egy közösség sorsát eldöntő tetteiről, isteni beavatkozással és eposzi kellékekkel (invokáció, propozíció, *in medias res* kezdés, enumeráció, állandó jelző, eposzi hasonlat). **Elbeszélő költemény:** verses epika, de kötetlenebb, rendszerint csodás elemek és eposzi kellékek nélkül. **Regény:** prózai nagyepika, sok szereplővel, szövevényes cselekménnyel. **Novella:** rövid prózai mű, kevés szereplő, egy szál, gyakran váratlan fordulat. **Anekdota:** csattanós, rövid történet egy esetről. **Legenda:** szentek életéről szóló elbeszélés. **Fabula (állatmese):** állatszereplős, tanulsággal záruló rövid történet."
+  },
+  {
+   "term": "drámai műfajok és átmeneti műfajok",
+   "def": "**Tragédia:** a hős értékes, de bukásra ítélt küzdelme; a végkifejlet katasztrófa. **Komédia (vígjáték):** emberi gyengeségeket nevetségessé tevő, jó véggel záruló dráma. **Drámai költemény:** filozófiai kérdéseket felvető, inkább olvasásra szánt verses dráma. **Színmű:** komoly hangú dráma, nem feltétlenül tragikus véggel. Vannak **átmeneti (vegyes műnemű)** műfajok is: a **ballada** egyszerre lírai, epikai és drámai – Greguss Ágost meghatározásával „tragédia dalban elbeszélve”: sűrített, szaggatott, párbeszédes, homályban hagyott cselekmény."
+  },
+  {
+   "term": "időmértékes verselés",
+   "def": "Az ókori görög-latin hagyományból átvett verselési rendszer, amelyben a ritmust a **hosszú (–) és rövid (∪) szótagok** szabályos váltakozása adja. Egy szótag **hosszú**, ha a magánhangzója hosszú (*á, é, í, ó, ő, ú, ű*), vagy ha rövid magánhangzóját **két vagy több mássalhangzó** követi (akár a következő szó elején is). A kettős betűk (*cs, gy, ly, ny, sz, ty, zs*) **egy** mássalhangzót jelölnek, a duplázott betű (*ssz, tt*) viszont kettőt. A sor utolsó szótagja közömbös (hosszúnak is, rövidnek is vehető). Egy rövid szótag = 1 mora, egy hosszú = 2 mora."
+  },
+  {
+   "term": "versláb",
+   "def": "Az időmértékes vers legkisebb ritmikai egysége, hosszú és rövid szótagok meghatározott csoportja. **Jambus:** ∪ – (emelkedő). **Trocheus:** – ∪ (ereszkedő, a jambus fordítottja). **Spondeus:** – –. **Daktilus:** – ∪ ∪ (ereszkedő, 4 mora). **Anapesztus:** ∪ ∪ –. **Choriambus:** – ∪ ∪ – (jambikus ütemet is helyettesíthet). **Pirrichius:** ∪ ∪. Az azonos mora-értékű lábak helyettesíthetik egymást: például a spondeus (– –) a daktilust (– ∪ ∪), mert mindkettő 4 mora."
+  },
+  {
+   "term": "hexameter, pentameter, disztichon",
+   "def": "**Hexameter:** hat verslábból álló daktilikus sor; az első négy láb daktilus vagy spondeus, az ötödik többnyire daktilus, a hatodik spondeus vagy trocheus. Homérosz eposzainak versformája. **Pentameter:** két félsorból áll (– ∪ ∪ | – ∪ ∪ | – ‖ – ∪ ∪ | – ∪ ∪ | –), a második félsorban nem állhat spondeus. **Disztichon:** egy hexameter + egy pentameter párosa; az epigrammák és elégiák klasszikus formája. Vigyázz: a disztichon **két sor**, nem két versszak."
+  },
+  {
+   "term": "ütemhangsúlyos verselés",
+   "def": "A magyar népköltészetből eredő rendszer, amelyben a ritmust a **hangsúlyos szótaggal kezdődő ütemek** és a **szótagszám** adja; a szótagok hossza nem számít. A sorokat **ütemekre** tagoljuk, és a szótagszámot ütemenként felírjuk (pl. 4 | 4). A **felező nyolcas** két négyszótagos ütemből áll (4 | 4), a legszabályosabb régi magyar sorfajta. A **felező tizenkettes** két hatszótagos félsorra oszlik (6 | 6, gyakran 3 3 | 3 3 tagolással) – ez a régi magyar epika (históriás ének, Zrínyi, Arany *Toldi*ja) sora. Rímes, gyakran páros vagy bokorrímes."
+  },
+  {
+   "term": "szimultán verselés és szabadvers",
+   "def": "**Szimultán verselés:** ugyanaz a vers *egyszerre* két rendszer szerint is szabályos – időmértékes lejtése (pl. jambikus vagy trochaikus) és ütemhangsúlyos tagolódása is kimutatható. A 19. század magyar költészetében gyakori. **Szabadvers:** sem kötött szótagszám, sem szabályos időmérték vagy ütemrend nincs benne; ritmusát a mondatok tagolódása, ismétlések, párhuzamok, sorhosszúság-váltások adják. Figyelj: attól, hogy egy vers rímtelen, még nem szabadvers (az időmértékes antik versek is rímtelenek)."
+  },
+  {
+   "term": "rím és rímképlet",
+   "def": "A **rím** a sorvégi szavak hangzásbeli egyezése. **Tiszta rím:** a magánhangzók és a mássalhangzók is egyeznek (*ház – száz*). **Asszonánc (magánhangzó-rím):** csak a magánhangzók egyeznek (*hajnal – angyal*). **Ragrím:** azonos toldalék adja (*elmével – versével*). **Belső rím:** soron belül. A **rímképlet** betűkkel jelöli a rímek rendjét: **páros rím** aabb, **keresztrím** abab, **ölelkező rím** abba, **bokorrím** aaaa, **félrím** xaxa (csak a páros sorok rímelnek). Rímtelen sort x-szel jelölünk."
+  },
+  {
+   "term": "strófaszerkezetek",
+   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Szapphói strófa:** három szapphói tizenegyes (– ∪ – – – ∪ ∪ – ∪ – –) és egy rövid **adoniszi sor** (– ∪ ∪ – –). **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
+  },
+  {
+   "term": "poétikai alapfogalmak: lírai én, beszédhelyzet, motívum, toposz, kompozíció",
+   "def": "**Lírai én:** a versben megszólaló beszélő – nem azonos automatikusan a szerzővel. **Beszédhelyzet:** ki beszél, kihez (megszólított, önmegszólítás, közösség), milyen helyzetben, milyen hangnemben. **Motívum:** a műben (vagy egy életműben) visszatérő, jelentést hordozó elem (kép, tárgy, helyzet). **Toposz:** a hagyományban sokszor ismétlődő, közhellyé vált motívum vagy gondolat (pl. az élet mint utazás, a világ mint színház). **Kompozíció:** a mű felépítése (pl. keretes szerkezet, ellentétekre épülő szerkezet, fokozás). **Refrén:** szakaszonként visszatérő sor vagy sorcsoport. **Enjambement (áthajlás):** a mondat átnyúlik a következő sorba."
+  }
+ ],
+ "method": "**1. Műnem és műfaj meghatározása – kérdéssor**\n\n1. **Van-e történet és elbeszélő?** Ha igen → epika. Ha csak párbeszéd és szerzői utasítás → dráma. Ha egy beszélő érzéseit, gondolatait halljuk → líra.\n2. **Mekkora és milyen formájú?** Verses nagyepika közösségi hőssel, csodás elemekkel → eposz; verses, de „földhözragadtabb” → elbeszélő költemény; rövid próza egy fordulattal → novella.\n3. **Milyen a hangnem és a tárgy?** Magasztos → óda / himnusz; fájdalmas, merengő → elégia; csattanós, rövid → epigramma; egyszerű, egy érzés → dal.\n4. **Vegyes jegyek?** Ha történet van, de lírai sűrítéssel és párbeszédes, drámai jelenetekkel → ballada.\n\n**2. Időmértékes sor elemzése (skandálás)**\n\n1. **Szótagold** a sort, a szóhatárokon átlépve (a mássalhangzó a következő szó elejéhez is számít!).\n2. Minden szótag fölé írd fel: hosszú (–) vagy rövid (∪). Kérdezd meg: hosszú a magánhangzó? Ha nem, követi-e két mássalhangzó? (*gy, sz, ny* = egy mássalhangzó; *ssz* = kettő.)\n3. **Bontsd verslábakra** a sor végéről visszafelé is ellenőrizve (a hexameter vége mindig – ∪ ∪ | – –/– ∪).\n4. **Nevezd meg** a sort (hexameter, pentameter, jambikus sor, szapphói sor) és a strófát.\n\n**3. Ütemhangsúlyos sor elemzése**\n\n1. Számold meg a szótagokat soronként.\n2. Keresd meg a **sormetszetet** (ahol a sor „kettéválik”), és jelöld az ütemeket: pl. *6 | 6* vagy *4 | 3*.\n3. Nevezd meg: felező nyolcas (4 | 4), felező tizenkettes (6 | 6) stb.\n\n**4. Rímképlet felírása**\n\n1. Az első sorvég kapja az *a* betűt; minden vele rímelő sorvég is *a*.\n2. Az első **új** hangzású sorvég *b*, és így tovább. Rímtelen sor: *x*.\n3. Ismerd fel a mintát: aabb páros, abab kereszt, abba ölelkező, aaaa bokor, aba bcb tercina, aab ccb ddb Balassi-strófa.\n\n**5. A forma értelmezése (II. feladatlapon ez ér pontot!)**\n\n- Kérdezd meg: **miért ez a forma?** Az antik versforma klasszicizáló, ünnepélyes hatású; a felező tizenkettes a régi magyar epikai hagyományhoz köt; a szabadvers a kötöttségek oldását, a modern élményt jelezheti; a refrén a hangulatot erősíti, keretet ad.\n- A fogalmat mindig **szöveghellyel** együtt használd: „a bokorrím (aaaa) a négy sort egyetlen hangzásbeli egységgé forrasztja”.\n\n**Tipp:** a verstani fogalmakat a [[sz-muertelmezo-lira]] lecke elemzési sablonjában, a stíluseszközöket a [[ny-stiluseszkozok]] leckében gyakorolhatod tovább.",
+ "examples": [
+  {
+   "title": "1. Hexameter skandálása Kölcsey Huszt című epigrammájából",
+   "task": "Jelöld a szótagok hosszúságát, bontsd verslábakra, és nevezd meg a sorfajtát!\n\n> Messze jövendővel komolyan vess öszve jelenkort;\n— Kölcsey Ferenc: Huszt",
+   "solution": "**1. Szótagolás és hosszúság:**\n\n- *Mes* – hosszú (rövid *e*, de utána *ssz* = két mássalhangzó)\n- *sze* – rövid (az *e* után csak egy *j* jön)\n- *jö* – rövid\n- *ven* – hosszú (*n + d*)\n- *dő* – hosszú (hosszú *ő*)\n- *vel* – hosszú (*l + k*, a következő szó elejével együtt)\n- *ko* – rövid, *mo* – rövid (az *ly* egy mássalhangzó!)\n- *lyan* – hosszú (*n + v*), *vess* – hosszú\n- *ösz* – hosszú (*sz + v*), *ve* – rövid, *je* – rövid\n- *len* – hosszú, *kort* – sorvég (közömbös)\n\n**2. Verslábak:**\n\n– ∪ ∪ | – – | – ∪ ∪ | – – | – ∪ ∪ | – –\n\ndaktilus | spondeus | daktilus | spondeus | daktilus | spondeus\n\n**3. Megnevezés:** hat verslábú daktilikus sor, az ötödik láb daktilus, a hatodik spondeus → **hexameter**. A *Huszt* hexameter–pentameter párokból, azaz **disztichonokból** áll, műfaja **epigramma** (rövid, gondolati csattanóval záruló vers)."
+  },
+  {
+   "title": "2. A Szigeti veszedelem nyitóversszaka: verselés, rím, műfaj",
+   "task": "Határozd meg a részlet verselési rendszerét, sorfajtáját, rímképletét és strófaszerkezetét! Melyik műfajra jellemző a tartalma?\n\n> Én az ki azelőtt iffiu elmével\n> Játszottam szerelemnek édes versével,\n> Küszködtem Viola kegyetlenségével:\n> Mastan immár Mársnak hangassabb versével\n— Zrínyi Miklós: Szigeti veszedelem (1651)",
+   "solution": "- **Szótagszám:** minden sor 12 szótagos, és középen kettéválik: *Én az ki azelőtt | iffiu elmével* → **6 | 6**. Ez a **felező tizenkettes**, a régi magyar epika ütemhangsúlyos sora.\n- **Rímképlet:** *elmével – versével – kegyetlenségével – versével* → **aaaa, bokorrím**. A rímek **ragrímek** (az *-ével/-ével* toldalék adja őket).\n- **Strófa:** négy felező tizenkettes bokorrímmel = **Zrínyi-strófa**.\n- **Műfaj:** a beszélő szembeállítja korábbi szerelmes verseit (Viola) a mostani, „Mars” istenhez illő, harci témával – ez a **tárgymegjelölés (propozíció)** előkészítése, a következő versszak meg is nevezi: „Fegyvert, s vitézt éneklek”. A propozíció **eposzi kellék** → a mű **eposz** (és nem elbeszélő költemény!)."
+  },
+  {
+   "title": "3. Szapphói strófa Berzsenyinél",
+   "task": "Skandáld a versszak első és utolsó sorát! Milyen strófaszerkezet ez?\n\n> Partra szállottam. Levonom vitorlám.\n> A szelek mérgét nemesen kiálltam.\n> Sok Charybdis közt, sok ezer veszélyben\n> Izzada orcám.\n— Berzsenyi Dániel: Osztályrészem",
+   "solution": "**Első sor:** *Part* (–: *r + t*) *ra* (∪: csak *sz* követi, az egy hang) *szál* (–) *lot* (–: *tt*) *tam* (–: *m + L*) *Le* (∪) *vo* (∪) *nom* (–: *m + v*) *vi* (∪) *tor* (–) *lám* (–)\n\n– ∪ | – – | – ∪ ∪ | – ∪ | – – → trocheus, spondeus, daktilus, trocheus, spondeus = **szapphói tizenegyes** (11 szótag).\n\n**Utolsó sor:** *Iz* (–: *zz*) *za* (∪) *da* (∪) *or* (–) *cám* (–) → – ∪ ∪ | – – = **adoniszi sor** (daktilus + spondeus).\n\n**Strófa:** három hosszú szapphói sor + egy rövid adoniszi sor = **szapphói strófa** (a görög Szapphó nevét viseli, lásd [[ir-antik-biblia]]). Az antik forma a vers sztoikus, klasszikus nyugalmát erősíti: a hajós-kép (révbe érés, levont vitorla) az élet viharai utáni lemondó békét fejezi ki."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Az *ars poeticát* műfajként adja meg (pl. a táblázatban a „műfaj” oszlopba írja).",
+   "fix": "Az ars poetica **téma** (költői hitvallás). A műfaj lehet óda, elégia, dal, episztola stb. Ha műfajt kérdeznek, ezek közül válassz."
+  },
+  {
+   "mistake": "A *Szigeti veszedelmet* elbeszélő költeménynek, a *Toldit* vagy a *János vitézt* eposznak nevezi.",
+   "fix": "Eposz: közösségi sorsfordító hős, isteni beavatkozás, eposzi kellékek (Homérosz, Vergilius, Zrínyi). Elbeszélő költemény: verses epika eposzi kellékek és isteni gépezet nélkül (*Toldi*, *János vitéz*, *Jónás könyve*)."
+  },
+  {
+   "mistake": "A szótaghosszt a betűk számából állapítja meg: a *gy*-t vagy *sz*-t két mássalhangzónak veszi.",
+   "fix": "A kettős betű **egy** hangot jelöl, ezért *egy* mássalhangzó. Csak a duplázott betű (*ssz, ggy, tt*) vagy két különböző mássalhangzó teszi hosszúvá a rövid magánhangzós szótagot."
+  },
+  {
+   "mistake": "A rímképletnél minden versszakot újra *a*-val kezd, vagy a sorvégi szó *betűit* hasonlítja, nem a hangzását.",
+   "fix": "Egy versszakon belül sorban osztd ki a betűket; ha a feladat több strófát kér (pl. tercina: aba bcb cdc), a betűzés folytatódik. A rím **hangzás**: *ház – száz* rímel, akkor is, ha a betűk száma különbözik."
+  },
+  {
+   "mistake": "Minden rímtelen verset szabadversnek nevez.",
+   "fix": "Az antik (időmértékes) versformák is rímtelenek: a hexameter, disztichon, szapphói strófa kötött forma. Szabadvers az, amelyben nincs kötött szótagszám és szabályos ritmusrend sem."
+  },
+  {
+   "mistake": "A disztichont két versszaknak, a szonettet „négyversszakos versnek” írja le a sorszám nélkül.",
+   "fix": "Disztichon = **két sor** (hexameter + pentameter). Szonett = **14 sor**, petrarcai változatban 4 + 4 + 3 + 3 tagolással. A sorszám a meghatározás lényege."
+  }
+ ],
+ "summary": [
+  "A három műnem a líra, az epika és a dráma; a ballada vegyes műnemű (lírai, epikai és drámai jegyekkel).",
+  "Az ars poetica téma, nem műfaj; a lírai műfajok közül a leggyakoribb kérdés a dal, az óda, az elégia és az epigramma.",
+  "Az eposz és az elbeszélő költemény különbsége az eposzi kellékekben és a csodás elemekben (isteni beavatkozásban) van.",
+  "Időmértékes verselésben a hosszú és rövid szótagok váltakozása adja a ritmust; hosszú a szótag, ha hosszú a magánhangzója, vagy két mássalhangzó követi.",
+  "Ütemhangsúlyos verselésben a szótagszám és az ütemek tagolása számít (felező nyolcas: 4 | 4, felező tizenkettes: 6 | 6).",
+  "A disztichon hexameter + pentameter; a szapphói strófa három tizenegyes és egy adoniszi sor.",
+  "A rímképlet betűkkel jelöli a rímrendet: aabb páros, abab kereszt, abba ölelkező, aaaa bokorrím; aba bcb tercina, aab ccb ddb Balassi-strófa.",
+  "A formát mindig a jelentéssel összekötve kell bemutatni: mit erősít, mit hangsúlyoz a választott versforma."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Melyik meghatározás illik a *dal* műfajára?",
+    "options": [
+     "Emelkedett hangú, ünnepélyes vers magasztos tárgyról",
+     "Rövid, csattanós vers, amely eredetileg sírfelirat volt",
+     "Rövid, egyszerű vers egyetlen érzéssel, hangulattal",
+     "Szenvedélyes, csapongó vers sok hangulatváltással"
+    ],
+    "answer": 2,
+    "explain": "A dal az egyik legősibb lírai műfaj: egy érzést, hangulatot fejez ki egyszerű formában. Az első az óda, a második az epigramma, a negyedik a rapszódia."
+   },
+   {
+    "q": "Melyik versláb képlete – ∪ ∪?",
+    "options": [
+     "daktilus",
+     "jambus",
+     "anapesztus",
+     "trocheus"
+    ],
+    "answer": 0,
+    "explain": "A daktilus egy hosszú és két rövid szótag (4 mora). A jambus ∪ –, a trocheus – ∪, az anapesztus ∪ ∪ –."
+   },
+   {
+    "q": "Melyik szótagok hosszúak időmértékes szempontból a *vitorlám* szóban?",
+    "options": [
+     "csak a *lám*",
+     "mindhárom szótag",
+     "csak a *vi*",
+     "a *tor* és a *lám*"
+    ],
+    "answer": 3,
+    "explain": "A *vi* rövid (az *i* rövid, utána csak egy *t* áll). A *tor* hosszú, mert az *o*-t két mássalhangzó (*r + l*) követi; a *lám* hosszú, mert az *á* hosszú magánhangzó."
+   },
+   {
+    "q": "Milyen rímképlet jellemzi a tercinát?",
+    "options": [
+     "abab cdcd",
+     "aab ccb ddb",
+     "aba bcb cdc",
+     "aaaa bbbb"
+    ],
+    "answer": 2,
+    "explain": "A tercina háromsoros strófáinak középső sora adja a következő strófa keretrímét – így „fonódnak” egymásba. Az aab ccb ddb a Balassi-strófa, az aaaa a bokorrím (Zrínyi-strófa)."
+   },
+   {
+    "q": "Melyik állítás igaz a disztichonra?",
+    "options": [
+     "Két versszakból álló időmértékes vers",
+     "Egy hexameter és egy pentameter párosa",
+     "Két felező tizenkettes sor rímes párosa",
+     "Bokorrímes, négysoros ütemhangsúlyos strófa"
+    ],
+    "answer": 1,
+    "explain": "A disztichon két sor: hexameter + pentameter. Az epigramma és az elégia klasszikus formája (pl. Kölcsey: *Huszt*)."
+   },
+   {
+    "q": "Melyik műfaj tartozik a drámai műnembe?",
+    "options": [
+     "eposz",
+     "óda",
+     "novella",
+     "tragédia"
+    ],
+    "answer": 3,
+    "explain": "A tragédia drámai műfaj. Az eposz és a novella epikai, az óda lírai műfaj."
+   },
+   {
+    "q": "Mi a felező tizenkettes?",
+    "options": [
+     "Hat verslábból álló, daktilusokra épülő időmértékes sor",
+     "Tizenkét sorból álló, keresztrímes ütemhangsúlyos strófa",
+     "Tizenkét szótagos ütemhangsúlyos sor két hatszótagos félsorral",
+     "Tizenkét szótagos jambikus sor, sormetszet nélkül"
+    ],
+    "answer": 2,
+    "explain": "A felező tizenkettes (6 | 6) a régi magyar epika sora: Zrínyi *Szigeti veszedelem*e és Arany *Toldi*ja is ebben íródott. A hat verslábú daktilikus sor a hexameter."
+   },
+   {
+    "q": "Melyik kifejezés NEM műfajnév?",
+    "options": [
+     "ars poetica",
+     "elégia",
+     "epigramma",
+     "rapszódia"
+    ],
+    "answer": 0,
+    "explain": "Az ars poetica (költői hitvallás) téma: bármely lírai műfajban megjelenhet. A többi lírai műfaj."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Sorold be a műfajokat a megfelelő műnemhez! Egy műfaj kerüljön a vegyes műnemű csoportba is.\n\n*óda, novella, komédia, epigramma, eposz, tragédia, elégia, regény, ballada, fabula, drámai költemény, himnusz*",
+    "hints": [
+     "Kérdezd meg minden műfajnál: van-e elbeszélő? Párbeszéd viszi-e a cselekményt? Egy beszélő érzéseit halljuk?",
+     "A vegyes műnemű műfajt Greguss Ágost így határozta meg: „tragédia dalban elbeszélve”."
+    ],
+    "solution": "- **Líra:** óda, epigramma, elégia, himnusz\n- **Epika:** novella, eposz, regény, fabula\n- **Dráma:** komédia, tragédia, drámai költemény\n- **Vegyes műnemű:** ballada (lírai sűrítés + epikai történet + drámai párbeszédek)"
+   },
+   {
+    "level": "alap",
+    "prompt": "Írd fel a rímképletet, és nevezd meg a rímelés módját!\n\n> Minden Egész eltörött,\n> Minden láng csak részekben lobban,\n> Minden szerelem darabokban,\n> Minden Egész eltörött.\n— Ady Endre: Kocsi-út az éjszakában",
+    "hints": [
+     "Az első sorvég: *eltörött* = a. Hol tér vissza ugyanez a hangzás?",
+     "A *lobban – darabokban* pár egymás mellett áll, a két *eltörött* közrefogja."
+    ],
+    "solution": "**Rímképlet: abba** – ez **ölelkező rím**: a két *a* sor „átöleli” a két *b* sort. Itt az *a* rím azonos szó ismétlése (az első sor a negyedikben visszatér), ami **keretet** ad a versszaknak: a széttöredezettségről szóló állítás bezárja a strófát, nincs belőle kiút. Az anafora (*Minden… Minden…*) tovább erősíti a hatást."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Kölcsey *Huszt*jának záró sorpárja következik. Az első sort az 1. kidolgozott példában már skandáltad (hexameter). Skandáld a második sor **első félsorát** (a kettőspontig), és nevezd meg a sorpár versformáját!\n\n> Messze jövendővel komolyan vess öszve jelenkort;\n> Hass, alkoss, gyarapíts: s a haza fényre derűl!\n— Kölcsey Ferenc: Huszt",
+    "hints": [
+     "Szótagold: *Hass – al – koss – gya – ra – píts*. Melyik szótag magánhangzóját követi két mássalhangzó?",
+     "A *gy* és az *r* után magánhangzó jön – ezek a szótagok rövidek.",
+     "A pentameter félsora: két versláb + egy hosszú szótag (– ∪ ∪ | – ∪ ∪ | –, az első láb helyén spondeus is állhat)."
+    ],
+    "solution": "**Az első félsor skandálása:**\n\n- *Hass* – hosszú (*ss*), *al* – hosszú (*l + k*) → **spondeus** (– –)\n- *koss* – hosszú (*ss*), *gya* – rövid (*a* + egy *r*), *ra* – rövid (*a* + egy *p*) → **daktilus** (– ∪ ∪)\n- *píts* – hosszú (hosszú *í*) → a félsort záró **egy hosszú szótag**, utána **sormetszet**.\n\nKéplet: – – | – ∪ ∪ | – ‖ … Ez a **pentameter** első fele (két „láb” és fél). A második félsorban szabály szerint két daktilus és egy záró szótag áll.\n\n**Versforma:** hexameter + pentameter = **disztichon**. A *Huszt* egyetlen gondolati csattanóra fut ki („Hass, alkoss, gyarapíts”), ezért műfaja **epigramma**."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Döntsd el, melyik részlet tercina, és írd fel a rímképletét! Indokold, miért nem tercina a másik!\n\n**A)**\n\n> Az emberélet útjának felén\n> egy nagy sötétlő erdőbe jutottam,\n> mivel az igaz útat nem lelém.\n— Dante: Isteni színjáték, Pokol I. ének (Babits Mihály fordítása, 1913)\n\n**B)** a *Szigeti veszedelem* nyitóstrófája (lásd a 2. kidolgozott példát).",
+    "hints": [
+     "A tercina háromsoros strófákból áll. Hány sorból áll az A) és a B) strófa?",
+     "Az A) folytatásában a sorvégek: *ottan – vadon – legottan*. Melyik sor rímét veszi fel a következő strófa?"
+    ],
+    "solution": "**A) a tercina.** Rímképlet: *felén (a) – jutottam (b) – lelém (a)*; a következő strófa *ottan – vadon – legottan*: b c b. Tehát **aba bcb …**: a középső sor rímét a következő strófa első és harmadik sora veszi fel, így a strófák láncszerűen kapcsolódnak – ez Dante *Isteni színjáték*ának versformája.\n\n**B) nem tercina:** négysoros strófa (felező tizenkettesek), és mind a négy sor ugyanarra rímel (**aaaa, bokorrím**) – ez a **Zrínyi-strófa**."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "**Irodalmi feladatlap-típus (6 pont):** Add meg a hiányzó adatokat (műfaj, verselési rendszer, strófa vagy sorfajta)!\n\n1. Zrínyi Miklós: *Szigeti veszedelem*, 1. versszak – műfaj: **?** – verselés: ütemhangsúlyos – strófa: **?**\n2. Kölcsey Ferenc: *Huszt* – műfaj: epigramma – verselés: **?** – sorpár: **?**\n3. Berzsenyi Dániel: *Osztályrészem*, 1. versszak – műfaj: óda – verselés: **?** – strófa: **?**\n\nUtána egy-egy mondatban magyarázd meg, mit tesz hozzá a forma a jelentéshez az első két műnél!",
+    "hints": [
+     "Az első műnél a négy bokorrímes felező tizenkettes adja a strófa nevét; a műfajnál gondolj a propozícióra.",
+     "A *Huszt* két sora hexameter + pentameter.",
+     "Az *Osztályrészem* versszakának utolsó, rövid sora adoniszi sor."
+    ],
+    "solution": "1. *Szigeti veszedelem*: **eposz** – ütemhangsúlyos – **Zrínyi-strófa** (4 felező tizenkettes, aaaa).\n2. *Huszt*: epigramma – **időmértékes** – **disztichon** (hexameter + pentameter).\n3. *Osztályrészem*: óda – **időmértékes** – **szapphói strófa** (3 szapphói sor + adoniszi sor).\n\n**Értelmezés (minta):**\n\n- A Zrínyi-strófa a régi magyar históriás énekek hagyományát folytatja; a bokorrím és a felező tizenkettes egyenletes lüktetése az ünnepélyes, „éneklő” elbeszélést, a hősi tárgy méltóságát erősíti.\n- A *Huszt* disztichonja az antik epigramma tömörségét idézi: a rom látványától a sorpárok egyetlen, felszólító csattanóig vezetnek; a klasszikus forma a gondolat súlyát, időtlenségét hangsúlyozza.\n\n*Pontozás saját szavakkal:* hiányzó adatonként 1 pont (6 adat); az értelmező mondatok a II. feladatlap műértelmezéséhez adnak gyakorlást."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "**Műértelmező bekezdés (II. feladatlap-gyakorlás, 120–150 szó):** Írj egy bekezdést arról, hogyan kapcsolódik össze a forma és a jelentés Ady *Kocsi-út az éjszakában* című versének idézett versszakában (lásd a 2. alap feladatot)! Használj legalább négy poétikai fogalmat pontosan (pl. ölelkező rím, keretes szerkezet, anafora, motívum, lírai én)!",
+    "hints": [
+     "Kezdd egy tézismondattal: mit fejez ki a versszak, és melyik formai elem erősíti ezt leginkább?",
+     "Az első és a negyedik sor azonos: mit jelent ez a strófa felépítésére nézve?",
+     "Az *Egész* szó nagy kezdőbetűje kiemeli: milyen motívummá válik?"
+    ],
+    "solution": "**Mintabekezdés:**\n\nA versszak a világ és a személyes élet széttöredezettségének élményét fogalmazza meg, és ezt a forma is megjeleníti. Az első sor a negyedikben szó szerint visszatér, így **keretes szerkezet** jön létre: a strófa ugyanoda érkezik vissza, ahonnan indult, a lírai én nem talál kiutat a töredezettségből. Az **ölelkező rím** (abba) ezt a bezártságot hangzásban is érzékelteti. A négyszer ismétlődő *Minden* szó **anaforaként** fokozza az általánosítást: nemcsak a szerelem, hanem a láng, azaz a szenvedély, sőt az egész világ darabokra hullott. A nagy kezdőbetűs *Egész* **motívuma** a hiányzó teljességet jelképezi, amelyet a beszélő elveszettnek érez.\n\n*Ellenőrizd:* megvan-e a tézis, legalább négy pontosan használt fogalom, és minden fogalomhoz szöveghely és jelentés kapcsolódik-e. Lásd: [[sz-muertelmezo-lira]]."
+   }
+  ]
+ },
+ "literature": {
+  "context": "A poétika (a költészet „mesterségtana”) az ókori görögöknél született: a műnemek hármassága, a versláb-alapú, időmértékes verselés, az eposz, a tragédia és a lírai műfajok mind antik eredetűek (lásd [[ir-antik-biblia]]). A magyar költészetben **két verselési hagyomány** él egymás mellett: az ősi, népköltészeti eredetű **ütemhangsúlyos** verselés (a régi magyar históriás énekek, Balassi, Zrínyi, a népies költészet) és a reneszánsztól, de igazán a 18. század végétől elterjedő **időmértékes** verselés (a klasszicizmus, Berzsenyi, Kölcsey, később Babits, Radnóti). A kettő találkozásából jött létre a **szimultán** verselés, a 20. század modern költészete pedig a **szabadverset** is meghonosította. Az érettségin ez a lecke „szerszámosláda”: a műfajok és formák felismerése minden irodalmi leckéhez kell.",
+  "interpretation": "**Hogyan használd a poétikai fogalmakat értelmezésben?**\n\n- **A műfaj elvárásokat kelt.** Ha egy vers óda, ünnepélyes hangot várunk; ha az óda mégis kételyekkel teli, ez a feszültség jelentést hordoz (pl. a műfaji hagyomány megbontása).\n- **A versforma korstílust és hagyományt idéz.** Az antik formák a klasszicizmushoz és a humanista műveltséghez kötnek; a felező tizenkettes a régi magyar epikához; a népdalszerű felező nyolcas a népiességhez; a szabadvers a modernséghez.\n- **A rím és a strófa rendez.** A bokorrím egységbe forraszt, a keresztrím váltakozást, az ölelkező rím keretet teremt; a refrén és a keretes szerkezet hangulati vagy gondolati „visszatérést” jelez.\n- **A beszédhelyzet a lírai mű kulcsa.** Ki beszél, kihez, milyen helyzetben? Önmegszólítás, közösséghez szólás, istenhez fordulás – mind más műfaji hagyományhoz (elégia, óda, himnusz) köt.\n- **Motívum és toposz.** Egy kép akkor válik motívummá, ha visszatér és jelentést kap; ha az egész hagyományban ismétlődik (pl. út, hajó, kert), toposz. Lásd: [[sz-temakifejto-motivum]].",
+  "motifs": [
+   "hajó, révbe érés (az élet útja)",
+   "út, utazás (toposz)",
+   "kert, sziget (toposz)",
+   "refrén és keretes szerkezet mint visszatérés",
+   "a költő mint mesterember (ars poetica-hagyomány)"
+  ],
+  "connections": "- Az antik műfajok és versformák eredete: [[ir-antik-biblia]].\n- A Balassi-strófa és a Zrínyi-strófa a régi magyar költészetben: [[ir-regi-magyar]].\n- Ballada: [[ir-arany]]; óda és elégia a klasszicizmusban: [[ir-berzsenyi-kolcsey]].\n- Stíluseszközök (metafora, megszemélyesítés, alakzatok): [[ny-stiluseszkozok]].\n- A forma értelmező bemutatása műértelmező esszében: [[sz-muertelmezo-lira]], [[sz-muertelmezo-epika]].\n- Drámai szerkezet és műfajok: [[ir-drama-vilag]].",
+  "authors": [
+   "zrinyi-miklos",
+   "balassi-balint"
+  ],
+  "works": [
+   "zrinyi-miklos--szigeti-veszedelem"
+  ]
+ },
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "A három műnem",
+   "back": "Líra, epika, dráma (+ vegyes műnemű műfaj: ballada)"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Mikor hosszú egy szótag az időmértékes verselésben?",
+   "back": "Ha hosszú a magánhangzója, vagy ha rövid magánhangzóját két (vagy több) mássalhangzó követi. A *cs, gy, ly, ny, sz, ty, zs* egy mássalhangzó!"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Jambus – trocheus – daktilus – spondeus",
+   "back": "∪ – | – ∪ | – ∪ ∪ | – –"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Hexameter",
+   "back": "Hat verslábú daktilikus sor; az 1–4. láb daktilus vagy spondeus, az 5. többnyire daktilus, a 6. spondeus vagy trocheus. Homérosz eposzainak sora."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Disztichon",
+   "back": "Hexameter + pentameter (két sor); az epigramma és az elégia klasszikus formája."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Felező nyolcas / felező tizenkettes",
+   "back": "4 | 4 és 6 | 6 szótagos ütemhangsúlyos sor."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Szimultán verselés",
+   "back": "A vers egyszerre időmértékes és ütemhangsúlyos rendszer szerint is szabályos."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Páros rím, keresztrím, ölelkező rím, bokorrím, félrím",
+   "back": "aabb, abab, abba, aaaa, xaxa"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Szonett",
+   "back": "14 sor; petrarcai: 4+4+3+3 (eredetileg abba abba cdc dcd), shakespeare-i: 4+4+4+2 (abab cdcd efef gg)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Tercina",
+   "back": "Háromsoros strófák láncrímmel: aba bcb cdc … (Dante: Isteni színjáték)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Balassi-strófa / Zrínyi-strófa",
+   "back": "Balassi: aab ccb ddb (9 rövid sor, belső rímekkel). Zrínyi: 4 felező tizenkettes bokorrímmel (aaaa)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Szapphói strófa",
+   "back": "3 szapphói tizenegyes (– ∪ – – – ∪ ∪ – ∪ – –) + 1 adoniszi sor (– ∪ ∪ – –)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Daktilus – Wikipédia (hexameter, pentameter, disztichon)",
+   "url": "https://hu.wikipedia.org/wiki/Daktilus"
+  },
+  {
+   "title": "Jambus – Wikipédia (verslábak, jambikus sorok)",
+   "url": "https://hu.wikipedia.org/wiki/Jambus"
+  },
+  {
+   "title": "Mora (verstan) – Wikipédia (hosszú és rövid szótag)",
+   "url": "https://hu.wikipedia.org/wiki/Mora_(verstan)"
+  },
+  {
+   "title": "Magyar néprajzi lexikon: verssor, sor (felező nyolcas, felező tizenkettes) – MEK",
+   "url": "https://mek.oszk.hu/02100/02115/html/5-1303.html"
+  },
+  {
+   "title": "Berzsenyi Dániel versei (Osztályrészem) – MEK",
+   "url": "https://mek.oszk.hu/00600/00614/html/vers01.htm"
+  },
+  {
+   "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Balassi (Balassi-strófa) – MEK",
+   "url": "https://mek.oszk.hu/02000/02042/html/8.html"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar írásbeli feladatlapok 2024–2026 (versrészletek: Zrínyi, Kölcsey, Dante–Babits, Ady) – a projekt src/text mappája"
+  }
+ ],
+ "unverified": [
+  "A Balassi-strófa hosszú sorainak 6 + 6 + 7 szótagos tagolását (19 szótag) webes forrással nem erősítettem meg; a leckében csak a kilenc rövid sor és az aab ccb ddb rímképlet szerepel (ez két forrásból és a 2026. májusi feladatlapból ellenőrzött).",
+  "A szimultán verselés 19. századi elterjedtségéről szóló általános megállapítás saját ismereten alapul (Szuromi Lajos A szimultán verselés című, 1990-es könyvének létezése igazolja a fogalmat, tartalmát nem olvastam).",
+  "A Huszt pentameterének második félsorát (*s a haza fényre derűl*) nem skandáltam; a szótaghossz-szabályok alapján az első szótag rövidnek tűnik, ezért a feladat csak az első félsort kéri.",
+  "A „tragédia dalban elbeszélve” balladameghatározás Greguss Ágosté (az ellenőrzés során Gyulai Pálról javítva, összhangban az ir-arany leckével)."
+ ],
+ "minutes": 50,
+ "oneMinute": [
+  "A három műnem a líra, az epika és a dráma; a ballada vegyes műnemű.",
+  "A műfajt a terjedelem, a forma, a hangnem és a tárgy alapján határozod meg (pl. óda, elégia, dal, epigramma, eposz).",
+  "Időmértékes verselésben a hosszú és rövid szótagok, ütemhangsúlyosban a szótagszám és az ütemek adják a ritmust.",
+  "A rímképletet betűkkel írod fel: aabb páros, abab kereszt, abba ölelkező, aaaa bokorrím.",
+  "A formát mindig a jelentéssel összekötve mutasd be: mit erősít, mit hangsúlyoz."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Érettségin ez kell",
+   "text": "- **Írásbeli I.:** felismerés szintjén – műfaj meghatározás alapján, verselési rendszer kiválasztása, tercina felismerése és rímképlete, strófa azonosítása rímképletből (aab ccb ddb → Balassi-strófa).\n- **Írásbeli II.:** a forma értelmező bemutatása tartalmi pontot ér – ne csak nevezd meg, mutasd meg, mit tesz hozzá a jelentéshez."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Jegyezd meg",
+   "text": "- **disztichon:** hexameter + pentameter (két sor)\n- **szonett:** 14 sor\n- **felező nyolcas:** 4 | 4; **felező tizenkettes:** 6 | 6\n- **tercina:** aba bcb cdc; **Balassi-strófa:** aab ccb ddb"
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Tipp: hosszú vagy rövid?",
+   "text": "Hosszú a szótag, ha hosszú a magánhangzója, vagy két mássalhangzó követi. A *gy*, *sz*, *ny* **egy** mássalhangzó; a *ssz*, *tt* kettő."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Gyakori hiba: ars poetica",
+   "text": "Az ars poetica **téma** (költői hitvallás), nem műfaj. Ha a táblázat műfajt kér, írj óda, elégia, dal, episztola stb. közül."
+  }
+ ]
+}

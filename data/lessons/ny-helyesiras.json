@@ -1,0 +1,352 @@
+{
+  "id": "ny-helyesiras",
+  "title": "Helyesírás és központozás a gyakorlatban",
+  "topic": "ny-t4",
+  "overview": {
+    "goal": "Megismered a magyar helyesírás négy alapelvét, és megtanulod azokat a szabályokat, amelyeken az érettségizők a legtöbb hibapontot veszítik: a hasonulások jelöletlensége és a -val/-vel írása, a j–ly, az egybe- és különírás, a kis és nagy kezdőbetű, valamint a vessző és az idézőjel. A cél: a teljes írásbelin a lehető legkevesebb levonás.",
+    "examUse": "**Írásbeli – levonás:** a helyesírást a teljes írásbeli dolgozatban (I. feladatlap válaszai + II. szövegalkotás) együtt értékelik, A magyar helyesírás szabályai **12. kiadása (2015)** alapján; legfeljebb **8 pont** vonható le, az íráskép miatt további legfeljebb 2.\n\n**Írásbeli – kérdés:** a szövegértési-nyelvi feladatsor kérdez helyesírási jelenséget is: írásban jelölt teljes hasonulás (2024. május, 2026. május), részleges hasonulás (2024. október), egy szó kis- és nagybetűs, régies és mai írásmódjának oka (2024. október: *himnusz – Hymnus – Himnusz*), az idézőjel funkciói (2025. október).\n\n**Szóbeli:** a hangrendszer és a hangtörvények helyesírási vonatkozásai önálló tétel lehet (lásd [[ny-hangtan]]).\n\nSegédeszköz: a teremben nyomtatott helyesírási szótár van – használd!",
+    "prereq": [
+      "ny-hangtan"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "a helyesírás négy alapelve",
+      "def": "A szabályzat szerint a szavak és szóalakok írását négy elv határozza meg: **kiejtés szerinti írásmód** (*cipő, fény, húsz*), **szóelemző írásmód** (*barátság* = barát + ság), **hagyomány szerinti írásmód** (*ly*, régi családnevek: *Kossuth, Széchenyi*), **egyszerűsítő írásmód** (*loccsan, asszonnyal, meggy*)."
+    },
+    {
+      "term": "kiejtés szerinti írásmód",
+      "def": "Az egyelemű szavakat és a toldalékokat köznyelvi kiejtésük szerint írjuk: ahány hangot ejtünk, annyi betűt írunk, és a hang hosszúságát is jelöljük (*kör – kőr, tör – tőr*)."
+    },
+    {
+      "term": "szóelemző írásmód",
+      "def": "A több elemből álló szóalakban az elemeket eredeti (szótári) alakjukban írjuk le, akkor is, ha a kiejtésben hasonulnak: *népdal* [népdal ~ nébdal], *egészség* [egésség], *látja* [láttya], *mondja* [monygya]. Így a szó felépítése felismerhető marad. A hasonulások többségét tehát **nem jelöljük**."
+    },
+    {
+      "term": "írásban jelölt teljes hasonulás",
+      "def": "A **-val/-vel** és a **-vá/-vé** rag *v*-je mássalhangzóra végződő szóhoz kapcsolódva hasonul a tő végi mássalhangzóhoz, és ezt írásban is jelöljük: *bottal, kézzel, dátummal, vízzé, hanggal*. Ez az érettségi feladatlapok kedvelt kérdése („írásban jelölt teljes hasonulás”). Kettős mássalhangzóra végződő családnévnél kötőjelet írunk: *Kiss-sel, Papp-pal*; számjegy, betűszó után is: *4-gyel, DNS-sel*."
+    },
+    {
+      "term": "hagyomány szerinti írásmód",
+      "def": "Bizonyos esetekben nem a mai kiejtést, hanem a hagyományt követjük: az **ly** betű (*gólya, folyik, király*), a régi családnevek írása (*Kossuth, Széchenyi, Batthyány, Dessewffy*), a régi írásmódú címek és idézett szavak (Kölcsey eredeti címe: *Hymnus*)."
+    },
+    {
+      "term": "egyszerűsítő írásmód",
+      "def": "A többjegyű betűk kettőzésekor csak az első betűt kettőzzük: *loccsan, asszonnyal, meggy, eddzük*; három azonos mássalhangzó találkozásakor csak kettőt írunk: *tollal* (toll + val), *füttyel*. **Kivétel:** összetett szavak határán nincs egyszerűsítés: *jegygyűrű, kulcscsomó*; tulajdonnévnél kötőjel: *Széll-lel*."
+    },
+    {
+      "term": "egybe- és különírás",
+      "def": "A szóösszetételt egybeírjuk (*vasútállomás, folyóirat*), a szókapcsolatot külön (*szép idő, nagy ház*). Az egybeírás jelentésváltozást jelez (*nagyapa* ≠ *nagy apa*). Az igekötő az ige előtt egybeírandó (*lemegy*), hátravetve vagy segédigével külön (*megy le, le fog menni*). A tagadószót külön írjuk (*nem tudom, nem igaz*). A hat szótagnál hosszabb, legalább háromtagú összetételek fő határán kötőjel áll (*labdarúgó-világbajnokság*)."
+    },
+    {
+      "term": "kis és nagy kezdőbetű",
+      "def": "Nagybetűs a mondatkezdő szó és a tulajdonnév (személy-, földrajzi, intézménynév, cím első szava). A tulajdonnévből képzett melléknév kisbetűs (*balatoni, francia, petőfis*), de a több elemből álló tulajdonnév -i képzős alakja megtartja a nagybetűt, és kötőjellel kapcsolódik (*New York-i*). Műcímnél csak az első szó (és a benne lévő tulajdonnév) nagy kezdőbetűs: *Az ember tragédiája*; folyóirat- és lapcímeknél minden szó: *Magyar Nemzet*."
+    },
+    {
+      "term": "központozás",
+      "def": "A tagmondatok határán általában vessző áll, kötőszóval vagy anélkül (*Tudom, hogy igazad van.*); kivétel pl. az *anélkül hogy* szerkezet. Idézetet idézőjel fog közre; idézeten belüli idézethez »lúdlábat« használunk. A gondolatjel (–) közbevetést, párbeszédet jelöl, a kötőjel (-) szavakat kapcsol (*egy-egy*) és elválaszt. Keltezés: *2027. május 3.*"
+    },
+    {
+      "term": "helyesírási hibapont és vizsgapont",
+      "def": "A javító a teljes írásbeli dolgozat hibáit összesíti. **Súlyos hiba** (2 vagy 3 hibapont) pl. a mássalhangzó-kapcsolódás hibás jelölése (*dühvel* a *dühhel* helyett), az *ly – j* tévesztése, az igekötős ige hibás egybe-/különírása, a felszólító mód hibás alakja (*higyjen*), a tagadószó egybeírása, a mondatkezdő nagybetű tévesztése. **Enyhe hiba** (1 hibapont) pl. közszó egybe-/különírási hibája, betűkihagyás. A **központozási hibákból** legfeljebb 4 hibapont gyűlhet. Az összesítés táblázat szerint: 0–2 hibapont még 0, 3–4 hibapont −1 vizsgapont, …, 17 vagy több −8."
+    }
+  ],
+  "method": "**Önellenőrzés az írásbelin – 5 perces helyesírási „átfésülés” a dolgozat végén**\n\n1. **Előre:** a 240 percből hagyj a II. feladatlap végén legalább 5–10 percet visszaolvasásra. Kétes szónál nézd meg a teremben lévő helyesírási szótárt, vagy fogalmazd át a mondatot olyan szóval, amelyben biztos vagy.\n2. **Első kör – „toldalékvadászat”:** keresd meg a **-val/-vel, -vá/-vé** ragos szavakat (*kézzel, tettel, Kiss-sel*), és a **j-vel kezdődő toldalékokat** (*látja, adja, tanítják, hagyjuk*). Ezekben a szóelemzés elvét kell követned: a tő és a toldalék betűi maradnak, a kiejtett hasonulást nem jelölöd.\n3. **Második kör – felszólító mód:** az -s, -sz, -z, -dz, -t végű igéknél ellenőrizd az alakot (*olvass, hozz, higgy, lássa, fesse, nézze*). Itt a legtöbb a súlyos hiba!\n4. **Harmadik kör – egybe vagy külön?** Igekötők (*elmegy – nem megy el – el fog menni*), tagadószó (külön), összetett szavak (*szövegértés, verselemzés* – egybe), jelzős szerkezetek (*szép vers, lírai én* – külön). Ha a szókapcsolat új, egységes fogalmat jelöl (*vasút, mélyhegedű*) → egybe.\n5. **Negyedik kör – nagybetű:** mondatkezdés, személy- és földrajzi nevek, műcím első szava (*A walesi bárdok*), az irodalomtörténeti melléknevek kisbetűje (*petőfis, adys hang*).\n6. **Ötödik kör – írásjelek:** minden *hogy, mert, ami, amely, aki, amikor, ha* elé (tagmondathatáron) vessző; idézetnél nyitó és záró idézőjel; műcímet ne tedd idézőjelbe kötelezően, de ha teszed, következetesen.\n7. **Feladatlapon:** ha a kérdés nyelvtani jelenséget kér (pl. írásban jelölt teljes hasonulás), mindig **szót** írj (pl. *dátummal*), ne magyarázatot; ügyelj arra, hogy a kimásolt szó is helyesen legyen leírva – ott is számít a helyesírás.\n8. **Javítás:** a hibás szót egy vonallal húzd át, és írd mellé a helyeset – ez a szabályos javítás, és az íráskép-pontot is védi.",
+  "examples": [
+    {
+      "title": "Melyik elv érvényesül?",
+      "task": "Nevezd meg, melyik helyesírási alapelv magyarázza az írásmódot! a) *dobta* b) *Széchenyi* c) *asszonnyal* d) *húsz* e) *egészség*",
+      "solution": "a) **szóelemzés** – ejtése [dopta], de a *dob* tövet és a *-ta* toldalékot változatlanul írjuk.\nb) **hagyomány** – régi családnév hagyományos betűkkel.\nc) **egyszerűsítés** – *asszony + val*: a hasonult *v* miatt *ny + ny* lenne, de csak az első betűt kettőzzük (*nny*).\nd) **kiejtés** – egyelemű szó, úgy írjuk, ahogy köznyelvi ejtésben hangzik.\ne) **szóelemzés** – ejtése [egésség], de *egész + ség* elemeit megtartjuk (a teljes hasonulást nem jelöljük)."
+    },
+    {
+      "title": "Írásban jelölt és jelöletlen hasonulás",
+      "task": "Keress a mondatban egy írásban jelölt teljes hasonulást és egy írásban nem jelölt részleges hasonulást! *A tanár egy régi kézirattal a kezében a könyvtárban várt ránk.*",
+      "solution": "- **Írásban jelölt teljes hasonulás:** *kézirattal* (kézirat + -val: a *v* teljesen hasonult a *t*-hez, és ezt kettőzött *tt*-vel jelöljük).\n- **Írásban nem jelölt részleges hasonulás:** *könyvtárban* – a *v* a *t* előtt zöngétlenedik [könyftárban], de írásban szóelemzően *v*-t írunk. (A *régi kézirattal* szószerkezet nem fogadható el – csak egy szót írj!)\n\nFigyelj: a feladat egy **szót** kér, nem szószerkezetet."
+    },
+    {
+      "title": "Kis vagy nagy kezdőbetű – miért?",
+      "task": "Magyarázd meg a különbséget! a) *Kölcsey Hymnus című költeménye* b) *a Himnusz második versszaka* c) *a himnusz mint műfaj*",
+      "solution": "a) *Hymnus*: a költő eredeti, régies írásmódú **címe** (a hagyomány elve érvényesül; idézett cím).\nb) *Himnusz*: a nemzeti himnuszunk **tulajdonnévként** használt, mai helyesírású címe – ezért nagybetűs.\nc) *himnusz*: **köznév**, a műfaj neve (Istent vagy magasztos eszmét dicsőítő ének) – ezért kisbetűs."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "*dühvel* (*dühhel* helyett), *észvel* (*ésszel* helyett), *Kisssel* (*Kiss-sel* helyett) – a -val/-vel hasonulásának elmulasztása vagy hibás jelölése.",
+      "fix": "Mássalhangzó után a *v* mindig hasonul, és a hasonult mássalhangzót kettőzve írjuk: *dühhel, ésszel*. Kettős mássalhangzóra végződő tulajdonnév után kötőjel: *Kiss-sel*. Ezek súlyos (3 hibapontos) hibák."
+    },
+    {
+      "mistake": "*higyjen* (*higgyen* helyett), *láson* (*lásson* helyett), *olvason* (*olvasson* helyett) – felszólító mód tévesztése.",
+      "fix": "Tanuld meg a mintákat: *hisz → higgy, higgyen*; *lát → lásson, lássa*; *olvas → olvass, olvasson*; *néz → nézz, nézzen*; *tesz → tegyen*. A felszólító mód hibás írása súlyos hiba."
+    },
+    {
+      "mistake": "*nemtudom, nemigaz* – a tagadószó egybeírása.",
+      "fix": "A *nem* tagadószót külön írjuk az igétől és a tagadott szótól: *nem tudom, nem igaz*. (Csak néhány szótári egybeírt szó van, pl. *nemsokára* – kétség esetén szótár!)"
+    },
+    {
+      "mistake": "*a petőfi versek, Petőfis hangvétel* – a tulajdonnévből képzett melléknév rossz kezdőbetűje vagy a szerkezet hibás alakja.",
+      "fix": "Egyelemű tulajdonnévből képzett melléknév kisbetűs: *petőfis, adys, balatoni*. Birtokos szerkezetként: *Petőfi versei* vagy *Petőfi-versek* (tulajdonnév + köznév összetétele kötőjellel)."
+    },
+    {
+      "mistake": "Hiányzó vessző a *hogy, mert, ami* előtt; „vesszőhalmozás” mondatrészek között.",
+      "fix": "Tagmondathatáron vessző kell, mondatrészek közé (pl. alany és állítmány közé) nem. Minden 5 központozási hiba (bármely típusú) után 1 hibapont jár, összesen legfeljebb 4 – de ez is számít!"
+    },
+    {
+      "mistake": "*szövegértés* helyett *szöveg értés*, *lírai én* helyett *líraién* – egybe- és különírás tévesztése.",
+      "fix": "Az összetett szó egy fogalom → egybe (*szövegértés, verselemzés, nyelvújítás*); a jelzős szókapcsolat két külön fogalom → külön (*lírai én, szép vers*). Ha bizonytalan vagy: szótár."
+    }
+  ],
+  "summary": [
+    "A helyesírás négy alapelve: kiejtés szerinti, szóelemző, hagyomány szerinti és egyszerűsítő írásmód.",
+    "A szóelemzés miatt a legtöbb hasonulást (zöngésség szerinti, teljes, összeolvadás, rövidülés, kiesés) írásban nem jelöljük: népdal, egészség, látja, mondja.",
+    "Kivétel: a -val/-vel és -vá/-vé rag v-jének teljes hasonulását jelöljük (bottal, kézzel, vízzé) – ez az „írásban jelölt teljes hasonulás”.",
+    "Az egyszerűsítő írásmód szerint a többjegyű betűből csak az elsőt kettőzzük (asszonnyal), összetételek határán azonban nincs egyszerűsítés (jegygyűrű).",
+    "Az igekötő az ige előtt egybe-, hátravetve vagy segédigével különírandó; a tagadószót mindig külön írjuk.",
+    "Egyelemű tulajdonnévből képzett melléknév kisbetűs (balatoni), több elemű tulajdonnév -i-s alakja kötőjeles (New York-i); műcímben csak az első szó nagybetűs.",
+    "Tagmondathatáron vessző áll; az idézetet idézőjel fogja közre.",
+    "Az írásbelin a teljes dolgozat helyesírása legfeljebb −8, az íráskép legfeljebb −2 pontot jelenthet a 12. kiadás szerint."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik szóban látunk írásban jelölt teljes hasonulást?",
+        "options": [
+          "egészség",
+          "hanggal",
+          "népdal",
+          "látja"
+        ],
+        "answer": 1,
+        "explain": "A *hanggal* (hang + -val) szóban a *v* hasonult a *g*-hez, és ezt *gg* jelöli. Az *egészség* hasonulását nem jelöljük, a *látja* kiejtésében összeolvadás van (ezt sem jelöljük), a *népdal* pedig részleges (zöngésség szerinti) hasonulás."
+      },
+      {
+        "q": "Melyik alapelv érvényesül a *Kossuth* írásmódjában?",
+        "options": [
+          "kiejtés szerinti",
+          "szóelemző elv",
+          "egyszerűsítő elv",
+          "hagyomány szerinti"
+        ],
+        "answer": 3,
+        "explain": "A régi családnevek hagyományos betűit (th, cz, y stb.) megőrizzük."
+      },
+      {
+        "q": "Melyik alak helyes?",
+        "options": [
+          "Kisssel",
+          "Kiss-sel",
+          "Kissel",
+          "Kiss-el"
+        ],
+        "answer": 1,
+        "explain": "Kettős mássalhangzóra végződő családnév + -val/-vel: kötőjellel kapcsoljuk, és a hasonult *s*-t is kiírjuk: *Kiss-sel*."
+      },
+      {
+        "q": "Melyik mondat helyesírása hibátlan?",
+        "options": [
+          "Nem fogom elolvasni.",
+          "Nemfogom elolvasni.",
+          "Nem fogom el olvasni.",
+          "Nem fogom elolvasni, mert unalmas"
+        ],
+        "answer": 0,
+        "explain": "A tagadószó külön, az igekötő a közvetlenül utána álló főnévi igenévvel egybeírandó, a mondatvégi írásjel nem maradhat el."
+      },
+      {
+        "q": "Melyik melléknév írása helyes?",
+        "options": [
+          "Balatoni",
+          "new york-i",
+          "New York-i",
+          "New Yorki"
+        ],
+        "answer": 2,
+        "explain": "Többelemű tulajdonnév -i képzős alakja: megtartja a nagybetűket, és kötőjellel kapcsolódik."
+      },
+      {
+        "q": "Melyik egyszerűsítő írásmódra példa?",
+        "options": [
+          "jegygyűrű",
+          "loccsan",
+          "dobta",
+          "folyik"
+        ],
+        "answer": 1,
+        "explain": "*loccsan*: a *cs* kettőzésekor csak az első betűt írjuk kétszer. A *jegygyűrű* összetétel, ott nincs egyszerűsítés; a *dobta* szóelemző, a *folyik* hagyományos írású."
+      },
+      {
+        "q": "Hány hibaponttól vonnak le már 1 vizsgapontot a helyesírásért?",
+        "options": [
+          "1 hibaponttól",
+          "2 hibaponttól",
+          "3 hibaponttól",
+          "5 hibaponttól"
+        ],
+        "answer": 2,
+        "explain": "Az átváltás szerint 0–2 hibapont még 0 vizsgapont, 3–4 hibapont −1 vizsgapont."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Írd be a hiányzó betű(ke)t! Indokold egy szóval, melyik elv érvényesül!\n\na) ké…el (kéz + -vel) b) fo…ik (folyik) c) tanít…ák d) a…onnyal e) Ady…al (Ady + -val)",
+        "hints": [
+          "A -val/-vel *v*-je mássalhangzó után hasonul, magánhangzó után megmarad.",
+          "A j-vel kezdődő toldalékot szóelemzően írjuk."
+        ],
+        "solution": "a) *kézzel* – a tő és a rag elkülönül, de a *v* teljes hasonulását a kiejtés szerint jelöljük (a szóelemzés alóli kivétel); b) *folyik* – hagyomány (ly); c) *tanítják* – szóelemzés; d) *asszonnyal* – egyszerűsítés (nny); e) *Adyval* – magánhangzóra (ejtésben i hangra) végződő név után a *v* megmarad (szóelemzés)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Egybe vagy külön? Írd le helyesen!\n\na) (le) (megy) – a lift (le)(megy) b) (nem) (tudom) c) (szöveg)(értés) d) (lírai) (én) e) (el) (fog) (olvasni) f) (nagy)(apa) – ’a szülő apja’",
+        "hints": [
+          "Az igekötő a közvetlenül utána álló igével egybeíródik.",
+          "A *nagyapa* jelentésváltozás miatt egybeírt."
+        ],
+        "solution": "a) *lemegy* / *a lift lemegy* (de: *nem megy le*); b) *nem tudom*; c) *szövegértés*; d) *lírai én*; e) *el fog olvasni*; f) *nagyapa*."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Javítsd a hibákat, és minősítsd őket (súlyos / enyhe / központozási)!\n\n*Petőfi Sándor Nemzeti dal című versét, 1848 Március 15-én szavalta el, a nép elött. Higyjük el hogy, ez a vers azóta is mindenkit meg érint.*",
+        "hints": [
+          "Hónapnév köznév, a cím első szava nagybetűs, a többi nem (kivéve tulajdonnév).",
+          "Nézd meg az ékezeteket, a felszólító módot, az igekötőt és a *hogy* előtti vesszőt."
+        ],
+        "solution": "Javítva: *Petőfi Sándor Nemzeti dal című versét 1848. március 15-én szavalta el a nép előtt. Higgyük el, hogy ez a vers azóta is mindenkit megérint.*\n\n- *versét,* – fölösleges vessző mondatrészek között: központozási\n- *1848* után hiányzó pont a keltezésben: központozási (egyéb írásjel)\n- *Március* → *március*: köznév kezdőbetűje: enyhe\n- *elött* → *előtt*: magánhangzó-időtartam közszóban: súlyos (2 pont)\n- *Higyjük* → *Higgyük*: felszólító mód: súlyos (3 pont)\n- *el hogy,* → *el, hogy*: tagmondathatár vesszője: központozási\n- *meg érint* → *megérint*: igekötős ige különírása: súlyos (3 pont)\n\n(A *Nemzeti dal* cím helyes: csak az első szó nagybetűs.)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Az idézőjelnek többféle szerepe lehet. Írj egy-egy saját mondatot, amelyben az idézőjel a) szó szerinti idézetet jelöl; b) azt jelzi, hogy a szót nem a szokásos (szó szerinti) jelentésében, hanem ironikusan vagy átvitt értelemben kell érteni; c) műcímet jelöl!",
+        "hints": [
+          "Az írásbelin (2025. október) éppen az idézőjel funkcióit kellett megnevezni.",
+          "Ironikus használat: pl. a „barátja” mindig cserbenhagyta."
+        ],
+        "solution": "Mintamegoldás:\na) Kölcsey így kezdi versét: „Isten, áldd meg a magyart”.\nb) A „gyors” javítás végül három hétig tartott. (Az idézőjel iróniát, nem szó szerinti jelentést jelez.)\nc) Szívesen olvastam a „Légy jó mindhalálig” című regényt. (Műcímet idézőjel nélkül, dőlt betűvel vagy aláhúzással is jelölhetünk; a lényeg a következetesség.)"
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Az I. feladatlap mintájára dolgozz az alábbi saját szövegrészlettel!\n\n*„A múzeum régi kéziratokkal és nyomtatványokkal várja a helyi és a külföldi látogatókat. Az egyik teremben azt is megtudhatjuk, hogy a középkori másolók miért láttak el átokkal egy-egy kódexet.”*\n\nKeress egy-egy példát a szövegből! (5 pont)\n\na) írásban jelölt teljes hasonulás\nb) írásban nem jelölt részleges hasonulás (zöngésség szerinti)\nc) j-vel kezdődő toldalék, amelynek hasonulását nem jelöljük\nd) egyszerűsítő írásmódra nincs példa a szövegben – írj egy saját példát!\ne) a hagyomány elve szerint írt betű egy szóban",
+        "hints": [
+          "Keresd a -val/-vel ragos szavakat!",
+          "A *-hatjuk* toldalékban is van j; gondolj a *megtudhatjuk* kiejtésére.",
+          "A *ly* hagyományos betű."
+        ],
+        "solution": "a) *kéziratokkal*, *nyomtatványokkal* vagy *átokkal* (-val/-vel hasonult *v*-je)\nb) *azt* [aszt] (a *z* a *t* előtt zöngétlenedik) vagy *megtudhatjuk* [mektuthattyuk] (a *g* a *t* előtt, a *d* a *h* előtt zöngétlenedik) – zöngésség szerinti részleges hasonulás, írásban jelöletlen\nc) *megtudhatjuk*: a *-hat* képző *t*-je és a *-juk* rag *j*-je összeolvad [-hattyuk], de szóelemzően *tj*-t írunk. (A *várja* nem jó: az *r + j* kapcsolatban nincs hasonulás.)\nd) saját példa: *asszonnyal, meggyel, loccsan*\ne) *helyi* – az *ly* hagyományos betű.\n\n**Tanulság:** a vizsgán csak a szövegben ténylegesen szereplő szóért jár pont, és a szót hibátlanul kell kimásolni. A valódi feladatlapon minden kért kategóriára van megfelelő szó a megadott szövegrészben."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Számold ki a vizsgapontot! Egy dolgozatban ezek a hibák vannak: 2 db mássalhangzó-időtartam hiba közhasználatú szóban (súlyos, 3-3 hibapont), 1 tagadószó-egybeírás (súlyos, 2 hibapont), 2 enyhe hiba (1-1 hibapont), és 10 hiányzó vessző tagmondatok között. Hány vizsgapont a levonás?",
+        "hints": [
+          "A központozási hibáknál minden 5 hiba (bármely típusú) ér 1 hibapontot, legfeljebb 4-et.",
+          "Összesítsd a hibapontokat, majd használd az átváltást: 3–4 → −1, 5–6 → −2, 7–8 → −3, 9–10 → −4, 11–12 → −5."
+        ],
+        "solution": "Súlyos: 2 × 3 + 2 = 8 hibapont. Enyhe: 2 hibapont. Központozás: 10 hiba = 2 hibapont. Összesen: **12 hibapont → −5 vizsgapont.**\n\nTanulság: néhány súlyos hiba gyorsan „elviszi” a pontokat – a végső átolvasás ezért megéri."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A helyesírás négy alapelve",
+      "back": "kiejtés szerinti (húsz) – szóelemző (barátság) – hagyomány szerinti (ly, Kossuth) – egyszerűsítő (asszonnyal, loccsan)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Írásban jelölt teljes hasonulás",
+      "back": "A -val/-vel, -vá/-vé rag v-je hasonul a tő végi mássalhangzóhoz, és kettőzéssel jelöljük: bottal, kézzel, dátummal, vízzé."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Írásban NEM jelölt hasonulások",
+      "back": "zöngésség szerinti (népdal), képzés helye szerinti (azonban), teljes (egészség, község), összeolvadás (látja, mondja), rövidülés (jobbra), kiesés (mindnyájan) – szóelemzés elve."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Kiss + -val; Papp + -val; Széll + -val",
+      "back": "Kiss-sel, Papp-pal, Széll-lel – kettős mássalhangzós családnév után kötőjel."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Egyszerűsítés kivétele",
+      "back": "Összetett szavak határán nincs egyszerűsítés: jegygyűrű, kulcscsomó, sakkkör helyett: sakk-kör (három azonos betű összetételben kötőjellel)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Igekötő írása",
+      "back": "Ige előtt egybe: lemegy. Hátravetve vagy segédigével külön: megy le, le fog menni, nem megy le."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Felszólító mód – kényes alakok",
+      "back": "higgy, higgyen; lásson, lássa; olvass, olvasson; nézz, nézzen; fessen; tegyen; hagyjuk."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Műcím és lapcím nagybetűje",
+      "back": "Műcím: csak az első szó (és tulajdonnév) nagybetűs: Az ember tragédiája. Lapcím: minden szó: Magyar Nemzet."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tulajdonnévből képzett melléknév",
+      "back": "Egyelemű: kisbetű (balatoni, adys, petőfis). Több elemű: nagybetű + kötőjel (New York-i)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Helyesírási levonás az írásbelin",
+      "back": "A teljes dolgozat alapján, a 12. kiadás (2015) szerint; max. −8 pont; íráskép max. −2 pont; központozásból max. 4 hibapont."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Számok és dátum betűvel",
+      "back": "Kétezerig egybe (ezerkilencszáznegyvenöt), fölötte hármas csoportokban kötőjellel (háromezer-tizenhat). Dátum: 2027. május 3."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A magyar helyesírás szabályai, 12. kiadás – helyesiras.mta.hu (HUN-REN Nyelvtudományi Kutatóközpont)",
+      "url": "https://helyesiras.mta.hu/helyesiras/default/akh12"
+    },
+    {
+      "title": "Oktatási Hivatal: érettségi feladatsorok és javítási-értékelési útmutatók (magyar nyelv és irodalom, középszint, 2024–2026)",
+      "url": "https://www.oktatas.hu/kozneveles/erettsegi/feladatsorok"
+    },
+    {
+      "title": "A magyar helyesírás szabályai – változások a 12. kiadásban (SZTE oktatási segédanyag)",
+      "url": "https://www.staff.u-szeged.hu/~divan/dll/stud/szd/A_magyar_helyesiras_szabalyai_Valtozasok.pdf"
+    }
+  ],
+  "unverified": [],
+  "minutes": 35,
+  "oneMinute": [
+    "A helyesírás négy alapelve: kiejtés szerinti, szóelemző, hagyomány szerinti és egyszerűsítő írásmód.",
+    "A szóelemzés miatt a legtöbb hasonulást nem jelöljük (népdal, látja); kivétel a -val/-vel, -vá/-vé mássalhangzó után (kézzel).",
+    "A tagadószót mindig külön írjuk; az igekötő az ige előtt egybeírandó, hátravetve külön.",
+    "Tulajdonnévből képzett melléknév kisbetűs (balatoni); több elemű tulajdonnévnél nagybetűs és kötőjeles (New York-i).",
+    "Az írásbelin a teljes dolgozat helyesírása legfeljebb 8, az íráskép legfeljebb 2 pont levonást jelenthet."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Az egész dolgozat számít",
+      "text": "A helyesírást a teljes írásbelin (I. feladatlap válaszai + II. szövegalkotás) együtt értékelik, a szabályzat 12. kiadása szerint: legfeljebb **8 pont** vonható le, az íráskép miatt további legfeljebb 2. A teremben helyesírási szótár van – használd!"
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Hibapont → vizsgapont",
+      "text": "- súlyos hiba (pl. *dühvel*, *higyjen*, *nemtudom*): 2 vagy 3 hibapont;\n- 0–2 hibapont: még nincs levonás; 3–4 hibapont: −1 vizsgapont."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Ötkörös átfésülés a végén",
+      "text": "Hagyj 5–10 percet. Sorban nézd át: **-val/-vel** és **j-s toldalékok** → **felszólító mód** → **egybe vagy külön** → **nagybetű** → **vesszők, idézőjelek**."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "A leggyakoribb súlyos hibák",
+      "text": "*dühvel* → **dühhel**, *Kisssel* → **Kiss-sel**, *higyjen* → **higgyen**, *nemtudom* → **nem tudom**."
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "ir-jokai",
+  "title": "Jókai Mór",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Jókai Mór (1825–1904) pályáját a reformkori indulástól a kiegyezés utáni nagy regényekig, a romantikus regény jellemzőit (eszményített hős, démoni gonosz, fordulatos cselekmény, egzotikus és idilli terek), és részletesen *Az arany ember* (1872) értékrendjét és hőstípusait. A lecke végére egy Jókai-regényt el tudsz helyezni a pályán és a korban, és szóbeli tételben is bemutatod.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a hibajavítás (pl. *Az arany ember* szereplőinek kapcsolatai: kit hol talál meg Timár Mihály), a szerző–cím–műfaj táblázat (Jókai: regény), szereplő–mű–szerző azonosítás. A 2026. májusi szövegértési feladat Jókai pályájáról, szerkesztői munkájáról és nemzedékéről szólt – ehhez kell a pályakép (Pápa, Petőfi, *Életképek*, 1848, hosszú pálya).\n- **Írásbeli II.:** regényrészlet műértelmezésre kijöhet (epikai műértelmezés), a témakifejtő esszében értékrend, pénz és lelkiismeret, kettős élet, idill témában jó példa.\n- **Szóbeli:** kötelező szerző – tipikus tétel: *Az arany ember* értékrendje és hőstípusai.",
+    "prereq": [
+      "ir-romantika",
+      "ir-petofi"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "romantikus regény",
+      "def": "A 19. század első felében kibontakozó regénytípus: fordulatos, kalandos cselekmény, éles ellentétek (jó – rossz, idill – romlott világ), rendkívüli hősök és helyzetek, véletlenek, titkok, egzotikus helyszínek. A szerző nem a valóság pontos leírására, hanem eszmények megmutatására törekszik. Lásd: [[ir-romantika]]."
+    },
+    {
+      "term": "történelmi regény",
+      "def": "A múltban játszódó regény, amelyben kitalált hősök sorsa valós történelmi eseményekhez kapcsolódik. Jókainál a nemzeti múlt felidézése (*Erdély aranykora*, 1852; *A kőszívű ember fiai*, 1869) a nemzeti önbecsülést erősítette a szabadságharc bukása után."
+    },
+    {
+      "term": "eszményített (ideális) hős",
+      "def": "Kiemelkedő erényekkel – becsülettel, bátorsággal, hűséggel, tehetséggel – felruházott főszereplő, aki a jót képviseli (pl. Baradlay Richárd, Berend Iván). Jókai hősei gyakran erkölcsi mintát adnak."
+    },
+    {
+      "term": "démoni gonosz",
+      "def": "A romantikus regény szinte ördögi, jóvátehetetlenül rossz ellenfigurája. Jókai világában a gonosz nem kap kegyelmet. Példa: Krisztyán Tódor (*Az arany ember*)."
+    },
+    {
+      "term": "megosztott (kettős) hős",
+      "def": "Olyan főszereplő, aki két értékrend, két világ között vergődik, és belső meghasonlás jellemzi. Timár Mihály ilyen: kívül sikeres „arany ember”, belül bűntudatos, boldogtalan – ezért *Az arany ember* túlmutat a fekete-fehér romantikus jellemrajzon."
+    },
+    {
+      "term": "idill, robinzonád",
+      "def": "Az idill a háborítatlan, harmonikus, természetközeli élet ábrázolása; a robinzonád a civilizációtól elszigetelt, saját munkával épített élet története (Defoe *Robinson Crusoe*-ja nyomán). A Senki szigete Teréza mamával és Noémival ilyen ellenvilág a pénz uralta polgári világgal szemben."
+    },
+    {
+      "term": "polgárosodás, kiegyezés kora",
+      "def": "Az 1867-es kiegyezés után gyors gazdasági fejlődés, vasút, bankok, vállalkozások kora. Jókai nagy regényei (*A kőszívű ember fiai*, *Fekete gyémántok*, *Az arany ember*) ekkor születtek, és a pénz, a vállalkozás, a haladás kérdéseit is felvetik."
+    },
+    {
+      "term": "mindentudó (omniszciens) elbeszélő",
+      "def": "Az elbeszélő mindent tud a szereplők gondolatairól, múltjáról és jövőjéről, kommentál, magyaráz, megszólítja az olvasót. Jókai elbeszélője gyakran él személyes kiszólással, anekdotával, tudományos vagy földrajzi ismeretterjesztő kitérővel."
+    },
+    {
+      "term": "Tízek Társasága",
+      "def": "Az 1846-ban Petőfi szervezte fiatal írócsoport, amelynek Jókai is tagja volt; az írói függetlenséget és a jobb írói honoráriumot tűzte ki célul. Lásd: [[ir-petofi]]."
+    }
+  ],
+  "method": "**Így dolgozz egy Jókai-művel (írásban és szóban):**\n\n1. **Helyezd el a pályán.** Négy nagy szakasz: *indulás* (1840-es évek, Petőfi barátja, *Hétköznapok* 1846, *Életképek* szerkesztése 1847); *a bukás utáni történelmi regények* (1850-es évek: *Erdély aranykora*, *Törökvilág Magyarországon*, *Egy magyar nábob*, *Kárpáthy Zoltán*); *a kiegyezés körüli nagy regények* (1860–1870-es évek: *Az új földesúr*, *A kőszívű ember fiai*, *Fekete gyémántok*, *Az arany ember*); *kései pálya* (utópia, kiábrándulás, társadalombírálat; pl. *Rab Ráby*, *Sárga rózsa*).\n2. **Nevezd meg a regénytípust:** történelmi regény, társadalmi regény, utópia, kisregény.\n3. **Rendezd a szereplőket értékrend szerint.** Ki az eszményített hős, ki a démoni gonosz, kik a „jók” és a „rosszak”? Van-e megosztott, kettős hős (Timár)?\n4. **Figyeld a tereket.** Jókai tája nem díszlet: a Duna, a Vaskapu, a Balaton, a Senki szigete vagy a Hortobágy jelentést hordoz (veszély, kaland, idill, menedék).\n5. **Keresd az ellentéteket:** pénz – szeretet, kötelesség – szerelem, civilizáció – természet, hazugság – igazság.\n6. **Kapcsold a korhoz:** reformkor és 1848 emléke, a bukás utáni nemzeti vigasztalás, a kiegyezés utáni polgárosodás. Lásd: [[ir-romantika]], [[ir-realizmus]].\n7. **Fogalmazz tézist,** és támaszd alá jelenetekkel (pl. a Szent Borbála elsüllyedése, a kincs megtalálása, Timár első látogatása a szigeten).\n\n**Szóbeli tételnél:** pályakép röviden (3–4 mondat, Petőfi-barátság, 1848, rengeteg regény) → romantikus regényírói jellemzők → *Az arany ember* részletesen (cselekményváz, szereplők értékrend szerint, Timár kettőssége, két világ) → egy kitekintő mű (*A kőszívű ember fiai*) → összegzés. Epikai műnél nincs kötelező memoriter, de egy-egy kulcsjelenetet tudj elmesélni. Lásd: [[sz-szobeli]], [[sz-muertelmezo-epika]].",
+  "examples": [
+    {
+      "title": "1. Táblázat: mű, keletkezés, főhős, téma",
+      "task": "Párosítsd a műveket az évszámmal és a főhőssel/fő témával! Művek: *Egy magyar nábob*, *A kőszívű ember fiai*, *Fekete gyémántok*, *Az arany ember*. Évek: 1853, 1869, 1870, 1872. Hősök/témák: Berend Iván és a szénbányászat; a Baradlay testvérek és 1848–49; Kárpáthy János és a reformkori nemesség; Timár Mihály és a kettős élet.",
+      "solution": "- *Egy magyar nábob* – 1853 – Kárpáthy János, a reformkori táblabíró-nemesség világa\n- *A kőszívű ember fiai* – 1869 – a Baradlay testvérek (Ödön, Richárd, Jenő) és anyjuk sorsa 1848–49-ben\n- *Fekete gyémántok* – 1870 – Berend Iván, a tudós bányatulajdonos és a szén mint „fekete gyémánt”\n- *Az arany ember* – 1872 – Timár Mihály, a gazdag, de meghasonlott hajóbiztos\n\n*Tipp:* a három nagy regény (1869, 1870, 1872) a kiegyezés utáni évek terméke – ezt egy csoportként érdemes megjegyezni."
+    },
+    {
+      "title": "2. Hibajavítás (saját gyakorló, a feladatlap mintájára)",
+      "task": "Mindegyik mondatban EGY hiba van. Húzd alá és javítsd! a) Az arany ember főhőse, Timár Mihály a Szent Borbála nevű hajó biztosa; a hajón Krisztyán Tódor kincse utazik. b) Jókai Mór Pápán ismerkedett meg Arany Jánossal. c) *A kőszívű ember fiai* a Rákóczi-szabadságharc idején játszódik.",
+      "solution": "a) A kincs **Ali Csorbadzsié** (Timéa apjáé), nem Krisztyáné; Krisztyán Tódor a szultán kémje, aki üldözi Alit. (Timár a hajó biztosa – az ő felügyelete alatt halad a Brazovics-féle hajó.)\n\nb) Pápán **Petőfi Sándorral** ismerkedett meg (a pápai kollégiumban), nem Arannyal.\n\nc) A regény **az 1848–49-es forradalom és szabadságharc** idején játszódik (a mű az 1848–49-es szabadságharc „prózai eposzának” is nevezhető)."
+    },
+    {
+      "title": "3. Értelmezés: a két világ Az arany emberben",
+      "task": "Mutasd be röviden, milyen két világ között ingadozik Timár Mihály, és mi jelképezi ezt a regényben!",
+      "solution": "**Az egyik világ a komáromi, polgári-üzleti világ:** a pénz, a hírnév, a társadalmi siker tere. Timár itt „arany ember”: amihez nyúl, arannyá válik (Midasz-motívum), nemességet kap, gazdag, tisztelt. Ám ez a világ hazugságra épül: a vagyon alapja Ali Csorbadzsi kincse, amely valójában Timéa öröksége, házassága pedig szeretet nélküli – Timéa hálából, kötelességből megy hozzá.\n\n**A másik világ a Senki szigete:** a Duna egy névtelen szigete, ahol Teréza mama és Noémi a civilizációtól elzárva, saját munkájukból élnek. Ez az **idill, a természetes szeretet és az igazság** tere – egyfajta robinzonád.\n\n**Jelentés:** Timár kettős életet él, és ez belső meghasonlást okoz. A regény végén a szigetet választja: a mű így bírálja a pénz uralta polgári világot, és a természetközeli, őszinte életet állítja értéknek."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Timéa és Noémi szerepének összekeverése (pl. „Timár a Senki szigetén Timéa karjaiban találja meg a szerelmet”).",
+      "fix": "**Timéa** Ali Csorbadzsi lánya, Timár felesége (hideg, „alabástrom” szépség, kötelességtudó). **Noémi** Teréza mama lánya a Senki szigetén – ő Timár igazi szerelme."
+    },
+    {
+      "mistake": "Jókait realista írónak nevezni.",
+      "fix": "Jókai **romantikus** regényíró: eszményít, éles ellentétekkel, kalandos cselekménnyel dolgozik. A realizmus felé mutató társadalomrajz nála is van, de a korszak realista prózájához lásd [[ir-realizmus]] és [[ir-mikszath]]."
+    },
+    {
+      "mistake": "Az arany ember Timárát egyszerűen „jó hősnek” vagy „gonosznak” tartani.",
+      "fix": "Timár **megosztott hős**: becsületes, tehetséges, jótékony, de a vagyonát részben elhallgatott kincsre építette, és kettős életet él. A belső vívódás teszi Jókai egyik legösszetettebb alakjává."
+    },
+    {
+      "mistake": "A Petőfi–Jókai barátságot töretlennek leírni.",
+      "fix": "Pápán ismerkedtek meg, 1848 márciusában együtt vezették a pesti ifjúságot, de 1848 őszétől útjaik elváltak (Jókai a mérsékeltebb irányhoz és a kompromisszumhoz közeledett), és viszonyuk megromlott."
+    },
+    {
+      "mistake": "Jókai pályáját csak a forradalomig ismertetni.",
+      "fix": "Hosszú pálya (kb. hat évtized): a nagy regények többsége 1850 után, sőt a kiegyezés után született. Jókai országgyűlési képviselő, majd főrendiházi tag (1897) is volt."
+    }
+  ],
+  "summary": [
+    "Jókai Mór 1825. február 18-án született Komáromban, és 1904. május 5-én halt meg Budapesten.",
+    "Pápán Petőfi iskolatársa és barátja lett; 1847-től ő szerkesztette az *Életképek* prózarovatát, 1848 márciusában a pesti ifjúság egyik vezetője volt.",
+    "Felesége Laborfalvi Róza színésznő (1848); a bukás után a Bükkben, Tardonán bujkált.",
+    "A nemzet nagy mesemondója: több tucat regényt írt; a bukás után a nemzeti múlt felidézésével vigasztalt (*Egy magyar nábob*, *A kőszívű ember fiai*).",
+    "Romantikus regényíró: eszményített hősök és démoni gonoszok, fordulatos cselekmény, egzotikus tájak, idill, humor és pátosz.",
+    "*Az arany ember* (1872) főhőse, Timár Mihály kettős életet él a pénz világa (Komárom, Timéa) és az idill (Senki szigete, Noémi) között.",
+    "A regény a pénz és a lelkiismeret, a kötelesség és a szerelem ellentétét mutatja be, és a természetes, őszinte életet állítja értéknek.",
+    "Jókai kései műveiben erősödik a kiábrándulás és az utópia; Mikszáth Kálmán írta meg életrajzát."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Hol született Jókai Mór?",
+        "options": [
+          "Kiskőrösön",
+          "Komáromban",
+          "Szklabonyán",
+          "Pápán"
+        ],
+        "answer": 1,
+        "explain": "Jókai 1825. február 18-án Komáromban született; Pápán tanult (itt ismerte meg Petőfit). Szklabonya Mikszáth szülőfaluja, Kiskőrös Petőfié."
+      },
+      {
+        "q": "Ki Timár Mihály felesége *Az arany ember*ben?",
+        "options": [
+          "Noémi",
+          "Athália",
+          "Teréza",
+          "Timéa"
+        ],
+        "answer": 3,
+        "explain": "Timár Ali Csorbadzsi lányát, Timéát veszi feleségül. Noémi a Senki szigetén élő igazi szerelme, Athália Brazovics bosszúálló lánya, Teréza Noémi anyja."
+      },
+      {
+        "q": "Melyik Jókai-regény játszódik az 1848–49-es szabadságharc idején?",
+        "options": [
+          "Egy magyar nábob",
+          "Fekete gyémántok",
+          "A kőszívű ember fiai",
+          "Erdély aranykora"
+        ],
+        "answer": 2,
+        "explain": "*A kőszívű ember fiai* (1869) a Baradlay testvérek sorsán át mutatja be a forradalmat és szabadságharcot. Az *Egy magyar nábob* a reformkorban, az *Erdély aranykora* a 17. századi Erdélyben játszódik."
+      },
+      {
+        "q": "Mi a Senki szigete szerepe *Az arany ember*ben?",
+        "options": [
+          "Idilli ellenvilág a pénz uralta polgári világgal szemben",
+          "A kincs rejtekhelye, ahová Ali Csorbadzsi elásta aranyát",
+          "Krisztyán Tódor titkos kémközpontja a Duna egyik ágán",
+          "Brazovics Athanáz nyári birtoka a Balaton partján"
+        ],
+        "answer": 0,
+        "explain": "A Duna névtelen szigetén Teréza mama és Noémi a civilizációtól elzártan, saját munkájukból élnek – ez az idill és a természetes szeretet tere, amelyet Timár végül választ."
+      },
+      {
+        "q": "Melyik lapot szerkesztette Jókai 1847-től, 22 évesen?",
+        "options": [
+          "Nyugat",
+          "Pesti Hírlap",
+          "Athenaeum",
+          "Életképek"
+        ],
+        "answer": 3,
+        "explain": "1847. július 1-jétől Jókai szerkesztette az *Életképek* című szépirodalmi hetilapot (Petőfi vitte a versrovatot)."
+      },
+      {
+        "q": "Milyen hőstípus Krisztyán Tódor?",
+        "options": [
+          "eszményített hős",
+          "démoni gonosz",
+          "megosztott hős",
+          "fölösleges ember"
+        ],
+        "answer": 1,
+        "explain": "Krisztyán kém, zsaroló, gátlástalan – a romantikus regény démoni gonosza. Timár a megosztott hős, a „fölösleges ember” pedig az orosz romantika (Anyegin) hőstípusa."
+      },
+      {
+        "q": "Mi Timár Mihály vagyonának titkos alapja?",
+        "options": [
+          "Ali Csorbadzsi kincse, amely valójában Timéát illetné",
+          "Egy szerencsés lottónyeremény a komáromi sorsoláson",
+          "Egy bécsi bankár hitele, amelyet sosem fizetett vissza",
+          "Egy ezüstbánya, amelyet a Senki szigetén talált"
+        ],
+        "answer": 0,
+        "explain": "A gabonás zsákokban (a vörös félhold jelűekben) rejtett aranyat Timár találja meg, és ebből gazdagodik meg – pedig a kincs Ali Csorbadzsi lányát, Timéát illetné. Ez Timár lelkiismeret-furdalásának egyik forrása."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd *Az arany ember* szereplőit a jellemzésükkel! Szereplők: Timéa, Noémi, Athália, Krisztyán Tódor, Ali Csorbadzsi. Jellemzések: a) menekülő török főember, aki öngyilkos lesz; b) bosszúálló, féltékeny kereskedőlány; c) a sziget természetes, odaadó lánya; d) hideg, „alabástrom” szépség, kötelességtudó feleség; e) zsaroló kém.",
+        "hints": [
+          "Két nőalak a két világhoz tartozik: Komárom és a sziget.",
+          "Athália Brazovics lánya; Timéa sértett vetélytársa."
+        ],
+        "solution": "- Timéa – d)\n- Noémi – c)\n- Athália – b)\n- Krisztyán Tódor – e)\n- Ali Csorbadzsi – a)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe! a) Jókai főrendiházi tag lesz; b) megjelenik *Az arany ember*; c) Jókai feleségül veszi Laborfalvi Rózát; d) megjelenik első regénye, a *Hétköznapok*; e) megjelenik *A kőszívű ember fiai*.",
+        "hints": [
+          "Az első regény a forradalom előtt jelent meg.",
+          "A házasság 1848 nyarának végén volt; a főrendiház a pálya végén."
+        ],
+        "solution": "d) 1846 → c) 1848. augusztus 29. → e) 1869 → b) 1872 → a) 1897."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban, milyen romantikus vonásai vannak *Az arany ember*nek!",
+        "hints": [
+          "Gondolj a cselekményre: véletlenek, titkok, kincs, hajótörés.",
+          "Gondolj a szereplők rendszerére (jó – gonosz) és a tájra (Vaskapu, sziget)."
+        ],
+        "solution": "**Mintamegoldás:** *Az arany ember* (1872) romantikus regény. Cselekménye fordulatos és kalandos: menekülő pasa, üldöző kém, hajótörés a Duna veszélyes szakaszán, a gabonás zsákokban rejtett kincs. A véletlenek és titkok hajtják a történetet. A szereplők éles ellentétekbe rendeződnek: Krisztyán Tódor démoni gonosz, Athália bosszúálló, Noémi és Teréza a tisztaság és a jóság képviselői. A tájak egzotikusak és jelképesek: a Vaskapu a veszély, a Senki szigete az idill tere. Az elbeszélő mindentudó, gyakran kommentál, az olvasóhoz fordul. A mű a romantikára jellemző ellenvilágot állítja szembe a pénz uralta civilizációval. Ugyanakkor Timár lélektani vívódása már túlmutat a romantikus sablonokon."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze Timéát és Noémit! Miért fontos a regény értékrendje szempontjából, hogy Timár végül Noémit választja?",
+        "hints": [
+          "Melyik nő melyik világhoz tartozik?",
+          "Mi köti Timéát Timárhoz, és mi Noémit?"
+        ],
+        "solution": "**Timéa** a komáromi polgári világhoz tartozik: szép, de hideg és zárkózott (az „alabástrom” kép), Timárhoz hálából és kötelességből megy feleségül, szívében Kacsukát szereti, de hűséges marad. **Noémi** a Senki szigetén nőtt fel, a természet gyermeke: őszinte, önzetlen, szereti Timárt – nem a vagyonáért. **Jelentés:** Timár választása a hamis, pénzen és hazugságon alapuló élet helyett az őszinte szeretetet és a természetközeli életet emeli értékké. A regény így a polgári siker bírálata is: a gazdagság nem tesz boldoggá, ha a lelkiismeret nem tiszta."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat (gyakorló):** *Jókai Mór: Az arany ember – értékrendek és hőstípusok.* Készíts 8–10 pontos vázlatot egy 7–8 perces felelethez!",
+        "hints": [
+          "Kezdd a pályaképpel és a regény keletkezésével (1872, kiegyezés utáni kor).",
+          "Rendezd a szereplőket két világ és értékrend szerint, emeld ki Timár kettősségét.",
+          "Zárd kitekintéssel: más Jókai-regény vagy a romantika és realizmus viszonya."
+        ],
+        "solution": "**Vázlat:**\n\n1. **Bevezetés:** Jókai, a „nagy mesemondó” (1825–1904); Petőfi barátja, 1848 márciusi ifjú; hosszú pálya, több tucat regény.\n2. **Keletkezés, kor:** 1872, a kiegyezés utáni polgárosodás – pénz, vállalkozás, siker kérdései.\n3. **Cselekményváz:** a Szent Borbála útja a Dunán, Ali Csorbadzsi és Timéa, a hajó elsüllyedése, a kincs; Timár meggazdagodása, házassága; a Senki szigete; kettős élet; Krisztyán zsarolása; Timár eltűnése, végleges visszavonulás a szigetre.\n4. **Két világ:** Komárom (pénz, hírnév, hazugság) – Senki szigete (idill, munka, szeretet).\n5. **Hőstípusok:** Krisztyán = démoni gonosz; Athália = bosszúálló ellenfél; Teréza, Noémi = eszményített jóság; Timéa = kötelességtudó, hideg feleség.\n6. **Timár mint megosztott hős:** „arany ember” (Midasz-motívum), de bűntudat, kettős élet – lélektani mélység.\n7. **Értékrend:** pénz – lelkiismeret, kötelesség – szerelem; az igaz boldogság forrása a szeretet és a tiszta lelkiismeret.\n8. **Romantikus jegyek:** fordulatos cselekmény, véletlenek, egzotikus táj, mindentudó elbeszélő, ellentétek.\n9. **Kitekintés:** *A kőszívű ember fiai* (1869) eszményített hősei; a romantika és a realizmus határa (Mikszáth).\n10. **Zárás:** a regény ma is aktuális kérdése: mit ér a siker, ha az ember önmagát veszíti el?"
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-részlet (gyakorló):** Írj egy 2 bekezdéses kifejtést a következő témában: *A kettős élet mint erkölcsi probléma Jókai Mór Az arany ember című regényében.* Fogalmazz tézist, és támaszd alá legalább két jelenettel vagy szereplői viszonnyal!",
+        "hints": [
+          "Tézis: a kettős élet Timár bűntudatából fakad, és egyben büntetése is.",
+          "Érvek: a kincs elhallgatása, a szeretet nélküli házasság, a sziget titka, Krisztyán zsarolása.",
+          "Zárd azzal, hogyan oldja fel a regény a kettősséget."
+        ],
+        "solution": "**Mintamegoldás (vázlatos):**\n\n**1. bekezdés – tézis és alap:** Timár Mihály kettős élete nem egyszerű kalandregényi fordulat, hanem erkölcsi probléma: a hős a vagyonát Ali Csorbadzsi kincsére építi, amely Timéát illetné, és ezt elhallgatja. Feleségül veszi Timéát, de a házasság hálán és kötelességen, nem szereteten alapul. A „sikeres” polgári élet tehát hazugságra épül, ezért Timár nem lehet boldog.\n\n**2. bekezdés – kibontás és feloldás:** A Senki szigetén Noémi őszinte szeretete és az egyszerű munka adja meg neki, amit a pénz nem: a békét. Ám a két világ közti ingázás újabb titkot, újabb hazugságot szül, és kiszolgáltatottá teszi (Krisztyán zsarolása). A regény végén Timár végleg a szigetre vonul, a polgári világ halottnak hiszi: a kettősséget csak a hamis élet feladásával lehet feloldani. Jókai így a romantikus kalandtörténet keretében a pénz és a lelkiismeret ma is érvényes kérdését teszi fel.\n\n*Ellenőrizd:* van-e világos tézis, legalább két konkrét szöveghely/jelenet, és zárómondat."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Jókai a **reformkorban** indult, a **Petőfi-nemzedék** tagjaként (Tízek Társasága, 1846). Az 1848–49-es forradalom és szabadságharc bukása után az önkényuralom (Bach-korszak) éveiben az irodalom feladata a nemzeti öntudat ébren tartása lett: Jókai történelmi regényei a dicső múlttal vigasztaltak. Az **1867-es kiegyezés** után gyors polgárosodás indult; Jókai ekkor írta legismertebb nagy regényeit, amelyekben már a pénz, a vállalkozás, a tudomány és a haladás is téma.\n\nStílusa a **romantikához** kötődik (Victor Hugo, Walter Scott, Dumas hatása; lásd [[ir-romantika]]), miközben a század második felében Európában és Magyarországon is erősödött a **realizmus** ([[ir-realizmus]]). Jókai így a magyar romantikus próza csúcsa és lezárója; a fiatalabb Mikszáth már ironikusabb, realistább hangon ír ([[ir-mikszath]]).",
+    "career": "- **1825. február 18.:** születik Komáromban, református nemesi-értelmiségi családban (apja ügyvéd).\n- Tanulmányok: Pozsony, **Pápa** (református kollégium – itt barátkozik össze **Petőfivel**), jogi tanulmányok Kecskeméten és Pesten.\n- **1846:** első regénye, a *Hétköznapok*; a **Tízek Társasága** tagja.\n- **1847. július 1.:** az *Életképek* szerkesztője (22 évesen).\n- **1848. március 15.:** a pesti márciusi ifjak egyik vezetője. **Augusztus 29.:** feleségül veszi **Laborfalvi Róza** színésznőt. Év végén a kormánnyal Debrecenbe megy; 1849-ben az *Esti Lapok* szerkesztője.\n- **1849 nyara–ősze:** a bukás után bujkál, többek közt a bükki **Tardonán**; felesége hamis iratokat szerez neki. Eleinte álnéven publikál.\n- **1850-es évek:** történelmi és társadalmi regények: *Erdély aranykora* (1852), *Törökvilág Magyarországon* (1852–53), *Egy magyar nábob* (1853), *Kárpáthy Zoltán* (1854). 1858-ban az Akadémia levelező, 1861-ben rendes tagja.\n- **1860-as évek:** 1861-től országgyűlési képviselő (először a siklósi kerületben; összesen több mint két évtizedig), 1863-ban lapot alapít (*A Hon*); *Az új földesúr* (1863).\n- **Kiegyezés után:** *A kőszívű ember fiai* (1869), *Fekete gyémántok* (1870), *Az arany ember* (1872), *A jövő század regénye* (1872–74); később *Rab Ráby* (1879), *A lőcsei fehér asszony* (1884), *Sárga rózsa* (1893).\n- **1886:** meghal Laborfalvi Róza. **1894:** országos ünnepség írói jubileumán; 1894–1898 között 100 kötetes jubileumi kiadás.\n- **1897:** a főrendiház tagja. **1899:** feleségül veszi a fiatal Nagy Bella színésznőt (nagy társadalmi botrány).\n- **1904. május 5.:** meghal Budapesten.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Romantikus világkép:** eszmények (haza, becsület, hűség, szeretet) és ellenképeik; a jó és a rossz éles szembeállítása. Jókai optimista: a jóság végül győz, a gonosz bűnhődik.\n- **Hőstípusok:** eszményített hős (Baradlay Richárd, Berend Iván), démoni gonosz (Krisztyán Tódor), angyali nőalakok (Noémi), kettős, megosztott hős (Timár Mihály).\n- **Nemzeti emlékezet:** a bukás után a múlt hősiessége erőt ad; *A kőszívű ember fiai* az anya (Baradlayné) és fiai áldozatvállalásán át a szabadságharc prózai eposza.\n- **A pénz és a lelkiismeret** (*Az arany ember*): a polgári siker és a belső igazság ellentéte; Midasz-motívum.\n- **Idill és utópia:** a Senki szigete, a természetközeli élet; a kései utópiák (*A jövő század regénye*).\n- **Elbeszélésmód:** mindentudó, kommentáló elbeszélő, anekdotikus kitérők, humor, ismeretterjesztő leírások (földrajz, természettudomány, mesterségek).\n\n**Az arany ember (1872) részletesen:**\n\n- **Cselekmény-alaphelyzet:** Timár Mihály, a Brazovics Athanáz komáromi kereskedő Szent Borbála nevű hajójának biztosa, a Dunán halad felfelé. Utasai Euthym Trikalisz (valójában **Ali Csorbadzsi**, a szultán elől menekülő török főember) és lánya, **Timéa**. Üldözőjük, **Krisztyán Tódor** kém. Ali Csorbadzsi öngyilkos lesz, a hajó elsüllyed, Timár megmenti Timéát és a kincsesládát, majd a gabonás zsákokban rejtett aranyat is megtalálja – és megtartja.\n- **Felemelkedés:** Timár a kincsből meggazdagodik, nemességet kap (levetinczi Timár Mihály), tönkreteszi Brazovicsot, és feleségül veszi Timéát, aki hálából mondja ki az igent, de Kacsuka Imrét szereti. Brazovics lánya, **Athália** gyűlölettel figyeli őket.\n- **Két világ:** a Duna egy névtelen szigetén, a **Senki szigetén** él **Teréza mama** és lánya, **Noémi**. Timár itt találja meg az igazi szeretetet; kettős életet kezd.\n- **Válság és feloldás:** Krisztyán zsarolja Timárt, majd elpusztul; Timárt halottnak hiszik. Timár végül lemond a polgári világról, és végleg a szigetre vonul; a keretes zárlatban az elbeszélő évtizedekkel később meglátogatja a sziget békés közösségét.\n- **Értelmezési kulcsok:** a cím kettős jelentése (arany = gazdagság / érték, de Midasz-átok is); a víz és a sziget jelképei; a kötelesség és a szerelem, a pénz és a szeretet szembeállítása; Timár lelkiismereti vívódása mint lélektani mélység.",
+    "motifs": [
+      "arany, kincs (Midasz-motívum)",
+      "sziget, idill, robinzonád",
+      "Duna, Vaskapu, víz mint veszély és út",
+      "kettős élet, titok",
+      "hűség és kötelesség",
+      "anya és fiai (A kőszívű ember fiai)",
+      "kőszív – a merev apai akarat",
+      "szén mint fekete gyémánt"
+    ],
+    "connections": "- **Petőfi** barátja és nemzedéktársa ([[ir-petofi]]); a népiesség helyett a prózai romantikát teljesítette ki.\n- **Világirodalmi párhuzamok:** Victor Hugo és Walter Scott romantikus és történelmi regényei; Defoe *Robinson Crusoe*-ja (a sziget-motívum); lásd [[ir-romantika]].\n- **Mikszáth Kálmán** a fiatalabb nemzedékből tisztelője volt, ő írta meg Jókai életrajzát ([[ir-mikszath]]); Mikszáth ironikus, anekdotikus elbeszélése a romantikából a realizmus felé vezet.\n- **Gárdonyi Géza** történelmi regénye (*Egri csillagok*) a Jókai-féle romantikus történelmi regény folytatója ([[ir-realizmus]]).\n- **Utóélet:** Jókai regényeit sokszor megfilmesítették (*Az arany ember* első filmváltozatát 1918-ban Korda Sándor rendezte).\n- **Esszétéma:** pénz és boldogság, kettős élet, idill – összevethető pl. Arany *Családi kör*ének idilljével ([[ir-arany]]).",
+    "authors": [
+      "jokai-mor",
+      "petofi-sandor",
+      "mikszath-kalman"
+    ],
+    "works": [
+      "jokai-mor--az-arany-ember",
+      "jokai-mor--a-koszivu-ember-fiai",
+      "jokai-mor--egy-magyar-nabob",
+      "jokai-mor--fekete-gyemantok",
+      "jokai-mor--az-uj-foldesur",
+      "jokai-mor--a-jovo-szazad-regenye"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Jókai Mór születése és halála",
+      "back": "1825. február 18., Komárom – 1904. május 5., Budapest"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Hol ismerkedett meg Jókai Petőfivel?",
+      "back": "A pápai református kollégiumban"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Jókai első felesége",
+      "back": "Laborfalvi Róza színésznő (házasság: 1848. augusztus 29.)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az arany ember* – megjelenés, műfaj",
+      "back": "1872; romantikus regény"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az arany ember* – a két nőalak",
+      "back": "Timéa (Ali Csorbadzsi lánya, Timár felesége) – Noémi (Teréza lánya a Senki szigetén, Timár igazi szerelme)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Krisztyán Tódor",
+      "back": "*Az arany ember* démoni gonosza: kém, zsaroló"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A kőszívű ember fiai* – év, téma",
+      "back": "1869; a Baradlay testvérek és anyjuk sorsa az 1848–49-es szabadságharcban"
+    },
+    {
+      "kind": "fogalom",
+      "front": "megosztott (kettős) hős",
+      "back": "Két értékrend között vergődő, belső meghasonlásban élő főszereplő – pl. Timár Mihály"
+    },
+    {
+      "kind": "fogalom",
+      "front": "démoni gonosz",
+      "back": "A romantikus regény jóvátehetetlenül rossz, szinte ördögi ellenfigurája"
+    },
+    {
+      "kind": "korszak",
+      "front": "Jókai nagy regényei a kiegyezés után",
+      "back": "*A kőszívű ember fiai* (1869), *Fekete gyémántok* (1870), *Az arany ember* (1872)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Jókai szerkesztőként 22 évesen",
+      "back": "*Életképek* (1847. július 1-jétől)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mór Jókai – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/M%C3%B3r_J%C3%B3kai"
+    },
+    {
+      "title": "The Man with the Golden Touch (Az arany ember) – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Touch"
+    },
+    {
+      "title": "Pallas Nagy Lexikona: Jókai Mór, Jókainé (MEK)",
+      "url": "https://mek.oszk.hu/00000/00060/html/053/pc005355.html"
+    },
+    {
+      "title": "Jókai Mór – pályakép (MEK)",
+      "url": "https://mek.oszk.hu/01100/01149/html/jokai.htm"
+    },
+    {
+      "title": "Jókai Mór: A kőszívű ember fiai (MEK, tartalomjegyzék)",
+      "url": "https://mek.oszk.hu/00600/00695/html/index.htm"
+    },
+    {
+      "title": "Jókai Mór: Az arany ember, 1. rész (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/56591/pg56591-images.html"
+    },
+    {
+      "title": "Jókai érthetően – oktatási segédanyag (PIM)",
+      "url": "https://pim.hu/sites/default/files/2026-01/J%C3%B3kai_%C3%A9rthet%C5%91en.pdf"
+    },
+    {
+      "title": "A Pallas nagy lexikona: Jókai Mór (MEK) – 1861: a siklósi kerület képviselője; Törökvilág Magyarországon",
+      "url": "https://mek.oszk.hu/00000/00060/html/053/pc005355.html"
+    }
+  ],
+  "unverified": [
+    "Az arany ember zárlatának részletei (Krisztyán halálának körülményei, az, hogy holttestét Timárénak hiszik, Timéa későbbi házassága Kacsukával) saját olvasmányismeretre épülnek; a leckében óvatosan, részletek nélkül szerepelnek.",
+    "*Az arany ember* öt részre tagolódása (A Szent Borbála, A Senki szigete, Athalie, Noémi, Timéa) saját ismeret, a Gutenberg-kiadás első kötetének tartalomjegyzéke nem erősítette meg; ezért a leckében nem szerepel.",
+    "Timár hajóbiztosi tisztsége (és hogy a hajó Brazovicsé) saját olvasmányismeret; az angol Wikipédia csak annyit ír, hogy a Brazovics-hajón dolgozik.",
+    "*Az új földesúr*, a *Fekete gyémántok*, az *Egy magyar nábob* és *A jövő század regénye* tartalmi összefoglalói (a szerzői adatlapokon) saját olvasmányismeretre épülnek; csak a címek és évszámok forrással ellenőrzöttek.",
+    "Berend Iván (*Fekete gyémántok*), a Baradlay testvérek nevei és Kárpáthy János (*Egy magyar nábob*) mint főszereplők saját olvasmányismeretből származnak."
+  ],
+  "minutes": 50,
+  "oneMinute": [
+    "Jókai Mór (1825–1904) a 19. századi magyar romantikus regény legnagyobb alakja, a nemzet „mesemondója”.",
+    "Pápán Petőfi barátja lett; 1848 márciusában a pesti ifjúság egyik vezetője volt.",
+    "Regényeiben eszményített hősök, démoni gonoszok, fordulatos cselekmény és jelképes tájak vannak.",
+    "*Az arany ember* (1872) hőse, Timár Mihály kettős életet él a pénz világa és a Senki szigetének idillje között.",
+    "A regény a pénz és a lelkiismeret ellentétét mutatja be, és a természetes, őszinte életet állítja értéknek."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** hibajavítás a szereplők kapcsolataira (*Az arany ember*), szerző–cím–műfaj táblázat; a 2026. májusi szövegértés Jókai pályájáról szólt.\n- **Szóbeli:** tipikus tétel *Az arany ember* értékrendje és hőstípusai."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Jegyezd meg: hőstípusok",
+      "text": "- **Timár Mihály:** megosztott hős (becsületes, de elhallgatott kincsre épít, kettős életet él).\n- **Krisztyán Tódor:** démoni gonosz.\n- **Noémi és Teréza:** a tisztaság és a jóság alakjai a Senki szigetén."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: kulcsjelenetek",
+      "text": "Epikai műnél nincs kötelező memoriter, de néhány kulcsjelenetet tudj elmesélni: a Szent Borbála elsüllyedése, a kincs megtalálása, Timár első látogatása a Senki szigetén."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: Timéa vagy Noémi?",
+      "text": "**Timéa** Ali Csorbadzsi lánya, Timár felesége. **Noémi** Teréza mama lánya a Senki szigetén – ő Timár igazi szerelme."
+    }
+  ],
+  "samples": [
+    {
+      "title": "A romantikus hős alakja Jókai Mór regényeiben",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be a romantikus hős alakját és a jó és rossz szembeállítását Jókai Mór regényeiben! Elemzését legalább három műre alapozza!*\n\nJókai Mór a magyar romantikus regény legnagyobb alakja volt, akinek műveit generációk olvasták. Regényeinek középpontjában rendkívüli hősök állnak, akik nagy erkölcsi próbák elé kerülnek. Tézisem az, hogy Jókai hősei a pálya során egyre összetettebbé válnak: az *Egy magyar nábob* (1853) még a jó és a rossz éles ellentétére épül, *A kőszívű ember fiai* (1869) a nemzeti eszményt testesíti meg, *Az arany ember* (1872) főhőse pedig már belső meghasonlásban él.\n\nAz *Egy magyar nábob* a reformkori táblabíró-nemesség világát mutatja be. Főhőse, Kárpáthy János gazdag, mulatozó földbirtokos, aki féktelen, de alapvetően jóindulatú ember. Vele szemben áll unokaöccse, Abellino, aki külföldön tékozolja a családi vagyont, és a magyar ügyek iránt közömbös. A két alak ellentéte a romantikus regény jellegzetes jó–rossz szembeállítása. A regény a nemzeti hagyományokhoz ragaszkodó, de megújulni képes nemességet állítja példának.\n\n*A kőszívű ember fiai* az 1848–49-es forradalom és szabadságharc idején játszódik. A haldokló Baradlay Kázmér azt akarja, hogy fiai a császári hatalmat szolgálják, anyjuk azonban a haza szolgálatára neveli őket. Ödön, Richárd és Jenő a szabadságharc oldalára áll, és mindegyikük a maga módján hősiesen helytáll. A regény hősei eszményítettek: a hazaszeretet, a bátorság és az önfeláldozás megtestesítői. Jókai itt a nemzeti múlt felidézésével vigasztalja és erősíti a kiegyezés utáni olvasót.\n\n*Az arany ember* főhőse, Timár Mihály már nem egyértelműen jó hős. Hajóbiztosként jut hozzá egy elsüllyedt hajó rakományában rejtett vagyonhoz, és ebből építi fel gazdagságát. Sikere azonban erkölcsi vétségen alapul, ezért kettős életet él. Komáromban gazdag, tisztelt polgár, felesége, Timéa azonban nem szereti őt. A Senki szigetén, Noémi mellett viszont megtalálja az egyszerű, boldog életet. Timár hőse a pénz világa és az idill között vergődik, és végül a sziget mellett dönt. Ez a meghasonlás a realista lélekábrázolás felé mutat.\n\nJókai hőseinek világát a romantikus elbeszélésmód is meghatározza. Regényeiben fontos szerepet kapnak a véletlenek, a váratlan fordulatok és a rendkívüli helyzetek, amelyek próbára teszik a szereplőket. A leírások gazdagok és látványosak, a természet gyakran a lelkiállapotot tükrözi, mint *Az arany ember* Duna-képeiben vagy a Senki szigetének idilljében. Az elbeszélő gyakran közvetlenül is megszólal, magyaráz és értékel, így irányítja az olvasó rokonszenvét. Jókai humora is fontos: még a legkomolyabb regényekben is akadnak anekdotikus, derűs jelenetek. A regények a nemzeti önbecsülés erősítését is szolgálták. A szabadságharc bukása után és a kiegyezés korában az olvasók a múlt dicsőségében és az erkölcsi példákban vigaszt és reményt találtak, ezért lett Jókai a nemzet legnépszerűbb mesemondója.\n\nA három regény összevetéséből kiderül, hogy Jókai romantikus hősei egyre összetettebbek lesznek. Az eszményített, egyértelmű jellemek mellett megjelennek a belső vívódásokkal küzdő alakok is. Véleményem szerint ez a változás teszi *Az arany ember*t Jókai legmodernebb regényévé: a pénz és a lelkiismeret konfliktusa ma is érvényes kérdés. Jókai regényei ezért ma is izgalmas olvasmányok, és arra is rávilágítanak, hogyan alakult a magyar regény a romantikától a realizmus felé. Hősei közül Timár Mihály hat a legmodernebbül, mert benne a mai olvasó is felismerheti a siker és a boldogság közötti választás dilemmáját. Számomra Jókai legnagyobb érdeme, hogy izgalmas történeteiben komoly erkölcsi kérdéseket vet fel. Regényei a hűségről, a felelősségről és a lelkiismeretről szólnak, és ezek a kérdések nem avulnak el."
+    }
+  ]
+}

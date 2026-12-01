@@ -1,0 +1,416 @@
+{
+  "id": "ir-romantika",
+  "title": "A romantika: európai irodalom és a magyar reformkor",
+  "topic": "ir-t9",
+  "overview": {
+    "goal": "Megérted, mi a romantika mint korstílus és világlátás (kb. 1800–1850): az egyéniség és az eredetiség kultusza, a szabályok elvetése, a műfajkeveredés, a múlt, a nép és a nemzet felfedezése. Megismered az európai romantika néhány kiemelkedő alkotását (Byron, Puskin, Victor Hugo) és a magyar romantika reformkori intézményeit, alkotóit. A lecke végére egy szövegben fel tudod ismerni a romantikus jegyeket, és el tudod helyezni a korszakot a magyar irodalomtörténetben.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakoriak a korstílus-feladatok: a jellemzők szétválogatása (barokk – rokokó – romantika – impresszionizmus – naturalizmus; 2024. május), a hibás állítás kiszűrése (2025. május: a romantikus dráma NEM követi a hármas egységet), korstílus–mű párosítás.\n- **Írásbeli II.:** a romantikus jegyek a magyar szerzőkről szóló műértelmezésben (Vörösmarty, Petőfi, Arany, Jókai) adnak keretet.\n- **Szóbeli:** a 6. témakörben választható világirodalmi korszak (pl. Puskin *Anyegin*je, Hugo regénye), és háttér minden reformkori szerzőhöz.",
+    "prereq": [
+      "ir-berzsenyi-kolcsey",
+      "ir-vilag-kozepkor-felvilagosodas"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "romantika",
+      "def": "A 18. század végén kibontakozó, kb. 1800–1850 között uralkodó európai korstílus és világszemlélet. A felvilágosodás racionalizmusával és a klasszicizmus szabályaival szemben az érzelmet, a képzeletet, az egyéniséget és az eredetiséget helyezi előtérbe. Előzménye a német *Sturm und Drang* (pl. Goethe *Werther*e, 1774)."
+    },
+    {
+      "term": "eredetiség, zsenikultusz",
+      "def": "A romantikus alkotó nem mintákat követ, hanem saját belső látását fejezi ki; a költő zseni, próféta, a nemzet és az emberiség vezetője (vátesz). Vö. Petőfi *A XIX. század költői* ([[ir-petofi]])."
+    },
+    {
+      "term": "a szabályok elvetése, műfajkeveredés",
+      "def": "A romantika elutasítja a klasszicista szabályokat (pl. a dráma **hármas egységét** – hely, idő, cselekmény), és keveri a műfajokat és hangnemeket: tragikus és komikus, fenséges és groteszk, líra és epika (verses regény, drámai költemény). Victor Hugo *Cromwell*-előszava (1827) ennek programja."
+    },
+    {
+      "term": "világfájdalom",
+      "def": "Romantikus életérzés: a világ és a lélek közti feloldhatatlan ellentét, kiábrándultság, magány, elvágyódás. A világfájdalmas hős nem találja helyét a társadalomban."
+    },
+    {
+      "term": "byroni hős",
+      "def": "Byronról és hőseiről elnevezett típus: tehetséges, szenvedélyes, de lázadó, magányos, a társadalmat megvető, titokzatos múltú, gyakran önpusztító figura (pl. *Childe Harold*)."
+    },
+    {
+      "term": "fölösleges ember",
+      "def": "Az orosz romantika és realizmus hőstípusa: művelt, tehetséges nemes, aki nem talál célt és feladatot, unatkozik, tétlen, és tönkreteszi a maga és mások életét. Első nagy alakja Puskin Anyeginje."
+    },
+    {
+      "term": "történelmi regény",
+      "def": "A múltban, valós történelmi háttér előtt játszódó regény kitalált hősökkel. Megteremtője Walter Scott (*Waverley*, 1814; *Ivanhoe*); magyar folytatói Jósika Miklós (*Abafi*, 1836) és Jókai ([[ir-jokai]])."
+    },
+    {
+      "term": "verses regény",
+      "def": "Lírai és epikai elemeket ötvöző, versben írt regény; az elbeszélő gyakran kiszól, kommentál, ironizál. Fő példája Puskin *Anyegin*je (Anyegin-strófa: 14 soros versszak)."
+    },
+    {
+      "term": "népiesség, nemzeti romantika",
+      "def": "A romantika felfedezi a népköltészetet (népdal, ballada, mese; pl. a Grimm testvérek gyűjtése, 1812) és a nemzeti múltat. Magyarországon a reformkorban ez a nemzeti nyelv és irodalom megteremtésének programja, majd Petőfi és Arany népies költészete ([[ir-arany]])."
+    },
+    {
+      "term": "groteszk és fenséges",
+      "def": "A romantika egymás mellé állítja a rútat és a magasztost, a nevetségest és a félelmeteset. Victor Hugo *A párizsi Notre-Dame* című regényében a torz külsejű Quasimodo nemes lelke ennek példája."
+    }
+  ],
+  "method": "**Így ismerd fel és mutasd be a romantikát egy szövegben:**\n\n1. **Keresd az egyéniséget:** erősen személyes lírai én, rendkívüli hős, lázadó vagy magányos figura, zseni, próféta.\n2. **Figyeld az érzelmeket és a képzeletet:** szenvedély, világfájdalom, elvágyódás, látomás, álom, csodás vagy természetfölötti elemek.\n3. **Nézd a formát:** szabálytalan, kevert műfaj (drámai költemény, verses regény, ballada), töredékesség, hangnemváltás (tragikus – ironikus), a hármas egység felrúgása a drámában.\n4. **Figyeld a tárgyválasztást:** a múlt (középkor, nemzeti történelem), a nép és a népköltészet, egzotikus tájak, a vadregényes természet.\n5. **Keresd az ellentéteket:** eszmény – valóság, egyén – társadalom, fenséges – groteszk, jó – démoni gonosz.\n6. **Kapcsold a korhoz:** a francia forradalom és a napóleoni háborúk utáni kiábrándulás, nemzeti mozgalmak, Magyarországon a **reformkor** (1825–1848): nyelvújítás után a nemzeti irodalom és intézményei.\n7. **Különítsd el a szomszédos korstílusoktól:** a klasszicizmus mértéket, szabályt, harmóniát, a realizmus tárgyilagos, tipikus társadalomrajzot keres – a romantika eszményít, végletekben gondolkodik.\n\n**A magyar irodalomtörténet nagy korszakai (vázlat):**\n\nrégi magyar irodalom (középkor, reneszánsz, barokk; [[ir-regi-magyar]]) → felvilágosodás és klasszicizmus (kb. 1772–1820-as évek; Csokonai, Berzsenyi) → **romantika és reformkor** (kb. 1820-as évek – 1849; Kölcsey, Vörösmarty, Petőfi, Arany, a fiatal Jókai) → a szabadságharc utáni évtizedek (Arany kései költészete, Madách, Jókai nagy regényei, Mikszáth; romantika és realizmus) → századforduló és a *Nyugat* ([[ir-nyugat]]).",
+  "examples": [
+    {
+      "title": "1. Korstílus-feladat: melyik jellemző hibás?",
+      "task": "Húzd alá a romantikára NEM jellemző állítást! a) az egyéniség és az érzelmek kultusza; b) érdeklődés a nemzeti múlt és a népköltészet iránt; c) a műfajok és hangnemek keverése; d) a mértékletesség, a harmónia és a szabályok szigorú követése.",
+      "solution": "**d)** a hibás: a mérték, a harmónia és a szabálykövetés a **klasszicizmus** eszménye. A romantika éppen ezek ellen lázad (eredetiség, szabálytalanság, végletek). *Tipp:* az érettségin gyakran a klasszicizmus, a barokk vagy a realizmus egy-egy jellemzőjét keverik a romantikáéba."
+    },
+    {
+      "title": "2. Hőstípusok összevetése",
+      "task": "Mi a közös és mi a különbség a byroni hős és a fölösleges ember között? Hozz egy-egy példát!",
+      "solution": "**Közös:** mindkettő a társadalomban helyét nem találó, kiábrándult, magányos, világfájdalmas egyén; mindkettő a romantika egyén és világ közti ellentétéből születik.\n\n**Különbség:** a **byroni hős** (pl. Childe Harold) lázadó, szenvedélyes, cselekvő, gyakran száműzött vagy kalandokat kereső, titokzatos múltú. A **fölösleges ember** (pl. Anyegin) inkább tétlen, unatkozó, akaratgyenge: tehetségét nem tudja mire fordítani, ezért elszalasztja a szerelmet (Tatjána), és tragédiát okoz (Lenszkij halála a párbajban).\n\n**Kapcsolat:** Puskin Anyeginje Byron hatására született, de az orosz társadalom sajátos típusává vált."
+    },
+    {
+      "title": "3. A magyar romantika időrendje",
+      "task": "Állítsd időrendbe: a) Vörösmarty: *Zalán futása*; b) a Kisfaludy Társaság megalakulása; c) Kölcsey: *Himnusz*; d) az *Aurora* első kötete; e) Petőfi: *Nemzeti dal*.",
+      "solution": "d) *Aurora* – 1821 ősze (1822-es évszámmal), Kisfaludy Károly almanachja → c) *Himnusz* – 1823 → a) *Zalán futása* – 1825 → b) Kisfaludy Társaság – 1836 → e) *Nemzeti dal* – 1848.\n\n*Értelmezés:* az 1820-as évek a magyar romantika kezdete (Aurora-kör, Kölcsey, Vörösmarty), az 1830-as évek az intézmények kiépülésének kora, az 1840-es évek a népies romantika (Petőfi, Arany) és a forradalom ideje."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Romantikus drámáról azt írni, hogy betartja a hármas egységet.",
+      "fix": "A hármas egység (hely, idő, cselekmény egysége) **klasszicista** követelmény; a romantika (és már Shakespeare) felrúgja. Hugo *Hernani*jének 1830-as bemutatója körüli botrány éppen e szabályok megsértése miatt tört ki."
+    },
+    {
+      "mistake": "A romantikát csak „érzelmes, szerelmes” irodalomnak tekinteni.",
+      "fix": "A romantika egész világlátás: egyéniségkultusz, történelmi és nemzeti érdeklődés, szabadságeszme, népköltészet, természetfölötti, irónia és világfájdalom is."
+    },
+    {
+      "mistake": "Összekeverni a romantikát és a realizmust (pl. Jókait realistának nevezni).",
+      "fix": "A **realizmus** tárgyilagos, tipikus hősöket és társadalmi viszonyokat ábrázol, nem eszményít. Jókai romantikus, Mikszáth átmenet; lásd [[ir-realizmus]]."
+    },
+    {
+      "mistake": "A magyar romantikát a forradalommal lezártnak tekinteni.",
+      "fix": "A szabadságharc után is élt: Vörösmarty kései látomásos lírája, Arany balladái, Madách, Jókai regényei még romantikus vonásokat mutatnak; a korszakhatárok tehát elmosódnak."
+    },
+    {
+      "mistake": "Az *Anyegin*t prózai regénynek mondani.",
+      "fix": "**Verses regény** (1825–1832 között folytatásokban, teljes kiadása 1833), 14 soros Anyegin-strófákban."
+    }
+  ],
+  "summary": [
+    "A romantika kb. 1800–1850 között uralkodó európai korstílus; az érzelmet, a képzeletet, az egyéniséget és az eredetiséget állítja középpontba.",
+    "Elveti a klasszicista szabályokat (pl. a hármas egységet), keveri a műfajokat és hangnemeket (fenséges és groteszk).",
+    "Felfedezi a középkort, a nemzeti múltat és a népköltészetet; szorosan összefonódik a nemzeti mozgalmakkal.",
+    "Kedvelt hőstípusai: a lázadó byroni hős, a világfájdalmas, magányos egyén, az orosz fölösleges ember.",
+    "Kiemelkedő művek: Byron: *Childe Harold zarándokútja* (1812–1818), Puskin: *Anyegin* (1825–1833), Victor Hugo: *A párizsi Notre-Dame* (1831), *A nyomorultak* (1862).",
+    "A magyar romantika a reformkorral esik egybe: *Aurora* (1821/1822), *Himnusz* (1823), *Zalán futása* (1825), Kisfaludy Társaság (1836).",
+    "A reformkori romantika célja a nemzeti nyelv, irodalom és intézmények megteremtése; a költő a nemzet szószólója.",
+    "Az 1840-es években a népies romantika (Petőfi, Arany) bontakozik ki; a romantika nyomai a szabadságharc után is élnek (Jókai)."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik a romantika jellemzője?",
+        "options": [
+          "a hármas egység szigorú betartása",
+          "a tárgyilagos, személytelen elbeszélés",
+          "a tanítás és a gyönyörködtetés egysége",
+          "az eredetiség és az egyéniség kultusza"
+        ],
+        "answer": 3,
+        "explain": "A romantika az eredetiséget és az egyéniséget állítja középpontba. A hármas egység és a tanítva gyönyörködtetés klasszicista, a tárgyilagos elbeszélés realista vonás."
+      },
+      {
+        "q": "Mi a műfaja Puskin *Anyegin*jének?",
+        "options": [
+          "verses regény",
+          "eposz",
+          "drámai költemény",
+          "elbeszélő költemény"
+        ],
+        "answer": 0,
+        "explain": "Az *Anyegin* verses regény: 14 soros Anyegin-strófákban írt, lírai kitérőkkel teli regény (folytatásokban 1825–1832, teljes kiadás 1833)."
+      },
+      {
+        "q": "Melyik mű NEM Victor Hugóé?",
+        "options": [
+          "A párizsi Notre-Dame",
+          "Ivanhoe",
+          "A nyomorultak",
+          "Hernani"
+        ],
+        "answer": 1,
+        "explain": "Az *Ivanhoe* Walter Scott történelmi regénye. Hugo művei: *Hernani* (dráma, 1830), *A párizsi Notre-Dame* (1831), *A nyomorultak* (1862)."
+      },
+      {
+        "q": "Ki alapította az *Aurora* című almanachot, a magyar romantika első fórumát?",
+        "options": [
+          "Kisfaludy Károly",
+          "Kazinczy Ferenc",
+          "Kölcsey Ferenc",
+          "Vörösmarty Mihály"
+        ],
+        "answer": 0,
+        "explain": "Kisfaludy Károly indította 1821 őszén (1822-es évszámmal); köréhez tartozott Vörösmarty, Bajza József és Toldy Ferenc. Kazinczy még a klasszicizmus képviselője volt."
+      },
+      {
+        "q": "Mi jellemző a byroni hősre?",
+        "options": [
+          "alkalmazkodó, a társadalom rendjét tisztelő",
+          "derűs, egyszerű, a népből jött hős",
+          "lázadó, magányos, gyakran önpusztító",
+          "tudós, aki a természet titkait kutatja"
+        ],
+        "answer": 2,
+        "explain": "A byroni hős szenvedélyes, tehetséges, de lázadó és magányos, megveti a társadalmat, gyakran száműzött – és önpusztító."
+      },
+      {
+        "q": "Melyik évben jelent meg Vörösmarty *Zalán futása*?",
+        "options": [
+          "1823",
+          "1825",
+          "1836",
+          "1844"
+        ],
+        "answer": 1,
+        "explain": "1825-ben; a nemzeti eposz a magyar romantika nyitánya. 1823 a *Himnusz*, 1836 a *Szózat* és a Kisfaludy Társaság megalakulásának éve."
+      },
+      {
+        "q": "Melyik állítás igaz *A párizsi Notre-Dame* című regényre?",
+        "options": [
+          "A 19. századi Londonban, a nyomornegyedekben játszódik.",
+          "Főhőse a volt fegyenc, Jean Valjean.",
+          "Puskin hatására írt, strófákba szedett verses regény.",
+          "A torz harangozó, Quasimodo nemes lelkű."
+        ],
+        "answer": 3,
+        "explain": "Hugo regénye (1831) a középkori Párizsban játszódik; Quasimodo alakjában a rút külső és a nemes lélek ellentéte a romantikus groteszk–fenséges példája. Jean Valjean *A nyomorultak* hőse; verses regény Puskin *Anyegin*je."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Válogasd szét a jellemzőket: klasszicizmus vagy romantika? a) mérték, harmónia; b) eredetiség, zseni; c) az antik minták követése; d) műfajkeveredés; e) érdeklődés a középkor és a népköltészet iránt; f) hármas egység a drámában.",
+        "hints": [
+          "A klasszicizmus szabályokat és antik mintákat követ.",
+          "A romantika lázad a szabályok ellen."
+        ],
+        "solution": "**Klasszicizmus:** a), c), f). **Romantika:** b), d), e)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szerzőt a művel és a műfajjal! Szerzők: Byron, Puskin, Victor Hugo, Walter Scott. Művek: *Anyegin*, *Childe Harold zarándokútja*, *A párizsi Notre-Dame*, *Ivanhoe*. Műfajok: verses regény, történelmi regény (kétszer), elbeszélő költemény (lírai utazás).",
+        "hints": [
+          "Kettő angol (skót), egy orosz, egy francia szerző.",
+          "A *Childe Harold* versben írt útirajz-szerű költemény."
+        ],
+        "solution": "- Byron – *Childe Harold zarándokútja* – elbeszélő költemény (lírai utazás, 1812–1818)\n- Puskin – *Anyegin* – verses regény (1825–1833)\n- Victor Hugo – *A párizsi Notre-Dame* – történelmi regény (1831)\n- Walter Scott – *Ivanhoe* – történelmi regény"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban a magyar romantika reformkori sajátosságait! Miben különbözik a nyugat-európai romantikától?",
+        "hints": [
+          "Gondolj a nemzeti célokra: nyelv, irodalom, intézmények (Akadémia, színház, társaságok).",
+          "A magyar romantika közösségi, nemzeti feladatot vállal – kevésbé individualista."
+        ],
+        "solution": "**Mintamegoldás:** A magyar romantika az 1820-as években indult, és egybeesett a reformkorral, a polgári átalakulás és a nemzeti függetlenség törekvéseivel. Az *Aurora* (1821/1822), Kölcsey *Himnusz*a (1823) és Vörösmarty *Zalán futása* (1825) nyitotta meg. A nyugat-európai romantika gyakran az egyén lázadását, világfájdalmát állította előtérbe, a magyar romantika viszont erősen **közösségi és nemzeti**: a költő a nemzet szószólója, a múlt felidézése a jelen cselekvésre buzdít. Ekkor épültek ki az irodalmi élet intézményei: tudós társaság, Kisfaludy Társaság (1836), folyóiratok (*Athenaeum*, 1837–1843), nemzeti színjátszás. Az 1840-es években a népiesség (Petőfi, Arany) a nép felé fordulást demokratikus programmá tette. A világfájdalom nálunk is megjelent (Kölcsey, Vörösmarty, Petőfi *Felhők*je), de a nemzethalál-gondolat és a haza sorsa gyakran ennek forrása. A romantika így nálunk a nemzetépítés eszköze volt."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bemutatást Puskin *Anyegin*jéről mint romantikus műről!",
+        "hints": [
+          "Műfaj, forma (Anyegin-strófa), a főbb szereplők.",
+          "A fölösleges ember típusa; a szerelem és az elszalasztott lehetőség."
+        ],
+        "solution": "**Mintamegoldás:** Puskin *Anyegin*je (1825–1833) verses regény, 14 soros Anyegin-strófákban. Főhőse, Jevgenyij Anyegin unatkozó pétervári dandy, aki vidéki birtokára költözik. Ott megismeri a romantikus költőt, Lenszkijt, és a Larin nővéreket. Tatjána szerelmes levelet ír neki, de Anyegin kioktatóan elutasítja. Egy névnapi bálon unalmában Olgának, Lenszkij menyasszonyának udvarol, Lenszkij párbajra hívja, és Anyegin megöli barátját. Évekkel később Pétervárott a már férjes asszony Tatjánába szeret bele, de Tatjána – bár még szereti – hűséges marad férjéhez. Anyegin a „fölösleges ember” első nagy alakja; a mű a byroni hős orosz változata, az elbeszélő ironikus, kitérőkkel teli kommentárjai pedig a romantikus műfajkeveredés jelei."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat (gyakorló):** *A romantika világlátása és kifejezésmódja az európai irodalomban – egy választott mű alapján.* Készíts 8–10 pontos vázlatot (pl. Puskin *Anyegin*je vagy Hugo *A párizsi Notre-Dame* című regénye alapján)!",
+        "hints": [
+          "Kezdd a korszak meghatározásával és a történelmi háttérrel.",
+          "Sorold fel a fő jellemzőket, majd mutasd be őket a választott művön.",
+          "Zárd a magyar kapcsolódással (pl. Petőfi, Vörösmarty, Jókai)."
+        ],
+        "solution": "**Vázlat (Hugo-változat):**\n\n1. **Bevezetés:** a romantika időhatárai (kb. 1800–1850), előzmények (*Sturm und Drang*), háttér: francia forradalom, napóleoni háborúk, nemzeti mozgalmak.\n2. **Világlátás:** egyéniség, érzelem, képzelet; eszmény és valóság ellentéte; világfájdalom; szabadságeszme.\n3. **Kifejezésmód:** szabályok elvetése, műfajkeveredés, fenséges és groteszk, ellentétek, történelmi és egzotikus tárgy.\n4. **Victor Hugo** (1802–1885): a francia romantika vezéralakja; *Hernani* (1830) – a romantikus dráma győzelme.\n5. **A párizsi Notre-Dame (1831):** a középkori Párizs; a székesegyház mint főszereplő.\n6. **Szereplők és ellentétek:** Quasimodo (torz külső, nemes lélek), Esmeralda (szépség, ártatlanság), Claude Frollo (a szenvedélytől megrontott pap), Phoebus (felszínes lovag).\n7. **Romantikus jegyek:** groteszk és fenséges, végletes szenvedélyek, tragikus végkifejlet, a nép és a középkor ábrázolása.\n8. **Hatás:** a mű felhívta a figyelmet a gótikus katedrális megóvására.\n9. **Magyar kapcsolódás:** Jókai romantikus regényei, a romantikus hőstípusok; Petőfi forradalmi romantikája.\n10. **Zárás:** a romantika öröksége – az egyén szabadsága és a nemzeti kultúra értéke."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Korstílus-elemzés (gyakorló):** Mutasd be két bekezdésben, milyen romantikus vonásokat találsz Vörösmarty *Csongor és Tünde* című drámai költeményében! (A mű ismerete: [[ir-vorosmarty]].)",
+        "hints": [
+          "Műfaj: drámai költemény – maga is műfajkeveredés.",
+          "Mese és filozófia, komikus és fenséges, valóságos és csodás szereplők.",
+          "A hármas egység sorsa a műben."
+        ],
+        "solution": "**Mintamegoldás:**\n\n**1. bekezdés – műfaj és forma:** A *Csongor és Tünde* (1830, megjelent 1831) műfaja drámai költemény (mesedráma): már a műfaj megjelölése is a romantikus műfajkeveredést mutatja, hiszen a líra, a dráma és a mese elemeit egyesíti. A mű nem követi a hármas egységet: a helyszín hármas útnál, Tündérhonban, az Éj birodalmában változik, az idő mesei, a cselekmény több szálon fut (Csongor és Tünde, Balga és Ilma, a három vándor, Mirigy).\n\n**2. bekezdés – világlátás:** A mű a romantikus **eszmény – valóság** ellentétre épül: Csongor a tökéletes boldogságot (Tündét) keresi, miközben a három vándor (Kalmár, Fejedelem, Tudós) a hamis célok, a pénz, a hatalom és a tudás kudarcát mutatja. A fenséges (az Éj monológja) és a komikus (Balga) egymás mellett él. A csodás elemek (tündérek, boszorkány, ördögfiak) és a filozófiai mélység a romantikus mese sajátja. A zárlat a földi szerelemben találja meg a boldogságot – ez a romantikus elvágyódás feloldása."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Történelmi háttér:** a francia forradalom (1789) és a napóleoni háborúk után a felvilágosodás észbe vetett hite megrendült; a forradalmi remények kiábrándulásba fordultak. Ugyanakkor felerősödtek a **nemzeti és szabadságmozgalmak** (pl. a görög szabadságharc, amelyben Byron is részt vett), és az ipari forradalom átalakította a társadalmat.\n\n**Az európai romantika kibontakozása:**\n\n- **Németország:** a *Sturm und Drang* (Goethe *Werther*e, 1774), majd a jénai romantikusok (Schlegel testvérek, Novalis, Tieck), később Heine; a Grimm testvérek mesegyűjteménye (1812).\n- **Anglia:** Wordsworth és Coleridge *Lírai balladák* (1798) kötete gyakran a romantika kezdőpontja; Byron, Shelley, Keats; Walter Scott történelmi regényei (*Waverley*, 1814).\n- **Franciaország:** Victor Hugo *Cromwell*-előszava (1827) és *Hernani*ja (1830) a romantika győzelmét hozta; *A párizsi Notre-Dame* (1831).\n- **Oroszország:** Puskin (*Anyegin*), Lermontov.\n- **Amerika:** Edgar Allan Poe rémtörténetei és balladisztikus költészete.\n\n**A magyar romantika (reformkor):** a nyelvújítás és a klasszicizmus (Kazinczy, Berzsenyi; [[ir-berzsenyi-kolcsey]]) után az 1820-as években indul. Kisfaludy Károly *Aurora* című almanachja (1821 ősze, 1822-es évszámmal) köré gyűlt a fiatal nemzedék (Vörösmarty, Bajza, Toldy).\n\n**Fontos dátumok:**\n\n- Katona József *Bánk bán*ja megjelenik (1821, sokáig visszhang nélkül; [[ir-drama-magyar]])\n- Kölcsey *Himnusz* (1823), Vörösmarty *Zalán futása* (1825), *Csongor és Tünde* (1831)\n- Jósika Miklós *Abafi* (1836) – a magyar történelmi regény fordulópontja\n- a **Kisfaludy Társaság** (1836), Vörösmarty *Szózat* (1836), az *Athenaeum* folyóirat (1837–1843)\n- az 1840-es években Eötvös József regényei (*A falu jegyzője*, 1845), a **népies romantika** (Petőfi, Arany *Toldi*ja, 1846, megjelent 1847) és az 1848-as forradalom zárják a korszakot.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Egyén és világ:** a romantikus hős vagy lírai én konfliktusban áll a világgal – lázad (byroni hős), menekül (elvágyódás, egzotikum), vagy tehetetlenül vergődik (fölösleges ember).\n- **Eszmény és valóság:** a romantikus mű a tökéletesség (szerelem, szabadság, nemzet) után vágyik, és megmutatja a valóság elégtelenségét.\n- **Irónia:** a romantikus irónia az alkotó fölénye saját műve fölött – kiszólások, a fikció leleplezése (Puskin elbeszélője, Byron *Don Juan*ja).\n- **Történelem és nemzet:** a múlt felidézése a jelen nemzeti céljait szolgálja (Scott, Hugo, Vörösmarty, Jókai).\n- **Nép és népköltészet:** a népi kultúra mint a nemzet „eredeti” hangja; balladák, mesék (Grimm, Petőfi, Arany).\n\n**Kiemelkedő művek röviden:**\n\n- **Byron: *Childe Harold zarándokútja* (1812–1818):** versben írt lírai útirajz; a kiábrándult, világfájdalmas ifjú Európát járja – a byroni hős mintája. Byron 1824-ben a görög szabadságharc támogatójaként halt meg Missolonghiban.\n- **Puskin: *Anyegin* (1825–1833):** verses regény; Anyegin, Tatjána, Lenszkij, Olga; a levél, a párbaj, a késői elutasítás; a fölösleges ember első nagy alakja.\n- **Victor Hugo: *A párizsi Notre-Dame* (1831):** a 15. századi (1482-es) Párizs; Quasimodo, Esmeralda, Claude Frollo; a groteszk és a fenséges, a végzet és a szenvedély regénye.\n- **Victor Hugo: *A nyomorultak* (1862):** a volt fegyenc Jean Valjean erkölcsi újjászületése; a társadalmi igazságtalanság és a könyörület regénye – a romantika és a társadalmi regény határán.",
+    "motifs": [
+      "vándor, zarándok, száműzött",
+      "elvágyódás, egzotikum",
+      "éj, álom, látomás",
+      "romok, középkori katedrális",
+      "vadregényes természet, tenger, hegy",
+      "szabadság és forradalom",
+      "a költő mint próféta (vátesz)",
+      "groteszk és fenséges",
+      "párbaj, végzet"
+    ],
+    "connections": "- **Magyar szerzők:** Vörösmarty ([[ir-vorosmarty]]), Petőfi ([[ir-petofi]]), Arany ([[ir-arany]]), Jókai ([[ir-jokai]]) – mind a romantika magyar változatainak képviselői; Kölcsey a klasszicizmus és a romantika határán ([[ir-berzsenyi-kolcsey]]).\n- **Előzmények:** felvilágosodás, szentimentalizmus, *Sturm und Drang* ([[ir-vilag-kozepkor-felvilagosodas]]); Shakespeare mint a romantikusok példaképe ([[ir-drama-vilag]]).\n- **Folytatás:** a realizmus a romantika után a társadalom tárgyilagos ábrázolására törekszik ([[ir-realizmus]]); a szimbolizmus a romantika látomásos örökségét viszi tovább ([[ir-vilag-modern]]).\n- **Hőstípusok továbbélése:** a fölösleges ember az orosz realista regényben (Lermontov, Turgenyev, Goncsarov); a byroni hős a 19. század irodalmában.\n- **Korstílus-feladatokhoz** lásd még: [[ir-poetika]].",
+    "authors": [
+      "george-gordon-byron",
+      "alekszandr-puskin",
+      "victor-hugo",
+      "vorosmarty-mihaly",
+      "petofi-sandor",
+      "arany-janos",
+      "jokai-mor"
+    ],
+    "works": [
+      "george-gordon-byron--childe-harold",
+      "alekszandr-puskin--anyegin",
+      "victor-hugo--a-parizsi-notre-dame",
+      "victor-hugo--a-nyomorultak",
+      "vorosmarty-mihaly--zalan-futasa",
+      "vorosmarty-mihaly--csongor-es-tunde",
+      "vorosmarty-mihaly--szozat",
+      "petofi-sandor--janos-vitez",
+      "arany-janos--toldi",
+      "jokai-mor--az-arany-ember"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "korszak",
+      "front": "A romantika időhatárai",
+      "back": "Kb. 1800–1850 (előzménye a 18. század végi *Sturm und Drang*)"
+    },
+    {
+      "kind": "korszak",
+      "front": "A romantika 4 fő jellemzője",
+      "back": "egyéniség- és zsenikultusz; érzelem és képzelet; a szabályok elvetése, műfajkeveredés; a múlt, a nép és a nemzet felfedezése"
+    },
+    {
+      "kind": "fogalom",
+      "front": "byroni hős",
+      "back": "Tehetséges, szenvedélyes, de lázadó, magányos, titokzatos múltú, önpusztító hős (pl. Childe Harold)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "fölösleges ember",
+      "back": "Tehetséges, de céltalan, tétlen, unatkozó nemes – első nagy alakja Puskin Anyeginje"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Puskin: *Anyegin* – műfaj, évek",
+      "back": "Verses regény; folytatásokban 1825–1832, teljes kiadás 1833"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Victor Hugo: *A párizsi Notre-Dame*",
+      "back": "1831; romantikus történelmi regény – Quasimodo, Esmeralda, Claude Frollo"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Byron: *Childe Harold zarándokútja*",
+      "back": "1812–1818; versben írt lírai útirajz, a byroni hős mintája"
+    },
+    {
+      "kind": "korszak",
+      "front": "*Aurora*",
+      "back": "Kisfaludy Károly almanachja (1821 ősze, 1822-es évszámmal) – a magyar romantika első fóruma"
+    },
+    {
+      "kind": "korszak",
+      "front": "Kisfaludy Társaság",
+      "back": "1836-ban alakult irodalmi társaság Kisfaludy Károly emlékére"
+    },
+    {
+      "kind": "korszak",
+      "front": "A magyar romantika nyitóművei",
+      "back": "Kölcsey: *Himnusz* (1823); Vörösmarty: *Zalán futása* (1825)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "hármas egység",
+      "back": "Hely, idő, cselekmény egysége a drámában – klasszicista szabály, amelyet a romantika elvet"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Romanticism – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Romanticism"
+    },
+    {
+      "title": "Eugene Onegin – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Eugene_Onegin"
+    },
+    {
+      "title": "Victor Hugo – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Victor_Hugo"
+    },
+    {
+      "title": "Lord Byron – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Lord_Byron"
+    },
+    {
+      "title": "Hungarian literature: The 19th century – Britannica",
+      "url": "https://www.britannica.com/art/Hungarian-literature/The-19th-century"
+    },
+    {
+      "title": "Aurora (literary journal) – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Aurora_(literary_journal)"
+    },
+    {
+      "title": "Károly Kisfaludy – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/K%C3%A1roly_Kisfaludy"
+    },
+    {
+      "title": "The Hunchback of Notre-Dame – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre-Dame"
+    },
+    {
+      "title": "Alexander Pushkin – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Pushkin"
+    }
+  ],
+  "unverified": [
+    "Hugo *Cromwell*-előszavának tartalma (a groteszk és a fenséges keverése mint program) saját ismeret; a forrás csak azt erősíti meg, hogy az előszó a francia romantika kiáltványa.",
+    "*A nyomorultak*ban Javert és a cselekmény részletei nincsenek forrással megerősítve; a leckében csak Jean Valjean szerepel.",
+    "Az *Ivanhoe* évszáma a források szerint 1820 (a könyv 1819 végén jelent meg 1820-as évszámmal) – a leckében ezért évszám nélkül szerepel.",
+    "A magyar irodalomtörténeti korszakhatárok (pl. felvilágosodás 1772–) az irodalomtörténeti hagyományt követik, külön forrással nem ellenőriztük."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "A romantika kb. 1800–1850 között uralkodó európai korstílus: az érzelmet, a képzeletet, az egyéniséget és az eredetiséget állítja középpontba.",
+    "Elveti a klasszicista szabályokat (pl. a hármas egységet), és keveri a műfajokat, hangnemeket.",
+    "Kedvelt hőstípusai a lázadó byroni hős és az orosz fölösleges ember (Puskin Anyeginje).",
+    "Felfedezi a nemzeti múltat és a népköltészetet; Magyarországon a reformkorral esik egybe.",
+    "Magyar mérföldkövek: *Aurora* (1821/1822), *Himnusz* (1823), *Zalán futása* (1825), Kisfaludy Társaság (1836)."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** jellemzők szétválogatása korstílusok szerint, a hibás állítás kiszűrése, korstílus–mű párosítás.\n- **Írásbeli II. és szóbeli:** a romantikus jegyek keretet adnak Vörösmarty, Petőfi, Arany és Jókai műveinek értelmezéséhez."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "A magyar romantika évszámai",
+      "text": "- 1821 ősze: *Aurora* (1822-es évszámmal)\n- 1823: *Himnusz*; 1825: *Zalán futása*\n- 1836: Kisfaludy Társaság, *Szózat*\n- 1848: forradalom"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: hármas egység",
+      "text": "A hármas egység (hely, idő, cselekmény) **klasszicista** követelmény; a romantikus dráma éppen felrúgja."
+    },
+    {
+      "kind": "tipp",
+      "step": 3,
+      "title": "Keresd a betolakodót",
+      "text": "Korstílus-feladatban a hamis állítás gyakran a klasszicizmus (mérték, szabály), a barokk vagy a realizmus (tárgyilagosság) jellemzője."
+    }
+  ]
+}

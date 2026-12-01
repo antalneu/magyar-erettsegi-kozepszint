@@ -1,0 +1,166 @@
+{
+  "id": "ir-proza-20",
+  "goals": [
+    "Megkülönbözteted Móricz, Krúdy és Márai látásmódját (kemény realizmus, emlékező lírai próza, polgári elemzés), és egy részletet a szerzőjéhez kötsz.",
+    "Elemzed egy novella elbeszélőjét, nézőpontját, időkezelését és központi motívumát a lecke három kérdése alapján.",
+    "Megmutatod a kihagyás és a kimondatlanság szerepét egy balladisztikus vagy lélektani novellában.",
+    "Párosítod a fő műveket szerzőjükkel és műfajukkal, és helyesen sorolod be a szerzőket a Nyugat nemzedékeibe.",
+    "Összeveted a dzsentri ábrázolását Mikszáthnál, Herczegnél és Móricznál egy esszé vagy szóbeli felelet keretében."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Milyen hagyományt haladtak meg a Nyugat első nemzedékének prózaírói?",
+      "options": [
+        "Az avantgárd formabontó kísérletezését",
+        "A lélektani realizmus kemény, kíméletlen ábrázolását",
+        "A 19. századi anekdotikus-romantikus hagyományt",
+        "Az emlékező, lírai, hangulati prózát"
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint Móricz, Krúdy és társaik a Jókai és Mikszáth nevével jelzett anekdotikus-romantikus hagyományt meghaladva kerestek új utakat.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mikor és miért emigrált Márai Sándor?",
+      "options": [
+        "1948-ban, a kommunista hatalomátvétel elől",
+        "1919-ben, hogy Németországban újságírást tanuljon",
+        "1956-ban, a forradalom leverése után",
+        "1938-ban, az első zsidótörvény elől"
+      ],
+      "answer": 0,
+      "explain": "Márai 1948-ban a kommunista hatalomátvétel elől emigrált (Svájc, Olaszország, majd az Egyesült Államok). Németországi tanulmányai után még hazatért.",
+      "basis": "concepts[9]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mi a kihagyás (ellipszis) lényege az elbeszélésben?",
+      "options": [
+        "Az elbeszélő minden eseményt aprólékosan leír",
+        "Fontos eseményt elhallgat, az olvasó következtet",
+        "A cselekményt visszafelé, a végétől kezdve meséli el",
+        "A szereplők csak levelekben szólalnak meg"
+      ],
+      "answer": 1,
+      "explain": "A kihagyásnál az elbeszélés fontos eseményeket elhallgat, és az olvasónak kell kikövetkeztetnie őket – a balladisztikus novellák és A válasz eszköze.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mi adja a monologikus regény, A gyertyák csonkig égnek gerincét?",
+      "options": [
+        "Egy család három nemzedékének története",
+        "Egy hosszú, kalandos tengeri utazás",
+        "Két szerelmes levelezése éveken át",
+        "Két idős férfi éjszakai beszélgetése"
+      ],
+      "answer": 3,
+      "explain": "A monologikus regényben kevés a cselekmény; itt két idős férfi egyetlen éjszakai beszélgetése adja a mű gerincét, ebben tárul fel a múlt.",
+      "basis": "concepts[10]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint milyen időkezelés jellemző Móricz Barbárok című novellájára?",
+      "options": [
+        "Kihagyásos szerkezet",
+        "Lineáris, időrendi elbeszélés",
+        "Emlékezésben szétáradó idő",
+        "Naplószerű, napról napra haladó idő"
+      ],
+      "answer": 0,
+      "explain": "A módszer harmadik lépése a Barbárokat a kihagyásos szerkezet példájaként hozza; az időrendi elbeszélés a Hét krajcár, az emlékező idő Krúdy sajátja.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "A módszer szerint kinek a szemével látjuk az özvegyet A válasz elején?",
+      "options": [
+        "A haldokló férjével",
+        "Az özvegy szolgálójáéval",
+        "A fiatal papéval",
+        "Egy temetési vendégével"
+      ],
+      "answer": 2,
+      "explain": "A módszer szerint A válaszban a pap szemével látjuk az özvegyet, az özvegy elbeszélése pedig a múltat tárja fel.",
+      "basis": "method"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Mi teszi megrendítővé a Hét krajcárt a kidolgozott példa szerint?",
+      "options": [
+        "A koldus kegyetlen, gonosz viselkedése",
+        "A gyors, fordulatos, kalandos cselekmény",
+        "Az apa hősies halála a történet elején",
+        "A játékos derű és a nyomor kontrasztja"
+      ],
+      "answer": 3,
+      "explain": "A novella végig a nevetésről és a szeretetről szól, a nyomor mégis mindent átsző; ez a kontraszt teszi megrendítővé.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Mi alakítja A válasz cselekményét a kidolgozott példa szerint?",
+      "options": [
+        "A temetési szertartás pontos részletei",
+        "Ami nem hangzott el: a kérdés és a válasz",
+        "A férj végrendelete és a vagyon sorsa",
+        "A pap és az özvegy nyílt vitája a hitről"
+      ],
+      "answer": 1,
+      "explain": "A novella cselekményét az alakítja, ami nem hangzott el: a férj kérdése és az asszony válasza; a nem nyelvi jelek többet mondanak a szavaknál.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Miben különbözik Móricz dzsentriábrázolása Herczegétől?",
+      "options": [
+        "Mindketten derűsen, rokonszenvvel írnak",
+        "Móricz humoros, Herczeg leleplező szerző",
+        "Móricz leleplező, Herczeg rokonszenvező",
+        "Egyikük sem ír a dzsentri világáról"
+      ],
+      "answer": 2,
+      "explain": "Móricz kíméletlen, leleplező (Úri muri, Rokonok), Herczeg A Gyurkovics-lányokban rokonszenvező, humoros képet ad.",
+      "basis": "mistakes[0]"
+    },
+    {
+      "step": 4,
+      "id": "s4b",
+      "q": "Mit vizsgálj Krúdynál ahelyett, hogy azt mondanád: „nem történik semmi”?",
+      "options": [
+        "A hangulatot, az emlékezést és a nyelvet",
+        "A pontos évszámokat és a helyszíneket",
+        "A szereplők vagyoni helyzetét, jövedelmét",
+        "A cselekmény ok-okozati láncát, lépésenként"
+      ],
+      "answer": 0,
+      "explain": "Krúdynál a hangulat, az emlékezés és a nyelv a lényeg; az időkezelést, a motívumokat és a mondatok lírai jellegét kell vizsgálni.",
+      "basis": "mistakes[1]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mi a Szindbád hazamegy (1940) a lecke kapcsolódásai szerint?",
+      "options": [
+        "Krúdy utolsó, befejezetlen Szindbád-kötete",
+        "Márai regényes tisztelgése Krúdy előtt",
+        "Móricz novellája a pesti újságírókról",
+        "Kosztolányi Esti Kornél-története"
+      ],
+      "answer": 1,
+      "explain": "A Szindbád hazamegy Márai regényes tisztelgése Krúdy előtt; ez köti össze a két szerzőt.",
+      "basis": "literature.connections"
+    }
+  ]
+}

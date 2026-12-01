@@ -1,0 +1,449 @@
+{
+  "id": "ir-jozsef-attila",
+  "title": "József Attila",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered József Attila pályáját a lázadó indulástól (*Tiszta szívvel*) a tájlíra és a szociális líra összeolvadásán (*Külvárosi éj*) és a nagy gondolati verseken (*Óda*, *Eszmélet*, *A Dunánál*) át a kései létösszegző versekig (*Születésnapomra*). Megtanulod 8 kulcsvers értelmezésének fő szempontjait és azt, hogyan építs fel egy József Attila-tételt.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** szerző–cím–műfaj–évszám táblázat (2024 októberében: *A Dunánál* – óda – 1936), jellemző–szerző párosítás, versek tematikus csoportosítása, versrészlet felismerése.\n- **Írásbeli II.:** műértelmezés József Attila-versből; motívumos esszében az éjszaka/külváros (*Külvárosi éj*, *Reménytelenül*, *Eszmélet*), az anya-motívum (*Mama*) vagy a költői szerep.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. szerelmi líra, anya-versek, gondolati líra, kései versek), memoriterrel (gyakori: *Tiszta szívvel*, *Mama*, *A Dunánál* részlet, *Születésnapomra*).",
+    "prereq": [
+      "ir-kosztolanyi",
+      "ir-babits"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szociális líra",
+      "def": "A szegények, a munkások, a kiszolgáltatottak helyzetét, társadalmi igazságtalanságot ábrázoló költészet. József Attilánál nem agitáció, hanem mély, gondolati ábrázolás (*Külvárosi éj*, *Mama*)."
+    },
+    {
+      "term": "tájlíra és szociális líra egysége",
+      "def": "József Attila 1930-as évekbeli verseiben a táj (külváros, éjszaka, sík vidék) egyben társadalmi és lelki állapot kifejezője. A *Külvárosi éj* (1932) a nyirkos, sötét külváros képein át a proletárlét kilátástalanságát mutatja."
+    },
+    {
+      "term": "gondolati líra",
+      "def": "Elvont kérdéseket (lét, rend, szabadság, idő, történelem) feldolgozó vers. József Attila nagy gondolati versei: *Eszmélet*, *A Dunánál*, *Óda*."
+    },
+    {
+      "term": "óda",
+      "def": "Emelkedett hangú, magasztos tárgyat ünneplő lírai műfaj. József Attila *Óda* (1933) című verse a szerelmet kozmikus méretűvé tágítja; *A Dunánál* (1936) pedig a magyarság és az emberiség történelméről szóló közösségi óda."
+    },
+    {
+      "term": "freudomarxizmus",
+      "def": "Marx társadalomelméletének és Freud lélekelemzésének összekapcsolása. József Attila arra törekedett, hogy a társadalmi elnyomást és a lélek belső konfliktusait együtt értelmezze; ez kései verseinek önelemző jellegében is megmutatkozik."
+    },
+    {
+      "term": "önmegszólító vers",
+      "def": "A beszélő egyes szám második személyben fordul önmagához – a belső vívódás, önvizsgálat eszköze. József Attila kései verseiben gyakori."
+    },
+    {
+      "term": "létösszegző (kései) versek",
+      "def": "Az 1936–37-es versek a magány, a bűntudat, a szeretethiány és a halál közelségének kifejezői (*Születésnapomra*, *Talán eltűnök hirtelen*, *Tudod, hogy nincs bocsánat*)."
+    },
+    {
+      "term": "ars poetica",
+      "def": "József Attila költői hitvallásai: a *Tiszta szívvel* lázadó gesztusától a *Thomas Mann üdvözlése* (1937) humanista programjáig, amely szerint a költő feladata az igazság kimondása."
+    },
+    {
+      "term": "antológiadarab és memoriter",
+      "def": "József Attila versei közül sok a szóbeli memoriterek alapdarabja. Szöveghűen tanuld meg őket, mert a központozás, a sortörés és a szóismétlés is jelentést hordoz!"
+    },
+    {
+      "term": "Magyar Költészet Napja",
+      "def": "József Attila születésnapját, április 11-ét a magyar költészet napjaként ünneplik."
+    }
+  ],
+  "method": "### A pálya szakaszai\n\n- **indulás** (1922–1927): Juhász Gyula pártfogása, *Szépség koldusa* (1922); lázadás, csavargó-szerep (*Tiszta szívvel*, 1925);\n- **népies-mozgalmi szakasz** (1928–1931): *Nincsen apám, se anyám* (1929), *Döntsd a tőkét, ne siránkozz* (1931);\n- **a nagy összegző versek** (1932–1936): tájlíra és szociális líra, gondolati versek, szerelmi líra (*Külvárosi éj*, *Óda*, *Eszmélet*, *Mama*, *A Dunánál*);\n- **kései versek** (1936–1937): magány, önvizsgálat, halálközelség (*Születésnapomra*, *Talán eltűnök hirtelen*).\n\n### Így dolgozz egy József Attila-verssel\n\n1. **Helyezd el a pályán.** Melyik szakaszból való a vers (lásd fent a négy szakaszt)?\n2. **Nézd meg a képalkotást.** József Attila képei gyakran **tárgyiasak, pontosak** (dinnyehéj, kékítő, ruhateregetés, gyárak), de váratlan összekapcsolásokkal elvont tartalmat hordoznak.\n3. **Keresd a gondolati rétegeket.** Személyes – társadalmi – kozmikus/történelmi szint gyakran egyszerre van jelen (pl. *A Dunánál*: a költő egyéni élménye → az ősök → a népek közös feladata).\n4. **Figyeld a szerkezetet.** Több nagy vers számozott részekre tagolódik (*Óda* – 6 rész, *A Dunánál* – 3 rész); minden rész egy gondolati lépés.\n5. **Életrajz mint keret.** Szegénység, apa hiánya, az anya korai halála, szerelmi csalódások, betegség – ezek motívumokká válnak (anya, árvaság, szeretethiány), de az elemzés alapja mindig a szöveg!\n6. **Tézis:** pl. „A *Mama* a szegény, dolgozó anya alakját mitikus, égig érő óriássá növeli.” Bizonyítsd 3–4 szöveghellyel.\n\n**Szóbelin** válassz egy témát (pl. anya-motívum, költői szerep, éjszaka-motívum), 2–3 verssel, és mondd el a memoritert. Lásd: [[sz-szobeli]], [[sz-muertelmezo-lira]].",
+  "examples": [
+    {
+      "title": "1. Lázadás és következmény: Tiszta szívvel",
+      "task": "Milyen költői magatartást fejez ki a *Tiszta szívvel* (1925)? Milyen következménnyel járt a vers megjelenése?",
+      "solution": "A vers egy **kitaszított, mindenből kifosztott fiatal lázadó** hangja. Az első versszak tagadó felsorolása (nincs apja, anyja, istene, hazája…) a teljes gyökértelenséget fejezi ki:\n\n> Nincsen apám, se anyám,\n> se istenem, se hazám,\n> se bölcsőm, se szemfedőm,\n> se csókom, se szeretőm.\n— József Attila: Tiszta szívvel (1925)\n\nA lírai én a semmiből indulva a társadalommal szembeni dacot, a bűnözés lehetőségét is felveti – de „tiszta szívvel”. A francia **Villon** csavargó-költő hagyománya érződik rajta. A páros rímek, a rövid, egyszerű sorok népdalszerű hatást keltenek.\n\n**Következmény:** a szegedi egyetemen a vers miatt Horger Antal professzor kijelentette, hogy József Attilát nem engedi tanárrá válni – a költőnek ezért el kellett hagynia az egyetemet. Erre a sérelemre még a kései *Születésnapomra* (1937) is visszautal."
+    },
+    {
+      "title": "2. Közösségi óda: A Dunánál",
+      "task": "Mutasd be *A Dunánál* (1936) háromrészes szerkezetét! Hogyan tágul a vers a személyestől a közösségiig?",
+      "solution": "**I. rész – a személyes élmény:** a lírai én a rakodópart alsó kövén ül, és a folyót nézi. A Duna az idő, a múlt, a jelen és a jövő egységének képe; az anyai emlékek is felidéződnek.\n\n> A rakodópart alsó kövén ültem,\n> néztem, hogy úszik el a dinnyehéj.\n— József Attila: A Dunánál (1936)\n\n**II. rész – az ősök:** a lírai én úgy érzi, hogy benne él minden őse (anyai ágon kun, apai ágon székely-román…); ő a múlt nemzedékeinek folytatója, egyszerre lát velük.\n\n**III. rész – a közösségi feladat:** a lírai én a népek, a múlt nemzedékek harcai felől a jövő felé fordul: az emlékezés megbékélést hozhat, a közös dolgaink rendezése a mi feladatunk.\n\n> s rendezni végre közös dolgainkat,\n> ez a mi munkánk; és nem is kevés.\n— József Attila: A Dunánál (1936)\n\n**Összegzés:** a vers műfaja **óda**; a szerkezet a **személyes → történelmi → közösségi** ívet követi, a Duna pedig az összekötő, egyesítő jelkép."
+    },
+    {
+      "title": "3. Mitizált anyakép: Mama",
+      "task": "Hogyan ábrázolja a *Mama* (1934) az anyát? Milyen képpel zárul a vers?",
+      "solution": "A vers egy **emlékezéssel** indul: a felnőtt lírai én napok óta az anyjára gondol.\n\n> Már egy hete csak a mamára\n> gondolok mindíg, meg-megállva.\n— József Attila: Mama (1934)\n\nAz emlékkép: az anya a nyikorgó ruháskosárral a padlásra indul teregetni; a kisfiú toporzékolva követeli, hogy őt vigye fel a ruha helyett, de az anya szó nélkül dolgozik tovább, rá sem néz – a **szegénység** és a **szeretethiány** finoman, vád nélkül jelenik meg. A felnőtt beszélő csak most érti meg, mekkora volt az anyja.\n\n**Zárókép:** az anya **óriássá nő**, alakja az égre vetül; haja az égen lebben, a kékítőt (a mosáshoz használt festéket) az ég vizében oldja. A hétköznapi munka (mosás, teregetés) így **mitikus, kozmikus** méretűvé emelkedik: az anya egyszerre földi asszony és az egész világot betöltő alak.\n\n**Kapcsolódás:** az anya-motívum az egész életművön végigvonul (*Anyám*, *Kései sirató*)."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A *Tiszta szívvel* következményét elhagyni vagy rosszul tudni (pl. „börtönbe zárták”).",
+      "fix": "A vers miatt Horger Antal szegedi professzor kizárta a tanári pályáról – a költő ezért otthagyta az egyetemet (1925)."
+    },
+    {
+      "mistake": "*A Dunánál* műfaját dalnak vagy elégiának nevezni.",
+      "fix": "Ódáról van szó (a 2024. októberi feladatlap táblázatában is így szerepel: óda, 1936)."
+    },
+    {
+      "mistake": "József Attilát csak „proletárköltőnek” beállítani.",
+      "fix": "Pályája sokrétű: szerelmi líra (*Óda*), gondolati líra (*Eszmélet*), közösségi-történelmi óda (*A Dunánál*), önelemző kései versek."
+    },
+    {
+      "mistake": "Az életrajzi tragédiával (halál Balatonszárszón) helyettesíteni a versek értelmezését.",
+      "fix": "Az életrajz csak keret; a kései verseket is a szöveg képeiből, szerkezetéből értelmezd."
+    },
+    {
+      "mistake": "Memoriternél a sortörések, ismétlések elhagyása (pl. *Születésnapomra*: „taní- / tani!”).",
+      "fix": "A sortörés is jelentést hordoz – a *Születésnapomra* záró szótagolása az iskolás tanítás gesztusát játssza el."
+    },
+    {
+      "mistake": "A *Mama* záróképét szó szerint venni.",
+      "fix": "Az égre vetülő óriás anya **metaforikus, mitizáló** kép: a dolgozó anya felnagyítása, nem valós leírás."
+    }
+  ],
+  "summary": [
+    "József Attila (Budapest, 1905 – Balatonszárszó, 1937) a 20. századi magyar líra egyik legnagyobb alakja; születésnapja, április 11. a magyar költészet napja.",
+    "Szegénységben nőtt fel: apja elhagyta a családot, Öcsödön nevelőszülőknél élt, anyja 1919-ben meghalt.",
+    "A *Tiszta szívvel* (1925) lázadó verse miatt Horger Antal kizárta a tanári pályáról; tanult Bécsben és Párizsban is.",
+    "Az 1930-as évek elején a tájlíra és a szociális líra egyesül verseiben (*Külvárosi éj*, 1932); közben a kommunista mozgalomhoz is csatlakozott, majd eltávolodott tőle.",
+    "Nagy gondolati versei: *Óda* (1933, kozmikus szerelmi vers), *Eszmélet* (1933–34), *A Dunánál* (1936, közösségi óda).",
+    "Az anya-motívum az életmű egyik középpontja (*Mama*, 1934; *Kései sirató*, 1935).",
+    "1936-ban a *Szép Szó* folyóirat szerkesztője lett; ekkor jelent meg utolsó kötete, a *Nagyon fáj*.",
+    "Kései verseiben (1937) a magány, a bűntudat és a halál közelsége mellett a humanista hitvallás is megszólal (*Születésnapomra*, *Thomas Mann üdvözlése*)."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik verse miatt zárta ki József Attilát a tanári pályáról Horger Antal?",
+        "options": [
+          "Születésnapomra",
+          "Tiszta szívvel",
+          "A Dunánál",
+          "Mama"
+        ],
+        "answer": 1,
+        "explain": "A *Tiszta szívvel* (1925) lázadó hangja miatt; a *Születésnapomra* (1937) később ironikusan visszautal az esetre."
+      },
+      {
+        "q": "Milyen műfajú *A Dunánál*?",
+        "options": [
+          "ballada",
+          "epigramma",
+          "óda",
+          "rapszódia"
+        ],
+        "answer": 2,
+        "explain": "Emelkedett hangú, közösségi-történelmi óda (1936)."
+      },
+      {
+        "q": "Hány részből áll József Attila *Óda* című verse?",
+        "options": [
+          "három",
+          "négy",
+          "tizenkettő",
+          "hat"
+        ],
+        "answer": 3,
+        "explain": "Az *Óda* (1933) hat számozott részből áll; a hatodik, záró rész címe *Mellékdal*."
+      },
+      {
+        "q": "Hol és mikor halt meg József Attila?",
+        "options": [
+          "Balatonszárszó, 1937",
+          "Budapest, 1941",
+          "Szeged, 1925",
+          "Párizs, 1927"
+        ],
+        "answer": 0,
+        "explain": "1937. december 3-án Balatonszárszón halt meg. (1941-ben Babits halt meg Budapesten.)"
+      },
+      {
+        "q": "Melyik kép zárja a *Mama* című verset?",
+        "options": [
+          "az anya a Duna-parton ül és a vizet nézi",
+          "a fiú elmegy otthonról, és vissza sem néz",
+          "az anya sírja fölött hull az őszi eső",
+          "az anya óriássá nő, haja az égen lebben"
+        ],
+        "answer": 3,
+        "explain": "A mitizáló zárókép a dolgozó anyát kozmikus méretűvé növeli."
+      },
+      {
+        "q": "Melyik folyóiratot szerkesztette József Attila 1936-tól?",
+        "options": [
+          "Szép Szó",
+          "Nyugat",
+          "Holnap",
+          "Válasz"
+        ],
+        "answer": 0,
+        "explain": "A *Szép Szó* 1936-ban indult; József Attila a szerkesztője volt."
+      },
+      {
+        "q": "Melyik kötet NEM József Attiláé?",
+        "options": [
+          "Nincsen apám, se anyám",
+          "Medvetánc",
+          "Számadás",
+          "Nagyon fáj"
+        ],
+        "answer": 2,
+        "explain": "A *Számadás* Kosztolányi kései versciklusa."
+      },
+      {
+        "q": "Mi *A Dunánál* zárógondolata?",
+        "options": [
+          "a költő végleg elbúcsúzik az élettől",
+          "a közös dolgaink rendezése a feladatunk",
+          "a szerelem minden földi gond fölött áll",
+          "az ősök harcát tovább kell folytatnunk"
+        ],
+        "answer": 1,
+        "explain": "Az emlékezés békévé oldja a régi harcokat; a jövő feladata a közös dolgok rendezése."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Töltsd ki a táblázatot! Versek: *Tiszta szívvel*, *Külvárosi éj*, *Mama*, *A Dunánál*, *Születésnapomra*. Évszámok: 1925, 1932, 1934, 1936, 1937. Írj mindegyikhez egy kulcsszót a témájáról!",
+        "hints": [
+          "A legkorábbi a szegedi egyetemi évekhez kötődik, a legkésőbbi az utolsó születésnapjához.",
+          "A külvárosi vers azonos címet visel az 1932-es kötettel."
+        ],
+        "solution": "*Tiszta szívvel* – 1925 – lázadás, gyökértelenség; *Külvárosi éj* – 1932 – proletárlét, éjszaka, külváros (táj és szociális líra); *Mama* – 1934 – anya, emlékezés, szegénység; *A Dunánál* – 1936 – történelem, ősök, közösségi feladat; *Születésnapomra* – 1937 – számvetés, ironikus visszautalás az egyetemi kizárásra."
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? Javítsd a hamisakat!\na) József Attila Budapesten született 1905-ben.\nb) Első kötete a *Medvetánc* volt.\nc) Az *Óda* szerelmi vers.\nd) *A Dunánál* négy részből áll.\ne) Az anyja 1919-ben halt meg.",
+        "hints": [
+          "Az első kötethez Juhász Gyula írt előszót.",
+          "*A Dunánál* részeit római számok jelölik – számold meg őket!"
+        ],
+        "solution": "a) igaz; b) **hamis** – első kötete a *Szépség koldusa* (1922); a *Medvetánc* (1934) válogatott kötet; c) igaz; d) **hamis** – három részből áll; e) igaz."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban, hogyan egyesül a táj és a társadalmi mondanivaló a *Külvárosi éj* című versben!",
+        "hints": [
+          "Milyen napszakban és milyen helyszínen játszódik a vers?",
+          "Milyen érzékletek (fény, nedvesség, hideg, csend) uralkodnak?",
+          "Kiknek a sorsát mutatják ezek a képek?"
+        ],
+        "solution": "A *Külvárosi éj* (1932) egy éjszakai külvárosi tájat jelenít meg: a fény lassan kiszivárog az udvarról, a sötétség, a nedvesség, a hideg uralkodik el. A képek tárgyiasak, pontosak (udvar, gyárak, kocsmák, rongyos szegénység), mégis szorongató hangulatot árasztanak. A tájleírás egyben **társadalmi rajz**: a külváros a munkások, szegények élettere, akiknek a sötét, nyirkos éjszaka a kilátástalanságot jelenti. Az éjszaka így nem csupán napszak, hanem a proletárlét állapotának jelképe. A vers nem agitál, hanem szemlélődő, elmélyült hangon mutatja meg ezt a világot, és a szegények iránti részvétet fejezi ki. A tájlíra és a szociális líra összeolvadása József Attila 30-as évekbeli költészetének egyik legfontosabb újítása. Motívumos esszéhez az éjszaka-témában kiváló példa (vö. *Reménytelenül*, *Eszmélet*)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze a *Tiszta szívvel* (1925) és a *Születésnapomra* (1937) beszélőjét! Mi közös, mi változott 12 év alatt?",
+        "hints": [
+          "Mindkét vers kapcsolódik ugyanahhoz a szegedi eseményhez.",
+          "Milyen a hangnem: dacos, ironikus, keserű?",
+          "Mi a lírai én szerepe a végén: lázadó vagy tanító?"
+        ],
+        "solution": "Mindkét versben a lírai én a társadalommal szemben álló, kitaszított fiatalember, és mindkettő a szegedi egyetemi kizáráshoz kötődik: az első kiváltotta, a második visszautal rá. A *Tiszta szívvel* hangja **dacos, kétségbeesett**: a semmiből induló lázadó minden kötődést tagad, és a bűn lehetőségét is felveti. A *Születésnapomra* már **ironikus, játékos**: a harminckét éves költő a rövid, tréfás rímekkel (csecse – becse) könnyedén szól, de keserű a számvetése. A végén a lírai én szerepet vált: nem kiközösített diák, hanem **a nép tanítója** akar lenni – nem iskolai keretek között, hanem költőként. A változás tehát a tagadástól a vállalt költői feladatig vezet, miközben az igazságtalanság sérelme megmarad."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (10–12 vázlatpontban):** Mutasd be az anya-motívum szerepét József Attila költészetében legalább három vers alapján! Térj ki az anyakép változására és a motívum jelentésrétegeire (személyes, társadalmi, mitikus)!",
+        "hints": [
+          "Gondolj a *Mama* (1934), a *Kései sirató* (1935) és a *Tiszta szívvel* (az anya hiánya) verseire; a *Születésnapomra* vagy *A Dunánál* anyai emlékei is felhasználhatók.",
+          "Minden versnél: milyen az anya, milyen a lírai én viszonya hozzá?",
+          "A befejezés legyen összegző tétel."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** az anya-motívum az életmű egyik középpontja; életrajzi háttér röviden (apa távozása, mosónő anya, korai halál 1919-ben).\n2. **Tiszta szívvel** (1925): az anya **hiánya** – a lírai én gyökértelen, árva, „nincsen apám, se anyám”.\n3. Jelentésréteg: a társadalmi kitaszítottság és a szeretetlenség összekapcsolódik.\n4. **Mama** (1934): emlékkép a dolgozó anyáról; a gyermek figyelmet kér, az anya nem ér rá – szegénység és szeretethiány.\n5. A mitizáló zárókép: az anya óriássá nő, kozmikus alak – a felnőtt fiú megértése és csodálata.\n6. **Kései sirató** (1935): a halott anya megszólítása, a vád és a szeretet keveredése; az anya halála mint elhagyás élménye; a vers végén az anya-kép a szerelmes nő képével is összefonódik.\n7. Jelentésréteg: a lélektani (freudi) szemlélet – az anya elvesztése a későbbi szeretethiány forrása.\n8. **A Dunánál** (1936): az anya emléke a Duna képében („mint anyám” – a folyó mozgása, beszéde) – az anyakép a közösségi-történelmi tudattal kapcsolódik.\n9. **Összevetés:** hiány → emlékezés és mitizálás → vád és fájdalom → az anya mint a múlt és a természet része.\n10. **Kapcsolódás:** Petőfi anya-versei (*Egy estém otthon*) idillikusabb képe ([[ir-petofi]]); Kosztolányi gyermekverseinek emlékező nézőpontja ([[ir-kosztolanyi]]).\n11. **Befejezés:** József Attilánál az anya alakja a személyes fájdalom, a szegénység és a mitikus nagyság jelképe egyszerre.\n\n*Értékelésnél:* világos tézis, legalább három vers, szöveghelyek, a változás értelmezése. Lásd: [[sz-temakifejto-motivum]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "József Attila a **két világháború közötti** Magyarország költője: a Horthy-korszak társadalmi feszültségei, a nagy gazdasági világválság (1929–33), a munkanélküliség és a szegénység, majd a fasizmus előretörése adják verseinek hátterét. A *Nyugat* második nemzedékének idején lépett fel, de egyik csoporthoz sem tartozott igazán: Juhász Gyula pártfogolta, Babitscsal viszonya feszült volt. A **kommunista mozgalomban** (az illegális KMP-ben 1930-tól) is részt vett, de önálló gondolkodása, Freud iránti érdeklődése miatt eltávolodott tőle. Költészetében a **népies hagyomány**, az **avantgárd** (expresszionizmus, szürrealizmus) és a **klasszikus formák** is jelen vannak. Lásd: [[ir-lira-20]], [[ir-nyugat]].",
+    "career": "- **1905. április 11.:** születik Budapesten (Ferencváros); apja, József Áron szappangyári munkás, 1908 körül elhagyja a családot; anyja, Pőcze Borbála mosónő.\n- Gyermekként **Öcsödön** nevelőszülőknél él, majd vissza Budapestre; **1919:** anyja meghal. Gyámja sógora, Makai Ödön; középiskola **Makón**.\n- **1922:** első kötete, *Szépség koldusa* (Juhász Gyula előszavával).\n- **1924:** a szegedi egyetem bölcsészhallgatója; **1925:** *Tiszta szívvel* → Horger Antal kizárja a tanári pályáról; *Nem én kiáltok*.\n- **1925–1927:** Bécs, majd Párizs (Sorbonne); visszatérve rövid ideig a budapesti egyetemen tanul.\n- **1929:** *Nincsen apám, se anyám*; **1930:** belép az illegális kommunista pártba; **1931:** *Döntsd a tőkét, ne siránkozz* (a kötetet elkobozzák).\n- **1930–1936:** élettársa Szántó Judit.\n- **1932:** *Külvárosi éj*; **1933:** *Óda*, *Reménytelenül*; **1934:** *Medvetánc* (válogatás), *Mama*; **1935:** *Kései sirató*.\n- A 30-as évek közepén szakít a párttal; pszichoanalitikus kezelésre jár.\n- **1936:** a *Szép Szó* szerkesztője; *A Dunánál*; *Nagyon fáj* – utolsó kötete.\n- **1937:** szerelme Kozmutza Flóra; *Születésnapomra*, *Thomas Mann üdvözlése*, *Talán eltűnök hirtelen*; súlyosbodó lelki betegség.\n- **1937. december 3.:** meghal Balatonszárszón, egy tehervonat elé kerülve.\n- Posztumusz elismerés: Baumgarten-díj (1938), Kossuth-díj (1948).",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** lázadó (*Tiszta szívvel*) → a munkásosztály szószólója → a nép tanítója (*Születésnapomra*) → az igazság kimondója, humanista (*Thomas Mann üdvözlése*).\n- **Társadalom és táj:** a külváros, az éjszaka, a sík vidék a kiszolgáltatottság képei (*Külvárosi éj*, *Reménytelenül*).\n- **Gondolati líra:** rend és szabadság, törvény és egyén, történelem és emlékezés (*Eszmélet*, *A Dunánál*).\n- **Szerelem:** a kozmikus, testi-lelki egységet ünneplő *Óda*tól a kései, beteljesületlen, gyötrődő szerelmi versekig.\n- **Anya és szeretethiány:** személyes élmény, társadalmi helyzet és lélektani mélység egysége (*Mama*, *Kései sirató*).\n- **Kései önelemzés:** bűntudat, magány, halálközelség; önmegszólítás, a freudi szemlélet hatása.\n- **Forma:** a népdalszerű egyszerűségtől a bonyolult, klasszikus versformákig; pontos, tárgyias képek, gyakran meghökkentő metaforák.",
+    "motifs": [
+      "anya, árvaság",
+      "éjszaka",
+      "külváros, gyár",
+      "Duna, víz",
+      "csillagok, ég",
+      "rend, törvény",
+      "ősök, emlékezés",
+      "bűn, bűntudat",
+      "gyermekkor"
+    ],
+    "connections": "- **Juhász Gyula:** pályakezdő pártfogója ([[ir-lira-20]]).\n- **Ady Endre:** korai verseire Ady hatott; a prófétai, közösségi költőszerep örököse ([[ir-ady]]).\n- **Babits Mihály:** feszült viszonyuk ellenére a humanizmus védelmében rokonok (*Jónás könyve* – *Thomas Mann üdvözlése*) ([[ir-babits]]).\n- **Kosztolányi Dezső:** kései létösszegző versek (*Hajnali részegség* – *Születésnapomra*) ([[ir-kosztolanyi]]).\n- **Villon** lázadó csavargó-hagyománya, **Petőfi** népi és közösségi költőszerepe ([[ir-petofi]]).\n- **Motívumos esszé:** éjszaka (Ady – Babits – József Attila), anya-motívum, folyó/Duna (Ady, József Attila) – [[sz-temakifejto-motivum]].",
+    "authors": [
+      "jozsef-attila"
+    ],
+    "works": [
+      "jozsef-attila--tiszta-szivvel",
+      "jozsef-attila--kulvarosi-ej",
+      "jozsef-attila--oda",
+      "jozsef-attila--remenytelenul",
+      "jozsef-attila--eszmelet",
+      "jozsef-attila--mama",
+      "jozsef-attila--a-dunanal",
+      "jozsef-attila--szuletesnapomra"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "József Attila születése és halála",
+      "back": "Budapest, 1905. április 11. – Balatonszárszó, 1937. december 3."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Első kötete",
+      "back": "*Szépség koldusa* (1922), Juhász Gyula előszavával"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Tiszta szívvel* – év és következmény",
+      "back": "1925; Horger Antal kizárta a tanári pályáról (Szeged)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Külvárosi éj* – év, jelleg",
+      "back": "1932 (azonos című kötet is); tájlíra és szociális líra egysége"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Óda* – év, szerkezet, téma",
+      "back": "1933; hat rész (6. a *Mellékdal*); kozmikus méretű szerelmi vers"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Mama* – év, zárókép",
+      "back": "1934; az anya óriássá nő, haja az égen lebben, kékítőt old az ég vizében"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A Dunánál* – év, műfaj, szerkezet",
+      "back": "1936; óda; három rész: személyes – ősök – közösségi feladat"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Születésnapomra* – év, szerepvállalás",
+      "back": "1937; ironikus számvetés; a költő az egész nép tanítója akar lenni"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Eszmélet*",
+      "back": "1933–34; nagy gondolati vers (rend, szabadság, felnőtté válás)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "József Attila kötetei időrendben",
+      "back": "*Szépség koldusa* (1922), *Nem én kiáltok* (1925), *Nincsen apám, se anyám* (1929), *Döntsd a tőkét, ne siránkozz* (1931), *Külvárosi éj* (1932), *Medvetánc* (1934), *Nagyon fáj* (1936)"
+    },
+    {
+      "kind": "korszak",
+      "front": "*Szép Szó*",
+      "back": "1936-ban induló folyóirat, József Attila szerkesztette"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Freudomarxizmus",
+      "back": "Marx társadalomelméletének és Freud lélekelemzésének összekapcsolása – József Attila gondolkodásának jellemzője"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attila József – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Attila_J%C3%B3zsef"
+    },
+    {
+      "title": "Albert Tezla: Hungarian Authors – József Attila szócikk (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f10.htm"
+    },
+    {
+      "title": "József Attila összes költeménye – betűrendes versjegyzék A–J (MEK)",
+      "url": "https://mek.oszk.hu/00700/00707/html/vers_a-j.htm"
+    },
+    {
+      "title": "József Attila összes költeménye – betűrendes versjegyzék K–Z (MEK)",
+      "url": "https://mek.oszk.hu/00700/00707/html/vers_k-z.htm"
+    },
+    {
+      "title": "József Attila: Curriculum vitae (MEK, összes költemény)",
+      "url": "https://mek.oszk.hu/00700/00707/html/c_v.htm"
+    }
+  ],
+  "unverified": [
+    "A párttal való szakítás éve forrásonként eltér (1935/1936), ezért a leckében „a 30-as évek közepén” szerepel.",
+    "A *Kései sirató* tartalmi összefoglalása emlékezetből származik."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "József Attila (1905–1937) a 20. századi magyar líra egyik legnagyobb alakja; születésnapja, április 11. a magyar költészet napja.",
+    "Szegénységben nőtt fel: apja elhagyta a családot, anyja 1919-ben meghalt – az anya-motívum és a szeretethiány ezért központi téma nála.",
+    "Lázadó indulás után (*Tiszta szívvel*, 1925) verseiben egyesül a tájlíra és a szociális líra (*Külvárosi éj*).",
+    "Nagy gondolati versei az *Óda*, az *Eszmélet* és *A Dunánál*; a kései versekben a magány és a halál közelsége szól.",
+    "Képei tárgyiasak és pontosak, mégis elvont gondolatokat hordoznak."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–műfaj–év táblázat (pl. *A Dunánál* – óda – 1936), versek tematikus csoportosítása, versrészlet felismerése.\n- **Írásbeli II.:** versértelmezés, motívumos esszé (éjszaka, külváros, anya).\n- **Szóbeli:** életmű-tétel memoriterrel (gyakori: *Tiszta szívvel*, *Mama*, *Születésnapomra*)."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- 1905. április 11., Budapest – 1937. december 3., Balatonszárszó\n- 1922: első kötet, *Szépség koldusa*\n- 1925: *Tiszta szívvel* → nem lehet tanár\n- 1936: *A Dunánál*; a *Szép Szó* szerkesztője"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: Tiszta szívvel",
+      "text": "> Nincsen apám, se anyám,\n> se istenem, se hazám,\n> se bölcsőm, se szemfedőm,\n> se csókom, se szeretőm.\n— József Attila: Tiszta szívvel (1925)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: műfaj",
+      "text": "*A Dunánál* nem dal és nem elégia, hanem **óda** (1936) – a 2024. októberi feladatlap táblázatában is így szerepel."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Tiszta szívvel",
+      "author": "József Attila",
+      "authorDied": 1937,
+      "text": "Nincsen apám, se anyám,\nse istenem, se hazám,\nse bölcsőm, se szemfedőm,\nse csókom, se szeretőm.\n\nHarmadnapja nem eszek,\nse sokat, se keveset.\nHúsz esztendőm hatalom,\nhúsz esztendőm eladom.\n\nHogyha nem kell senkinek,\nhát az ördög veszi meg.\nTiszta szívvel betörök,\nha kell, embert is ölök.\n\nElfognak és felkötnek,\náldott földdel elfödnek\ns halált hozó fű terem\ngyönyörűszép szívemen.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – József Attila összes versei (MEK 00708), eredeti helyesírással"
+    },
+    {
+      "title": "Külvárosi éj",
+      "author": "József Attila",
+      "authorDied": 1937,
+      "text": "A mellékudvarból a fény\nhálóját lassan emeli,\nmint gödör a víz fenekén,\nkonyhánk már homállyal teli.\n\nCsönd, - - lomhán szinte lábrakap\ns mászik a súroló kefe;\nfölötte egy kis faldarab\nazon tünődik, hulljon-e.\n\nS olajos rongyokban az égen\nmegáll, sóhajt az éj;\nleül a város szélinél.\nMegindul ingón át a téren;\negy kevés holdat gyújt, hogy égjen.\n\nMint az omladék, úgy állnak\na gyárak,\nde még\nkészül bennük a tömörebb sötét,\na csönd talapzata.\n\nS a szövőgyárak ablakán\nkötegbe száll\na holdsugár,\na hold lágy fénye a fonál\na bordás szövőszékeken\ns reggelig, míg a munka áll,\na gépek mogorván szövik\nszövőnők omló álmait.\n\nS odébb, mint boltos temető,\nvasgyár, cementgyár, csavargyár.\nVisszhangzó családi kripták.\nA komor föltámadás titkát\nőrzik ezek az üzemek.\nEgy macska kotor a palánkon\ns a babonás éjjeli őr\nlidércet lát, gyors fényjelet, -\na bogárhátú dinamók\nhűvösen fénylenek.\n\nVonatfütty.\n\nNedvesség motoz a homályban,\na földre ledőlt fa lombjában\ns megnehezíti\naz út porát.\n\nAz úton rendőr, motyogó munkás.\nRöpcédulákkal egy-egy elvtárs\niramlik át.\nKutyaként szimatol előre\nés mint a macska, fülel hátra;\nkerülő útja minden lámpa.\n\nRomlott fényt hány a korcsma szája,\ntócsát okádik ablaka;\nbenn fuldokolva leng a lámpa,\nnapszámos virraszt egymaga.\nSzundít a korcsmáros, szuszog,\nő nekivicsorít a falnak,\nbúja lépcsőkön fölbuzog,\nsír. Élteti a forradalmat.\n\nAkár a hült érc, merevek\na csattogó vizek.\nKóbor kutyaként jár a szél,\nnagy, lógó nyelve vizet ér\nés nyeli a vizet.\n\nSzalmazsákok, mint tutajok,\núsznak némán az éjjel árján - -\n\nA raktár megfeneklett bárka,\naz öntőműhely vasladik\ns piros kisdedet álmodik\na vasöntő az ércformákba.\n\nMinden nedves, minden nehéz.\nA nyomor országairól\ntérképet rajzol a penész.\nS amott a kopár réteken\nrongyok a rongyos füveken\ns papír. Hogy’ mászna! Mocorog\ns indulni erőtlen...\n\nNedves, tapadós szeled mása\nszennyes lepedők lobogása,\nóh éj!\nCsüngsz az egen, mint kötelen\nfoszló perkál s az életen\na bú, óh éj!\nSzegények éje! Légy szenem,\nfüstölögj itt a szívemen,\nolvaszd ki bennem a vasat,\nálló üllőt, mely nem hasad,\nkalapácsot, mely cikkan pengve,\n- sikló pengét a győzelemre,\nóh éj!\n\nAz éj komoly, az éj nehéz.\nAlszom hát én is, testvérek.\nNe üljön lelkünkre szenvedés.\nNe csipje testünket féreg.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – József Attila összes versei (MEK 00708), eredeti helyesírással"
+    },
+    {
+      "title": "Mama",
+      "author": "József Attila",
+      "authorDied": 1937,
+      "text": "Már egy hete csak a mamára\ngondolok mindíg, meg-megállva.\nNyikorgó kosárral ölében,\nment a padlásra, ment serényen.\n\nÉn még őszinte ember voltam,\nordítottam, toporzékoltam.\nHagyja a dagadt ruhát másra.\nEngem vigyen föl a padlásra.\n\nCsak ment és teregetett némán,\nnem szidott, nem is nézett énrám\ns a ruhák fényesen, suhogva,\nkeringtek, szálltak a magosba.\n\nNem nyafognék, de most már késő,\nmost látom, milyen óriás ő -\nszürke haja lebben az égen,\nkékítőt old az ég vizében.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – József Attila összes versei (MEK 00708), eredeti helyesírással"
+    },
+    {
+      "title": "A Dunánál",
+      "author": "József Attila",
+      "authorDied": 1937,
+      "text": "1\n\nA rakodópart alsó kövén ültem,\nnéztem, hogy úszik el a dinnyehéj.\nAlig hallottam, sorsomba merülten,\nhogy fecseg a felszin, hallgat a mély.\nMintha szivemből folyt volna tova,\nzavaros, bölcs és nagy volt a Duna.\n\nMint az izmok, ha dolgozik az ember,\nreszel, kalapál, vályogot vet, ás,\núgy pattant, úgy feszült, úgy ernyedett el\nminden hullám és minden mozdulás.\nS mint édesanyám, ringatott, mesélt\ns mosta a város minden szennyesét.\n\nÉs elkezdett az eső cseperészni,\nde mintha mindegy volna, el is állt.\nÉs mégis, mint aki barlangból nézi\na hosszú esőt - néztem a határt:\negykedvü, örök eső módra hullt,\nszintelenül, mi tarka volt, a mult.\n\nA Duna csak folyt. És mint a termékeny,\nmásra gondoló anyának ölén\na kisgyermek, úgy játszadoztak szépen\nés nevetgéltek a habok felém.\nAz idő árján úgy remegtek ők,\nmint sírköves, dülöngő temetők.\n\n2\n\nÉn úgy vagyok, hogy már száz ezer éve\nnézem, amit meglátok hirtelen.\nEgy pillanat s kész az idő egésze,\nmit száz ezer ős szemlélget velem.\n\nLátom, mit ők nem láttak, mert kapáltak,\nöltek, öleltek, tették, ami kell.\nS ők látják azt, az anyagba leszálltak,\nmit én nem látok, ha vallani kell.\n\nTudunk egymásról, mint öröm és bánat.\nEnyém a mult és övék a jelen.\nVerset irunk - ők fogják ceruzámat\ns én érzem őket és emlékezem.\n\n3\n\nAnyám kún volt, az apám félig székely,\nfélig román, vagy tán egészen az.\nAnyám szájából édes volt az étel,\napám szájából szép volt az igaz.\nMikor mozdulok, ők ölelik egymást.\nElszomorodom néha emiatt -\nez az elmulás. Ebből vagyok. „Meglásd,\nha majd nem leszünk!...” - megszólítanak.\n\nMegszólítanak, mert ők én vagyok már;\ngyenge létemre így vagyok erős,\nki emlékszem, hogy több vagyok a soknál,\nmert az őssejtig vagyok minden ős -\naz Ős vagyok, mely sokasodni foszlik:\napám- s anyámmá válok boldogon,\ns apám, anyám maga is ketté oszlik\ns én lelkes Eggyé így szaporodom!\n\nA világ vagyok - minden, ami volt, van:\na sok nemzedék, mely egymásra tör.\nA honfoglalók győznek velem holtan\ns a meghódoltak kínja meggyötör.\nÁrpád és Zalán, Werbőczi és Dózsa -\ntörök, tatár, tót, román kavarog\ne szívben, mely e multnak már adósa\nszelíd jövővel - mai magyarok!\n\n...Én dolgozik akarok. Elegendő\nharc, hogy a multat be kell vallani.\nA Dunának, mely mult, jelen s jövendő,\negymást ölelik lágy hullámai.\nA harcot, amelyet őseink vivtak,\nbékévé oldja az emlékezés\ns rendezni végre közös dolgainkat,\nez a mi munkánk; és nem is kevés.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – József Attila összes versei (MEK 00708), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "József Attila: Mama",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze József Attila* Mama *című versét! Mutassa be, hogyan idézi fel a lírai én az emléket, milyen viszony rajzolódik ki anya és gyermek között, és fogalmazza meg véleményét a zárlat képéről!*\n\nSokszor csak felnőttként értjük meg, mennyi mindent adtak nekünk a szüleink, és mennyi mindent nem vettünk észre gyerekként. József Attila 1934-ben írt *Mama* című verse egy ilyen késői felismerésről szól. Tézisem az, hogy a vers egy hétköznapi gyermekkori emlék felidézésével mutatja meg az anya iránti szeretetet és a soha jóvá nem tehető mulasztás fájdalmát, a zárlatban pedig a szegény mosónőt mitikus, égi alakká emeli.\n\nA vers első versszaka a jelen helyzetét rögzíti: „Már egy hete csak a mamára / gondolok mindíg, meg-megállva.” Az emlékezés tehát állandó, a lírai ént szinte megbénítja. Ezután a múltba ugrunk: az anya „Nyikorgó kosárral ölében” megy a padlásra, hogy kiteregesse a mosott ruhát. A kép a szegény munkáscsalád mindennapjait mutatja, ahol az anya mosásból tartja el a gyerekeit.\n\nA második versszakban megjelenik a gyermek. „Én még őszinte ember voltam, / ordítottam, toporzékoltam.” Az önirónia jól érzékelteti a felnőtt beszélő távolságát: a gyermek követelőzése őszinte volt, de önző. Azt akarta, hogy az anya hagyja a munkát, és őt vigye fel a padlásra. A gyermek figyelemre, szeretetre vágyik, az anya azonban nem engedhet, mert dolgoznia kell.\n\nA harmadik versszak az anya válaszát mutatja be, pontosabban a válasz hiányát: „Csak ment és teregetett némán, / nem szidott, nem is nézett énrám”. Az anya nem kegyetlen, csak fáradt és elfoglalt. A ruhák „fényesen, suhogva” keringenek a magasba, és ez a mozgás már előkészíti a zárlat felemelkedő képét. A versszak a szegénység tragédiáját is jelzi: a nélkülözés még a szeretet kifejezésére sem hagy időt.\n\nA vers formája egyszerű, szinte dalszerű, és ez az egyszerűség illik a gyermekkori emlékhez. A négysoros versszakok páros rímekből állnak, a sorok kilenc szótagosak, a mondatok rövidek és hétköznapiak. A kosár „nyikorgó”, a ruha „dagadt”, a gyermek „toporzékolt”: a szavak konkrétak és érzékletesek, mintha egy gyermek látná és hallaná a jelenetet. A versben két idősík váltakozik. A jelen idejű keret (az első versszak eleje és a zárlat) a felnőtt beszélő helyzete, a közbülső rész múlt idejű emlék. Ez a váltakozás érzékelteti, hogy az emlék nem zárult le: a múlt jelenetei a jelenben is fájnak. A vers mozgása is fontos: az anya a padlásra megy, a ruhák a magasba szállnak, végül az anya haja „lebben az égen”. A lentről fölfelé tartó mozgás az anya alakjának felmagasztosulását készíti elő.\n\nA zárlat két idősíkot kapcsol össze. „Nem nyafognék, de most már késő”: a felnőtt beszélő belátja hibáját, de már nem teheti jóvá, mert az anya meghalt. Ezután az anya alakja hatalmasra nő: „most látom, milyen óriás ő”, „szürke haja lebben az égen, / kékítőt old az ég vizében.” A kékítő a mosáshoz használt festék, amely itt az ég kékjévé válik. A hétköznapi munka így kozmikus méretűvé emelkedik, az anya pedig szinte istennővé lesz. Véleményem szerint ez a zárókép azért különösen szép, mert a vers nem hangos fájdalommal, hanem egy csendes, látomásos képpel fejezi ki a szeretetet és a gyászt. A hétköznapi emlékből így egyetemes vallomás lesz az anyai szeretetről. A *Mama* rövidsége ellenére József Attila egyik legteljesebb verse: egy hétköznapi jelenetből bontja ki a gyermeki szeretet, a bűntudat és a gyász összetett érzésvilágát."
+    },
+    {
+      "title": "Az anya alakja József Attila költészetében",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan jelenik meg az anya alakja és a szeretethiány élménye József Attila költészetében! Elemzését legalább három versre alapozza!*\n\nJózsef Attila költészetének egyik legfontosabb motívuma az anya. A költő apja korán elhagyta a családot, anyja mosónőként tartotta el gyermekeit, és 1919-ben meghalt, amikor fia még gyermek volt. Tézisem az, hogy József Attila verseiben az anya alakja a szeretethiány és a gyökértelenség élményéhez kapcsolódik, és a költő pályája során egyre személyesebb, egyre fájdalmasabb hangon szól róla. Ezt a *Tiszta szívvel* (1925), a *Mama* (1934) és a *Kései sirató* (1935) alapján mutatom be.\n\nA *Tiszta szívvel* a fiatal költő lázadó verse. Az első sor („Nincsen apám, se anyám”) az árvaság és a teljes kiszolgáltatottság tapasztalatát mondja ki. A felsorolás tovább bővül: nincs istene, hazája, bölcsője, szemfedője, csókja és szeretője sem. Az anya hiánya itt a gyökértelenség alapja: akinek nincs anyja, annak nincs biztos helye a világban. A vers hangja dacos és kihívó, de mögötte a magára hagyott fiatal ember elkeseredése áll.\n\nA *Mama* már nem lázadó, hanem emlékező vers. A lírai én felnőttként idézi fel, hogyan követelte gyermekként anyja figyelmét, miközben az a mosott ruhát teregette a padláson. Az anya nem szidta, „nem is nézett énrám”, mert dolgoznia kellett. A szegénység így még a szeretet kifejezését is elveszi. A zárlatban az anya hatalmas alakká nő, „kékítőt old az ég vizében”. A gyermekkori sértettség helyére a felnőtt megértése és tisztelete lép, de a jóvátétel már lehetetlen: „most már késő”.\n\nA *Kései sirató* a gyász és a harag verse. A lírai én lázas betegen idézi meg halott anyját, és szemrehányást tesz neki, amiért magára hagyta. A gyermeki szeretet és a felnőtt keserűsége egyszerre szól a versben: a beszélő hiányolja anyját, és közben haragszik is rá a korai halálért. A vers tehát nem idealizálja az anyát, hanem a gyász teljes, ellentmondásos érzésvilágát mutatja meg.\n\nAz anya-motívum mögött a költő életrajzi tapasztalatai állnak, de a versek nem egyszerű életrajzi vallomások. A költő gyermekkorában nevelőszülőkhöz került Öcsödre, ahol nevét is megváltoztatták, és ez a tapasztalat mélyen beleégett. A szegénység és a magány élménye nála egyszerre személyes és társadalmi: az anya a dolgozó, kizsákmányolt nép jelképe is lesz. A *Mama* mosónője a proletár asszony sorsát is megmutatja, aki a munka miatt még a gyermekére sem figyelhet. Ugyanakkor a versek a lélektan felől is értelmezhetők: József Attila érdeklődött a pszichoanalízis iránt, és verseiben a gyermekkori sérelmek a felnőtt lélek meghatározó élményeiként jelennek meg. Az anya alakja így a társadalmi igazságtalanság, a személyes gyász és a lélek mélyén élő szeretetvágy kifejezője egyszerre.\n\nA három vers összevetéséből kiderül, hogy József Attila költészetében az anya alakja egyre közelebb kerül a lírai énhez. A *Tiszta szívvel* még csak a hiányt mondja ki, a *Mama* már egy konkrét emléket idéz fel szeretettel és bűntudattal, a *Kései sirató* pedig a gyász legmélyebb, ellentmondásos érzéseit is vállalja. Véleményem szerint ezek a versek azért hatnak ma is, mert őszintén beszélnek arról, hogy a szeretet hiánya egész életre szóló seb, amelyet a költészet sem gyógyít be, de kimondhatóvá tesz. József Attila anya-versei így a magyar líra legszemélyesebb és egyben legegyetemesebb vallomásai közé tartoznak, hiszen mindenki számára érthetővé teszik, mit jelent a szeretet hiánya és a soha be nem teljesülő vágy a gondoskodás után."
+    }
+  ]
+}

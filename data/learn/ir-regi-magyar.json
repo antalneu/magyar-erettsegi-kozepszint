@@ -1,0 +1,166 @@
+{
+  "id": "ir-regi-magyar",
+  "goals": [
+    "Elhelyezed a régi magyar irodalom szerzőit a korszakokban (humanizmus, reformáció, késő reneszánsz, barokk, kuruc kor), és összekötöd őket a történelmi háttérrel.",
+    "Megkülönbözteted a reneszánsz és a barokk világképet, és egy Balassi- vagy Zrínyi-részletet a megfelelő korstílushoz rendelsz.",
+    "Felismered a Balassi-strófát és a Zrínyi-strófát a rímképletük alapján, és megnevezed Balassi három nagy témáját.",
+    "Elemzed a Szigeti veszedelem nyitányának eposzi kellékeit és az eposz barokk világképét.",
+    "Párosítod a reformáció kori műveket szerzőikkel és műfajukkal (bibliafordítás, fabula, dráma, históriás ének)."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi lendítette fel a 16. században a magyar nyelvű írásbeliséget?",
+      "options": [
+        "Mátyás király latin nyelvű udvari kultúrája",
+        "A reformáció törekvése az anyanyelvű Bibliára",
+        "Az ellenreformáció pompás, látványos barokk stílusa",
+        "A kuruc szabadságharc névtelen dalai"
+      ],
+      "answer": 1,
+      "explain": "A reformáció egyik fő célja az volt, hogy a hívek anyanyelvükön olvashassák a Bibliát; ez hozta a bibliafordításokat és a nyomdák elterjedését.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Hogyan halt meg Zrínyi Miklós, a költő?",
+      "options": [
+        "Szigetvár ostrománál esett el a török ellen",
+        "Esztergom ostrománál sebesült meg",
+        "Rodostóban halt meg pestisben, száműzetésben",
+        "Vadászaton egy sebzett vadkan ölte meg"
+      ],
+      "answer": 3,
+      "explain": "Zrínyit 1664-ben vadászaton egy sebzett vadkan ölte meg. Szigetváron a dédapja esett el, Esztergomnál Balassi, Rodostóban Mikes halt meg.",
+      "basis": "literature.career"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mi a históriás ének?",
+      "options": [
+        "Énekelt verses elbeszélés valós történelmi eseményekről",
+        "Latin nyelvű, rövid, csattanós humanista vers",
+        "Szentek életéről szóló, csodákkal teli prózai elbeszélés",
+        "Egy kitalált nagynénihez írt levelek sorozata"
+      ],
+      "answer": 0,
+      "explain": "A históriás ének valós, gyakran egykorú eseményekről, főleg a török elleni harcokról szóló verses, énekelt elbeszélés; fő mestere Tinódi.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mit dolgoz át Heltai Gáspár Száz fabulája?",
+      "options": [
+        "Szophoklész Élektráját, a magyar színpad számára",
+        "Vergilius Aeneisét, keresztény szellemben",
+        "Aiszóposz állatmeséit, magyar vonatkozással",
+        "A Biblia teljes szövegét, magyar nyelvre"
+      ],
+      "answer": 2,
+      "explain": "Heltai Aiszóposz állatmeséit dolgozta át, a tanulságokat a korabeli magyar társadalomra vonatkoztatva. Az Élektrát Bornemisza dolgozta át.",
+      "basis": "concepts[4]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint melyik világlátás jellemző a barokkra?",
+      "options": [
+        "A földi élet értéke, életöröm, szerelem",
+        "Honvágy, hűség és csendes belenyugvás",
+        "Az antik műveltség és a latin nyelv mindenek feletti tisztelete",
+        "Isten mindenhatósága, bűn és büntetés, mártírium"
+      ],
+      "answer": 3,
+      "explain": "A barokk világkép középpontjában Isten mindenhatósága, a bűn és büntetés, a mártírium és a mulandóság áll; az életöröm a reneszánsz jegye.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Miben különbözik Balassi költészete és Zrínyi eposza a befogadás módjában?",
+      "options": [
+        "Balassié énekelt líra, Zrínyi eposza olvasásra szánt",
+        "Balassi prózát írt, Zrínyi kizárólag drámákat",
+        "Mindketten latinul írtak, az európai humanista közönségnek",
+        "Balassi színpadra írt, Zrínyi templomi éneket"
+      ],
+      "answer": 0,
+      "explain": "Az értelmezési szempontok szerint Balassi versei még énekelt líra (nótajelzések), Zrínyi eposza már olvasásra szánt nagyepika.",
+      "basis": "literature.interpretation"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Milyen eposzi kellék a Szigeti veszedelem második versszaka?",
+      "options": [
+        "Invokáció, segélykérés egy égi hatalomtól",
+        "Enumeráció, seregszemle",
+        "Propozíció, tárgymegjelölés",
+        "In medias res kezdés"
+      ],
+      "answer": 2,
+      "explain": "A versszakban a költő megnevezi, miről fog énekelni – ez a propozíció. Az invokáció ezután következik, Szűz Máriához szólva.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Miért küldi Isten a törököt a magyarokra az eposz barokk világképe szerint?",
+      "options": [
+        "Hogy a szultán dicsőségét növelje",
+        "Büntetésül, mert hitükben megfogyatkoztak",
+        "Hogy próbára tegye a török sereget",
+        "Véletlenül, a forgandó szerencse szeszélyéből"
+      ],
+      "answer": 1,
+      "explain": "A barokk világkép szerint Isten büntetésként küldi a törököt a hitükben megfogyatkozott magyarokra; a hős mártírhalála a megváltás.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3c",
+      "q": "Mit árul el valójában Mikes 37. levelének kezdőmondata?",
+      "options": [
+        "Hogy Mikes végleg megszerette Rodostót",
+        "Hogy székelyföldi szülőfaluját már rég elfelejtette",
+        "Hogy a nagynénje meglátogatta Rodostóban",
+        "Hogy a tréfás hang mögött mély honvágy rejlik"
+      ],
+      "answer": 3,
+      "explain": "A mondat a Rodostó iránti szeretetet ígéri, de fordulattal kiderül: Zágon mindig hiányzik. A csevegő hangnem mögött mély honvágy van.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Miért hiba Mikes leveleit valódi magánleveleknek tekinteni?",
+      "options": [
+        "Mert fiktív levelek, a címzett kitalált személy",
+        "Mert a leveleket valójában Rákóczi írta Mikes nevében",
+        "Mert a levelek eredetileg franciául készültek",
+        "Mert a levelek mind még életében megjelentek"
+      ],
+      "answer": 0,
+      "explain": "A Törökországi levelek fiktív levelek: a megszólított „édes néném” kitalált személy, és a mű csak jóval Mikes halála után, 1794-ben jelent meg.",
+      "basis": "mistakes[4]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Melyik szerző–mű párosítás helyes a reformáció korából?",
+      "options": [
+        "Heltai Gáspár – Cronica",
+        "Tinódi Lantos Sebestyén – Száz fabula",
+        "Bornemisza Péter – Magyar Elektra",
+        "Sylvester János – Kalauz"
+      ],
+      "answer": 2,
+      "explain": "Bornemisza Magyar Elektrája helyes. A Cronica Tinódié, a Száz fabula Heltaié, a Kalauz Pázmányé; Sylvester az Új testamentumot fordította.",
+      "basis": "summary[1]"
+    }
+  ]
+}

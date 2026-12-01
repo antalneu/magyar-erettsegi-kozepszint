@@ -1,0 +1,338 @@
+{
+ "id": "sz-szovegertes",
+ "title": "Szövegértés: olvasási stratégiák és az I. feladatlap szövegértési-nyelvi feladatai",
+ "topic": "sz-t1",
+ "minutes": 40,
+ "oneMinute": [
+  "Az I. feladatlap 90 perces: a szövegértési-nyelvi rész 40, az irodalmi rész 20 pontot ér.",
+  "Az alapszöveg 800–1000 szavas ismeretterjesztő vagy publicisztikai írás; szöveggyűjtemény nem, helyesírási szótár használható.",
+  "Váltogasd az átfutó, a keresgélő és a részletező olvasást.",
+  "A zárójeles szám megmutatja, melyik szövegegységből válaszolj – és csak a szövegre támaszkodj.",
+  "Pontosan annyi választ írj, amennyit kérnek; az idézetet szó szerint, idézőjelben add meg."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Mi ér pontot az I. feladatlapon?",
+   "text": "Az a válasz ér pontot, amely **tartalmában** egyezik a megoldókulccsal – a megfogalmazás lehet a tiéd. **Fél pont nincs**, az üresen hagyott kérdés biztosan 0 pont, ezért mindenre írj valamit. Ha a kértnél több választ adsz, csak az elsőket (a kért darabszámig) nézik."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Három olvasásmód",
+   "text": "- **Átfutó:** áttekintés – cím, forrás, bekezdéskezdések.\n- **Keresgélő:** egy adat vagy hely gyors megtalálása kulcsszó alapján.\n- **Részletező:** lassú, mondatról mondatra olvasás indokló, következtető kérdéseknél."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Húzd alá az igét és a számot",
+   "text": "Minden kérdésnél jelöld, **mit** kér a feladat (*idézzen, indokolja, saját szavaival*) és **hány** elemet (*két, három, egy összetett mondatban*). Sok pont ezen a két apróságon csúszik el."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Válasz háttértudásból",
+   "text": "Akkor is a megadott szövegegységből dolgozz, ha a témáról többet tudsz: a máshonnan vett – akár igaz – információ nem ér pontot."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod, hogyan olvass el célzottan egy 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveget, hogyan jelöld és tagold, és hogyan válaszolj pontosan, pontot érően az I. feladatlap tipikus szövegértési és nyelvi kérdéseire.",
+  "examUse": "Az írásbeli I. feladatlapja 90 perces: a szövegértési-nyelvi feladatsor 40 pontot, az irodalmi feladatlap 20 pontot ér. A 2024–2026-os feladatlapok kb. 60 perc szövegértés + 30 perc irodalom időbeosztást javasolnak.\n\nAz alapszöveg egy, esetleg két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg.\n\n- Az I. feladatlaphoz szöveggyűjtemény nem használható.\n- Nyomtatott helyesírási szótár viszont van a teremben (tantermenként négy példány).\n- Az itt elkövetett helyesírási hibák is beleszámítanak az egész írásbelire vonatkozó legfeljebb −8 pontos levonásba.",
+  "prereq": []
+ },
+ "concepts": [
+  {
+   "term": "Olvasási cél",
+   "def": "Mielőtt olvasol, tisztázd, mit keresel: a szöveg egészét akarod megérteni (téma, szerkezet, szerzői álláspont), vagy egy konkrét adatot, érvet keresel egy kérdéshez. A cél határozza meg az olvasásmódot."
+  },
+  {
+   "term": "Átfutó olvasás",
+   "def": "Gyors, áttekintő olvasás az elején: cím, alcím, forrás, lábjegyzetek, bekezdéskezdések. Célja, hogy képet kapj a szöveg hosszáról, témájáról és felépítéséről."
+  },
+  {
+   "term": "Keresgélő (szelektív) olvasás",
+   "def": "Egy adott kérdéshez célzottan keresed meg a szöveghelyet kulcsszavak alapján, a többi részt csak átsiklod. Az érettségin a feladat végén álló zárójeles szám – pl. (3, 4) – megmondja, melyik szövegegységben keress."
+  },
+  {
+   "term": "Részletező (értelmező) olvasás",
+   "def": "Lassú, mondatról mondatra haladó olvasás a kijelölt részben: logikai kapcsolatok, utalások, rejtett (kikövetkeztethető) jelentések feltárása. Ezt az indokló, következtető, összevető kérdéseknél használod."
+  },
+  {
+   "term": "Szövegegység",
+   "def": "A feladatlap szövegében számozott bekezdés vagy bekezdéscsoport. A kérdések gyakran megadják, mely szövegegység(ek) alapján kell válaszolni; a máshonnan vett – akár igaz – információ nem ér pontot."
+  },
+  {
+   "term": "Explicit és implicit információ",
+   "def": "Az explicit információ szó szerint ott áll a szövegben (adat, név, évszám). Az implicit információt a szöveg több pontjának összekapcsolásával kell kikövetkeztetni (pl. a szerző álláspontja, egy látszólagos ellentmondás feloldása)."
+  },
+  {
+   "term": "Stílusréteg, műfaj, kommunikációs funkció",
+   "def": "A szöveg pragmatikai jellemzői: stílusréteg (pl. publicisztikai, tudományos-ismeretterjesztő), műfaj (pl. interjú, riport, esszé, cikk), elsődleges funkció (pl. tájékoztató, felhívó, kapcsolatteremtő). Majdnem minden évben aláhúzós feladat kérdez rá."
+  },
+  {
+   "term": "Logikai viszony",
+   "def": "A mondatok, tagmondatok közötti tartalmi kapcsolat: kapcsolatos, ellentétes, választó, következtető, magyarázó, ok-okozati, időbeli. A kötőszó (de, ezért, ugyanis, tehát) gyakran jelzi, de néha ki kell következtetni."
+  },
+  {
+   "term": "A szöveg visszaépítése",
+   "def": "A szöveg tartalmának újrarendezése más formában: vázlat, kivonat, fürtábra, táblázat, idővonal, adott szempontú tömörítés, címadás egy-egy szövegrésznek."
+  },
+  {
+   "term": "Írásjelek szerepe az értelmezésben",
+   "def": "Az idézőjel jelölhet szó szerinti idézetet, címet, átvitt vagy ironikus szóhasználatot; a gondolatjel és a zárójel közbevetést, magyarázatot; a kérdőjel kérdést vagy kételyt. A feladatok rákérdezhetnek, mi a szerepük az adott helyen."
+  },
+  {
+   "term": "Forrásmegjelölés, etikus információhasználat",
+   "def": "A szöveg végén álló forrás (szerző, cím, kiadvány, év, oldal) megmutatja a szöveg műfaját és megjelenési helyét. Saját munkádban az átvett gondolatot is jelölni kell; a szó szerinti átvétel idézőjelbe kerül."
+  }
+ ],
+ "method": "**Időterv: kb. 60 perc a 40 pontos szövegértési-nyelvi feladatsorra** (a feladatlap ajánlása szerint, hogy a 20 pontos irodalmi feladatlapra maradjon kb. 30 perc).\n\n1. **Tájékozódás (2–3 perc).** Olvasd el a címet, az alcímet, a forrásmegjelölést és a lábjegyzeteket – ezekből kiderül a műfaj (interjú? ismeretterjesztő cikk?), a megjelenés helye és a szöveg témája. Fusd át a kérdéseket is: így már első olvasáskor tudod, mire figyelj.\n2. **Első, átfutó olvasás (10–12 perc).** Olvasd végig a szöveget folyamatosan. Minden szövegegység mellé írj a margóra 1–3 szavas kulcsszót (pl. „papirusz → pergamen”, „névadási szabályok”). Húzd alá az évszámokat, neveket, fogalommeghatározásokat. Ha két szöveg van, jelöld, miben kapcsolódnak.\n3. **Kérdésenként: típus + hely (40 perc).** Minden feladatnál döntsd el:\n   - *Mit kér?* adat / meghatározás / indoklás / összevetés / következtetés / nyelvi elemzés;\n   - *Honnan?* a zárójeles szám szerinti szövegegység(ek)ből vagy a szöveg egészéből;\n   - *Hány elemet?* A pontszám és a kérdés („két eltérő válaszelemet”, „három lehetséges…”) megmondja. Pontosan annyit írj, amennyit kér: ha többet írsz, csak az első megadott számú válasz számít.\n   Aztán keresgélő olvasással keresd meg a helyet, és részletező olvasással értsd meg.\n4. **Válaszolj a kérdésre, szabatosan.** A válasz legyen önálló, érthető mondat vagy pontos kifejezés; ha a feladat idézést kér, tedd idézőjelbe és másold betűhíven. Indoklásnál mondd ki az okot (*mert…*), ne csak ismételd az állítást. Ha a feladat kéri, a megfogalmazásodat is értékelik (pl. „egy, maximum két mondatban… ügyeljen a nyelvi-stilisztikai megformálásra”).\n5. **Ellenőrzés (3–5 perc).** Minden kérdésre van válasz? (A hiányzó válasz 0 pont, a tippelés nem von le.) Egyértelmű-e minden betűjel, aláhúzás, I/H? A javítást áthúzással és újraírással végezted? Kétes helyesírású szónál nézd meg a teremben lévő szótárt.\n\n**A 2024–2026-os feladatlapok visszatérő feladattípusai** (saját csoportosítás):\n\n- **Aláhúzás, igaz/hamis döntés** – stílusréteg, műfaj, kommunikációs funkció; állítások igazsága, néha a hamis állítás kijavításával.\n- **Adat-visszakeresés, táblázatkitöltés** – idővonal, jellemzők szempontok szerint; előfordul rovat, amelyhez a szöveg nem ad adatot (ilyenkor ezt kell beírni, nem kitalálni).\n- **Jelentés a szövegkörnyezetben** – fogalom meghatározása a szöveg alapján, idegen szó vagy szólás jelentése, aláhúzott kifejezés átfogalmazása rokon értelmű szóval.\n- **Indoklás, bizonyítás szöveghellyel** – „indokolja”, „bizonyítsa két példával”, „idézzen”.\n- **Összevetés, következtetés** – két jelenség, személy, korszak összehasonlítása; látszólagos ellentmondás vizsgálata; adattáblázat és szöveg együttes értelmezése; „Ön szerint…” típusú állásfoglalás indoklással.\n- **Szerkezet** – a téma megfogalmazása egy (összetett) mondatban, cím adása szövegrészeknek (gyakran megkötéssel: 3–6 szó, tulajdonnév nélkül), cím és szövegegység párosítása, időrend.\n- **Nyelvi feladatok** – mondatok logikai viszonya, egy szó szerepe és rokon értelmű megfelelője, nyelvtani példák keresése, írásmódok (kis- vagy nagybetű) magyarázata, az idézőjel funkciói, mondatkiegészítés tartalmilag és nyelvileg helyesen.\n- **Kommunikáció, forrás** – a forrásmegjelölés és a szöveg kapcsolata, informatív képaláírás írása.\n\n**Információforrások.** A követelmény szerint ismerned kell az egynyelvű szótárt (értelmező szótár), a lexikont, az enciklopédiát, a sajtót és a Magyar Elektronikus Könyvtárat (MEK) – a szóbelin és a felkészülésben ezekből dolgozol, az I. feladatlapon pedig a forrásmegjelölés értelmezésénél jön elő. A nyelvi feladatokhoz lásd még: [[ny-szoveg]], [[ny-mondattan]], [[ny-stilus]], [[ny-helyesiras]].",
+ "examples": [
+  {
+   "title": "Igaz/hamis döntés és a hamis állítás javítása",
+   "task": "Saját, kitalált gyakorló szöveg (2. szövegegység): *„Az iskolai könyvtár olvasóköre három éve indult. Az első évben tizenkét diák járt rendszeresen, ma már harmincnál is többen. A szervezők szerint a növekedés oka nem a kötelező olvasmányok, hanem az, hogy a tagok maguk javasolhatják a következő könyvet.”*\n\nDöntsd el, igaz (I) vagy hamis (H), és a hamisat javítsd: **„Az olvasókör taglétszáma azért nőtt meg, mert a kötelező olvasmányokat beszélik meg.”**",
+   "solution": "**H (hamis).** Javítás: *Az olvasókör taglétszáma a szervezők szerint azért nőtt meg, mert a tagok maguk javasolhatják a következő könyvet.*\n\nMódszer: keresd meg a kulcsszót (*növekedés oka*), és vesd össze szóról szóra. A csapda a tagadás (*nem a kötelező olvasmányok*). A javítás teljes, igaz állítás legyen – nem elég annyi, hogy „nem a kötelezők miatt”."
+  },
+  {
+   "title": "Téma egy összetett mondatban és cím szövegrészeknek",
+   "task": "Egy (kitalált) ismeretterjesztő cikk 1–2. szövegegysége a városi méhészet előnyeiről, a 3–4. a kockázatairól, az 5. a szabályozási javaslatokról szól. a) Fogalmazd meg a szöveg témáját egy összetett mondatban! b) Adj 3–6 szavas, tulajdonnév nélküli címet a 3–4. szövegegységnek!",
+   "solution": "a) Lehetséges válasz: *A szöveg azt mutatja be, milyen előnyei és kockázatai vannak a városi méhtartásnak, és hogyan lehetne szabályozni.* – Ez **összetett** mondat (több tagmondat), és **a szöveg egészét** lefedi, nem csak az elejét.\n\nb) Lehetséges cím: *A városi méhtartás veszélyei* (4 szó). Ellenőrizd: megfelel a szószámnak? nincs benne tulajdonnév? a két szövegegység közös tartalmát összegzi, nem csak egy részletét?"
+  },
+  {
+   "title": "Jelentés a szövegkörnyezetben, logikai viszony, idézőjel",
+   "task": "Kitalált szövegrészlet: *„A kiállítás »forradalmi« újítása mindössze annyi volt, hogy a feliratokat nagyobb betűvel nyomtatták. A látogatók ugyanis korábban gyakran panaszkodtak az olvashatatlan táblákra.”* a) Mi a szerepe a jelölt idézőjelnek? b) Milyen logikai viszony van a két mondat között?",
+   "solution": "a) Az idézőjel itt **ironikus, átvitt szóhasználatot** jelöl: a szerző nem tartja valóban forradalminak az újítást (ezt a *mindössze* szó is mutatja). Nem szó szerinti idézet.\n\nb) **Magyarázó (ok-okozati) viszony**: a második mondat megmagyarázza, miért volt szükség az újításra; ezt az *ugyanis* kötőszó jelzi. Válaszolj a feladat által megadott kategóriák közül választva, pontos megnevezéssel."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Több választ írsz, mint amennyit a feladat kér, „hátha az egyik jó”.",
+   "fix": "Az útmutatók szerint ilyenkor csak az első, megadott számú választ értékelik. Döntsd el, melyik a legbiztosabb, és csak azt írd le."
+  },
+  {
+   "mistake": "Saját tudásból vagy a szöveg más részéből válaszolsz.",
+   "fix": "Nézd meg a feladat végén a zárójeles számot: abból a szövegegységből kell válaszolnod. Akkor is a szövegre támaszkodj, ha a témáról többet tudsz."
+  },
+  {
+   "mistake": "Kétrészes kérdésből csak az egyikre válaszolsz (pl. aláhúzod az IGEN-t, de nem indokolsz).",
+   "fix": "Húzd alá a kérdés minden felszólító igéjét (húzza alá, indokolja, javítsa), és a végén pipáld ki mindet."
+  },
+  {
+   "mistake": "Idézést kér a feladat, de átfogalmazod a szöveget, vagy elhagyod az idézőjelet.",
+   "fix": "Szó szerint, betűhíven másold ki a részt, és tedd idézőjelbe. Ahol a feladat kifejezetten idézetet kér, az idézőjel hiánya pontvesztéssel járhat."
+  },
+  {
+   "mistake": "Indoklás helyett az állítás megismétlése („azért igaz, mert a szöveg ezt írja”).",
+   "fix": "Nevezd meg a konkrét okot vagy adatot a szövegből: „…mert a 4. szövegegység szerint…”, és kapcsold össze az állítással."
+  },
+  {
+   "mistake": "Kétértelmű jelölés, felülírt betűjel, rendezetlen javítás, helyesírási hibák a válaszokban.",
+   "fix": "Egyértelmű I/H betűt írj, a javítandót húzd át és írd le újra. Az I. feladatlap helyesírási hibái is beleszámítanak a levonásba – a kétes szavakat nézd meg a szótárban."
+  }
+ ],
+ "summary": [
+  "Az I. feladatlap 90 perces: 40 pont szövegértés-nyelv, 20 pont irodalom; a szövegértésre kb. 60 percet szánj.",
+  "Az alapszöveg 800–1000 szavas ismeretterjesztő vagy publicisztikai írás; szöveggyűjtemény nem használható, helyesírási szótár igen.",
+  "Három olvasásmódot váltogass: átfutó (áttekintés), keresgélő (adott hely megtalálása), részletező (értelmezés).",
+  "A zárójeles szám megmondja, melyik szövegegységből kell válaszolnod; a máshonnan vett információ nem ér pontot.",
+  "Pontosan annyi elemet írj, amennyit a feladat kér: többlet esetén az első megadott számú válasz számít.",
+  "Fél pont nincs, a hiányzó válasz 0 pont – minden kérdésre írj valamit.",
+  "Az idézetet szó szerint és idézőjelben add meg; az indoklásban nevezd meg az okot.",
+  "A válaszok helyesírását is javítják, és a hibák beszámítanak a −8 pontos levonásba."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Hány pontot ér az I. feladatlap szövegértési-nyelvi része?",
+    "options": [
+     "20 pontot",
+     "40 pontot",
+     "30 pontot",
+     "60 pontot"
+    ],
+    "answer": 1,
+    "explain": "Az I. feladatlap összesen 60 pont: 40 pont jár a szövegértési-nyelvi feladatsorra, 20 az irodalmi feladatlapra."
+   },
+   {
+    "q": "Mekkora a szövegértési alapszöveg terjedelme?",
+    "options": [
+     "300–500 szó",
+     "500–800 szó",
+     "1500–2000 szó",
+     "800–1000 szó"
+    ],
+    "answer": 3,
+    "explain": "A vizsgaleírás szerint egy, esetleg két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg. Az 500–800 szó a II. feladatlap dolgozatának terjedelme."
+   },
+   {
+    "q": "Mit használhatsz az I. feladatlap megoldásakor?",
+    "options": [
+     "Irodalmi szöveggyűjteményt",
+     "Saját kézírásos jegyzetet",
+     "Nyomtatott helyesírási szótárt",
+     "Telefonos szótáralkalmazást"
+    ],
+    "answer": 2,
+    "explain": "A teremben nyomtatott helyesírási szótár van (tantermenként négy példány). A szöveggyűjtemény csak a II. feladatlaphoz használható, saját segédeszközt pedig nem viszel be."
+   },
+   {
+    "q": "A feladat két példát kér, te hármat írsz, és az első rossz. Mi történik?",
+    "options": [
+     "Csak az első kettőt nézik, így legfeljebb 1 pont jár",
+     "A két jó választ veszik figyelembe, így 2 pont jár",
+     "Mindhármat nézik, és a rosszért pontot vonnak le",
+     "Az egész feladat érvénytelen, ezért 0 pont jár"
+    ],
+    "answer": 0,
+    "explain": "Az útmutatók szerint az előírtnál több válasz esetén az első, megadott számú megoldást kell figyelembe venni."
+   },
+   {
+    "q": "Melyik olvasásmódot használod, ha egy évszámot keresel a 6. szövegegységben?",
+    "options": [
+     "Átfutó olvasás",
+     "Keresgélő olvasás",
+     "Részletező olvasás",
+     "Hangos olvasás"
+    ],
+    "answer": 1,
+    "explain": "Célzott adatkeresésnél a keresgélő (szelektív) olvasás a leggyorsabb: a kulcsszóra, számra figyelsz, a többit átsiklod."
+   },
+   {
+    "q": "„A szervezők szerint nem a pénz hiányzott, hanem az önkéntesek.” Milyen viszony van a két tagmondat között?",
+    "options": [
+     "Kapcsolatos",
+     "Következtető",
+     "Magyarázó",
+     "Ellentétes"
+    ],
+    "answer": 3,
+    "explain": "A *nem…, hanem…* szerkezet ellentétes viszonyt jelez: az első tagmondatot a második helyesbíti."
+   },
+   {
+    "q": "Mit jelöl leggyakrabban az idézőjel egy publicisztikai szövegben, ha egyetlen szót tesznek bele (pl. „csodaszer”)?",
+    "options": [
+     "Ironikus vagy átvitt szóhasználatot jelez",
+     "Hosszabb, szó szerinti idézetet jelöl",
+     "Egy könyv vagy cikk címét jelöli",
+     "Idegen eredetű szót emel ki"
+    ],
+    "answer": 0,
+    "explain": "Az egyetlen szót kiemelő idézőjel gyakran azt jelzi, hogy a szerző nem a saját, szó szerinti értelmében használja a kifejezést. Mindig a szövegkörnyezet dönt."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Saját, kitalált szövegrészlet: *„A falu közösségi kertjét tavasszal alapították. A parcellákat sorsolással osztották ki, a szerszámokat közösen használják. Nyáron a termés egy részét a helyi idősotthonnak ajánlották fel.”*\n\nDöntsd el, igaz (I) vagy hamis (H)!\n1. A parcellákat jelentkezési sorrendben osztották ki.\n2. A kertészek közösen használják az eszközöket.\n3. A teljes termést az idősotthonnak adták.",
+    "hints": [
+     "Keresd meg mindhárom állítás kulcsszavát a szövegben (parcella, szerszám, termés).",
+     "Figyeld a mennyiséget kifejező szavakat: *egy részét* ↔ *teljes*."
+    ],
+    "solution": "1. **H** – sorsolással osztották ki.\n2. **I** – a szerszámokat közösen használják (eszköz = szerszám, rokon értelmű szó).\n3. **H** – csak a termés egy részét ajánlották fel."
+   },
+   {
+    "level": "alap",
+    "prompt": "Húzd alá a helyes választ! Egy napilap hétvégi mellékletében megjelent, kérdés–felelet formában szerkesztett beszélgetés egy nyelvésszel…\n\na) műfaja: **riport – interjú – tudósítás**\nb) stílusrétege: **szépirodalmi – publicisztikai – hivatalos**\nc) elsődleges funkciója: **tájékoztató – felhívó – kapcsolatteremtő**",
+    "hints": [
+     "A kérdés–felelet forma és a megszólaló szakértő melyik műfajra jellemző?",
+     "A napilap a sajtó; a szöveg célja az olvasó ismereteinek bővítése."
+    ],
+    "solution": "a) **interjú** (kérdező és válaszoló, kérdés–felelet szerkezet; a riport inkább helyszíni, eseményközpontú beszámoló);\nb) **publicisztikai**;\nc) **tájékoztató**."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Kitalált szöveg két mondata: *„A digitális archívum minden érdeklődő számára ingyenesen hozzáférhető. A szolgáltatást azonban csak regisztrált felhasználók vehetik igénybe.”* Egy diák szerint a két mondat ellentmond egymásnak. Igaza van-e? Indokold két mondatban!",
+    "hints": [
+     "Mit jelent az *ingyenes* és mit a *regisztrált*? Kizárják egymást?",
+     "Az *azonban* ellentétes viszonyt jelez – de ellentét és ellentmondás nem ugyanaz."
+    ],
+    "solution": "Lehetséges válasz: *Nincs ellentmondás, mert az ingyenesség a díjra vonatkozik, a regisztráció pedig a hozzáférés feltétele: valaki fizetés nélkül, de regisztráció után használhatja az archívumot. Az „azonban” csak azt jelzi, hogy a második mondat megszorítja az elsőt.*\n\nÉrtékelés: 1 pont a döntésért + indoklásért; a puszta „nincs ellentmondás” nem ér pontot."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Egy kitalált cikk szövegegységei: (1) a sportolás hatása az alvásra; (2) a késő esti edzés hátrányai; (3) a reggeli mozgás előnyei; (4) az iskolai testnevelésórák időpontjáról szóló vita; (5) a szerző javaslata. Adj **3–6 szavas, tulajdonnév nélküli** címet a 2–3. szövegegységnek együtt, és fogalmazd meg a teljes szöveg témáját **egy összetett mondatban**!",
+    "hints": [
+     "A 2. és a 3. egység közös nevezője: *mikor* érdemes mozogni.",
+     "A téma mondata térjen ki a vitára és a javaslatra is – a szöveg egészére vonatkozzon."
+    ],
+    "solution": "Cím (lehetséges): *Mikor mozogjunk a jobb alvásért?* (6 szó) vagy *A mozgás időzítése számít* (4 szó).\n\nTéma (lehetséges): *A szöveg azt vizsgálja, hogyan hat a mozgás időpontja az alvásra, és ebből milyen javaslat következik az iskolai testnevelésórák beosztására.*"
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Saját, kitalált gyakorló szöveg (4 szövegegység):\n\n(1) A városi fák nemcsak díszítenek: árnyékukkal nyáron több fokkal hűvösebbé tehetik az utcát. (2) Egy fa „értékét” ezért ma már nemcsak szépségében mérik, hanem abban is, mennyi port köt meg és mennyi csapadékot tart vissza. (3) Ennek ellenére sok fát kivágnak, mert a gyökerek megemelik a járdát, és a lehulló lomb takarítása költséges. (4) A szerző szerint a megoldás nem a kivágás, hanem a fák helyének gondosabb megtervezése.\n\na) Mi a szerepe az idézőjelnek a 2. szövegegységben? (1 pont)\nb) Milyen logikai viszony van a 2. és a 3. szövegegység között? Melyik szó jelzi? (1 pont)\nc) Nevezz meg két okot a 3. szövegegység alapján, amiért fákat vágnak ki! (2 pont)\nd) Fogalmazd meg egy mondatban a szerző álláspontját, és írd le, egyetértesz-e vele, egy indokkal! (2 pont)",
+    "hints": [
+     "a) Szó szerinti idézet ez, vagy átvitt, nem szokásos értelmű szóhasználat?",
+     "b) Az *ennek ellenére* kifejezés jelentése segít.",
+     "d) Az álláspont a 4. egységben van; a véleményedet a szöveg egy adatával vagy egy saját példával indokold."
+    ],
+    "solution": "a) Átvitt, nem szokásos jelentést jelöl: a fa értékét itt nem pénzben, hanem környezeti hasznában mérik.\n\nb) **Ellentétes (megengedő)** viszony: a 3. egység az előzőek ellenére történő kivágásról szól; az *ennek ellenére* jelzi.\n\nc) A gyökerek megemelik a járdát; a lomb takarítása költséges. (1–1 pont)\n\nd) Álláspont: *A szerző szerint a fák kivágása helyett az ültetési helyüket kell gondosabban megtervezni.* (1 pont) Vélemény indokolva, pl.: *Egyetértek, mert a fák hűtő és portmegkötő hatása hosszú távon többet ér, mint a takarítás költsége.* (1 pont – bármelyik álláspont elfogadható, ha indokolt)."
+   }
+  ]
+ },
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "Az I. feladatlap felépítése",
+   "back": "90 perc: szövegértési-nyelvi feladatsor (40 pont) + irodalmi feladatlap (20 pont); javasolt beosztás kb. 60 + 30 perc."
+  },
+  {
+   "kind": "fogalom",
+   "front": "A szövegértési alapszöveg",
+   "back": "Egy, esetleg két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg (vagy részlete)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Segédeszköz az I. feladatlapnál",
+   "back": "Nyomtatott helyesírási szótár (tantermenként 4 db); szöveggyűjtemény NEM használható."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Átfutó – keresgélő – részletező olvasás",
+   "back": "Áttekintés (téma, szerkezet) – célzott adatkeresés kulcsszóval – lassú, értelmező olvasás a kijelölt részben."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Zárójeles szám a kérdés végén, pl. (3, 4)",
+   "back": "Azokat a szövegegységeket jelöli, amelyek alapján válaszolni kell."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Több válasz, mint amennyit kérnek",
+   "back": "Csak az első, megadott számú válasz számít."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Pontozási alapszabályok",
+   "back": "Fél pont nincs; a hiányzó válasz 0 pont; a megfogalmazás eltérhet, de a tartalomnak egyeznie kell az útmutatóval."
+  },
+  {
+   "kind": "fogalom",
+   "front": "A szöveg visszaépítése",
+   "back": "Vázlat, kivonat, fürtábra, táblázat, idővonal, adott szempontú tömörítés, címadás."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Az idézőjel lehetséges szerepei",
+   "back": "Szó szerinti idézet; cím; átvitt, ironikus vagy szokatlan szóhasználat jelölése."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Explicit vs. implicit információ",
+   "back": "Explicit: szó szerint benne van. Implicit: több szöveghely összekapcsolásával kikövetkeztethető."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), A) Kompetenciák 1. o.; C) Vizsgaleírás 21–24. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2024. május – 2026. október, I. feladatlap (src/pdf/k_magyir_*_fl.pdf, *_ut.pdf)"
+  },
+  {
+   "title": "Steklács János: Végrehajtó funkciók, szövegértés és olvasási stratégiák. In: Hatékony tanulás, Pécs, 2022, 25–32.",
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/2023-03/Olvas%C3%A1si%20strat%C3%A9gi%C3%A1k%2C%20v%C3%A9grehajt%C3%B3%20funkci%C3%B3k_0.pdf"
+  }
+ ],
+ "unverified": []
+}

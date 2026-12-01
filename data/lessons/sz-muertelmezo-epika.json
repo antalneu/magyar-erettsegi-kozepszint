@@ -1,0 +1,375 @@
+{
+ "id": "sz-muertelmezo-epika",
+ "title": "Műértelmező szövegalkotás: novella, regényrészlet, drámarészlet értelmezése",
+ "topic": "sz-t2",
+ "minutes": 45,
+ "oneMinute": [
+  "Az A) feladat bázisszövege novella, regényrészlet, drámarészlet vagy ballada is lehet.",
+  "Az elbeszélő nem azonos a szerzővel: jellemezd a nézőpontját és a hangját.",
+  "A cselekményt csak bizonyítéknak használd; minden bekezdés értelmező állítással induljon.",
+  "A szereplőket indirekt jellemzéssel mutasd be: tettek, beszéd, gesztus, hallgatás.",
+  "A befejezésben a megfigyelésekből levezetett általános érvényű jelentésig juss el."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "A javító ezt keresi",
+   "text": "- teljes, kifejtett válasz minden szempontra;\n- a szöveg pontos megértése, félreolvasás nélkül;\n- szöveghellyel igazolt állítások;\n- pontos fogalmak (elbeszélő, nézőpont, fordulópont);\n- a végén indokolt következtetés és vélemény.\n\nA puszta tartalommondás egyik szempontot sem teljesíti."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Direkt és indirekt jellemzés",
+   "text": "**Direkt:** az elbeszélő vagy egy szereplő kimondja a tulajdonságot. **Indirekt:** tettekből, beszédből, gesztusból, hallgatásból következtetsz. A dolgozatban az indirekt jellemzés kimutatása ér többet."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Drámarészletnél az instrukció is szöveg",
+   "text": "A szerzői utasítás (mozgás, szünet, hangnem) a nem nyelvi kommunikáció forrása. Ha egy gesztus ellentmond a replikának, gyakran ott van a jelenet kulcsa."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "„Mikszáth elmondja, hogy…”",
+   "text": "Az elbeszélőt ne nevezd szerzőnek. Írd azt, hogy *az elbeszélő* vagy *a narrátor*, és jellemezd: hányadik személyű, honnan lát, kommentál-e."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod, hogyan értelmezz egy ismeretlen novellát, regényrészletet vagy drámarészletet a feladat szempontjai szerint: hogyan vizsgáld az elbeszélőt és a nézőpontot, a szerkezetet és az időkezelést, a szereplők viszonyait és kommunikációját, a motívumokat, és hogyan juss el a mű általános érvényű jelentéséig.",
+  "examUse": "A II. feladatlap (150 perc, 40 pont) A) feladatának bázisszövege a vizsgaleírás szerint szépprózai mű vagy részlet, illetve drámarészlet is lehet; a szerző és – részletnél – a teljes mű ismerete nem elvárás.\n\nAz eddigi bázisszövegek:\n\n- 2024 májusában Karinthy Frigyes *Az olasz fagylaltos*,\n- 2024 őszén Márai Sándor *A válasz*,\n- 2025 májusában Örkény István *Meddig él egy fa?* című novellája,\n- 2025 őszén Arany János *A hamis tanú* című balladája, ahol az elbeszélői szólam, a műfaj és a szerkezet szerepét kellett vizsgálni.\n\nAz epikai elemzés a szóbeli irodalmi tételeknél is kulcsfontosságú.",
+  "prereq": [
+   "sz-szovegalkotas-alapjai",
+   "ir-poetika"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "Elbeszélő (narrátor)",
+   "def": "A szövegben a történetet elmondó hang – nem azonos a szerzővel. Lehet egyes szám első személyű (maga is szereplő) vagy harmadik személyű; lehet háttérbe húzódó vagy a történetet kommentáló, a hallgatót megszólító mesélő."
+  },
+  {
+   "term": "Nézőpont",
+   "def": "Kinek a szemszögéből látjuk az eseményeket: mindentudó (a szereplők gondolataiba is belelát), külső (csak a látható-hallható tényeket közli) vagy egy szereplőhöz kötött, korlátozott nézőpont. A nézőpont dönti el, mit tud és mit nem tud az olvasó."
+  },
+  {
+   "term": "Elbeszélésmód, elbeszélői szólam",
+   "def": "Az elbeszélés módja és hangja: tárgyilagos, ironikus, anekdotikus, élőszóbeliséget idéző, lírai. Ide tartozik a szereplői beszéd közlése is (egyenes, függő, szabad függő beszéd)."
+  },
+  {
+   "term": "Idő és időkezelés",
+   "def": "A történet ideje és az elbeszélés ideje viszonya: lineáris vagy visszatekintő (retrospektív) elbeszélés, idősűrítés, kihagyás, lassítás (egy pillanat részletes kibontása)."
+  },
+  {
+   "term": "Szerkezet",
+   "def": "A cselekmény felépítése (expozíció, bonyodalom, tetőpont, megoldás), a fordulópont, a csattanó, a keretes vagy párhuzamos szerkezet. Ellenpontozó szerkezetről akkor beszélünk, ha két szál, szereplő vagy jelenet egymással szembeállítva értelmezi egymást."
+  },
+  {
+   "term": "Jellemzés (direkt és indirekt)",
+   "def": "Direkt jellemzés: az elbeszélő vagy egy szereplő kimondja a tulajdonságot. Indirekt: a tettekből, beszédmódból, gesztusokból, külsőből, környezetből következtetünk. Az érettségin az indirekt jellemzés kimutatása ér többet."
+  },
+  {
+   "term": "Nyelvi és nem nyelvi kommunikáció",
+   "def": "A szereplők beszéde (szóválasztás, mondatfajta, hallgatás) és testbeszéde (gesztus, mimika, térköz, tekintet). A ki nem mondott gondolatok, a kimondatlanság gyakran a jelentés kulcsa."
+  },
+  {
+   "term": "Motívum",
+   "def": "Visszatérő, jelentést hordozó tárgy, kép vagy helyzet (pl. egy állat, egy ruhadarab, egy tárgy, egy időjárási jelenség). Értelmezésnél azt kell kimutatni, hol tér vissza és mit tesz hozzá a történet jelentéséhez."
+  },
+  {
+   "term": "Drámai szöveg jellemzői",
+   "def": "A cselekmény a szereplők párbeszédeiben (dialógus), monológjaiban bontakozik ki, elbeszélő nélkül. A szerzői utasítás (instrukció) a helyszínt, a mozgást, a hangnemet jelzi. Kulcskérdés a konfliktus: ki mit akar, és mi áll az útjában."
+  },
+  {
+   "term": "Ballada",
+   "def": "Lírai, epikai és drámai elemeket ötvöző, rövid verses műfaj: tragikus történet, sűrített, gyakran kihagyásos (szaggatott) elbeszélés, párbeszédes jelenetek, ismétlések. Az elbeszélői szólam és a szerkezet vizsgálata epikai módszerrel történik."
+  },
+  {
+   "term": "Általános érvényű üzenet",
+   "def": "Az, amit a mű az egyedi történeten túl az emberről, a társadalomról, az erkölcsről mond. A dolgozat befejezése felé ide kell eljutni – a megfigyelésekből levont következtetésként, nem kívülről hozott tanulságként."
+  }
+ ],
+ "method": "**Epikai és drámai szöveg értelmezése lépésről lépésre**\n\n1. **A feladat szétszedése.** Számozd meg a szempontokat. A 2024–2025-ös epikai feladatok tipikus szempontjai: az elbeszélő eszközei és nézőpontja; a szerkezet (pl. ellenpontozó szerkezet); a motívumok jelentésteremtő szerepe; a szereplők kommunikációja; az elbeszélésmód vagy a prózapoétikai jegyek; az általános érvényű üzenet. A legfelső tartalmi sávhoz mindegyikre érdemben kell válaszolni.\n2. **Első olvasás: a történet.** Olvasd végig, és írd le 3–4 mondatban a cselekmény magját (ki, mit akar, mi történik, hogyan végződik). Ez *neked* kell, nem a dolgozatba: a dolgozatban csak annyi cselekmény legyen, amennyi egy állítás bizonyításához szükséges.\n3. **Második olvasás: a szerkezet és az idő.** Jelöld a margón az egységeket (expozíció, bonyodalom, fordulópont, tetőpont, zárlat), az időugrásokat és a visszatekintéseket. Hol lassít az elbeszélés? Mi a fordulópont? Van-e csattanó vagy nyitott vég?\n4. **Harmadik olvasás: az elbeszélő és a szereplők.** Ki mondja el a történetet, honnan lát rá, kommentál-e? Milyen a hangja (ironikus, tárgyilagos, mesélő)? A szereplőknél gyűjts indirekt jellemzést: tettek, beszédmód, gesztus, hallgatás. Jelöld a visszatérő tárgyakat, képeket – ezek a motívumok.\n5. **Tézis és vázlat.** Fogalmazd meg, mi a mű központi problémája (pl. bűn és lelepleződés, kommunikációképtelenség, egyén és történelem). Rendezd a gyűjtést szempontok szerint bekezdésekbe.\n6. **Megírás.** Bekezdésenként: értelmező állítás → rövid idézet vagy pontos utalás (jelenet, replika) → magyarázat → átvezetés. A szereplőkről jellemvonásokat állíts, ne eseményeket sorolj.\n7. **Ellenőrzés.** Szempontok kipipálva? Van-e puszta tartalommondás? Az elbeszélőt nem nevezted-e szerzőnek? 500–800 szó?\n\n**Ha drámarészletet kapsz:** a szerzői utasításokat is olvasd szövegként (mozgás, hallgatás, hangnem). Vizsgáld a replikák hosszát és ritmusát (ki uralja a beszélgetést?), a konfliktus természetét (érdek, érték, érzelem), a fordulópontot a jeleneten belül, és azt, hogy a nyelvi és nem nyelvi jelek ellentmondanak-e egymásnak. A részletnél a teljes mű ismerete nem elvárás – ha ismered, csak röviden, a részlet értelmezését segítve utalj rá.\n\n**Ha balladát kapsz:** vizsgáld az elbeszélői szólamot (ki szól, mennyit hallgat el), a kihagyásos, sűrített szerkezetet (jelenetek, időugrások), a párbeszédeket, az ismétléseket és a képeket – és azt, hogyan bontakozik ki ezekből a vétség, a büntetés vagy a bűnhődés.\n\n**Hogyan pontoznak?** (a 2024–2026-os útmutatók és az értékelő lap alapján, saját szavakkal) – A tartalmi sáv (30–25, 24–19, 18–13, 12–7, 6–0) attól függ, mennyire teljesen és kifejtetten felelsz a feladatspecifikus szempontokra, mennyire pontos a szöveg megértése (nincs félreolvasás), mennyire bizonyítod szöveghelyekkel az állításaidat, mennyire pontos a fogalomhasználat, és jutsz-e indokolt következtetésre, véleményre. A „lehetséges tartalmi elemek” csak lehetőségek. A szerkezet és a nyelvi igényesség 5–5 pont; a helyesírási és íráskép-levonás külön jön. Önellenőrzéshez használd a Műértelmező értékelő lapot; lásd még [[sz-szovegalkotas-alapjai]], [[ir-poetika]], [[ir-mikszath]], [[ir-drama-magyar]].",
+ "examples": [
+  {
+   "title": "Tartalommondásból értelmezés – Mikszáth Kálmán: A néhai bárány",
+   "task": "A *jó palócok* (1882) kötet nyitónovellájában az árvíz után Baló Borcsa bárányának eltűnéséért a falu Sós Pált gyanúsítja; Sós Pál a falu elöljárói előtt esküvel tagadja, hogy látta volna a bárányt, miközben új ködmöne lecsúszik a válláról, és kiderül, hogy a bélése a bárány tarka gyapjából készült. Javítsd értelmező bekezdéskezdéssé: *„Sós Pál megesküszik, aztán leesik róla a ködmön, és mindenki látja a bárány bőrét.”*",
+   "solution": "Lehetséges javítás: *„A novella fordulópontja az eskü jelenete, ahol a hamis szó és a lelepleződés egyetlen pillanatba sűrűsödik: miközben Sós Pál az élő Istenre esküszik, »a nehéz új ködmön kezdett lassan-lassan lefelé csúszni«, mintha maga a tárgy vallana ellene.”*\n\nMi változott? A mondat **állítást** tesz (eskü = fordulópont, a lelepleződés szinte isteni ítéletként hat), **idéz** és **értelmez** (a lassítás feszültséget kelt). Ezután jöhet a magyarázat: a bárány-motívum a kislány ártatlanságát és a bűn tárgyi bizonyítékát egyszerre hordozza."
+  },
+  {
+   "title": "Drámarészlet: replikák, szerzői utasítás, konfliktus",
+   "task": "Saját, kitalált drámarészlet:\n\n*APA (az újságot olvasva, fel sem nézve): Megjött a levél az egyetemről?*\n*LÁNY (a táskáját szorongatva): Meg.*\n*APA: És?*\n*LÁNY (hosszú szünet után, az ablakhoz lép): Szép idő van ma.*\n*APA (leteszi az újságot): Kérdeztem valamit.*\n\nÉrtelmezd a részlet kommunikációját és konfliktusát!",
+   "solution": "**Megfigyelések:**\n- A lány replikái rövidek, kitérők (*Szép idő van ma.*) – a kimondatlanság jelzi, hogy rossz hírt hozott, vagy fél az apa reakciójától.\n- A szerzői utasítások nem nyelvi jeleket adnak: a táska szorongatása feszültség, az ablakhoz lépés menekülés, az apa újságletétele a figyelem és a türelmetlenség váltása.\n- Az apa rövid, ellenőrző kérdései (*És?*, *Kérdeztem valamit.*) hatalmi viszonyt mutatnak.\n\n**Értelmezés:** a konfliktus nem kimondott veszekedés, hanem egy elhallgatott kudarc vagy döntés és a szülői elvárás összeütközése; a jelenet feszültségét a csend és a gesztusok hordozzák. A dolgozatban ez így hangozhat: *„A jelenet kommunikációját a kitérés uralja: a lány a lényegről hallgat, de testbeszéde elárulja szorongását.”*"
+  },
+  {
+   "title": "Ellenpontozó szerkezet bizonyítása",
+   "task": "Egy (kitalált) novella két egymást váltó jelenetsorból áll: egy idős asszony csendesen gondozza kertjét, a szomszéd fiatal nő pedig a költözéshez csomagol, és mindent kidob, ami a múltra emlékezteti. A feladat: *„Bizonyítsa és értelmezze a mű ellenpontozó szerkezetét!”* Hogyan építsd fel a bizonyítást?",
+   "solution": "1. **Mutasd ki a párhuzamot:** mindkét szál ugyanarra a kérdésre felel (mit kezdünk a múlttal?), és a jelenetek váltakozva követik egymást.\n2. **Mutasd ki az ellentétet:** gondozás ↔ kidobás, maradás ↔ költözés, lassú ↔ kapkodó tempó; ehhez 2–3 szöveghely.\n3. **Értelmezd:** a két sors egymás fényében nyer jelentést – a szerkezet maga mondja ki a mű kérdését, nem egy szereplő.\n4. **Kapcsold a motívumokhoz:** a kert (gyökerek) és a dobozok (mozdíthatóság) a két életforma jelképei.\n\nKészíthetsz a vázlatban kétoszlopos táblázatot (1. szál | 2. szál), de a dolgozatban folyó szövegben fogalmazz."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Tartalommondás: a dolgozat fele a cselekmény újramesélése.",
+   "fix": "A javító ismeri a szöveget. A cselekményt csak állítás bizonyítására idézd fel, egy-két mondatban; minden bekezdés értelmező állítással kezdődjön."
+  },
+  {
+   "mistake": "Az elbeszélő és a szerző összemosása („Mikszáth elmondja, hogy…”).",
+   "fix": "Írj „az elbeszélő”, „a narrátor”, „a mesélő” kifejezéssel, és jellemezd: hányadik személyű, honnan lát, milyen a hangja, kommentál-e."
+  },
+  {
+   "mistake": "A szereplők jellemzése csak direkt tulajdonságokkal („Sós Pál rossz ember”).",
+   "fix": "Indirekt jellemzést mutass ki: tettek, beszédmód, gesztus, hallgatás – és idézettel bizonyítsd."
+  },
+  {
+   "mistake": "Kimarad a szerkezet vagy az elbeszélésmód vizsgálata (ez a leggyakrabban elhanyagolt szempont).",
+   "fix": "A margón jelöld a fordulópontot és az időkezelést, és szánj rá külön bekezdést. Az elbeszélésmód leírásához lásd a fogalmakat (nézőpont, szólam, időkezelés)."
+  },
+  {
+   "mistake": "Kívülről hozott, általános „tanulság” a befejezésben („A mű azt tanítja, hogy hazudni rossz.”).",
+   "fix": "Az általános érvényű üzenetet a megfigyelésekből vezesd le, és árnyaltan fogalmazd meg (pl. hogyan viszonyul egymáshoz a közösség ítélete és az igazság)."
+  },
+  {
+   "mistake": "Drámarészletnél a szerzői utasítások figyelmen kívül hagyása.",
+   "fix": "Az instrukciók (mozgás, szünet, hangnem) a nem nyelvi kommunikáció forrásai – idézd és értelmezd őket is."
+  }
+ ],
+ "summary": [
+  "Epikai szövegnél az elbeszélő, a nézőpont, a szerkezet, az időkezelés, a szereplők és a motívumok vizsgálata adja az értelmezés gerincét.",
+  "Az elbeszélő nem azonos a szerzővel; jellemezd személyét, nézőpontját és hangját.",
+  "A cselekményt csak bizonyítéknak használd: minden bekezdés értelmező állítással induljon.",
+  "A szereplőket indirekt jellemzéssel – tettek, beszéd, gesztus, hallgatás – mutasd be.",
+  "A fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér.",
+  "Drámarészletnél a replikák, a szerzői utasítások és a konfliktus a kulcs; a teljes mű ismerete nem elvárás.",
+  "Balladánál az elbeszélői szólam, a sűrített, kihagyásos szerkezet és a párbeszédek szerepét vizsgáld.",
+  "A befejezésben a megfigyelésekből levezetett, általános érvényű jelentésig és saját véleményig juss el."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Mi a különbség a szerző és az elbeszélő között?",
+    "options": [
+     "Nincs különbség, a kettő ugyanazt jelenti",
+     "Az elbeszélő a szövegbeli hang, a szerző a valós alkotó",
+     "Az elbeszélő mindig a mű egyik szereplője",
+     "A szerző csak drámában, az elbeszélő csak epikában van"
+    ],
+    "answer": 1,
+    "explain": "Az elbeszélő a mű része (szövegbeli szerep), a szerző a valóságos alkotó – a dolgozatban ne mosd össze őket."
+   },
+   {
+    "q": "Mi az indirekt jellemzés?",
+    "options": [
+     "Az elbeszélő kimondja a szereplő tulajdonságát",
+     "A szereplő előéletének részletes ismertetése",
+     "Az olvasó saját, indoklás nélküli véleménye",
+     "Tettekből, beszédből, gesztusból következtetünk"
+    ],
+    "answer": 3,
+    "explain": "Az indirekt jellemzés kikövetkeztetett: a tettek, a beszéd, a gesztusok és a környezet árulják el a jellemet."
+   },
+   {
+    "q": "Mit jelent az ellenpontozó szerkezet?",
+    "options": [
+     "Két szembeállított szál vagy jelenet értelmezi egymást",
+     "A történet szigorúan időrendben halad előre",
+     "A novella váratlan, meglepő csattanóval zárul",
+     "Az elbeszélő a végén közvetlenül megszólítja az olvasót"
+    ],
+    "answer": 0,
+    "explain": "Az ellenpontozás a párhuzam és az ellentét együttese; a 2025. májusi feladat is erre kérdezett rá."
+   },
+   {
+    "q": "Melyik mondat értelmez és nem csak tartalmat mond?",
+    "options": [
+     "Ezután a főhős elmegy a templomba, és ott imádkozik.",
+     "A novella egy kis faluban játszódik, télen.",
+     "Az eskü jelenete fordulópont: itt lepleződik le a hamis szó.",
+     "A történet végén a kislány sírva fakad."
+    ],
+    "answer": 2,
+    "explain": "Ez állítást tesz a jelenet szerkezeti szerepéről és jelentéséről, amelyet idézettel lehet bizonyítani."
+   },
+   {
+    "q": "Drámarészlet értelmezésénél mire valók a szerzői utasítások?",
+    "options": [
+     "Nem részei a szövegnek, figyelmen kívül hagyhatók",
+     "Mozgást, szünetet, hangnemet jeleznek – ez is jelentés",
+     "Csak a díszlettervezőnek és a rendezőnek szólnak",
+     "A szerző életrajzi hátterét közlik az olvasóval"
+    ],
+    "answer": 1,
+    "explain": "Az instrukciók a jelentés részei: a gesztus, a csend, a mozgás gyakran többet árul el, mint a replika."
+   },
+   {
+    "q": "Melyik NEM jellemző a balladára?",
+    "options": [
+     "Sűrített, kihagyásos elbeszélés",
+     "Párbeszédes, drámai jelenetek",
+     "Tragikus kimenetelű történet",
+     "Hosszú, sokszálú cselekmény"
+    ],
+    "answer": 3,
+    "explain": "A ballada rövid, sűrített műfaj; a sokszálú, részletező cselekmény a regényre jellemző."
+   },
+   {
+    "q": "Kell-e ismerni a teljes regényt, ha a feladat egy regényrészlet értelmezése?",
+    "options": [
+     "Igen, különben a dolgozat 0 pontot ér",
+     "Igen, a teljes cselekményt össze kell foglalni",
+     "Nem, a teljes mű ismerete nem elvárás",
+     "Csak akkor, ha a mű kötelező olvasmány"
+    ],
+    "answer": 2,
+    "explain": "A vizsgaleírás szerint részletnél a teljes mű ismerete nem elvárás; ha ismered, röviden, az értelmezést segítve utalhatsz rá."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Határozd meg az elbeszélő típusát és nézőpontját a következő (saját) mondatok alapján!\n\na) *„Bevallom, akkor még nem sejtettem, hogy ez lesz az utolsó nyarunk a tanyán.”*\nb) *„A férfi belépett, letette a kalapját, és szó nélkül leült. Az asszony nem nézett fel.”*\nc) *„Kati úgy érezte, mindenki őt figyeli, pedig a teremben senki sem törődött vele.”*",
+    "hints": [
+     "Figyeld a személyragokat (én vagy ő?).",
+     "Belelát-e az elbeszélő a szereplők gondolataiba? Tud-e többet, mint a szereplő?"
+    ],
+    "solution": "a) Egyes szám első személyű, visszatekintő elbeszélő (a későbbi tudás felől szól – *akkor még nem sejtettem*).\nb) Harmadik személyű, külső nézőpont: csak a látható tetteket közli, a gondolatokat nem.\nc) Harmadik személyű, mindentudó elbeszélő: belelát Kati érzéseibe, és azt is tudja, amit Kati nem (*senki sem törődött vele*)."
+   },
+   {
+    "level": "alap",
+    "prompt": "Írd át indirekt jellemzéssé: *„Gábor nagyon fösvény volt.”* (Két-három mondatban mutasd meg tettekkel, gesztussal vagy beszéddel!)",
+    "hints": [
+     "Milyen apró cselekedet árulja el a fösvénységet?",
+     "Használhatsz egy rövid replikát is."
+    ],
+    "solution": "Lehetséges változat: *„Gábor a kávé árát kétszer is átszámolta, mielőtt a pultra tette volna a pénzt. A borravalóként odakészített húszast végül visszacsúsztatta a zsebébe. – Úgyis drága itt minden – morogta.”*\n\nA tulajdonságot nem mondja ki a szöveg, mégis egyértelmű – a dolgozatban ilyen helyeket kell kimutatnod."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Mikszáth Kálmán *A néhai bárány* című novellája így kezdődik: „Az napról kezdem, mikor a felhők elé harangoztak Bodokon.” Mit árul el ez a mondat az elbeszélőről és az elbeszélésmódról? Írj 3–4 mondatos értelmező bekezdést!",
+    "hints": [
+     "Ki az, aki „kezdi” a történetet? Milyen helyzetet idéz ez fel?",
+     "Mit sugall az „Az napról” régies-népies fordulat és a falusi szokás (harangozás a vihar ellen) megemlítése?"
+    ],
+    "solution": "Lehetséges bekezdés: *„Az elbeszélő már az első mondatban jelzi jelenlétét: a »kezdem« ige olyan mesélőt idéz, aki hallgatóság előtt, élőszóban adja elő a történetet. Az »Az napról« népies fordulata és a vihar elé harangozás szokásának említése a falusi közösség világába helyez, amelyet a mesélő belülről ismer. Ez az anekdotikus, élőbeszédszerű hang teszi lehetővé, hogy a későbbi, tragikomikus fordulat egyszerre legyen mulatságos és megrendítő.”*\n\nÉrtékelés: állítás az elbeszélőről + idézet + a hatás/szerep megnevezése."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Nevezd meg egy általad ismert (közkincs vagy tanult) novella fordulópontját, és írd le 3–4 mondatban, miért ez a fordulópont, és hogyan változtatja meg a korábbi események jelentését!",
+    "hints": [
+     "A fordulópont után a szereplők helyzete vagy az olvasó tudása megváltozik.",
+     "Utólag hogyan látod másként a novella elejét?"
+    ],
+    "solution": "Értékelési szempontok:\n- a fordulópont pontos megnevezése (jelenet, mondat);\n- indoklás: mi változik meg (helyzet, viszony, tudás);\n- a visszamenőleges jelentésváltozás kimondása;\n- legalább egy pontos szöveghely.\n\nPélda *A néhai bárány* alapján: az eskü és a lecsúszó ködmön jelenete; a korábbi falusi pletyka és a sikertelen házkutatás utólag a gyanú igazolódásának előkészítéseként olvasható."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Készíts vázlatot és tézist (megírás nélkül) a következő, érettségi típusú saját feladathoz: *„Értelmezze Mikszáth Kálmán A néhai bárány című novelláját! Mutassa be az elbeszélő szerepét és az elbeszélésmód sajátosságait! Térjen ki a bárány-motívum és a novella fordulópontjának jelentésére! Fejtse ki, hogyan jelenik meg a műben a bűn és a lelepleződés kérdése! Megoldása 500–800 szó terjedelmű legyen!”*",
+    "hints": [
+     "Szempontok: (1) elbeszélő, elbeszélésmód; (2) bárány-motívum; (3) fordulópont; (4) bűn és lelepleződés – és ne felejtsd el a véleményt.",
+     "A tézis kapcsolja össze az anekdotikus hangot és a súlyos erkölcsi kérdést.",
+     "Minden bekezdés mellé írd oda a szempont számát."
+    ],
+    "solution": "Lásd a lecke **vázlatpéldáját** (4. lépés: Kidolgozott példák, a példák után). Ellenőrző lista: mind a négy szempont külön bekezdést kap; az elbeszélőt nem nevezed szerzőnek; a fordulópontnál idézel; a motívum több jelentését bemutatod; a befejezés a megfigyelésekből levezetett általános érvényű gondolatot és saját véleményt fogalmaz meg; tervezett terjedelem kb. 600–700 szó."
+   }
+  ]
+ },
+ "writing": {
+  "type": "Műértelmező szövegalkotás – epikai (novella, regényrészlet, ballada) vagy drámai mű, részlet értelmezése (II. feladatlap, A feladat)",
+  "template": [
+   "Bevezetés (3–5 mondat): a mű központi problémájának felvetése → a mű megnevezése, műfaja, egy mondat a történet magjáról → tézis.",
+   "Tárgyalás 1. (1–2 bekezdés): elbeszélő, nézőpont, elbeszélésmód (drámánál: a replikák és a szerzői utasítások) – szöveghelyekkel.",
+   "Tárgyalás 2. (1–2 bekezdés): szerkezet és idő – fordulópont, tetőpont, ellenpontozás, keret, zárlat; mit tesz hozzá a jelentéshez.",
+   "Tárgyalás 3. (1–2 bekezdés): szereplők (indirekt jellemzés, kommunikáció, konfliktus) és motívumok – a feladat szempontjai szerint.",
+   "Befejezés (3–5 mondat): összegzés a tézis felől, a megfigyelésekből levont általános érvényű jelentés, saját indokolt vélemény."
+  ],
+  "rubricId": "muertelmezo",
+  "outline": "**Vázlatpélda – Mikszáth Kálmán: *A néhai bárány*** (*A jó palócok*, 1882, a kötet nyitó novellája). Saját gyakorló szempontok: az elbeszélő és az elbeszélésmód; a bárány-motívum; a fordulópont; a bűn és a lelepleződés.\n\n1. **Bevezetés:** a falusi közösség ítélete és az igazság viszonya. A történet magja egy mondatban: árvíz után eltűnik Baló Borcsa báránya, a gyanú Sós Pálra terelődik, aki hamis esküvel tagad, de egy tárgy leleplezi. **Tézis:** a novella anekdotikus, derűs hangon beszél el egy súlyos erkölcsi történetet, és a lelepleződést úgy mutatja be, mintha az igazság magától, szinte isteni ítéletként kerülne napvilágra.\n2. **Az elbeszélő** (1. szempont): élőszóbeliséget idéző mesélő („Az napról kezdem…”), aki belülről ismeri a falu világát, és ironikusan kommentálja a falusiak viselkedését; a vihar és az árvíz drámai expozíciója.\n3. **Az elbeszélésmód** (1. szempont): anekdotikus hang, népies fordulatok; a pletyka mint a közösség „hangja”; a lassítás a tetőponton.\n4. **A fordulópont** (3. szempont): az eskü jelenete és a lecsúszó ködmön („a nehéz új ködmön kezdett lassan-lassan lefelé csúszni”) – a hamis szó és a tárgyi bizonyíték egy pillanatban.\n5. **A bárány-motívum** (2. szempont): a kislány ártatlansága és szeretete; a bűn bizonyítéka; a cím („néhai”) tragikomikus hangja – a bárány halott, a gyász mégis valódi.\n6. **Bűn és lelepleződés** (4. szempont): a hamis eskü mint a legnagyobb vétség a közösség szemében; a lelepleződés nem nyomozás, hanem „csoda” eredménye.\n7. **Befejezés:** visszatérés a tézishez; vélemény: a derűs hang nem kisebbíti, hanem emberivé teszi a bűn és az ártatlanság szembesülését.\n\nEz egy lehetséges felépítés; más tézissel és más bekezdésrenddel is maximális pontszámú dolgozat írható."
+ },
+ "samples": [
+  {
+   "title": "MINTA – bevezetés tézissel (saját szöveg, nem teljes dolgozat)",
+   "text": "Egy kis közösségben a pletyka gyakran gyorsabban ítél, mint a bíróság – de vajon igazságosabban-e? Mikszáth Kálmán *A néhai bárány* című novellájában a falu már az első pillanattól sejti, ki tüntette el Baló Borcsa bárányát, bizonyítéka azonban nincs. Dolgozatomban azt vizsgálom, hogyan beszéli el a novella derűs, anekdotikus hangon a hamis eskü és a lelepleződés történetét, és miért hat úgy a végkifejlet, mintha maga az igazság lépne közbe."
+  },
+  {
+   "title": "MINTA – értelmező bekezdés a fordulópontról (saját szöveg, részlet)",
+   "text": "A novella tetőpontja az eskü jelenete, ahol az elbeszélés szinte megáll. Sós Pál az ég felé emelt kézzel tagad, miközben „a nehéz új ködmön kezdett lassan-lassan lefelé csúszni” a válláról. A „lassan-lassan” ismétlése kitágítja a pillanatot: az olvasó előbb érzi meg a lelepleződést, mint a szereplők. A tárgy itt maga vall a hazug ellen, így a büntetés nem emberi nyomozás eredménye, hanem a szó és a valóság ütközéséből születik."
+  },
+  {
+   "title": "MINTA – befejezés indokolt véleménnyel (saját szöveg, részlet)",
+   "text": "*A néhai bárány* tehát egy apró falusi esetből bontja ki a hamisság és az igazság nagy kérdését. Az anekdotikus hang nem teszi könnyűvé a történetet: a nevetés mögött ott van a kislány valódi gyásza és a közösség előtt megszégyenülő ember bukása. Számomra a novella legerősebb gondolata az, hogy a hazugság a legünnepélyesebb pillanatban is elárulhatja önmagát – és ez nem csak a palóc falvak igazsága."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "Elbeszélő vs. szerző",
+   "back": "Az elbeszélő a szövegben megszólaló, a történetet elmondó hang; a szerző a valós alkotó. Ne mosd össze őket."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Nézőpont típusai",
+   "back": "Mindentudó (belelát a szereplőkbe) – külső (csak a látható tények) – egy szereplőhöz kötött, korlátozott."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Indirekt jellemzés",
+   "back": "A tulajdonságra tettekből, beszédből, gesztusból, környezetből következtetünk."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Ellenpontozó szerkezet",
+   "back": "Két szál, szereplő vagy jelenet párhuzama és ellentéte, amelyek egymás fényében értelmeződnek."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Fordulópont",
+   "back": "Az a jelenet, ahol a helyzet vagy az olvasó tudása megváltozik, és a korábbi események új jelentést kapnak."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Szerzői utasítás (instrukció)",
+   "back": "Drámában a helyszín, mozgás, szünet, hangnem jelzése – a nem nyelvi kommunikáció forrása."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Ballada",
+   "back": "Lírai, epikai és drámai elemeket ötvöző rövid verses műfaj: tragikus történet, sűrítés, kihagyás, párbeszéd."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Kimondatlanság",
+   "back": "A ki nem mondott gondolat, hallgatás, kitérés – gyakran a szereplők viszonyának és a mű jelentésének kulcsa."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Mikszáth Kálmán: A néhai bárány",
+   "back": "*A jó palócok* (1882) nyitó novellája; anekdotikus mesélő, hamis eskü, a lecsúszó ködmön mint lelepleződés."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Epikai bázisszövegek 2024–2025 (középszint)",
+   "back": "2024. máj.: Karinthy *Az olasz fagylaltos*; 2024. okt.: Márai *A válasz*; 2025. máj.: Örkény *Meddig él egy fa?*; 2025. okt.: Arany *A hamis tanú* (ballada)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás 23–25. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2024. május – 2025. október – II. feladatlap (src/pdf/k_magyir_*_fl.pdf, *_ut.pdf)"
+  },
+  {
+   "title": "Mikszáth Kálmán: A jó palócok (Magyar Elektronikus Könyvtár)",
+   "url": "https://mek.oszk.hu/00900/00950/00950.htm"
+  },
+  {
+   "title": "Mikszáth Kálmán összes műve – A néhai bárány • 1882 (Arcanum)",
+   "url": "https://www.arcanum.com/en/online-kiadvanyok/Mikszath-mikszath-osszes-muve-2A85B/elbeszelesek-2741-kotet-37D19/a-jo-palocok-1882-32-kotet-3B518/a-nehai-barany-1882-3B519/"
+  },
+  {
+   "title": "Mikszáth Kálmán: A tót atyafiak; A jó palóczok (Project Gutenberg – tartalomjegyzék)",
+   "url": "https://www.gutenberg.org/ebooks/62788"
+  }
+ ],
+ "unverified": []
+}

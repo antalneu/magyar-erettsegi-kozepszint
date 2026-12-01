@@ -1,0 +1,445 @@
+[
+ {
+  "id": "herczeg-ferenc--a-gyurkovics-lanyok",
+  "author": "herczeg-ferenc",
+  "title": "A Gyurkovics-lányok",
+  "published": "1893",
+  "genre": "regény – humoros társadalmi regény",
+  "theme": "Egy vidéki úri (dzsentri) család anyja sorra férjhez adja eladósorban lévő lányait; az udvarlás és házasságszerzés mulatságos történetei.",
+  "structure": "Egy-egy lány sorsát elbeszélő, önálló történetként is olvasható fejezetek; az elbeszélő előre jelzi, hogy minden lány férjhez megy, így a feszültség a „hogyan?” kérdéséből fakad.",
+  "keys": [
+   "anekdotikus elbeszélésmód",
+   "a dzsentri rokonszenvező, humoros rajza",
+   "igényes szórakoztató irodalom",
+   "folytatása: A Gyurkovics-fiúk (1895)"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f08.htm"
+ },
+ {
+  "id": "herczeg-ferenc--poganyok",
+  "author": "herczeg-ferenc",
+  "title": "Pogányok",
+  "published": "1902",
+  "genre": "történelmi regény",
+  "theme": "A pogány besenyők és a keresztény magyarság ütközése a korai Árpád-korban; Kelet és Nyugat szembenállása.",
+  "structure": "Középpontjában Seruzád besenyő fejedelemasszony alakja áll; fő helyszíne a Kazán-szoros vidéke.",
+  "keys": [
+   "Kelet és Nyugat ütközése mint „különleges magyar probléma”",
+   "pogányság és kereszténység",
+   "Herczeg első jelentős történelmi regénye"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://epa.hu/00900/00997/00063/pdf/EPA00997_letunk_2024_01-04_125-152.pdf"
+ },
+ {
+  "id": "herczeg-ferenc--bizanc",
+  "author": "herczeg-ferenc",
+  "title": "Bizánc",
+  "published": "1904 (bemutató: Nemzeti Színház, 1904. április 22.)",
+  "genre": "dráma – történelmi tragédia",
+  "theme": "Konstantinápoly 1453-as török ostromának utolsó napja: a birodalom a külső túlerő mellett a belső széthúzás, önzés és árulás miatt bukik el.",
+  "structure": "A tragédia egyetlen sorsdöntő napra sűríti az eseményeket; szereplői többek között XI. Konstantin császár, Iréne császárné, Giustiniani genovai zsoldosvezér, Ahmed kán török követ.",
+  "keys": [
+   "történelmi példázat: egy nemzet belülről pusztul el",
+   "a magára maradt, tisztességes uralkodó",
+   "erkölcsi hanyatlás, árulás",
+   "a magyar színháztörténet egyik legnagyobb sikere (1905–1944: 78 budapesti előadás)"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Byzantium_(play)"
+ },
+ {
+  "id": "herczeg-ferenc--a-het-svab",
+  "author": "herczeg-ferenc",
+  "title": "A hét sváb",
+  "published": "1916",
+  "genre": "történelmi regény",
+  "theme": "Versec környéki sváb fiatalok (Graf Jani és hat társa) az 1848–49-es szabadságharcban a magyar ügy mellett harcolnak.",
+  "structure": "Az 1848–49-es események a Bánságban, Versec környékén; a cím a hét főszereplőre utal.",
+  "keys": [
+   "a nemzetiségek hűsége a közös hazához",
+   "1848–49 emlékezete",
+   "Herczeg szülőföldje, a Délvidék"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://epa.hu/00900/00997/00063/pdf/EPA00997_letunk_2024_01-04_125-152.pdf"
+ },
+ {
+  "id": "herczeg-ferenc--a-kek-roka",
+  "author": "herczeg-ferenc",
+  "title": "A kék róka",
+  "published": "1917",
+  "genre": "színmű – társasági (szalon)vígjáték",
+  "theme": "Az előkelő társaság világában játszódó, szellemes párbeszédekre épülő vígjáték.",
+  "structure": "Társasági vígjáték; nemzetközi sikerét jelzi a belőle készült német film (*Der Blaufuchs*, 1938).",
+  "keys": [
+   "szalonvígjáték",
+   "szellemes párbeszéd",
+   "Herczeg színpadi mesterségbeli tudása"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f08.htm"
+ },
+ {
+  "id": "herczeg-ferenc--az-elet-kapuja",
+  "author": "herczeg-ferenc",
+  "title": "Az élet kapuja",
+  "published": "1919",
+  "genre": "történelmi regény",
+  "theme": "Bakócz Tamás esztergomi érsek 1513-ban pápa akar lenni, hogy a török elleni keresztény szövetséggel megmentse Magyarországot; a konklávé azonban a Medici bíborost (X. Leó) választja. A magyarság magára maradásának tragédiája.",
+  "structure": "Helyszín: a reneszánsz Róma, 1512–1513. Két szál: Vértesi Tamás (Bakócz keresztfia) szerelme a kémkedő kurtizán, Fiametta iránt, és Bakócz pápaválasztási küzdelme. Zárlat: a csalódott Bakócz keresztes hadat tervez, vezéréül Dózsa Györgyöt nevezi meg.",
+  "keys": [
+   "a cím: a magyarság az „Élet Kapujában” ül, amelyet csak Szent Péter kulcsai (a pápaság) nyithatnának meg",
+   "magánélet és történelem tükröződése (árulás, kémkedés)",
+   "előreutalás: Dózsa-féle parasztháború, Mohács",
+   "1925–1927: háromszoros Nobel-jelölés"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://www.gutenberg.org/ebooks/75035"
+ },
+ {
+  "id": "herczeg-ferenc--pro-libertate",
+  "author": "herczeg-ferenc",
+  "title": "Pro libertate!",
+  "published": "1936",
+  "genre": "történelmi regény (két kötet)",
+  "theme": "II. Rákóczi Ferenc korához kapcsolódó, a nemzeti szabadság eszményét középpontba állító történelmi regény (a cím jelentése: „A szabadságért!”, a Rákóczi-szabadságharc jelszava).",
+  "structure": "Kétkötetes regény; részletes cselekményét a lecke nem tárgyalja.",
+  "keys": [
+   "identitásképző történelmi regény",
+   "a szabadság eszménye",
+   "a 2025. májusi esszéfeladat ajánlott példái között"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f08.htm"
+ },
+ {
+  "id": "juhasz-gyula--tiszai-csond",
+  "author": "juhasz-gyula",
+  "title": "Tiszai csönd",
+  "published": "1910 (A Hét)",
+  "genre": "lírai költemény – tájvers, szonett",
+  "theme": "Esti csend a Tisza-parton, kikötött ladikok: a megérkezés nyugalma és a távoli álmokról való lemondás.",
+  "structure": "Esti tájkép (ladikok, a hálót szövő pók, csend) → zárlat: „Ma kikötöttünk itthon, álmodók!” – kettős, ambivalens érzés.",
+  "keys": [
+   "est és hajó motívuma",
+   "impresszionista hangulatfestés",
+   "vidéki elszigeteltség, rezignáció",
+   "motívumos esszében: este/éjszaka (2024. október)"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Juhász_Gyula_(költő)"
+ },
+ {
+  "id": "juhasz-gyula--milyen-volt",
+  "author": "juhasz-gyula",
+  "title": "Milyen volt…",
+  "published": "1912",
+  "genre": "dal (lírai költemény)",
+  "theme": "A lírai én már nem emlékszik pontosan a kedves arcára, színeire – de az érzés, amelyet keltett, megmaradt.",
+  "structure": "Kérdések sora a kedves külsejéről, majd a felismerés: a konkrét emlék elhalványult, az érzés örök.",
+  "keys": [
+   "Anna-ciklus (Sárvári Anna)",
+   "emlékezés és felejtés",
+   "a szerelem eszménnyé válása"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://www.mek.oszk.hu/02000/02042/html/41.html"
+ },
+ {
+  "id": "juhasz-gyula--anna-orok",
+  "author": "juhasz-gyula",
+  "title": "Anna örök",
+  "published": "1926",
+  "genre": "lírai költemény – szerelmi vers (Anna-vers)",
+  "theme": "Évtizedekkel a viszonzatlan szerelem után az Anna-élmény a lírai én életének állandó, mindent átható része maradt.",
+  "structure": "Az idő múlásának és az emlék állandóságának szembeállítása; a záró gondolat az emlék örök jelenléte.",
+  "keys": [
+   "az Anna-ciklus csúcsa",
+   "idő és emlékezés",
+   "szerelmi líra (2024. októberi tematikus csoportosítás)"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://www.mek.oszk.hu/02000/02042/html/41.html"
+ },
+ {
+  "id": "toth-arpad--esti-sugarkoszoru",
+  "author": "toth-arpad",
+  "title": "Esti sugárkoszorú",
+  "published": "1920-as évek (a pontos évet lásd a lecke unverified listájában)",
+  "genre": "lírai költemény – szerelmi vers",
+  "theme": "Alkonyati séta a kedvessel: az utolsó fénysugár koszorút fon a nő hajára, a látvány átszellemül, a pillanat boldogsága egyszerű vallomásba torkollik.",
+  "structure": "Impresszionista leírás (hamvas út, árnyak, fénykoszorú) → a fény „illattá s csenddé” szűrődik (szinesztézia) → a boldogság átélése → zárás: „mennyire szeretlek!”.",
+  "keys": [
+   "impresszionizmus iskolapéldája",
+   "szinesztézia",
+   "látványból látomás, dicsfény",
+   "a rezignált költő ritka boldog pillanata"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://www.mek.oszk.hu/00500/00581/00581.pdf"
+ },
+ {
+  "id": "toth-arpad--elegia-egy-rekettyebokorhoz",
+  "author": "toth-arpad",
+  "title": "Elégia egy rekettyebokorhoz",
+  "published": "1910-es évek (a pontos évet lásd a lecke unverified listájában)",
+  "genre": "lírai költemény – elégia",
+  "theme": "A hegyoldalon fekvő lírai én egy virágzó rekettyebokor szépségét szemléli; a szépség élménye a mulandóság és a magány fájdalmával keveredik.",
+  "structure": "Természeti kép (a fekvő beszélő fölé hajló aranyszínű bokor) → elmélkedés → elégikus hangulat.",
+  "keys": [
+   "elégia",
+   "szépség és mulandóság",
+   "impresszionista színek",
+   "rezignáció"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://www.mek.oszk.hu/00500/00581/00581.pdf"
+ },
+ {
+  "id": "toth-arpad--isten-olto-kese",
+  "author": "toth-arpad",
+  "title": "Isten oltó-kése",
+  "published": "1920-as évek (a pontos évet lásd a lecke unverified listájában)",
+  "genre": "lírai költemény – létösszegző vers, imádság",
+  "theme": "A lírai én Istenhez fordulva összegzi életét: a boldogság hiányát csendes beletörődéssel fogadja el.",
+  "structure": "Közvetlen, személyes megszólítás (ima); a szenvedés értelmének keresése az „oltó-kés” képében (a kertész metszőkése, amely sebet ejt, hogy nemesítsen).",
+  "keys": [
+   "létösszegzés, számvetés (2026. május, II. rész)",
+   "rezignált, elégikus hangvétel",
+   "személyes ember–Isten kapcsolat",
+   "Arany sorselfogadó magatartásának 20. századi rokona"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://www.mek.oszk.hu/02000/02042/html/42.html"
+ },
+ {
+  "id": "karinthy-frigyes--igy-irtok-ti",
+  "author": "karinthy-frigyes",
+  "title": "Így írtok ti",
+  "published": "1912",
+  "genre": "irodalmi karikatúrák – stílusparódiák",
+  "theme": "Kortárs és klasszikus magyar (és világirodalmi) írók stílusának, témáinak felnagyító, mulatságos utánzása.",
+  "structure": "Önálló paródiák gyűjteménye, amely későbbi kiadásokban bővült.",
+  "keys": [
+   "a paródia mint stíluselemzés",
+   "irodalmi műveltség próbája",
+   "a 2025. októberi feladatlapon: stílusparódia"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f10.htm"
+ },
+ {
+  "id": "karinthy-frigyes--tanar-ur-kerem",
+  "author": "karinthy-frigyes",
+  "title": "Tanár úr kérem",
+  "published": "1916",
+  "genre": "humoros elbeszélések (karcolatok)",
+  "theme": "A gimnáziumi diákélet jelenetei egy kamasz fiú szemszögéből: felelés, dolgozatírás, bizonyítványosztás, diákcsínyek.",
+  "structure": "Önálló, első személyű elbeszélések, amelyeket a közös hős és helyszín (az iskola) kapcsol össze.",
+  "keys": [
+   "a gyermeki-kamasz lélek ábrázolása",
+   "humor és nosztalgia",
+   "felnőtt elbeszélő – gyermeki nézőpont"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f10.htm"
+ },
+ {
+  "id": "karinthy-frigyes--az-olasz-fagylaltos",
+  "author": "karinthy-frigyes",
+  "title": "Az olasz fagylaltos",
+  "published": "kötetben: Betegek és bolondok (1946)",
+  "genre": "novella",
+  "theme": "Egy fiatal zeneszerző megmagyarázhatatlan rossz előérzete egy olasz fagylaltárus láttán – amely a világháborúban tragikusan beteljesedik.",
+  "structure": "Két, számmal elválasztott rész, 13 év kihagyással: I. 1914, Városliget, a zeneszerző B. és az elbeszélő; II. a háború után, Padova, a volt fagylaltárus elbeszélése → csattanószerű felismerés.",
+  "keys": [
+   "egyén és történelem",
+   "ösztönös (művészi) és tudományos megismerés",
+   "kihagyás, csattanó",
+   "műértelmezés: 2024. május"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f10.htm"
+ },
+ {
+  "id": "moricz-zsigmond--het-krajcar",
+  "author": "moricz-zsigmond",
+  "title": "Hét krajcár",
+  "published": "1908 (Nyugat); kötetben 1909",
+  "genre": "novella",
+  "theme": "Egy szegény anya és kisfia szappanra való hét krajcárt keres a házban; a játékos keresgélés és nevetés végül tragédiába fordul.",
+  "structure": "Időrendi elbeszélés a gyermek emlékező nézőpontjából; a krajcárok egyenkénti előkerülése adja a ritmust, a koldus jelenete a fordulópont, a zárlat tragikus.",
+  "keys": [
+   "nyomor és szeretet",
+   "derű és tragikum kontrasztja",
+   "Móricz írói áttörése"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f16.htm"
+ },
+ {
+  "id": "moricz-zsigmond--barbarok",
+  "author": "moricz-zsigmond",
+  "title": "Barbárok",
+  "published": "kötetben 1932",
+  "genre": "novella – balladisztikus novella",
+  "theme": "A pusztán két juhász megöli Bodri juhászt, kisfiát és kutyáit, hogy megszerezze a nyáját; az asszony keresése és a vizsgálat leleplezi a gyilkosokat. A pusztai ember erkölcsi világa és a „barbárság” kérdése.",
+  "structure": "Három fejezet: a gyilkosság – az asszony keresése – a vizsgálat és az ítélet; tömör, kihagyásos elbeszélés, szűkszavú párbeszédek.",
+  "keys": [
+   "balladai tömörség, kihagyás",
+   "magány, pusztai életforma (2026. október)",
+   "ki a barbár?",
+   "drámai párbeszéd"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://ojs.lib.unideb.hu/DJM/article/view/6672"
+ },
+ {
+  "id": "moricz-zsigmond--uri-muri",
+  "author": "moricz-zsigmond",
+  "title": "Úri muri",
+  "published": "1928",
+  "genre": "regény",
+  "theme": "Szakhmáry Zoltán, a tettrekész, gazdálkodását megújítani akaró dzsentri a tétlen, mulatozó úri környezet és saját indulatai között felőrlődik.",
+  "structure": "A vidéki dzsentri világban játszódó, drámai fordulatokkal teli regény; szereplői: Szakhmáry Zoltán, Rhédey Eszter, Rozika, Lekenczey Muki.",
+  "keys": [
+   "a dzsentri életforma kritikája",
+   "a tehetség elpazarlása",
+   "a mulatozás mint önpusztítás"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f16.htm"
+ },
+ {
+  "id": "krudy-gyula--szindbad",
+  "author": "krudy-gyula",
+  "title": "Szindbád-történetek (Szindbád ifjúsága, Szindbád utazásai)",
+  "published": "1911, 1912 (folytatás: Szindbád: a feltámadás, 1916)",
+  "genre": "elbeszélések, novellafüzér",
+  "theme": "Szindbád, Krúdy alteregója, újra meg újra útra kel, hogy régi szerelmeit, ifjúsága helyszíneit felkeresse; az utazás valójában emlékezés, a múlt visszahozhatatlanságának melankolikus élménye.",
+  "structure": "Laza novellafüzér; a jelen egy-egy benyomása indítja az emlékezést; belső idő, asszociatív szerkesztés, lírai, hosszú mondatok.",
+  "keys": [
+   "alteregó",
+   "emlékezés, belső idő",
+   "utazás motívuma (2025. október: A hídon, Szindbád útja a halálnál)",
+   "lírai próza"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f13.htm"
+ },
+ {
+  "id": "krudy-gyula--a-voros-postakocsi",
+  "author": "krudy-gyula",
+  "title": "A vörös postakocsi",
+  "published": "1913",
+  "genre": "regény",
+  "theme": "A századfordulós Budapest hangulatos, álomszerű rajza; középpontjában Krúdy másik alteregója, Rezeda Kázmér áll.",
+  "structure": "Laza, hangulatokra épülő szerkezet; folytatása az *Őszi utazások a vörös postakocsin* (1917).",
+  "keys": [
+   "Rezeda Kázmér mint alteregó",
+   "a régi Pest hangulata",
+   "lírai próza"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Gyula_Kr%C3%BAdy"
+ },
+ {
+  "id": "marai-sandor--egy-polgar-vallomasai",
+  "author": "marai-sandor",
+  "title": "Egy polgár vallomásai",
+  "published": "1934–1935 (két kötet)",
+  "genre": "önéletrajzi regény",
+  "theme": "A kassai polgári gyermekkor, a család, majd a külföldi évek felidézése; a polgári életforma és értékrend megörökítése és elemzése.",
+  "structure": "Két kötet; vallomásos, önelemző, értekező elbeszélő.",
+  "keys": [
+   "polgári értékrend",
+   "önéletrajz és fikció",
+   "emlékezés"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f14.htm"
+ },
+ {
+  "id": "marai-sandor--a-gyertyak-csonkig-egnek",
+  "author": "marai-sandor",
+  "title": "A gyertyák csonkig égnek",
+  "published": "1942",
+  "genre": "regény (monologikus regény)",
+  "theme": "Egy idős tábornok és egykori legjobb barátja évtizedek után egyetlen éjszakára találkozik; a beszélgetés barátságról, hűségről, árulásról és a múlt titkairól szól.",
+  "structure": "Kevés külső cselekmény; a súlypont egy éjszakai beszélgetés, illetve a tábornok monológja.",
+  "keys": [
+   "barátság és árulás",
+   "a polgári-arisztokrata becsület kódexe",
+   "kimondatlan kérdések",
+   "nemzetközi siker (angolul 2001)"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://en.wikipedia.org/wiki/S%C3%A1ndor_M%C3%A1rai"
+ },
+ {
+  "id": "marai-sandor--a-valasz",
+  "author": "marai-sandor",
+  "title": "A válasz",
+  "published": "kötetben: Mágia (1941)",
+  "genre": "novella",
+  "theme": "Egy temetés után az özvegy a fiatal papnak megmutatja haldokló férje utolsó céduláját („A választ!”), és elmondja, hogyan maradt egy fontos kérdés évtizedekig kimondatlanul közöttük.",
+  "structure": "Keretes szerkezet: a pap nézőpontjából látott jelen (tor, az özvegy) → az özvegy elbeszélése a múltról → nyitott, kérdő zárlat.",
+  "keys": [
+   "kimondatlanság, nem nyelvi kommunikáció",
+   "polgári szemérem és fegyelem",
+   "műértelmezés: 2024. október"
+  ],
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f14.htm"
+ }
+]

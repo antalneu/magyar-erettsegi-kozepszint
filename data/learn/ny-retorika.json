@@ -1,0 +1,152 @@
+{
+  "id": "ny-retorika",
+  "goals": [
+    "Kiemelsz egy bázisszövegből két tartalmilag különböző érvet, és saját szavaiddal megfogalmazod őket, ahogy az I. feladatlap kéri.",
+    "Megkülönbözteted a tanácsadó, a törvényszéki és az alkalmi beszédet időirányuk és céljuk alapján.",
+    "Felsorolod a beszédkészítés öt szakaszát és a beszéd részeit, és ezek alapján kulcsszavas vázlatot készítesz egy kiselőadáshoz.",
+    "Felismered és megnevezed a gyakori érvelési hibákat (pl. személyeskedés, szalmabáb, hamis dilemma, csúszós lejtő) egy-egy mondatban.",
+    "Cáfolatot fogalmazol egy ellenérvre az „Igaz ugyan…, de…” szerkezettel, személyeskedés nélkül."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Az I. feladatlapon két érvet kérnek a szövegből. Mire kell figyelned?",
+      "options": [
+        "Egy szövegbeli és egy saját, személyes véleményen alapuló érvet írj.",
+        "Két tartalmilag különböző, a szerzőtől származó indoklást írj.",
+        "Ugyanazt az érvet két különböző megfogalmazásban írd le.",
+        "A szerző tételét két mondatban, bővebben fogalmazd meg."
+      ],
+      "answer": 1,
+      "explain": "A lecke szerint a két érv legyen tartalmilag különböző, és mindkettő a szerző indoklása legyen, ne a saját véleményed.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Egy szónok azzal győz meg, hogy a hallgatók megbízhatónak és felkészültnek látják. Melyik meggyőzési forrás ez?",
+      "options": [
+        "pathosz",
+        "logosz",
+        "ethosz",
+        "propositio"
+      ],
+      "answer": 2,
+      "explain": "Az ethosz a szónok hitelessége. A pathosz az érzelmekre hat, a logosz a logikus érvelés.",
+      "basis": "oneMinute[0]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "„A szomszéd iskolában bevált a hosszabb szünet, tehát nálunk is beválna.” Milyen érvtípus ez?",
+      "options": [
+        "tekintélyi érv",
+        "definícióból eredő érv",
+        "érzelmi érv",
+        "analógia"
+      ],
+      "answer": 3,
+      "explain": "Az analógia hasonlóságon alapul: ami az egyik esetben igaz, a hasonlóban is az. Itt nincs szakértő, definíció vagy érzelmi hatás.",
+      "basis": "concepts[6]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "A beszédkészítés melyik szakaszában döntöd el, milyen sorrendben következnek az érvek?",
+      "options": [
+        "anyaggyűjtés (inventio)",
+        "elrendezés (dispositio)",
+        "megformálás (elocutio)",
+        "emlékezetbe vésés (memoria)"
+      ],
+      "answer": 1,
+      "explain": "Az elrendezés kérdése: milyen sorrendben? Ide tartozik a vázlat, a beszéd részei és az érvek sorrendje.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Hogyan találod meg az érvet egy szövegben a lecke módszere szerint?",
+      "options": [
+        "Megkeresed a szerző állítását, és megkérdezed: miért gondolja ezt?",
+        "Kimásolod a bekezdés első mondatát, mert a szövegben mindig az az érv.",
+        "Leírod a saját tapasztalatodat, amely egyezik a szerző nézetével.",
+        "Kiválasztod a szöveg leghosszabb mondatát, és szó szerint idézed."
+      ],
+      "answer": 0,
+      "explain": "A módszer szerint előbb az állítást keresed meg, majd a „miért?” kérdésre adott válasz az érv. Ebben a mert, hiszen, például szavak segítenek.",
+      "basis": "method (B)"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mit jelez a módszer szerint, ha a tételt nem tudod egyetlen kijelentő mondatban megfogalmazni?",
+      "options": [
+        "Túl sok érvet gyűjtöttél össze a beszédhez.",
+        "A beszéd biztosan törvényszéki típusú lesz.",
+        "Még nem tudod, mit akarsz bizonyítani.",
+        "A tételt inkább kérdő mondatban kell megadni."
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint ha a tétel nem fér bele egy kijelentő mondatba, még nem tudod, mit akarsz bizonyítani.",
+      "basis": "method (A) 2."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A diákönkormányzati felszólalás példájában melyik rész a cáfolat?",
+      "options": [
+        "Az iskolaorvos véleményére hivatkozva igazolja a javaslatot.",
+        "Költői kérdéssel felidézi a büfénél való sorban állás közös tapasztalatát.",
+        "A szomszéd gimnázium példájával mutatja meg a javaslat hasznát.",
+        "Elismeri, hogy később érnek haza, de ezt jelentéktelennek mutatja."
+      ],
+      "answer": 3,
+      "explain": "A cáfolat részben elismeri az ellenérvet, majd kimutatja, hogy a következmény jelentéktelen. A többi opció a bevezetés és a két érv.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "„Ha megengedjük a zenehallgatást a szünetben, a végén bezárhatjuk az iskolát.” Melyik érvelési hiba ez?",
+      "options": [
+        "csúszós lejtő",
+        "hamis dilemma",
+        "szalmabáb",
+        "körben forgó érvelés"
+      ],
+      "answer": 0,
+      "explain": "A csúszós lejtő bizonyítás nélkül, láncszerűen egyre súlyosabb következményeket jósol, ahogy a kidolgozott példa e) pontja is mutatja.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "„Legyen hosszabb a szünet, mert a rövid szünet nem elég hosszú.” Mi a hiba, és mi a javítás?",
+      "options": [
+        "Személyeskedés; a vitapartner helyett a tárgyról kell szólni.",
+        "Tételismétlés; a mert után új ok, tény vagy példa kell.",
+        "Hamis dilemma; több lehetőséget is fel kell kínálni.",
+        "Szalmabáb; a másik véleményét pontosan kell idézni."
+      ],
+      "answer": 1,
+      "explain": "A mondat érv helyett a tételt ismétli. A lecke próbája: a mert utáni rész mond-e újat az állításhoz képest.",
+      "basis": "mistakes[0]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Melyik a hatásos előadás nem nyelvi eszköze az összefoglalás szerint?",
+      "options": [
+        "a hangsúly",
+        "a hanglejtés",
+        "a szemkontaktus",
+        "az artikuláció"
+      ],
+      "answer": 2,
+      "explain": "A szemkontaktus nem nyelvi eszköz. A hangsúly, a hanglejtés és az artikuláció a hangzásbeli eszközök közé tartozik.",
+      "basis": "summary[7], concepts[10]"
+    }
+  ]
+}

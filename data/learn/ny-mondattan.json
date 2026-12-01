@@ -1,0 +1,166 @@
+{
+ "id": "ny-mondattan",
+ "goals": [
+  "Kikeresel a szövegből egy kért szószerkezetet (pl. tárgyas, helyhatározós), és mindkét tagját leírod.",
+  "Megnevezed egy egyszerű mondat mondatrészeit a kérdéseik segítségével.",
+  "Tagolsz egy összetett mondatot, és az utalószó-próbával megállapítod a mellékmondat fajtáját.",
+  "Elkészíted egy összetett mondat szerkezeti vázlatát, és megnevezed a mellérendelés fajtáját.",
+  "Írsz olyan mondatot, amely tartalmilag is jó, és teljesíti az előírt nyelvi feltételt (pl. 2 tagmondatos alárendelés)."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi a helyes válasz, ha a feladat tárgyas szószerkezetet kér?",
+   "options": [
+    "Csak a -t ragos szót, például: könyvet",
+    "A bővítményt és az alaptagot: könyvet keresni",
+    "A teljes mondatot, amelyben a tárgy szerepel",
+    "Csak az igét, mert az a szerkezet alaptagja"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint szószerkezetnél legalább két szót, a bővítményt és az alaptagot is le kell írni.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Hogyan állapítod meg, hány tagmondatból áll egy összetett mondat?",
+   "options": [
+    "A vesszőket számolod meg",
+    "A kötőszavakat számolod meg",
+    "Az állítmányokat számolod",
+    "A főneveket számolod meg"
+   ],
+   "answer": 2,
+   "explain": "Az egyperces összefoglaló szerint ahány állítmány, annyi tagmondat van.",
+   "basis": "oneMinute[3]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért egyetlen mondatrész a *ház előtt*?",
+   "options": [
+    "Mert a névutó önmagában nem szerkezeti tag",
+    "Mert a ház itt rejtett alany",
+    "Mert a két szó mellérendelő viszonyban áll",
+    "Mert az előtt határozószó, a ház a jelzője"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a viszonyszó (pl. névutó) nem önálló szerkezeti tag, ezért a ház előtt egy mondatrész.",
+   "basis": "concepts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik mondatban magyarázó a mellérendelés?",
+   "options": [
+    "Esett, ezért otthon maradtunk.",
+    "Esett, de mi kimentünk sétálni.",
+    "Esett, tehát elmaradt a meccs.",
+    "Otthon maradtunk, ugyanis esett."
+   ],
+   "answer": 3,
+   "explain": "Magyarázó viszonyban a második tagmondat indokolja az elsőt (ugyanis, hiszen); az ezért, tehát következtető.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "*Az a baj, hogy késik.* Milyen mellékmondat ez az utalószó-próba szerint?",
+   "options": [
+    "tárgyi",
+    "alanyi",
+    "állítmányi",
+    "okhatározói"
+   ],
+   "answer": 1,
+   "explain": "Az utalószóra kérdezve (mi a baj?) az alanyra kérdezünk, ezért alanyi mellékmondat.",
+   "basis": "callouts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi az első teendő előírt feltételű mondatalkotásnál a módszer szerint?",
+   "options": [
+    "Kiválasztod a megfelelő kötőszót",
+    "Megszámolod a kért tagmondatokat",
+    "A tartalmat fogalmazod meg előbb",
+    "Felrajzolod a szerkezeti vázlatot"
+   ],
+   "answer": 2,
+   "explain": "A módszer szerint előbb a tartalmat fogalmazod meg, és csak utána öntöd a kért formába.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Miért lett *három koncertet* a mennyiségjelzős példa a *minden nyáron* helyett?",
+   "options": [
+    "Mert a minden nyáron időhatározó szerepű",
+    "Mert a minden nyáron csak egyetlen szó lenne",
+    "Mert a három koncertet tárgyas szerkezet is",
+    "Mert a minden itt számnév, és nem jelző"
+   ],
+   "answer": 0,
+   "explain": "A kidolgozott példa szerint a minden nyáron időhatározó, a minden általános névmás, így a számnévi három koncertet a biztosabb válasz.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "A *Petőfi verseit* szószerkezetben milyen jelző a Petőfi?",
+   "options": [
+    "minőségjelző",
+    "értelmező jelző",
+    "mennyiségjelző",
+    "birtokos jelző"
+   ],
+   "answer": 3,
+   "explain": "A példában a kinek a verseit? kérdésre felel, ezért birtokos jelző.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik mondat helyes az egyeztetés szempontjából?",
+   "options": [
+    "Egy csomó ember jöttek.",
+    "Sok ember jött.",
+    "A diákok és a tanár elment.",
+    "Sok ember jöttek a koncertre."
+   ],
+   "answer": 1,
+   "explain": "Mennyiségjelzős alany mellett egyes szám áll (Sok ember jött); több alany esetén többes szám kellene.",
+   "basis": "mistakes[5]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Mi a gond, ha a „2 tagmondatos alárendelő mondat” helyett két külön mondatot írsz?",
+   "options": [
+    "Nincs gond, ha összesen két állítmány van",
+    "Csak a tartalmi pont veszik el ilyenkor",
+    "Elveszik a nyelvi pont: egy mondat kellett",
+    "Csak akkor hiba, ha nincs benne utalószó"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a két tagmondatnak egy mondaton belül, kötőszóval kapcsolva kell állnia, különben elveszik a nyelvi pont.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Hová kerül a szerkezeti vázlatban a mellérendelt tagmondat?",
+   "options": [
+    "A főmondat alá, típusjelöléssel",
+    "A főmondat fölé, nyíllal jelölve",
+    "A vázlat végére, számozás nélkül",
+    "A másik mellé, a viszony nevével"
+   ],
+   "answer": 3,
+   "explain": "Az összefoglalás szerint az alárendelt tagmondat a főmondat alá, a mellérendelt mellé kerül, a viszony megnevezésével.",
+   "basis": "summary[6]"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "sz-temakifejto-eletmu",
+  "goals": [
+    "Idővonalat készítesz egy szerző pályájáról 3–4 szakasszal, és minden szakaszhoz egy művet, egy szerepet és egy beszédmódot rendelsz.",
+    "Meghatározod egy verstípus (pl. létösszegző vers, ars poetica) 3–4 jegyét, és ezek alapján több szerző művét elemzed.",
+    "Változást jelző átvezető mondatokat írsz, amelyek lezárják az előző korszakot, és megnevezik a fordulatot.",
+    "A kért szempontokat (beszédmód, élethelyzet, motívumok, képek) művenként teljesíted, nem egy külön bekezdésben a végén.",
+    "Az életrajzi adatokat csak a változás magyarázatára használod, és bizonytalan évszám helyett relatív időrendet adsz."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi számít különösen sokat mindkét altípusnál a lecke szerint?",
+      "options": [
+        "minél több életrajzi adat felsorolása",
+        "legalább öt mű bemutatása szerzőnként",
+        "a tárgyi pontosság, pl. a korszakok sorrendje",
+        "a művek teljes cselekményének részletes elmondása"
+      ],
+      "answer": 2,
+      "explain": "Mindkét altípusnál sokat számít a tárgyi pontosság: a korszakok sorrendje és jellege legyen helyes.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Miben különbözik az életmű-feladat a verstípus-feladattól?",
+      "options": [
+        "Életmű: egy szerző pályája; verstípus: több szerző műve.",
+        "Életmű: több szerző műve; verstípus: egy szerző pályája.",
+        "Mindkettő egyetlen mű részletes, soronkénti elemzése.",
+        "Életmű: csak az életrajz; verstípus: csak a verstan."
+      ],
+      "answer": 0,
+      "explain": "Az életmű-feladatban egy szerző különböző pályaszakaszait követed végig, a verstípus-feladatban több szerző művén mutatod meg a típust.",
+      "basis": "oneMinute[0], oneMinute[1]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Melyik költőszerep a lecke példái közül?",
+      "options": [
+        "az időmértékes verselés módja",
+        "a keretes szerkezet",
+        "a hajózás toposza",
+        "a közösség lelkiismerete"
+      ],
+      "answer": 3,
+      "explain": "A költőszerep az a magatartás, amelyben a költő megjelenik, pl. a közösség lelkiismerete. A többi verselési, szerkezeti vagy képi fogalom.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Melyik a számvetésre alkalmas élethelyzet a lecke szerint?",
+      "options": [
+        "egy vidám lakodalom kezdete a faluban",
+        "öregedés, egy életszakasz lezárulása",
+        "egy első szerelmes találkozás a parkban",
+        "egy lelkesítő politikai gyűlés"
+      ],
+      "answer": 1,
+      "explain": "A számvetés élethelyzete pl. öregedés, betegség, egy életszakasz lezárulása, születésnap, magány vagy egy emlék felidézése.",
+      "basis": "concepts[6]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Életmű-feladatnál mit írj fel a korszakolás során minden szakaszhoz?",
+      "options": [
+        "egy művet, a szerepet és a beszédmódot",
+        "a költő összes lakhelyét és minden barátját",
+        "a kötetek pontos oldalszámát",
+        "legalább öt évszámot a magánéletéből"
+      ],
+      "answer": 0,
+      "explain": "A módszer szerint szakaszonként egy művet, egy szót a szerepről vagy témáról és egy szót a beszédmódról írsz fel, szükség esetén a fordulat okát.",
+      "basis": "method 2."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mit tesz egy jó korszakváltó átvezető mondat?",
+      "options": [
+        "új életrajzi adatot közöl, indoklás nélkül",
+        "szó szerint megismétli a bevezetés tézisét",
+        "lezárja az előzőt, és megnevezi a változást",
+        "felsorolja a következő korszak összes művét"
+      ],
+      "answer": 2,
+      "explain": "A jó átvezetés lezárja az előző szakasz jellemzőjét, és megnevezi, mi változik.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A Babits-idővonal szerint milyen szerepben szólal meg a költő a háborús években?",
+      "options": [
+        "a tömegtől elkülönülő, újító művészként",
+        "a béke és az emberség szószólójaként",
+        "bibliai példázatot mondó prófétaként",
+        "a szerelmi harc látomásos költőjeként"
+      ],
+      "answer": 1,
+      "explain": "A háborús években (Húsvét előtt) Babits kilép az elefántcsonttoronyból, és a béke, az emberség szószólója lesz. Az elkülönülő művész a korai, a prófétai szerep a kései pálya.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Az Ady-példa második átvezetése szerint mivé válik a szerelem a Csinszka-versekben?",
+      "options": [
+        "harccá és pusztulássá, mint korábban",
+        "gőgös, ironikus leszámolássá",
+        "a nő mint saját alkotás képévé",
+        "menedékké, amely megtartja az embert"
+      ],
+      "answer": 3,
+      "explain": "Az átvezetés szerint a háború éveiben a szerelem már nem harc és nem gőg, hanem menedék, amely megtartja az embert.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Egy diák mindhárom művét ugyanabból a pályaszakaszból választja. Mit javasol a lecke?",
+      "options": [
+        "Írj hosszabb életrajzi bevezetést a hiány pótlására.",
+        "Elemezz inkább egyetlen művet, de azt nagyon részletesen.",
+        "Rajzolj idővonalat, és minden szakaszhoz rendelj művet.",
+        "Válassz minden korszakhoz egy másik szerzőt is."
+      ],
+      "answer": 2,
+      "explain": "A kiírás különböző korszakokat kér. Idővonalat rajzolj, minden szakaszhoz rendelj egy művet, és ellenőrizd, valóban eltérő-e a szerep vagy a beszédmód.",
+      "basis": "mistakes[1]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mit mutatsz meg a verstípus-feladatban több szerző művein?",
+      "options": [
+        "a típus közös jegyeit és egyedi változatait",
+        "egyetlen szerző pályájának teljes ívét",
+        "a szerzők életrajzának közös pontjait",
+        "a művek keletkezésének pontos dátumát és helyét"
+      ],
+      "answer": 0,
+      "explain": "Az összefoglalás szerint a verstípus-feladatban több szerző művein mutatod meg a típus közös jegyeit és egyedi változatait.",
+      "basis": "summary[1]"
+    }
+  ]
+}

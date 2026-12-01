@@ -1,0 +1,438 @@
+{
+  "id": "ir-kosztolanyi",
+  "title": "Kosztolányi Dezső",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Kosztolányi Dezső pályáját: a gyermeki nézőpontú impresszionista indulást (*A szegény kisgyermek panaszai*), a polgári lét kettősségét (*Boldog, szomorú dal*), a kései létösszegző verseket (*Hajnali részegség*, *Halotti beszéd*), valamint a lélektani regényt (*Édes Anna*) és az *Esti Kornél*-novellákat. Megtanulod, hogyan elemezz egy Kosztolányi-verset és -regényt az érettségin.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a szerző–cím–műfaj párosítás (pl. *Édes Anna* – regény), versrészlet stíluseszközeinek felismerése (2026 októberében az *Őszi reggeli* metaforái, megszemélyesítései és az ősz mint toposz), jellemző–szerző párosítás (pl. *Boldog, szomorú dal* → Kosztolányi), igaz–hamis állítások (vigyázz: a *Hetedik ecloga* Radnótié, nem Kosztolányié!).\n- **Írásbeli II.:** műértelmezés (vers vagy *Édes Anna*-részlet), motívumos esszé (éjszaka, ősz, halál – *Hajnali részegség*).\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. a halál és az élet értéke Kosztolányinál, az *Édes Anna*), memoriterrel.",
+    "prereq": [
+      "ir-babits",
+      "ir-nyugat"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "impresszionizmus",
+      "def": "A pillanatnyi benyomások, hangulatok, színek, hangok érzékletes rögzítése. Kosztolányi korai lírájában (*A szegény kisgyermek panaszai*) a gyermeki érzékelés villanásnyi képei impresszionista módon jelennek meg."
+    },
+    {
+      "term": "szerepvers, gyermeki nézőpont",
+      "def": "A költő egy másik alak hangján szólal meg. *A szegény kisgyermek panaszai* versei egy szorongó, beteges, érzékeny kisgyermek szemszögéből láttatják a világot – de a felnőtt költő emlékező tudatán át."
+    },
+    {
+      "term": "homo aestheticus",
+      "def": "Az a felfogás, amely szerint a művész elsősorban a szépség, a forma, a nyelv embere, nem erkölcsi vagy politikai tanító (szemben a *homo moralis*szal). Kosztolányit gyakran így jellemzik, szemben a felelősséget hangsúlyozó Babitscsal és a közösségi-prófétai Adyval."
+    },
+    {
+      "term": "lélektani regény",
+      "def": "Olyan regény, amely a szereplők tudatát, rejtett indítékait, lelki folyamatait tárja fel. Az *Édes Anna* (1926) a magyar lélektani regény csúcsa: a gyilkosság okait a cselédlány megalázottságában, elfojtott érzelmeiben kell keresni."
+    },
+    {
+      "term": "alteregó (hasonmás)",
+      "def": "Az író másik énje, akibe a saját rejtett vágyait, szabadabb, kalandosabb énjét vetíti. Kosztolányinál **Esti Kornél** ilyen alak: az *Esti Kornél* (1933/1934) novellafüzérében és az *Esti Kornél éneke* című versben is megjelenik."
+    },
+    {
+      "term": "létösszegző (számvető) vers",
+      "def": "Az elmúlással szembenéző, életet összegző költemény. Kosztolányi kései ciklusa, a **Számadás** (az 1935-ös összegyűjtött kötetben) ilyen verseket tartalmaz: *Hajnali részegség*, *Halotti beszéd*."
+    },
+    {
+      "term": "intertextualitás, parafrázis",
+      "def": "Egy korábbi szöveg felidézése, átírása. A *Halotti beszéd* címe és kezdősora a legkorábbi magyar nyelvű szövegemlékre, a *Halotti beszéd és könyörgés*re utal ([[ir-regi-magyar]])."
+    },
+    {
+      "term": "szabadvers",
+      "def": "Kötött szótagszám, ritmus és rím nélküli vers. Kosztolányi *Meztelenül* (1928) kötetében fordul a szabadvers felé."
+    },
+    {
+      "term": "toposz",
+      "def": "Korokon, kultúrákon át visszatérő, állandósult jelentésű kép, motívum (pl. évszakok, utazás, kert). Kosztolányinál az **ősz** a beérkezettség és a halálközelség toposza (*Őszi reggeli*)."
+    },
+    {
+      "term": "nyelvművelés, nyelvszeretet",
+      "def": "Kosztolányi számára az anyanyelv a gondolkodás és a költészet alapja; sok cikkben foglalkozott a magyar nyelv szépségével, a fölösleges idegen szavak ellen is szót emelt. Kiváló műfordító is volt (pl. Shakespeare: *Romeo és Júlia*)."
+    }
+  ],
+  "method": "### A pálya szakaszai\n\n- **korai líra** (1907–1910-es évek): impresszionizmus, szecesszió, gyermeki nézőpont, halálfélelem (*A szegény kisgyermek panaszai*, 1910);\n- **középső szakasz** (1917–1928): a felnőtt, polgári ember kettőssége, a háború utáni kiábrándulás, szabadvers (*Boldog, szomorú dal*, *Kenyér és bor*, *Meztelenül*);\n- **kései szakasz** (1930-as évek, *Számadás*): létösszegzés, a halál közelsége, az élet egyszeri csodája (*Hajnali részegség*, *Halotti beszéd*).\n- **próza:** az 1920-as évek nagy regényei (*Nero, a véres költő*, *Pacsirta*, *Aranysárkány*, *Édes Anna*) és az *Esti Kornél* novellák.\n\n### Így dolgozz egy Kosztolányi-művel\n\n1. **Helyezd el a pályán.** Melyik szakaszból való a mű (lásd fent a három lírai szakaszt és a prózát)?\n2. **Figyeld a hangnemet!** Kosztolányi gyakran keveri a játékost és a tragikust, a könnyedet és a megrendítőt (pl. a *Boldog, szomorú dal* címe maga is oximoron).\n3. **Keresd a nézőpontot.** Ki lát? Gyermek (korai versek), számvető felnőtt (kései versek), a regényben a narrátor és a szereplők tudata hogyan váltakozik?\n4. **Vizsgáld a hangzást és a formát.** Kosztolányi a rím, a ritmus, a zeneiség mestere: nézd meg, hogyan erősítik a hangzásbeli elemek a jelentést (alliteráció, belső rím, hosszan hömpölygő mondatok).\n5. **Fogalmazd meg az emberképet.** Kosztolányinál az ember egyszeri, megismételhetetlen, és halandó – ez adja élete értékét. Regényeiben az ember kiszolgáltatott, rejtett indulatai vannak.\n6. **Tézis + bizonyítás:** pl. „A *Hajnali részegség* az élet értelmét a világ szépségének csodálatában fedezi fel.” Ezt 3–4 szöveghellyel támaszd alá.\n\n**Epikai műnél** (Édes Anna): a szereplők viszonyrendszere → a kor (1919, a Tanácsköztársaság bukása) → a lélektani motiváció → az ítélet és a társadalomkritika. Lásd: [[sz-muertelmezo-epika]].",
+  "examples": [
+    {
+      "title": "1. Oximoron a címben: Boldog, szomorú dal",
+      "task": "Magyarázd meg, miért „boldog” és miért „szomorú” egyszerre a vers! Milyen szerkezetre épül?",
+      "solution": "A vers (1917; kötetben: *Kenyér és bor*, 1920) első részében a lírai én **leltárt** készít mindarról, amit elért: kenyér, bor, család, otthon, jó állás, megbecsülés – ez a **boldogság**, a polgári biztonság.\n\n> Van már kenyerem, borom is van,\n> van gyermekem és feleségem.\n— Kosztolányi Dezső: Boldog, szomorú dal (1917)\n\nA vers második részében **fordulat** következik: a felhalmozott javak mögött hiányérzet tátong; a lírai én úgy érzi, elvesztette ifjúkori álmait, a nagyobb, transzcendens célt. A zárás ezt egy ellentétes párral mondja ki:\n\n> Itthon vagyok itt e világban\n> s már nem vagyok otthon az égben.\n— Kosztolányi Dezső: Boldog, szomorú dal (1917)\n\n**Összegzés:** a cím oximoronja (boldog–szomorú) a vers kettős szerkezetét tükrözi: a földi, anyagi „itthon” megszerzése a lelki, égi „otthon” elvesztésével járt."
+    },
+    {
+      "title": "2. Létösszegző vers: Hajnali részegség",
+      "task": "Mutasd be a *Hajnali részegség* gondolati ívét a kiinduló helyzettől a zárlatig!",
+      "solution": "**Kiinduló helyzet:** a vers (1933, *Számadás*) kötetlen, beszélgető hangon indul, egy barátot szólít meg: „Elmondanám ezt néked. Ha nem unnád.” A lírai én hajnali háromkor abbahagyja a munkát, de nem tud aludni – a hétköznapi, prózai helyzet ironikus.\n\n**Fordulat:** az ablakhoz megy, és a szemközti házak lakóinak alvását nézi, majd feltekint az égre. A csillagos égbolt **ünnepi bálként**, fényes fogadásként tárul fel; a gyermekkor emléke is felrémlik. Ez az **eksztatikus pillanat** a vers „részegsége”.\n\n**Zárlat:** a közel ötvenéves lírai én számvetést készít, és rádöbben, hogy az élet maga ajándék volt: úgy érzi, egy nagy, ismeretlen Úr vendége volt a világban. Az élet értelme tehát **maga az élet, a lét szépségének átélése**.\n\n**Forma:** hosszú, hömpölygő mondatok, változó sorhosszúság, sok rím – a gondolkodás és a felfokozott élmény ritmusát mintázza. Motívumos esszében (éjszaka/hajnal, ég, számvetés) kiváló példa; vö. Babits: *Esti kérdés* ([[ir-babits]])."
+    },
+    {
+      "title": "3. Lélektani regény: miért gyilkol Édes Anna?",
+      "task": "Foglald össze az *Édes Anna* cselekményét, és magyarázd meg, milyen okok vezetnek a gyilkossághoz!",
+      "solution": "**Helyszín és idő:** Budapest, Krisztinaváros, 1919 nyara – a Tanácsköztársaság bukása utáni napoktól kezdődően. Az első fejezetben Kun Béla repülőgépen elmenekül – a történelmi fordulat a regény kerete.\n\n**Cselekmény:** Vizyné (Angéla) cselédjeit sorra elküldi, mert egyik sem felel meg neki. Ficsor házmester ajánlja a fiatal, falusi **Édes Annát**, aki kiváló, szorgalmas, alázatos cseléd lesz. Vizyné azonban csak tökéletes „gépet” lát benne, nem embert; érzelmileg elszigeteli. A rokon fiatalember, **Patikárius Jancsi** elcsábítja, majd magára hagyja Annát. Egy estélyt követő éjszakán Anna késsel megöli Vizyéket. A tárgyaláson egyedül **Moviszter doktor** áll ki mellette: szerinte Annát nem kezelték emberként.\n\n**A gyilkosság okai (lélektani motiváció):** nincs egyetlen ok – a megalázottság, a szeretet hiánya, az elfojtott érzések, a kiszolgáltatottság halmozódnak fel, és egy tudattalan pillanatban robbannak ki. A regény így **társadalom- és lélekrajz** egyszerre: az úr–cseléd viszony embertelenségének és a kiismerhetetlen emberi léleknek a bemutatása."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Kosztolányinak tulajdonítani a *Hetedik eclogát* vagy összekeverni Radnótival.",
+      "fix": "A *Hetedik ecloga* Radnóti Miklós műve (1944, Lager Heidenau). Kosztolányi 1936-ban meghalt."
+    },
+    {
+      "mistake": "Az *Édes Anna* gyilkosságát egyetlen okra (pl. „bosszú Jancsi miatt”) visszavezetni.",
+      "fix": "Lélektani regényről van szó: a gyilkosság oka több tényező összegződése (megalázottság, elszigeteltség, elfojtás), és maga Anna sem tudja megmagyarázni."
+    },
+    {
+      "mistake": "A *Boldog, szomorú dal*ból csak a „boldog” részt elemezni.",
+      "fix": "A vers lényege a fordulat: a polgári jólét mögött ott a hiány, az égi „otthon” elvesztése."
+    },
+    {
+      "mistake": "A *Halotti beszéd* (Kosztolányi, 1933) és a *Halotti beszéd és könyörgés* (12. század vége) összekeverése.",
+      "fix": "Kosztolányi verse tudatosan idézi a középkori szövegemléket, de mondanivalója modern: az egyszeri, megismételhetetlen ember halálát siratja."
+    },
+    {
+      "mistake": "Kosztolányit „könnyed, felszínes” költőnek beállítani a játékosság miatt.",
+      "fix": "Játékosság és halálfélelem nála összetartozik: a nyelvi játék a mulandósággal szembeni szépség-teremtés."
+    },
+    {
+      "mistake": "Esti Kornélt valódi személynek gondolni.",
+      "fix": "Esti Kornél Kosztolányi kitalált alteregója, hasonmása – az író szabadabb, kalandosabb énje."
+    }
+  ],
+  "summary": [
+    "Kosztolányi Dezső (Szabadka, 1885 – Budapest, 1936) a Nyugat első nemzedékének költője, prózaírója, újságírója és műfordítója; a Magyar PEN Club első elnöke.",
+    "*A szegény kisgyermek panaszai* (1910) impresszionista szerepversei egy szorongó, érzékeny gyermek szemével láttatják a világot és a halált.",
+    "A *Boldog, szomorú dal* (1917) a polgári jólét és a lelki hiány kettősségét fogalmazza meg: „itthon” a világban, de nem „otthon az égben”.",
+    "A kései *Számadás*-ciklus verseiben (*Hajnali részegség*, *Halotti beszéd*, 1933) az élet egyszeri csodája és az elmúlás tudata áll a középpontban.",
+    "Az *Édes Anna* (1926) lélektani regény: a cselédlány gyilkosságának okai a megalázottságban, elszigeteltségben és elfojtásban rejlenek; háttere az 1919-es történelmi fordulat.",
+    "További regényei: *Nero, a véres költő* (1922), *Pacsirta* (1924), *Aranysárkány* (1925); az *Esti Kornél* novellafüzér főhőse az író alteregója.",
+    "Művészetfelfogását gyakran a *homo aestheticus* fogalmával jellemzik; Ady-ellenes cikke (*Az írástudatlanok árulása*, 1929) heves vitát váltott ki.",
+    "Utolsó éveit rák (szájüregi-gégedaganat) árnyékolta be; a szenvedés közepette írta legnagyobb verseit."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik kötettel vált Kosztolányi országosan ismertté 1910-ben?",
+        "options": [
+          "A bús férfi panaszai",
+          "Négy fal között",
+          "A szegény kisgyermek panaszai",
+          "Meztelenül"
+        ],
+        "answer": 2,
+        "explain": "*A szegény kisgyermek panaszai* (1910) gyermeki nézőpontú, impresszionista versciklus. A *Négy fal között* (1907) az első kötete, *A bús férfi panaszai* (1924) és a *Meztelenül* (1928) későbbi."
+      },
+      {
+        "q": "Milyen stíluseszköz a *Boldog, szomorú dal* címe?",
+        "options": [
+          "metonímia",
+          "alliteráció",
+          "anafora",
+          "oximoron"
+        ],
+        "answer": 3,
+        "explain": "Két ellentétes jelentésű szó összekapcsolása (boldog – szomorú) oximoron."
+      },
+      {
+        "q": "Mikor és hol játszódik az *Édes Anna*?",
+        "options": [
+          "1919-től, Budapest, a Krisztinaváros",
+          "1914-től, Budapest, a Józsefváros",
+          "1900 körül, Sárszeg, egy polgárház",
+          "1930-tól, Szabadka, egy úri lakás"
+        ],
+        "answer": 0,
+        "explain": "A regény a Tanácsköztársaság bukásával (1919) indul, a Vizyék krisztinavárosi lakásában játszódik. Sárszeg a *Pacsirta* és az *Aranysárkány* kitalált városa."
+      },
+      {
+        "q": "Ki áll ki egyedül Anna mellett a tárgyaláson?",
+        "options": [
+          "Ficsor házmester",
+          "Moviszter doktor",
+          "Patikárius Jancsi",
+          "Vizy Kornél"
+        ],
+        "answer": 1,
+        "explain": "Moviszter doktor szerint Annát nem kezelték emberként – ez a regény erkölcsi kulcsa."
+      },
+      {
+        "q": "Melyik szöveg előzménye Kosztolányi *Halotti beszéd* című versének?",
+        "options": [
+          "Ómagyar Mária-siralom",
+          "Königsbergi töredék és szalagjai",
+          "Szigeti veszedelem",
+          "Halotti beszéd és könyörgés"
+        ],
+        "answer": 3,
+        "explain": "A cím és a „Látjátok feleim…” kezdés a 12. század végi szövegemléket idézi."
+      },
+      {
+        "q": "Ki Esti Kornél?",
+        "options": [
+          "Kosztolányi kitalált alteregója",
+          "Kosztolányi egyik egyetemi barátja",
+          "az *Édes Anna* egyik szereplője",
+          "a *Nyugat* egyik szerkesztője"
+        ],
+        "answer": 0,
+        "explain": "Esti Kornél az író hasonmása, „másik énje”, az *Esti Kornél* novellafüzér és több vers főhőse."
+      },
+      {
+        "q": "Melyik mű NEM Kosztolányi alkotása?",
+        "options": [
+          "Pacsirta",
+          "Halálfiai",
+          "Aranysárkány",
+          "Nero, a véres költő"
+        ],
+        "answer": 1,
+        "explain": "A *Halálfiai* (1927) Babits Mihály regénye."
+      },
+      {
+        "q": "Mi a *Hajnali részegség* fő gondolata?",
+        "options": [
+          "a háború borzalma és a béke utáni vágy",
+          "a magyar vidék elmaradottsága, szegénysége",
+          "az élet maga ajándék, csodálatos ünnep",
+          "a szerelmi csalódás és a magány fájdalma"
+        ],
+        "answer": 2,
+        "explain": "A számvető lírai én rádöbben, hogy egy ismeretlen Úr vendége volt a világban – az élet értéke magában az életben rejlik."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Rendezd időrendbe Kosztolányi műveit, és írd mellé a műfajt! *Édes Anna*, *A szegény kisgyermek panaszai*, *Hajnali részegség*, *Boldog, szomorú dal*, *Pacsirta*.",
+        "hints": [
+          "A gyermekverseket 25 évesen adta ki.",
+          "A két regény két év különbséggel jelent meg; a kései vers a 30-as években született."
+        ],
+        "solution": "1. *A szegény kisgyermek panaszai* (1910) – verseskötet/versciklus; 2. *Boldog, szomorú dal* (1917) – lírai költemény (dal); 3. *Pacsirta* (1924) – regény; 4. *Édes Anna* (1926) – (lélektani) regény; 5. *Hajnali részegség* (1933) – lírai költemény (gondolati, létösszegző vers)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Párosítsd az *Édes Anna* szereplőit a leírásokkal! Szereplők: Vizyné Angéla, Ficsor, Patikárius Jancsi, Moviszter doktor. Leírások: a) a házmester, aki Annát ajánlja; b) a cselédeivel elégedetlen úrnő; c) az orvos, aki a tárgyaláson Anna mellett szól; d) a fiatal rokon, aki elcsábítja Annát.",
+        "hints": [
+          "Kinek a nevében rejlik a „patika” szó? A rokon fiúéban.",
+          "Az orvos neve latinos hangzású."
+        ],
+        "solution": "a) Ficsor; b) Vizyné Angéla; c) Moviszter doktor; d) Patikárius Jancsi."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze Kosztolányi *Halotti beszéd* című versét a középkori *Halotti beszéd és könyörgés*sel 6–8 mondatban! Mi közös és mi eltér?",
+        "hints": [
+          "Kit szólít meg mindkét szöveg?",
+          "A középkori szöveg az egész emberiség bűnbeesésére emlékeztet; mit tesz Kosztolányi?",
+          "Van-e a modern versben túlvilági vigasz?"
+        ],
+        "solution": "Mindkét szöveg **halotti beszéd**: a gyászoló közösséghez szól („Látjátok, feleim”), és a halál tényével szembesít. A középkori szöveg az emberi halandóságot az ősszülők bűnére vezeti vissza, és a halott lelkéért imádkozik – a halál után az üdvözülés reménye áll. Kosztolányi ezzel szemben egy **hétköznapi, egyszeri embert** gyászol, akinek apró szokásai, emlékei voltak; a vers szerint minden ember **egyedüli példány**, aki soha többé nem lesz. A modern versből **hiányzik a túlvilági vigasz**: a halál végleges megsemmisülés, ezért annyira megrendítő. A régies nyelvi elemek és a középkori kezdősor felidézése ünnepélyességet ad, de a mondanivaló a 20. századi ember elmagányosodott, transzcendencia nélküli halálélményét fejezi ki. Így a két szöveg párbeszédet folytat: a középkori közösségi gyászbeszéd formája egy modern, egyéni tragédiát hordoz."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Értelmezd 5–7 mondatban a *Szegény kisgyermek panaszai* nézőpontját! Miért nevezhetjük szerepversnek, és miért több ez egyszerű gyermekversnél?",
+        "hints": [
+          "Ki a beszélő, és ki az igazi szerző?",
+          "Milyen érzések uralkodnak a ciklusban (félelem, betegség, halál)?",
+          "Hogyan érzékel egy gyermek – színek, illatok, hangok?"
+        ],
+        "solution": "A ciklus verseiben egy érzékeny, szorongó, gyakran beteg kisgyermek szólal meg, tehát a költő **szerepet vállal**: egy gyermek hangját ölti magára. Ez azonban nem gyermekeknek szóló vers – a felnőtt költő **emlékező tudata** szűri meg az élményeket, és a gyermeki ártatlanság mögött ott van a felnőtt tudása a mulandóságról. A gyermek **impresszionista** módon, színekben, hangokban, illatokban érzékeli a világot (pl. színes tintákról álmodik), a vidéki kisváros (Szabadka) hangulatai is megjelennek. Ugyanakkor a ciklus egyik vezérmotívuma a **halálfélelem**, a betegség, a magány. Így a gyermeki nézőpont a modern ember szorongásának kifejezőeszköze is."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (10–12 vázlatpontban):** Mutasd be, hogyan jelenik meg az élet és a halál kérdése Kosztolányi Dezső életművében! Legalább három, különböző pályaszakaszból származó műre támaszkodj (lírai és epikai alkotás is szerepelhet)!",
+        "hints": [
+          "Korai (1910), középső (1917–1926) és kései (1933) művet válassz.",
+          "Minden műnél: hogyan látja a halált, és ehhez képest mi az élet értéke?",
+          "A befejezés legyen összegző tétel a változásról."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** Kosztolányi egész életművét átszövi a halál tudata – nála ez nem kétségbeesés, hanem az élet értékének forrása.\n2. **A szegény kisgyermek panaszai** (1910): a gyermek szorongása, a halálfélelem első megjelenése; impresszionista képek.\n3. A korai szakasz összegzése: a halál titok és fenyegetés, a játék és a szépség az ellenszere.\n4. **Boldog, szomorú dal** (1917): a felnőtt élet anyagi beteljesülése, de lelki hiány – az idő múlása, az elvesztett ifjúság.\n5. **Édes Anna** (1926): a halál erőszakos formája; az embertelenség, a kiszolgáltatottság következménye; az emberi lélek kiismerhetetlensége.\n6. Moviszter doktor szerepe: az emberi méltóság, a humánum mint mérce.\n7. **Hajnali részegség** (1933): az élet mint csodálatos ünnep; a halál közelében felismert szépség, a lírai én egy ismeretlen Úr vendége volt.\n8. **Halotti beszéd** (1933): minden ember megismételhetetlen; a halál végleges, ezért az élet egyszeri érték.\n9. **Összevetés:** gyermeki szorongás → felnőtt hiányérzet → társadalmi tragédia → kései megbékélő, ünneplő számvetés.\n10. **Kapcsolódás:** Babits *Esti kérdés* (a lét értelmének kérdése – [[ir-babits]]), József Attila *Születésnapomra* / kései versek ([[ir-jozsef-attila]]).\n11. **Befejezés:** Kosztolányinál a halál tudata az életet „ünneppé” teszi: a szépség és a nyelv a mulandóság elleni védekezés.\n\n*Saját szavas értékelési szempontok:* tézis, legalább három mű különböző pályaszakaszból, szöveghelyekkel alátámasztva, a változás értelmezése. Lásd: [[sz-temakifejto-eletmu]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Kosztolányi a **Nyugat első nemzedékének** tagja (Ady, Babits, Juhász Gyula, Tóth Árpád); a lap 1908-as indulásától publikált benne. A századelőn a **szecesszió**, az **impresszionizmus** és a **szimbolizmus** hatott rá; a l'art pour l'art (a művészet önmagáért) eszményéhez közel állt. Az **első világháború** és az 1918–19-es forradalmak, majd a Horthy-korszak kezdete adja az *Édes Anna* történelmi hátterét. A két világháború között Kosztolányi a Pesti Hírlap munkatársa (1929-től) és a Magyar PEN Club első elnöke volt. Prózájában a **lélektani realizmus** és Freud lélekelemzésének hatása is érződik. Lásd: [[ir-nyugat]], [[ir-proza-20]].",
+    "career": "- **1885. március 29.:** születik Szabadkán (ma Szerbia), gimnáziumi tanár apa fiaként.\n- Budapesten bölcsészhallgató; itt barátkozik össze Babits Mihállyal és Juhász Gyulával.\n- **1906-tól újságíró** (*Budapesti Napló*), haláláig dolgozik a sajtóban.\n- **1907:** első kötete, *Négy fal között*; **1910:** *A szegény kisgyermek panaszai* – az áttörés.\n- **1908-tól** a *Nyugat* munkatársa.\n- **1913:** házasság Harmos Ilona színésznővel.\n- **1916:** *Mák*; **1920:** *Kenyér és bor* (benne: *Boldog, szomorú dal*); **1924:** *A bús férfi panaszai*; **1928:** *Meztelenül* (szabadversek).\n- **Regények:** *Nero, a véres költő* (1922), *Pacsirta* (1924), *Aranysárkány* (1925), *Édes Anna* (1926). Novellák: *Esti Kornél* (1933/1934).\n- **1929:** *Az írástudatlanok árulása. Különvélemény Ady Endréről* (A Toll) – nagy vihart kavaró Ady-bírálat; a Pesti Hírlap munkatársa lesz.\n- A **Magyar PEN Club** első elnöke.\n- **1930-as évek:** rákbetegség (szájüregi daganat), sok műtét, stockholmi sugárkezelés; ekkor írja kései nagy verseit (*Hajnali részegség*, *Halotti beszéd*). **1935:** összegyűjtött versei, benne a *Számadás* ciklus.\n- **1936. november 3.:** meghal Budapesten.\n- **Műfordításai:** Shakespeare (*Romeo és Júlia*, *Téli rege*), Rilke, Oscar Wilde versei, *Modern költők* antológia (1914).",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Élet és halál:** Kosztolányi központi témája; a halál tudata teszi az életet értékessé és csodálatossá (*Hajnali részegség*, *Halotti beszéd*).\n- **Az ember egyszerisége:** minden ember megismételhetetlen „egyedüli példány”; a részvét és az együttérzés ebből fakad.\n- **Kettősség, ellentétek:** boldog–szomorú, játék–halál, felszín–mélység; a hangnem gyakran ironikus, de a mélyben tragikus.\n- **Nézőpont és szerep:** gyermeki maszk (*A szegény kisgyermek panaszai*), alteregó (Esti Kornél), polgári álarc – a személyiség sokrétűsége.\n- **Lélektan és társadalom:** az *Édes Anna* az úr–cseléd viszonyt és a lélek mélyén lappangó indulatokat egyszerre ábrázolja; a *Pacsirta* a családi élethazugságot, a csúnya, magányos lány tragédiáját.\n- **Nyelv és forma:** bravúros rímek, zeneiség, a hétköznapi beszéd és a költői nyelv keveredése; a kései versekben hosszú, beszélgető mondatok, a középső korszakban szabadvers.",
+    "motifs": [
+      "gyermekkor, emlékezés",
+      "halál, temetés",
+      "ősz (beérkezés, elmúlás)",
+      "éjszaka, hajnal, csillagos ég",
+      "otthon, itthon",
+      "kenyér és bor (polgári lét)",
+      "álarc, szerep, hasonmás",
+      "vendégség, ünnep"
+    ],
+    "connections": "- **Babits Mihály:** egyetemi barát, levelezőtárs; Babits erkölcsi, Kosztolányi esztétikai beállítottsága gyakran állítható szembe ([[ir-babits]]).\n- **Ady Endre:** Kosztolányi 1929-es Ady-bírálata a Nyugat körében is nagy vitát váltott ki ([[ir-ady]]).\n- **Halotti beszéd és könyörgés:** intertextuális kapcsolat ([[ir-regi-magyar]]).\n- **Freud és a lélektani regény:** vö. Móricz Zsigmond lélekábrázolásával ([[ir-proza-20]]).\n- **József Attila** kései létösszegző versei (pl. *Születésnapomra*, *Talán eltűnök hirtelen*) a számvetés témájában rokoníthatók ([[ir-jozsef-attila]]).\n- **Motívumos esszé:** éjszaka-hajnal (Babits *Esti kérdés* – Kosztolányi *Hajnali részegség*), ősz (Berzsenyi, Kosztolányi, Radnóti) – [[sz-temakifejto-motivum]].",
+    "authors": [
+      "kosztolanyi-dezso"
+    ],
+    "works": [
+      "kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai",
+      "kosztolanyi-dezso--boldog-szomoru-dal",
+      "kosztolanyi-dezso--hajnali-reszegseg",
+      "kosztolanyi-dezso--halotti-beszed",
+      "kosztolanyi-dezso--pacsirta",
+      "kosztolanyi-dezso--edes-anna",
+      "kosztolanyi-dezso--esti-kornel"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Kosztolányi születési helye és éve",
+      "back": "Szabadka, 1885 (meghalt: Budapest, 1936)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A szegény kisgyermek panaszai* – év, jelleg",
+      "back": "1910; gyermeki nézőpontú, impresszionista versciklus (szerepversek)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Boldog, szomorú dal* – év, kötet, alapellentét",
+      "back": "1917; *Kenyér és bor* (1920); polgári jólét ↔ lelki hiány („itthon” – „otthon az égben”)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Hajnali részegség* – év, ciklus, fő gondolat",
+      "back": "1933; *Számadás*; az élet ünnep, a lírai én egy ismeretlen Úr vendége volt"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Halotti beszéd* (Kosztolányi) – előzmény és üzenet",
+      "back": "A középkori *Halotti beszéd és könyörgés* parafrázisa; minden ember megismételhetetlen"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Édes Anna* – év, műfaj, helyszín",
+      "back": "1926; lélektani regény; Budapest, Krisztinaváros, 1919-től"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Édes Anna* főbb szereplői",
+      "back": "Vizy Kornél és Vizyné Angéla, Ficsor házmester, Patikárius Jancsi, Moviszter doktor"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Esti Kornél",
+      "back": "Kosztolányi alteregója; *Esti Kornél* novellafüzér (1933/1934), *Esti Kornél éneke*"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kosztolányi regényei időrendben",
+      "back": "*Nero, a véres költő* (1922), *Pacsirta* (1924), *Aranysárkány* (1925), *Édes Anna* (1926)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Homo aestheticus",
+      "back": "A szépség, a forma, a nyelv embere – Kosztolányi művészetfelfogásának jellemzése (vs. homo moralis)"
+    },
+    {
+      "kind": "korszak",
+      "front": "*Az írástudatlanok árulása* (1929)",
+      "back": "Kosztolányi Ady-bírálata (A Toll) – nagy irodalmi vita"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Toposz (Kosztolányi *Őszi reggeli*)",
+      "back": "Visszatérő, állandósult jelentésű motívum; az ősz itt a beérkezettség és a halálközelség jelképe"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dezső Kosztolányi – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi"
+    },
+    {
+      "title": "Albert Tezla: Hungarian Authors – Kosztolányi Dezső szócikk (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f13.htm"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Kosztolányi (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/40.html"
+    },
+    {
+      "title": "Veres András: Kosztolányi és Ady (MTA előadás, PDF)",
+      "url": "https://mta.hu/data/dokumentumok/i_osztaly/1_Eloadasok_tara/Kosztolanyi_Ady_VeresA.pdf"
+    }
+  ],
+  "unverified": [
+    "A *Hajnali részegség* és a *Halotti beszéd* 1933-as keletkezési éve saját ismereten alapul (a 2024. októberi hivatalos útmutató a *Hajnali részegség*et elemzi, de évszámot nem ad).",
+    "Az *Esti Kornél* kötet éve: a Tezla- és Czigány-féle forrás 1934-et ad, a magyar tankönyvek többnyire 1933-at – ezért a leckében 1933/1934 szerepel.",
+    "A *Boldog, szomorú dal* 1917-es keletkezési éve saját ismereten alapul (kötete, a *Kenyér és bor* 1920 – forrással ellenőrzött).",
+    "A *homo aestheticus* önjellemzés pontos forrását nem ellenőriztem; a leckében általános jellemzésként szerepel.",
+    "A PEN Club elnökségének éve forrásonként eltér (1930/1931), ezért évszám nélkül szerepel."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "Kosztolányi Dezső (1885–1936) a Nyugat első nemzedékének költője, prózaírója, újságírója és műfordítója.",
+    "Korai versei (*A szegény kisgyermek panaszai*, 1910) egy szorongó, érzékeny gyermek szemével láttatják a világot és a halált.",
+    "A *Boldog, szomorú dal* a polgári jólét mögött rejlő lelki hiányról szól – már a címe is oximoron.",
+    "Kései verseiben (*Hajnali részegség*, *Halotti beszéd*) az élet egyszeri csodája és az elmúlás tudata áll a középpontban.",
+    "Az *Édes Anna* (1926) lélektani regény: a cselédlány tettét a megalázottság, az elszigeteltség és az elfojtás magyarázza."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–műfaj párosítás (*Édes Anna* – regény), versrészlet stíluseszközei, igaz–hamis állítások (a *Hetedik ecloga* Radnótié!).\n- **Írásbeli II.:** vers- vagy *Édes Anna*-értelmezés, motívumos esszé (éjszaka, ősz, halál).\n- **Szóbeli:** életmű-tétel memoriterrel."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- 1885, Szabadka – 1936, Budapest\n- 1908-tól a *Nyugat* munkatársa\n- 1910: *A szegény kisgyermek panaszai*\n- 1926: *Édes Anna* (lélektani regény)"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: Boldog, szomorú dal",
+      "text": "> Itthon vagyok itt e világban\n> s már nem vagyok otthon az égben.\n— Kosztolányi Dezső: Boldog, szomorú dal (Kenyér és bor, 1920)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: két Halotti beszéd",
+      "text": "Kosztolányi *Halotti beszéd* című verse tudatosan idézi a 12. század végi *Halotti beszéd és könyörgés*t, de modern mű: az egyszeri, megismételhetetlen ember halálát siratja."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Boldog, szomorú dal",
+      "author": "Kosztolányi Dezső",
+      "authorDied": 1936,
+      "text": "Van már kenyerem, borom is van,\nvan gyermekem és feleségem.\nSzívem minek is szomorítsam?\nVan mindig elég eleségem.\nVan kertem, a kertre rogyó fák\nsuttogva hajolnak utamra,\nés benn a dió, mogyoró, mák\nterhétől öregbül a kamra.\nVan egyszerü, jó takaróm is,\ntelefonom, úti bőröndöm,\nvan jó-szivű jót-akaróm is,\ns nem kell kegyekért könyörögnöm.\nNem többet az egykori köd-kép,\nrészegje a ködnek, a könnynek,\nha néha magam köszönök még,\nmár sokszor előre köszönnek.\nVan villanyom, izzik a villany,\ntárcám van igaz színezüstből,\ntollam, ceruzám vigan illan,\nszájamban öreg pipa füstöl.\nFürdő van, üdíteni testem,\nlangy téa beteg idegeimnek,\nha járok a bús Budapesten,\nnem tudnak egész idegennek.\nMit eldalolok, az a bánat\nkönnyekbe borít nem egy orcát,\nés énekes ifjú fiának\nvall engem a vén Magyarország.\nDe néha megállok az éjen,\ngyötrődve, halálba hanyatlón,\núgy ásom a kincset a mélyen,\na kincset, a régit, a padlón,\nmint lázbeteg, aki föleszmél,\nálmát hüvelyezve, zavartan,\nkezem kotorászva keresgél,\nhogy jaj, valaha mit akartam.\nMert nincs meg a kincs, mire vágytam,\na kincs, amiért porig égtem.\nItthon vagyok itt e világban,\ns már nem vagyok otthon az égben.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Kosztolányi Dezső összes versei (MEK 00753), eredeti helyesírással"
+    },
+    {
+      "title": "Hajnali részegség",
+      "author": "Kosztolányi Dezső",
+      "authorDied": 1936,
+      "text": "Elmondanám ezt néked. Ha nem unnád.\nMúlt éjszaka - háromkor - abbahagytam\na munkát.\nLe is feküdtem. Ám a gép az agyban\nzörgött tovább, kattogva-zúgva nagyban,\ncsak forgolódtam dühösen az ágyon,\nnem jött az álom.\nHívtam pedig, így és úgy, balga szókkal,\nszázig olvasva, s mérges altatókkal.\nAz, amit írtam, lázasan meredt rám.\nIzgatta szívem negyven cigarettám.\nMeg más egyéb is. A fekete. Minden.\nHát fölkelek, nem bánom az egészet,\nsétálgatok szobámba, le-föl, ingben,\nköröttem a családi fészek,\na szájakon lágy, álombeli mézek,\ns amint botorkálok itt, mint a részeg,\naz ablakon kinézek.\n\nVárj csak, hogy is kezdjem, hogy magyarázzam?\nTe ismered a házam,\ns ha emlékezni tudsz a\nhálószobámra, azt is tudhatod,\nmilyen szegényes, elhagyott\nilyenkor innen a Logodi-utca,\nahol lakom.\nTárt otthonokba látsz az ablakon.\nAz emberek feldöntve és vakon,\nvízszintesen feküsznek,\ns megforduló szemük kacsintva néz szét\nködébe csalfán csillogó eszüknek,\nmert a mindennapos agyvérszegénység\nborult reájuk.\nMellettük a cipőjük, a ruhájuk,\ns ők a szobába zárva, mint dobozba,\nmelyet ébren szépítnek álmodozva,\nde - mondhatom - ha így reá meredhetsz,\nminden lakás olyan, akár a ketrec.\nEgy keltőóra átketyeg a csöndből,\nsántítva baktat, nyomban felcsörömpöl,\nés az alvóra szól a\nharsány riasztó: „ébredj a valóra”.\nA ház is alszik, holtan és bután,\nmint majd százév után,\nha összeomlik, gyom virít alóla,\ns nem sejti senki róla,\nhogy otthonunk volt-e vagy állat óla.\n\nDe fönn, barátom, ott fönn a derűs ég,\nvalami tiszta, fényes nagyszerűség,\nreszketve és szilárdul, mint a hűség.\nAz égbolt,\negészen úgy, mint hajdanában rég volt,\nmint az anyám paplanja, az a kék folt,\nmint a vízfesték, mely irkámra szétfolyt,\ns a csillagok\nlélekző lelke csöndesen ragyog\na langyos őszi\néjjelbe, mely a hideget előzi,\nkimondhatatlan messze s odaát,\nők akik nézték Hannibál hadát\ns most néznek engem, aki ide estem\nés állok egy ablakba, Budapesten.\n\nÉn nem tudom, mi történt vélem akkor,\nde úgy rémlett, egy szárny suhant felettem,\ns felém hajolt az, amit eltemettem\nrég, a gyerekkor.\n\nOlyan sokáig\nbámultam az égbolt gazdag csodáit,\nhogy már pirkadt is keleten, s a szélben\na csillagok szikrázva, észrevétlen\nmeg-meglibegtek, és távolba roppant\nfénycsóva lobbant,\negy mennyei kastély kapuja tárult,\nkörötte láng gyúlt,\nvalami rebbent,\noszolni kezdett a vendégsereg fent,\na hajnali homály mély\nárnyékai közé lengett a báléj,\nkünn az előcsarnok fényárban úszott,\na házigazda a lépcsőn bucsúzott,\nelőkelő úr, az ég óriása,\na bálterem hatalmas glóriása,\ns mozgás, riadt csilingelés, csodás,\nhalk női suttogás,\nmint amikor már vége van a bálnak,\ns a kapusok kocsikért kiabálnak.\n\nEgy csipkefátyol\nlátszott, amint a távol\nhomályból\ngyémántosan aláfoly,\negy messze kéklő,\npazar belépő,\nmelyet magára ölt egy drága, szép nő,\nés rajt egy ékkő\nbehintve fénnyel ezt a tiszta békét,\na halovány ég túlvilági kékét,\nvagy tán egy angyal, aki szűzi\nszép mozdulattal csillogó fejékét\nhajába tűzi,\nés az álomnál csendesebben\negy arra ringó\nkönnyűcske hintó\nmélyébe lebben,\ns tovább robog kacér mosollyal ebben,\naztán amíg vad paripái futnak\na farsangosan lángoló Tejutnak,\narany konfetti-záporába sok száz\nbatár között, patkójuk fölsziporkáz.\n\nSzájtátva álltam,\ns a boldogságtól föl-fölkiabáltam,\naz égbe bál van, minden este bál van,\nés most világolt föl értelme ennek\na régi nagy titoknak, hogy a mennynek\ntündérei hajnalba hazamennek\nfényes körútjain a végtelennek.\n\nVirradatig\nmaradtam így és csak bámultam addig.\nEgyszerre szóltam: hát te mit kerestél\nezen a földön, mily kopott regéket,\nmiféle ringyók rabságába estél,\nmily kézirat volt fontosabb tenéked,\nhogy annyi nyár múlt, annyi sok deres tél\nés annyi rest éj,\ns csak most tűnik szemedbe ez az estély?\n\nÖtven,\njaj, ötven éve - szívem visszadöbben -\nhalottjaim is itt-ott egyre többen -\nmár ötven éve tündököl fölöttem\nez a sok élő, fényes égi szomszéd,\nki látja, hogy könnyem mint morzsolom szét.\nSzóval bevallom néked, megtörötten\nföldig hajoltam, s mindezt megköszöntem.\n\nNézd csak, tudom, hogy nincsen mibe hinnem,\ns azt is tudom, hogy el kell mennem innen,\nde pattanó szivem feszítve húrnak\ndalolni kezdtem ekkor az azúrnak,\nannak, kiről nem tudja senki, hol van,\nannak, kit nem lelek se most, se holtan.\nBizony ma már, hogy izmaim lazulnak,\núgy érzem én, barátom, hogy a porban,\nhol lelkek és göröngyök közt botoltam,\nmégis csak egy nagy ismeretlen Úrnak\nvendége voltam.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Kosztolányi Dezső összes versei (MEK 00753), eredeti helyesírással"
+    },
+    {
+      "title": "Halotti beszéd",
+      "author": "Kosztolányi Dezső",
+      "authorDied": 1936,
+      "text": "Látjátok feleim, egyszerre meghalt\nés itt hagyott minket magunkra. Megcsalt.\nIsmertük őt. Nem volt nagy és kiváló,\ncsak szív, a mi szivünkhöz közel álló.\nDe nincs már.\nAkár a föld.\nJaj, összedőlt\na kincstár.\n\nOkuljatok mindannyian e példán.\nIlyen az ember. Egyedüli példány.\nNem élt belőle több és most sem él,\ns mint fán se nő egyforma két levél,\na nagy időn se lesz hozzá hasonló.\n\nNézzétek e főt, ez összeomló,\nkedves szemet. Nézzétek, itt e kéz,\nmely a kimondhatatlan ködbe vész\nkővé meredve,\nmint egy ereklye,\ns rá ékírással van karcolva ritka,\negyetlen életének ősi titka.\n\nAkárki is volt ő, de fény, de hő volt.\nMindenki tudta és hirdette: ő volt.\nAhogy szerette ezt vagy azt az ételt,\ns szólt, ajka melyet mostan lepecsételt\na csönd, s ahogy zengett fülünkbe hangja,\nmint vízbe süllyedt templomok harangja\na mélybe lenn, s ahogy azt mondta nemrég:\n„Édes fiacskám, egy kis sajtot ennék”,\nvagy bort ivott és boldogan meredt a\nkezében égő, olcsó cigaretta\nfüstjére, és futott, telefonált,\nés szőtte álmát, mint színes fonált:\na homlokán feltündökölt a jegy,\nhogy milliók közt az egyetlenegy.\n\nKeresheted őt, nem leled, hiába,\nse itt, se Fokföldön, se Ázsiába,\na múltba sem és a gazdag jövőben\nakárki megszülethet már, csak ő nem.\nTöbbé soha\nnem gyúl ki halvány-furcsa mosolya.\nSzegény a forgandó tündér szerencse,\nhogy e csodát újólag megteremtse.\n\nÉdes barátaim, olyan ez éppen,\nmint az az ember ottan a mesében.\nAz élet egyszer csak őrája gondolt,\nmi meg mesélni kezdtünk róla: „Hol volt...”,\nmajd rázuhant a mázsás, szörnyü mennybolt,\ns mi ezt meséljük róla sírva: „Nem volt... „\nÚgy fekszik ő, ki küzdve tört a jobbra,\nmint önmagának dermedt-néma szobra.\nNem kelti föl se könny, se szó, se vegyszer.\nHol volt, hol nem volt a világon egyszer.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Kosztolányi Dezső összes versei (MEK 00753), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Kosztolányi Dezső: Boldog, szomorú dal",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Kosztolányi Dezső* Boldog, szomorú dal *című versét! Mutassa be, milyen ellentétre épül a vers, hogyan változik a beszélő hangja, és fogalmazza meg véleményét a zárlatról!*\n\nGyakran gondoljuk, hogy ha mindenünk megvan, akkor boldogok is vagyunk. Kosztolányi Dezső *Boldog, szomorú dal* című verse ennek az ellenkezőjét mutatja meg. A költemény 1917-ben született, és a *Kenyér és bor* (1920) kötetben jelent meg. Tézisem az, hogy a vers a polgári biztonság tárgyainak felsorolásával építi fel a boldogság látszatát, majd a zárlatban kimondja, hogy az anyagi jólét nem pótolja az elveszett álmokat és a lélek otthonát.\n\nA vers címe oxymoron: a „boldog” és a „szomorú” egymásnak ellentmondó jelzők. Ez a kettősség az egész verset meghatározza. Az első nagy egység leltárszerű felsorolás. A sorok többsége a „Van” igével kezdődik: „Van már kenyerem, borom is van, / van gyermekem és feleségem.” Az anafora egyre hosszabb listát hoz létre: kert, kamra, takaró, telefon, bőrönd, villany, ezüst tárca, pipa, fürdő. A tárgyak a polgári élet kényelmét és biztonságát jelentik. A sorok könnyed, dalszerű ritmusa és a rímek játékossága elégedett hangot teremt.\n\nA felsorolás közben megjelenik a társadalmi elismerés is. A lírai ént már „előre köszönnek”, nem kell „kegyekért könyörögnöm”, és „vall engem a vén Magyarország”. A költő tehát nemcsak anyagi, hanem erkölcsi sikert is elért. Ugyanakkor már itt felbukkannak árnyalatok: „langy téa beteg idegeimnek”, „a bús Budapesten”. A jólét mögött fáradtság és szorongás rejlik.\n\nA fordulópontot a „De” kötőszó jelzi: „De néha megállok az éjen”. A nyugodt nappali képek után éjszaka következik, a hang gyötrődővé válik. A lírai én a „kincset” keresi, amelyet egykor akart, és olyan, mint „lázbeteg, aki föleszmél”. A hasonlat azt fejezi ki, hogy a beszélő nem érti, mi történt az álmaival. A kincs elvont, nem nevezhető meg, de éppen ezért fontosabb minden felsorolt tárgynál.\n\nA vers formai megoldásai a tartalmi ellentétet erősítik. A sorok lüktetése dalszerű, a rímek gyakran játékosak és meglepőek („takaróm is” – „jót-akaróm is”, „villany” – „illan”). Ez a könnyed, szinte dalszerű forma a polgári jólét felhőtlenségét idézi. A felsorolás tárgyai hétköznapiak és prózaiak, a telefon, a bőrönd vagy a villany korábban ritkán fordult elő a lírában. Kosztolányi tudatosan emeli be őket, mert a modern polgári élet kellékeit akarja megmutatni. A fordulat után azonban a ritmus ugyanaz marad, a hang mégis megváltozik: a „gyötrődve, halálba hanyatlón” kifejezés már a szorongás nyelve. A forma tehát nem változik, csak a tartalom sötétedik el, és éppen ez az ellentét teszi hatásossá a verset. Az olvasó a dal könnyedsége mögött is érzi a veszteség súlyát.\n\nA zárlat kimondja a vers igazságát: „Mert nincs meg a kincs, mire vágytam, / a kincs, amiért porig égtem.” Az utolsó két sor ellentéte („Itthon vagyok itt e világban, / s már nem vagyok otthon az égben.”) a vers gondolati csúcsa. Az „itthon” és az „otthon” szójáték az anyagi és a lelki otthon különbségét fejezi ki. Véleményem szerint a zárlat azért megrendítő, mert a beszélő nem panaszkodik hangosan, hanem csendesen ismeri be a veszteséget. A vers ma is érvényes figyelmeztetés: a siker és a kényelem könnyen elfedheti, hogy elveszítettük azt, ami igazán fontos volt. A vers különlegessége az is, hogy a lírai én nem hibáztat senkit: nem a világot vagy a sorsot vádolja, hanem csendesen tudomásul veszi, hogy a felnőtt élet megszerzett biztonsága egyben veszteség is lehet."
+    },
+    {
+      "title": "Élet és halál Kosztolányi Dezső költészetében",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan jelenik meg a halál és az élet értéke Kosztolányi Dezső költészetében! Elemzését legalább három, különböző pályaszakaszból származó műre alapozza!*\n\nKosztolányi Dezső életművét végigkíséri a halál gondolata, de nála a halál mindig az élet értékére irányítja a figyelmet. Tézisem az, hogy Kosztolányi költészetében a halál élménye a gyermeki szorongástól a felnőtt létösszegzésig változik, és pályája végére a halál tudata az élet ünneplésének forrásává válik. Ezt három művön mutatom be: *A szegény kisgyermek panaszai* (1910), a *Halotti beszéd* (1933) és a *Hajnali részegség* (1933) alapján.\n\n*A szegény kisgyermek panaszai* versciklus egy érzékeny, beteges gyermek szemével láttatja a világot. A gyermek mindent nagyon élesen érzékel, a tárgyakat, a színeket, a hangokat, és ezekben gyakran a halál fenyegetését is megérzi. A halál itt rejtélyes, félelmetes jelenség, amely elől a gyermek nem tud elmenekülni, mert nem is érti igazán. Az impresszionista képek a pillanatnyi benyomásokat rögzítik, a hangulat szorongó és álomszerű.\n\nA kései *Halotti beszéd* címével az első összefüggő magyar szövegemléket idézi, és ennek nyitányát is átveszi: „Látjátok feleim”. A vers egy átlagos ember haláláról szól, aki „Nem volt nagy és kiváló, / csak szív, a mi szivünkhöz közel álló.” A vers fő gondolata az ember egyszeriségének felismerése: „Ilyen az ember. Egyedüli példány.” A halál végleges, semmi sem hozza vissza a halottat, ezért minden egyes élet pótolhatatlan érték. A zárlat a mese formuláját fordítja tragikusra: „Hol volt, hol nem volt a világon egyszer.” Az élet itt egyetlen, megismételhetetlen történet, amely a halállal mesévé válik.\n\nA *Hajnali részegség* ugyanebben az évben született, de egészen más hangot üt meg. A lírai én egy álmatlan éjszaka után hajnalban kinéz az ablakon, és rácsodálkozik a csillagos égre, a világ szépségére. A vers bizalmas, beszélgető hangon indul („Elmondanám ezt néked. Ha nem unnád.”), majd egyre emelkedettebbé válik. A zárlatban a lírai én tudja, hogy „el kell mennem innen”, mégis úgy érzi, hogy „egy nagy ismeretlen Úrnak / vendége voltam.” A halál tudata itt már nem szorongást, hanem hálát kelt: az élet ajándék, amelyet meg kell köszönni.\n\nA halál és az élet viszonyát Kosztolányi formai eszközei is kifejezik. *A szegény kisgyermek panaszai* rövid, hangulatfestő versei a gyermeki érzékelés pillanatnyiságát idézik, a zene és a színek gyakran fontosabbak, mint a gondolat. A *Halotti beszéd* páros rímű, olykor szaggatott sorai a gyászbeszéd ünnepélyességét és a fájdalom elakadó hangját egyszerre érzékeltetik. A „De nincs már. / Akár a föld.” rövid sorai szinte elcsukló hangon szólnak. A *Hajnali részegség* hosszú, beszélgetésszerű verse lassan emelkedik a hétköznapi helyzettől a kozmikus rácsodálkozásig. A változó formák tehát a halálélmény változását követik: a gyermeki szorongás töredezett benyomásaitól a gyász fegyelmezett szavain át a hálás, ünnepélyes létösszegzésig. Kosztolányi ezzel azt mutatja meg, hogy a halál tudata nemcsak félelmet, hanem bölcsességet is szülhet.\n\nA három mű összevetéséből kiderül, hogy Kosztolányi költészetében a halál a gyermeki rettegés tárgyából az élet értékét megmutató tapasztalattá válik. Véleményem szerint ez a fejlődés teszi Kosztolányi kései verseit különösen meggyőzővé: nem tagadják a halált, de éppen tudatában tanítanak meg örülni minden pillanatnak. Kosztolányi kései költészete ezért a magyar líra egyik legszebb létösszegzése: arra tanít, hogy a halál gondolata ne bénítson meg, hanem tegyen figyelmesebbé a minket körülvevő világ szépségei iránt. Ez a szemlélet ma is érvényes: a rohanó hétköznapokban könnyen elfelejtjük, milyen ritka és értékes ajándék maga az élet."
+    }
+  ]
+}

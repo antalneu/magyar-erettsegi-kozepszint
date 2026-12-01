@@ -1,0 +1,449 @@
+[
+ {
+  "id": "csokonai-vitez-mihaly--a-remenyhez",
+  "author": "csokonai-vitez-mihaly",
+  "title": "A Reményhez",
+  "published": "1803 (MEK-kiadás szerinti keltezés); kötetben: Lilla, 1805",
+  "genre": "dal, gondolati-szerelmi vers",
+  "theme": "A csalfa Remény megszólítása; a Lilla-szerelem boldog múltja és a csalódott jelen; búcsú az álmoktól és Lillától.",
+  "structure": "Négy, egyenként 16 soros versszak; keretes (megszólítás – búcsú), belül múlt (virágos kert) – jelen (hervadás, tél) ellentét.",
+  "keys": [
+   "stílusszintézis: klasszicista megszólítás, rokokó képek, szentimentális fájdalom",
+   "múlt–jelen ellentét",
+   "virág- és kertmetaforák",
+   "lemondás, halálsejtelem"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vs180302.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--tartozkodo-kerelem",
+  "author": "csokonai-vitez-mihaly",
+  "title": "Tartózkodó kérelem",
+  "published": "1803 (MEK-kiadás szerinti keltezés)",
+  "genre": "dal (szerelmi dal)",
+  "theme": "A szerelmes udvarló gáláns, szemérmes kérése a szeretett lányhoz.",
+  "structure": "Rövid, rímes, dallamos sorokból álló versszakok; a szerelem tüzét és sebét a lány gyógyíthatja.",
+  "keys": [
+   "rokokó játékosság",
+   "virágmetafora (tulipánt)",
+   "zeneiség",
+   "memoriter"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vs180301.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--az-estve",
+  "author": "csokonai-vitez-mihaly",
+  "title": "Az estve",
+  "published": "1792 és 1794 (két változat a MEK-kiadásban)",
+  "genre": "filozófiai (gondolati) költemény",
+  "theme": "Az esti táj idillje és a természet egyenlőségével szemben az emberi társadalom igazságtalansága; a magántulajdon bírálata.",
+  "structure": "Két fő rész: tájleírás → elmélkedés, társadalombírálat.",
+  "keys": [
+   "Rousseau hatása",
+   "természet és civilizáció",
+   "leírás → elmélkedés szerkezet"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vers_a-d.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--a-tihanyi-ekhohoz",
+  "author": "csokonai-vitez-mihaly",
+  "title": "A tihanyi Ekhóhoz",
+  "published": "1803 (MEK-kiadás szerinti keltezés)",
+  "genre": "dal, elégikus magány-vers",
+  "theme": "Az elhagyott, magányos ember a tihanyi visszhanghoz fordul panaszával; menekülés a természetbe.",
+  "structure": "Rövid sorú, dallamos, rímes versszakok; megszólítás, panasz, a menekülés vágyképe.",
+  "keys": [
+   "szentimentalizmus",
+   "magány és természet",
+   "visszhang mint egyetlen társ",
+   "Lilla elvesztése, társadalombírálat"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vs180302.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--dorottya",
+  "author": "csokonai-vitez-mihaly",
+  "title": "Dorottya, vagyis a dámák diadalma a fársángon",
+  "published": "1804 (Nagyvárad)",
+  "genre": "komikus eposz",
+  "theme": "Egy farsangi bál „háborúja”: a férjhez menni vágyó vénkisasszonyok (Dorottya és társai) harca; a nemesi társaság divatmajmolásának gúnyolása.",
+  "structure": "Négy részre tagolt, eposzi kellékekkel (invokáció, seregszemle, csodás elemek, csata) dolgozó verses mű.",
+  "keys": [
+   "eposzparódia",
+   "társadalombírálat",
+   "humor"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/dorottya.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--konstancinapoly",
+  "author": "csokonai-vitez-mihaly",
+  "title": "Konstancinápoly",
+  "published": "1790 és 1794 (két változat a MEK-kiadásban)",
+  "genre": "filozófiai (gondolati) költemény",
+  "theme": "A város leírásán keresztül a vallási türelmetlenség, a babona és a fanatizmus bírálata.",
+  "structure": "Leíró részből kibontakozó gondolati-szatirikus vers.",
+  "keys": [
+   "felvilágosodás eszméi",
+   "vallási türelem",
+   "leírás és bírálat"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vers_e-z.htm"
+ },
+ {
+  "id": "csokonai-vitez-mihaly--szerelemdal-a-csikoboros-kulacshoz",
+  "author": "csokonai-vitez-mihaly",
+  "title": "Szerelemdal a csikóbőrös kulacshoz",
+  "published": "1802 (MEK-kiadás szerinti keltezés)",
+  "genre": "bordal (humoros dal)",
+  "theme": "A kulacs mint „szerelmes” humoros megszólítása; a bor és a vidámság dicsérete.",
+  "structure": "Népies, dalszerű strófák, a szerelmes vers paródiája.",
+  "keys": [
+   "népiesség",
+   "humor, paródia",
+   "anakreóni hagyomány"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00636/html/vers_e-z.htm"
+ },
+ {
+  "id": "kazinczy-ferenc--tovisek-es-viragok",
+  "author": "kazinczy-ferenc",
+  "title": "Tövisek és virágok",
+  "published": "1811",
+  "genre": "epigrammagyűjtemény",
+  "theme": "Irodalmi-kritikai epigrammák a kor íróiról és az irodalmi ízlésről; a nyelvújítás és a klasszicista ízlés programja.",
+  "structure": "Rövid, csattanós epigrammák gyűjteménye.",
+  "keys": [
+   "nyelvújítás",
+   "irodalmi kritika",
+   "klasszicizmus"
+  ],
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ferenc_Kazinczy"
+ },
+ {
+  "id": "berzsenyi-daniel--a-magyarokhoz",
+  "author": "berzsenyi-daniel",
+  "title": "A magyarokhoz („Romlásnak indult…”)",
+  "published": "végleges forma: 1810",
+  "genre": "óda (hazafias óda)",
+  "theme": "A dicső, erős régi magyarság és az erkölcsileg romló jelen ellentéte; a romlás belső okai; a sors forgandósága.",
+  "structure": "Időmértékes antik strófák; múlt – jelen szembeállítás, erkölcsi intés, általánosító zárlat.",
+  "keys": [
+   "múlt–jelen ellentét",
+   "erkölcsbíró beszélő",
+   "klasszicizmus",
+   "nemzeti sors"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/17.html"
+ },
+ {
+  "id": "berzsenyi-daniel--a-kozelito-tel",
+  "author": "berzsenyi-daniel",
+  "title": "A közelítő tél",
+  "published": "1804 után",
+  "genre": "elégia",
+  "theme": "Az őszi táj hervadása mint az élet és a fiatalság elmúlásának képe.",
+  "structure": "Időmértékes antik strófák (három hosszabb sor + rövid zárósor); tájleírás → az emberi elmúlás tudata.",
+  "keys": [
+   "elmúlás, mulandóság",
+   "tagadások, hiány",
+   "antik és rokokó elemek (Zephyr, labyrinth)",
+   "memoriter"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mek.oszk.hu/17900/17911/17911.pdf"
+ },
+ {
+  "id": "berzsenyi-daniel--osztalyreszem",
+  "author": "berzsenyi-daniel",
+  "title": "Osztályrészem",
+  "published": "Versei, 1813 (kötetben)",
+  "genre": "óda (Horatius-i óda)",
+  "theme": "A sors adta szerény, nyugodt élet vállalása; a megelégedés mint erény.",
+  "structure": "Időmértékes strófák; a vágyak lecsendesítése, a jelen elfogadása.",
+  "keys": [
+   "Horatius-i arany középszer",
+   "megelégedés",
+   "klasszicizmus"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/17.html"
+ },
+ {
+  "id": "berzsenyi-daniel--fohaszkodas",
+  "author": "berzsenyi-daniel",
+  "title": "Fohászkodás",
+  "published": "Versei, 1813 (kötetben)",
+  "genre": "óda (filozófiai-vallásos óda)",
+  "theme": "A világ rendjében megnyilvánuló, felvilágosult (deista) istenkép; a hit nyugalma.",
+  "structure": "Időmértékes strófák; megszólítás, a teremtett világ rendjének csodálata, bizalom.",
+  "keys": [
+   "deizmus",
+   "felvilágosodás",
+   "istenkép"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mek.oszk.hu/17900/17911/17911.pdf"
+ },
+ {
+  "id": "kolcsey-ferenc--himnusz",
+  "author": "kolcsey-ferenc",
+  "title": "Hymnus (Himnusz) – A magyar nép zivataros századaiból",
+  "published": "írta: Cseke, 1823. január 22.; megjelent: Aurora, 1829",
+  "genre": "himnusz (imádság), szerepvers",
+  "theme": "Ima a nemzetért: Isten áldásának és szánalmának kérése; a dicső múlt ajándékai és a bűnökért kapott csapások.",
+  "structure": "Nyolc versszak, keretes szerkezet (áldáskérés – szánalomért esedezés); múlt ajándékai → csapások → esedezés.",
+  "keys": [
+   "bűn és bűnhődés",
+   "múlt–jelen",
+   "keretes szerkezet",
+   "Erkel Ferenc zenéje 1844",
+   "memoriter"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mki.gov.hu/en/hirek-en/evfortulok-en/on-this-day-in-1823-ferenc-kolcsey-wrote-his-poem-the-national-anthem"
+ },
+ {
+  "id": "kolcsey-ferenc--huszt",
+  "author": "kolcsey-ferenc",
+  "title": "Huszt",
+  "published": "1831",
+  "genre": "epigramma",
+  "theme": "A huszti vár romjainál megjelenő szellem a múltba merengés helyett a jelen cselekvő munkájára szólít fel.",
+  "structure": "Disztichonok; helyzetkép (romok, éj) → a rémalak intelme → csattanó: „Hass, alkoss, gyarapíts”.",
+  "keys": [
+   "reformkori program",
+   "múlt helyett jövő",
+   "disztichon",
+   "memoriter"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://kme.org.ua/wp-content/uploads/2024/09/szoveggyujtemeny_a-19.-sz.-magyar-irodalma.pdf"
+ },
+ {
+  "id": "kolcsey-ferenc--vanitatum-vanitas",
+  "author": "kolcsey-ferenc",
+  "title": "Vanitatum vanitas",
+  "published": "1823",
+  "genre": "gondolati (filozófiai) vers",
+  "theme": "A Prédikátor könyvének gondolata: minden hiábavalóság; ironikus, kiábrándult világkép.",
+  "structure": "Példák sora a történelem és a műveltség nagyjairól, amelyek mind a hiábavalóság tételét igazolják.",
+  "keys": [
+   "pesszimizmus",
+   "irónia",
+   "bibliai hagyomány"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/16.html"
+ },
+ {
+  "id": "kolcsey-ferenc--zrinyi-masodik-eneke",
+  "author": "kolcsey-ferenc",
+  "title": "Zrínyi második éneke",
+  "published": "1838",
+  "genre": "gondolati-nemzeti vers",
+  "theme": "A nemzethalál víziója: a nemzet belső romlása és pusztulásának félelme.",
+  "structure": "Látomásos, sötét hangvételű gondolati vers a nemzet sorsáról.",
+  "keys": [
+   "nemzethalál",
+   "reformkori kétség",
+   "pesszimizmus"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://kme.org.ua/wp-content/uploads/2024/09/szoveggyujtemeny_a-19.-sz.-magyar-irodalma.pdf"
+ },
+ {
+  "id": "kolcsey-ferenc--parainesis",
+  "author": "kolcsey-ferenc",
+  "title": "Parainesis Kölcsey Kálmánhoz",
+  "published": "megjelent: 1837",
+  "genre": "intelem (értekező próza)",
+  "theme": "Erkölcsi útmutatás unokaöccsének: a haza és az emberiség szolgálata, az erény; a hírnév hajszolásának hiúsága.",
+  "structure": "Tematikus fejezetekre tagolt, megszólító, tanító próza.",
+  "keys": [
+   "hazaszeretet és emberiség",
+   "erény",
+   "nevelés"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://www.mek.oszk.hu/06000/06028/index.phtml"
+ },
+ {
+  "id": "dante-alighieri--isteni-szinjatek",
+  "author": "dante-alighieri",
+  "title": "Isteni színjáték",
+  "published": "kb. 1308 előtt kezdte, 1321-ben fejezte be",
+  "genre": "elbeszélő költemény (allegorikus túlvilági vízió)",
+  "theme": "A bűnben tévelygő ember túlvilági útja a Pokolból a Purgatóriumon át a Paradicsomba; a lélek megtisztulása.",
+  "structure": "Három rész (Pokol, Purgatórium, Paradicsom), 1+33+33+33 = 100 ének, tercina; vezetők: Vergilius, Beatrice; cselekményidő: 1300 húsvétja (az út nagycsütörtök éjjelén kezdődik).",
+  "keys": [
+   "allegória",
+   "számszimbolika (3, 100)",
+   "út-toposz",
+   "Babits Mihály fordítása (közkincs)"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://www.britannica.com/biography/Dante-Alighieri/The-Divine-Comedy"
+ },
+ {
+  "id": "francesco-petrarca--daloskonyv",
+  "author": "francesco-petrarca",
+  "title": "Daloskönyv (Canzoniere)",
+  "published": "1330-tól haláláig (1374) dolgozott rajta",
+  "genre": "lírai versgyűjtemény (szonettek, canzonék stb.)",
+  "theme": "A Laura iránti szerelem és a szerelem ellentmondásos érzéseinek elemzése, Laura halála utáni gyász.",
+  "structure": "366 vers; uralkodó formája a szonett.",
+  "keys": [
+   "szonett",
+   "eszményített nő",
+   "lélekelemzés",
+   "humanizmus"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://www.britannica.com/art/Italian-literature/Petrarch-1304-74"
+ },
+ {
+  "id": "giovanni-boccaccio--dekameron",
+  "author": "giovanni-boccaccio",
+  "title": "Dekameron",
+  "published": "1348–1353",
+  "genre": "novellagyűjtemény",
+  "theme": "Szerelem, szerencse (Fortuna), ész és ravaszság; az evilági élet sokszínűsége.",
+  "structure": "Keretes szerkezet: 7 fiatal nő és 3 fiatal férfi a pestis elől vidéki villába menekül; tíz nap alatt 100 novella; minden nap egy „király” vagy „királynő” szabja meg a témát.",
+  "keys": [
+   "novella műfaja",
+   "kerettörténet",
+   "reneszánsz emberkép",
+   "Federigo sólyma (V, 9)"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Decameron"
+ },
+ {
+  "id": "francois-villon--nagy-testamentum",
+  "author": "francois-villon",
+  "title": "Nagy testamentum (Le Testament)",
+  "published": "1461–1462",
+  "genre": "verses „végrendelet”, balladákkal",
+  "theme": "Szegénység, bűn, halál és mulandóság; ironikus hagyakozás barátokra és ellenségekre.",
+  "structure": "Nyolcsoros strófák sora, közbeiktatott balladákkal (pl. *Ballada a hajdani hölgyekről*).",
+  "keys": [
+   "késő középkor",
+   "vanitas, halál",
+   "irónia",
+   "ballada (francia versforma)"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Villon"
+ },
+ {
+  "id": "miguel-de-cervantes--don-quijote",
+  "author": "miguel-de-cervantes",
+  "title": "Don Quijote",
+  "published": "I. rész 1605, II. rész 1615",
+  "genre": "regény",
+  "theme": "A lovagregényektől megzavarodott nemes kóbor lovagként indul útnak; képzelet és valóság, eszmény és józanság ütközése.",
+  "structure": "Két részből álló, epizódokra épülő kalandregény; főszereplők: Don Quijote és fegyverhordozója, Sancho Panza.",
+  "keys": [
+   "lovagregény-paródia",
+   "első modern regény",
+   "út-toposz",
+   "eszmény és valóság"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Don_Quixote"
+ },
+ {
+  "id": "voltaire--candide",
+  "author": "voltaire",
+  "title": "Candide, avagy az optimizmus",
+  "published": "1759",
+  "genre": "filozófiai regény (kisregény), szatíra",
+  "theme": "A „lehetséges világok legjobbika” optimista tanának cáfolata a hős szerencsétlenségeinek sorozatával.",
+  "structure": "Kalandos, pikareszk utazás; szereplők: Candide, Pangloss mester, Kunigunda; zárlat: „műveljük kertünket”.",
+  "keys": [
+   "felvilágosodás",
+   "szatíra, irónia",
+   "optimizmus bírálata",
+   "lisszaboni földrengés (1755)"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Candide"
+ },
+ {
+  "id": "johann-wolfgang-goethe--werther",
+  "author": "johann-wolfgang-goethe",
+  "title": "Az ifjú Werther szenvedései",
+  "published": "1774",
+  "genre": "levélregény",
+  "theme": "Az érzékeny fiatalember reménytelen szerelme a jegyes Charlotte iránt, amely öngyilkossághoz vezet.",
+  "structure": "Werther levelei (főként barátjához, Wilhelmhez), a végén egy „kiadó” közlésével.",
+  "keys": [
+   "szentimentalizmus",
+   "Sturm und Drang",
+   "érzékeny, magányos hős",
+   "hatása: Kármán József: Fanni hagyományai"
+  ],
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther"
+ }
+]

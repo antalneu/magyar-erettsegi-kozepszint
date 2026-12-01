@@ -1,0 +1,152 @@
+{
+  "id": "ny-stilus",
+  "goals": [
+    "Meghatározod egy szöveg stílusrétegét a forrás, a műfaj és a cél alapján, és két jellemzőjét szövegbeli példával igazolod.",
+    "Megadsz két rokon értelmű szót egy szövegbeli szó helyett úgy, hogy a csere után a mondat jelentése ne változzon.",
+    "Eldöntöd egy szópárról, hogy többjelentésű szó, homonima, szinonima vagy hasonló alakú szópár, és megindokolod.",
+    "Megkülönbözteted az állandó és az alkalmi stílusértéket, és megnevezed egy szöveghely stílusárnyalatát és hatását.",
+    "Elkerülöd a gyakori szótévesztéseket (egyelőre – egyenlőre, helység – helyiség, fáradság – fáradtság) a saját szövegedben."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Stílusréteg-kérdésnél a szöveg két jellemzőjét kérik. Melyik válasz ér biztosan pontot?",
+      "options": [
+        "„Szakszavak” – egyetlen szóval, további magyarázat nélkül.",
+        "„Érdekes, jól olvasható” – a saját benyomásod a szövegről.",
+        "„Szakszó, pl. paradigmaváltás” – jellemző szövegbeli példával.",
+        "„Hosszú mondatok” – bármely szövegre igaz általános jellemző."
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint a jellemző mellé mindig szövegbeli példát kell írni, így biztos a pont. Az általános vagy példa nélküli válasz kockázatos.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mi különbözteti meg az alkalmi stílusértéket az állandótól?",
+      "options": [
+        "Csak a szövegkörnyezet adja, a szóhoz magához nem tapad.",
+        "A szótár mindig minősítéssel jelöli, például biz vagy rég.",
+        "Csak régies és tájnyelvi szavaknak lehet ilyen értéke.",
+        "Szövegkörnyezet nélkül, önmagában is érezhető a szón."
+      ],
+      "answer": 0,
+      "explain": "Az állandó stílusérték a szóhoz tapad, és a szótár jelöli. Az alkalmit csak az adott szövegkörnyezet adja.",
+      "basis": "oneMinute[1]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Melyik példa többjelentésű szó, és nem homonima?",
+      "options": [
+        "vár: várakozik – erődítmény",
+        "ég: lángol – égbolt",
+        "sír: zokog – sírhely",
+        "fej: testrész – a szög feje"
+      ],
+      "answer": 3,
+      "explain": "A fej jelentései összefüggnek, ezért többjelentésű szó. A vár, az ég és a sír jelentései között nincs összefüggés: ezek homonimák.",
+      "basis": "concepts[6], concepts[7]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Melyik szópár egymást feltételező, viszonyító ellentét?",
+      "options": [
+        "meleg – hideg",
+        "eladó – vevő",
+        "nyitva – zárva",
+        "fáradság – fáradtság"
+      ],
+      "answer": 1,
+      "explain": "Az eladó és a vevő feltételezik egymást. A meleg – hideg fokozatos, a nyitva – zárva kizáró ellentét, a fáradság – fáradtság pedig hasonló alakú szópár.",
+      "basis": "concepts[9]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Hogyan adod meg egy szólás (pl. dobra ver) jelentését a módszer szerint?",
+      "options": [
+        "A szólás szavait egyenként, szó szerinti jelentésükben magyarázod.",
+        "Megadod, melyik stílusrétegbe tartozik, és mi a stílusértéke.",
+        "A képes jelentést írod le köznyelvi, egyértelmű megfogalmazással.",
+        "A szólást egy másik, hasonlóan képes kifejezéssel helyettesíted."
+      ],
+      "answer": 2,
+      "explain": "A módszer szerint szólásnál a képes jelentést kell megadni köznyelvi, egyértelmű szavakkal (pl. nyilvánosságra hoz).",
+      "basis": "method (B) 4."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A vulkánról szóló példaszövegben mi igazolja az ok–okozati összefüggést mint jellemzőt?",
+      "options": [
+        "A szilíciumban gazdag, sűrű magma robbanásos kitörést okoz.",
+        "A magma, a láva és a földköpeny szakszavak sűrű használata.",
+        "A tárgyszerű, érzelemmentes kijelentő mondatok sora.",
+        "A névszói szerkezetek, például „a kitörés jellege”."
+      ],
+      "answer": 0,
+      "explain": "Az ok–okozatot a szilíciumtartalom és a robbanásos kitörés kapcsolata mutatja. A többi opció más jellemzők (szakszavak, tárgyszerűség, névszói jelleg) példája.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Miért többjelentésű szó a lap a kidolgozott példában (papírlap – újság – a tűzhely lapja)?",
+      "options": [
+        "Jelentései között nincs összefüggés, és más a szófajuk.",
+        "Hangalakja egy hanggal tér el egy másik szó alakjától.",
+        "Minden mondatban felcserélhető egy rokon értelmű szóval.",
+        "Jelentéseiben közös a ‘vékony, sík’ jelentéselem."
+      ],
+      "answer": 3,
+      "explain": "A lap jelentései összefüggnek, mert mindegyikben benne van a ‘vékony, sík’ elem. Az összefüggés hiánya a homonimára lenne jellemző.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "„A szöveg stílusrétege bizalmas.” Mi a hiba ebben a mondatban?",
+      "options": [
+        "Nincs hiba: a bizalmas az öt fő stílusréteg egyike.",
+        "A bizalmas hangulati minőség, azaz árnyalat, nem réteg.",
+        "A bizalmas helyett familiáris réteget kellene írni.",
+        "A bizalmas réteg csak hivatalos szövegben fordul elő."
+      ],
+      "answer": 1,
+      "explain": "A lecke szerint a bizalmas stílusárnyalat, vagyis hangulati minőség. A stílusrétegek: társalgási, tudományos, hivatalos, publicisztikai, szépirodalmi.",
+      "basis": "mistakes[4]"
+    },
+    {
+      "step": 4,
+      "id": "s4b",
+      "q": "Melyik mondatban helyes a szóhasználat?",
+      "options": [
+        "A tanári egy tágas helység az emeleten.",
+        "Egyenlőre még nem jött meg a válasz.",
+        "A falu egy kis helység a hegyek között.",
+        "Nem kímélte a fáradtságot a munkában."
+      ],
+      "answer": 2,
+      "explain": "A helység települést jelent, ezért a falura helyes. A teremre helyiség, a most még jelentésre egyelőre, az erőfeszítésre fáradság kellene.",
+      "basis": "mistakes[5]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Hogyan jelöli az értelmező szótár a homonimákat?",
+      "options": [
+        "külön címszóval, indexszámmal",
+        "egy címszó alatt, számozott jelentésekkel",
+        "stílusminősítéssel, például vál vagy biz",
+        "dőlt betűs példamondatok sorával"
+      ],
+      "answer": 0,
+      "explain": "A homonimák külön címszót és indexszámot kapnak (vár¹, vár²). Egy címszó alatti számozott jelentés a többjelentésű szóra jellemző.",
+      "basis": "summary[5], concepts[7]"
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "id": "ny-nyelv-tarsadalom",
+  "title": "Ember és nyelvhasználat: jelek, nyelvváltozatok, nyelvi norma",
+  "topic": "ny-t3",
+  "overview": {
+    "goal": "Megérted, hogyan függ össze a nyelv és a gondolkodás, mitől jelrendszer a nyelv, és milyen jelek működnek a nem nyelvi közlésben. Áttekinted anyanyelvünk **rétegződését**: a köznyelvet, a nyelvjárásokat, a csoport- és rétegnyelveket (szaknyelv, szleng, argó…), a **nyelvi norma** szerepét és az egynyelvű szótárakat.\n\nMegismered a **magyarországi nemzetiségek** nyelvhasználatát, a **magyar nyelv helyzetét a Kárpát-medencében** (kétnyelvűség, kontaktusjelenségek, nyelvi identitás), végül a nyelvi tervezés, a nyelvpolitika és a **nyelvművelés** feladatait. A nyelvújítás és a nyelvtörténeti háttér a [[ny-nyelvtortenet]], a szótártípusok és stílusrétegek a [[ny-stilus]] leckében találhatók.",
+    "examUse": "**Szóbeli:** a 3. témakörből 2–4 tétel szerepel a nyelvi tételsorban – tipikus címek: nyelvváltozatok (köznyelv, nyelvjárás, csoportnyelvek), a nyelv mint jelrendszer, a magyar nyelv a Kárpát-medencében, nyelvművelés.\n\nA tétellap gyakran **egy rövid szöveget, táblázatot vagy térképet** ad (pl. nyelvjárási szöveg, szlenges beszélgetés, kétnyelvű tábla), amelyet elemezni kell – a felelet akkor jó, ha a fogalmakat a melléklet példáin mutatod be.\n\n**Írásbeli, I. feladatlap:** a szövegértési részben a stílus- és szóhasználati kérdések (szleng, tájszó, idegen szó, szakszó felismerése, köznyelvi átfogalmazás) e témakör tudására épülnek; az útmutatók egyes feladatoknál kifejezetten jelzik, hogy szlenges vagy szólásszerű megfogalmazás is elfogadható – vagyis a nyelvváltozatok tudatos kezelése vizsgaszempont.",
+    "prereq": [
+      "ny-kommunikacio"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "nyelv és gondolkodás",
+      "def": "A nyelv a gondolkodás és a megismerés eszköze: fogalmakat alkotunk vele, osztályozzuk a világot, és a tudást nemzedékről nemzedékre adjuk át. Minden nyelv **másként osztja fel a valóságot** (a magyar *fa* szónak angolul a *tree* és a *wood* is megfelelhet; a magyar külön szót használ a *bátyámra* és az *öcsémre*). A **nyelvi relativitás** (Sapir–Whorf-hipotézis) szerint a nyelv befolyásolja, hogyan észleljük és gondoljuk el a világot. Az **erős változatot** (a nyelv meghatározza, sőt korlátozza a gondolkodást) ma nem fogadja el a tudomány; a **gyenge változat** (a nyelv bizonyos mértékig befolyásolja a figyelmet, a kategorizálást) mellett vannak kísérleti érvek."
+    },
+    {
+      "term": "jel",
+      "def": "Érzékelhető dolog vagy jelenség, amely **önmagán túl valami másra utal**, és ezt valaki jelként értelmezi. A jel két oldala Ferdinand de Saussure szerint: a **jelölő** (a hangalak, a jeltest, pl. a *ló* hangsor) és a **jelölt** (a fogalom, amelyet felidéz). A nyelvi jelre jellemző az **önkényesség (konvencionalitás)**: a hangalak és a jelentés kapcsolata megállapodáson alapul, ezért mondjuk ugyanarra a fogalomra, hogy *ló*, *Pferd*, *horse*. Kivétel részben a hangutánzó szavak csoportja (*kakukk, csobog*)."
+    },
+    {
+      "term": "jeltípusok: index, ikon, szimbólum",
+      "def": "Charles S. Peirce felosztása szerint a jel és a jelölt kapcsolata háromféle lehet. **Index (tünet):** természetes, ok–okozati vagy érintkezési kapcsolat – a füst a tűz, a láz a betegség, a lábnyom az áthaladás jele. **Ikon (képmás):** hasonlóságon alapul – fénykép, térkép, piktogram, hangutánzó szó. **Szimbólum (megállapodásos jel):** a kapcsolat konvención alapul – a betűk, a szavak, a KRESZ-táblák többsége, a zászló. A nyelvi jelek döntő többsége szimbólum. (A jeltípusok részletes ismerete emelt szintű anyag, de a jelrendszer-tétel kifejtéséhez középszinten is hasznos.)"
+    },
+    {
+      "term": "nyelvi és nem nyelvi jelrendszerek",
+      "def": "A **jelrendszer** jelek és a használatukat meghatározó szabályok összessége. A **nyelv** a legösszetettebb jelrendszer: kis számú elemből (hangok, betűk) végtelen számú új közlés hozható létre, és a nyelvvel a nyelvről is beszélhetünk. **Nem nyelvi jelrendszerek:** közlekedési táblák, Morse-ábécé, kottaírás, matematikai jelek, zászlójelek, piktogramok, a Braille-írás, valamint a testbeszéd (gesztus, mimika, testtartás, térköz – ld. [[ny-kommunikacio]]). A **jelnyelvek** (a siketek nyelvei) önálló, teljes értékű nyelvek, saját nyelvtannal."
+    },
+    {
+      "term": "nyelvváltozat, köznyelv, nyelvi norma",
+      "def": "Egy nyelv nem egységes: **földrajzi (regionális)** és **társadalmi** szempontból is változatokra tagolódik. A **köznyelv** (standard) a nemzeti nyelv **legszélesebb körben használt, szabályozott** változata, amelyet az iskola tanít, a média, a közélet és a tudomány használ; **írott formája az irodalmi nyelv**, beszélt formája a **beszélt köznyelv**. A **regionális köznyelv** a köznyelv tájanként színezett változata (pl. jellegzetes hangejtéssel). A **nyelvi norma** a közösség által elfogadott, „helyesnek” tartott nyelvhasználati szokásrend; nem egyetlen merev szabály, hanem **helyzetfüggő**: ami a baráti beszélgetésben természetes, egy hivatalos levélben normasértő lehet."
+    },
+    {
+      "term": "nyelvjárás és a nyelvjárási régiók",
+      "def": "A **nyelvjárás (dialektus)** egy földrajzi területhez kötődő, főként **beszélt** nyelvváltozat, amely **hangtani** (pl. ö-zés: *köröszt*; í-zés: *níz*), **alaktani** (pl. *hová?* kérdésre *-nál/-nél* a *-hoz/-hez* helyett: *elmegyek a szomszédnál*) és **szókészleti** (tájszavak: *pityóka* ’burgonya’, *kukorica* helyett *tengeri*) jegyekben tér el a köznyelvtől. A nyelvjárás **nem „hibás” vagy „romlott” nyelv**, hanem szabályos, a köznyelvvel egyenértékű rendszer. A magyar nyelvterület **tíz nyelvjárási régiója** (Juhász Dezső felosztása): nyugat-dunántúli, közép-dunántúli–kisalföldi, dél-dunántúli, dél-alföldi, palóc, Tisza–Körös-vidéki, északkeleti, mezőségi, székely és moldvai (csángó) régió. A tudatos beszélő **kétnyelvjárású**: helyzettől függően váltani tud a nyelvjárás és a köznyelv között."
+    },
+    {
+      "term": "csoportnyelvek és rétegnyelvek",
+      "def": "A társadalmi tagolódás nyelvváltozatai. **Szaknyelvek:** egy szakma, tudomány pontos szókincse (orvosi, jogi, informatikai nyelv – *diagnózis, fellebbezés, szerver*). **Hobbinyelvek:** szabadidős tevékenységhez kötődnek (horgász-, vadász-, sport-, játékosnyelv). **Szleng:** főként fiatalok, zárt csoportok laza, divatos, gyorsan változó, érzelmileg telített szókincse (*csóró, gáz, para, szívás*); célja a csoporthoz tartozás kifejezése és a játékos, expresszív beszéd. **Diáknyelv:** a szleng iskolai változata (*puska, karó, bukta*). **Argó (tolvajnyelv):** eredetileg a társadalom peremén élő, bűnözői csoportok titkosító nyelve (*zsaru, sitt, lóvé* – ezek egy része ma már a köznyelvi szlengbe is átkerült). A tankönyvek felosztása eltér: van, ahol a szak- és hobbinyelveket **rétegnyelvnek**, a szlenget, argót, diáknyelvet **csoportnyelvnek** nevezik; a lényeg, hogy e változatok **nem területhez, hanem társadalmi csoporthoz, foglalkozáshoz, életkorhoz, érdeklődéshez** kötődnek, és a **köznyelv szókincsét egészítik ki** (saját nyelvtanuk nincs)."
+    },
+    {
+      "term": "egynyelvű szótárak",
+      "def": "A nyelvváltozatok tudatos használatát szótárak segítik: **értelmező szótár** (a szavak jelentése, stílusminősítése – *Magyar értelmező kéziszótár*), **szinonimaszótár**, **helyesírási szótár**, **tájszótár** (a nyelvjárási szavak gyűjteménye), **etimológiai (szófejtő) szótár**, **idegen szavak szótára**, **szleng- és szakszótárak**. A szótárak stílusminősítései (pl. *táj*, *biz*, *szleng*, *rég*, *vál*) a norma leírását is szolgálják. Részletesen: [[ny-stilus]]."
+    },
+    {
+      "term": "nemzetiségek nyelvhasználata Magyarországon",
+      "def": "A nemzetiségek jogairól szóló **2011. évi CLXXIX. törvény** a következő nemzetiségi nyelveket ismeri el: **bolgár, görög, horvát, lengyel, német, örmény, roma (romani és beás), román, ruszin, szerb, szlovák, szlovén, ukrán** – vagyis **13 nemzetiséget**. A törvény biztosítja az anyanyelv használatát a magánéletben és a hivatalos eljárásokban, az anyanyelvű vagy kétnyelvű oktatást, az anyanyelvű névhasználatot, bizonyos arányú nemzetiségi lakosság esetén a **kétnyelvű helységnévtáblákat** és hivatalos nyomtatványokat, valamint a közmédiában a nemzetiségi nyelvű műsorokat. A nemzetiségi közösségek többsége **kétnyelvű**, és sok helyen erős a **nyelvcsere** (a fiatalabb nemzedékek a magyarra váltanak)."
+    },
+    {
+      "term": "a magyar nyelv a Kárpát-medencében, kétnyelvűség",
+      "def": "Az első világháborút lezáró trianoni békeszerződés (1920) után jelentős magyar közösségek kerültek a szomszédos államokba: **Szlovákia** (Felvidék), **Ukrajna** (Kárpátalja), **Románia** (Erdély, Partium, Bánság), **Szerbia** (Vajdaság), **Horvátország**, **Szlovénia** (Muravidék), **Ausztria** (Őrvidék/Burgenland); Moldvában élnek a csángók. A kisebbségi magyarok jelentős része **kétnyelvű**: a magyart és az államnyelvet is használja. A **kétnyelvűség** két nyelv mindennapi, váltakozó használatának képessége – a nyelvtudás szintjétől függetlenül. Következményei a **kontaktusjelenségek**: **kölcsönszavak** az államnyelvből, **tükörfordítások** (az erdélyi *iskolacsoport* ’iskolaközpont’ a román *grup școlar*, a *balesetet csinál* a román *face accident* mintájára), valamint a **kódváltás** (nyelvváltás egy beszélgetésen belül). Ezek nem „hibák”, hanem a kétnyelvű helyzet természetes velejárói; a határon túli magyar nyelvváltozatok a magyar nyelv egyenrangú részei."
+    },
+    {
+      "term": "nyelvi identitás és nyelvi sokszínűség",
+      "def": "A **nyelvi identitás** az a tudat, hogy egy nyelvhez, nyelvközösséghez tartozunk; a nemzeti, regionális (nyelvjárási) és csoportidentitás része. Kisebbségi helyzetben a nyelv megőrzése az identitás megőrzésének egyik legfontosabb eszköze. Ha egy közösség fokozatosan feladja anyanyelvét a többségi nyelv javára, **nyelvcseréről** beszélünk. A **nyelvi sokszínűség** a nyelvek és nyelvváltozatok gazdagsága; megőrzése kulturális érték – ezt szolgálják a kisebbségi nyelvi jogok, az anyanyelvi oktatás és a nyelvjárások megbecsülése."
+    },
+    {
+      "term": "nyelvi tervezés, nyelvpolitika, nyelvművelés",
+      "def": "A **nyelvpolitika** az állam vagy intézmények döntései egy nyelv(ek) helyzetéről, használatáról (pl. hivatalos nyelv, kisebbségi nyelvi jogok, oktatási nyelv). A **nyelvi tervezés** ennek gyakorlati megvalósítása: a nyelv **státuszának** (hol, milyen szerepben használják) és **korpuszának** (szókincs, helyesírás, szaknyelvek fejlesztése) alakítása. A **nyelvművelés** a nyelvhasználat tudatos ápolása, a nyelvi kultúra fejlesztése. Magyarországon nagy hagyománya van: a nyelvújítás után Szarvas Gábor **1872-ben** ortológus (a nyelvújítás túlzásait és az idegenszerűségeket bíráló) szellemben indította el a **Magyar Nyelvőr** folyóiratot. A **mai nyelvművelés** kevésbé tiltó-javító, inkább **tanácsadó, ismeretterjesztő**: a helyzethez illő nyelvhasználatot, a nyelvi tudatosságot és a nyelvváltozatok elfogadását hangsúlyozza; feladata az új jelenségek (idegen szavak, internetes nyelvhasználat, szaknyelvek) értelmezése is."
+    }
+  ],
+  "method": "**A) Nyelvváltozat azonosítása egy szövegben (szóbeli melléklet, I. feladatlap)**\n\n1. **Kik beszélnek, milyen helyzetben?** (életkor, csoport, foglalkozás, táj, hivatalos – baráti helyzet)\n2. **Gyűjts nyelvi jegyeket** a szövegből szintenként:\n   - **hangtani** (ö-zés, í-zés, zártabb vagy nyíltabb e-k, rövidülés) → nyelvjárás?\n   - **alaktani** (eltérő ragok, igeragozás) → nyelvjárás?\n   - **szókészleti** (tájszó, szakszó, szleng, argó, idegen szó) → melyik változat?\n3. **Nevezd meg a változatot**, és **indokold** legalább két-három példával.\n4. **Értékelj a helyzet szempontjából:** illik-e a változat a beszédhelyzethez? (Pl. szleng egy baráti üzenetben rendben van, egy hivatalos levélben stílustörés.)\n5. Ha átfogalmazást kérnek: **köznyelvi megfelelőt** adj, amely a jelentést és a szófajt is megtartja.\n\n**B) A „jel és jelrendszer” tétel felépítése**\n\n1. A jel definíciója (érzékelhető + valamire utal + értelmezik).\n2. A nyelvi jel kettős oldala (jelölő–jelölt) és önkényessége, példával (*ló – Pferd – horse*).\n3. Jeltípusok példákkal (index – ikon – szimbólum).\n4. Nyelvi és nem nyelvi jelrendszerek összevetése (mitől különleges a nyelv: végtelen újrakombinálhatóság, a nyelvről is lehet vele beszélni).\n5. Kapcsolás a melléklethez (pl. piktogramok, KRESZ-tábla, emoji).\n\n**C) Kisebbségi nyelvhasználat elemzése**\n\n1. Hol, milyen kétnyelvű helyzetről van szó? (ország, régió, intézmény)\n2. Milyen **kontaktusjelenséget** látsz? (kölcsönszó, tükörszó, kódváltás)\n3. Mi a jelenség **oka**? (a többségi nyelv a hivatal, az oktatás nyelve)\n4. **Értékelés:** a jelenség a kétnyelvűség természetes következménye; a nyelvi identitás és a nyelvi jogok szempontjait is érintsd.",
+  "examples": [
+    {
+      "title": "Nyelvváltozatok felismerése rövid megszólalásokban",
+      "task": "Melyik nyelvváltozatba tartoznak a (saját) megszólalások? Indokold egy-egy jeggyel!\n\na) *„Tesó, ez a buli tök gáz volt, le is léptem hamar.”*\nb) *„A beteg anamnézisében hypertonia szerepel, a terápiát módosítjuk.”*\nc) *„Hun vótál, fiam? Gyere, ögyél, mer kihül a leves!”*\nd) *„A lóvét a sittről jött haver hozta.”*\ne) *„A horog előkéje vékonyabb legyen, mint a főzsinór, különben az egész szerelék odalesz.”*",
+      "solution": "a) **szleng (ifjúsági nyelv)** – laza, divatos, expresszív szavak (*tesó, tök, gáz, lelép*).\nb) **szaknyelv (orvosi)** – idegen eredetű szakszavak (*anamnézis, hypertonia, terápia*), tárgyszerű, személytelen fogalmazás.\nc) **nyelvjárás** – hangtani eltérések: *hun* (hol), *vótál* (l kiesése, ó), *ögyél* (ö-zés), *mer* (mert), *kihül* (rövidülés).\nd) **argó** (és belőle átvett szleng) – *lóvé* ’pénz’, *sitt* ’börtön’ – eredetileg a bűnözői csoportok titkosító szókincséből.\ne) **hobbinyelv (horgásznyelv)** – az érdeklődési körhöz kötődő szakszavak (*előke, főzsinór, szerelék*).\n\nMegjegyzés: a változatok a köznyelv szókincsét egészítik ki; a mondatok nyelvtana a köznyelvé (a c) példában a hangejtés is eltér)."
+    },
+    {
+      "title": "Jeltípusok besorolása",
+      "task": "Sorold be a jeleket: **index, ikon vagy szimbólum**?\n\na) sötét felhők az égen (eső jön)\nb) egy város térképe\nc) a piros lámpa a közlekedési lámpán\nd) a *kakukk* szó\ne) a *kutya* szó\nf) a kerekesszéket ábrázoló piktogram egy ajtón\ng) a fehér zászló",
+      "solution": "a) **index** – természetes, ok–okozati kapcsolat (a felhők az eső közeledtének tünetei).\nb) **ikon** – hasonlóságon alapuló leképezés.\nc) **szimbólum** – megállapodás: a piros szín jelentése (’állj’) konvenció.\nd) **ikon jellegű** (hangutánzó szó: a hangalak hasonlít a madár hangjára) – a nyelvi jelek közt ritka kivétel.\ne) **szimbólum** – önkényes kapcsolat (más nyelvekben más a hangalak: *Hund, dog*).\nf) **ikon** (a képi hasonlóság alapján), de a jelentése (’akadálymentes bejárat’) részben megállapodás – vegyes jel.\ng) **szimbólum** – megegyezésen alapuló jelentés (megadás, fegyverszünet)."
+    },
+    {
+      "title": "Kontaktusjelenségek egy határon túli megszólalásban",
+      "task": "Egy erdélyi magyar diák így mesél: *„Az iskolacsoportban, ahol tanulok, a pótszesszió júliusban lesz. A bátyám tavaly balesetet csinált, azóta busszal jár.”* Milyen jelenségeket figyelsz meg, és mi az okuk? Hogyan értékeled a jelenséget?",
+      "solution": "- **Tükörfordítások (tükörszavak, tükörkifejezések)** a román nyelv mintájára: *iskolacsoport* ’iskolaközpont’ (< román *grup școlar*), *pótszesszió* ’pótvizsgaidőszak’ (< *sesiune de restanțe*), *balesetet csinál* ’balesetet okoz, balesetezik’ (< *face accident*).\n- **Ok:** a beszélő **kétnyelvű**; az oktatás és a hivatalos élet intézményeit az államnyelv (román) nevezi meg, így ezek mintája átkerül a magyar beszédbe.\n- **Értékelés:** a jelenség a **kétnyelvűség természetes következménye**, nem „rontott” magyar; a romániai magyar nyelvváltozat a magyar nyelv része. A beszélőnek érdemes ismernie a magyarországi köznyelvi megfelelőket is, hogy a helyzethez igazodva válogathasson – ez a nyelvi tudatosság."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A nyelvjárást „helytelen”, „parasztos” vagy „romlott” beszédnek nevezi.",
+      "fix": "A nyelvjárás szabályos, rendszerszerű nyelvváltozat, a köznyelvvel egyenrangú. A kérdés nem az, hogy „helyes-e”, hanem hogy **illik-e a helyzethez**."
+    },
+    {
+      "mistake": "A szlenget és az argót azonosnak tekinti.",
+      "fix": "Az argó eredetileg a társadalom peremén élő csoportok titkosító nyelve; a szleng tágabb, főként fiatalok laza, expresszív csoportnyelve. Sok argószó (*lóvé, zsaru*) átkerült a szlengbe – de a két fogalom nem ugyanaz."
+    },
+    {
+      "mistake": "Azt állítja, hogy a csoportnyelveknek (szleng, szaknyelv) saját nyelvtanuk van.",
+      "fix": "A csoport- és rétegnyelvek elsősorban **szókincsükben** térnek el; nyelvtanuk a köznyelvé. (A nyelvjárásoknak ezzel szemben hangtani és alaktani sajátosságaik is vannak.)"
+    },
+    {
+      "mistake": "A köznyelvet és az irodalmi nyelvet összemossa, vagy a köznyelvet csak írott formának tekinti.",
+      "fix": "A köznyelvnek van **beszélt** és **írott** formája; az írott, igényes változat az irodalmi nyelv. A regionális köznyelv a köznyelv tájanként színezett ejtésű változata."
+    },
+    {
+      "mistake": "A kétnyelvűséget csak a két nyelv anyanyelvi szintű, tökéletes tudásaként értelmezi.",
+      "fix": "A kétnyelvűség két nyelv **mindennapi, váltakozó használatának** képessége – a nyelvtudás szintjétől függetlenül."
+    },
+    {
+      "mistake": "A nyelvművelést ma is csak tiltásként, „hibavadászatként” mutatja be.",
+      "fix": "A mai nyelvművelés inkább tanácsadó, ismeretterjesztő: a helyzethez illő nyelvhasználatot, a nyelvi tudatosságot és a nyelvváltozatok megbecsülését hangsúlyozza."
+    }
+  ],
+  "summary": [
+    "A nyelv a gondolkodás és megismerés eszköze; minden nyelv másként osztja fel a valóságot, a nyelvi relativitás gyenge változata szerint a nyelv befolyásolja a gondolkodást.",
+    "A jel érzékelhető dolog, amely másra utal; a nyelvi jel jelölőből és jelöltből áll, kapcsolatuk önkényes (konvencionális).",
+    "Jeltípusok: index (természetes kapcsolat), ikon (hasonlóság), szimbólum (megállapodás); a nyelvi jelek többsége szimbólum.",
+    "A köznyelv a legszélesebb körben használt, szabályozott változat (írott formája az irodalmi nyelv); a nyelvi norma helyzetfüggő szokásrend.",
+    "A nyelvjárás területhez kötött, főként beszélt változat hangtani, alaktani és szókészleti sajátosságokkal; a magyar nyelvterületen tíz nyelvjárási régió különíthető el.",
+    "A szaknyelv, hobbinyelv, szleng, diáknyelv és argó társadalmi csoporthoz kötődő változatok, amelyek főként szókincsükben térnek el a köznyelvtől.",
+    "Magyarországon 13 elismert nemzetiség él (2011. évi CLXXIX. törvény); a határon túli magyarok többsége kétnyelvű, nyelvhasználatukban kölcsönszavak, tükörfordítások, kódváltás jelentkezik.",
+    "A nyelvpolitika és a nyelvi tervezés a nyelv státuszát és korpuszát alakítja; a nyelvművelés a nyelvi kultúra ápolása (Magyar Nyelvőr, 1872), ma inkább tanácsadó jellegű."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mit jelent a nyelvi jel önkényessége?",
+        "options": [
+          "A szavakat bárki a saját tetszése szerint alakíthatja.",
+          "A szavak hangalakja utánozza a jelölt dolog hangját.",
+          "A hangalakot és a jelentést megállapodás köti össze.",
+          "A nyelvi jelek jelentése helyzettől függetlenül állandó."
+        ],
+        "answer": 2,
+        "explain": "A *ló – Pferd – horse* példája mutatja: ugyanahhoz a fogalomhoz nyelvenként más hangalak tartozik – a kapcsolat konvencionális (megállapodáson alapul). Ez nem jelenti, hogy egyénileg bárki megváltoztathatja; a hangutánzó szavak pedig kivételek."
+      },
+      {
+        "q": "Melyik index típusú jel?",
+        "options": [
+          "a lázas homlok",
+          "egy festett portré",
+          "a „STOP” felirat",
+          "a kereszt mint a kereszténység jelképe"
+        ],
+        "answer": 0,
+        "explain": "A láz természetes, ok–okozati kapcsolatban áll a betegséggel → index. A portré ikon, a felirat és a kereszt szimbólum."
+      },
+      {
+        "q": "Melyik NEM a nyelvjárási eltérés szintje?",
+        "options": [
+          "hangtani",
+          "alaktani",
+          "szókészleti",
+          "helyesírási"
+        ],
+        "answer": 3,
+        "explain": "A nyelvjárás elsősorban beszélt változat; hangtani, alaktani és szókészleti jegyekben tér el. Helyesírási szabályzata nincs."
+      },
+      {
+        "q": "Melyik mondat szlenges?",
+        "options": [
+          "A felperes fellebbezést nyújtott be.",
+          "Ez a film para volt, kész szívás.",
+          "Hun vótál tegnap este?",
+          "A beteget megfigyelésre beutalták."
+        ],
+        "answer": 1,
+        "explain": "A *para, szívás* expresszív, laza, divatos szleng szavak. Az első mondat jogi, a negyedik orvosi szaknyelv, a harmadik nyelvjárási ejtés."
+      },
+      {
+        "q": "Hány nemzetiséget ismer el a 2011. évi CLXXIX. törvény?",
+        "options": [
+          "7",
+          "10",
+          "15",
+          "13"
+        ],
+        "answer": 3,
+        "explain": "Bolgár, görög, horvát, lengyel, német, örmény, roma, román, ruszin, szerb, szlovák, szlovén, ukrán – 13 nemzetiség."
+      },
+      {
+        "q": "Mi a tükörfordítás?",
+        "options": [
+          "Két nyelv váltogatása egy mondaton belül.",
+          "Idegen szó átvétele a másik nyelvből.",
+          "Idegen kifejezés elemenkénti lefordítása.",
+          "Nyelvjárási szó köznyelvi megfelelője."
+        ],
+        "answer": 2,
+        "explain": "Pl. *balesetet csinál* < román *face accident*: a kifejezés elemeit fordították le. A két nyelv váltogatása a kódváltás, az idegen szó átvétele a kölcsönzés (kölcsönszó)."
+      },
+      {
+        "q": "Ki indította el 1872-ben a Magyar Nyelvőr folyóiratot?",
+        "options": [
+          "Kazinczy Ferenc",
+          "Szarvas Gábor",
+          "Kosztolányi Dezső",
+          "Révai Miklós"
+        ],
+        "answer": 1,
+        "explain": "Szarvas Gábor 1872-ben ortológus szellemben indította el a Magyar Nyelvőrt, amely az idegenszerűségek ellen küzdött."
+      },
+      {
+        "q": "Mi jellemzi a mai nyelvművelést?",
+        "options": [
+          "Tanácsadó: a helyzethez illő nyelvhasználatot segíti.",
+          "Minden idegen szó kiszorítását követeli.",
+          "A nyelvjárások visszaszorítására törekszik.",
+          "Főként a helyesírási szabályzat kiadásával foglalkozik."
+        ],
+        "answer": 0,
+        "explain": "A mai nyelvművelés kevésbé tiltó; a nyelvi kultúra fejlesztését, a változatok elfogadását és az új jelenségek értelmezését tartja feladatának."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a fogalmakat a meghatározásokkal!\n\n1. köznyelv 2. nyelvjárás 3. szaknyelv 4. szleng 5. argó\n\nA) egy foglalkozás, tudomány pontos, szakszavakban gazdag változata\nB) a társadalom peremén élő csoportok eredetileg titkosító nyelve\nC) területhez kötött, főként beszélt nyelvváltozat\nD) főként fiatalok laza, gyorsan változó, expresszív csoportnyelve\nE) a legszélesebb körben használt, szabályozott nyelvváltozat",
+        "hints": [
+          "Gondold végig: melyik kötődik területhez, melyik társadalmi csoporthoz?",
+          "A titkosító szerep az argó eredeti funkciója."
+        ],
+        "solution": "1 – E, 2 – C, 3 – A, 4 – D, 5 – B."
+      },
+      {
+        "level": "alap",
+        "prompt": "Írd át a (saját) szlenges üzenetet köznyelvi, semleges stílusba, majd nevezz meg két szleng szót és a köznyelvi megfelelőjüket!\n\n*„Csá! Bocs, hogy nem írtam, full para volt a hét, a matekdoga tök gáz lett. Hétvégén kajálunk valamit?”*",
+        "hints": [
+          "A köszönés és a bocsánatkérés is átfogalmazandó.",
+          "Szleng: *csá, bocs, full, para, tök, gáz, kajál*."
+        ],
+        "solution": "Egy lehetséges köznyelvi változat: *„Szia! Elnézést, hogy nem írtam, nagyon stresszes volt a hetem, a matematikadolgozatom pedig rosszul sikerült. Hétvégén elmegyünk együtt enni valamit?”*\n\nSzleng → köznyelv (bármely kettő): *csá* → szia; *bocs* → elnézést, bocsánat; *para* → aggodalom, stressz; *gáz* → kínos, rossz; *tök/full* → nagyon, teljesen; *kajál* → eszik."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Olvasd el a (saját, nyelvjárásias) párbeszédet, és nevezz meg benne **két hangtani** és **egy szókészleti** nyelvjárási jelenséget! Írd le a köznyelvi megfelelőket is!\n\n*– Hova mégy, komám?*\n*– Megyek a boltba, oszt hozok egy kis pityókát meg kenyeret.*\n*– Vigyázz, mer csúszik az út, rögtön elesöl!*",
+        "hints": [
+          "Hangtan: figyeld a *mégy, mer, elesöl* alakokat.",
+          "Szókészlet: a *pityóka* és az *oszt* köznyelvi megfelelőjét keresd.",
+          "A *mégy* a *mész/mégy* alakpár régies-népies tagja – ez inkább alaktani."
+        ],
+        "solution": "**Hangtani jelenségek (bármely kettő):**\n- *elesöl* – **ö-zés** (köznyelvi: *elesel*);\n- *mer* – a szóvégi *t* elmaradása (köznyelvi: *mert*);\n- *oszt* – a *t* kiesése és összevonás (köznyelvi: *aztán, és*).\n\n**Szókészleti jelenség:**\n- *pityóka* – **tájszó** (köznyelvi: *burgonya, krumpli*); keleti, erdélyi nyelvjárásokból ismert.\n\n(Alaktani jelenségként elfogadható a *mégy* alak is a köznyelvi *mész* helyett – ez a köznyelvben régies, választékos vagy népies változatként él.)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Magyarázd el 5–6 mondatban, mi a különbség a **nyelvi és a nem nyelvi jelrendszerek** között! Hozz legalább két-két példát, és mutasd meg, miért mondjuk, hogy a nyelv a legösszetettebb jelrendszer!",
+        "hints": [
+          "Nem nyelvi jelrendszer: KRESZ, kotta, Morse, matematika, piktogram, testbeszéd.",
+          "A nyelv sajátja: kevés elemből végtelen közlés; a nyelvről is beszélhetünk vele (metanyelvi funkció).",
+          "Említsd meg a jelnyelvet mint teljes értékű nyelvet."
+        ],
+        "solution": "Mintamegoldás: *A jelrendszer jelek és a használatukat meghatározó szabályok összessége. A nem nyelvi jelrendszerek – például a közlekedési táblák, a kottaírás vagy a Morse-ábécé – szűk területen, korlátozott számú jelentés közlésére alkalmasak: egy KRESZ-táblával nem tudunk történetet elmesélni. A nyelv ezzel szemben néhány tucat hangból (betűből) végtelen számú új mondatot képes létrehozni, és bármiről, a jövőről, elvont fogalmakról, sőt önmagáról is beszélhetünk vele (metanyelvi funkció). A nyelvi jel önkényes, megállapodáson alapul, míg sok nem nyelvi jel hasonlóságon (piktogram) vagy természetes kapcsolaton (füst) alapul. A beszédet gyakran nem nyelvi jelek kísérik – gesztus, mimika, testtartás –, amelyek kiegészítik vagy módosítják a szavak jelentését. Fontos, hogy a siketek jelnyelve nem „nem nyelvi” jelrendszer, hanem önálló, saját nyelvtannal rendelkező teljes értékű nyelv.*"
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tétel – kidolgozandó vázlat. **„A magyar nyelv helyzete a Kárpát-medencében; nyelvi identitás és kétnyelvűség.”**\n\nMelléklet (saját): egy felvidéki magyar városka kétnyelvű helységnévtáblájáról készült leírás, valamint egy diák mondata, amelybe egy szlovák szó került magyar toldalékkal\n\nKészíts 6–8 pontos vázlatot, amely a mellékletre is épít!",
+        "hints": [
+          "Kezdd a történeti háttérrel (1920, a magyar közösségek a szomszédos államokban), és sorold fel az országokat/régiókat.",
+          "A melléklet mondatában kölcsönszó (szlovák) szerepel: nevezd meg a jelenséget és az okát.",
+          "Zárd a nyelvi identitás és a nyelvi jogok (kétnyelvű tábla, anyanyelvű oktatás), valamint az értékelés gondolatával."
+        ],
+        "solution": "Mintavázlat:\n\n1. **Bevezetés:** a magyar nyelv nemcsak Magyarországon él; a trianoni békeszerződés (1920) után jelentős magyar közösségek kerültek a szomszédos államokba.\n2. **Régiók:** Szlovákia (Felvidék), Ukrajna (Kárpátalja), Románia (Erdély, Partium, Bánság), Szerbia (Vajdaság), Horvátország, Szlovénia (Muravidék), Ausztria (Őrvidék); Moldvában a csángók.\n3. **Kétnyelvűség:** két nyelv mindennapi, váltakozó használata; a kisebbségi magyarok többsége a magyart és az államnyelvet is használja – az államnyelv a hivatal, gyakran az oktatás és a munka nyelve.\n4. **Kontaktusjelenségek a melléklet alapján:** a mondatba került szlovák szó **kölcsönszó** (magyar toldalékot kap) – a mindennapi intézmények megnevezése az államnyelvből kerül át. Más jelenségek: tükörfordítás (erdélyi *balesetet csinál* < román *face accident*), kódváltás.\n5. **Értékelés:** a kontaktusjelenségek a kétnyelvűség természetes velejárói, nem „hibák”; a határon túli nyelvváltozatok a magyar nyelv egyenrangú részei. A tudatos beszélő ismeri a köznyelvi megfelelőket is (*élelmiszerbolt, ABC*), és a helyzethez igazodva választ.\n6. **Nyelvi identitás:** a nyelv a közösséghez tartozás jele; kisebbségi helyzetben megőrzése az identitás megőrzése; veszélye a **nyelvcsere**.\n7. **Nyelvi jogok, nyelvpolitika:** a melléklet **kétnyelvű helységnévtáblája** a kisebbségi nyelvi jogok látható jele; az anyanyelvű oktatás és sajtó a nyelvmegtartás kulcsa. Párhuzam: a magyarországi 13 nemzetiség nyelvi jogai (2011. évi CLXXIX. törvény).\n8. **Befejezés:** a nyelvi sokszínűség érték; a magyar nyelvközösség határokon átívelő.\n\nÉrtékelés: a tartalmi minőséghez a fogalmak pontos használata + a melléklet elemzése szükséges; a nyelvi minőséghez a logikus, tagolt felépítés."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Jelölő és jelölt",
+      "back": "A nyelvi jel két oldala (Saussure): a hangalak/jeltest és a felidézett fogalom. Kapcsolatuk önkényes (ló – Pferd – horse)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Index, ikon, szimbólum",
+      "back": "Index: természetes kapcsolat (füst → tűz). Ikon: hasonlóság (térkép). Szimbólum: megállapodás (betű, szó, zászló)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvi relativitás (Sapir–Whorf)",
+      "back": "A nyelv befolyásolja a gondolkodást. Erős változata (a nyelv meghatározza a gondolkodást) nem elfogadott; a gyenge változat mellett vannak érvek."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Köznyelv",
+      "back": "A legszélesebb körben használt, szabályozott nyelvváltozat; írott formája az irodalmi nyelv. Regionális köznyelv: tájanként színezett ejtésű köznyelv."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvjárás",
+      "back": "Területhez kötött, főként beszélt változat hangtani (ö-zés, í-zés), alaktani és szókészleti (tájszó) eltérésekkel; egyenrangú a köznyelvvel."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A tíz nyelvjárási régió",
+      "back": "Nyugat-dunántúli, közép-dunántúli–kisalföldi, dél-dunántúli, dél-alföldi, palóc, Tisza–Körös-vidéki, északkeleti, mezőségi, székely, moldvai (csángó)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szleng és argó",
+      "back": "Szleng: főként fiatalok laza, expresszív csoportnyelve (gáz, para). Argó: eredetileg bűnözői titkosító nyelv (lóvé, sitt)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvi norma",
+      "back": "A közösség által elfogadott nyelvhasználati szokásrend; helyzetfüggő – ami barátok közt rendben van, hivatalos helyzetben normasértő lehet."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Magyarországi nemzetiségek",
+      "back": "13 (2011. évi CLXXIX. tv.): bolgár, görög, horvát, lengyel, német, örmény, roma, román, ruszin, szerb, szlovák, szlovén, ukrán."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Kétnyelvűség, kontaktusjelenségek",
+      "back": "Két nyelv mindennapi, váltakozó használata. Jelenségei: kölcsönszó, tükörfordítás (balesetet csinál < face accident), kódváltás."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvcsere",
+      "back": "Egy közösség fokozatosan feladja anyanyelvét a többségi nyelv javára; a nyelvi identitás elvesztésének veszélye."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvművelés – Magyar Nyelvőr",
+      "back": "A nyelvi kultúra tudatos ápolása. Szarvas Gábor 1872-ben ortológus szellemben indította a Magyar Nyelvőrt; a mai nyelvművelés inkább tanácsadó."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Juhász Dezső: A nyelvjárási régiók (Kiss Jenő szerk.: Magyar dialektológia, 2001) – régiólista, Debreceni Egyetem, Magyar Nyelvtudományi Tanszék",
+      "url": "https://mnhp.unideb.hu/kutatasi_segedletek/bevhnkut/nyjregiokterk.pdf"
+    },
+    {
+      "title": "Dudics Katalin – Gazdag Vilmos: Dialektológiai alapismeretek (II. Rákóczi Ferenc Kárpátaljai Magyar Főiskola, 2020)",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/dialektologiai_alapismeretek_web.pdf"
+    },
+    {
+      "title": "2011. évi CLXXIX. törvény a nemzetiségek jogairól (Nemzeti Jogszabálytár)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-179-00-00"
+    },
+    {
+      "title": "Dimény Hajnalka: A magyar nyelv Romániában (Erdélyben) – recenzió Péntek János és Benő Attila könyvéről. Anyanyelv-pedagógia, 2021/4",
+      "url": "https://ojs.elte.hu/anyanyelv-pedagogia/article/download/9049/7496/21359"
+    },
+    {
+      "title": "Kis Tamás: ismertetés – Tanulmányok a határainkon túli kétnyelvűségről (szerk. Kontra Miklós, 1991)",
+      "url": "https://mnytud.arts.unideb.hu/tkis/cikkek/hattul-ketny-ism.pdf"
+    },
+    {
+      "title": "Akadémikusok emlékezete: Szarvas Gábor (MTA) – a Magyar Nyelvőr indítása, 1872",
+      "url": "https://real.mtak.hu/215711/1/akademikusok_emlekezete_Szarvas_G%C3%A1bor.pdf"
+    },
+    {
+      "title": "Bevezetés a nyelvtudományba: A nyelv mint jelrendszer (Debreceni Egyetem, előadásvázlat)",
+      "url": "https://altnyelv.unideb.hu/doc/bevnytud_2_v.pdf"
+    },
+    {
+      "title": "Symbol, index, icon – glossary (University of Chicago, Theories of Media)",
+      "url": "https://csmt.uchicago.edu/glossary2004/symbolindexicon.htm"
+    },
+    {
+      "title": "Linguistic relativity (Stanford Encyclopedia of Philosophy, Relativism – supplement)",
+      "url": "https://plato.stanford.edu/archives/Win2012/entries/relativism/supplement2.html"
+    },
+    {
+      "title": "Magyar Néprajzi Lexikon: burgonya (kolompér, krumpli, pityóka) – MEK",
+      "url": "https://mek.oszk.hu/02100/02115/html/1-1037.html"
+    }
+  ],
+  "unverified": [
+    "A nyelvjárási példák (ö-zés: köröszt, elesöl; í-zés: níz; tengeri; -nál/-nél a -hoz/-hez helyett) általános dialektológiai ismeretek; pontos földrajzi elterjedésüket nem ellenőriztem.",
+    "A csoportnyelv–rétegnyelv felosztás tankönyvenként eltér; a lecke ezt jelzi, egyetlen forrás besorolását nem követi.",
+    "A Sapir–Whorf-hipotézis erős és gyenge változatáról szóló összegzés a nemzetközi szakirodalom általános álláspontját tükrözi; a megnyitott magyar forrás nem tárgyalta."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "A nyelvi jel jelölőből és jelöltből áll; kapcsolatuk önkényes, megállapodáson alapul.",
+    "Jeltípusok: index (természetes kapcsolat), ikon (hasonlóság), szimbólum (megállapodás).",
+    "A köznyelv a legszélesebb körben használt változat; a nyelvjárás területhez, a szaknyelv, a szleng és az argó társadalmi csoporthoz kötődik.",
+    "Magyarországon 13 nemzetiséget ismer el a 2011-es nemzetiségi törvény; a határon túli magyarok többsége kétnyelvű.",
+    "A nyelvjárás nem hibás nyelv: mindig azt kérdezd, illik-e a változat a helyzethez."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "A mellékletből dolgozz",
+      "text": "A szóbeli tétellap gyakran rövid szöveget, táblázatot vagy térképet ad: a felelet akkor jó, ha a fogalmakat **a melléklet példáin** mutatod be. Az I. feladatlapon a szleng, tájszó, szakszó felismerése és a köznyelvi átfogalmazás erre a tudásra épül."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Adatok, amiket kérdezhetnek",
+      "text": "- **13** elismert nemzetiség – 2011. évi CLXXIX. törvény;\n- **Magyar Nyelvőr**: Szarvas Gábor indította, **1872**;\n- a magyar nyelvterületen **tíz** nyelvjárási régió különíthető el."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Változat + két-három példa",
+      "text": "Gyűjts jegyeket szintenként (hangtani, alaktani, szókészleti), nevezd meg a nyelvváltozatot, és indokold legalább két-három szövegbeli példával."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "A nyelvjárás nem „helytelen”",
+      "text": "A nyelvjárás szabályos, a köznyelvvel egyenrangú rendszer. Ne minősítsd „parasztosnak” vagy „romlottnak” – azt vizsgáld, **illik-e a helyzethez**."
+    }
+  ]
+}

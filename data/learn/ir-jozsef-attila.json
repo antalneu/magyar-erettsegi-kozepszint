@@ -1,0 +1,152 @@
+{
+  "id": "ir-jozsef-attila",
+  "goals": [
+    "Besorolsz egy József Attila-verset a pálya négy szakaszának (indulás, népies-mozgalmi, nagy összegző versek, kései versek) egyikébe.",
+    "Párosítod a kulcsverseket a műfajukkal és évszámukkal (pl. A Dunánál – óda – 1936).",
+    "Megmutatod egy versben, hogyan egyesül a tájlíra és a szociális líra, és hogyan hordoznak a tárgyias képek elvont tartalmat.",
+    "Elemzed a személyes, a történelmi és a közösségi réteg kapcsolatát A Dunánál háromrészes szerkezetében.",
+    "Elmondod szóban egy témára (anya-motívum, költői szerep, éjszaka) épülő tételt 2–3 verssel és szöveghű memoriterrel."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Miért lett központi téma József Attilánál az anya-motívum és a szeretethiány?",
+      "options": [
+        "Anyja a kommunista mozgalomban vezető szerepet vitt",
+        "Apja elhagyta a családot, anyja 1919-ben meghalt",
+        "Szülei gazdagok voltak, de nem törődtek a fiukkal",
+        "Nevelőszülei Bécsben elzárták az édesanyjától"
+      ],
+      "answer": 1,
+      "explain": "A lecke szerint szegénységben nőtt fel, apja elhagyta a családot, anyja 1919-ben meghalt – ezért vált központivá az anya és a szeretethiány.",
+      "basis": "oneMinute[1]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Hogyan viszonyult József Attila a kor irodalmi csoportjaihoz és a mozgalomhoz?",
+      "options": [
+        "A Nyugat első nemzedékének vezető, elismert költője volt",
+        "Babits legközelebbi tanítványa és barátja lett",
+        "Élete végéig a kommunista párt hivatalos költője maradt",
+        "Egyikhez sem tartozott igazán, a párttól is eltávolodott"
+      ],
+      "answer": 3,
+      "explain": "A Nyugat egyik csoportjához sem tartozott igazán, Babitscsal feszült volt a viszonya, és önálló gondolkodása miatt a kommunista mozgalomtól is eltávolodott.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mit jelent a tájlíra és a szociális líra egysége például a Külvárosi éjben?",
+      "options": [
+        "A táj egyben társadalmi és lelki állapotot fejez ki",
+        "A táj csak háttér, a vers lényege a nyílt agitáció",
+        "A vers szép falusi tájat állít szembe a várossal",
+        "A természetleírás és a politika külön versszakba kerül"
+      ],
+      "answer": 0,
+      "explain": "A lecke szerint a külváros, az éjszaka képei egyszerre társadalmi és lelki állapotot fejeznek ki: a proletárlét kilátástalanságát.",
+      "basis": "concepts[1]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Melyik eszköz fejezi ki gyakran a belső vívódást József Attila kései verseiben?",
+      "options": [
+        "Invokáció és seregszemle, az eposz mintájára",
+        "Szónoki kérdések sora, a nemzethez fordulva",
+        "Önmegszólítás egyes szám második személyben",
+        "Párbeszéd egy mitológiai alakkal az alvilágban"
+      ],
+      "answer": 2,
+      "explain": "Az önmegszólító versben a beszélő második személyben fordul önmagához; ez az önvizsgálat eszköze, és a kései versekben gyakori.",
+      "basis": "concepts[5]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint mi jellemzi József Attila képalkotását?",
+      "options": [
+        "Elvont, homályos szimbólumok, tárgyi elem nélkül",
+        "Antik mitológiai képek, istenek és hősök alakjai a versekben",
+        "Népdalokból átvett állandó jelzők, újítás nélkül",
+        "Tárgyias, pontos képek, amelyek elvont tartalmat hordoznak"
+      ],
+      "answer": 3,
+      "explain": "A lecke példái (dinnyehéj, kékítő, ruhateregetés) mutatják: a képek tárgyiasak, pontosak, de váratlan kapcsolásokkal elvont tartalmat hordoznak.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "A pálya melyik szakaszába sorolja a lecke az Eszméletet?",
+      "options": [
+        "A nagy összegző versek közé (1932–1936)",
+        "Az indulás időszakába (1922–1927)",
+        "A népies-mozgalmi szakaszba (1928–1931)",
+        "A kései versek közé (1936–1937)"
+      ],
+      "answer": 0,
+      "explain": "A módszer felsorolásában az Eszmélet a nagy összegző versek között szerepel, a Külvárosi éj, az Óda és A Dunánál mellett.",
+      "basis": "method"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Miről szól A Dunánál II. része a kidolgozott példa szerint?",
+      "options": [
+        "A rakodóparton ülő költő pillanatnyi élményéről",
+        "A népek közös dolgainak jövőbeli rendezéséről",
+        "Az ősökről, akik mind a lírai énben élnek tovább",
+        "A Duna áradásáról, amely végül elpusztítja a várost"
+      ],
+      "answer": 2,
+      "explain": "A II. rész az ősökről szól: a lírai én a múlt nemzedékek folytatójának érzi magát. A rakodópart az I., a közös feladat a III. rész témája.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Hogyan jelenik meg a szeretethiány a Mama emlékképében?",
+      "options": [
+        "Az anya hangosan megszidja, és elküldi a fiát",
+        "Az anya szó nélkül dolgozik tovább, rá sem néz",
+        "A fiú elszökik otthonról, és az anya nem keresi",
+        "Az anya a padláson sírva panaszkodik a sorsára"
+      ],
+      "answer": 1,
+      "explain": "A kisfiú követeli, hogy vigye fel a padlásra, de az anya szó nélkül teregetni megy – a szeretethiány finoman, vád nélkül jelenik meg.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Miért kell memoriternél megtartani a Születésnapomra záró szótagolását?",
+      "options": [
+        "Mert az iskolás tanítás gesztusát játssza el",
+        "Mert az első kiadás nyomdahibája így maradt fenn",
+        "Mert a vers szabadvers, más tagolás nincs benne",
+        "Mert Horger Antal levele pontosan így fogalmazott"
+      ],
+      "answer": 0,
+      "explain": "A lecke szerint a sortörés is jelentést hordoz: a „taní- / tani!” szótagolás az iskolai tanítás gesztusát játssza el.",
+      "basis": "mistakes[4]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Melyik verspár mutatja a lecke szerint Babits és József Attila rokonságát?",
+      "options": [
+        "Hajnali részegség – Születésnapomra",
+        "A magyar Ugaron – Külvárosi éj, a táj miatt",
+        "Jónás könyve – Thomas Mann üdvözlése",
+        "Szeptember végén – Óda"
+      ],
+      "answer": 2,
+      "explain": "Feszült viszonyuk ellenére a humanizmus védelmében rokonok: Jónás könyve – Thomas Mann üdvözlése. A Hajnali részegség Kosztolányihoz köti.",
+      "basis": "literature.connections"
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "ir-vilag-modern",
+  "title": "Világirodalom: a modernség a szimbolizmustól az avantgárdig és a 20. század",
+  "topic": "ir-t6",
+  "overview": {
+    "goal": "Megérted, hogyan alakult át a költészet és a próza a 19. század közepétől a 20. század közepéig: a szimbolizmus és az impresszionizmus a sejtetés és a hangulat költészetét, az avantgárd irányzatok a hagyomány radikális tagadását hozták, a 20. századi próza pedig az elidegenedés, az abszurd és a totalitárius hatalom tapasztalatát fogalmazta meg. Két-három kiemelkedő művet (pl. Baudelaire, Verlaine, Rimbaud egy-egy verse; Kafka: Az átváltozás; Orwell: 1984; Camus: Közöny) értelmezni tudsz.",
+    "examUse": "Írásbeli I.: korstílusok jegyeinek felismerése (2025 májusában a szimbolizmus jellemzői közül kellett kiválasztani a tévesen odaírtat; 2026 májusában romantika–szimbolizmus–impresszionizmus besorolás; 2024 májusában az impresszionizmus a választható irányzatok között). Írásbeli II.: témakifejtő esszében világirodalmi mű is felhasználható (pl. elidegenedés, magány, döntés). Szóbeli: a 6. témakörből 2 tétel van; a modernség és a 20. század választható korszak.",
+    "prereq": [
+      "ir-realizmus"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "modernség (modernizmus)",
+      "def": "A 19. század közepétől kibontakozó művészeti szemlélet, amely szakít a valóság hű, okszerű ábrázolásának igényével, és az egyéni tudat, a nyelv, a forma megújítását helyezi előtérbe. Baudelaire használta először a „modernité” fogalmát a nagyvárosi élet múló tapasztalatára."
+    },
+    {
+      "term": "szimbolizmus",
+      "def": "A 19. század második felének francia költői irányzata. A világ lényege nem ismerhető meg közvetlenül, csak megsejthető; a költő jelképekkel (szimbólumokkal) utal rá. A jelentés áttételes, többértelmű, a vers zeneisége és hangulata kiemelt."
+    },
+    {
+      "term": "szimbólum (jelkép)",
+      "def": "Olyan kép, amely önmagán túli, elvont, gyakran kimondhatatlan tartalomra utal, és jelentése nem fordítható le egyértelműen (pl. a részeg hajó Rimbaud versében a szabadságra vágyó költői lélek)."
+    },
+    {
+      "term": "szinesztézia",
+      "def": "Különböző érzékterületek (látás, hallás, szaglás, tapintás) benyomásainak összekapcsolása egy képben (pl. „fehérlő illatok”). A szimbolisták kedvelt eszköze: Baudelaire Correspondances (Kapcsolatok) című verse ennek programverse, Rimbaud Magánhangzók című szonettje színeket rendel a hangokhoz."
+    },
+    {
+      "term": "impresszionizmus",
+      "def": "A pillanatnyi benyomások, hangulatok, fény- és színhatások rögzítésére törekvő irányzat (a festészetből ered). A versben a hangulatfestés, a zeneiség és a laza, mellérendelő szerkezet a jellemző; Verlaine költészete ennek legismertebb példája."
+    },
+    {
+      "term": "poète maudit (elátkozott költő)",
+      "def": "Verlaine 1884-es esszékötetének címe (Les Poètes maudits) nyomán elterjedt fogalom: a társadalmon kívül élő, meg nem értett, lázadó költő típusa (Rimbaud, maga Verlaine)."
+    },
+    {
+      "term": "avantgárd",
+      "def": "Francia eredetű katonai szó (élcsapat); a 20. század első évtizedeinek radikális művészeti irányzatai, amelyek a hagyomány teljes elvetését, új formák és új kifejezésmódok megteremtését hirdették, gyakran kiáltványokban (manifesztumokban)."
+    },
+    {
+      "term": "futurizmus, dadaizmus, szürrealizmus",
+      "def": "Avantgárd irányzatok. **Futurizmus:** Marinetti kiáltványa (1909) a sebesség, a gép, a dinamizmus kultusza, a múlt elvetése. **Dadaizmus:** 1916-ban Zürichben (Cabaret Voltaire) született, a háború értelmetlenségére a nyelv és a logika szétzúzásával felelt. **Szürrealizmus:** André Breton kiáltványa (1924); a tudattalan, az álom, az automatikus írás („tiszta pszichikai automatizmus”) művészete."
+    },
+    {
+      "term": "expresszionizmus",
+      "def": "Főként német nyelvterületen kibontakozó avantgárd irányzat a 20. század elején: a belső, gyakran szorongó, felfokozott érzelmek kivetítése a külvilágra, torzítás, sikolyszerű kifejezésmód."
+    },
+    {
+      "term": "elidegenedés",
+      "def": "A 20. századi irodalom alapélménye: az ember idegenné válik a társadalomban, a családjában, saját munkájában, sőt önmaga számára is (Kafka: Az átváltozás)."
+    },
+    {
+      "term": "abszurd (Camus értelmezésében)",
+      "def": "Az ember értelemkereső igénye és a válasz nélküli, közönyös világ ellentétéből fakadó helyzet. Camus szerint erre nem a menekülés, hanem a tudatos vállalás és a lázadás a válasz."
+    },
+    {
+      "term": "antiutópia (disztópia)",
+      "def": "Egy elképzelt, elrettentő jövőbeli társadalom ábrázolása, amely a jelen veszélyeire figyelmeztet; a totalitárius hatalom mindenre kiterjedő ellenőrzését mutatja be (Orwell: 1984)."
+    }
+  ],
+  "method": "**Így mutass be egy korszakot és egy művet a modernségből**\n\n1. **Helyezd el az irányzatot időben és térben.** Szimbolizmus és impresszionizmus: 19. század második fele, Franciaország. Avantgárd: kb. 1905–1930, Olaszország (futurizmus), Németország (expresszionizmus), Zürich (dada), Párizs (szürrealizmus). 20. századi próza: a két világháború és a diktatúrák tapasztalata.\n2. **Fogalmazd meg a világlátást.** Mit gondol az irányzat a valóságról és a megismerésről? (Szimbolizmus: a lényeg csak megsejthető; avantgárd: a régi formák hazugok, újat kell teremteni; 20. századi próza: az egyén kiszolgáltatott, a világ értelme kérdéses.)\n3. **Kösd a kifejezésmódhoz.** Szimbólum, szinesztézia, zeneiség, szabadvers, központozás nélküli sorok, képvers, automatikus írás, groteszk-abszurd történet, antiutópia.\n4. **Hasonlítsd össze az előző korszakkal (a kifejezésmód változása).** A realizmus a valóságot okszerűen ábrázolja, a szimbolizmus csak utal rá; a romantika érzelmeket fejez ki, az impresszionizmus pillanatnyi benyomásokat rögzít; a hagyományos regény lineáris, a modern próza gyakran példázatszerű, abszurd.\n5. **Értelmezz egy művet vagy részletet.** Téma – kulcskép/szimbólum – szerkezet – hangnem – a mű kérdése.\n6. **Etikai, filozófiai kérdés.** Pl. mi teszi emberré az embert (Kafka), lehet-e értelmes életet élni értelmetlennek tűnő világban (Camus), mit tesz a hatalom az igazsággal és a nyelvvel (Orwell)?\n7. **Fordító!** Világirodalmi műnél mindig magyar fordítást olvasunk – szóban említsd a fordítót, ha tudod, és ne tulajdoníts a szerzőnek egy fordítói szóválasztást.\n\n**Szóbeli tipp:** a modernség-tételben 1–2 perc irányzattörténet, 4–5 perc egy mű elemzése, végül egy magyar kapcsolat (Ady és a francia szimbolisták, a Nyugat fordítói, Kassák és az avantgárd) – lásd [[ir-ady]], [[ir-nyugat]].",
+  "examples": [
+    {
+      "title": "Irányzat felismerése jegyek alapján",
+      "task": "Melyik irányzatra jellemző? Rendeld a jegyeket a szimbolizmushoz, a futurizmushoz vagy a szürrealizmushoz!\n\na) a gép, a sebesség és a technika dicsőítése, a múzeumok és a múlt elvetése\nb) a világ lényege csak megsejthető, a dolgok önmaguknál többre utalnak\nc) az álom és a tudattalan szabad áramlása, automatikus írás\nd) zeneiség, hangulat, áttételes, jelképes kifejezés",
+      "solution": "a) futurizmus (Marinetti kiáltványa, 1909); b) és d) szimbolizmus; c) szürrealizmus (Breton kiáltványa, 1924).\n\n**Vigyázz:** a szimbolizmus nem a felvilágosodás irányzata (a 2025. májusi feladatlapon ez volt a hibás állítás), hanem a 19. század második felében, a romantika és a realizmus után jelent meg."
+    },
+    {
+      "title": "Zeneiség és hangulat – Verlaine: Őszi chanson",
+      "task": "Az alábbi sorok Verlaine *Chanson d'automne* (Őszi chanson) című versének elejéről valók, eredeti nyelven. Mi az, ami fordítás nélkül, pusztán a hangzásból is érzékelhető? Miért tartják ezt a verset az impresszionista-szimbolista líra mintapéldájának?\n\n> Les sanglots longs\n> Des violons\n> De l'automne\n— Paul Verlaine: Chanson d'automne (1866)",
+      "solution": "A sorok jelentése nagyjából: *az ősz hegedűinek hosszú zokogása*. Fordítás nélkül is hallható a **zeneiség**: a nagyon rövid sorok, a visszatérő orrhangzók és o-hangok, a lassú, elnyújtott hangzás maga is a hegedű panaszos hangját utánozza. A vers nem történetet mond el, hanem **hangulatot** rögzít: az ősz, a hervadás, a céltalan sodródás érzését.\n\nImpresszionista, mert pillanatnyi benyomást és hangulatot fest; szimbolista, mert az ősz és a hegedűszó a lélek állapotának jelképe, amelyet nem nevez meg, csak sejtet. (Érdekesség: a vers első sorait 1944-ben a BBC francia adása jelszóként sugározta az ellenállásnak a normandiai partraszállás előtt.) Magyarul Tóth Árpád fordításában a legismertebb."
+    },
+    {
+      "title": "Egy 20. századi mű kérdése – Kafka: Az átváltozás",
+      "task": "Értelmezd 5–7 mondatban, mit fejez ki Kafka *Az átváltozás* című elbeszélésében Gregor Samsa átváltozása, és hogyan reagál rá a családja!",
+      "solution": "Gregor Samsa, a családját egyedül eltartó utazó ügynök egy reggel hatalmas féreggé (rovarrá) változva ébred. Az átváltozás oka sosem derül ki, és a szöveg nem is csodaként kezeli: a legképtelenebb esemény tárgyilagos, hivatalos hangon jelenik meg – ez a kafkai groteszk-abszurd lényege. Gregor első gondolata sem saját sorsa, hanem hogy elkésik a munkából: már korábban is csak „munkaerő” volt, az átváltozás ezt az elidegenedést teszi láthatóvá.\n\nA család kezdeti ijedtsége undorrá, majd teherré válik; az apa almával megdobja, a sebe elfertőződik, Gregor elszigetelten hal meg. Halála után a család megkönnyebbül, és kirándulni indul. A mű kérdése: mi marad az emberből, ha már nem hasznos, és meddig tart a szeretet, ha a másik terhet jelent?"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A szimbólumot a metaforával vagy az allegóriával azonosítod.",
+      "fix": "A metafora két dolog azonosítása, az allegória egyértelműen megfejthető, végigvitt kép. A szimbólum jelentése nyitott, többértelmű, nem fordítható le egyetlen fogalomra."
+    },
+    {
+      "mistake": "A szimbolizmust és az impresszionizmust élesen szembeállítod, vagy összekevered az avantgárddal.",
+      "fix": "A szimbolizmus és az impresszionizmus a 19. század második felében gyakran együtt jelenik meg (Verlaine). Az avantgárd későbbi (kb. 1905–1930), és épp a hagyományos költői eszközöket tagadja."
+    },
+    {
+      "mistake": "Kafka művét állatmeseként vagy fantasztikus történetként értelmezed.",
+      "fix": "Az átváltozás nem tanító mese és nem tündérmese: a képtelen esemény a hétköznapi elidegenedés, kiszolgáltatottság jelképe. A tárgyilagos elbeszélés és a képtelen helyzet ellentéte a lényeg."
+    },
+    {
+      "mistake": "Az Orwell-regényt csak „jóslatként” mutatod be.",
+      "fix": "Az 1984 antiutópia: a totalitárius hatalom működését (megfigyelés, a múlt meghamisítása, a nyelv szegényítése, kettős gondolkodás) modellezi, és ezzel figyelmeztet, nem jósol."
+    },
+    {
+      "mistake": "Nem közkincs fordításból hosszan idézel, vagy az idézetet a szerzőnek tulajdonítod fordító nélkül.",
+      "fix": "Kafka, Orwell, Camus magyar fordítói nagyrészt nem közkincsek: inkább saját szavaiddal foglald össze a cselekményt. Ha idézel, legfeljebb egy-két sort, a fordító nevével."
+    },
+    {
+      "mistake": "A korstílust a mű elemzése nélkül, puszta felsorolásként mutatod be.",
+      "fix": "Minden jegyet köss egy konkrét műhöz: pl. szinesztézia – Rimbaud: Magánhangzók; szabadvers és központozás hiánya – Apollinaire: Égöv (Zone)."
+    }
+  ],
+  "summary": [
+    "A modernség a 19. század közepétől a nagyvárosi, elidegenedett ember tapasztalatát és a forma megújítását helyezi előtérbe; Baudelaire A romlás virágai (1857) az egyik kiindulópont.",
+    "A szimbolizmus szerint a világ lényege csak megsejthető; eszközei a szimbólum, a szinesztézia, a zeneiség, a többértelműség.",
+    "Verlaine impresszionista-szimbolista lírája (Őszi chanson, 1866) hangulatot és zenét teremt; Rimbaud (A részeg hajó, 1871) a lázadó, látnok költő típusa.",
+    "Az avantgárd irányzatok kiáltványokban tagadják a hagyományt: futurizmus (1909), dadaizmus (1916), szürrealizmus (1924); Apollinaire központozás nélküli versei és képversei (Kalligrammák, 1918) a modern líra mérföldkövei.",
+    "Kafka Az átváltozás (1915) című elbeszélésében a képtelen esemény tárgyilagos előadása az elidegenedés és a kiszolgáltatottság jelképe.",
+    "Camus Közöny (1942) című regénye az abszurd létérzés, Orwell 1984 (1949) című antiutópiája a totalitárius hatalom ábrázolása.",
+    "A kifejezésmód változása: a realista ábrázolástól az utalásos, jelképes, majd a formabontó, végül a példázatszerű, abszurd ábrázolás felé.",
+    "Világirodalmi műnél mindig fordítást olvasunk: a fordító neve és jogállása (közkincs-e) idézéskor számít."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik állítás NEM igaz a szimbolizmusra?",
+        "options": [
+          "A világot csak megsejteni lehet, megismerni nem.",
+          "A felvilágosodás korában, a 18. században született.",
+          "A kifejezésmódja áttételes, jelképes, zenei.",
+          "A dolgok önmaguknál többre, rejtett lényegre utalnak."
+        ],
+        "answer": 1,
+        "explain": "A szimbolizmus a 19. század második felének irányzata. A 2025. májusi feladatlap is ezt a téves állítást rejtette el a jegyek között."
+      },
+      {
+        "q": "Mikor jelent meg Baudelaire A romlás virágai című kötete?",
+        "options": [
+          "1830-ban",
+          "1886-ban",
+          "1857-ben",
+          "1913-ban"
+        ],
+        "answer": 2,
+        "explain": "1857-ben jelent meg; Baudelaire-t és kiadóját közerkölcs megsértése miatt elítélték, hat verset ki kellett hagyni. A bővített második kiadás 1861-ben látott napvilágot."
+      },
+      {
+        "q": "Melyik költő írta A részeg hajó című verset, és mikor hagyott fel az írással?",
+        "options": [
+          "Rimbaud, húszéves kora körül",
+          "Verlaine, idős korában",
+          "Baudelaire, a pere után",
+          "Apollinaire, a sebesülése után"
+        ],
+        "answer": 0,
+        "explain": "Arthur Rimbaud 1871-ben, tizenhat-tizenhét évesen írta A részeg hajót; nagyjából húszévesen végleg abbahagyta az írást, később kereskedőként élt Afrikában."
+      },
+      {
+        "q": "Melyik avantgárd irányzat dicsőítette a gépet és a sebességet?",
+        "options": [
+          "dadaizmus",
+          "szürrealizmus",
+          "expresszionizmus",
+          "futurizmus"
+        ],
+        "answer": 3,
+        "explain": "Marinetti futurista kiáltványa 1909-ben jelent meg (francia nyelven a Le Figaróban); a sebesség, a technika és a múlt elvetése a fő eszméi."
+      },
+      {
+        "q": "Hol és mikor született a dadaizmus?",
+        "options": [
+          "Párizsban, 1924-ben",
+          "Zürichben, 1916-ban",
+          "Milánóban, 1909-ben",
+          "Berlinben, 1933-ban"
+        ],
+        "answer": 1,
+        "explain": "A dada a semleges Svájcban, Zürichben, a Cabaret Voltaire-ben született 1916-ban, az első világháború értelmetlenségére adott válaszként."
+      },
+      {
+        "q": "Mi a szürrealizmus Breton szerinti lényege?",
+        "options": [
+          "a valóság tárgyilagos, fényképszerű ábrázolása",
+          "a klasszikus formák, pl. a szonett megújítása",
+          "a gépek, a sebesség és a modern város dicsérete",
+          "a tudattalan és az álom szabad kifejezése"
+        ],
+        "answer": 3,
+        "explain": "André Breton 1924-es kiáltványa szerint a szürrealizmus a gondolat közlése az értelem ellenőrzése nélkül, esztétikai és erkölcsi megfontolásoktól mentesen."
+      },
+      {
+        "q": "Mi történik Az átváltozás végén?",
+        "options": [
+          "Gregor visszaváltozik, és újra munkába áll.",
+          "Orvost hívnak, aki meggyógyítja Gregort.",
+          "Gregor meghal, a család kirándulni indul.",
+          "Grete Gregor miatt elhagyja a családot."
+        ],
+        "answer": 2,
+        "explain": "Gregor elszigetelten, sebesülten hal meg; a család megkönnyebbül, és a jövőt tervezgetve kirándul – ez a zárlat a mű legkegyetlenebb iróniája."
+      },
+      {
+        "q": "Melyik fogalom kapcsolódik Orwell 1984 című regényéhez?",
+        "options": [
+          "újbeszél és kettős gondolkodás",
+          "poète maudit, elátkozott költő",
+          "automatikus írás, álomnapló",
+          "szinesztézia, hangszimbolika"
+        ],
+        "answer": 0,
+        "explain": "Az újbeszél a gondolkodást szűkítő mesterséges nyelv, a kettős gondolkodás két ellentmondó állítás egyidejű elfogadása – a totalitárius hatalom eszközei a regényben."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szerzőket a művekkel és az évszámokkal! *Baudelaire; Verlaine; Rimbaud; Apollinaire; Kafka; Orwell; Camus.*\n\nMűvek: Alkoholok – A romlás virágai – Közöny – Szaturnuszi versek (Poèmes saturniens) – 1984 – Az átváltozás – A részeg hajó\n\nÉvszámok: 1857, 1866, 1871, 1913, 1915, 1942, 1949",
+        "hints": [
+          "A három francia 19. századi költő műve az 1850–1870-es évekre esik.",
+          "A két legkésőbbi mű a második világháború idejéből, illetve utánról való."
+        ],
+        "solution": "- Baudelaire: A romlás virágai (1857)\n- Verlaine: Szaturnuszi versek (1866)\n- Rimbaud: A részeg hajó (1871)\n- Apollinaire: Alkoholok (1913)\n- Kafka: Az átváltozás (1915)\n- Camus: Közöny (1942)\n- Orwell: 1984 (1949)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Döntsd el, igaz vagy hamis! Javítsd a hamis állításokat!\n\na) Az avantgárd szó eredeti jelentése „élcsapat”.\nb) A szürrealizmus kiáltványát Marinetti írta.\nc) Apollinaire több versét központozás nélkül írta.\nd) Kafka csehül írta műveit.\ne) A szinesztézia különböző érzékterületek összekapcsolása.",
+        "hints": [
+          "Két állítás hamis.",
+          "Kafka Prágában élt, de német anyanyelvű családban nőtt fel."
+        ],
+        "solution": "a) igaz; b) hamis – André Breton írta (1924), Marinetti a futurizmus kiáltványának szerzője (1909); c) igaz; d) hamis – németül írt; e) igaz."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bekezdést arról, miben különbözik a szimbolista vers és az avantgárd vers világlátása és kifejezésmódja! Hozz egy-egy példát!",
+        "hints": [
+          "Szimbolizmus: sejtetés, zeneiség, jelkép; a hagyományos verselést általában megtartja.",
+          "Avantgárd: kiáltvány, a hagyomány tagadása, szabadvers, központozás hiánya, képvers, automatikus írás.",
+          "Példák: Verlaine Őszi chanson vagy Rimbaud Magánhangzók; Apollinaire Kalligrammák vagy a futurista kiáltvány."
+        ],
+        "solution": "Mintamegoldás: A szimbolista költő szerint a valóság lényege rejtett, csak megsejthető, ezért a vers jelképekkel, hangulatokkal és zeneiséggel utal rá. Verlaine Őszi chansonjában az ősz és a hegedűszó a lélek elhagyatottságának jelképe, a rövid, zenei sorok maguk is panaszos dallamot idéznek. A szimbolisták a hagyományos formákat (rím, versszak, szonett) többnyire megtartják, de jelentésüket elmélyítik. Az avantgárd ezzel szemben magát a hagyományt tartja hazugnak vagy elavultnak, és kiáltványokban hirdeti a szakítást. Apollinaire elhagyja a központozást, a Kalligrammák képverseiben pedig a szöveg nyomdai elrendezése is jelentést hordoz. A futuristák a gép és a sebesség, a dadaisták a véletlen és az értelmetlenség, a szürrealisták az álom és a tudattalan felé fordulnak. A különbség tehát az, hogy a szimbolizmus a világ mélyebb értelmét keresi, az avantgárd pedig a művészet egész nyelvét akarja újrateremteni."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban Camus *Közöny* című regényének főhősét, Meursault-t! Miért ítélik el valójában, és hogyan kapcsolódik ez az abszurd fogalmához?",
+        "hints": [
+          "Meursault anyja temetésén nem mutat érzelmeket; később egy tengerparti összetűzésben megöl egy arab férfit.",
+          "A tárgyaláson inkább a viselkedését, közönyét ítélik meg, mint a tettét.",
+          "Abszurd: értelmet kereső ember és közönyös világ ellentéte."
+        ],
+        "solution": "Mintamegoldás: Meursault algíri hivatalnok, aki az élet eseményeit érzelmi magyarázat nélkül, szinte kívülállóként éli meg; a regény az anyja halálának hírével kezdődik, és temetésén sem sír. Később egy vakító napfényes tengerparti összetűzésben, szinte ok nélkül lelő egy arab férfit. A tárgyaláson azonban nem annyira a gyilkosságot, hanem a viselkedését ítélik meg: azt, hogy nem gyászolt, hogy nem bánja meg, nem játssza el a társadalom elvárta érzelmeket. Meursault tehát azért idegen, mert nem hazudik, nem vesz fel szerepet. Az abszurd Camus szerint az értelemkereső ember és a válasz nélküli világ ütközése: Meursault a halálos ítélet előtt eljut annak elfogadásáig, hogy a világ közönyös, és ebben a tudatos vállalásban talál nyugalmat. A regény így kérdést tesz fel: az őszinte, de érzéketlennek tűnő ember, vagy az álszent társadalom a valódi „közönyös”?"
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat (saját gyakorlótétel):** *A modernség kifejezésmódja a szimbolizmustól az avantgárdig.* Készíts 7–8 perces felelethez vázlatot: mutasd be a szimbolizmus és az avantgárd világlátását, egy-egy mű értelmezésével (pl. Verlaine: Őszi chanson; Rimbaud: A részeg hajó; Apollinaire: Égöv vagy Kalligrammák), és térj ki legalább egy magyar kapcsolódásra!",
+        "hints": [
+          "Időbeosztás: bevezetés 1 perc – szimbolizmus 2–3 perc – avantgárd 2–3 perc – magyar kapcsolat és összegzés 1 perc.",
+          "Minden irányzatnál: világlátás → kifejezésmód → egy mű konkrét elemzése.",
+          "Magyar kapcsolat: Ady párizsi élményei és a francia szimbolisták; a Nyugat költőinek fordításai (Babits, Tóth Árpád); Kassák Lajos és a magyar avantgárd."
+        ],
+        "solution": "**Vázlat:**\n\n1. **Bevezetés (1 perc):** a 19. század második felében a költészet elfordul a valóság közvetlen ábrázolásától; a modernség a nyelv és a forma megújítása. Baudelaire A romlás virágai (1857) és a „modernité” fogalma.\n2. **Szimbolizmus (2–3 perc):** világlátás – a lényeg csak megsejthető, a világ jelek rendszere (Baudelaire: Kapcsolatok, szinesztézia). Kifejezésmód – szimbólum, zeneiség, hangulat. Mű: Verlaine Őszi chanson (1866) – rövid sorok, zeneiség, az ősz mint a lélek jelképe; vagy Rimbaud A részeg hajó (1871) – a hajó a kötöttségeitől megszabaduló, látomásos költői lélek jelképe.\n3. **Avantgárd (2–3 perc):** kiáltványok – futurizmus (1909), dada (1916), szürrealizmus (1924); a hagyomány tagadása. Mű: Apollinaire – központozás nélküli versek (Alkoholok, 1913), képversek (Kalligrammák, 1918): a szöveg képe is jelentést hordoz; Apollinaire alkotta meg a „szürrealizmus” szót (1917).\n4. **Magyar kapcsolat (1 perc):** Ady Párizsban ismerkedett meg a francia modern lírával, szimbolista költészete ebből is táplálkozik ([[ir-ady]]); a Nyugat költői (Babits, Tóth Árpád, Kosztolányi) fordításaikkal honosították meg a francia modern lírát ([[ir-nyugat]]).\n5. **Összegzés:** a kifejezésmód iránya: utalás → formabontás; mindkettő a valóság mélyebb vagy újszerű megragadására törekszik.\n\n**Értékelési szempontok (saját összefoglalás):** pontos fogalomhasználat, korszak és mű összekapcsolása, legalább egy mű érdemi értelmezése, magyar kapcsolódás, arányos időbeosztás, folyamatos, szabatos előadás."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**A modernség kezdetei (19. század közepe).** A nagyvárosok, az iparosodás és a polgári életforma megerősödése mellett a művészek egy része elidegenedettnek érezte magát. Charles Baudelaire A romlás virágai (1857) című kötete a nagyvárosi lét szépségét és borzalmát, a bűnt, az unalmat (spleen) és az ideál utáni vágyat egyszerre mutatta meg; a kötet miatt a költőt és kiadóját közerkölcs megsértése miatt elítélték, hat verset ki kellett hagyni. Baudelaire alkotta meg a „modernité” fogalmát.\n\n**Szimbolizmus és impresszionizmus (1860–1890-es évek).** Paul Verlaine és Arthur Rimbaud – egy ideig barátok, kapcsolatuk 1873-ban Brüsszelben botrányba fulladt, Verlaine rálőtt Rimbaud-ra – a vers zeneiségét, a hangulatot és a látomást helyezték előtérbe. Verlaine Az elátkozott költők (1884) című könyve tette ismertté a lázadó, meg nem értett költő típusát. A századfordulón a német nyelvű lírában Rainer Maria Rilke tárgyversei (Új versek, 1907–1908) új utat nyitottak.\n\n**Avantgárd (kb. 1905–1930).** Az első világháború előtti és alatti évtizedek radikális irányzatai kiáltványokban léptek fel: Marinetti futurista kiáltványa 1909-ben (francia nyelven a Le Figaróban) jelent meg; a dada 1916-ban Zürichben, a Cabaret Voltaire-ben született (Hugo Ball, Tristan Tzara); André Breton 1924-ben írta meg a szürrealizmus kiáltványát. Az expresszionizmus főként német nyelvterületen bontakozott ki. Guillaume Apollinaire költészete hidat képez a szimbolizmus és az avantgárd között.\n\n**A 20. század.** A világháborúk, a diktatúrák és a tömegtársadalom tapasztalata a prózában az elidegenedés (Kafka), az abszurd (Camus) és a totalitárius hatalom (Orwell) ábrázolását hozta. A prózában a hagyományos, mindentudó elbeszélés mellett megjelennek a példázatszerű, képtelen helyzetekre épülő, belső nézőpontú történetek.",
+    "interpretation": "**Charles Baudelaire: A romlás virágai (1857).** A kötet címe is ellentétre épül: a romlásból, a bűnből és a szenvedésből születő szépség. Fő ellentéte a *spleen* (lehangoltság, unalom, lelki bénultság) és az *ideál* (a szépség, a tisztaság utáni vágy). A Correspondances (Kapcsolatok) a szimbolizmus programverse: a természet jelek erdeje, az illatok, színek és hangok egymásnak felelnek (szinesztézia). Az albatrosz a költő-sors jelképe: az égben fenséges madár a földön, a hajósok között esetlen és nevetséges. Magyarul a Nyugat nemzedéke (köztük Babits Mihály, aki több tucat Baudelaire-verset fordított) tette ismertté.\n\n**Paul Verlaine: Chanson d'automne (Őszi chanson, Poèmes saturniens, 1866).** Néhány szótagos sorok, gazdag hangzás, hangulatfestés: az ősz, a hegedűszó, a széltől sodort falevél a céltalanul sodródó, emlékező lélek jelképe. A vers a zenei hatásra épül – ezt Verlaine később programversben is megfogalmazta: az *Art poétique* (írta 1872–1874, kötetben a *Jadis et naguère*, 1884) első sora szerint „De la musique avant toute chose” – zene mindenekelőtt.\n\n**Arthur Rimbaud: A részeg hajó (1871).** A gazdátlanul sodródó, a tenger látomásos világába merülő hajó a minden kötöttségtől megszabaduló költői lélek jelképe; a vers a szabadság mámorától a kimerültségig és a visszavágyódásig ível. Rimbaud ugyanebben az évben írt levelei szerint a költőnek „látnokká” kell válnia az érzékek tudatos megzavarásával. A Magánhangzók (1871 vagy 1872 körül) a hangokhoz színeket rendel (szinesztézia).\n\n**Guillaume Apollinaire: Alkoholok (1913), Kalligrammák (1918).** A hagyományos és az új között: az Égöv (Zone) a modern nagyváros (Párizs, a technika, a repülőgép) és az emlékek szabad asszociációs áramlása; központozás nélküli sorok. A Kalligrammák képverseiben a betűk elrendezése rajzot formáz. Apollinaire 1916-ban súlyosan megsebesült a fronton, 1918-ban a spanyolnáthában halt meg.\n\n**Franz Kafka: Az átváltozás (írva 1912, megjelent 1915).** Gregor Samsa féreggé változik; a képtelen esemény hétköznapi, tárgyilagos előadása az elidegenedés, a család és a munka embertelenségének jelképe. Kafka prágai, német nyelvű író volt; regényeit (A per, 1925; A kastély, 1926) barátja, Max Brod adta ki halála után, Kafka kifejezett kérése ellenére.\n\n**Albert Camus: Közöny (1942).** Meursault, a társadalmi szerepeket el nem játszó hős, akit egy gyilkosságért ítélnek el, de valójában a „közönyéért”. A regény Camus abszurd-felfogásának (Sziszüphosz mítosza, 1942) epikai megfelelője; A pestis (1947) a közösségi felelősség és a szolidaritás regénye. Camus 1957-ben Nobel-díjat kapott.\n\n**George Orwell: 1984 (1949).** Antiutópia egy totalitárius államról, ahol a Nagy Testvér mindent lát, a múltat folyamatosan átírják, a nyelvet (újbeszél) szándékosan szegényítik, hogy bizonyos gondolatok ki se legyenek mondhatók. Winston Smith lázadása kudarcra van ítélve: a hatalom nemcsak engedelmességet, hanem belső azonosulást követel. Előzménye az Állatfarm (1945), a forradalom elárulásáról szóló állatmese-szatíra.",
+    "motifs": [
+      "spleen és ideál",
+      "a város mint modern táj",
+      "a költő mint elátkozott, kívülálló",
+      "utazás, sodródás, hajó",
+      "zene és hangulat",
+      "a gép és a sebesség",
+      "álom és tudattalan",
+      "átváltozás, elidegenedés",
+      "közöny és lázadás",
+      "megfigyelés, hatalom, nyelv"
+    ],
+    "connections": "A francia szimbolisták hatása a magyar líra megújulásában döntő: Ady Endre Párizsban ismerte meg őket ([[ir-ady]]), a Nyugat költői fordításaikkal honosították meg a modern lírát ([[ir-nyugat]], [[ir-babits]], [[ir-kosztolanyi]]). A szinesztézia a 2024. októberi dominóban is szerepelt (a „fehérlő illatokkal alkonyul” idézethez kapcsolódott). Az avantgárd magyar képviselője Kassák Lajos; a 20. századi líra további irányairól: [[ir-lira-20]]. Kafka groteszk-abszurd látásmódja Örkény István egyperceseivel és drámáival rokon ([[ir-drama-magyar]], [[ir-masodik-felszazad]]). Az előzményekhez: [[ir-romantika]], [[ir-realizmus]]; a korstílusok áttekintése: [[ir-vilag-kozepkor-felvilagosodas]].",
+    "authors": [
+      "charles-baudelaire",
+      "paul-verlaine",
+      "arthur-rimbaud",
+      "rainer-maria-rilke",
+      "guillaume-apollinaire",
+      "franz-kafka",
+      "albert-camus",
+      "george-orwell"
+    ],
+    "works": [
+      "charles-baudelaire--a-romlas-viragai",
+      "charles-baudelaire--kapcsolatok",
+      "paul-verlaine--oszi-chanson",
+      "arthur-rimbaud--a-reszeg-hajo",
+      "arthur-rimbaud--maganhangzok",
+      "rainer-maria-rilke--uj-versek",
+      "guillaume-apollinaire--alkoholok",
+      "guillaume-apollinaire--kalligrammak",
+      "franz-kafka--az-atvaltozas",
+      "franz-kafka--a-per",
+      "albert-camus--kozony",
+      "albert-camus--a-pestis",
+      "george-orwell--1984",
+      "george-orwell--allatfarm"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "korszak",
+      "front": "szimbolizmus – lényeg",
+      "back": "19. század második fele, Franciaország; a világ lényege csak megsejthető; szimbólum, szinesztézia, zeneiség, többértelműség."
+    },
+    {
+      "kind": "korszak",
+      "front": "impresszionizmus a lírában",
+      "back": "Pillanatnyi benyomások, hangulatok rögzítése; zeneiség, laza szerkezet (Verlaine)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Baudelaire: A romlás virágai",
+      "back": "1857; per, hat vers kihagyása; spleen és ideál; Kapcsolatok (szinesztézia), Az albatrosz (a költő sorsa); a „modernité” fogalma."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Verlaine: Őszi chanson",
+      "back": "Poèmes saturniens (1866); zeneiség, rövid sorok, őszi hangulat a lélek jelképeként; magyarul Tóth Árpád fordításában ismert."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Rimbaud: A részeg hajó",
+      "back": "1871; a kötöttségeitől megszabaduló, látomásos költői lélek jelképe; Rimbaud kb. 20 évesen felhagyott az írással."
+    },
+    {
+      "kind": "korszak",
+      "front": "Avantgárd kiáltványok",
+      "back": "Futurizmus: Marinetti, 1909; dada: Zürich, Cabaret Voltaire, 1916; szürrealizmus: Breton, 1924."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Apollinaire",
+      "back": "Alkoholok (1913): központozás nélküli versek, Égöv (Zone); Kalligrammák (1918): képversek; ő alkotta a „szürrealizmus” szót (1917)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kafka: Az átváltozás",
+      "back": "Írva 1912, megjelent 1915; Gregor Samsa féreggé változik; elidegenedés, család, munka; tárgyilagos hang + képtelen esemény."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Camus: Közöny",
+      "back": "1942; Meursault; az abszurd: értelmet kereső ember és közönyös világ; Nobel-díj 1957."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Orwell: 1984",
+      "back": "1949; antiutópia; Nagy Testvér, újbeszél, kettős gondolkodás, gondolatrendőrség; előzmény: Állatfarm (1945)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "szinesztézia",
+      "back": "Különböző érzékterületek összekapcsolása egy képben (Baudelaire: Kapcsolatok; Rimbaud: Magánhangzók)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Charles Baudelaire – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charles_Baudelaire"
+    },
+    {
+      "title": "Paul Verlaine – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paul_Verlaine"
+    },
+    {
+      "title": "Chanson d'automne – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chanson_d%27automne"
+    },
+    {
+      "title": "Arthur Rimbaud – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Rimbaud"
+    },
+    {
+      "title": "Rainer Maria Rilke – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
+    },
+    {
+      "title": "Guillaume Apollinaire – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guillaume_Apollinaire"
+    },
+    {
+      "title": "Art manifesto – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Art_manifesto"
+    },
+    {
+      "title": "Franz Kafka – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Franz_Kafka"
+    },
+    {
+      "title": "Albert Camus – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+      "title": "George Orwell – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/George_Orwell"
+    },
+    {
+      "title": "Babits Mihály kisebb műfordításai – MEK",
+      "url": "https://mek.oszk.hu/04800/04827/04827.htm"
+    },
+    {
+      "title": "Jadis et naguère – Larousse (Art poétique)",
+      "url": "https://www.larousse.fr/encyclopedie/oeuvre/Jadis_et_nagu%C3%A8re/125503"
+    }
+  ],
+  "unverified": [
+    "Az expresszionizmus jellemzése és időhatárai, valamint az avantgárd „kb. 1905–1930” korszakolás általános irodalomtörténeti tudás; a megnyitott források nem részletezték.",
+    "Verlaine Őszi chanson című versének Tóth Árpád-féle fordítását nem sikerült forrásban megnyitni (ezért a leckében csak az eredeti francia sorok szerepelnek).",
+    "A Correspondances és Az albatrosz tartalmi jellemzése, valamint Az átváltozás, a Közöny és az 1984 cselekményösszefoglalója saját olvasói tudáson alapul, forrással nem vetettem össze.",
+    "Rilke A párduc című verse az Új versek kötetbe tartozik – a megnyitott szócikk csak a tárgyversek és az Új versek kapcsolatát erősítette meg."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A szimbolizmus szerint a világ lényege csak megsejthető; eszközei a szimbólum, a szinesztézia és a zeneiség.",
+    "Baudelaire (*A romlás virágai*, 1857), Verlaine és Rimbaud a modern líra francia kezdeményezői.",
+    "Az avantgárd kiáltványokban tagadta a hagyományt: futurizmus (1909), dada (1916), szürrealizmus (1924).",
+    "A 20. századi próza az elidegenedést (Kafka), az abszurdot (Camus) és a totalitárius hatalmat (Orwell) mutatja meg.",
+    "Világirodalmi műnél fordítást olvasunk: idézéskor nevezd meg a fordítót."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** korstílusok jegyeinek felismerése (pl. a szimbolizmus jegyei közül a téves kiválasztása; romantika–szimbolizmus–impresszionizmus besorolás).\n- **Írásbeli II.:** esszében világirodalmi mű is lehet érv (elidegenedés, magány, döntés).\n- **Szóbeli:** a modernség és a 20. század választható korszak."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Jegyezd meg: évszámok",
+      "text": "- Baudelaire: *A romlás virágai* – 1857\n- futurista kiáltvány (Marinetti) – 1909\n- dada (Zürich, Cabaret Voltaire) – 1916\n- szürrealista kiáltvány (Breton) – 1924"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: jegy + mű",
+      "text": "Minden korstílusjegyhez köss egy konkrét művet: szinesztézia – Rimbaud: *Magánhangzók*; zeneiség – Verlaine: *Őszi chanson*; központozás nélküli vers – Apollinaire: *Égöv*."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: szimbólum = metafora?",
+      "text": "A metafora két dolog azonosítása, az allegória egyértelműen megfejthető. A **szimbólum** jelentése nyitott, többértelmű, nem fordítható le egyetlen fogalomra."
+    }
+  ]
+}

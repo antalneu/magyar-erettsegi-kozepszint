@@ -1,0 +1,363 @@
+{
+ "id": "sz-szovegalkotas-alapjai",
+ "title": "A szövegalkotás alapjai és az értékelési szempontok",
+ "topic": "sz-t2",
+ "minutes": 40,
+ "oneMinute": [
+  "A II. feladatlap 150 perces és 40 pontos: két feladatból egyet választasz, és a választást jelölöd.",
+  "Pontozás: tartalom 30, szerkezet 5, nyelvi igényesség 5 pont; a helyesírás és az íráskép külön von le.",
+  "A legjobb tartalmi sávhoz a feladat minden szempontjára érdemben kell válaszolni.",
+  "A jó dolgozatnak tézise van, a bekezdései állítás–példa–magyarázat szerkezetűek.",
+  "Az elvárt terjedelem 500–800 szó; az utolsó 15–20 perc az ellenőrzésé."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Így pontoz a javító",
+   "text": "Először azt nézi, a feladat témájáról szól-e a dolgozat – ha nem, tartalomra, szerkezetre és nyelvre is 0 pont jár. Utána mindhárom szempontnál **sávot** választ (tartalom: 30–25, 24–19, 18–13, 12–7, 6–0; szerkezet és nyelv: 5–4, 3–2, 1–0). A legfelső tartalmi sáv feltétele, hogy **minden szempontra** érdemi, kifejtett választ adj."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "ÁPM-bekezdés",
+   "text": "**Á**llítás (mit gondolsz a műről) → **P**élda (szöveghely, rövid idézet) → **M**agyarázat (mit bizonyít a példa, hogyan kapcsolódik a tézishez). Ez a tárgyalási bekezdés alapegysége."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Biztonságos szószám: 550–750",
+   "text": "Az útmutatók a terjedelem határán nem egyformán szigorúak (van, amelyik 50 szó tűrést ad, van, amelyik nem). Ha 550 és 750 szó között maradsz, egyik szerint sem veszítesz pontot."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Kimarad az utolsó szempont",
+   "text": "Leggyakrabban a „Térjen ki…” kezdetű rész sikkad el. Számozd meg a szempontokat a margón, írd a vázlat bekezdései mellé, és ellenőrzéskor pipáld ki mindet."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod, hogyan épül fel egy jól pontozható érettségi dolgozat: hogyan értelmezd a feladatot, gyűjts anyagot, készíts vázlatot, írd meg 500–800 szóban, és hogyan ellenőrizd a hivatalos értékelési szempontok szerint.",
+  "examUse": "Az írásbeli II. feladatlapja (150 perc, 40 pont) mindkét változatban – műértelmezés és témakifejtés – ugyanezekre az alapokra épül:\n\n- tartalmi minőség 30, szövegszerkezet 5, nyelvi igényesség 5 pont;\n- a helyesírási (legfeljebb −8) és az íráskép- (legfeljebb −2) levonás az egész dolgozatra vonatkozik.\n\nAz érvelés és a szerkesztés a szóbelin is visszaköszön.",
+  "prereq": [
+   "sz-szovegertes",
+   "ny-szoveg"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "Műértelmező szövegalkotás",
+   "def": "A II. feladatlap gyűjtőneve. Két változata: A) egy mű vagy műrészlet adott szempontok szerinti, problémaközpontú értelmezése; B) témakifejtő dolgozat/esszé irodalmi témakörben, irodalmi művekhez kötődően."
+  },
+  {
+   "term": "Feladatkiírás szempontjai",
+   "def": "A feladat felszólító mondatai („Mutassa be…”, „Térjen ki…”, „Jellemezze…”). A javítási útmutató ezekből építi fel a feladatspecifikus elvárásokat; a legjobb tartalmi sávhoz mindegyikre válaszolni kell."
+  },
+  {
+   "term": "Teljesítménytartomány (sáv)",
+   "def": "Az útmutató nem tételes részpontokkal, hanem sávokkal értékel: a tartalmat 30–25, 24–19, 18–13, 12–7 és 6–0 pontos, a szerkezetet és a nyelvi igényességet 5–4, 3–2, 1–0 pontos sávokba sorolja; a sávon belül a megfelelés mértéke dönt."
+  },
+  {
+   "term": "Tézis (vezérgondolat)",
+   "def": "Egy-két mondatos állítás arról, mit gondolsz a műről vagy a témáról. A bevezetés végén fogalmazod meg, a tárgyalás bizonyítja, a befejezés visszatér rá – ettől lesz a dolgozat problémaközpontú."
+  },
+  {
+   "term": "Érvelő bekezdés (ÁPM-szerkezet)",
+   "def": "Állítás – Példa (szöveghely, rövid idézet) – Magyarázat (mit bizonyít a példa, hogyan kapcsolódik a tézishez). A tárgyalási bekezdések alapegysége."
+  },
+  {
+   "term": "Szövegszerkezet (5 pont)",
+   "def": "A gondolatmenet íve és logikája, a műfajnak való megfelelés, az arányos tagolás (bekezdések, felvezetés, kifejtés, lezárás) és a terjedelem."
+  },
+  {
+   "term": "Nyelvi igényesség (5 pont)",
+   "def": "A választott nyelvi regiszter (értekező, választékos), a szókincs gazdagsága és pontossága, a mondatszerkesztés és a köznyelvi norma betartása (nyelvhelyesség)."
+  },
+  {
+   "term": "Terjedelem",
+   "def": "500–800 szó. Az útmutatók szerint a rövidebb és a jelentősen hosszabb dolgozat is pontot veszít; a 2024 ősze óta kiadott útmutatók ±50 szó tűréssel számolnak."
+  },
+  {
+   "term": "Pontos idézés",
+   "def": "A szó szerinti idézet idézőjelben áll és betűhív; utána rövid utalás a helyére (versszak, sor). Csak a szó szerinti, jelölt idézetben nem hiba a költő eltérő (régies) helyesírása."
+  },
+  {
+   "term": "Szabályos javítás",
+   "def": "A rossz szót egy vonallal áthúzod, és a helyeset újra leírod. A felülírás, a satírozás és a saját ékezetjelek az íráskép-levonás kockázatát növelik."
+  }
+ ],
+ "method": "**A II. feladatlap öt lépése – időkerettel (összesen 150 perc)**\n\n1. **Feladatértelmezés és választás (kb. 10 perc).** Olvasd el mindkét feladatot és a bázisszöveget. Húzd alá a felszólító igéket (bemutat, értelmez, kitér, jellemez, összevet, kifejt), a darabszámokat („legalább három”, „három-öt”, „különböző szerzőtől”) és a kulcsfogalmakat. Számozd meg a szempontokat a margón: 1., 2., 3. Válaszd azt, amelyhez minden szemponthoz konkrét anyagod van. **Jelöld a választást aláhúzással** a feladatlapon.\n2. **Anyaggyűjtés (kb. 15 perc).** Szempontonként gyűjts: szöveghelyeket (A feladatnál jelöld a bázisszövegben), műveket és bennük 1–2 idézhető részletet (B feladatnál a szöveggyűjteményből ellenőrizve), fogalmakat (pl. ellentét, alliteráció, nézőpont, toposz). Írd mindegyik mellé, melyik szemponthoz tartozik.\n3. **Vázlat és tézis (kb. 10 perc).** Rendezd a gyűjtést bekezdésekre: bevezetés – 4–6 tárgyalási bekezdés – befejezés. Fogalmazd meg a tézist egy mondatban. Ellenőrizd: minden számozott szempont szerepel-e legalább egy bekezdésben? A vázlat legyen jól elkülönítve a tisztázattól (pl. külön lapon, fölötte „Vázlat”).\n4. **Megírás (kb. 80–90 perc).** Bekezdésenként haladj: első mondat = a bekezdés állítása, utána példa és magyarázat, végén átvezetés. Félidőben (kb. a 3. bekezdés után) számold meg a szavakat (egy sor átlagos szószáma × sorok száma), hogy tartsd az 500–800 szót. A befejezést **ne hagyd ki**: inkább rövidíts egy tárgyalási bekezdést.\n5. **Ellenőrzés (kb. 15–20 perc).** Három kör: (1) tartalom – minden szempont teljesült? van saját vélemény? (2) szerkezet és nyelv – bekezdések, ismétlések, pongyola szavak; (3) helyesírás és íráskép – kétes szavak a szótárban, idézőjelek, vesszők, olvashatatlan szavak szabályos javítása.\n\n**Az értékelés logikája röviden** (a 2024–2026-os útmutatók alapján, saját szavakkal): a javító előbb eldönti, hogy a dolgozat a feladat témájáról szól-e (ha nem: tartalom, szerkezet és nyelv is 0 pont), majd mindhárom szempontnál kiválasztja azt a sávot, amelynek leírásához a dolgozat a leginkább illik. A „lehetséges tartalmi elemek” nem kötelező lista: minden helytálló, a szövegre épülő gondolat pontot ér, és a véleményed eltérhet az általános megítéléstől.\n\n**Nincs egyetlen helyes megoldás.** Ugyanarra a feladatra többféle, egyaránt maximális pontot érő dolgozat írható; a minták és vázlatok ezen az oldalon egy lehetséges utat mutatnak, nem kötelező szöveget. Az önellenőrzéshez használd az értékelő lapot (Műértelmező / Témakifejtő), a feladattípusokhoz pedig: [[sz-muertelmezo-lira]], [[sz-muertelmezo-epika]], [[sz-temakifejto-motivum]], [[sz-temakifejto-eletmu]].",
+ "examples": [
+  {
+   "title": "Egy feladatkiírás szétszedése szempontokra",
+   "task": "Saját gyakorló feladat: *„Értelmezze a megadott verset! Mutassa be, hogyan változik a lírai én viszonya a tájhoz! Térjen ki a vers képeinek és hangzásának szerepére! Fogalmazza meg, mit gondol a vers zárlatáról!”* Bontsd szempontokra, és tervezz hozzá bekezdéseket!",
+   "solution": "**Szempontok:**\n1. a lírai én és a táj viszonyának *változása* (kezdet → fordulat → zárlat);\n2. a képek szerepe;\n3. a hangzás szerepe;\n4. saját vélemény a zárlatról.\n\n**Bekezdésterv:** bevezetés (beszédhelyzet + tézis) → 1. szempont két bekezdésben (a kezdeti és a megváltozott viszony) → 2. szempont (2–3 kép funkcióval) → 3. szempont (ritmus, rím, hangszimbolika példával) → befejezés a 4. szemponttal (indokolt vélemény a zárlatról).\n\nFigyeld meg: a „változik” ige miatt nem elég egyszer leírni a viszonyt – a fordulópontot meg kell mutatni."
+  },
+  {
+   "title": "Tartalommondásból értelmezés",
+   "task": "Javítsd a következő tárgyalási mondatot értelmező bekezdéskezdéssé: *„A novella elején a főhős hazaér, aztán beszélget az anyjával, majd elmegy.”*",
+   "solution": "Lehetséges javítás: *„A novella nyitójelenetében a hazatérés nem megérkezést, hanem idegenséget jelent: a főhős és az anyja között a beszélgetés csupa udvariassági fordulat, a lényeg kimondatlan marad.”*\n\nMi változott? A mondat **állítást** tesz (hazatérés = idegenség), amelyet a következő mondatokban példával (egy replika) és magyarázattal kell igazolni. A cselekmény csak annyiban jelenik meg, amennyi az állításhoz kell."
+  },
+  {
+   "title": "Szószám becslése és arányok",
+   "task": "Egy diák kézírásával egy sorban átlagosan 9 szó fér el. A dolgozata 68 sor. Elég-e a terjedelem, és hogyan osszon fel 650 szót öt részre?",
+   "solution": "68 × 9 ≈ **612 szó** – benne van az 500–800 szavas sávban.\n\nArányos felosztás 650 szóra (egy lehetőség): bevezetés ≈ 80 szó; három–négy tárgyalási bekezdés ≈ 120–140 szó (összesen ≈ 480 szó); befejezés ≈ 90 szó. A tárgyalás így a dolgozat kb. háromnegyede – ezt várja a „felvezetés, kifejtés, lezárás” arányos tagolása."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Kimarad a feladat egyik szempontja (legtöbbször az utolsó „Térjen ki…” rész).",
+   "fix": "Számozd meg a szempontokat a margón, a vázlatban írd mindegyik bekezdés mellé a sorszámát, és az ellenőrzéskor pipáld ki őket. A legfelső tartalmi sáv feltétele, hogy minden szempontra kitérj."
+  },
+  {
+   "mistake": "Tartalommondás értelmezés helyett.",
+   "fix": "Minden bekezdés első mondata állítás legyen a műről (mit jelent, mit fejez ki), ne esemény. A cselekményt csak a bizonyításhoz idézd fel."
+  },
+  {
+   "mistake": "Állítás bizonyíték nélkül („a vers nagyon szomorú”).",
+   "fix": "Állítás – példa – magyarázat: idézz egy szót vagy sort, és mondd meg, mi benne a szomorúság forrása (kép, ellentét, ritmus)."
+  },
+  {
+   "mistake": "Aránytalan szerkezet: fél oldal életrajzi bevezetés, a végén elmaradó befejezés.",
+   "fix": "A bevezetés 3–5 mondat legyen, a tézissel a végén. Időtervvel dolgozz: a 120. percben kezdd a befejezést, akkor is, ha egy tárgyalási pont rövidebb lesz."
+  },
+  {
+   "mistake": "Terjedelmi hiba: 500 szó alatti vagy 900 szó feletti dolgozat.",
+   "fix": "Félidőben és a végén is becsüld meg a szószámot (szó/sor × sorok). A biztonságos cél 550–750 szó; ennél rövidebb szövegnél bővíts egy példával, hosszabbnál húzd ki az ismétléseket."
+  },
+  {
+   "mistake": "Pongyola, beszélt nyelvi stílus („szerintem ez a vers elég para”, „hát”, „ugye”).",
+   "fix": "Értekező regiszter: „Véleményem szerint a vers nyugtalanító hatását az okozza, hogy…”. Írás után olvasd vissza a szöveget, és cseréld le a töltelékszavakat."
+  }
+ ],
+ "summary": [
+  "A II. feladatlap 150 perces, 40 pontos: két feladat közül egyet választasz, és jelölöd a választást.",
+  "A pontozás: tartalmi minőség 30, szövegszerkezet 5, nyelvi igényesség 5 pont; a helyesírás (−8) és az íráskép (−2) a teljes dolgozatból von le.",
+  "A javító sávokban értékel; a legjobb tartalmi sávhoz a feladat minden szempontjára érdemben válaszolni kell.",
+  "A jó dolgozatnak tézise van, a tárgyalás bekezdései állítás–példa–magyarázat szerkezetűek.",
+  "Az elvárt terjedelem 500–800 szó; a rövidebb és a jelentősen hosszabb szöveg is pontot veszít.",
+  "Ha nem a feladat témájáról írsz, a tartalom, a szerkezet és a nyelvi minőség is 0 pont.",
+  "Nincs egyetlen helyes megoldás: minden helytálló, a szövegre épülő értelmezés elfogadható, a véleményed eltérhet az általánostól.",
+  "Az utolsó 15–20 perc az ellenőrzésé: szempontok, szerkezet, helyesírás – ebben a sorrendben."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Hány pontot ér a II. feladatlap tartalmi minősége?",
+    "options": [
+     "30 pontot",
+     "20 pontot",
+     "10 pontot",
+     "40 pontot"
+    ],
+    "answer": 0,
+    "explain": "A 40 pontból 30 a tartalmi minőség, 10 a nyelvi minőség (5 szerkezet + 5 nyelvi igényesség)."
+   },
+   {
+    "q": "Mi történik, ha a dolgozat nem a feladat témájáról szól?",
+    "options": [
+     "Csak a tartalmi pontok vesznek el, a többi megmarad",
+     "A javító a másik feladat szempontjai szerint értékeli",
+     "Csak a helyesírásért és az írásképért vonnak le",
+     "A tartalom, a szerkezet és a nyelvi minőség is 0 pont"
+    ],
+    "answer": 3,
+    "explain": "Az útmutatók szerint ilyenkor összesen 0 pont jár a szövegalkotásra, a szerkezet és a nyelvi minőség pontszáma is csak 0 lehet."
+   },
+   {
+    "q": "Mi az elvárt terjedelem?",
+    "options": [
+     "300–500 szó",
+     "500–800 szó",
+     "400–600 szó",
+     "800–1000 szó"
+    ],
+    "answer": 1,
+    "explain": "A vizsgaleírás 500–800 szót ír elő; a 800–1000 szavas terjedelem a szövegértési alapszövegé."
+   },
+   {
+    "q": "Mi történik, ha mindkét feladatba belekezdesz, és egyiket sem húzod át, a választást sem jelölöd?",
+    "options": [
+     "Mindkettőt értékelik, és a jobbik számít",
+     "Egyiket sem értékelik, ezért 0 pont jár",
+     "A feladatlap sorrendjében első kidolgozás számít",
+     "A hosszabb, kidolgozottabb szöveget értékelik"
+    ],
+    "answer": 2,
+    "explain": "A vizsgaleírás szerint jelöletlen választásnál a feladatlap sorrendjében első kidolgozás számít – ezért jelöld a választást, és húzd át, amit elvetettél."
+   },
+   {
+    "q": "Melyik bekezdéskezdés a legjobb egy értelmező dolgozatban?",
+    "options": [
+     "A vers 1847-ben keletkezett, a pálya közepén.",
+     "Ezután a második versszak következik, amely hosszabb.",
+     "Nekem ez a rész tetszett a legjobban az egész versből.",
+     "A második versszak tájképei a mulandóságot vetítik előre."
+    ],
+    "answer": 3,
+    "explain": "Ez állítást tesz a mű jelentéséről, amelyet a bekezdés hátralévő része bizonyíthat. A többi tény, bejelentés vagy indoklás nélküli tetszésnyilvánítás."
+   },
+   {
+    "q": "Igaz-e, hogy az útmutató „lehetséges tartalmi elemei” mind szerepeljenek a dolgozatban?",
+    "options": [
+     "Nem, ez csak minta, más helytálló megoldás is ér",
+     "Igen, minden felsorolt elemnek szerepelnie kell",
+     "Csak a félkövérrel szedett elemek kötelezők",
+     "Igen, de a sorrendjük szabadon változtatható"
+    ],
+    "answer": 0,
+    "explain": "Az útmutatók kifejezetten rögzítik: a lehetséges elemek felsorolása nem jelenti, hogy mindnek szerepelnie kell."
+   },
+   {
+    "q": "Hogyan javíts szabályosan a tisztázatban?",
+    "options": [
+     "Satírozd ki, és írd mellé a jót",
+     "Húzd át egy vonallal, és írd le újra",
+     "Írd felül a hibás betűket",
+     "Fesd le hibajavítóval, és írd rá"
+    ],
+    "answer": 1,
+    "explain": "A feladatlapok és az útmutatók szerint ez a szabályos javítás; a rendezetlen javítás íráskép-levonást okozhat."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Bontsd szempontokra a következő (saját gyakorló) feladatot, és számozd meg őket: *„Mutassa be a novella két főszereplőjének kapcsolatát! Értelmezze a cím jelentését! Térjen ki az elbeszélő nézőpontjának szerepére!”*",
+    "hints": [
+     "Keresd a felszólító igéket!",
+     "Három ige, három szempont – de figyeld, melyik kér változást vagy összefüggést."
+    ],
+    "solution": "1. a két főszereplő kapcsolata (milyen, hogyan alakul);\n2. a cím jelentése (szó szerinti és átvitt értelem, kapcsolata a történettel);\n3. az elbeszélői nézőpont szerepe (ki látja, ki mondja el, mit hallgat el – és ez mit tesz a jelentéssel).\n\nMindhárom szemponthoz legalább egy bekezdés kell."
+   },
+   {
+    "level": "alap",
+    "prompt": "Írd át értekező stílusba: *„Szerintem a vers tök szomorú, mert a költő ugye öreg és fél a haláltól, és ez nagyon durva.”*",
+    "hints": [
+     "Cseréld le a szleng- és töltelékszavakat!",
+     "Az állítást kapcsold a szöveghez: miből látszik a szomorúság?"
+    ],
+    "solution": "Egy lehetséges változat: *„Véleményem szerint a vers alaphangulata elégikus: a beszélő az öregedés és a halál közelségének tudatában tekint vissza életére, és ezt a félelmet a sötétedő képek is kifejezik.”*\n\n(A „sötétedő képek” helyére a konkrét versből vett példát kell írni.)"
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj egy 4–5 mondatos érvelő (ÁPM-) bekezdést a következő állítás bizonyítására egy általad jól ismert közkincs versről: *„A vers zárlata új megvilágításba helyezi a korábbi képeket.”*",
+    "hints": [
+     "Állítás: mi változik a zárlatban?",
+     "Példa: idézz 1 sort (legfeljebb 2-t) a zárlatból és 1 képet az elejéről.",
+     "Magyarázat: miért látjuk másként a korai képet a zárlat után?"
+    ],
+    "solution": "Értékelési szempontok a saját bekezdésedhez:\n- az első mondat állítás (nem tartalommondás);\n- legalább egy pontos, idézőjeles szöveghely;\n- a magyarázat kimondja a kapcsolatot a kezdő kép és a zárlat között;\n- az utolsó mondat visszakapcsol a tézishez vagy átvezet a következő bekezdésbe.\n\nPélda Petőfi *Szeptember végén* című versére: a zárlat a halál utáni hűség kérdését veti fel, ezért utólag a nyitó őszi tájkép sem puszta leírás, hanem a mulandóság előjele."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Egy dolgozat bevezetése 210 szó, három tárgyalási bekezdése 90–90 szó, befejezése 20 szó. Mi a baj a szerkezettel, és hogyan javítanád?",
+    "hints": [
+     "Számold össze a szószámot!",
+     "Hasonlítsd össze a részek arányát a „felvezetés, kifejtés, lezárás” elvárásával!"
+    ],
+    "solution": "Összesen 500 szó – a sáv alsó határán, tehát kockázatos. A fő gond az **arány**: a bevezetés a dolgozat 42%-a, a tárgyalás csak 54%, a befejezés 4% (egy mondat). Javítás: a bevezetést 70–90 szóra rövidítsd (a felesleg valószínűleg életrajz vagy általánosság), a tárgyalási bekezdéseket bővítsd példával és magyarázattal 130–150 szóra, a befejezés legyen 70–90 szó (összegzés + vélemény). Így kb. 600–650 szó lesz, arányos szerkezettel."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Készíts vázlatot és tézist a következő, érettségi típusú (saját) feladathoz – a megírás nélkül: *„A szülőföld az irodalom gyakori témája. Mutassa be legalább három, különböző szerzőtől származó lírai alkotás alapján, milyen jelentéseket kap a szülőföld! Térjen ki a művek beszédhelyzetére és képeire! Fejtse ki, Ön szerint miért fontos ma is ez a téma! Írásműve 500–800 szó terjedelmű legyen!”*",
+    "hints": [
+     "Számold meg a szempontokat: jelentések; beszédhelyzet; képek; saját vélemény; legalább 3 mű, 3 különböző szerző.",
+     "A szöveggyűjteményből válassz biztosan ismert verseket, és mindegyikhez egy idézhető részletet.",
+     "A vázlat bekezdésenként legyen, és minden bekezdés mellé írd a szempont sorszámát."
+    ],
+    "solution": "**Egy lehetséges vázlat** (nincs egyetlen helyes megoldás – más művekkel is maximális pont érhető el):\n\n- **Bevezetés** (≈80 szó): a szülőföld mint identitásforrás és emlékhely; **tézis:** *„A szülőföld a választott versekben nem földrajzi hely, hanem az önazonosság és az emlékezés tere, amely a beszélő élethelyzetétől függően lehet menedék vagy fájdalmas veszteség.”*\n- **1. mű** (≈130 szó): beszédhelyzet (pl. hazatérő vagy távolból emlékező beszélő), 1–2 kép idézettel → jelentés: menedék, gyermekkor.\n- **2. mű** (≈130 szó): eltérő beszédhelyzet → jelentés: veszteség, elvágyódás; összevetés az 1. művel egy átvezető mondatban.\n- **3. mű** (≈130 szó): újabb jelentés (pl. közösségi felelősség); képek funkcióval.\n- **Összevető bekezdés** (≈80 szó): hasonlóságok (emlékezés), különbségek (hangnem, korszak).\n- **Befejezés + vélemény** (≈90 szó): miért fontos ma (költözés, külföldi tanulás, digitális „otthonok”) – érvvel és példával.\n\n**Ellenőrző lista:** 3 mű ✔, 3 különböző szerző ✔, minden műnél beszédhelyzet ✔ és kép ✔, külön vélemény ✔, tervezett terjedelem ≈640 szó ✔."
+   }
+  ]
+ },
+ "writing": {
+  "type": "A II. feladatlap közös alapjai (műértelmezés és témakifejtés)",
+  "template": [
+   "Bevezetés (3–5 mondat): a probléma/téma felvezetése → a mű vagy a téma megnevezése → tézis.",
+   "Tárgyalás (4–6 bekezdés): szempontonként vagy művenként egy-egy bekezdés; mindegyik: állítás – példa (szöveghely) – magyarázat – átvezetés.",
+   "Összevető vagy összegző bekezdés (ha a feladat több szempontot vagy művet kér): a részeredmények összekapcsolása.",
+   "Befejezés (3–5 mondat): visszatérés a tézishez, saját indokolt vélemény, kitekintés (nem új anyag)."
+  ],
+  "rubricId": "muertelmezo",
+  "outline": "**Vázlatpélda – Petőfi Sándor: *Szeptember végén*** (a vers a koltói mézeshetek idején, 1847-ben keletkezett; a beszélő feleségéhez szól). Saját gyakorló szempontok: a mulandóság képei; a beszélő és a megszólított viszonya; a zárlat kérdése.\n\n1. **Bevezetés:** a boldogság pillanata és a mulandóság tudata egyszerre van jelen – **tézis:** a vers a szerelmi boldogságot a halál tudatával szembesítve mutatja meg, ezért a szerelmi vallomás itt hűségpróbává válik.\n2. **A táj kettőssége** (1. szempont): virágzó völgy és havas bérc egy képben – a jelen és a jövő, az ifjúság és az öregség ellentéte.\n3. **A természet → emberi sors** (1. szempont): az évszakváltás a beszélő saját életére vetül (természeti kép – emberi jelentés párhuzama).\n4. **A megszólított** (2. szempont): a feleséghez intézett kérdések és felszólítások – a beszélő aggodalma a hűségért.\n5. **A zárlat** (3. szempont): a halál utáni hűség képe; a hangnem fokozódása.\n6. **Befejezés:** visszatérés a tézishez; vélemény: miért hat ma is a boldogság és a félelem együttes kimondása.\n\nEz egy lehetséges felépítés; ugyanerre a versre más tézissel és más bekezdésrenddel is maximális pontszámú dolgozat írható."
+ },
+ "samples": [
+  {
+   "title": "Mintarészlet: bevezetés tézissel (saját szöveg)",
+   "text": "A szerelmes versek többsége a boldogság pillanatát akarja megörökíteni. Petőfi Sándor *Szeptember végén* című költeménye is ilyen pillanatból indul, a beszélő azonban nem tud feledkezni: a nyárutó tájában már a tél jeleit látja. Dolgozatomban azt vizsgálom, hogyan válik a vers a szerelmi vallomásból a hűség próbatételévé, és milyen képekkel teremti meg a boldogság és a mulandóság feszültségét."
+  },
+  {
+   "title": "Mintarészlet: érvelő tárgyalási bekezdés (saját szöveg)",
+   "text": "A vers első képei már ellentétre épülnek. A völgyben még virág nyílik, a bércet azonban már hó takarja – a tájban egyszerre van jelen a nyár és a tél. Ez a kettősség nem puszta leírás: a beszélő ugyanazt a feszültséget érzi saját életében, amelyben a jelen boldogsága mellett ott van az elmúlás tudata. A természeti kép így az emberi sors előképévé válik, és előkészíti a vers későbbi, közvetlen kérdéseit."
+  },
+  {
+   "title": "Mintarészlet: befejezés véleménnyel (saját szöveg)",
+   "text": "A *Szeptember végén* tehát nem a boldogság zavartalan ünneplése, hanem annak a felismerése, hogy a boldogság éppen a mulandóság miatt értékes. Számomra a vers legmeggyőzőbb vonása az, hogy a beszélő nem titkolja félelmét: szerelme hitelességét az adja, hogy a legnagyobb boldogság pillanatában is szembenéz a veszteség lehetőségével."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "A II. feladatlap ideje és pontszáma",
+   "back": "150 perc, 40 pont (30 tartalom + 5 szerkezet + 5 nyelvi igényesség)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Elvárt terjedelem",
+   "back": "500–800 szó; az útmutatók 2024 ősze óta ±50 szó tűréssel számolnak."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Tartalmi sávok",
+   "back": "30–25 / 24–19 / 18–13 / 12–7 / 6–0 pont."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Mi kell a legjobb tartalmi sávhoz?",
+   "back": "A feladat minden szempontjára kitérni; kifejtett, indokolt állítások; meggyőző fogalomhasználat és példák; releváns értékítélet."
+  },
+  {
+   "kind": "fogalom",
+   "front": "ÁPM-bekezdés",
+   "back": "Állítás – Példa (szöveghely) – Magyarázat."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Tézis",
+   "back": "A dolgozat vezérgondolata egy-két mondatban; a bevezetés végén áll."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Helyesírási levonás",
+   "back": "Legfeljebb −8 pont a teljes dolgozatra; 0–2 hibapont még nem jár levonással."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Íráskép-levonás",
+   "back": "0, −1 vagy −2 pont a rendezettség, olvashatóság, szabályos javítás szerint."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Nem a témáról írt dolgozat",
+   "back": "Tartalom, szerkezet és nyelvi minőség is 0 pont."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Választás jelölése",
+   "back": "Aláhúzással jelölöd; az elvetett kidolgozást áthúzod, különben a sorrendben első számít."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás, 21–28. o. (a projekt forrásai között: src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2024. május – 2026. október (src/pdf/k_magyir_*_fl.pdf, *_ut.pdf)"
+  },
+  {
+   "title": "Gárdonyi Zoltán: Szeptember végén (tanulmány), HUN-REN BTK Zenetudományi Intézet, 2016",
+   "url": "https://zti.btk.mta.hu/files/mza/docs/Evfordulok_nyomaban_2016/Gardonyi%20Zoltan_Szeptember%20vegen_tanulmany.pdf"
+  }
+ ],
+ "unverified": []
+}

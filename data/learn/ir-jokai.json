@@ -1,0 +1,152 @@
+{
+ "id": "ir-jokai",
+ "goals": [
+  "Elhelyezed Jókai pályáját a reformkortól a kiegyezés utáni nagy regényekig, és összekapcsolod a korszak feladataival.",
+  "Felismered a romantikus regény jegyeit: eszményített hős, démoni gonosz, fordulatos cselekmény, jelképes terek.",
+  "Megindokolod, miért megosztott hős Timár Mihály, és mi jelképezi a két világot Az arany emberben.",
+  "Helyesen azonosítod Az arany ember fő szereplőit és kapcsolataikat (Timéa, Noémi, Teréza mama, Krisztyán Tódor).",
+  "Elmondod szóban Az arany ember értékrendjét és hőstípusait egy rövid pályaképpel együtt."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi volt a bukás utáni években Jókai történelmi regényeinek szerepe?",
+   "options": [
+    "a forradalom vezetőit bírálták",
+    "a kiegyezést ünnepelték",
+    "a realizmust honosították meg",
+    "a dicső múlttal vigasztaltak"
+   ],
+   "answer": 3,
+   "explain": "Az önkényuralom éveiben az irodalom feladata a nemzeti öntudat ébren tartása lett; Jókai regényei a dicső múlttal vigasztaltak.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Milyen új témák jelennek meg Jókai kiegyezés utáni nagy regényeiben?",
+   "options": [
+    "a pénz, a vállalkozás, a tudomány",
+    "a falusi népdalok és a népszokások",
+    "a középkori lovagi tornák világa",
+    "a világháború és a front borzalmai"
+   ],
+   "answer": 0,
+   "explain": "A kiegyezés utáni polgárosodás idején írt regényekben már a pénz, a vállalkozás, a tudomány és a haladás is téma.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért mutat túl Az arany ember a fekete-fehér romantikus jellemrajzon?",
+   "options": [
+    "mert benne nincs egyetlen gonosz szereplő sem",
+    "mert Timár végig egyértelműen gonosz alak",
+    "mert Timár kívül sikeres, belül bűntudatos",
+    "mert a regény csak egyetlen napot mutat be"
+   ],
+   "answer": 2,
+   "explain": "Timár megosztott hős: kívül sikeres „arany ember”, belül bűntudatos és boldogtalan.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mit jelent a robinzonád?",
+   "options": [
+    "a nagyvárosi, gazdag kereskedők szüntelen pénzhajhászása",
+    "egy démoni gonosz üldözése szerte a világban",
+    "egy történelmi csata részletes leírása",
+    "a civilizációtól elzárt, saját munkával épített élet"
+   ],
+   "answer": 3,
+   "explain": "A robinzonád Defoe Robinson Crusoe-ja nyomán a civilizációtól elszigetelt, saját munkával épített élet története.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit jelent a módszer szerint, hogy Jókai tája „nem díszlet”?",
+   "options": [
+    "a tájat sosem írja le",
+    "a terek jelentést hordoznak",
+    "a helyszínek mind kitaláltak",
+    "csak városokban játszódik"
+   ],
+   "answer": 1,
+   "explain": "A módszer 4. lépése szerint a Duna, a Vaskapu vagy a Senki szigete jelentést hordoz: veszélyt, kalandot, idillt, menedéket.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi teszi hazugsággá Timár komáromi világát a 3. példa szerint?",
+   "options": [
+    "a vagyon Timéa öröksége, a házasság szeretet nélküli",
+    "Timár valójában szegény, csak gazdagnak tetteti magát",
+    "Timár mindenkinek nyíltan elmondja a kincs titkát",
+    "Timéa Noémi helyett jelenik meg a Senki szigetén"
+   ],
+   "answer": 0,
+   "explain": "A vagyon alapja Ali Csorbadzsi kincse, amely Timéa öröksége, és Timéa csak hálából, kötelességből megy hozzá.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mire utal a Midasz-motívum Timár esetében?",
+   "options": [
+    "mindig elveszíti a pénzét",
+    "sosem lép hajóra a Dunán",
+    "amihez nyúl, arannyá válik",
+    "minden barátja elhagyja"
+   ],
+   "answer": 2,
+   "explain": "A 3. példa szerint Timár „arany ember”: amihez nyúl, arannyá válik; az értelmezés szerint ez átok is lehet.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Ki Timár igazi szerelme Az arany emberben?",
+   "options": [
+    "Noémi, Teréza mama lánya",
+    "Timéa, Ali Csorbadzsi lánya",
+    "Athália, Brazovics lánya",
+    "Teréza mama, a sziget lakója"
+   ],
+   "answer": 0,
+   "explain": "A gyakori hiba épp a két nő felcserélése: Timéa Timár felesége, Noémi a Senki szigetén élő igazi szerelme.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Egy diák Jókait realista írónak nevezi. Mi a javítás?",
+   "options": [
+    "szimbolista: jelképekben és zenei hangulatban ír",
+    "naturalista: a nyomort tudományos pontossággal írja",
+    "romantikus: eszményít, éles ellentétekkel dolgozik",
+    "avantgárd: szétbontja a hagyományos regényformát"
+   ],
+   "answer": 2,
+   "explain": "Jókai romantikus regényíró: eszményít, éles ellentétekkel és kalandos cselekménnyel dolgozik.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik mű folytatja a lecke szerint a Jókai-féle romantikus történelmi regényt?",
+   "options": [
+    "Defoe: Robinson Crusoe",
+    "Gárdonyi Géza: Egri csillagok",
+    "Arany János: Családi kör",
+    "Mikszáth Kálmán: Jókai életrajza"
+   ],
+   "answer": 1,
+   "explain": "A kapcsolódások szerint Gárdonyi Egri csillagok című történelmi regénye a Jókai-féle romantikus történelmi regény folytatója.",
+   "basis": "literature.connections"
+  }
+ ]
+}

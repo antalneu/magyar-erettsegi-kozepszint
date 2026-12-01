@@ -1,0 +1,35 @@
+[
+  {
+    "id": "petofi-sandor",
+    "name": "Petőfi Sándor",
+    "born": "1823",
+    "died": "1849",
+    "lessons": [
+      "ir-petofi"
+    ],
+    "publicDomain": true,
+    "summary": "A magyar romantika és népiesség legnagyobb lírikusa. Kiskőrösön született, vándorszínész és katona is volt; 1844-től Pesten a *Pesti Divatlap* segédszerkesztője, Vörösmarty segítségével jelent meg első kötete. Fő témái a táj (*Az Alföld*), a szerelem és a hitvesi líra (*Szeptember végén*), a költői hivatás (*A XIX. század költői*) és a forradalom (*Nemzeti dal*); elbeszélő költeményei a *János vitéz* és *Az apostol*. 1849. július 31-én a fehéregyházi (segesvári) csatában tűnt el. Lásd: [[ir-petofi]]."
+  },
+  {
+    "id": "arany-janos",
+    "name": "Arany János",
+    "born": "1817",
+    "died": "1882",
+    "lessons": [
+      "ir-arany"
+    ],
+    "publicDomain": true,
+    "summary": "A magyar irodalom legnagyobb epikus költője és nyelvművésze, Petőfi barátja. Nagyszalontán született; a *Toldi*val (1846, megjelent 1847) lett ismert. A szabadságharc bukása után Nagykőrösön tanított (1851–1860), ekkor születtek első nagy balladái (*Ágnes asszony*, *A walesi bárdok*). Pesten a Kisfaludy Társaság igazgatója, folyóiratok szerkesztője, az Akadémia főtitkára, Shakespeare-fordító. Kései versciklusa az Őszikék (1877-től). Lásd: [[ir-arany]]."
+  },
+  {
+    "id": "vorosmarty-mihaly",
+    "name": "Vörösmarty Mihály",
+    "born": "1800",
+    "died": "1855",
+    "lessons": [
+      "ir-vorosmarty"
+    ],
+    "publicDomain": true,
+    "summary": "A reformkor vezető romantikus költője. Pusztanyéken született; a *Zalán futása* (1825) nemzeti eposzával lett híres, 1830-tól az Akadémia tagja, 1837-től az *Athenaeum* szerkesztője. Főművei a *Csongor és Tünde* (1830), a *Szózat* (1836), a *Gondolatok a könyvtárban* (1844), majd a bukás utáni látomásos versek: az *Előszó* és *A vén cigány*. 1848-ban képviselő, a bukás után bujdosott. Lásd: [[ir-vorosmarty]]."
+  }
+]

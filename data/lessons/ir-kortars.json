@@ -1,0 +1,392 @@
+{
+  "id": "ir-kortars",
+  "title": "A kortárs magyar irodalom",
+  "topic": "ir-t5",
+  "overview": {
+    "goal": "Megtanulod, mit jelent a követelményben a „kortárs” szó, és három, középiskolában is olvasott szerző (Varró Dániel, Tóth Krisztina, Háy János) egy-egy művén begyakorolod, hogyan mutass be egy élő szerzőt: világlátás, kifejezésmód, felvetett kérdések.",
+    "examUse": "Szóbeli: a 8 irodalmi témakör közül az 5. (kortárs irodalom) a tételsorban pontosan 1 tételt kap; a tétel gyakran nem nevez meg szerzőt, hanem a vizsgázóra/iskolára bízza a választást, ezért egy szerzőt alaposan, legalább két művel kell tudnod. Írásbeli II.: a műértelmező feladat bázisszövege a magyar irodalom bármely korszakából – így a kortárs irodalomból is – származhat; a szerző ismerete nem elvárás, de a kortárs szövegek jellegzetes eszközeinek (irónia, intertextualitás, élőbeszédszerűség, töredékesség) felismerése sokat segít. Írásbeli I.: szövegértési vagy irodalmi kérdésben felbukkanhat kortárs szövegrészlet.",
+    "prereq": [
+      "ir-masodik-felszazad"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "kortárs mű (a követelmény szerint)",
+      "def": "A vizsgát megelőző utolsó harminc évben írt, bemutatott vagy megjelent irodalmi alkotás. A határt mindig a vizsga évéhez kell mérni: a 2027-es vizsgán nagyjából az 1997 után keletkezett, bemutatott vagy megjelent művek számítanak kortársnak."
+    },
+    {
+      "term": "posztmodern",
+      "def": "A 20. század utolsó harmadától jellemző irodalmi beszédmód: nem hisz egyetlen, mindent megmagyarázó igazságban, szívesen játszik a hagyománnyal (idéz, parodizál, átír), és tudatosan mutatja meg, hogy a szöveg „csinált” dolog."
+    },
+    {
+      "term": "intertextualitás",
+      "def": "Szövegköziség: egy mű más művekre utal, idéz, átír vagy parodizál. A kortárs lírában gyakran a klasszikusok (Petőfi, Arany, Puskin) formái, sorai térnek vissza játékos, ironikus kontextusban."
+    },
+    {
+      "term": "paródia",
+      "def": "Egy ismert mű, stílus vagy műfaj jellemzőinek túlzó, komikus utánzása. Nem feltétlenül gúnyolódás: gyakran tiszteletadás, a hagyomány újraélesztése."
+    },
+    {
+      "term": "irónia",
+      "def": "Kettős beszéd: a szöveg mást (gyakran az ellenkezőjét) érti, mint amit szó szerint mond. A kortárs irodalomban a pátosz, a nagy szavak elkerülésének eszköze is."
+    },
+    {
+      "term": "kötött forma, formajáték",
+      "def": "Hagyományos versformák (szonett, rímes-időmértékes strófák, Anyegin-strófa) tudatos, virtuóz használata. Varró Dániel lírájának egyik fő jellemzője, hogy a mai köznyelvet és a szigorú formát összeereszti."
+    },
+    {
+      "term": "novellafüzér",
+      "def": "Önálló novellák sorozata, amelyeket közös elbeszélő, szereplő, motívum vagy keretjáték köt össze, így együtt regényszerű egészet alkotnak (pl. Tóth Krisztina: Vonalkód)."
+    },
+    {
+      "term": "visszatekintő (retrospektív) elbeszélés",
+      "def": "A felnőtt elbeszélő idézi fel gyermek- vagy ifjúkora eseményeit; a két nézőpont (az akkori gyermeki és a mai felnőtt) feszültsége adja a szöveg jelentésének egy részét."
+    },
+    {
+      "term": "verses meseregény",
+      "def": "Gyerekeknek (és felnőtteknek) szóló, versben írt, fejezetekre tagolt hosszabb mesei történet; Varró Dániel Túl a Maszat-hegyen című könyve ilyen."
+    },
+    {
+      "term": "abszurd és groteszk a mai drámában",
+      "def": "A hétköznapi helyzet és a szokatlan, értelmetlennek tűnő vagy egyszerre komikus és tragikus elem keveredése. Háy János drámái gyakran ilyen hangon szólnak a kisemberek reménytelenségéről."
+    },
+    {
+      "term": "élőbeszédszerűség",
+      "def": "A beszélt nyelv (töredezett mondatok, ismétlések, tájnyelvi vagy szleng elemek, hibás nyelvhasználat) tudatos megidézése az irodalmi szövegben, a szereplők jellemzésére."
+    }
+  ],
+  "method": "**Így készülj fel egy kortárs szerzőből (szóbelire és írásbelire is)**\n\n1. **Ellenőrizd az időhatárt.** Nézd meg a mű keletkezésének, bemutatásának vagy megjelenésének évét. A 2027-es vizsgán kb. 1997 utáni mű számít kortársnak. Ha egy szerző pályája régebben kezdődött, a tételben a harminc éven belüli művét használd.\n2. **Válassz egy szerzőt, és tőle legalább két művet,** lehetőleg két műnemből vagy két kötetből (pl. Varró Dániel: Bögre azúr + Túl a Maszat-hegyen; Tóth Krisztina: Vonalkód + egy vers). A követelmény „néhány” mű értelmezését kéri.\n3. **Fogalmazd meg egy mondatban a szerző világlátását.** Mit gondol a világról, az emberről, a nyelvről? (pl. „Varró a hagyományos formák játékos újraélesztésével mutatja meg, hogy a szerelemről ma is lehet könnyedén és mégis komolyan beszélni.”)\n4. **Gyűjts 3–4 kifejezésmódbeli jellemzőt, mindegyikhez szöveges példát** (forma, hangnem, elbeszélő, nyelvhasználat, szerkezet). Kortárs szövegeknél tipikus: irónia, intertextualitás, élőbeszéd, töredékesség, nézőpontváltás.\n5. **Nevezz meg egy etikai, történeti, lélektani vagy társadalmi kérdést,** amelyet a mű felvet (pl. a Kádár-kori gyerekkor emlékei, a másság elfogadása, a vidéki kisemberek kilátástalansága). Ezt a követelmény külön kéri!\n6. **Kösd a hagyományhoz.** Melyik korábbi szerzőre, műre, műfajra rímel? (Varró – Arany, Petőfi, Puskin; Háy – Beckett, Örkény groteszkje; Tóth Krisztina – Kosztolányi novellisztikája, a gyermekkor-irodalom.)\n7. **Készíts egy rövid memoritert vagy idézetkészletet** a választott szerzőtől az iskolai lista alapján, és tudd pontosan. Szóbelin egy-két jól választott, szó szerinti sor többet ér, mint a hosszú tartalommondás.\n8. **Olvass el egy-két kritikát vagy interjút** (a követelmény az olvasatok, vélemények megértését is kéri), és tudd egy mondatban összefoglalni, mit emel ki a kritikus.\n\n**Szóbeli időbeosztás (az irodalmi felelet kb. 7–8 perc):** 1 perc: a szerző és a kortárs fogalma, 4–5 perc: két mű világlátása és kifejezésmódja példákkal, 1–2 perc: a felvetett kérdés és a saját véleményed.",
+  "examples": [
+    {
+      "title": "Időhatár-ellenőrzés: kortárs-e?",
+      "task": "Döntsd el, hogy a 2027. májusi vizsgán az 5. témakörbe (kortárs irodalom) sorolható-e az alábbi mű! Indokolj!\n\na) Varró Dániel: *Bögre azúr* (1999)\nb) Tóth Krisztina: *Vonalkód* (2006)\nc) Örkény István: *Egyperces novellák* (első kiadás 1968)\nd) Háy János: *A Gézagyerek* (a dráma 2000-ben készült)",
+      "solution": "A határ a vizsga éve mínusz harminc év, vagyis kb. **1997**.\n\n- a) **Igen** – 1999-es kötet.\n- b) **Igen** – 2006-os novellafüzér.\n- c) **Nem** – az 1960-as évek végén jelent meg, ez a 20. század második felének irodalma ([[ir-masodik-felszazad]]).\n- d) **Igen** – 2000-ben íródott dráma.\n\nFigyelj: a szerző élete nem dönt. Egy ma élő író harminc évnél régebbi műve nem kortárs mű a követelmény értelmében."
+    },
+    {
+      "title": "Világlátás és kifejezésmód – Varró Dániel",
+      "task": "Fogalmazd meg 5–6 mondatban Varró Dániel költészetének világlátását és két kifejezésmódbeli sajátosságát a *Bögre azúr* (1999) és a *Túl a Maszat-hegyen* (2003) alapján!",
+      "solution": "**Világlátás:** Varró költészete derűs, játékos, de nem felszínes: a szerelem, a hétköznapi apróságok és a gyerekkor élményeit humorral, öniróniával mutatja meg, és azt sugallja, hogy a nyelvvel való játék maga is örömforrás.\n\n**Kifejezésmód:**\n1. **Formai virtuozitás:** hagyományos, szigorú versformákat (szonett, rímes strófák) tölt meg mai, köznapi, sokszor szleng ízű szókinccsel – a forma és a téma feszültsége humort szül.\n2. **Paródia és intertextualitás:** szívesen játszik a klasszikusokkal; már tizenkét évesen Arany *Toldi*-trilógiájára rímelő nyuszis eposzt írt. A *Túl a Maszat-hegyen* verses meseregény, amelyben a mesei hagyomány és a nyelvi lelemény (szójátékok, kitalált szavak) keveredik.\n\nA kritika rím- és ritmusérzékét, nyelvi leleményességét emeli ki. Első kötete Bródy Sándor-díjat kapott, a meseregény pedig IBBY-díjat."
+    },
+    {
+      "title": "Felvetett kérdés – Tóth Krisztina: Vonalkód",
+      "task": "Milyen történeti és lélektani kérdéseket vet fel Tóth Krisztina *Vonalkód* (2006) című kötete? Írj 4–6 mondatos értelmezést!",
+      "solution": "A kötet **tizenöt történetből** álló novellafüzér. Az egyes szám első személyű, a szerzőhöz korban közel álló elbeszélő felnőttként tekint vissza gyerek- és fiatalkorára, amely a Kádár-korszakra esik.\n\n**Történeti kérdés:** milyen volt a mindennapi élet a késő szocializmusban – a nyugati áruk státusza, a határok, az elhallgatott múlt (az egyik történetben kiderül, hogy az apa sérülése 1956-hoz kötődik).\n\n**Lélektani kérdés:** hogyan látja magát egy kislány, és hogyan látják őt mások; a test, a felnőtté válás, a család és a szerelem tapasztalatai.\n\n**Kifejezésmód:** a hang tárgyilagos, kerüli a nosztalgiát és a pátoszt; a történetek alcímében mindig szerepel a *vonal* szó, amely határt, elválasztást és összeköttetést egyaránt jelenthet – ez a kötetet összefogó motívum."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Kortársnak nevezel minden ma élő szerzőt vagy minden 1945 utáni művet.",
+      "fix": "A követelmény a mű keletkezéséhez (írás, bemutatás, megjelenés) köti a fogalmat: a vizsga előtti utolsó harminc év. 2027-ben ez kb. 1997 utáni művet jelent."
+    },
+    {
+      "mistake": "Csak a cselekményt mondod el, a világlátásról és a kifejezésmódról nem beszélsz.",
+      "fix": "A követelmény kifejezetten a világlátás és a kifejezésmód bemutatását kéri. Minden műnél nevezz meg legalább két formai-nyelvi sajátosságot szöveges példával."
+    },
+    {
+      "mistake": "Varró Dánielt „csak gyerekversíróként” vagy „csak viccesnek” mutatod be.",
+      "fix": "Emeld ki a humor mögötti formatudást és a hagyománnyal folytatott párbeszédet (paródia, intertextualitás); a könnyed hang a szerelmi lírában komoly érzelmeket is hordoz."
+    },
+    {
+      "mistake": "Hosszan idézel kortárs műből, vagy pontatlanul, emlékezetből.",
+      "fix": "Kortárs (nem közkincs) műből rövid, pontos idézet elég; inkább saját szavaiddal foglald össze a lényeget, és csak a memoritert idézd szó szerint."
+    },
+    {
+      "mistake": "Egyetlen művet ismersz a szerzőtől.",
+      "fix": "A követelmény „néhány” mű értelmezését kéri. Legalább két művet készíts elő, lehetőleg eltérő műfajból vagy kötetből, hogy a pálya egészéről is mondhass valamit."
+    },
+    {
+      "mistake": "A felvetett kérdés helyett általános erkölcsi tanulságot mondasz („a mű arra tanít, hogy legyünk jók”).",
+      "fix": "Konkrét kérdést fogalmazz meg (pl. „Hogyan rombolhatja a jó szándék is a másságot?” – A Gézagyerek), és kapcsold a műből vett jelenethez."
+    }
+  ],
+  "summary": [
+    "Kortárs mű a követelmény szerint az, amely a vizsga előtti utolsó harminc évben keletkezett, bemutatták vagy megjelent; 2027-ben ez kb. 1997 utáni művet jelent.",
+    "A szóbelin 1 kortárs tétel van, gyakran szerzőmegnevezés nélkül, ezért egy szerzőt legalább két művel kell alaposan ismerned.",
+    "A követelmény három dolgot kér: a világlátás és a kifejezésmód bemutatását, műrészletek értelmezését és a felvetett etikai, történeti, lélektani vagy társadalmi kérdések megnevezését.",
+    "Varró Dániel (szül. 1977) lírája a hagyományos formák és a mai nyelv játékos ötvözete; fő művei: Bögre azúr (1999), Túl a Maszat-hegyen (2003), Szívdesszert (2007).",
+    "Tóth Krisztina (szül. 1967) Vonalkód (2006) című, tizenöt történetből álló novellafüzére tárgyilagos hangon idézi fel egy kislány felnövését a Kádár-korban.",
+    "Háy János (szül. 1960) A Gézagyerek (2000) című drámája egy autista fiatalember és jó szándékú, de értetlen környezete történetén át a másság és a kilátástalanság kérdését veti fel.",
+    "A kortárs irodalom gyakori eszközei: irónia, paródia, intertextualitás, élőbeszédszerűség, töredékes vagy füzérszerű szerkezet.",
+    "Kortárs, nem közkincs szövegből csak rövid, pontos idézetet használj, a tartalmat saját szavaiddal mondd el."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik mű számít kortársnak a 2027-es érettségin a követelmény időhatára szerint?",
+        "options": [
+          "Örkény István: Egyperces novellák",
+          "Tóth Krisztina: Vonalkód",
+          "Weöres Sándor: Psyché",
+          "Szabó Magda: Az ajtó"
+        ],
+        "answer": 1,
+        "explain": "A Vonalkód 2006-ban jelent meg, tehát a vizsga előtti harminc éven belül van. A többi mű régebbi (Az ajtó is 1987-es), ezek a 20. század második felének irodalmához tartoznak."
+      },
+      {
+        "q": "Mi alapján dől el, hogy egy mű „kortárs”-e a követelmény szerint?",
+        "options": [
+          "a szerző él-e még a vizsga idején",
+          "szerepel-e a középiskolai tankönyvben",
+          "kapott-e jelentős irodalmi díjat",
+          "keletkezett-e a vizsga előtti 30 évben"
+        ],
+        "answer": 3,
+        "explain": "A követelmény a mű keletkezéséhez köti a fogalmat (írták, bemutatták vagy megjelent az utolsó harminc évben), nem a szerző életéhez."
+      },
+      {
+        "q": "Melyik Varró Dániel verses meseregénye?",
+        "options": [
+          "Bögre azúr",
+          "Szívdesszert",
+          "Túl a Maszat-hegyen",
+          "Vonalkód"
+        ],
+        "answer": 2,
+        "explain": "A Túl a Maszat-hegyen (2003) verses meseregény; a Bögre azúr (1999) és a Szívdesszert (2007) verseskötet, a Vonalkód Tóth Krisztina novellafüzére."
+      },
+      {
+        "q": "Mi köti össze a Vonalkód tizenöt történetét?",
+        "options": [
+          "a visszatekintő elbeszélő és a vonal motívuma",
+          "harmadik személyű, váltakozó nézőpontú elbeszélés",
+          "a verses forma és a közös, kötött ritmus",
+          "mindegyik történet 1956-ban játszódik"
+        ],
+        "answer": 0,
+        "explain": "A novellafüzért a felnőttként visszatekintő elbeszélő és a minden alcímben szereplő vonal szó fogja össze."
+      },
+      {
+        "q": "Ki a főszereplője Háy János A Gézagyerek című drámájának?",
+        "options": [
+          "egy budapesti egyetemista lány",
+          "egy idős, nyugdíjas falusi tanító",
+          "egy városi rendőr és a családja",
+          "egy falun élő, autista fiatalember"
+        ],
+        "answer": 3,
+        "explain": "A dráma középpontjában egy kis faluban, anyjával élő autista fiatalember áll, akinek zárt világát jó szándékú környezete nem érti."
+      },
+      {
+        "q": "Melyik jellemző leginkább Varró Dániel lírájára?",
+        "options": [
+          "sötét, apokaliptikus szabadversek, központozás nélkül",
+          "kötött formák játékos használata mai szókinccsel",
+          "prózaversek, kötött forma és rím nélkül",
+          "népdalok szöveghű gyűjtése és kiadása"
+        ],
+        "answer": 1,
+        "explain": "Varró a hagyományos formákat (szonett, rímes strófák) ötvözi a mai nyelvvel, gyakran paródiával és öniróniával."
+      },
+      {
+        "q": "Mit jelent az intertextualitás?",
+        "options": [
+          "a mű lefordítása több idegen nyelvre",
+          "a szerző életrajzának beépítése a műbe",
+          "más szövegekre való utalás, idézés, átírás",
+          "a sorok közötti szünetek tipográfiai jelölése"
+        ],
+        "answer": 2,
+        "explain": "Szövegköziség: egy mű más művekkel lép párbeszédbe (idézet, utalás, paródia, átirat)."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a szerzőkkel és a műfajokkal! Művek: *Bögre azúr; Vonalkód; A Gézagyerek; Túl a Maszat-hegyen.* Szerzők: Varró Dániel, Tóth Krisztina, Háy János. Műfajok: verseskötet, novellafüzér, dráma, verses meseregény.",
+        "hints": [
+          "Két mű ugyanattól a szerzőtől van.",
+          "A Vonalkód alcíme szerint tizenöt történetből áll."
+        ],
+        "solution": "- *Bögre azúr* – Varró Dániel – verseskötet (1999)\n- *Túl a Maszat-hegyen* – Varró Dániel – verses meseregény (2003)\n- *Vonalkód* – Tóth Krisztina – novellafüzér, tizenöt történet (2006)\n- *A Gézagyerek* – Háy János – dráma (2000)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Egy 2027-ben érettségiző diák szóbeli kortárs tételére ezeket a műveket hozná: Szabó Magda: *Abigél* (1970), Tóth Krisztina: *Vonalkód* (2006), Varró Dániel: *Szívdesszert* (2007). Melyik nem felel meg a követelménynek, és miért? Hová illene inkább?",
+        "hints": [
+          "Számold ki: 2027 – 30 = ?",
+          "Szabó Magda választható 20. századi szerző a 3. témakörben."
+        ],
+        "solution": "Az *Abigél* (1970) nem kortárs mű a követelmény szerint, mert a vizsga előtti harminc évnél (kb. 1997) régebben jelent meg. A 20. század második felének irodalmába illik, Szabó Magda választható szerzőként szerepel: [[ir-masodik-felszazad]]. A *Vonalkód* és a *Szívdesszert* megfelel."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos szóbeli bevezetőt egy kortárs tételhez, amelyben megindokolod, miért Tóth Krisztinát választottad, és megnevezed, mely két művéről fogsz beszélni! (A második mű lehet egy versed, amelyet az iskolában tanultál.)",
+        "hints": [
+          "Kezdd a kortárs fogalmával és az időhatárral.",
+          "Mondj egy mondatot a szerző pályájáról (költő és prózaíró is; díjai közül egy).",
+          "Nevezd meg a két mű közös kérdését (pl. gyerekkor, emlékezet, test, határok)."
+        ],
+        "solution": "**Mintamegoldás (vázlat):**\n\n1. A kortárs irodalom a vizsga előtti utolsó harminc év műveit jelenti; ma ez a rendszerváltás utáni évtizedek irodalma.\n2. Tóth Krisztina (szül. 1967, Budapest) költőként indult (első kötete 1989-ben jelent meg), később prózaíróként is jelentős lett.\n3. Választásom oka: műveiben a hétköznapi élet apró jelenetei mögött nagy kérdések állnak – emlékezet, test, határok.\n4. Részletesen a *Vonalkód* (2006) című novellafüzérről beszélek, amely egy kislány felnövését idézi fel a Kádár-korban.\n5. Második műként egy versét (pl. a *Porhó*, 2001 vagy a *Magas labda*, 2009 kötetből) hozom, hogy a líráját is bemutassam.\n6. A két művet a visszatekintés és a tárgyilagos, pátosz nélküli hang köti össze.\n7. Végül arról szólok, miért érdekes ma is egy olyan korszak emlékezete, amelyet már nem éltünk át."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Háy János *A Gézagyerek* című drámája kapcsán fogalmazz meg egy etikai és egy társadalmi kérdést, amelyet a mű felvet, és mindkettőt indokold 2–3 mondatban!",
+        "hints": [
+          "Gondolj arra, mit tesz a környezet Gézával – és miért.",
+          "Hol játszódik a dráma? Milyen kilátásai vannak egy kis falu lakóinak?"
+        ],
+        "solution": "**Etikai kérdés:** Szabad-e valakit a saját jó szándékunk szerint „megjavítani”? Géza barátai segíteni akarnak, de nem értik zárt, sajátos világának szabályait, ezért a beavatkozásuk szinte tönkreteszi. A dráma arra figyelmeztet, hogy a másság elfogadása nem azonos azzal, hogy a másikat a saját normáinkhoz igazítjuk.\n\n**Társadalmi kérdés:** a vidéki kisemberek kilátástalansága. Egy isten háta mögötti faluban az anya egyedül neveli fiát, Géza a kőfejtőben egy szalagot figyel, ahol sosem történik semmi; az élet egyhangúsága és szürkesége a falu többi szereplőjének sorsában is megjelenik. A darab költői és humoros hangja ezt a reménytelenséget teszi egyszerre megrendítővé és nevetségessé."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tétel (saját minta):** *Egy kortárs magyar szerző világlátása egy-két, az utolsó harminc évben megjelent műve alapján.* Válaszd Varró Dánielt! Készíts részletes, 7–8 perces feleletvázlatot, amelyben bemutatod a szerző világlátását, legalább három kifejezésmódbeli sajátosságát két művén keresztül, és kitérsz a hagyományhoz fűződő viszonyára!",
+        "hints": [
+          "Két mű: Bögre azúr (1999) és Túl a Maszat-hegyen (2003) – egy líra, egy verses epika.",
+          "Kifejezésmód: kötött forma + mai nyelv, paródia/intertextualitás, szójáték, önirónia.",
+          "Hagyomány: Arany (Toldi-paródia gyerekkorában), a klasszikus formák (szonett, Anyegin-strófa), a magyar gyerekvers hagyománya (Weöres)."
+        ],
+        "solution": "**Feleletvázlat**\n\n1. **Bevezetés (1 perc):** a kortárs mű fogalma (utolsó harminc év). Varró Dániel 1977-ben született Budapesten, az ELTE-n magyar és angol szakot végzett; már tizenkét évesen verset írt, tizenhat évesen irodalmi folyóiratokban publikált.\n2. **Világlátás (1 perc):** derűs, játékos, de érzékeny; a szerelem, a mindennapok és a gyerekkor apró élményeiben találja meg a költészetet; a nyelvi játékot örömforrásnak és megismerési módnak tekinti.\n3. **Bögre azúr (2–2,5 perc):** első kötet, 1999, Bródy Sándor-díj (különdíj, 1999). Szerelmi és hétköznapi témák; hagyományos versformák mai köznyelvi, olykor szleng szókinccsel. A forma fegyelme és a laza beszédmód közti feszültség humort és egyben gyengédséget teremt. Egy rövid, iskolában tanult részlet értelmezése.\n4. **Túl a Maszat-hegyen (2 perc):** verses meseregény, 2003; 2004-ben IBBY-díjat kapott. A mesei kalandtörténet mellett a nyelv a főszereplő: szójátékok, kitalált nevek, rímek. Gyerekeknek és felnőtteknek egyszerre szól – a felnőtt olvasó a paródiát és az utalásokat is élvezi.\n5. **Hagyomány (1 perc):** gyerekkori, Arany *Toldi*-trilógiájára rímelő nyuszis eposza; a klasszikus formák megidézése; a magyar gyerekvers és nyelvi játék hagyománya (pl. Weöres Sándor, lásd [[ir-masodik-felszazad]]).\n6. **Saját vélemény, zárás (0,5–1 perc):** Varró bizonyítja, hogy a kötött forma nem elavult; a humor nem csökkenti, hanem hozzáférhetővé teszi a komoly érzelmeket.\n\n**Mire figyel a vizsgabizottság (saját összefoglalás):** pontos tárgyi tudás (évszámok, műfajok), a világlátás és a kifejezésmód összekapcsolása szöveges példákkal, rendezett gondolatmenet, önálló vélemény."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Mit jelent a „kortárs”?** A követelmény szerint kortárs a vizsga előtti utolsó harminc évben keletkezett (írt, bemutatott vagy megjelent) irodalmi alkotás. A 2027-es vizsgán ez nagyjából az **1997 utáni** irodalmat jelenti, vagyis a rendszerváltás utáni évtizedek műveit.\n\n**A korszak irodalmi jellemzői (általánosítás, nem szabály):**\n- Megszűnt az állami cenzúra és a „tűrt–tiltott–támogatott” rendszer; az irodalom sokszínűvé vált, nincs egyetlen uralkodó irányzat.\n- Erős a **posztmodern** hatás: játék a hagyománnyal, paródia, intertextualitás, irónia, a nagy, mindent megmagyarázó történetek iránti bizalmatlanság.\n- Visszatér a **kötött forma** és a **nyelvi játék** (pl. Varró Dániel), ugyanakkor fontos a **személyes emlékezet**, a gyerekkor és a közelmúlt (Kádár-kor) feldolgozása (pl. Tóth Krisztina).\n- A drámában megjelenik a **vidék, a kisemberek** világa, gyakran groteszk, abszurd hangon (pl. Háy János).\n- Megváltozott az irodalmi nyilvánosság: online folyóiratok, közösségi média, felolvasóestek, slam poetry, ifjúsági irodalom (vö. [[ir-hatarterulet]], [[ny-digitalis]]).\n\nA leckében bemutatott három szerző **minta**: az iskolád vagy te más kortárs szerzőt is választhatsz (pl. az iskolai tételsor szerint), a módszer ugyanaz.",
+    "career": "**Varró Dániel** (szül. 1977. szeptember 11., Budapest) – költő, műfordító, gyerekversek szerzője. Az ELTE-n magyar és angol szakon tanult. Első verseit tizenkét évesen írta (Arany *Toldi*-trilógiájára rímelő nyuszis eposz), tizenhat évesen már folyóiratokban publikált. Kötetei: *Bögre azúr* (1999, Bródy Sándor-díj), *Túl a Maszat-hegyen* (verses meseregény, 2003; IBBY-díj), *Szívdesszert* (2007). Díjai között van a József Attila-díj (2004).\n\n**Tóth Krisztina** (szül. 1967. december 5., Budapest) – költő, prózaíró, műfordító. Budapesten és Párizsban tanult. Verseskötetei pl. *Őszi kabátlobogás* (1989), *Porhó* (2001), *Magas labda* (2009); prózakötetei: *Vonalkód* (tizenöt történet, 2006), *Pixel* (2011), *Akvárium* (regény, 2013), *Fehér farkas* (2019). József Attila-díjas (2000), Márai Sándor-díjas (2007).\n\n**Háy János** (szül. 1960) – költő, prózaíró, drámaíró. Költőként és prózaíróként indult, drámaíróként a 2000-es évek elején vált ismertté. *A Gézagyerek* című drámáját 2000-ben írta; további drámái közé tartozik a *Herner Ferike faterja* és *A Pityu bácsi fia*.",
+    "interpretation": "**1. Varró Dániel: Bögre azúr (1999) – líra**\n\nAz első kötet a fiatal költő szerelmi és hétköznapi tapasztalatait mutatja meg. Legfontosabb jellemzője a **forma és a nyelv feszültsége**: szigorú, hagyományos versformákban (szonett, rímes strófák) mai, köznapi, olykor szleng szavak szólalnak meg. Ebből születik a humor, de a játék mögött valódi érzelem – szerelmi vágy, bizonytalanság, gyengédség – áll. Az önirónia megóvja a verseket a pátosztól. Értelmezéskor mindig kérdezd meg: *mit tesz hozzá a játékos forma a komoly témához?*\n\n**2. Varró Dániel: Túl a Maszat-hegyen (2003) – verses meseregény**\n\nGyerekeknek szóló, versben írt, fejezetekre tagolt mesei kalandtörténet, amelyben a nyelv maga is főszereplő: szójátékok, kitalált nevek, rímek és ritmusok sora. A könyv kétféle olvasót szólít meg: a gyerek a kalandot és a hangzást élvezi, a felnőtt a paródiát és az irodalmi utalásokat. Jó példa a gyermekirodalom és a „magas” irodalom határának elmosódására (vö. [[ir-hatarterulet]]).\n\n**3. Tóth Krisztina: Vonalkód (2006) – novellafüzér**\n\nTizenöt, önállóan is olvasható történet, amelyet a közös, első személyű elbeszélő fűz össze: a szerzőhöz korban közel álló nő idézi fel gyerek- és fiatalkorát a Kádár-korban. Minden történet alcímében szerepel a **vonal** szó, amely sokféle jelentést kap (határ, elválasztás, kapcsolat, vonalkód). A kötet központi darabja a vonalkódot a nyugati importáru jeleként idézi meg. A hang tárgyilagos, nem nosztalgikus; a történetek a felnőtté válás, a test, a család, a szerelem és a történelmi elhallgatások (pl. 1956 emléke) tapasztalatait dolgozzák fel. Értelmezési kérdés: *mit lát a gyerek, és mit ért meg a felnőtt elbeszélő?*\n\n**4. Háy János: A Gézagyerek (2000) – dráma**\n\nEgy kis faluban játszódik. Géza huszonöt éves, autista fiatalember, aki anyjával él; a kőfejtőben dolgozik, ahol egy szalag működését kell figyelnie, de hibát sosem lát, így csak a köveket nézi. Jó szándékú barátai „normális” életet akarnak neki, de mivel nem értik zárt, különleges világának szabályait, majdnem tönkreteszik. A darab egyszerű, balladisztikus nyelvű, humoros és egyben megrendítő; Beckett abszurd drámájának hatása is érezhető. Felvetett kérdések: a **másság elfogadása**, a jó szándék romboló ereje, a vidéki élet egyhangúsága és kilátástalansága, Isten hallgatása.",
+    "motifs": [
+      "vonal, határ, vonalkód",
+      "gyerekkor és visszaemlékezés",
+      "test és felnőtté válás",
+      "szerelem játékos-ironikus hangon",
+      "nyelvi játék, szójáték",
+      "kötött forma mai nyelvvel",
+      "másság, autizmus",
+      "a jó szándék romboló ereje",
+      "falu, kőfejtő, egyhangúság"
+    ],
+    "connections": "- **Varró Dániel és a hagyomány:** Arany János *Toldi*ja (gyerekkori paródia), a klasszikus versformák (lásd [[ir-poetika]]), a magyar nyelvi játék és gyerekvers hagyománya – Weöres Sándor ([[ir-masodik-felszazad]]).\n- **Tóth Krisztina és a gyerekkor-irodalom:** a gyermeki nézőpont és a felnőtt emlékezés kettőssége Kosztolányi novelláiban is megjelenik ([[ir-kosztolanyi]]); a Kádár-kori hétköznapok és 1956 emléke a 20. század második felének irodalmához köt ([[ir-masodik-felszazad]]).\n- **Háy János és a groteszk dráma:** Örkény István groteszkje ([[ir-drama-magyar]]) és Beckett abszurd drámája ([[ir-vilag-modern]]); a falusi kisemberek sorsa Móricz parasztábrázolásával is összevethető ([[ir-proza-20]]).\n- **Szövegalkotáshoz:** kortárs szöveg is lehet a II. feladat bázisszövege – a novellaértelmezés módszerét lásd: [[sz-muertelmezo-epika]], a versértelmezését: [[sz-muertelmezo-lira]]. A szóbeli felelettechnikához: [[sz-szobeli]].",
+    "authors": [
+      "varro-daniel",
+      "toth-krisztina",
+      "hay-janos"
+    ],
+    "works": [
+      "varro-daniel--bogre-azur",
+      "varro-daniel--tul-a-maszat-hegyen",
+      "toth-krisztina--vonalkod",
+      "hay-janos--a-gezagyerek"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Mi a kortárs mű a középszintű követelmény szerint?",
+      "back": "A vizsga előtti utolsó 30 évben írt, bemutatott vagy megjelent irodalmi alkotás (2027-ben kb. 1997 utáni)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Varró Dániel – első kötete és éve?",
+      "back": "Bögre azúr (1999, Magvető) – Bródy Sándor-díj különdíja (1999)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Túl a Maszat-hegyen – szerző, műfaj, év?",
+      "back": "Varró Dániel; verses meseregény; 2003 (IBBY-díj, 2004)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Tóth Krisztina: Vonalkód – műfaj, év, szerkezet?",
+      "back": "2006; tizenöt történetből álló novellafüzér; közös első személyű, visszatekintő elbeszélő; minden alcímben a „vonal” szó."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Háy János: A Gézagyerek – műfaj, keletkezés, főhős?",
+      "back": "Dráma, 2000-ben írta; főhőse egy falun anyjával élő, huszonöt éves autista fiatalember."
+    },
+    {
+      "kind": "fogalom",
+      "front": "novellafüzér",
+      "back": "Önálló novellák sorozata, amelyeket közös elbeszélő, szereplő vagy motívum köt regényszerű egésszé."
+    },
+    {
+      "kind": "fogalom",
+      "front": "intertextualitás",
+      "back": "Szövegköziség: a mű más művekre utal, idéz, parodizál vagy átír."
+    },
+    {
+      "kind": "fogalom",
+      "front": "posztmodern beszédmód (röviden)",
+      "back": "Játék a hagyománnyal, irónia, paródia, a „nagy igazságok” iránti bizalmatlanság, a szöveg megalkotottságának felmutatása."
+    },
+    {
+      "kind": "korszak",
+      "front": "A kortárs tétel három kötelező szempontja",
+      "back": "Világlátás és kifejezésmód; műrészlet-értelmezés (memoriter); felvetett etikai, történeti, lélektani vagy társadalmi kérdés."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Mi jellemzi Varró Dániel lírájának kifejezésmódját?",
+      "back": "Kötött formák virtuóz használata mai, köznapi nyelvvel; humor, önirónia, paródia, szójáték."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dániel Varró – Transpoesie (életrajz, kötetek, díjak)",
+      "url": "https://www.transpoesie.eu/poets/760"
+    },
+    {
+      "title": "Varró Dániel – Visegrad Literature, angol nyelvű életrajz",
+      "url": "https://www.visegradliterature.net/works/hu-cz/Varr%C3%B3_D%C3%A1niel-1977/biography"
+    },
+    {
+      "title": "Krisztina Tóth (writer) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Krisztina_T%C3%B3th_(writer)"
+    },
+    {
+      "title": "The Lines That Cannot Be Broken: On Krisztina Tóth’s Barcode – Los Angeles Review of Books",
+      "url": "https://lareviewofbooks.org/article/the-lines-that-cannot-be-broken-on-krisztina-toths-barcode"
+    },
+    {
+      "title": "Hungarian Play Published in Estonian (Háy János: A Gézagyerek) – kultura.hu",
+      "url": "https://kultura.hu/hungarian-play-published/"
+    },
+    {
+      "title": "Háy János: A Gézagyerek – bemutató Miskolcon – theater.hu",
+      "url": "https://theater.hu/hu/szinhazak/miskolci-szinhaz--48/hirek/hay-janos-a-gezagyerek-bemutato-miskolcon--8004.html"
+    },
+    {
+      "title": "János Háy (1960– ) – doollee.com",
+      "url": "https://www.doollee.com/PlaywrightsH/hay-janos.php"
+    }
+  ],
+  "unverified": [
+    "A Gézagyerek első színpadi bemutatójának helyét és évét nem sikerült forrással megerősíteni (a kultura.hu szerint a darab 2000-ben készült; a theater.hu egy 2012-es miskolci bemutatóról ír); ezért a lecke a keletkezési évet (2000) adja meg.",
+    "Háy János születési helyét nem erősítette meg a megnyitott forrás, ezért kimaradt; a Herner Ferike faterja és A Pityu bácsi fia drámacímeket a doollee.com angol címei (Daddy of Ferike Herner, Pityu Herda's Son) és a theater.hu találati címei alapján adtam meg, évszám nélkül.",
+    "A kortárs irodalom általános jellemzése (posztmodern, a cenzúra megszűnése) tankönyvi összegzés, külön forrással nem ellenőriztem.",
+    "A Varró-kötetekben használt konkrét versformák (pl. Anyegin-strófa) felsorolását egyik megnyitott forrás sem részletezte, ezért a lecke csak általánosan beszél kötött formákról."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "Kortárs mű a vizsga előtti utolsó 30 évben keletkezett; 2027-ben ez kb. 1997 utáni művet jelent.",
+    "A szóbelin 1 kortárs tétel van: egy szerzőt legalább két művel kell ismerned.",
+    "Mutasd be a világlátást, a kifejezésmódot és a mű által felvetett kérdést.",
+    "Minták: Varró Dániel játékos formaművészete, Tóth Krisztina *Vonalkód*ja és Háy János *A Gézagyerek* című drámája.",
+    "Kortárs szövegből csak rövid, pontos idézetet használj; a tartalmat saját szavaiddal mondd el."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Szóbeli:** az 5. témakörből 1 tétel van, gyakran szerzőmegnevezés nélkül – egy szerzőt legalább két művel készíts elő.\n- A tételben kell: **világlátás és kifejezésmód**, műrészlet értelmezése, a mű által felvetett **etikai, történeti, lélektani vagy társadalmi kérdés**.\n- **Írásbeli II.:** kortárs szöveg is lehet bázisszöveg."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Jegyezd meg",
+      "text": "- Kortárs = a vizsga előtti 30 év (2027-ben kb. 1997 után)\n- Varró Dániel: *Bögre azúr* (1999), *Túl a Maszat-hegyen* (2003)\n- Tóth Krisztina: *Vonalkód* (2006)\n- Háy János: *A Gézagyerek* (2000)"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: konkrét kérdés",
+      "text": "Általános tanulság („legyünk jók”) helyett konkrét kérdést fogalmazz meg, és köss hozzá jelenetet. Pl. *A Gézagyerek*: hogyan rombolhatja a jó szándék is a másságot?"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: „ma élő = kortárs”",
+      "text": "Nem a szerző élete dönt, hanem a mű keletkezése: egy ma élő író 30 évnél régebbi műve nem kortárs mű a követelmény értelmében."
+    }
+  ]
+}

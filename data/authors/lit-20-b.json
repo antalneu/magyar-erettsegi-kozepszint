@@ -1,0 +1,79 @@
+[
+ {
+  "id": "herczeg-ferenc",
+  "name": "Herczeg Ferenc",
+  "born": "1863",
+  "died": "1954",
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "publicDomain": true,
+  "summary": "Regényíró, novellista, drámaíró, szerkesztő; a századforduló legnépszerűbb magyar írója és a nemzeti-konzervatív irodalmi irány vezéralakja. Versecen született német polgárcsaládban. Derűs dzsentriregényekkel (*A Gyurkovics-lányok*, 1893) lett híres; 1894 decemberében megalapította és 1944-ig szerkesztette az *Új Idők*et. Legsikeresebb drámája a *Bizánc* (1904), legismertebb történelmi regénye *Az élet kapuja* (1919), amellyel háromszor jelölték Nobel-díjra. 1945 után kiszorult az irodalmi életből; ma a középszintű érettségi kötelező szerzője. Lásd: [[ir-herczeg]]."
+ },
+ {
+  "id": "juhasz-gyula",
+  "name": "Juhász Gyula",
+  "born": "1883",
+  "died": "1937",
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "publicDomain": true,
+  "summary": "Költő, a Nyugat első nemzedékének tagja, *A Holnap* (Nagyvárad, 1908) egyik alapítója. Szegeden született és halt meg; vidéki tanárként (Máramarossziget, Léva, Nagyvárad, Szakolca, Makó) a magány és az elszigeteltség élménye határozta meg költészetét. Tájlírája (*Tiszai csönd*, 1910; *A tápai Krisztus*, 1923) impresszionista színekkel festi az Alföldet; Anna-versei (*Milyen volt…*, 1912; *Anna örök*, 1926) az emlékké nemesedő szerelem versei. 1929-ben elsőként kapta meg a Baumgarten-díjat. Lásd: [[ir-nyugat]]."
+ },
+ {
+  "id": "toth-arpad",
+  "name": "Tóth Árpád",
+  "born": "1886",
+  "died": "1928",
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "publicDomain": true,
+  "summary": "Költő és műfordító, a Nyugat első nemzedékének tagja. Aradon született, Debrecenben nőtt fel, újságíróként dolgozott; szegénység és tüdőbetegség kísérte életét. Lírája a rezignáció, a „finom szomorúság” és az impresszionista képalkotás mintapéldája (*Esti sugárkoszorú*, *Elégia egy rekettyebokorhoz*, *Isten oltó-kése*). Kötetei: *Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928). Shelley, Keats, Poe és Wilde kiváló fordítója. Lásd: [[ir-nyugat]]."
+ },
+ {
+  "id": "karinthy-frigyes",
+  "name": "Karinthy Frigyes",
+  "born": "1887",
+  "died": "1938",
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "publicDomain": true,
+  "summary": "Író, humorista, költő, műfordító, a Nyugat első nemzedékének tagja. Budapesten született, Siófokon halt meg. Az *Így írtok ti* (1912) irodalmi paródiái, a *Tanár úr kérem* (1916) iskolatörténetei, a swifti szatírák (*Utazás Faremidóba*, 1916; *Capillária*, 1921) és a saját agyműtétjéről szóló *Utazás a koponyám körül* (1937) szerzője. Humora gondolkodó humor; novelláiban (pl. *Az olasz fagylaltos*) a tragikum is megjelenik. Ő fordította magyarra a *Micimackó*t. Lásd: [[ir-nyugat]]."
+ },
+ {
+  "id": "moricz-zsigmond",
+  "name": "Móricz Zsigmond",
+  "born": "1879",
+  "died": "1942",
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "publicDomain": true,
+  "summary": "A 20. századi magyar realista próza legnagyobb alakja. Tiszacsécsén született; a *Hét krajcár* (Nyugat, 1908) tette ismertté. Fő témái a paraszti nyomor és lélek (*Tragédia*, *Barbárok*), a dzsentri csődje (*Úri muri*, 1928; *Rokonok*, 1932), a gyermeki igazságérzet (*Légy jó mindhalálig*, 1920) és a történelem (*Erdély*-trilógia). 1929 végétől 1933 elejéig a *Nyugat* szerkesztője, 1939-től a *Kelet Népe* szerkesztője volt. Lásd: [[ir-proza-20]]."
+ },
+ {
+  "id": "krudy-gyula",
+  "name": "Krúdy Gyula",
+  "born": "1878",
+  "died": "1933",
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "publicDomain": true,
+  "summary": "Prózaíró és újságíró, az emlékező, álomszerű, lírai próza mestere. Nyíregyházán született, Óbudán halt meg. Alteregói Szindbád (*Szindbád ifjúsága*, 1911; *Szindbád utazásai*, 1912; *Szindbád: a feltámadás*, 1916) és Rezeda Kázmér (*A vörös postakocsi*, 1913). Műveiben a cselekmény helyett a hangulat, a belső idő és a múlt felidézése a fontos. Élete végén szegénységben, betegen élt; 1930-ban Baumgarten-díjat kapott. Lásd: [[ir-proza-20]]."
+ },
+ {
+  "id": "marai-sandor",
+  "name": "Márai Sándor",
+  "born": "1900",
+  "died": "1989",
+  "lessons": [
+   "ir-proza-20"
+  ],
+  "publicDomain": false,
+  "summary": "Prózaíró, publicista, naplóíró, a Nyugat második nemzedékének tagja, a polgári életforma írója. Kassán született (eredeti családneve Grosschmid); Németországban és Párizsban tanult, élt. Fő művei: *Egy polgár vallomásai* (1934–1935), *Mágia* (1941, benne *A válasz*), *A gyertyák csonkig égnek* (1942), *Füves könyv* (1943). 1948-ban emigrált, élete végén San Diegóban élt, ott hunyt el 1989-ben. Művei nem közkincsek. Lásd: [[ir-proza-20]]."
+ }
+]

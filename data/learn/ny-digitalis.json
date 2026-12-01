@@ -1,0 +1,166 @@
+{
+ "id": "ny-digitalis",
+ "goals": [
+  "Felsorolod a digitális kommunikáció fő jellemzőit, és példát adsz szinkron és aszinkron formára.",
+  "Elemzed egy chat vagy poszt nyelvi jellemzőit (rövidítések, emojik, írásjel-halmozás) a szövegből vett példákkal.",
+  "Átírsz egy netnyelvi üzenetet a helyzethez illő, hivatalos e-maillé.",
+  "Megítéled egy internetes forrás megbízhatóságát szerző, kiadó, dátum és hivatkozások alapján.",
+  "Értelmezed egy szöveg forrásmegjelölését, és egész mondatban megnevezed a kiadvány típusát."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Miért helyénvaló a netnyelv egy baráti chatben, de nem egy hivatalos levélben?",
+   "options": [
+    "Mert a hivatalos levél mindig aszinkron",
+    "Mert a netnyelv nyelvileg hibás magyar",
+    "Mert a helyzethez illő váltás a kulcs",
+    "Mert hivatalos levélben tilos az e-mail"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a netnyelv baráti helyzetben elfogadható, hivatalos szövegben stílustörés, ezért a helyzethez kell igazodni.",
+   "basis": "oneMinute[2]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mit kérdez gyakran az I. feladatlap a szöveg végi forrásmegjelölésről?",
+   "options": [
+    "Milyen kiadványban jelent meg a szöveg",
+    "Hány karakterből áll a teljes szöveg",
+    "Melyik keresővel lehet rátalálni",
+    "Ki fordította le a szöveget magyarra"
+   ],
+   "answer": 0,
+   "explain": "Az érettségi tipp szerint visszatérő kérdés, milyen kiadványban (blog, könyv, folyóirat) jelent meg a szöveg.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi a különbség az emotikon és az emoji között?",
+   "options": [
+    "Az emotikon kép, az emoji írásjelekből áll",
+    "Az emotikon írásjelekből áll, az emoji kész kép",
+    "Az emoji csak SMS-ben, az emotikon csak e-mailben",
+    "Az emoji hangot, az emotikon videót jelöl"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint az emotikon írásjelekből összerakott arc, az emoji kész képi jel.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mi következik a hipertext szerkezetéből az olvasásra nézve?",
+   "options": [
+    "Kötött, lineáris olvasási sorrend",
+    "Csak nyomtatott formában olvasható",
+    "A szöveg nem tartalmazhat képet",
+    "Nem lineáris, „ugráló” olvasás"
+   ],
+   "answer": 3,
+   "explain": "A linkekkel összekapcsolt szövegben nincs kötött sorrend, ezért az olvasás nem lineáris.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mi legyen a forráskritika utolsó lépése a módszer ellenőrzőlistája szerint?",
+   "options": [
+    "A szerző nevének megkeresése",
+    "Döntés a forrás felhasználásáról",
+    "A dátum és a frissítés ellenőrzése",
+    "A honlap céljának megnevezése"
+   ],
+   "answer": 1,
+   "explain": "A B) ellenőrzőlista végén a döntés áll: felhasználod, fenntartással használod, vagy elveted a forrást.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi a helyes sorrend egy prezentáció készítésekor?",
+   "options": [
+    "Előbb a diák, aztán a beszéd vázlata",
+    "Előbb a képek, aztán a forrásmegjelölés",
+    "Előbb a vázlat, csak utána a diák",
+    "Előbb az animációk, aztán a kulcsszavak"
+   ],
+   "answer": 2,
+   "explain": "A módszer D) része szerint előbb a beszéd vázlata készül el, és csak utána a diák.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mit pótol a *Neeem* betűismétlése a chatelemzés szerint?",
+   "options": [
+    "A beszéd hangsúlyát, hanglejtését",
+    "Egy angol kifejezés rövidítését",
+    "A hiányzó ékezetes betűket a szóban",
+    "A mondatkezdő nagybetűt a chatben"
+   ],
+   "answer": 0,
+   "explain": "A példa szerint a betűismétlés a nyomatékot, lelkesedést fejezi ki, a beszéd hangsúlyát, hanglejtését pótolja.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Melyik jel utal a B) blogbejegyzésnél arra, hogy a fő cél a kattintásszerzés?",
+   "options": [
+    "Megnevezett, szakértő szerzője van",
+    "Irodalomjegyzéket közöl a végén",
+    "Egyetemi tanszék adta ki a szöveget",
+    "Reklámok, felugró ablakok kísérik"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint a reklámok arra utalnak, hogy a blog célja a kattintásszerzés, nem a tájékoztatás.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik állítás helyes a szövegtípusok felosztásáról?",
+   "options": [
+    "Minden digitális szöveg nem folyamatos",
+    "Nyomtatott menetrend is nem folyamatos",
+    "A folyamatos szöveg mindig csak nyomtatott",
+    "A táblázat folyamatos szöveg, ha digitális"
+   ],
+   "answer": 1,
+   "explain": "A folyamatos/nem folyamatos a szerkezet, a hagyományos/digitális a hordozó szerinti felosztás, ezért egy nyomtatott menetrend is nem folyamatos.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Egy diák így hivatkozik: „Forrás: Google”. Mi a javítás?",
+   "options": [
+    "Elég, ha a keresőszót is odaírja mellé",
+    "Elég a honlap nevét megadni pontosan",
+    "Pontos adatok: szerző, cím, URL, dátumok",
+    "Csak az URL kell, a dátum felesleges"
+   ],
+   "answer": 2,
+   "explain": "A Google kereső, nem forrás: a lecke szerint szerzőt, címet, honlapot, dátumot, pontos URL-t és a megtekintés napját kell megadni.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Minek a határát mossa el a digitális kommunikáció az összefoglalás szerint?",
+   "options": [
+    "a tudományos és a szépirodalmi stílus határát",
+    "a személyes és a tömegkommunikáció határát",
+    "a nyelvjárás és a köznyelv egymás közti határát",
+    "a kép és a mozgókép közötti határt"
+   ],
+   "answer": 1,
+   "explain": "Egy poszt egyszerre szólhat barátoknak és ismeretlenek tömegeinek, így elmosódik a személyes és a tömegkommunikáció határa.",
+   "basis": "summary[0]"
+  }
+ ]
+}

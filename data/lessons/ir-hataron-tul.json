@@ -1,0 +1,470 @@
+{
+  "id": "ir-hataron-tul",
+  "title": "A 20. századi határon túli magyar irodalom",
+  "topic": "ir-t4",
+  "overview": {
+    "goal": "Áttekinted, hogyan született meg a trianoni békeszerződés (1920) után a kisebbségi magyar irodalom Erdélyben, a Délvidéken (Vajdaság), a Felvidéken és Kárpátalján, és megismered a követelmény szerzőit: Áprily Lajos, Reményik Sándor, Dsida Jenő, Tamási Áron, Wass Albert, Kányádi Sándor, Sütő András (Erdély), Gion Nándor (Délvidék) és Kovács Vilmos (Kárpátalja). Egy-két szerző néhány művét részletesebben is értelmezni tudod, és ismered a kisebbségi lét etikai, történeti, lélektani kérdéseit.",
+    "examUse": "Szóbeli: az irodalmi tételsorban a 4. témakörből pontosan 1 tétel van; általában egy szerző néhány lírai vagy egy-három epikai/drámai művének bemutatása, egy műrészlet értelmezése, és – mivel középszinten is követelmény – memoriter előadása. Írásbeli: a műértelmező szövegalkotás bázisszövege a magyar irodalom bármely korszakából választható, tehát határon túli szerző verse vagy prózarészlete is lehet; témakifejtő esszében (pl. szülőföld, történelem, otthon motívuma) érvként használhatod ezeket a műveket.",
+    "prereq": [
+      "ir-lira-20"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "kisebbségi (nemzetiségi) irodalom",
+      "def": "Az anyaország határain kívül, egy másik állam nemzeti kisebbségeként élő közösség irodalma. A magyar irodalomban 1920 után jött létre Erdélyben, a Felvidéken, a Délvidéken és Kárpátalján."
+    },
+    {
+      "term": "Trianon (1920)",
+      "def": "Az első világháborút lezáró, Magyarországra vonatkozó békeszerződés, amely a történelmi ország területének nagy részét a szomszéd államokhoz csatolta; több millió magyar került kisebbségi helyzetbe. A határon túli magyar irodalom kiinduló élménye."
+    },
+    {
+      "term": "transzszilvanizmus",
+      "def": "Az erdélyi magyar irodalom két világháború közötti eszmerendszere: Erdély sajátos, több nemzetiségű történelmi-kulturális egységének tudata, az ott élő népek egymás mellett élésének és a helyi értékeknek a hangsúlyozása. Fő megfogalmazója Kós Károly."
+    },
+    {
+      "term": "Erdélyi Helikon",
+      "def": "Kemény János báró 1926-ban marosvécsi kastélyába hívta össze az erdélyi írókat; ebből jött létre a helikoni írói munkaközösség. Folyóirata, az Erdélyi Helikon 1928 és 1944 között jelent meg (szerkesztői közt volt Áprily Lajos)."
+    },
+    {
+      "term": "Erdélyi Szépmíves Céh",
+      "def": "1924-ben Kolozsvárott alapított könyvkiadó (kiadványai 1925 és 1944 között jelentek meg), az erdélyi magyar írók fő kiadója; alapítói közé tartozott Kós Károly."
+    },
+    {
+      "term": "Végvári versek",
+      "def": "Reményik Sándor Végvári álnéven írt, 1921-ben kötetbe gyűjtött versei, amelyek kéziratban, gépiratban terjedtek, és a trianoni sokk után a lelki ellenállás jelképévé váltak Erdélyben és Magyarországon. Az álnév a török elleni végvárakra utal."
+    },
+    {
+      "term": "székely próza, mesei realizmus",
+      "def": "Tamási Áron prózájának jellemzője: a székely népi gondolkodás, humor, ravaszság és hit, a mesés és a valóságos elemek keveredése, szólásokkal, találós beszéddel tarkított nyelv (Ábel-trilógia)."
+    },
+    {
+      "term": "szülőföld-motívum",
+      "def": "A határon túli irodalom egyik központi témája: a táj, a falu, a ház, az anyanyelv mint az identitás alapja, gyakran a veszteség, a kitelepítés vagy az emigráció fényében (Tamási, Wass, Kányádi, Sütő, Gion)."
+    },
+    {
+      "term": "málenkij robot",
+      "def": "Orosz eredetű kifejezés („kis munka”): 1944 őszén a szovjet hatóságok Kárpátalján és más területeken a magyar és német férfiakat „háromnapos munkára” hivatkozva kényszermunkatáborokba hurcolták, sokan nem tértek vissza. Kovács Vilmos Holnap is élünk (1965) című regénye írt róla elsőként."
+    },
+    {
+      "term": "parabola (történelmi példázat)",
+      "def": "Olyan mű, amely egy múltbeli vagy mitikus történeten keresztül a jelen kérdéseiről beszél. Sütő András drámái (pl. Csillag a máglyán, Káin és Ábel) a diktatúrában élő kisebbség helyzetére is utaltak."
+    }
+  ],
+  "method": "**Így készülj a határon túli tételre**\n\n1. **Régió és korszak.** Mondd meg, melyik régióhoz tartozik a szerző (Erdély, Délvidék/Vajdaság, Felvidék, Kárpátalja), és milyen történelmi helyzetben alkotott: két világháború között (Áprily, Reményik, Dsida, Tamási, Wass korai művei), a második világháború után a szocialista diktatúrákban (Kányádi, Sütő, Gion, Kovács Vilmos), vagy emigrációban (Wass).\n2. **A kisebbségi helyzet mint téma.** Keresd a művekben: anyanyelv, szülőföld, közösség, egyház és iskola, kitelepítés, emigráció, megmaradás, erkölcsi helytállás.\n3. **Korstílus és kifejezésmód.** Ne csak a „mondanivalót” nézd! Áprily klasszikus formái és tájlírája, Dsida játékos formakultúrája és vallásos hangja, Tamási meseszerű, humoros székely prózája, Kányádi a népköltészettől a modern szabadversig ívelő lírája, Gion körkörös, történetmondó epikája.\n4. **Egy mű részletes értelmezése.** Téma – műfaj – szerkezet – kulcsképek, motívumok – hangnem – világlátás.\n5. **Etikai, történeti, lélektani kérdés.** Pl. maradni vagy elmenni (Reményik: Eredj, ha tudsz!), mit jelent otthon lenni a világban (Tamási), lehet-e megőrizni az emberi méltóságot a diktatúrában (Sütő, Kovács Vilmos)?\n6. **Memoriter.** Középszinten is követelmény a memoriter szöveghű és kifejező előadása. Tanáraid megadják, melyik vers (vagy részlet) a kötelező – ezt a hiteles kiadásból tanuld meg, ne internetes másolatból.\n\n**Szóbeli tipp (kb. 7–8 perc):** 1 perc történelmi háttér (Trianon, a régió), 1 perc életpálya-vázlat, 4 perc egy-két mű értelmezése egy részlettel, 1 perc memoriter, 30 mp összegzés. Ügyelj a tárgyilagos hangra: a kisebbségi sors tragikus elemei mellett mutasd be a művek esztétikai értékeit is.",
+  "examples": [
+    {
+      "title": "Régiók és szerzők elhelyezése",
+      "task": "Helyezd el a szerzőket a megfelelő régióban, és nevezd meg egy-egy jellemző témájukat! *Gion Nándor, Kovács Vilmos, Tamási Áron, Kányádi Sándor, Reményik Sándor.*",
+      "solution": "- **Délvidék (Vajdaság, Szerbia):** Gion Nándor – szülőfaluja, Szenttamás többnemzetiségű világa és a 20. század impériumváltásai (Virágos Katona, 1973).\n- **Kárpátalja (Ukrajna):** Kovács Vilmos – a kárpátaljai magyarság sorsa a sztálini korszakban, a málenkij robot (Holnap is élünk, 1965).\n- **Erdély (Románia):** Tamási Áron – a székely ember helytállása, humora, hite (Ábel-trilógia, 1932–1934); Kányádi Sándor – szülőföld, anyanyelv, a kisebbség megmaradása; Reményik Sándor – a trianoni megrázkódtatás és a lelki ellenállás (Végvári versek, 1921), az egyház és az anyanyelvi iskola mint a megmaradás bástyája."
+    },
+    {
+      "title": "Egy életmű vázlata – Dsida Jenő",
+      "task": "Készíts rövid (6–8 mondatos) bemutatót Dsida Jenő pályájáról és költészetének jellemzőiről!",
+      "solution": "Dsida Jenő 1907-ben született Szatmárnémetiben, és mindössze 31 évesen, 1938-ban halt meg Kolozsvárott; veleszületett szívbetegsége miatt a halál közelsége egész költészetét átjárja. Kötetei: Leselkedő magány (1928), Nagycsütörtök (1933), és a halála évében megjelent Angyalok citeráján (1938). Lírája egyszerre játékos, formaművész és mélyen vallásos: ferences szellemű kereszténység, a szegények, a kitaszítottak iránti szolidaritás jellemzi.\n\nA Nagycsütörtök című versben egy éjszakai erdélyi vasúti váróterem magánya a Getsemáné-kert jelenetét idézi fel: a beszélő barátai alszanak, ő egyedül virraszt halálfélelmével. A harmincas évek közepén írt, életében nem publikált Psalmus Hungaricus a kisebbségi magyarság jogfosztására adott válasz, a nemzeti összetartozás vallomása. Dsida tehát a személyes halálélményt, a hitet és a közösségi felelősséget egyaránt megszólaltatja."
+    },
+    {
+      "title": "Epikai mű értelmezése – Tamási Áron: Ábel a rengetegben",
+      "task": "Mutasd be 5–7 mondatban, milyen emberi magatartást képvisel Tamási Ábele, és mi teszi a művet sajátosan székely, mégis egyetemes történetté!",
+      "solution": "Az Ábel a rengetegben (Kolozsvár, 1932) a trilógia első része: a kamasz székely fiú a Hargitán egy bank erdejének pásztoraként, egyedül tölti a telet. A cselekmény kalandos és meseszerű: Ábel leleményességgel, ravaszsággal és humorral boldogul tolvajokkal, furfangos felnőttekkel, a természet veszélyeivel. A szöveg a székely népi beszéd világát idézi: kérdésre kérdéssel felelő, szólásokkal teli, találós nyelv jellemzi.\n\nÁbel azonban nem csupán ügyes legény: hitről, igazságról, a világban való helyünkről gondolkodik, és élményei révén felnőtté érik. A mű így a kisebbségi lét nehézségei közepette is a szülőföldhöz kötődő, erkölcsi tartással bíró ember példázata – ezért egyszerre regionális és egyetemes: a felnőtté válás és az otthonteremtés története."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A határon túli irodalmat egyetlen „panasz-irodalomként” mutatod be.",
+      "fix": "A kisebbségi sors fontos téma, de mutasd be a művek esztétikai sokszínűségét is: Áprily klasszikus tájlírája, Dsida formaművészete, Tamási humora, Gion történetmondása."
+    },
+    {
+      "mistake": "Minden határon túli szerzőt erdélyinek nevezel.",
+      "fix": "Gion Nándor délvidéki (vajdasági), Kovács Vilmos kárpátaljai szerző. Mindig nevezd meg a régiót."
+    },
+    {
+      "mistake": "Áprily, Kányádi, Tamási, Wass vagy Sütő verseit, prózáját hosszan idézed írásban.",
+      "fix": "Ők nem közkincsek (Áprily 1967-ben, Tamási 1966-ban, Wass 1998-ban, Sütő 2006-ban, Kányádi 2018-ban halt meg): írásban inkább saját szavaiddal foglald össze a műveket, legfeljebb egy-két pontos sort idézz. A szóbeli memoriter előadása természetesen rendben van."
+    },
+    {
+      "mistake": "Összekevered Áprily és Reményik életútját.",
+      "fix": "Reményik Kolozsvárott született és halt meg (1890–1941), Végvári álnéven írt. Áprily Brassóban született, Nagyenyeden tanított, 1929-ben Magyarországra költözött, és Budapesten halt meg (1887–1967)."
+    },
+    {
+      "mistake": "Wass Albertet egyoldalúan, értékítéletekkel mutatod be.",
+      "fix": "Fogalmazz tárgyilagosan: művei (pl. Adjátok vissza a hegyeimet!, A funtineli boszorkány) az emigráció és a szülőföld elvesztésének élményéről szólnak; személyének megítélése a második világháborús események miatt ma is vitatott."
+    },
+    {
+      "mistake": "A memoritert csak felmondod, értelmezés nélkül.",
+      "fix": "A követelmény a szöveghű ÉS kifejező előadás. Utána mondd el, mi a részlet helye a műben, és mit fejez ki."
+    }
+  ],
+  "summary": [
+    "A határon túli magyar irodalom a trianoni békeszerződés (1920) után született meg Erdélyben, a Felvidéken, a Délvidéken és Kárpátalján.",
+    "Az erdélyi irodalom két világháború közötti eszméje a transzszilvanizmus (Kós Károly); fő műhelyei az Erdélyi Szépmíves Céh (alapítva 1924, kiadványai 1925–1944) és a helikoni közösség (Marosvécs, 1926; Erdélyi Helikon, 1928–1944).",
+    "Reményik Sándor Végvári versei (1921) a lelki ellenállás jelképei lettek; Áprily Lajos (Falusi elégia, 1921) klasszikus formájú tájlírája, Dsida Jenő (Nagycsütörtök, 1933) vallásos, formaművész lírája az erdélyi költészet csúcsai.",
+    "Tamási Áron Ábel-trilógiája (1932–1934) a székely ember humoros, meseszerű, mégis erkölcsi tartású helytállásáról szól; Wass Albert az emigrációban az elvesztett szülőföldről írt (Adjátok vissza a hegyeimet!).",
+    "Kányádi Sándor (1929–2018) lírája a népköltészettől a modern formákig ível; témái a szülőföld, az anyanyelv, a kisebbség megmaradása; Kossuth-díjat 1993-ban kapott.",
+    "Sütő András prózája (Anyám könnyű álmot ígér, 1970) és történelmi parabolái a romániai magyarság sorskérdéseit fogalmazták meg; 1990-ben a marosvásárhelyi összecsapásokban fél szemére megvakult.",
+    "Gion Nándor Szenttamás-regényei (Virágos Katona, 1973; Rózsaméz, 1975) a többnemzetiségű délvidéki falu 20. századát, Kovács Vilmos Holnap is élünk (1965) című regénye a kárpátaljai magyarság sztálini kori sorsát mutatja be."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik régióhoz tartozik Gion Nándor?",
+        "options": [
+          "Kárpátalja (Ukrajna)",
+          "Felvidék (Szlovákia)",
+          "Erdély (Románia)",
+          "Délvidék (Vajdaság)"
+        ],
+        "answer": 3,
+        "explain": "Gion Nándor a vajdasági Szenttamáson (Srbobran) született 1941-ben; regényei szülőfaluja többnemzetiségű világát dolgozzák fel."
+      },
+      {
+        "q": "Mi volt Reményik Sándor álneve, amellyel a trianoni sokk utáni verseit írta?",
+        "options": [
+          "Áprily",
+          "Végvári",
+          "Erdélyi",
+          "Psalmista"
+        ],
+        "answer": 1,
+        "explain": "A Végvári versek (1921) a török elleni végvárakra utaló álnéven jelentek meg; az Áprily is álnév, de Jékely Lajosé."
+      },
+      {
+        "q": "Melyik állítás igaz Dsida Jenőre?",
+        "options": [
+          "31 évesen, szívbetegségben halt meg Kolozsvárott.",
+          "Brassóban született, és idősen halt meg Budapesten.",
+          "Ő írta az Ábel-trilógiát a székely pásztorfiúról.",
+          "Kárpátaljai költő, a Forrás Stúdió vezetője volt."
+        ],
+        "answer": 0,
+        "explain": "Dsida 1907-ben Szatmárnémetiben született, és 1938-ban, 31 évesen halt meg Kolozsvárott; a halál közelsége költészetének egyik fő élménye."
+      },
+      {
+        "q": "Hol és mikor hívta össze Kemény János az erdélyi írókat, ami a helikoni közösség létrejöttéhez vezetett?",
+        "options": [
+          "Kolozsvárott, 1920-ban",
+          "Nagyenyeden, 1909-ben",
+          "Marosvécsen, 1926-ban",
+          "Marosvásárhelyen, 1990-ben"
+        ],
+        "answer": 2,
+        "explain": "1926-ban a marosvécsi kastélyban gyűltek össze az írók; az Erdélyi Helikon folyóirat 1928 és 1944 között jelent meg."
+      },
+      {
+        "q": "Melyik mű Tamási Áron alkotása?",
+        "options": [
+          "Adjátok vissza a hegyeimet!",
+          "Holnap is élünk",
+          "Virágos Katona",
+          "Ábel a rengetegben"
+        ],
+        "answer": 3,
+        "explain": "Az Ábel a rengetegben (1932) a trilógia első része; a többi mű Wass Albert, Kovács Vilmos, illetve Gion Nándor regénye."
+      },
+      {
+        "q": "Mit jelent a „málenkij robot”?",
+        "options": [
+          "szovjet kényszermunkára hurcolás 1944 végén",
+          "egy erdélyi népdalgyűjtemény címe",
+          "egy délvidéki írócsoport neve",
+          "a transzszilvanizmus orosz megfelelője"
+        ],
+        "answer": 0,
+        "explain": "A „kis munka” ígéretével 1944 őszén elhurcolt férfiak közül sokan nem tértek vissza; Kovács Vilmos Holnap is élünk című regénye írt róla elsőként."
+      },
+      {
+        "q": "Melyik szerző NEM közkincs (halála óta nem telt el 70 év)?",
+        "options": [
+          "Dsida Jenő (meghalt 1938)",
+          "Áprily Lajos (meghalt 1967)",
+          "Reményik Sándor (meghalt 1941)",
+          "egyikük sem közkincs még"
+        ],
+        "answer": 1,
+        "explain": "A szerzői jog a szerző halálát követő 70 évig védi a művet. Dsida és Reményik művei közkincsek, Áprilyé még nem (2037 végéig védett)."
+      },
+      {
+        "q": "Mi Sütő András Anyám könnyű álmot ígér című művének megjelenési éve?",
+        "options": [
+          "1932",
+          "1949",
+          "1970",
+          "1997"
+        ],
+        "answer": 2,
+        "explain": "1970-ben jelent meg; a szülőfalu, Pusztakamarás és a romániai magyarság sorsáról szóló esszé- és naplóregény Sütő egyik fő műve."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szerzőket és a műveket! *Áprily Lajos; Reményik Sándor; Dsida Jenő; Wass Albert; Kányádi Sándor; Kovács Vilmos.*\n\nMűvek: Végvári versek – Falusi elégia – Holnap is élünk – Nagycsütörtök – A funtineli boszorkány – Sörény és koponya",
+        "hints": [
+          "Kettő közülük első vagy jelképes jelentőségű verseskötet 1921-ből.",
+          "A Sörény és koponya egy 1989-es verseskötet; a Holnap is élünk kárpátaljai regény."
+        ],
+        "solution": "- Áprily Lajos: Falusi elégia (1921)\n- Reményik Sándor: Végvári versek (1921)\n- Dsida Jenő: Nagycsütörtök (1933)\n- Wass Albert: A funtineli boszorkány (1959)\n- Kányádi Sándor: Sörény és koponya (1989)\n- Kovács Vilmos: Holnap is élünk (1965)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Írd be a hiányzó évszámokat vagy neveket!\n\na) A trianoni békeszerződést ……… -ban írták alá.\nb) Az Erdélyi Helikon folyóirat ……… és 1944 között jelent meg.\nc) Dsida Jenő ……… -ban halt meg.\nd) A transzszilvanizmus fő megfogalmazója ……… volt.\ne) Kányádi Sándor ……… -ban kapott Kossuth-díjat.",
+        "hints": [
+          "Az Erdélyi Helikon két évvel a marosvécsi találkozó után indult.",
+          "A transzszilvanizmus megfogalmazója építész is volt."
+        ],
+        "solution": "a) 1920; b) 1928; c) 1938; d) Kós Károly; e) 1993."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bekezdést arról, milyen szerepet kap a szülőföld két határon túli szerző műveiben (pl. Tamási Áron, Wass Albert, Kányádi Sándor, Gion Nándor)!",
+        "hints": [
+          "Tamásinál a szülőföld otthon, ahová tartozni kell; Wassnál az emigrációból visszavágyott, elvesztett táj.",
+          "Kányádinál a falu, az anyanyelv és a közösség megmaradása a tét; Gionnál a többnemzetiségű falu, amelyen végigsöpörnek a 20. század impériumváltásai.",
+          "Használj összehasonlító kötőszavakat: míg, ezzel szemben, mindkettőjüknél."
+        ],
+        "solution": "Mintamegoldás: A szülőföld a határon túli magyar irodalomban nem csupán táj, hanem az identitás alapja. Tamási Áron Ábel-trilógiájában a Hargita erdeje és a székely falu az a hely, ahol a hős próbára teszi magát és felnőtté érik; Ábel világjárása után is a szülőföld marad a viszonyítási pont. Wass Albert ezzel szemben az emigrációból tekint vissza: az Adjátok vissza a hegyeimet! már címében is az elvesztett szülőföld utáni vágyat fogalmazza meg. Mindkettőjüknél a hegyek, az erdő a tisztaság és a szabadság jelképe, de míg Tamásinál a hős otthon van, Wassnál a szülőföld már csak emlék és követelés. Kányádi Sándor lírájában a falu, az anyanyelv és a közösség megmaradása a kisebbségi lét legfőbb kérdése. A szülőföld tehát mindegyik szerzőnél erkölcsi kötelesség és érzelmi kötődés egyszerre, amelyet a történelem fenyeget."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban Kovács Vilmos *Holnap is élünk* című regényének jelentőségét a kárpátaljai magyar irodalomban és fogadtatásának történetét!",
+        "hints": [
+          "Mi volt az a téma, amelyről Kovács Vilmos elsőként írt?",
+          "Mi történt a könyvvel röviddel a megjelenése (1965) után?",
+          "Mikor adták ki újra?"
+        ],
+        "solution": "Mintamegoldás: Kovács Vilmos (1927–1977) a második világháború utáni kárpátaljai magyar irodalom meghatározó alakja, költő és prózaíró. Holnap is élünk című regénye 1965-ben jelent meg Ungváron; ez az első mű, amely nyíltan beszélt a kárpátaljai magyarság sztálini korszakbeli sorsáról. A főhős egy festő, a cselekmény az 1950-es évek végén játszódik, de a múlt sebei – köztük az 1944-es málenkij robot, a férfiak kényszermunkára hurcolása – újra és újra felszínre törnek. A regény dokumentumszerű, és rokon a szerző családjának sorsával: apját is „népellenségnek” nyilvánították. A könyvet röviddel megjelenése után kivonták a forgalomból, majd a könyvtárakból is eltávolították. Csak a rendszerváltás után, 1990-ben adták ki újra. A mű ezért nemcsak irodalmi, hanem történeti tanúságtétel is a kisebbségi lét elhallgatott fejezeteiről."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat (saját gyakorlótétel):** *Kisebbségi sors és helytállás az erdélyi magyar lírában.* Mutasd be két költő (pl. Reményik Sándor és Dsida Jenő, vagy Áprily Lajos és Kányádi Sándor) egy-egy versét, és mondd el a tanult memoritert! Térj ki a történelmi háttérre is.",
+        "hints": [
+          "Időbeosztás: történelmi háttér 1 perc – 1. költő 2–3 perc – 2. költő 2–3 perc – memoriter 1 perc – összegzés.",
+          "Reményik: a Végvári versek és a lelki ellenállás; a megmaradás bástyái (egyház, iskola, anyanyelv). Dsida: a Psalmus Hungaricus mint a nemzeti összetartozás vallomása; a Nagycsütörtök magánya.",
+          "Ne feledd: a követelmény szerint a világlátás ÉS a kifejezésmód sajátosságait is be kell mutatnod (forma, hangnem, képek)."
+        ],
+        "solution": "**Vázlat (Reményik – Dsida változat):**\n\n1. **Történelmi háttér (1 perc):** a trianoni békeszerződés (1920) után Erdély Romániához került; a magyar kisebbség számára az anyanyelv, az egyház és az iskola lett a megmaradás kerete. A transzszilvanizmus (Kós Károly) és a helikoni közösség (Marosvécs, 1926) az erdélyi irodalom önszerveződése.\n2. **Reményik Sándor (2–3 perc):** Kolozsvár (1890–1941); a Végvári versek (1921) kéziratban terjedtek, a lelki ellenállás jelképei lettek. Világlátás: hűség a szülőföldhöz, erkölcsi helytállás, a maradás vállalása. Kifejezésmód: retorikus, felszólító, közösséghez szóló hang; jelképek (bástya, vár, templom, iskola).\n3. **Dsida Jenő (2–3 perc):** Szatmárnémeti–Kolozsvár (1907–1938); szívbetegség, halálközelség. A Nagycsütörtök (1933) a magány és a halálfélelem bibliai párhuzamú verse; a Psalmus Hungaricus (harmincas évek közepe, életében nem jelent meg) a kisebbségi jogfosztásra adott válasz, a nemzeti összetartozás zsoltáros vallomása. Kifejezésmód: zsoltáros, imaszerű hang, gazdag formakultúra.\n4. **Memoriter (1 perc):** a tanár által megadott vers vagy részlet szöveghű, kifejező előadása, utána egy mondat a részlet helyéről és jelentéséről.\n5. **Összegzés:** két eltérő alkat – a közösségi, erkölcsi hangú Reményik és a személyes, vallásos, formaművész Dsida – közös kérdése: hogyan maradhat meg az ember és a közösség méltósága kisebbségben.\n\n**Értékelési szempontok (saját összefoglalás):** pontos történelmi és pályaképi adatok; legalább egy mű érdemi értelmezése a világlátás és a kifejezésmód szempontjából; szöveghű, kifejező memoriter; logikus felépítés, szabatos előadás."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Trianon és a kisebbségi lét kezdetei.** Az 1920-as trianoni békeszerződés után a történelmi Magyarország magyar lakosságának jelentős része a szomszédos államokban (Románia, Csehszlovákia, a Szerb–Horvát–Szlovén Királyság, majd Jugoszlávia) rekedt. Erdélyben mintegy kétmillió magyar került kisebbségi helyzetbe. A kezdeti sokk után az írók megszervezték a saját irodalmi életüket.\n\n**Erdély a két világháború között.** Kós Károly (1883–1977) lett a transzszilvanizmus fő ideológusa; Erdély (Kolozsvár, 1929) című könyve fogalmazta meg leginkább ezt az eszmét. Az Erdélyi Szépmíves Céh (alapítva 1924, kiadványai 1925–1944) adta ki az erdélyi írók műveit. 1926-ban Kemény János báró marosvécsi kastélyában létrejött a helikoni írói közösség, folyóirata, az Erdélyi Helikon (1928–1944) a transzszilvanizmus és a művészi igényesség jegyében működött. A második bécsi döntés (1940) Észak-Erdélyt visszacsatolta Magyarországhoz, 1944 után a terület ismét Romániához került.\n\n**A második világháború után.** A szocialista diktatúrák (Románia, Csehszlovákia, Jugoszlávia, a Szovjetunió részeként Kárpátalja) korlátozták a kisebbségi irodalmat; a cenzúra miatt gyakori a burkolt, parabolisztikus beszéd. Erdélyben Kányádi Sándor és Sütő András, a Vajdaságban Gion Nándor (az Új Symposion nemzedék környezetében), Kárpátalján Kovács Vilmos lett a meghatározó alak. Emigrációban alkotott Wass Albert (1944-től Németországban, 1951/1952-től az Egyesült Államokban). A követelmény listája egy hasonló jelentőségű (pl. felvidéki) szerzővel bővíthető.",
+    "career": "**Áprily Lajos (1887–1967)** – eredeti nevén Jékely Lajos – Brassóban született. 1909–1926 között Nagyenyeden, a Bethlen Kollégiumban tanított, 1926-ban Kolozsvárra költözött, az Erdélyi Helikon szerkesztője lett (1928-tól). 1929-ben Magyarországra települt, Budapesten tanított és iskolát igazgatott, 1943-tól Visegrád közelében élt. Kötetei: Falusi elégia (1921), Esti párbeszéd (1923), Rasmussen hajóján (1926), Az aranymosó balladája (1934), A láthatatlan írás (1939), Ábel füstje (1957). Jelentős műfordító.\n\n**Reményik Sándor (1890–1941)** Kolozsvárott született és halt meg; szembetegsége miatt nem lett jogász. Végvári álnéven írt versei (Végvári versek, 1921) tették az erdélyi lelki ellenállás jelképévé.\n\n**Dsida Jenő (1907–1938)** Szatmárnémetiben született, Kolozsvárott halt meg szívbetegségben. Kötetei: Leselkedő magány (1928), Nagycsütörtök (1933), Angyalok citeráján (1938).\n\n**Tamási Áron (1897–1966)** székelyföldi író (eredeti neve Tamás János); az Ábel-trilógia (Kolozsvár, 1932–1934) és az Énekes madár (1934) szerzője. 1944-től Budapesten élt, kérésére a Székelyföldön temették el.\n\n**Wass Albert (1908–1998)** a mezőségi Válaszúton született; Farkasverem (1934) című regényével vált ismertté. 1944-ben elhagyta az országot, 1951/1952-től az Egyesült Államokban élt, Floridában halt meg. Emigrációs művei: Adjátok vissza a hegyeimet! (folytatásokban 1948–1949, könyvként 1949), A funtineli boszorkány (1959), Kard és kasza (1974). Személyének megítélése vitatott: egy romániai népbíróság 1946-ban távollétében halálra ítélte; ő ártatlanságát hangoztatta, kiadatását az Egyesült Államok elutasította.\n\n**Kányádi Sándor (1929–2018)** Nagygalambfalván született, Budapesten halt meg. Kötetei többek közt: Harmat a csillagon (1964), Függőleges lovak (1968), Szürkület (1978), Sörény és koponya (1989), Valaki jár a fák hegyén (1997). 1987-ben tiltakozásul kilépett a Román Írószövetségből; 1993-ban Kossuth-díjat kapott. Gyermekversei is máig népszerűek.\n\n**Sütő András (1927–2006)** Pusztakamaráson született. Anyám könnyű álmot ígér (1970); drámái: Egy lócsiszár virágvasárnapja (1974), Csillag a máglyán (1975), Káin és Ábel (1977), Szuzai menyegző (1980). 1990-ben a marosvásárhelyi etnikai összecsapások során fél szemét elvesztette. 1992-ben Kossuth-díjat kapott. Lásd még: [[ir-drama-magyar]].\n\n**Gion Nándor (1941–2002)** a vajdasági Szenttamáson született, 1993-ban Magyarországra költözött, Szegeden halt meg. Testvérem, Joáb (1969); a Szenttamás-tetralógia (Latroknak is játszott): Virágos Katona (1973), Rózsaméz (1975), Ez a nap a miénk (1997), Aranyat talált (2002); ifjúsági regények: Postarablók (1972), Sortűz egy fekete bivalyért (1982).\n\n**Kovács Vilmos (1927–1977)** a kárpátaljai Gáton született, Budapesten halt meg. Verseskötetei: Vallani kell (1957), Tavaszi viharok (1959), Lázas a föld (1962), Csillagfénynél (1968); regénye: Holnap is élünk (1965). Az 1967-ben alakult Forrás Stúdió vezetője volt.",
+    "interpretation": "**Áprily Lajos lírája.** Klasszikus formák (szonett, rímes, szabályos versszakok), tiszta, zenei nyelv; a természet (erdélyi táj, havas, szarvas, madarak) és az elmúlás, a magány, az emlékezés témái. Ismert versei: Március, Tavasz a házsongárdi temetőben, Az irisórai szarvas. A táj gyakran lelkiállapotot és sorsot jelképez; a kisebbségi lét fájdalma visszafogott, elégikus hangon szólal meg.\n\n**Reményik Sándor.** A Végvári versek közösségi, retorikus, felszólító hangú költészet: a hűség, a maradás és az erkölcsi ellenállás versei. Későbbi verseiben (pl. Templom és iskola, Eredj, ha tudsz!) a megmaradás erkölcsi parancsa és a vallásos elmélyülés szólal meg: az anyanyelvi iskola és az egyház a közösség utolsó bástyája.\n\n**Dsida Jenő.** Játékos formaművészet (rímbravúrok, hexameter), ferences szellemű vallásosság, a halál közelségének tudata. A Nagycsütörtök a Getsemáné-jelenet modern párhuzama: a magára maradt ember virrasztása. A Psalmus Hungaricus zsoltáros vallomás a nemzeti összetartozásról a kisebbségi jogfosztás idején.\n\n**Tamási Áron: Ábel a rengetegben (1932).** A székely fiú téli erdőpásztorkodása a Hargitán; meseszerű kalandok, furfang, humor, népi beszédmód, ugyanakkor hit, igazságkeresés és felnőtté válás. A trilógia további része: Ábel az országban, Ábel Amerikában (1934).\n\n**Értelmezési kulcsok:**\n\n- otthon és világ\n- ravaszság mint túlélési stratégia\n- a természet és az ember\n- mesei realizmus\n\n**Wass Albert.** Az emigrációban írt regényei az erdélyi havasok, erdők, a hegyi emberek világát idézik fel; középpontjukban a szülőföld elvesztése és a hozzá való hűség áll.\n\n**Kányádi Sándor.** Pályája a népköltészeti ihletésű versektől a modern, szabadverses, töredékes formákig ível. Fő témái: a szülőföld és a falu, az anyanyelv és a kisebbség megmaradása, egzisztenciális és erkölcsi kérdések (Isten hallgatása, a gonosz). A Halottak napja Bécsben hosszú, létösszegző verse; a Krónikás ének (1988) és a Sörény és koponya (1989) ciklusai a diktatúra utolsó éveinek tapasztalatát rögzítik.\n\n**Sütő András: Anyám könnyű álmot ígér (1970).** A szülőfalu, Pusztakamarás és a család sorsán keresztül a romániai magyar falu, az anyanyelv és a közösség megmaradásáról szóló esszé- és naplóregény. Drámáiról: [[ir-drama-magyar]].\n\n**Gion Nándor: Virágos Katona (1973) és a Szenttamás-tetralógia.** A többnemzetiségű bácskai falu 1898-tól az 1950-es évekig tartó története; az impériumváltások, háborúk, üldöztetések sora. Az elbeszélés a történetmondásra épül: a mesélés menedék és a fájdalmas múlt elfedése is; az idő inkább körkörös, mint egyenesen haladó.\n\n**Kovács Vilmos: Holnap is élünk (1965).** Dokumentumszerű regény a kárpátaljai magyarság sztálini korszakbeli sorsáról, elsőként a málenkij robotról; a főhős festő, a cselekmény az 1950-es évek végén játszódik. Röviddel megjelenése után kivonták a forgalomból; 1990-ben és 2007-ben újra kiadták.",
+    "motifs": [
+      "szülőföld és otthon",
+      "anyanyelv, templom, iskola",
+      "végvár, bástya, határ",
+      "erdő, havas, szarvas",
+      "magány és virrasztás (Getsemáné)",
+      "maradás vagy elvándorlás",
+      "emigráció és visszavágyódás",
+      "impériumváltás, történelmi kiszolgáltatottság",
+      "történetmondás mint túlélés"
+    ],
+    "connections": "A határon túli líra a 20. századi magyar költészet egészébe illeszkedik: [[ir-lira-20]], [[ir-nyugat]]. Sütő András drámái a magyar dráma-leckében is szerepelnek: [[ir-drama-magyar]]. A szülőföld, a történelem és az otthon motívuma kiváló témakifejtő esszéanyag: [[sz-temakifejto-motivum]]. A regionális irodalom (8. témakör) és a határterületek: [[ir-hatarterulet]]. A kortárs határon túli szerzők: [[ir-kortars]].",
+    "authors": [
+      "aprily-lajos",
+      "remenyik-sandor",
+      "dsida-jeno",
+      "tamasi-aron",
+      "wass-albert",
+      "kanyadi-sandor",
+      "suto-andras",
+      "gion-nandor",
+      "kovacs-vilmos"
+    ],
+    "works": [
+      "aprily-lajos--falusi-elegia",
+      "aprily-lajos--az-aranymoso-balladaja",
+      "remenyik-sandor--vegvari-versek",
+      "dsida-jeno--nagycsutortok",
+      "dsida-jeno--psalmus-hungaricus",
+      "dsida-jeno--angyalok-citerajan",
+      "tamasi-aron--abel-a-rengetegben",
+      "tamasi-aron--enekes-madar",
+      "wass-albert--adjatok-vissza-a-hegyeimet",
+      "wass-albert--a-funtineli-boszorkany",
+      "kanyadi-sandor--sorenyes-es-koponya",
+      "kanyadi-sandor--valaki-jar-a-fak-hegyen",
+      "suto-andras--anyam-konnyu-almot-iger",
+      "suto-andras--csillag-a-maglyan",
+      "gion-nandor--viragos-katona",
+      "gion-nandor--postarablok",
+      "kovacs-vilmos--holnap-is-elunk"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "korszak",
+      "front": "Mikor és miért jött létre a határon túli magyar irodalom?",
+      "back": "A trianoni békeszerződés (1920) után; a magyarság jelentős része a szomszéd államokban kisebbségbe került (Erdély, Felvidék, Délvidék, Kárpátalja)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "transzszilvanizmus",
+      "back": "Az erdélyi magyar irodalom két világháború közötti eszméje: Erdély sajátos, több nemzetiségű kulturális egysége; fő megfogalmazója Kós Károly."
+    },
+    {
+      "kind": "korszak",
+      "front": "Erdélyi Helikon",
+      "back": "1926: marosvécsi írótalálkozó Kemény János kastélyában; a folyóirat 1928–1944 között jelent meg."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Reményik Sándor",
+      "back": "Kolozsvár, 1890–1941; Végvári álnév, Végvári versek (1921) – a lelki ellenállás jelképe; Templom és iskola, Eredj, ha tudsz!"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Áprily Lajos",
+      "back": "Brassó 1887 – Budapest 1967 (eredeti neve Jékely Lajos); Falusi elégia (1921); klasszikus formájú tájlíra; Március, Az irisórai szarvas."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Dsida Jenő",
+      "back": "Szatmárnémeti 1907 – Kolozsvár 1938; Leselkedő magány (1928), Nagycsütörtök (1933), Angyalok citeráján (1938); Psalmus Hungaricus."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Tamási Áron",
+      "back": "1897–1966; Ábel-trilógia (Ábel a rengetegben 1932; Ábel az országban, Ábel Amerikában 1934); Énekes madár (1934); székely mesei realizmus."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Wass Albert",
+      "back": "Válaszút 1908 – Florida 1998; emigráció; Adjátok vissza a hegyeimet! (1949), A funtineli boszorkány (1959); megítélése vitatott."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kányádi Sándor",
+      "back": "Nagygalambfalva 1929 – Budapest 2018; Sörény és koponya (1989), Valaki jár a fák hegyén (1997); Halottak napja Bécsben; Kossuth-díj 1993."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Sütő András",
+      "back": "Pusztakamarás 1927 – Budapest 2006; Anyám könnyű álmot ígér (1970); drámák: Egy lócsiszár virágvasárnapja, Csillag a máglyán, Káin és Ábel."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Gion Nándor",
+      "back": "Szenttamás 1941 – Szeged 2002; Délvidék; Szenttamás-tetralógia: Virágos Katona (1973), Rózsaméz (1975)…; ifjúsági regény: Postarablók (1972)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kovács Vilmos",
+      "back": "Gát 1927 – Budapest 1977; Kárpátalja; Holnap is élünk (1965) – elsőként a málenkij robotról; röviddel megjelenése után kivonták a forgalomból."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – The Inter-War Period (MEK)",
+      "url": "https://www.mek.oszk.hu/02000/02042/html/63.html"
+    },
+    {
+      "title": "Áprily Lajos – életrajz, Digitális Irodalmi Akadémia (PIM)",
+      "url": "https://dia.hu/en/node/2184607/s/biography_en"
+    },
+    {
+      "title": "Sándor Reményik – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Rem%C3%A9nyik"
+    },
+    {
+      "title": "Jenő Dsida – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jen%C5%91_Dsida"
+    },
+    {
+      "title": "Introduction to Jenő Dsida's Poems – Hungarian Review",
+      "url": "https://hungarianreview.com/article/introduction_to_jeno_dsidas_poems_poems_translated_by_george_gomori_and_clive_wilmer/"
+    },
+    {
+      "title": "Áron Tamási – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/%C3%81ron_Tam%C3%A1si"
+    },
+    {
+      "title": "Albert Wass – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Albert_Wass"
+    },
+    {
+      "title": "Kányádi Sándor – pályakép, Azopus (Magyar Művészeti Akadémia)",
+      "url": "https://azopus.hu/en/creator/AL0000196/career"
+    },
+    {
+      "title": "Sándor Kányádi – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_K%C3%A1ny%C3%A1di"
+    },
+    {
+      "title": "András Sütő – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A1s_S%C3%BCt%C5%91"
+    },
+    {
+      "title": "Sütő András – pályakép, Azopus (Magyar Művészeti Akadémia)",
+      "url": "https://azopus.hu/en/creator/AL0000408/career"
+    },
+    {
+      "title": "Gion Nándor – pályakép, Azopus (Magyar Művészeti Akadémia)",
+      "url": "https://azopus.hu/en/creator/AL0000132/career"
+    },
+    {
+      "title": "Kovács Vilmos – Enciklopegyija Szucsasznoji Ukrajini (ESU)",
+      "url": "https://www.esu.com.ua/pdf/file/7252.pdf"
+    },
+    {
+      "title": "Kovács Vilmos Holnap is élünk című regényéről – Acta Academiae Beregsasiensis, Philologica",
+      "url": "https://aab-philologica.kmf.uz.ua/aabp/article/download/138/133/247"
+    },
+    {
+      "title": "Balázs Ildikó: Wass Albert életmű-bibliográfia, 1923–2003 (MEK)",
+      "url": "https://www.mek.oszk.hu/16500/16587"
+    }
+  ],
+  "unverified": [
+    "Áprily Lajos Március, Tavasz a házsongárdi temetőben és Az irisórai szarvas című verseinek évszámát és kötetbeli helyét nem ellenőriztem; a leckében évszám nélkül szerepelnek.",
+    "Reményik Templom és iskola, illetve Eredj, ha tudsz! című verseinek keletkezési éve nincs megadva (forrással nem erősítettem meg).",
+    "Tamási Áron születési helye (Farkaslaka) a megnyitott forrásokban nem szerepelt, ezért a leckéből kihagytam.",
+    "A Psalmus Hungaricus első megjelenésének éve nem ismert (a Hungarian Review szerint a harmincas évek közepén íródott, és Dsida életében nem jelent meg)."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "A határon túli magyar irodalom a trianoni békeszerződés (1920) után született Erdélyben, a Felvidéken, a Délvidéken és Kárpátalján.",
+    "Az erdélyi irodalom eszméje a transzszilvanizmus; fő műhelyei az Erdélyi Szépmíves Céh és a helikoni közösség.",
+    "Erdélyi szerzők: Áprily, Reményik, Dsida, Tamási, Wass, Kányádi, Sütő.",
+    "Gion Nándor a Délvidék, Kovács Vilmos Kárpátalja meghatározó szerzője.",
+    "Fő témák: szülőföld, anyanyelv, megmaradás – de mutasd be a művek esztétikai értékeit is."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Szóbeli:** a 4. témakörből pontosan 1 tétel van: egy szerző néhány műve, egy részlet értelmezése és **memoriter**.\n- **Írásbeli II.:** határon túli szerző verse vagy prózarészlete is lehet bázisszöveg; esszében (szülőföld, otthon, történelem) jó érv."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Régiók és szerzők",
+      "text": "- **Erdély:** Áprily Lajos, Reményik Sándor, Dsida Jenő, Tamási Áron, Wass Albert, Kányádi Sándor, Sütő András\n- **Délvidék (Vajdaság):** Gion Nándor\n- **Kárpátalja:** Kovács Vilmos\n- Helikon: Marosvécs, 1926; *Erdélyi Helikon* folyóirat 1928–1944"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: memoriter",
+      "text": "A memoritert a tanár által megadott versből, hiteles kiadásból tanuld. Előadás után mondd el egy-két mondatban, hol a részlet helye a műben, és mit fejez ki."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: „mind erdélyi”",
+      "text": "Nem minden határon túli szerző erdélyi: Gion Nándor délvidéki (vajdasági), Kovács Vilmos kárpátaljai. Mindig nevezd meg a régiót."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Nagycsütörtök",
+      "author": "Dsida Jenő",
+      "authorDied": 1938,
+      "text": "Nem volt csatlakozás. Hat óra késést\njeleztek és a fullatag sötétben\nhat órát üldögéltem a kocsárdi\nváróteremben, nagycsütörtökön.\nTestem törött volt és nehéz a lelkem,\nmint ki sötétben titkos útnak indult,\nvégzetes földön csillagok szavára,\nsors elől szökve, mégis szembe sorssal\ns finom ideggel érzi messziről\nnyomán lopódzó ellenségeit.\nAz ablakon túl mozdonyok zörögtek,\na sűrü füst, mint roppant denevérszárny,\nlegyintett arcul. Tompa borzalom\nfogott el, mély állati félelem.\nKörülnéztem: szerettem volna néhány\nszót váltani jó, meghitt emberekkel,\nde nyirkos éj volt és hideg sötét volt,\nPéter aludt, János aludt, Jakab\naludt, Máté aludt és mind aludtak...\nKövér csöppek indultak homlokomról\ns végigcsurogtak gyűrött arcomon.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Dsida Jenő összes versei (MEK 07886), eredeti helyesírással"
+    }
+  ]
+}

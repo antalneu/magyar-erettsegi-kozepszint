@@ -1,0 +1,391 @@
+{
+  "id": "ny-stiluseszkozok",
+  "title": "Stíluseszközök: szóképek, alakzatok, hangszimbolika",
+  "topic": "ny-t7",
+  "overview": {
+    "goal": "Megtanulod felismerni és megnevezni a szóképeket (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum), az egyszerűbb alakzatokat (ismétlés, halmozás, fokozás, ellentét, párhuzam, költői kérdés stb.), a hangszimbolika eszközeit (hangutánzás, hangulatfestés), valamint a mondatstilisztika alapjait (verbális és nominális stílus, körmondat). A cél nem a címkézés, hanem az, hogy **meg tudd mondani, mit tesz hozzá** az eszköz a szöveg jelentéséhez és hangulatához. A stílus fogalmát, a stílusértéket és a stílusrétegeket a [[ny-stilus]] lecke tárgyalja – erre építünk.",
+    "examUse": "**Írásbeli, I. feladatlap – irodalmi rész:** rendszeres feladat egy versrészlet kiemelt részletéhez a **szókép kiválasztása** a megadott lehetőségek közül:\n\n- 2026. május: metafora – szinesztézia – allegória közül egy;\n- 2026. október: három idézethez kellett eszközt rendelni egy nyolcelemű listából, amelyben szóképek és alakzatok is szerepeltek (allegória, metafora, metonímia, szinesztézia, megszemélyesítés, halmozás, alliteráció, ellentét).\n\nA **szinesztézia** fogalma más feladattípusokban is visszatér: fogalom–példa párosításban (2025. október), illetve stílusirányzatok jellemzői között (a szimbolizmus/impresszionizmus kedvelt eszközeként – 2024. május, 2025. október).\n\n**II. feladatlap:** a műértelmező szövegben a költői képek és alakzatok **funkciójának** értelmezése a tartalmi pontok egyik forrása (ld. [[sz-muertelmezo-lira]]); az útmutatók rendszeresen elvárják a képiség, a hasonlatok, az ellentétek jelentésformáló szerepének bemutatását.\n\n**Szóbeli:** önálló nyelvi tétel lehet (szóképek; alakzatok; hangszimbolika), és az irodalmi feleletben is pontot ér a pontos szakszóhasználat.",
+    "prereq": [
+      "ny-stilus"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szókép és alakzat",
+      "def": "A **szókép** (trópus) a szó vagy kifejezés **jelentésének átvitele**: a szó nem (csak) a szótári jelentésében áll, hanem egy másik fogalmat is jelöl (*a remény sugara*). Az **alakzat** a szöveg **elrendezésében, formájában** hoz létre hatást – ismétléssel, felsorolással, szórenddel, elhagyással, szembeállítással –, a szavak jelentése közben nem feltétlenül változik (*Rohan, rohan, rohan az idő*). Egyszerű próba: ha a szót „lefordítod” köznyelvre, és más fogalmat kapsz → szókép; ha a hatás a szavak *elrendezéséből* adódik → alakzat."
+    },
+    {
+      "term": "hasonlat",
+      "def": "Két dolog **kifejezett összevetése** valamilyen közös tulajdonság alapján; a kapcsolatot nyelvi elem jelzi: *mint, akár, akárcsak, olyan, mintha*, a *-ként* rag, a *-szerű* képző vagy névutó (*hasonlóan*). Részei: a hasonlított (amiről szó van), a hasonló (amihez hasonlítjuk) és a közös tulajdonság (*Lassan hervadni el, mint a virág* – Petőfi). Mivel az összevetés nyílt, a hasonlat a „legkevésbé sűrített” kép."
+    },
+    {
+      "term": "metafora",
+      "def": "**Névátvitel hasonlóság alapján**: az egyik dolgot egy másik nevével nevezzük meg, a viszonyító szó nélkül. **Teljes (kéttagú) metafora:** mindkét tag szerepel, gyakran azonosító szerkezetben (*Az élet: utazás*). **Egyszerű (egytagú) metafora:** csak a képi tag áll, a fogalmi tagot ki kell találni (*hó takará el a bérci tetőt* – a vers összefüggésében az őszülő hajra is utal). A köznyelv is tele van megkövült metaforákkal (*az asztal lába, a hegy gerince, a szék karja*) – ezeket ma már nem érezzük képnek (**metaforikus jelentés**, ld. többjelentésű szavak a [[ny-stilus]] leckében)."
+    },
+    {
+      "term": "megszemélyesítés",
+      "def": "A metafora egyik fajtája: **élettelen tárgyat, természeti jelenséget, elvont fogalmat emberi (élőlényre jellemző) tulajdonsággal, cselekvéssel** ruházunk fel (*a szél fütyül, a fák integetnek, az idő rohan*). Gyakran egy ige vagy melléknév hordozza (*szomorú fűz*). Hatása: a táj, a tárgy közel kerül, átélhetővé, lelkiállapotot kifejezővé válik."
+    },
+    {
+      "term": "szinesztézia",
+      "def": "**Különböző érzékterületek** (látás, hallás, szaglás, ízlelés, tapintás) **összekapcsolása** egy képben: az egyik érzékelés tulajdonságát egy másikra visszük át (*meleg színek, éles hang, édes dallam, harsogó zöld, bársonyos hang*). Különösen a szimbolizmus és az impresszionizmus kedvelt eszköze, mert a hangulat, a benyomás összetettségét adja vissza. A megszemélyesítéstől eltérően itt nem emberi tulajdonság kerül át, hanem **érzékszervi minőség**."
+    },
+    {
+      "term": "metonímia",
+      "def": "**Névátvitel érintkezés (valóságos kapcsolat) alapján**: két fogalom térben, időben, anyagában vagy ok-okozatilag összefügg, ezért az egyik nevét a másikra használjuk. Típusai: **térbeli** (*a ház elcsendesedett* – a benne lakók), **időbeli** (*a század ünnepelte* – a kor emberei), **anyagbeli** (*vasat ragadott* – fegyvert), **ok–okozati**, **tartó–tartalom** (*megivott egy pohárral*), **szerző–mű** (*Jókait olvasok*), **intézmény helye – intézmény** (*a Parlament döntött*). A metaforával szemben itt **nincs hasonlóság**, csak összetartozás."
+    },
+    {
+      "term": "szinekdoché",
+      "def": "A metonímia sajátos fajtája: **rész–egész, faj–nem, egyes–többes szám** felcserélése (*Száz vitorla küzd a tengeren* – vitorla = hajó; *nincs fedél a feje fölött* – fedél = ház; *a magyar ember vendégszerető* – egyes szám a közösség helyett). Az érettségin a lehetőségek között gyakran csak a *metonímia* szerepel – ilyenkor a szinekdochét is metonímiaként jelöld."
+    },
+    {
+      "term": "allegória",
+      "def": "**Végigvitt, kifejtett metafora (képsor)**, amelynek minden eleme egy második, elvont jelentéssíkhoz kapcsolódik, és a megfeleltetés **viszonylag egyértelmű, pontról pontra követhető** (Horatius ódájában a viharban hánykódó hajó az államot jelenti). Az allegória gyakran megszemélyesített elvont fogalom is (a halál kaszás alakja, Justitia bekötött szemmel). Az állatmese, a példázat (parabola) allegorikus műfajok."
+    },
+    {
+      "term": "szimbólum (jelkép)",
+      "def": "Olyan érzékletes kép (tárgy, táj, alak, jelenség), amely **önmagát is jelenti**, de egy **tágabb, elvont, többféleképpen értelmezhető** tartalmat is hordoz; a kép és a jelentés között **nincs pontos, egy az egyben megfeleltetés**. Lehet hagyományos, közös kulturális kincs (kereszt, galamb, rózsa) vagy **egyéni, költői** szimbólum (Ady *Ugar*-képe a magyar elmaradottság, a parlagon hagyott tehetség jelképe – [[w:ady-endre--a-magyar-ugaron]]). Allegória vagy szimbólum? Ha egy jelentést „meg lehet fejteni” → allegória; ha a jelentés nyitott, rétegzett → szimbólum."
+    },
+    {
+      "term": "alakzatok (egyszerűbb típusok)",
+      "def": "**Ismétlésen alapulók:** *ismétlés* (szó, szószerkezet megismétlése), *anafora* (sor- vagy mondatkezdő ismétlés), *refrén* (versszakonként visszatérő sor), *alliteráció* (szókezdő hangok összecsengése: *bús, borongós, bánatos*), *párhuzam* (azonos mondatszerkezetek egymás után). **Bővítésen alapulók:** *halmozás* (azonos mondatrészek, rokon fogalmak felsorolása), *fokozás* (egyre erősebb jelentésű elemek sora: *fáj, sajog, éget*). **Szembeállítás:** *ellentét* (antitézis). **Elhagyás:** *kihagyás (ellipszis)*, *elhallgatás*. **Mondatformák:** *költői (szónoki) kérdés* – választ nem vár, állítást nyomatékosít; *felkiáltás, megszólítás*. **Szórend:** *inverzió* (a megszokott szórend felcserélése)."
+    },
+    {
+      "term": "hangszimbolika, hangutánzás, hangulatfestés",
+      "def": "**Hangszimbolika:** a beszédhangok hangulatkeltő ereje – a mély magánhangzók (*a, o, u*) inkább sötét, komor, nehéz, a magas magánhangzók (*e, i, ö, ü*) inkább világos, könnyed, apró dolgokat sugallnak; a zöngés, „lágy” mássalhangzók (*l, m, n, r*) dallamosságot, a zöngétlen zárhangok (*k, t, p*) keménységet, pattogást. **Hangutánzó szavak:** a természet hangjait idézik (*cincog, kukorékol, zörög, csobog, ketyeg*). **Hangulatfestő szavak:** nem hangot, hanem **mozgást, látványt, állapotot** festenek a hangalakjukkal (*ballag, cammog, totyog, lötyög, pöttöm, kóvályog*). A hatás mindig szövegfüggő: a hangok önmagukban nem „szomorúak”, a jelentés és a ritmus erősíti fel a hangulatukat."
+    },
+    {
+      "term": "mondatstilisztika: verbális és nominális stílus, körmondat",
+      "def": "**Verbális (igei) stílus:** sok ige, igenév → dinamikus, cselekményes, élénk, elbeszélésre, élőbeszédre jellemző (*Felugrott, kirohant, becsapta az ajtót.*). **Nominális (névszói) stílus:** főnevek, melléknevek, névszói állítmányok túlsúlya → állapotszerű, leíró, tárgyszerű; a tudományos és hivatalos szövegek, valamint az impresszionista leírások jellemzője (*Csend. Szürke ég, kopár fák, néptelen utca.*). **Körmondat (periódus):** hosszú, többszörösen összetett, gondosan megszerkesztett mondat, amelynek első fele feszültséget kelt (gyakran mellékmondatok halmozásával), második fele feloldja; ünnepélyes, retorikus hatású, a szónoki beszéd és a klasszicista, romantikus próza kedvelt eszköze."
+    }
+  ],
+  "method": "**A) Szókép azonosítása – döntési lépések**\n\n1. **Van-e jelentésátvitel?** Fordítsd le a kifejezést köznyelvre. Ha a szó szó szerinti jelentésében áll, és a hatás az ismétlésből, felsorolásból, szembeállításból jön → **alakzat** (ugorj a B részre).\n2. **Van viszonyító szó?** (*mint, akár, mintha, -ként, olyan*) → **hasonlat**.\n3. **Hasonlóság alapján nevez meg?** → **metafora**. Ezen belül:\n   - emberi cselekvés/tulajdonság élettelenre → **megszemélyesítés**;\n   - két különböző érzékterület → **szinesztézia**.\n4. **Valóságos összetartozás alapján** (hely–lakók, anyag–tárgy, szerző–mű, tartó–tartalom) → **metonímia**; rész–egész → **szinekdoché**.\n5. **Több mondaton, versszakon át végigvitt képsor, egyértelmű második jelentéssel** → **allegória**; **nyitott, többértelmű jelkép** → **szimbólum**.\n\n**B) Alakzat azonosítása**\n\n1. Keress **ismétlődést** (szó, hang, sorkezdet, mondatszerkezet) → ismétlés, anafora, alliteráció, párhuzam, refrén.\n2. Keress **felsorolást**: azonos súlyú elemek → halmozás; erősödő sor → fokozás.\n3. Keress **szembeállítást** → ellentét.\n4. Nézd a **mondatformát**: választ nem váró kérdés → költői kérdés; hiányzó, odaérthető elem → kihagyás.\n\n**C) Az érettségi „válaszd ki” feladatok technikája**\n\n1. **Olvasd el az összes lehetőséget**, és húzd ki azokat, amelyek biztosan nem illenek.\n2. Ha egy idézetben több eszköz is van (pl. a *„Fáradt, szürke, álmos utcák”* típusú kifejezés egyszerre halmozás és megszemélyesítés), **azt válaszd, amelyre a kiemelés a legjobban illik**, és amely a listában a legpontosabb. Egy idézethez egy eszközt rendelj, ha a feladat ezt kéri.\n3. A **megszemélyesítés** a metafora fajtája: ha mindkettő szerepel a listában, és emberi cselekvésről van szó, a megszemélyesítés a pontosabb.\n4. Vigyázz: a *mint* nem mindig hasonlat – a *„mint tanár mondom”* állapothatározó, nincs benne kép.\n\n**D) Funkció megfogalmazása (II. feladatlap, szóbeli)**\n\nSablon: **eszköz + idézet + mit fejez ki + milyen hatást kelt.** Például: *„A »hó takará el a bérci tetőt« egyszerű metafora: a természeti kép a közelgő öregség, az elmúlás előérzetét kelti, és ellentétbe kerül a még virágzó völggyel.”* Soha ne állj meg a címkénél – a pont a magyarázatért jár.",
+  "examples": [
+    {
+      "title": "Hasonlatok és jelentésük Petőfi versében",
+      "task": "Olvasd el a részletet! Milyen szóképek vannak a 3. és 5. sorban? Mit fejeznek ki?\n\n> Egy gondolat bánt engemet:\n> Ágyban, párnák közt halni meg!\n> Lassan hervadni el, mint a virág,\n> Amelyen titkos féreg foga rág;\n— Petőfi Sándor: Egy gondolat bánt engemet… (1846)\n\n(A vers 5. sora: *Elfogyni lassan, mint a gyertyaszál*.)",
+      "solution": "Mindkét kép **hasonlat**: a *mint* viszonyítószó kapcsolja össze a hasonlítottat (a lírai én lassú halála) és a hasonlót (*virág, gyertyaszál*).\n\n- *mint a virág, / Amelyen titkos féreg foga rág* – a betegség belülről, észrevétlenül emészti fel az embert; a **hervadás** a természetes, de passzív elmúlást jelenti.\n- *mint a gyertyaszál* – a fokozatos **elfogyás, kialvás** képe; a magányt a vers folytatása (*elhagyott, üres szoba*) erősíti.\n\n**Funkció:** a két hasonlat a lassú, értelmetlen, magányos halált teszi szemléletessé – ezzel szemben a vers második részében a lírai én a gyors, értelmes, a közösségért vállalt halált kívánja. A hasonlatok tehát az **ellentétes szerkezet** egyik pólusát építik fel."
+    },
+    {
+      "title": "Szóképek és alakzatok egy versszakban",
+      "task": "Nevezz meg a részletben legalább három stíluseszközt (szóképet és alakzatot is), és írd le a hatásukat!\n\n> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n> De látod amottan a téli világot?\n> Már hó takará el a bérci tetőt.\n— Petőfi Sándor: Szeptember végén (1847)",
+      "solution": "- **Anafora / ismétlés, párhuzam:** *Még… Még…* – az első két sor azonos szerkezetű; a *még* a jelen pillanat törékenységét hangsúlyozza (még van, de nem sokáig). A *már* (4. sor) a *még* ellenpontja.\n- **Ellentét:** a völgy nyári, virágzó világa ↔ a hegytető téli világa; a *De* kötőszó fordítja meg a versszakot. Az ellentét az ifjúság és a közelgő öregség, élet és elmúlás szembeállítását készíti elő.\n- **Kérdés (költői kérdés jellegű megszólítás):** *De látod amottan a téli világot?* – a megszólított társat (a kedvest) bevonja, és a figyelmet a távoli, fenyegető képre irányítja.\n- **Metafora (egyszerű):** *téli világ*, *hó takará el a bérci tetőt* – a természeti kép a vers folytatásában a lírai én életére vonatkozik (az őszülő hajra, az öregedésre); a természet és az emberi élet **párhuzamba** kerül.\n\nÉrettségi tipp: a szakkifejezés + idézet + funkció hármas a teljes válasz. A vers adatai: [[w:petofi-sandor--szeptember-vegen]]."
+    },
+    {
+      "title": "Szóképek a köznyelvben és a sajtóban",
+      "task": "Határozd meg, milyen szókép van a kiemelt kifejezésekben!\n\na) *A **Fehér Ház** cáfolta a hírt.*\nb) *Az **egész stadion** felállt.*\nc) *Évek óta **nincs fedél a feje fölött**.*\nd) *A tőzsdén **vérfürdő** volt ma.*\ne) *Ez a hír **hideg zuhanyként** érte.*\nf) *A **kékes csend** ráborult a tóra.*",
+      "solution": "a) **metonímia** (hely → az ott működő intézmény, az amerikai elnöki hivatal).\nb) **metonímia** (térbeli: a hely → az ott lévő emberek).\nc) **szinekdoché** (rész → egész: a fedél a házat, lakást jelenti).\nd) **metafora** (hasonlóság: drámai, nagy veszteség – túlzó, sajtónyelvi kép).\ne) **hasonlat** (a *-ként* rag a viszonyító elem: váratlan, kellemetlen hatás).\nf) **szinesztézia** (látás – *kékes* – és hallás – *csend* – összekapcsolása).\n\nTanulság: a szóképek nemcsak a költészetben élnek – a publicisztikai stílus kifejezetten kedveli a figyelemfelkeltő metaforákat (ld. [[ny-stilus]])."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Minden képet „metaforának” nevez, a hasonlatot is.",
+      "fix": "Keresd a viszonyító elemet (*mint, akár, mintha, -ként*). Ha van → hasonlat. A metaforában nincs kitett összevetés: az egyik dolog egyszerűen a másik nevén szerepel."
+    },
+    {
+      "mistake": "A metonímiát metaforának gondolja (*„A Parlament döntött” – metafora*).",
+      "fix": "Kérdezd meg: **hasonlít** a két dolog, vagy **összetartozik**? A parlament épülete nem hasonlít a képviselőkre, hanem ott ülésezik a testület → érintkezés → metonímia."
+    },
+    {
+      "mistake": "Szinesztézia helyett megszemélyesítést jelöl (*„síró hegedűszó”* vs. *„meleg hang”*).",
+      "fix": "A *síró* emberi cselekvés → megszemélyesítés. A *meleg* tapintási minőség, a *hang* hallási → két érzékterület → szinesztézia."
+    },
+    {
+      "mistake": "Az allegóriát és a szimbólumot összekeveri, vagy minden visszatérő képet szimbólumnak nevez.",
+      "fix": "Allegória: végigvitt képsor, egyértelmű „megfejtéssel” (hajó = állam). Szimbólum: egyetlen, sokértelmű kép, amely önmagát is jelenti. Ha kétféle értelmezést is tudsz adni, valószínűleg szimbólum."
+    },
+    {
+      "mistake": "A halmozást és a fokozást nem különbözteti meg.",
+      "fix": "Halmozás: azonos súlyú elemek felsorolása (*alma, körte, szilva*). Fokozás: az elemek jelentése **erősödik** (*suttog, beszél, kiabál*). Ha megcserélheted az elemeket a hatás romlása nélkül → halmozás."
+    },
+    {
+      "mistake": "Csak megnevezi az eszközt, a hatását nem írja le a műértelmezésben.",
+      "fix": "A II. feladatlapon és a szóbelin a funkció ér pontot: mit fejez ki az eszköz, milyen hangulatot, gondolatot erősít, hogyan kapcsolódik a mű egészéhez? Használd a „eszköz + idézet + jelentés + hatás” sablont."
+    }
+  ],
+  "summary": [
+    "A szókép jelentésátvitelen alapul, az alakzat a szavak elrendezésén (ismétlés, felsorolás, szembeállítás, elhagyás, szórend).",
+    "A hasonlat kitett viszonyítással (mint, akár, -ként) állít párhuzamot; a metafora hasonlóság alapján nevezi meg az egyik dolgot a másik nevével (teljes vagy egyszerű metafora).",
+    "A megszemélyesítés emberi tulajdonságot, a szinesztézia más érzékterület minőségét viszi át – mindkettő a metafora sajátos fajtája.",
+    "A metonímia érintkezésen (térbeli, időbeli, anyagbeli, ok-okozati, tartó–tartalom) alapul, a szinekdoché rész–egész vagy faj–nem cseréje.",
+    "Az allegória végigvitt, egyértelműen megfejthető képsor; a szimbólum nyitott, többértelmű jelkép, amely önmagát is jelenti.",
+    "Az egyszerűbb alakzatok: ismétlés, anafora, refrén, alliteráció, párhuzam, halmozás, fokozás, ellentét, kihagyás, költői kérdés, felkiáltás, inverzió.",
+    "A hangutánzó szó hangot idéz (csobog), a hangulatfestő szó mozgást, látványt fest (ballag); a magas és mély magánhangzók eltérő hangulatot keltenek.",
+    "A verbális stílus dinamikus, cselekményes, a nominális állapotszerű, leíró; a körmondat hosszú, feszültséget keltő és feloldó, ünnepélyes mondat."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Milyen szókép: „A fák aranykézzel intenek.”?",
+        "options": [
+          "metonímia",
+          "megszemélyesítés",
+          "szinesztézia",
+          "szinekdoché"
+        ],
+        "answer": 1,
+        "explain": "Az *intenek* emberi cselekvés, élettelen dolog (fa) végzi → megszemélyesítés (az *aranykéz* maga metafora)."
+      },
+      {
+        "q": "Melyik példa szinesztézia?",
+        "options": [
+          "zengő illat",
+          "rohanó idő",
+          "száz vitorla",
+          "olyan, mint a jég"
+        ],
+        "answer": 0,
+        "explain": "A *zengő* hallási, az *illat* szaglási minőség – két érzékterület összekapcsolása. A *rohanó idő* megszemélyesítés, a *száz vitorla* szinekdoché, a *mint a jég* hasonlat."
+      },
+      {
+        "q": "Melyik mondatban van metonímia?",
+        "options": [
+          "Szívem egy jéghideg jégcsap.",
+          "Olyan fehér, mint a friss hó.",
+          "Egész délután Aranyt olvastam.",
+          "Bús, borongós, bánatos őszi éj."
+        ],
+        "answer": 2,
+        "explain": "A szerző neve a műveit jelöli (szerző–mű érintkezés) → metonímia. Az első metafora, a második hasonlat, a negyedik alliteráció."
+      },
+      {
+        "q": "Mi különbözteti meg az allegóriát a szimbólumtól?",
+        "options": [
+          "Az allegória egyetlen szó, a szimbólum egész képsor.",
+          "Az allegória pontosan megfejthető, a szimbólum többértelmű.",
+          "A szimbólum csak vallási jelkép, az allegória bármi lehet.",
+          "Az allegória prózai, a szimbólum mindig verses forma."
+        ],
+        "answer": 1,
+        "explain": "Az allegória pontról pontra megfejthető (hajó = állam), a szimbólum sokértelmű és önmagát is jelenti (Ady *Ugar*-képe)."
+      },
+      {
+        "q": "Melyik fokozás?",
+        "options": [
+          "kért, könyörgött, követelt",
+          "alma, körte, barack, szilva",
+          "Este van, este van",
+          "Nem nagy, nem kicsi, éppen jó"
+        ],
+        "answer": 0,
+        "explain": "A *kért – könyörgött – követelt* sorban erősödik a jelentés intenzitása → fokozás (ráadásul alliteráció is). A második halmozás, a harmadik ismétlés, a negyedik tagadó párhuzam."
+      },
+      {
+        "q": "Melyik szó hangulatfestő?",
+        "options": [
+          "csörömpöl",
+          "kukorékol",
+          "totyog",
+          "brummog"
+        ],
+        "answer": 2,
+        "explain": "A *totyog* mozgást fest hangalakjával, nem hangot utánoz. A többi hangutánzó szó."
+      },
+      {
+        "q": "Melyik mondat nominális stílusú?",
+        "options": [
+          "Felkapta a kabátját, és gyorsan elrohant.",
+          "Siess, mert mindjárt elmegy a busz!",
+          "Megállt, körülnézett, majd továbbindult.",
+          "Késő ősz. Ködös reggel, néptelen utca."
+        ],
+        "answer": 3,
+        "explain": "Névszók (főnevek, melléknevek) túlsúlya, ige nélküli mondatok → nominális, állapotszerű, leíró stílus. A többi igei (verbális)."
+      },
+      {
+        "q": "Mi a költői kérdés?",
+        "options": [
+          "Olyan kérdés, amelyre a szöveg később választ ad.",
+          "Kérdő mondat, amely mindig a vers végén áll.",
+          "Kérdőszó nélküli, igennel vagy nemmel felelhető kérdés.",
+          "Választ nem váró kérdés, amely állítást nyomatékosít."
+        ],
+        "answer": 3,
+        "explain": "A költői (szónoki) kérdés alakzat: formája kérdés, funkciója állítás vagy érzelemkifejezés (*Ki tudja ezt megmondani?* = senki)."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Nevezd meg a kiemelt szóképeket!\n\na) *A város **szíve** a főtér.*\nb) *Fáradt volt, **mint egy hajnalig dolgozó pék**.*\nc) *Megittak **egy üveggel**.*\nd) *A **nap mosolygott** az égen.*\ne) *A hegedű **bársonyos** hangja betöltötte a termet.*",
+        "hints": [
+          "Először keresd a viszonyító szavakat (mint, akár, -ként).",
+          "A *c)* mondatban a tartó jelöli a tartalmat – ez érintkezés, nem hasonlóság.",
+          "Az *e)* példában tapintási és hallási érzet találkozik."
+        ],
+        "solution": "a) **metafora** (hasonlóság: a központi, éltető rész – egyszerű metafora, a köznyelvben is élő kép).\nb) **hasonlat** (*mint*).\nc) **metonímia** (tartó – tartalom: az üveg a benne lévő italt jelöli).\nd) **megszemélyesítés** (emberi cselekvés: *mosolygott*).\ne) **szinesztézia** (tapintás – *bársonyos* – és hallás – *hang*)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Milyen alakzat van az alábbi (saját) mondatokban?\n\na) *Vártam, vártam, vártam – de nem jött.*\nb) *Fáradt volt, éhes volt, fázott, és mindene fájt.*\nc) *Fent ragyogó ég, lent sötét, néma víz.*\nd) *Mit ér a szó, ha nincs, aki meghallja?*\ne) *Kopogott, dörömbölt, végül teljes erejéből verte az ajtót.*",
+        "hints": [
+          "Az a) és a b) közti különbség: ugyanaz a szó ismétlődik, vagy különböző elemek sorakoznak?",
+          "A c) mondat két fele egymás ellentétpárja (fent–lent, ragyogó–sötét).",
+          "Az e) mondatban erősödik a cselekvés."
+        ],
+        "solution": "a) **ismétlés** (a várakozás hosszát, a türelmetlenséget érzékelteti).\nb) **halmozás** (állítmányok felsorolása – a rossz állapot teljességét mutatja).\nc) **ellentét** (és **párhuzam**: azonos szerkezetű tagmondatok).\nd) **költői kérdés** (állítás: a szó semmit sem ér hallgató nélkül).\ne) **fokozás** (*kopogott → dörömbölt → teljes erejéből verte*)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Olvasd el a (saját) szövegrészletet, és gyűjts ki belőle egy hasonlatot, egy megszemélyesítést, egy szinesztéziát és egy alakzatot! Mindegyiknél írd le egy mondatban a hatását!\n\n*„Az alkony lassan lépkedett le a dombról. A nádas suttogott, a víz ezüstös csendje úgy feküdt a tavon, mint egy kiterített selyemkendő. Sötétedett, hűvösödött, elnémult minden.”*",
+        "hints": [
+          "A hasonlatot a *mint* jelzi.",
+          "Megszemélyesítés: ki vagy mi végez emberi cselekvést? (*lépkedett, suttogott*)",
+          "Az *ezüstös csend* két érzékterületet kapcsol össze; a záró mondat igéit nézd meg alakzatként."
+        ],
+        "solution": "- **Hasonlat:** *úgy feküdt a tavon, mint egy kiterített selyemkendő* – a víz simaságát, finomságát, mozdulatlanságát teszi érzékletessé.\n- **Megszemélyesítés:** *Az alkony lassan lépkedett le a dombról* (vagy: *a nádas suttogott*) – az esteledés folyamata élővé, fokozatossá, szinte megfigyelhető mozgássá válik.\n- **Szinesztézia:** *ezüstös csendje* – a látás (*ezüstös*) és a hallás (*csend*) összekapcsolása; a nyugalom egyszerre látvány és hangulat.\n- **Alakzat:** *Sötétedett, hűvösödött, elnémult minden* – **halmozás** (igei állítmányok), amely a fokozatos elcsendesedést zárja le (fokozásként is értelmezhető: a sor a teljes némaságban csúcsosodik ki).\n\nÖsszegzés: a képek egységes, csendes, meditatív esti hangulatot teremtenek – ez az impresszionista tájleírás jellemzője."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Alakítsd át a nominális stílusú (saját) szöveget verbális stílusúvá, majd írd le két mondatban, hogyan változott a hatás!\n\n*„Hajnal. Üres peron, hideg szél, a hangosbemondó recsegése. A vonat késése: negyven perc. Általános fásultság.”*",
+        "hints": [
+          "A főnevekből képezz igét: *hajnal → hajnalodik*, *késés → késik*.",
+          "Adj alanyt és cselekvést a mondatoknak (ki, mi csinál mit?).",
+          "A hatásnál a „pillanatkép” és a „történés” szembeállításában gondolkodj."
+        ],
+        "solution": "Egy lehetséges megoldás: *„Hajnalodik. A peron kiürült, hidegen fúj a szél, recseg a hangosbemondó. A vonat negyven percet késik. Mindenki fásultan várakozik.”*\n\n**Hatás:** a nominális változat állóképszerű, tömör, leíró – mintha egy fényképet vagy egy jegyzetet olvasnánk, és a hiányzó igék a mozdulatlanságot, a várakozás tehetetlenségét is kifejezik. A verbális változat élénkebb, folyamatszerű, elbeszélő jellegű: itt történik valami, megjelennek a cselekvők (a szél, a hangosbemondó, az emberek)."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat. Olvasd el a versszakot!\n\n> Elvadult tájon gázolok:\n> Ős, buja földön dudva, muhar.\n> Ezt a vad mezőt ismerem,\n> Ez a magyar Ugar.\n— Ady Endre: A magyar Ugaron (Új versek, 1906)\n\na) Milyen szóképpé válik a versben az *Ugar*? Húzd alá a jó választ: **hasonlat – metonímia – szimbólum** (1 pont)\nb) Indokold a válaszod egy mondatban! (1 pont)\nc) Melyik alakzat figyelhető meg az *Ezt a vad mezőt… / Ez a magyar Ugar* sorokban? (1 pont)\nd) Milyen hangulatot keltenek a 2. sor főnevei (*dudva, muhar*)? Válaszolj egy mondatban! (1 pont)",
+        "hints": [
+          "Az ugar szó szerint megműveletlen, parlagon hagyott föld – de a versben a magyar tájhoz, a magyarsághoz is kapcsolódik, és ezt nem lehet egyetlen jelentésre leszűkíteni.",
+          "Nézd meg a két sor elejét: mi ismétlődik?",
+          "A *dudva, muhar* gyomnövények; gondolj arra, mit jelent, ha egy földet gaz ver fel."
+        ],
+        "solution": "a) **szimbólum**.\n\nb) Az *Ugar* egyszerre valóságos táj (megműveletlen föld) és az elmaradott, parlagon hagyott, lehetőségeit nem kihasználó Magyarország jelképe; jelentése nyitott, többrétegű, nem pontról pontra megfejthető – ezért nem allegória, hanem szimbólum. (A nagybetű is jelzi, hogy a szó túlmutat önmagán.)\n\nc) **Ismétlés / anafora jellegű ismétlés**: a mutató névmás (*Ezt – Ez*) visszatér a sorok elején; a hangsúlyos rámutatás az azonosítást (*vad mező = magyar Ugar*) nyomatékosítja. (Elfogadható még: **párhuzam**.)\n\nd) A gyomnövények (*dudva, muhar*) a burjánzó, rendezetlen, elhanyagolt, nyomasztó vadság hangulatát keltik – a termékeny (*buja*) föld haszontalanul hever.\n\nÉrtékelési tipp: az a) és a c) részben a pontos szakszó ér pontot; a b) és d) részben a szövegre épülő, egész mondatos indoklás."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Írj 6–8 mondatos elemző bekezdést a következő (saját) prózaversről! Mutass be legalább **két szóképet és két alakzatot**, és magyarázd meg, hogyan szolgálják a szöveg hangulatát!\n\n*„Ősz van. Ballagnak a percek a kihűlt utcán, a lámpák sárga sóhaja megreszket a ködben. Hol vagy, nyár? Hol vannak a hosszú, forró, zajos esték? Csak a szél jár, csak a szél kopog, csak a szél emlékszik.”*",
+        "hints": [
+          "Szóképek: *ballagnak a percek* (és a *ballag* hangulatfestő!), *a lámpák sárga sóhaja* (két kép is van benne).",
+          "Alakzatok: a *Hol…? Hol…?* és a *csak a szél… csak a szél…* sorok; a *hosszú, forró, zajos* felsorolás.",
+          "A bekezdés gondolatmenete: hangulat megnevezése → eszközök idézettel → funkció → összegzés."
+        ],
+        "solution": "Mintamegoldás: *A szöveg az elmúlás miatti melankolikus, sóvárgó hangulatot teremt. Az első kép, a „ballagnak a percek”, **megszemélyesítés**: az idő lassú, kimért járása emberi mozgásként jelenik meg, a „ballag” **hangulatfestő** igéje pedig hangalakjával is a vontatottságot érzékelteti. „A lámpák sárga sóhaja” egyszerre **megszemélyesítés** (a lámpa sóhajt) és **szinesztézia** (a látvány – sárga – és a hang – sóhaj – összekapcsolása), így a fény is a szomorúság kifejezőjévé válik. A „Hol vagy, nyár? Hol vannak…?” kérdések **költői kérdések** és egyben **megszólítás**: a beszélő tudja, hogy a nyár nem tér vissza, kérdése a hiány fájdalmát fejezi ki. A „hosszú, forró, zajos” **halmozás** a nyári esték gazdagságát idézi meg, éles ellentétben a kihűlt, ködös jelennel. A zárómondat háromszoros **anaforája** („csak a szél…”) a magányt és a kiüresedést nyomatékosítja: az emberi világból egyedül a szél maradt. Az eszközök együtt az ősz és a nyár, a jelen és a múlt ellentétére épülő elégikus hangulatot erősítik.*\n\nÉrtékelés: eszközönként a pontos megnevezés + idézet + funkció együtt ad teljes pontot; a bekezdés legyen összefüggő, ne felsorolás."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Szókép vagy alakzat?",
+      "back": "Szókép: jelentésátvitel (metafora, metonímia…). Alakzat: a szavak elrendezése hoz létre hatást (ismétlés, halmozás, ellentét, költői kérdés…)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hasonlat",
+      "back": "Kitett összevetés viszonyító elemmel (mint, akár, mintha, -ként): „Lassan hervadni el, mint a virág” (Petőfi)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Teljes és egyszerű metafora",
+      "back": "Teljes: mindkét tag szerepel (Az élet: utazás). Egyszerű: csak a képi tag áll, a fogalmit ki kell találni (a hó a bérci tetőn → ősz haj)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Megszemélyesítés",
+      "back": "Élettelen vagy elvont dolog emberi tulajdonsággal, cselekvéssel: a szél fütyül, az idő rohan."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szinesztézia",
+      "back": "Különböző érzékterületek összekapcsolása: meleg szín, éles hang, ezüstös csend. A szimbolizmus, impresszionizmus kedvelt eszköze."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Metonímia",
+      "back": "Névátvitel érintkezés alapján: hely–lakók (a ház elcsendesedett), szerző–mű (Jókait olvasok), tartó–tartalom (megivott egy pohárral)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szinekdoché",
+      "back": "Rész–egész, faj–nem csere (a metonímia fajtája): száz vitorla = száz hajó; nincs fedél a feje fölött."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Allegória",
+      "back": "Végigvitt, kifejtett metafora (képsor), pontról pontra megfejthető második jelentéssel: a viharban hánykódó hajó = az állam (Horatius)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szimbólum",
+      "back": "Érzékletes kép, amely önmagát is jelenti, de tágabb, többértelmű tartalmat hordoz: Ady Ugar-képe a magyar elmaradottság jelképe."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Halmozás vs. fokozás",
+      "back": "Halmozás: azonos súlyú elemek felsorolása. Fokozás: egyre erősebb jelentésű elemek (suttog, beszél, kiabál)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hangutánzó és hangulatfestő szó",
+      "back": "Hangutánzó: hangot idéz (csobog, kukorékol). Hangulatfestő: mozgást, látványt fest (ballag, totyog, cammog)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Verbális – nominális stílus; körmondat",
+      "back": "Verbális: igei, dinamikus. Nominális: névszói, állapotszerű, leíró. Körmondat: hosszú, feszültséget keltő és feloldó, ünnepélyes mondat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Előadásvázlatok a Stilisztika c. tantárgyból (II. Rákóczi Ferenc Kárpátaljai Magyar Főiskola, 2020) – szóképek, metonímia típusai, allegória, szimbólum, hangutánzás/hangfestés",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/stilisztika_eloadasvazlatok_web.pdf"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei (Project Gutenberg) – az Egy gondolat bánt engemet… és a Szeptember végén szövege",
+      "url": "https://www.gutenberg.org/ebooks/41504"
+    },
+    {
+      "title": "IntraText – Petőfi Sándor: Szeptember végén (Koltó, 1847. szeptember)",
+      "url": "https://www.intratext.com/IXT/HUN0169/_PIG.HTM"
+    },
+    {
+      "title": "Ady Endre: A magyar Ugaron – eredeti szöveg (Visegrad Literature)",
+      "url": "https://www.visegradliterature.net/works/hu/Ady_Endre-1877/A_magyar_Ugaron/en/1837-The_magyar_fallow"
+    },
+    {
+      "title": "Petőfi Sándor összes költeményei – 1846 (MEK): Egy gondolat bánt engemet…",
+      "url": "https://mek.oszk.hu/01000/01006/html/vs184607.htm"
+    }
+  ],
+  "unverified": [
+    "A hangszimbolikai általánosítások (mély–magas magánhangzók hangulata) a tankönyvi hagyományt követik; a forrás csak a hangutánzó/hangfestő szavakat tárgyalja."
+  ],
+  "minutes": 42,
+  "oneMinute": [
+    "A szókép jelentésátvitel, az alakzat a szavak elrendezésén alapul.",
+    "A hasonlatban van viszonyítószó (mint, akár); a metafora hasonlóság alapján nevez meg.",
+    "A metonímia érintkezésen alapul, a szinekdoché rész–egész cseréje.",
+    "Az allegória pontosan megfejthető képsor, a szimbólum nyitott, többértelmű jelkép.",
+    "Az érettségin az eszköz hatását is meg kell fogalmaznod, nem elég a neve."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Válaszd ki az eszközt – és magyarázd",
+      "text": "Az I. feladatlap irodalmi részében rendszeres, hogy egy kiemelt versrészlethez a megadott listából kell szóképet vagy alakzatot választani. A II. feladatlapon és a szóbelin nem a címke, hanem az eszköz **funkciójának** magyarázata ér pontot."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Hasonlít vagy összetartozik?",
+      "text": "- Van viszonyítószó (*mint, akár, mintha*) → **hasonlat**.\n- Hasonlóság alapján nevez meg → **metafora**.\n- Valóságos összetartozás (hely–lakók, szerző–mű) → **metonímia**."
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Még – már: ellentét és párhuzam",
+      "text": "> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n> De látod amottan a téli világot?\n> Már hó takará el a bérci tetőt.\n— Petőfi Sándor: Szeptember végén (1847)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Megszemélyesítés vagy szinesztézia?",
+      "text": "A *síró hegedűszó* emberi cselekvés → megszemélyesítés. A *meleg hang* két érzékterületet (tapintás + hallás) kapcsol össze → szinesztézia."
+    }
+  ]
+}

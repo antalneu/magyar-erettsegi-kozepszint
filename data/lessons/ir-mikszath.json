@@ -1,0 +1,407 @@
+{
+  "id": "ir-mikszath",
+  "title": "Mikszáth Kálmán",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Mikszáth Kálmán (1847–1910) pályáját, anekdotikus, kerülgető elbeszélésmódját, a palóc és tót novellák balladisztikus világát, valamint regényeit a romantika és a realizmus határán – középpontban a *Szent Péter esernyőjé*vel (1895). A lecke végére fel tudod ismerni a mikszáthi elbeszélő jegyeit egy részletben, és szóbeli tételben is bemutatod az életművet.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** szereplő–mű–szerző–műfaj táblázat (pl. 2024. május: Bede Anna – *Bede Anna tartozása* – novella), hibajavítás (2025. október: ki a „magyar Don Quijote” a *Beszterce ostromá*ban), szerző–mű párosítás (*Az a fekete folt*).\n- **Írásbeli II.:** novella vagy regényrészlet epikai műértelmezésre; esszében a hiedelem és valóság, a pénz, az elbeszélő szerepe témájában jó példa.\n- **Szóbeli:** kötelező szerző – tipikus tétel: *Mikszáth elbeszélésmódja: Szent Péter esernyője*.",
+    "prereq": [
+      "ir-realizmus",
+      "ir-jokai"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "anekdota",
+      "def": "Rövid, szájhagyományban is terjedő, csattanós, gyakran humoros történet egy (valós vagy annak tartott) személyről vagy esetről. A 19. századi magyar nemesi és paraszti kultúra kedvelt műfaja; Mikszáth mestere volt, és sok anekdotáját novellává, sőt regénnyé bővítette."
+    },
+    {
+      "term": "anekdotikus elbeszélésmód",
+      "def": "Az elbeszélő úgy adja elő a történetet, mintha egy társaságban mesélné: élőszerű, csevegő hang, kitérők, apró epizódok láncolata, poénra kihegyezett jelenetek. Mikszáth regényei is anekdoták füzéréből épülnek."
+    },
+    {
+      "term": "kerülgető (digresszív) elbeszélés",
+      "def": "Az elbeszélő látszólag mellékes részletekbe, kitérőkbe téved, és csak később derül ki ezek jelentősége a szereplők megértéséhez. Mikszáth jellegzetes eljárása."
+    },
+    {
+      "term": "elbeszélői kiszólás",
+      "def": "Az elbeszélő közvetlenül az olvasóhoz fordul, kommentál, ironizál, véleményt mond. Mikszáthnál bizalmas, cinkos kapcsolatot teremt az olvasóval."
+    },
+    {
+      "term": "balladisztikus novella",
+      "def": "A ballada jegyeit mutató elbeszélés: tragikus sors, sűrített, kihagyásos előadás, homály és sejtetés, drámai fordulatok, gyakran népi hiedelemvilág. Mikszáth tót és palóc novellái közül több ilyen (pl. *Az a fekete folt*). Vö. Arany balladái: [[ir-arany]]."
+    },
+    {
+      "term": "irónia, humor",
+      "def": "Az irónia a mondott és a gondolt jelentés eltérése, finom gúny; a humor megértő, derűs nevetés. Mikszáth a szereplőit iróniával, de gyakran együttérzéssel ábrázolja."
+    },
+    {
+      "term": "dzsentri",
+      "def": "A 19. század második felében elszegényedő, de rangjához, úri életmódjához és kiváltságaihoz ragaszkodó közép- és kisnemesség. Mikszáth kései regényei (*Gavallérok*, *Új Zrínyiász*, *A Noszty fiú esete Tóth Marival*) bírálják."
+    },
+    {
+      "term": "hiedelem és valóság",
+      "def": "Mikszáth kedvelt témája: a nép (vagy a közösség) csodának, természetfölötti jelnek vél egy véletlen eseményt. Az elbeszélő a hiedelmet humorral, iróniával kezeli, de tiszteli a hit erejét (pl. a „Szent Péter esernyője” legendája)."
+    },
+    {
+      "term": "különc hős",
+      "def": "A közösségből kilógó, rögeszmés, a valóságtól elszakadt szereplő (pl. Gregorics Pál, gróf Pongrácz István, a „magyar Don Quijote”)."
+    },
+    {
+      "term": "átmenet romantika és realizmus között",
+      "def": "Mikszáth művei romantikus elemeket (csoda, véletlen, idill, szerencsés fordulat) és realista társadalomrajzot (falu, kisváros, dzsentri, pénz, hivatal) egyaránt tartalmaznak. Lásd: [[ir-realizmus]]."
+    }
+  ],
+  "method": "**Így dolgozz egy Mikszáth-művel:**\n\n1. **Helyezd el a pályán.** *Korai sikertelen évek* (1870-es évek), *áttörés a novellákkal* (*A tót atyafiak* 1881, *A jó palócok* 1882) – *nagy regények és politikai pálya* (1887-től képviselő; *Szent Péter esernyője* 1895, *Beszterce ostroma*, *Gavallérok*, *Új Zrínyiász*, *Különös házasság* 1900) – *kései, kritikusabb regények* (*A Noszty fiú esete Tóth Marival* 1908, *A fekete város*).\n2. **Figyeld az elbeszélőt!** Ki mesél? Hol szól ki az olvasóhoz? Hol kalandozik el, és miért? Hol ironikus, hol együttérző?\n3. **Keresd az anekdotát:** milyen kis történetek, csattanók láncolatából épül a mű? Mi a csattanó?\n4. **Hiedelem és valóság:** mi az, amit a szereplők csodának látnak, és mi a „valódi” magyarázat? Hogyan viszonyul ehhez az elbeszélő?\n5. **Társadalomrajz:** milyen közösség jelenik meg (palóc falu, tót pásztorvilág, felvidéki kisváros, dzsentri vármegye)? Mit bírál a szöveg?\n6. **Novellánál:** figyeld a balladisztikus jegyeket (sűrítés, kihagyás, tragikus fordulat, népi hiedelem, természeti képek).\n7. **Fogalmazz tézist** (pl. „A *Szent Péter esernyőjé*ben a véletlenek láncolata a gondviselés humoros, de megható képévé válik”), és támaszd alá jelenetekkel.\n\n**Szóbeli tételnél:** pályakép (Szklabonya, palóc vidék, Szeged, országos siker, képviselő) → az elbeszélésmód jellemzői → egy novella röviden (pl. *Bede Anna tartozása* vagy *Az a fekete folt*) → *Szent Péter esernyője* részletesen (két szál, esernyő mint összekötő, csoda és valóság, a fordulat) → összegzés: romantika és realizmus határán. Lásd: [[sz-szobeli]], [[sz-muertelmezo-epika]].",
+  "examples": [
+    {
+      "title": "1. Táblázat: szereplő, mű, műfaj",
+      "task": "Töltsd ki: Bélyi János, Bede Anna, Olej Tamás (a bacsa), gróf Pongrácz István, Noszty Feri – melyik Mikszáth-mű szereplője, és mi a műfaja?",
+      "solution": "- Bélyi János – *Szent Péter esernyője* – regény (a glogovai pap)\n- Bede Anna – *Bede Anna tartozása* – novella (*A jó palócok*)\n- Olej Tamás – *Az a fekete folt* – novella (*A tót atyafiak*)\n- gróf Pongrácz István – *Beszterce ostroma* – regény (a „magyar Don Quijote”)\n- Noszty Feri – *A Noszty fiú esete Tóth Marival* – regény\n\n*Tipp:* a novellák a két nagy novelláskötetből (1881, 1882), a regények 1895 utániak."
+    },
+    {
+      "title": "2. Balladisztikus novella: Az a fekete folt",
+      "task": "Milyen balladai jegyeket találsz *Az a fekete folt* történetében? (Olej Tamás bacsa lányát, Anikát elcsábítja az uraság, a herceg; a bacsa felgyújtja az esztenát, majd eltűnik az erdőben.)",
+      "solution": "**Balladai jegyek:**\n\n- **Tragikus téma:** a szegény pásztor és lánya kiszolgáltatottsága a hatalmas úrral szemben; a becsület elvesztése.\n- **Sűrítés, kihagyás:** a döntő események (Anika távozása, a bacsa tette) nagyrészt nem a szemünk előtt történnek, jelekből, utalásokból következtetünk rájuk.\n- **Drámai, végzetszerű fordulat:** a bacsa nem fogadja el a „vételárat”, felgyújtja az esztenát, és eltűnik.\n- **Jelképes zárókép:** a felégett hely, a fekete folt, ahol nem nő többé semmi – a megtört élet és a meg nem bocsátott bűn emlékjele.\n\nA novella így a népballadák (és Arany balladái) világát idézi prózában."
+    },
+    {
+      "title": "3. Az elbeszélő a Szent Péter esernyőjében",
+      "task": "Értelmezd: hogyan viszonyul az elbeszélő a glogovaiak „csodájához”?",
+      "solution": "A glogovaiak úgy hiszik, hogy Szent Péter maga borította az esernyőt a pap kishúgára, Veronkára. Az olvasó azonban tudja (illetve később megtudja), hogy az esernyőt egy arra járó öreg zsidó ember, egy ócskás hagyta ott. Az elbeszélő **ironikusan** mutatja be a hiedelem keletkezését és terjedését (a falu meggazdagodik, a papnak megjavul a sorsa), de **nem gúnyolja ki** a hívő embereket: a „csoda” jó hatású, és a regény végén a véletlenek láncolata valóban boldogságot hoz. Az elbeszélő így egyszerre leleplező (realista) és megértő, idillt teremtő (romantikus) – ez a mikszáthi hang lényege."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Mikszáthot romantikus regényírónak nevezni, mint Jókait.",
+      "fix": "Mikszáth **átmenetet** jelent: vannak romantikus elemei (csoda, véletlen, idill), de társadalomrajza, iróniája és dzsentribírálata a **realizmus** felé mutat."
+    },
+    {
+      "mistake": "A *Beszterce ostroma* „magyar Don Quijotéját” más regényhőssel azonosítani.",
+      "fix": "A „magyar Don Quijote” **gróf Pongrácz István**, aki Nedec várában középkori főúrként él, és valódi hadjáratot indít Beszterce városa ellen."
+    },
+    {
+      "mistake": "A *Szent Péter esernyőjé*ben azt hinni, hogy Gyuri megtalálja a bankjegyzéket.",
+      "fix": "Az esernyő nyelét közben ezüstre cserélték, a régi fanyelet elégették, így a pénzre szóló irat elveszett. Gyuri nem kapja meg az örökséget, de rájön, hogy Veronkát önmagáért szereti – a „csoda” így mégis megtörténik."
+    },
+    {
+      "mistake": "*A tót atyafiak* és *A jó palócok* összekeverése.",
+      "fix": "*A tót atyafiak* (1881) a felvidéki szlovák (tót) hegyvidék világa (pl. *Az a fekete folt*); *A jó palócok* (1882) a palóc vidéké (pl. *A néhai bárány*, *Bede Anna tartozása*)."
+    },
+    {
+      "mistake": "Mikszáth születési évét 1849-re tenni.",
+      "fix": "**1847. január 16.**, Szklabonya (Nógrád vármegye). Halála: **1910. május 28.**, Budapest – röviddel írói jubileuma után."
+    }
+  ],
+  "summary": [
+    "Mikszáth Kálmán 1847. január 16-án született Szklabonyán, a palóc vidéken, kisnemesi családban; 1910. május 28-án halt meg Budapesten.",
+    "Hosszú, sikertelen kezdés után a *Szegedi Napló* munkatársaként vált ismertté (1878-tól), országos sikert *A tót atyafiak* (1881) és *A jó palócok* (1882) hozott.",
+    "Felesége Mauks Ilona: 1873-ban titokban házasodtak össze, a nyomor miatt (Mikszáth kezdeményezésére) elváltak, majd 1882-ben újra összeházasodtak.",
+    "1887-től országgyűlési képviselő; politikai karcolatai, anekdotái is ismertek voltak.",
+    "Elbeszélésmódja anekdotikus, kerülgető, kiszólásokkal teli; az elbeszélő ironikus, de megértő.",
+    "Novellái gyakran balladisztikusak (tragikus sors, sűrítés, hiedelemvilág).",
+    "A *Szent Péter esernyője* (1895) két szálat köt össze az esernyő révén; a csoda és a valóság, a pénz és a szerelem ellentétét humorral oldja fel.",
+    "Kései regényei (*Új Zrínyiász*, *Különös házasság*, *A Noszty fiú esete Tóth Marival*) a dzsentri és a korrupt hatalom kritikái – Mikszáth a romantika és a realizmus határán áll."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik novelláskötettel lett országosan ismert Mikszáth 1881-ben?",
+        "options": [
+          "A jó palócok",
+          "Urak és parasztok",
+          "Gavallérok",
+          "A tót atyafiak"
+        ],
+        "answer": 3,
+        "explain": "*A tót atyafiak* 1881-ben, *A jó palócok* 1882-ben jelent meg – e két kötet hozta meg az áttörést."
+      },
+      {
+        "q": "Ki borította a legenda szerint az esernyőt Veronkára a glogovaiak hite szerint?",
+        "options": [
+          "Gregorics Pál",
+          "Szent Péter",
+          "Wibra György",
+          "Bélyi János"
+        ],
+        "answer": 1,
+        "explain": "A falu úgy hiszi, Szent Péter védte meg a gyermeket a vihartól – valójában egy arra járó öreg ócskás hagyta ott a piros esernyőt."
+      },
+      {
+        "q": "Ki a „magyar Don Quijote” Mikszáth regényében?",
+        "options": [
+          "Noszty Feri",
+          "Katánghy Menyhért",
+          "Pongrácz István",
+          "Gregorics Pál"
+        ],
+        "answer": 2,
+        "explain": "A *Beszterce ostroma* hőse, gróf Pongrácz István a középkori lovagvilágban él, és hadjáratot indít Beszterce ellen. Katánghy Menyhért a *Két választás Magyarországon* korrupt politikusa, Noszty Feri a *Noszty fiú* hőse."
+      },
+      {
+        "q": "Mi Bede Anna „tartozása”?",
+        "options": [
+          "Börtönbüntetés, amelyet halála után húga töltene le",
+          "Kölcsönpénz, amellyel a falu boltosának tartozott",
+          "Adóhátralék, amelyet a vármegye hajtott be rajta",
+          "Egy elveszett bárány ára, amelyet meg kellett fizetnie"
+        ],
+        "answer": 0,
+        "explain": "Bede Annát orgazdaság miatt elítélték, de meghalt; húga, Erzsi jelentkezik, hogy letöltse a büntetést. A bíró közli: Anna ártatlan volt – a család ezt eddig is tudta."
+      },
+      {
+        "q": "Melyik elbeszélői eljárás NEM jellemző Mikszáthra?",
+        "options": [
+          "olvasóhoz forduló kiszólások",
+          "szenvtelen, tárgyilagos előadás",
+          "anekdoták egymásba fűzése",
+          "kerülgető, kitérő elbeszélés"
+        ],
+        "answer": 1,
+        "explain": "Mikszáth elbeszélője személyes, kommentáló, ironikus – a szenvtelen, tárgyilagos előadás (pl. Flaubert) nem az ő módszere."
+      },
+      {
+        "q": "Miért nem kapja meg Wibra Gyuri az örökséget?",
+        "options": [
+          "Mert Gregorics rokonai pert indítottak, és megnyerték",
+          "Mert Veronka visszautasította a házassági ajánlatát",
+          "Mert a bank, amelyben a pénz volt, közben csődbe ment",
+          "Mert az esernyő régi nyelét az irattal együtt elégették"
+        ],
+        "answer": 3,
+        "explain": "A glogovaiak ezüstnyelet csináltattak az esernyőre, a régi fanyelet elégették – így a pénzre szóló irat elveszett."
+      },
+      {
+        "q": "Melyik mű NEM Mikszáthé?",
+        "options": [
+          "Rab Ráby",
+          "Új Zrínyiász",
+          "Különös házasság",
+          "A Noszty fiú esete Tóth Marival"
+        ],
+        "answer": 0,
+        "explain": "A *Rab Ráby* (1879) Jókai regénye. A többi Mikszáth-mű: *Új Zrínyiász* (1898), *Különös házasság* (1900), *A Noszty fiú esete Tóth Marival* (1908)."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a műfajjal és a kötettel/évvel! *A néhai bárány*, *Az a fekete folt*, *Szent Péter esernyője*, *A Noszty fiú esete Tóth Marival*. Lehetőségek: novella (*A tót atyafiak*, 1881), novella (*A jó palócok*, 1882), regény (1895), regény (1908).",
+        "hints": [
+          "A tót novellák a hegyvidéki pásztorvilágról szólnak.",
+          "A dzsentribíráló Noszty-regény a pálya végén készült."
+        ],
+        "solution": "- *A néhai bárány* – novella, *A jó palócok* (1882)\n- *Az a fekete folt* – novella, *A tót atyafiak* (1881)\n- *Szent Péter esernyője* – regény (1895)\n- *A Noszty fiú esete Tóth Marival* – regény (1908)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? a) Mikszáth Szklabonyán született. b) A *Szent Péter esernyője* főszereplője, Bélyi János a glogovai pap. c) Mikszáth Jókai Mór iskolatársa volt Pápán. d) Mikszáth 1887-től országgyűlési képviselő volt. e) *A jó palócok* 1890-ben jelent meg.",
+        "hints": [
+          "Mikszáth egy nemzedékkel fiatalabb Jókainál.",
+          "A két nagy novelláskötet egymást követő években jelent meg."
+        ],
+        "solution": "a) Igaz. b) Igaz. c) Hamis – Petőfi volt Jókai pápai iskolatársa; Mikszáth 1847-ben született, Selmecbányán tanult. d) Igaz. e) Hamis – 1882-ben."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban a *Szent Péter esernyője* szerkezetét: milyen két történetszálat köt össze az esernyő?",
+        "hints": [
+          "Egyik szál: Glogova, a szegény pap és kishúga.",
+          "Másik szál: Besztercebánya, Gregorics Pál és fia, Wibra Gyuri."
+        ],
+        "solution": "**Mintamegoldás:** A regény (1895) két szálon fut. Az első Glogován játszódik: a fiatal pap, Bélyi János a szegény plébániára érkezik, ahová anyja halála után kétéves kishúgát, Veronkát hozzák. Vihar idején egy rongyos piros esernyő védi meg a gyermeket, és a falu Szent Péter csodájának tartja – ettől kezdve a pap és a falu sorsa jobbra fordul. A második szál visszatekintés Besztercebányára: a különc Gregorics Pál törvénytelen fiát, Wibra Gyurit akarja örököséül, ezért vagyonát pénzzé teszi, és a bankjegyzéket – feltehetően – esernyője nyelébe rejti; az esernyőtől sosem válik meg. Halála után a rokonok semmit sem találnak, Gyuri pedig az esernyő nyomába ered. A két szál Glogován fut össze: Gyuri megismeri Veronkát. Az esernyő így a regény szerkezeti összekötő eleme és a véletlen, a „gondviselés” jelképe."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze Jókai és Mikszáth elbeszélésmódját 6–8 mondatban!",
+        "hints": [
+          "Hőstípusok: eszményítés vagy ironikus ábrázolás?",
+          "Elbeszélő: mindentudó, pátoszos – vagy csevegő, anekdotázó, kiszóló?"
+        ],
+        "solution": "**Mintamegoldás:** Mindkét író mindentudó, kommentáló elbeszélőt alkalmaz, és él az anekdotával. Jókai azonban romantikus: eszményít, éles ellentétekben (jó – gonosz) gondolkodik, cselekménye kalandos, a pátosz és a nagy érzelmek uralják. Mikszáth elbeszélője csevegőbb, kerülgetőbb, gyakrabban szól ki az olvasóhoz, és ironikusan, de megértően szemléli szereplőit. Mikszáth hősei hétköznapibbak vagy különcök, a falu, kisváros, vármegye mindennapjai jelennek meg. Jókainál a gonosz bűnhődik, a jó győz; Mikszáthnál a csoda gyakran véletlen, amelyet humor és kétely kísér. Mikszáth késői regényei a dzsentri kritikájában már egyértelműen realisták. Így Jókai a romantikus próza csúcsa, Mikszáth pedig átmenet a realizmus felé."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat (gyakorló):** *Mikszáth Kálmán elbeszélésmódja: Szent Péter esernyője.* Készíts 8–10 pontos vázlatot!",
+        "hints": [
+          "Pályakép röviden, majd az elbeszélésmód jellemzői (anekdota, kitérő, kiszólás, irónia).",
+          "A regény két szála, az esernyő szerepe, a fordulat a nyéllel.",
+          "Zárás: romantika és realizmus határán."
+        ],
+        "solution": "**Vázlat:**\n\n1. **Bevezetés:** Mikszáth (1847–1910), a palóc vidék szülötte, „a nagy palóc”; késői siker (1881–82), képviselő, anekdotázó.\n2. **Elbeszélésmód:** anekdotikus, kerülgető, kiszólásokkal; ironikus, de megértő elbeszélő.\n3. **Keletkezés:** 1895 – a pálya csúcsán; a regény a „csoda” és a valóság humoros összjátéka.\n4. **Első szál:** Glogova, Bélyi János, Veronka, a vihar, az esernyő; a legenda keletkezése és hatása (a falu fellendülése).\n5. **Második szál:** Gregorics Pál, a különc; a törvénytelen fiú, Wibra Gyuri; az örökség rejtélye.\n6. **Összefonódás:** Gyuri nyomoz, eljut Glogovára; Veronka és Gyuri szerelme; a kettős motiváció (pénz vagy szerelem?).\n7. **Fordulat:** az esernyő nyelét kicserélték, a régit elégették; az örökség elveszett – Gyuri mégis Veronkát választja.\n8. **Jelentés:** hiedelem és valóság; a véletlen mint gondviselés; a pénz helyett a szeretet értéke; idillikus zárás.\n9. **Romantika és realizmus:** romantikus csoda és idill, realista falu- és kisvárosrajz, ironikus társadalomkép.\n10. **Kitekintés:** novellák (*A jó palócok*), kritikusabb késői regények (*A Noszty fiú esete Tóth Marival*); Jókai mint elődje."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Epikai műértelmezés (gyakorló):** Olvasd el Mikszáth *Bede Anna tartozása* című novelláját (*A jó palócok*; közkincs, a MEK-en vagy a Gutenbergen elérhető), és írj 3 bekezdéses értelmezést a novella tragikus iróniájáról!",
+        "hints": [
+          "Mi a „tartozás” szó kettős jelentése (jogi büntetés – erkölcsi adósság)?",
+          "Figyeld a hivatali világ és a falusi család gondolkodásának ütközését.",
+          "Mi a novella csattanója, és miért megrendítő?"
+        ],
+        "solution": "**Lehetséges értelmezés vázlata:**\n\n1. **Alaphelyzet:** a bíróság végzést küld: Bede Annának orgazdaság miatt fél év börtönt kell letöltenie. Egy fiatal lány jelentkezik – de nem Anna, hanem húga, Erzsi. Anna meghalt, a család pedig úgy érzi, a tartozást „le kell róni”, ezért a húg jön helyette.\n2. **Ütközés és irónia:** a hivatal személytelen logikája (végzés, ítélet) és a falusi emberek becsületfelfogása (az adósságot meg kell fizetni, akár más által is) ütközik. Kiderül, hogy az ítélet tévedés volt: Anna ártatlan. A **tragikus irónia** abban áll, hogy a halott lány bűnhődött azért, amit nem követett el, és a család mégis kész lett volna újabb áldozatra.\n3. **Csattanó és jelentés:** a bíró üzenetére – Anna ártatlan volt – Erzsi csak annyit felel, hogy ezt ők eddig is tudták. A csattanó egyszerre megrendítő és vádoló: a nép erkölcsi tisztasága és kiszolgáltatottsága áll szemben a hivatal tévedésével. Mikszáth sűrített, balladisztikus előadása és visszafogott elbeszélői hangja teszi hatásossá a novellát.\n\n*Ellenőrizd:* tézis, szöveghelyek (a végzés, a lány érkezése, a csattanó), a balladai jelleg említése."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Mikszáth a **kiegyezés utáni** magyar társadalom írója. A gyors polgárosodás mellett tovább élt a vármegyei nemesi világ, a **dzsentri** elszegényedése, a választási korrupció és a hivatali visszaélések. Az irodalomban Jókai romantikája után a fiatalabb nemzedék a hétköznapi élet hitelesebb, ironikusabb ábrázolása felé fordult; Európában a **realizmus** volt a meghatározó irány ([[ir-realizmus]]).\n\nMikszáth a magyar anekdotikus próza hagyományából nőtt ki: az anekdota a nemesi és paraszti társalgás kedvelt műfaja volt. Ő ezt a hagyományt emelte nagy irodalommá, és egyúttal **ironikusan meg is kérdőjelezte**. Pályája a romantika (Jókai, [[ir-jokai]]) és a századfordulós modern próza (Krúdy, Móricz) közé esik.",
+    "career": "- **1847. január 16.:** születik Szklabonyán (Nógrád vármegye), a palóc vidéken, kisnemesi családban.\n- Középiskola **Selmecbányán**; jogot tanul Pesten; egy ideig vármegyei szolgálatban áll.\n- **1873:** titokban feleségül veszi **Mauks Ilonát**; a nélkülözés miatt Mikszáth kezdeményezésére 1875–76-ban elválnak.\n- **1874 körül:** Pestre költözik, újságíróként nehezen boldogul; első kötetei visszhangtalanok.\n- **1878:** a *Szegedi Napló* munkatársa – a szegedi nagy árvíz idején írt karcolatai hozzák az első sikert.\n- **1881:** *A tót atyafiak*; **1882:** *A jó palócok* – országos hírnév. **1882:** újra feleségül veszi Mauks Ilonát. A *Pesti Hírlap* munkatársa, parlamenti karcolatok.\n- **1887:** országgyűlési képviselő (a Szabadelvű Párt tagja; Illyefalva, 1892-től Fogaras).\n- **1890-es évek:** a nagy regények: *Szent Péter esernyője* (1895), *Beszterce ostroma* (1896), *Gavallérok* (1897), *Új Zrínyiász* (1898); *Két választás Magyarországon* (1896, 1899).\n- **1900:** *Különös házasság*; az Akadémia tiszteleti tagja.\n- **1908:** *A Noszty fiú esete Tóth Marival*; utolsó regénye, *A fekete város*, halála körül jelent meg (1908–1910 között folytatásokban).\n- **1910:** országos ünnepség írói jubileumán; **május 28-án** meghal Budapesten.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Az elbeszélő:** csevegő, kerülgető, kiszóló, ironikus, de együttérző. A történet sokszor anekdoták füzére; a kitérők később nyernek értelmet.\n- **Novellák (palóc és tót világ):** a nép érzelmi világa, babonái, tragikus sorsai, balladai sűrítés. *A néhai bárány*: egy áradás után eltűnt hozományos láda és egy kisbárány története – a tolvajt az eskü pillanatában köpönyege bélése (a bárány bőre) leplezi le; *Bede Anna tartozása*: a halott lány helyett húga jelentkezik a börtönbüntetésre – a bíró szerint Anna ártatlan volt; *Az a fekete folt*: a megcsalt becsületű bacsa felgyújtja az esztenát.\n- **Hiedelem és valóság:** a csoda gyakran véletlen; az elbeszélő mosolyog rajta, de tiszteli a hit erejét.\n- **Különc hősök:** Gregorics Pál, Pongrácz István – a valóságtól elszakadt, rögeszmés figurák, egyszerre komikusak és szánalomra méltók.\n- **Dzsentribírálat:** a kései regényekben (*Gavallérok*, *Új Zrínyiász*, *A Noszty fiú esete Tóth Marival*) a látszat, a pénzszerzés és a korrupció ironikus leleplezése.\n\n**Szent Péter esernyője (1895):**\n\n- **Szerkezet:** két szál, amelyet az esernyő köt össze (öt nagyobb részben); az első rész a legenda születése Glogován, a továbbiak a besztercebányai előzmény és Gyuri nyomozása.\n- **Szereplők:** Bélyi János pap, kishúga Veronka; Gregorics Pál, a különc; fia, Wibra György (Gyuri) ügyvéd; a Gregorics-rokonok.\n- **Fordulat:** Gyuri az esernyő miatt akarja elvenni Veronkát, de az esernyő régi nyelét – benne az irattal – már elégették. Gyuri rájön, hogy Veronkát önmagáért szereti.\n- **Jelentés:** a véletlen (a „csoda”) végül boldogságot hoz; a pénz helyett a szerelem győz. Romantikus idill és realista, ironikus falu- és kisvárosrajz egyszerre.",
+    "motifs": [
+      "esernyő (csoda, véletlen, összekötő elem)",
+      "csoda és babona",
+      "örökség, pénz",
+      "különc hős",
+      "palóc és tót falu",
+      "ballada: tűz, víz, áradás",
+      "dzsentri látszatélet",
+      "anekdota"
+    ],
+    "connections": "- **Jókai Mór** a nagy elődje; Mikszáth tisztelte, és megírta életrajzát ([[ir-jokai]]).\n- **Arany János** balladái – a balladisztikus novella előképei ([[ir-arany]]).\n- **Cervantes:** a *Beszterce ostroma* Pongrácz grófja a „magyar Don Quijote”.\n- **Realizmus:** az európai realista regény és Gárdonyi prózája ([[ir-realizmus]]).\n- **Utódok:** Krúdy Gyula és Móricz Zsigmond dzsentriábrázolása Mikszáth nyomán halad ([[ir-proza-20]]).\n- **Esszétéma:** hiedelem és valóság, a pénz szerepe, az elbeszélő mint „mesélő” – összevethető pl. Jókai mindentudó elbeszélőjével.",
+    "authors": [
+      "mikszath-kalman",
+      "jokai-mor"
+    ],
+    "works": [
+      "mikszath-kalman--a-tot-atyafiak",
+      "mikszath-kalman--a-jo-palocok",
+      "mikszath-kalman--az-a-fekete-folt",
+      "mikszath-kalman--a-nehai-barany",
+      "mikszath-kalman--bede-anna-tartozasa",
+      "mikszath-kalman--szent-peter-esernyoje",
+      "mikszath-kalman--beszterce-ostroma",
+      "mikszath-kalman--a-noszty-fiu-esete-toth-marival"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Mikszáth Kálmán születése és halála",
+      "back": "1847. január 16., Szklabonya – 1910. május 28., Budapest"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Mikszáth két áttörést hozó novelláskötete",
+      "back": "*A tót atyafiak* (1881), *A jó palócok* (1882)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Szent Péter esernyője* – év, műfaj",
+      "back": "1895; regény"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Szent Péter esernyője* – a két szál",
+      "back": "Glogova (Bélyi János, Veronka, a legenda) – Besztercebánya (Gregorics Pál, Wibra Gyuri, az örökség)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "A „magyar Don Quijote”",
+      "back": "gróf Pongrácz István – *Beszterce ostroma*"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Bede Anna",
+      "back": "*Bede Anna tartozása* – novella (*A jó palócok*)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az a fekete folt*",
+      "back": "Novella *A tót atyafiak* kötetből; a bacsa felgyújtja az esztenát – balladisztikus"
+    },
+    {
+      "kind": "fogalom",
+      "front": "anekdota",
+      "back": "Rövid, csattanós, gyakran humoros történet egy (valós vagy annak tartott) esetről"
+    },
+    {
+      "kind": "fogalom",
+      "front": "kerülgető elbeszélés",
+      "back": "Kitérőkkel, mellékszálakkal haladó előadás, amelynek részletei később nyernek értelmet"
+    },
+    {
+      "kind": "fogalom",
+      "front": "dzsentri",
+      "back": "Elszegényedő, de rangjához és úri életmódjához ragaszkodó nemesség (Mikszáth kései regényeinek célpontja)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Mikszáth dzsentribíráló regényei",
+      "back": "*Gavallérok* (1897), *Új Zrínyiász* (1898), *A Noszty fiú esete Tóth Marival* (1908)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kálmán Mikszáth – Britannica",
+      "url": "https://britannica.com/biography/Kalman-Mikszath"
+    },
+    {
+      "title": "Kálmán Mikszáth – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/K%C3%A1lm%C3%A1n_Miksz%C3%A1th"
+    },
+    {
+      "title": "Magyar Virtuális Enciklopédia / életrajz: Mikszáth Kálmán (MEK)",
+      "url": "https://www.mek.oszk.hu/19200/19259/html/mvl-084.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Mikszáth (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/32.html"
+    },
+    {
+      "title": "Mikszáth Kálmán – életrajz (Visegrad Literature)",
+      "url": "https://www.visegradliterature.net/works/hu-de/Miksz%C3%A1th_K%C3%A1lm%C3%A1n-1847/biography"
+    },
+    {
+      "title": "St. Peter's Umbrella (Szent Péter esernyője) – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Umbrella_(novel)"
+    },
+    {
+      "title": "Mikszáth Kálmán: A tót atyafiak; A jó palóczok (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/62788/pg62788-images.html"
+    }
+  ],
+  "unverified": [
+    "A *Beszterce ostroma* megjelenési éve: a Britannica 1894-et, az angol Wikipédia és a MEK-en elérhető irodalomtörténet 1896-ot ad meg (valószínűleg folyóirat- és kötetmegjelenés); a leckében 1896 szerepel.",
+    "Mikszáth Jókai-életrajzának címe és éve (*Jókai Mór élete és kora*, 1907) nincs forrással megerősítve; a leckében cím és év nélkül szerepel.",
+    "A *Beszterce ostroma* cselekményének részletei (Nedec vára, a regény tragikus zárlata) saját olvasmányismeret."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Mikszáth Kálmán (1847–1910) a palóc vidékről indult; *A tót atyafiak* (1881) és *A jó palócok* (1882) hozta meg az országos sikert.",
+    "Elbeszélésmódja anekdotikus, kerülgető, kiszólásokkal teli; az elbeszélő ironikus, de megértő.",
+    "Novellái gyakran balladisztikusak: tragikus sors, sűrítés, népi hiedelemvilág.",
+    "A *Szent Péter esernyője* (1895) két szálat köt össze az esernyővel, és humorral oldja fel a csoda és a valóság ellentétét.",
+    "Mikszáth a romantika és a realizmus határán áll; kései regényei a dzsentrit és a korrupt hatalmat bírálják."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szereplő–mű–szerző–műfaj táblázat (2024. május: Bede Anna – *Bede Anna tartozása* – novella), hibajavítás (2025. október: ki a „magyar Don Quijote” a *Beszterce ostromá*ban).\n- **Szóbeli:** tipikus tétel Mikszáth elbeszélésmódja a *Szent Péter esernyőjé*ben."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- 1847. január 16., Szklabonya – 1910. május 28., Budapest\n- *A tót atyafiak* 1881, *A jó palócok* 1882\n- *Szent Péter esernyője* 1895; 1887-től országgyűlési képviselő"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: az elbeszélő a kulcs",
+      "text": "Egy Mikszáth-részletben keresd meg, hol szól ki az elbeszélő az olvasóhoz, hol kalandozik el, és hol ironikus vagy együttérző. Ez a mikszáthi elbeszélésmód legbiztosabb jele."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: két novelláskötet",
+      "text": "*A tót atyafiak* (1881) a felvidéki szlovák hegyvidék világa (pl. *Az a fekete folt*); *A jó palócok* (1882) a palóc vidéké (pl. *A néhai bárány*, *Bede Anna tartozása*)."
+    }
+  ],
+  "samples": [
+    {
+      "title": "A vidéki világ ábrázolása Mikszáth Kálmán műveiben",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan ábrázolja Mikszáth Kálmán a vidéki magyar világot! Elemzését legalább három műre alapozza, és térjen ki elbeszélésmódjára is!*\n\nMikszáth Kálmán a 19. század második felének egyik legnépszerűbb írója volt, akinek műveiben a vidéki magyar világ elevenedik meg. Elbeszélésmódját az anekdotázó, kerülgető, humoros hang jellemzi. Tézisem az, hogy Mikszáth vidékábrázolása a pálya során a balladás, idealizáló képtől egyre kritikusabb társadalomrajzig jut el, de humora mindvégig megmarad. Ezt *A jó palócok* (1882), a *Szent Péter esernyője* (1895) és *A Noszty fiú esete Tóth Marival* (1908) alapján mutatom be.\n\n*A jó palócok* novelláskötet a palóc falusi emberek világát mutatja be. Az elbeszélések szereplői egyszerű emberek, akiknek sorsában gyakran tragikus események történnek: szerelem, halál, bűn. Az elbeszélésmód balladisztikus: kihagyásos, tömör, sokszor csak utal a fontos eseményekre. Mikszáth ugyanakkor részvéttel és szeretettel ábrázolja szereplőit, a falusi világ nála a természetes, ösztönös érzelmek világa.\n\nA *Szent Péter esernyője* már regény, és két szálat köt össze. Az egyik a glogovai pap húgáról, Veronkáról szól, akit egy zivatarban egy ismeretlen esernyővel takar be. A falu népe ezt csodának hiszi, és úgy véli, maga Szent Péter hozta az esernyőt. A másik szál Wibra Gyuri története, aki az esernyő nyelében elrejtett örökségét keresi. A két szál végül a szerelemben találkozik. A regény humorral oldja fel a csoda és a valóság ellentétét, és egy derűs, idillikus vidéki világot mutat be, ahol a hiedelmek és a pénz egyaránt szerepet játszanak.\n\n*A Noszty fiú esete Tóth Marival* Mikszáth kései, társadalombíráló regénye. Noszty Feri eladósodott dzsentri fiatalember, aki pénzért akar megnősülni: a gazdag Tóth Mihály lányát, Marit szemeli ki. A regény a lecsúszott, de rangjára büszke dzsentri réteg erkölcsi válságát mutatja be. Mikszáth humora itt keserűbbé válik, az anekdotázó előadásmód mögött éles társadalomkritika rejlik. A vidéki úri világ már nem idill, hanem a képmutatás és az érdekházasságok világa.\n\nMikszáth elbeszélésmódjának legfontosabb jellemzője az anekdotázás. Az író gyakran kitér a fő cselekményből, mellékszereplők történeteit meséli el, és ezekben a kitérőkben rajzolódik ki a vidéki világ egésze. A narrátor közvetlenül szól az olvasóhoz, kommentál, ironizál, és ezzel egyfajta bizalmas, beszélgető hangot teremt. Ez a kerülgető elbeszélésmód a szóbeli mesemondás hagyományából ered, és tökéletesen illik a vidéki emberek világához, ahol a történetek szájról szájra terjednek. A humor nála sokféle: van benne derű, gyengéd irónia és csípős szatíra is. A korai novellákban a részvét, a kései regényekben a gúny kerül előtérbe. Mikszáth realista író abban az értelemben, hogy a társadalom valós problémáit ábrázolja, de romantikus elemeket is felhasznál, és ezért gyakran a két irányzat határán álló íróként tartják számon.\n\nA három mű összevetéséből kiderül, hogy Mikszáth vidékképe a pálya során egyre árnyaltabb lesz. A korai novellák a nép egyszerű, mély érzelmeit mutatják, a középső pályaszakasz regénye derűs idillt teremt, a kései regény pedig a dzsentri hanyatlását leplezi le. Véleményem szerint Mikszáth legnagyobb érdeme, hogy humorral és megértéssel ábrázolja szereplőit, így kritikája sosem bántó, mégis elgondolkodtató. Mikszáth művei ezért ma is élvezetes olvasmányok, és értékes képet adnak a 19. század végi magyar vidék társadalmáról, a falusi emberek hiedelmeitől a dzsentri hanyatlásáig. Véleményem szerint Mikszáth humora azért ilyen értékes, mert segít megérteni és elfogadni az emberi gyengeségeket, miközben nem hallgatja el a társadalom hibáit. Műveit olvasva egy eltűnt világ elevenedik meg előttünk, amelynek emberi kérdései ma is ismerősek."
+    }
+  ]
+}

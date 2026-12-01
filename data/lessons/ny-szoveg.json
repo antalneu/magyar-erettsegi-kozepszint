@@ -1,0 +1,391 @@
+{
+  "id": "ny-szoveg",
+  "title": "A szöveg: szövegösszefüggés, szerkezet, szövegtípusok, intertextualitás",
+  "topic": "ny-t5",
+  "overview": {
+    "goal": "Megérted, mitől lesz szöveg egy mondatsor: hogyan kapcsolják össze a mondatokat a grammatikai és jelentésbeli kapcsolóelemek (kohézió), mi a tételmondat, a bekezdés és a cím szerepe, hogyan épül fel egy szöveg. Megtanulod besorolni a szövegeket közlésmód, nyelvhasználati színtér és megjelenés szerint, felismered a szövegközi kapcsolatokat (idézet, utalás, parafrázis, paródia), és meg tudsz írni egy önéletrajzot, motivációs levelet, kérvényt a műfaj szabályai szerint.",
+    "examUse": "**Írásbeli, I. feladatlap:** a szövegértési feladatsor sok kérdése szövegtani tudást kér. Példák:\n\n- a szöveg **témájának** megfogalmazása egy összetett mondatban (2024. május);\n- **cím hozzárendelése** számozott szövegegységekhez (2024. május) és **3–6 szavas, összegző cím** írása bekezdéscsoportokhoz (2026. október);\n- informatív **képaláírás** írása (2024. május);\n- **nyelvtani példával** (pl. *hozzájuk, rájuk, ezeket* – névmási visszautalás) bizonyítani, hogy egy szövegrész két dologra is vonatkozik (2024. október);\n- a mondatpárok közti **logikai viszony** (kapcsolat, ellentét, következtetés, választás) megnevezése (2026. október);\n- annak felismerése, hogy a **bevezető bekezdés** általános megállapításait a szöveg később példákkal fejti ki (2026. október);\n- az **idézőjel** különböző funkciói (szó szerinti idézet – nem szó szerint értendő kifejezés, 2025. október);\n- a forrásmegjelölés és a szöveg kapcsolata (2024. október).\n\n**II. feladatlap:** a szövegszerkezet (bekezdések, tételmondatok, kohézió) a nyelvi minőség pontjaiba számít bele – lásd [[sz-szovegalkotas-alapjai]].\n\n**Szóbeli:** A szöveg témakörből 2–4 tétel (pl. szövegkohézió, szövegtípusok, gyakorlati szövegek, intertextualitás).",
+    "prereq": [
+      "ny-kommunikacio"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szöveg",
+      "def": "A mondatnál nagyobb, **lezárt, egységes** nyelvi egység, amely egy kommunikációs helyzetben **funkciót** tölt be (tájékoztat, meggyőz, szórakoztat). Ismérvei: **témaegység** (egy fő téma köré szerveződik), **összefüggés** (kohézió – a mondatok nyelvileg és jelentésben kapcsolódnak), **lezártság** (van eleje és vége), **szerkezeti egység**. Mondatok egymás mellé rakott halmaza még nem szöveg. A szöveg megformálását mindig a **címzett** is meghatározza: másként írunk szakértőnek, mint egy tizenkét évesnek."
+    },
+    {
+      "term": "szövegösszefüggés (kohézió)",
+      "def": "Az az erő, amely a mondatokat szöveggé kapcsolja. **Lineáris** (vonalas) kohézió: a szomszédos mondatok kapcsolódása (névmás, kötőszó, névelő). **Globális** (átfogó) kohézió: az egész szövegen átívelő összetartás (téma, kulcsszavak, cím, szerkezet). A kapcsolóelemeket két csoportba szokás sorolni: **grammatikai** és **jelentésbeli** kapcsolóelemek."
+    },
+    {
+      "term": "grammatikai kapcsolóelemek",
+      "def": "- **Névmási utalás:** *Kölcsey 1823-ban írta a verset. **Ő** akkor…*; **visszautalás** (anafora): korábbi elemre mutat; **előreutalás** (katafora): később következőre (*Ezt jegyezd meg: …*).\n- **Névelők:** a határozatlan névelő új információt vezet be (*egy könyvtár*), a határozott már ismertet (*a könyvtár*).\n- **Kötőszók** és **logikai viszonyt jelölő szavak**: *és, de, ezért, tehát, ugyanis, viszont, ezzel szemben*.\n- **Egyeztetés, igeidő, igemód:** az egységes igeidő és a rejtett alany (*Hazaért. Leült.*) is összeköt.\n- **Utalószó + mellékmondat** és a mondatok közti **ellipszis** (kihagyás: *Ki írta? – Kölcsey.*)."
+    },
+    {
+      "term": "jelentésbeli kapcsolóelemek",
+      "def": "- **Kulcsszó:** a szöveg témáját hordozó, visszatérő (többnyire főnévi) szó.\n- **Ismétlés** (szó szerinti vagy részleges).\n- **Szinonimák** és **körülírások:** *Kölcsey – a költő – a Himnusz szerzője*.\n- **Fölé- és alárendelt fogalmak:** *virág – rózsa*; *jármű – autó*.\n- **Ellentétes jelentésű szavak**, **rész–egész viszony** (*ház – ablak*).\n- **Témaháló:** a téma körébe tartozó szavak hálózata (pl. könyvtár: *polc, kölcsönzés, olvasó, katalógus*).\n- **Cím:** az egész szöveget összefogó, globális kapcsolóelem."
+    },
+    {
+      "term": "téma és réma",
+      "def": "A mondat **témája** az ismert, már szóba került elem (amiről beszélünk), **rémája** az új közlés (amit mondunk róla): *A könyvtárat (téma) tavaly újították fel (réma).* Az előző mondat rémájából gyakran a következő mondat témája lesz – ez a **tématartás és témaváltás** viszi előre a szöveget. Ha minden mondat új témával indul, a szöveg szétesik."
+    },
+    {
+      "term": "tételmondat és bekezdés",
+      "def": "A **bekezdés** a szöveg tartalmilag és formailag elkülönülő egysége (új sor, behúzás), egy részgondolatot fejt ki. Fő gondolatát a **tételmondat** mondja ki – leggyakrabban a bekezdés elején, de állhat középen vagy a végén (összegzésként) is; a többi mondat **kifejti, indokolja, példával támasztja alá**. Gyakori érettségi helyzet: a **bevezető bekezdés** általános megállapításait a szöveg későbbi részei konkrét példákkal bontják ki."
+    },
+    {
+      "term": "szövegszerkezet: mikro- és makroszerkezet",
+      "def": "**Mikroszerkezet:** mondat → mondatcsoport (mondattömb) → bekezdés. **Makroszerkezet:** a nagyobb egységek – **bevezetés, tárgyalás, befejezés**; hosszabb szövegben **szakasz** (fejezet, alcímmel jelölt rész). A szerkezeti egységek között a **logikai viszony** lehet ok–okozati, időrendi, ellentétes, általános–konkrét, probléma–megoldás. A szöveg **mérete** (terjedelme) a műfajhoz igazodik: a hír rövid, a tanulmány hosszú."
+    },
+    {
+      "term": "a cím szerepe",
+      "def": "A cím **megnevezi a témát**, **figyelmet kelt** és **értelmezési irányt ad**. Lehet **tematikus** (tárgyszerű, összegző: *A papírgyártás története*) vagy **rematikus/figyelemfelkeltő** (*Átkok a könyvlapokon*), szójátékos, kérdő. Érettségin gyakori kérés az **összegző cím** megadott szószámmal: ilyenkor a cím a szövegrész egészét fedje le, ne egy részletét, és tartsd be a formai megkötéseket (szószám, tulajdonnév tilalma)."
+    },
+    {
+      "term": "szövegtípusok",
+      "def": "**Közlésmód szerint:** elbeszélő (időrendben haladó történés), leíró (tárgy, hely, személy jellemzése), érvelő (állítás + indoklás), magyarázó/értelmező; a közlésformák szerint tájékoztató, érvelő, meggyőző, vitázó. **Nyelvhasználati színtér szerint:** mindennapi (magánéleti), közéleti és hivatalos, tudományos (és ismeretterjesztő), publicisztikai, szépirodalmi. **Megjelenés szerint:** szóbeli – írott; hagyományos – digitális; **folyamatos** (mondatokból, bekezdésekből álló: cikk, levél, regény) – **nem folyamatos** (táblázat, grafikon, menetrend, űrlap, térkép) – **kevert** (pl. weboldal). **Közlésirány szerint:** dialogikus (párbeszédes) – monologikus."
+    },
+    {
+      "term": "szóbeliség és írásbeliség; szövegfonetikai eszközök",
+      "def": "A **szóbeli** szöveg spontánabb, kevésbé szerkesztett, ismétlésekkel, hiányos mondatokkal, és a beszédhelyzet (nem nyelvi jelek) segíti a megértést. Kifejezőeszközei a **szövegfonetikai eszközök**: hangsúly, hanglejtés, hangerő, szünet, beszédtempó. Az **írott** szöveg tervezett, szerkesztett, javítható; ezeket az eszközöket az **írásjelek** pótolják. Pl. az **idézőjel** jelölhet szó szerinti idézetet, de azt is, hogy egy kifejezés **nem szó szerint, hanem átvitt vagy ironikus értelemben** értendő (*a pesti „száműzetés”*)."
+    },
+    {
+      "term": "szövegköziség (intertextualitás)",
+      "def": "A szövegek közötti kapcsolat: egy szöveg felidéz, beépít, átformál egy korábbit. A fogalmat Julia Kristeva bolgár származású francia irodalomtudós vezette be az 1960-as évek második felében (Bahtyin dialogikusság-fogalmára építve). Formái: **idézet** (jelölt, szó szerinti átvétel), **vendégszöveg** (más szövegből beemelt, sokszor jelöletlen rész), **utalás/allúzió** (csak az érti, aki ismeri az eredetit), **parafrázis** (átírás, újrafogalmazás), **paródia** (eltúlzó, komikus utánzás), **mottó, ajánlás**, és a mai kultúrában a **mém** (képből és szövegből álló, továbbalakított minta). Nem irodalmi szövegekben is gyakori: reklámban, újságcímben (*„Egri csillagok” a kosárpályán*). A jelöletlen szó szerinti átvétel saját műként: **plágium**."
+    },
+    {
+      "term": "gyakorlati (továbbtanuláshoz, munkához szükséges) szövegek",
+      "def": "- **Önéletrajz:** strukturált (táblázatos, címszavas – pl. Europass) vagy szöveges (folyamatos, egyes szám első személyű). Fő részei: személyes és elérhetőségi adatok, tanulmányok, munkatapasztalat, nyelvtudás, készségek, érdeklődés; legfeljebb kb. két oldal.\n- **Motivációs levél:** legfeljebb egy oldal; megindokolja, miért éppen erre a helyre/képzésre jelentkezel, és mit nyújtasz; konkrét példákkal, pozitív, tárgyszerű hangnemben.\n- **Hivatalos levél (kérvény, panaszos levél):** feladó, címzett, keltezés, **tárgy** (hivatkozási szám), megszólítás, tárgyszerű kifejtés (előzmény – kérés – indoklás), elköszönés, aláírás, mellékletek.\n- **Alkalmi beszéd:** rövid, az alkalomhoz és a hallgatósághoz igazodó, megszólítással kezdődő szóbeli szöveg – lásd [[ny-retorika]].\n- **Esszé:** személyes hangú, értekező-érvelő prózai műfaj, amely egy kérdést több oldalról, kötetlenebb szerkezetben jár körül."
+    }
+  ],
+  "method": "**A) Kohéziós eszköz megkeresése és megnevezése**\n\n1. Keresd meg a **visszautaló szavakat**: személyes és mutató névmás (*ő, ez, az, ezek, ilyen*), névmási határozószó (*ott, akkor, így*), névelő, kötőszó.\n2. Kérdezd meg: **mire utal vissza?** Kösd össze nyíllal a korábbi szóval. (Ha egy névmás többes számú – *hozzájuk, rájuk, ezeket* –, az bizonyíthatja, hogy az állítás **több dologra** vonatkozik.)\n3. Keresd meg a **kulcsszót** (visszatérő főnév) és **szinonimáit, körülírásait** – ezek a jelentésbeli kapcsolóelemek.\n4. Nevezd meg pontosan: *grammatikai kapcsolóelem: mutató névmás, visszautalás* / *jelentésbeli kapcsolóelem: szinonima*.\n\n**B) Logikai viszony meghatározása két mondat között**\n\n1. Próbálj **kötőszót** tenni a két mondat közé: *és* (kapcsolat), *de/viszont* (ellentét), *ezért/tehát* (következtetés), *vagy* (választás), *mert/ugyanis* (magyarázat, ok).\n2. Az a viszony helyes, amelyik kötőszóval a jelentés **nem változik**.\n3. Figyelj a következtetés irányára: az ok áll elöl, a következmény hátul (*Hibázott. → Ezért lebukott.*).\n\n**C) Téma megfogalmazása és címadás**\n\n1. Olvasd át a szövegrészt, és húzd alá a **kulcsszavakat** és a **tételmondatokat**.\n2. Kérdezd meg: **miről szól** (téma) és **mit állít róla** (fő gondolat)?\n3. Téma egy mondatban: a teljes szövegre vonatkozzon, ne egy részletre (pl. *A szöveg azt mutatja be, hogyan alakultak ki az íráshordozók az agyagtáblától a nyomtatott könyvig.*).\n4. Címnél: **számold meg a szavakat** (a névelő is számít!), ne használj tulajdonnevet, ha tiltja a feladat, és fedje le az összes megadott bekezdést.\n\n**D) Szövegtípus besorolása**\n\n1. **Közlésmód:** történést mesél, leír, vagy érvel?\n2. **Színtér:** hol jelenik meg, kinek szól (magánélet, hivatal, tudomány, sajtó, szépirodalom)?\n3. **Megjelenés:** szóbeli/írott; folyamatos/nem folyamatos; digitális/nyomtatott.\n4. **Műfaj:** nevezd meg pontosan (hír, interjú, kérvény, ismeretterjesztő cikk…), és indokold egy jellemzővel.\n\n**E) Intertextualitás felismerése**\n\n1. Keress **jelölt átvételt** (idézőjel, dőlt betű, forrásmegjelölés) és **ismerős fordulatokat** (szállóige, verssor, közmondás, címek).\n2. Nevezd meg a formát (idézet, utalás, parafrázis, paródia).\n3. Mondd meg a **funkcióját**: tekintélyt kölcsönöz, ironizál, hangulatot teremt, új jelentést ad az eredetinek.",
+  "examples": [
+    {
+      "title": "Kohéziós eszközök egy rövid szövegben",
+      "task": "Nevezd meg a kiemelt kapcsolóelemeket!\n\n*„A papirusz az ókori Egyiptom legfontosabb íráshordozója volt. (1) **Ezt** a sás szárából készítették. (2) **Az anyag** könnyű volt, **de** a nedvességet rosszul tűrte. (3) **Ezért** a hűvösebb, csapadékosabb vidékeken inkább **a pergament** használták, amely állatbőrből készült.”*",
+      "solution": "- **Ezt** (1): mutató névmás, **visszautalás** a *papirusz* szóra – grammatikai kapcsolóelem.\n- **Az anyag** (2): **fölérendelt fogalom** (hiperonima) a *papirusz* helyett – jelentésbeli kapcsolóelem; a határozott névelő jelzi, hogy ismert dologról van szó.\n- **de** (2): ellentétes kötőszó – grammatikai kapcsolóelem, **ellentét** a két tulajdonság között.\n- **Ezért** (3): következtető kötőszó/névmási határozószó – az előző mondat oka és e mondat következménye között **következtető** viszony.\n- **a pergament** (3): a **témaháló** új eleme (íráshordozók), amely a kulcsszóval (*íráshordozó*) mellérendelt fogalom.\n\nA kulcsszó: *papirusz/íráshordozó*. A témahálót a *sás, anyag, nedvesség, pergamen, állatbőr* szavak alkotják."
+    },
+    {
+      "title": "Logikai viszony két mondat között",
+      "task": "Milyen logikai viszony van a mondatpárok között? (A: kapcsolat, B: ellentét, C: következtetés, D: választás)\n\na) *A restaurátor minden pigmentet ellenőrzött.* — *A vizsgálat semmilyen eltérést nem talált.*\nb) *A hamisító modern festéket használt.* — *A laboratórium gyorsan leleplezte.*\nc) *A kép eredetinek tűnt.* — *A keret fája azonban jóval fiatalabb volt.*",
+      "solution": "a) **A – kapcsolat** (*és* tehető közé; két egymás melletti tény; ha a második az első eredménye, következtetésként is olvasható, de a kötőszópróba szerint a kapcsolatos a természetesebb).\nb) **C – következtetés** (*ezért*: a modern festék az oka a lebukásnak).\nc) **B – ellentét** (*azonban* már szerepel is: a látszat és a valóság szembeállítása).\n\nMódszer: mindig próbáld ki a kötőszót – amelyiknél a jelentés nem változik, az a helyes viszony."
+    },
+    {
+      "title": "Intertextualitás felismerése nem irodalmi szövegben",
+      "task": "Milyen szövegközi kapcsolatot ismersz fel a (kitalált) újságcímekben, és mi a funkciójuk?\n\na) *„Nemzeti dal” a stadionban: talpra állt a csapat*\nb) *Lenni vagy nem lenni – ez itt a parkolási kérdés*\nc) *„Ez az a nap, amikor…” – egy diák naplójából* (forrásmegjelöléssel)",
+      "solution": "a) **Utalás (allúzió)** Petőfi *Nemzeti dal* című versére (*Talpra magyar*) – a *talpra állt* parafrázis is. Funkció: lelkesítő hangulat, a forradalmi hevület ironikus-játékos átvitele egy sporteseményre.\nb) **Parafrázis/paródia:** Shakespeare *Hamlet*jének ismert sorát formálja át; a fennkölt drámai kérdés és a hétköznapi téma ütköztetése **komikus** hatású.\nc) **Idézet** – jelölt (idézőjel), forrással ellátott szó szerinti átvétel; funkciója a hitelesség és a személyes hang megidézése.\n\nAz intertextualitás tehát nem csak az irodalom sajátja: a sajtó és a reklám a közismert szövegek felidézésével kelt figyelmet."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Kohéziós eszköznek csak a kötőszót tekinti, a névmásokat, névelőket, szinonimákat nem ismeri fel.",
+      "fix": "A **grammatikai** (névmás, névelő, kötőszó, egyeztetés, igeidő) és a **jelentésbeli** (kulcsszó, ismétlés, szinonima, fölé-/alárendelt fogalom, témaháló) eszközök mind kapcsolóelemek. Kérdezd meg minden névmásnál: *mire utal vissza?*"
+    },
+    {
+      "mistake": "A téma megfogalmazásakor csak egy bekezdés tartalmát adja vissza, vagy egyetlen szót ír („könyvek”).",
+      "fix": "A téma a **szöveg egészére** vonatkozó, mondatban megfogalmazott összegzés: *miről szól + mit mond róla*. Ha összetett mondatot kér a feladat, legyen legalább két tagmondat."
+    },
+    {
+      "mistake": "Címadásnál nem tartja be a formai megkötést (szószám, tulajdonnév tilalma), vagy a cím csak egy részletet fed le.",
+      "fix": "Számold meg a szavakat (a névelő is számít), és ellenőrizd, hogy a cím **minden megadott bekezdés** tartalmát összefogja-e. Tulajdonnév helyett köznévi megnevezés: *Egy ügyes hamisító trükkjei*."
+    },
+    {
+      "mistake": "A logikai viszonyt ránézésre, kötőszópróba nélkül határozza meg; a következtetést és a magyarázatot összekeveri.",
+      "fix": "Tedd be a kötőszót: *ezért/tehát* → következtetés (ok elöl), *mert/ugyanis* → magyarázat (ok hátul). Ellentét: *de, azonban, viszont*; választás: *vagy*."
+    },
+    {
+      "mistake": "Az idézőjelet csak az idézet jelölésének tartja.",
+      "fix": "Az idézőjel jelölhet **szó szerinti idézetet**, **címet**, de azt is, hogy egy szó **nem szó szerint, átvitt vagy ironikus értelemben** értendő (*„száműzetés”*). Az érettségin a különböző funkciók megkülönböztetése pontot ér."
+    },
+    {
+      "mistake": "Motivációs levélben az önéletrajzot ismétli, vagy általános frázisokat ír („jó a kommunikációs készségem”).",
+      "fix": "A motivációs levél **indokol**: miért éppen ez a hely, mit tudsz nyújtani – **konkrét példákkal** (pl. egy projekt, verseny, önkéntes munka). Legfeljebb egy oldal, tárgyszerű, pozitív hangnem, a címzetthez igazítva."
+    }
+  ],
+  "summary": [
+    "A szöveg a mondatnál nagyobb, témájában egységes, lezárt, összefüggő és kommunikációs funkciót betöltő nyelvi egység; a címzett mindig formálja.",
+    "A kohéziót grammatikai (névmás, névelő, kötőszó, egyeztetés, igeidő) és jelentésbeli (kulcsszó, ismétlés, szinonima, fölé-/alárendelt fogalom, témaháló, cím) kapcsolóelemek teremtik meg.",
+    "A visszautalás (anafora) korábbi, az előreutalás (katafora) később következő elemre mutat; a téma–réma lánc viszi előre a gondolatmenetet.",
+    "A bekezdés egy részgondolatot fejt ki, ennek összegzője a tételmondat; a makroszerkezet bevezetésből, tárgyalásból és befejezésből áll.",
+    "A szövegek közlésmód (elbeszélő, leíró, érvelő), színtér (mindennapi, hivatalos, tudományos, publicisztikai, szépirodalmi) és megjelenés (szóbeli/írott, folyamatos/nem folyamatos, digitális/hagyományos) szerint csoportosíthatók.",
+    "A szóbeli szöveg kifejezőeszközei a szövegfonetikai eszközök (hangsúly, hanglejtés, hangerő, szünet, tempó), az írottban ezeket az írásjelek pótolják.",
+    "Az intertextualitás formái: idézet, vendégszöveg, utalás, parafrázis, paródia, mottó, mém; a fogalom Julia Kristeva nevéhez kötődik (1960-as évek második fele).",
+    "Az önéletrajz, a motivációs levél és a hivatalos levél kötött szerkezetű gyakorlati szövegek: pontosság, tárgyszerűség és a címzetthez igazított hangnem a követelmény."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik jelentésbeli kapcsolóelem?",
+        "options": [
+          "a határozott névelő ismétlése",
+          "a „de” kötőszó a mondat elején",
+          "a múlt idő egységes használata",
+          "a „költő” szó „Petőfi” helyett"
+        ],
+        "answer": 3,
+        "explain": "A *költő* a *Petőfi* tulajdonnév helyett álló körülírás/fölérendelt fogalom – jelentésbeli kapcsolóelem. A többi grammatikai eszköz."
+      },
+      {
+        "q": "„Ezt jegyezd meg: a vessző az utalószó után is kell.” – Mi az „Ezt” szerepe?",
+        "options": [
+          "visszautalás",
+          "előreutalás",
+          "kulcsszó",
+          "ismétlés"
+        ],
+        "answer": 1,
+        "explain": "Az *Ezt* a kettőspont utáni, később következő tartalomra mutat előre – ez a katafora (előreutalás)."
+      },
+      {
+        "q": "Melyik nem folyamatos szöveg?",
+        "options": [
+          "vonatmenetrend",
+          "ismeretterjesztő cikk",
+          "motivációs levél",
+          "novella"
+        ],
+        "answer": 0,
+        "explain": "A menetrend táblázatos, nem mondatokból és bekezdésekből álló szöveg, ezért nem folyamatos. A többi bekezdésekre tagolt, folyamatos szöveg."
+      },
+      {
+        "q": "„A hamisító modern festéket használt. A laboratórium gyorsan leleplezte.” Milyen a mondatok viszonya?",
+        "options": [
+          "ellentétes",
+          "választó",
+          "kapcsolatos",
+          "következtető"
+        ],
+        "answer": 3,
+        "explain": "Közé tehető az *ezért*: az első mondat az ok, a második a következmény."
+      },
+      {
+        "q": "Mi a tételmondat?",
+        "options": [
+          "a bekezdés fő gondolatát kimondó mondat",
+          "a szöveg legelső, bevezető mondata",
+          "a bekezdés leghosszabb összetett mondata",
+          "a címet megismétlő, kiemelt mondat"
+        ],
+        "answer": 0,
+        "explain": "A tételmondat a bekezdés fő gondolatát összegzi; leggyakrabban a bekezdés elején áll, de lehet középen vagy a végén is."
+      },
+      {
+        "q": "Egy újságcím Petőfi egyik verssorát játékosan átalakítva használja. Melyik szövegközi jelenség ez?",
+        "options": [
+          "plágium",
+          "jelölt idézet",
+          "parafrázis",
+          "metanyelvi közlés"
+        ],
+        "answer": 2,
+        "explain": "A közismert sor átformálása parafrázis, felidézése utalás (allúzió); nem jelölt, szó szerinti idézet."
+      },
+      {
+        "q": "Mi NEM tartozik egy hivatalos levél (kérvény) kötelező elemei közé?",
+        "options": [
+          "tárgy megjelölése",
+          "keltezés és aláírás",
+          "becenév és hangulatjel",
+          "megszólítás és elköszönés"
+        ],
+        "answer": 2,
+        "explain": "A hivatalos levél tárgyszerű és kötött; a becenév és a hangulatjel a bizalmas, magánéleti kommunikáció eszköze."
+      },
+      {
+        "q": "„A pesti »száműzetés« után…” – Mit jelez itt az idézőjel?",
+        "options": [
+          "szó szerinti idézetet egy beszédből",
+          "átvitt, nem szó szerinti jelentést",
+          "egy könyv vagy egy film címét",
+          "hibásan írt, javítandó szót"
+        ],
+        "answer": 1,
+        "explain": "A szó nem valódi száműzetést jelent, az idézőjel a jelentésmódosulást, átvitt/ironikus értelmet jelzi."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Húzd alá a kapcsolóelemeket, és nevezd meg őket (grammatikai vagy jelentésbeli)!\n\n*„Bartók Béla a 20. század elején kezdett népdalokat gyűjteni. A zeneszerző fonográffal rögzítette a dallamokat. Ezeket később lejegyezte, és rendszerezte is őket.”*",
+        "hints": [
+          "Keress olyan szót, amely Bartók helyett áll, és olyat, amely a dallamokra utal vissza.",
+          "A *és* és a *is* is kapcsol; nézd meg a névelőket is (*a dallamokat* – miért határozott?)."
+        ],
+        "solution": "- **A zeneszerző:** körülírás/fölérendelt fogalom Bartók helyett – **jelentésbeli**.\n- **a dallamokat:** a *népdalok* rokon értelmű megnevezése (jelentésbeli), a határozott névelő az ismert dologra utal (grammatikai).\n- **Ezeket:** mutató névmás, visszautalás a dallamokra – **grammatikai**.\n- **és:** kapcsolatos kötőszó – **grammatikai**.\n- **őket:** személyes névmás, visszautalás – **grammatikai**.\n- Rejtett alany és egységes múlt idő (*rögzítette, lejegyezte, rendszerezte*) – grammatikai összetartás.\n- Témaháló: *népdal, gyűjteni, fonográf, dallam, lejegyez*."
+      },
+      {
+        "level": "alap",
+        "prompt": "Sorold be a szövegeket! Add meg a nyelvhasználati színteret és azt, hogy folyamatos vagy nem folyamatos!\n\na) egy kórházi zárójelentés táblázatos laborértékei\nb) egy online hírportál vezércikke\nc) egy felvételi jelentkezési lap\nd) egy ismeretterjesztő folyóirat cikke a vulkánokról",
+        "hints": [
+          "Színterek: mindennapi, közéleti-hivatalos, tudományos/ismeretterjesztő, publicisztikai, szépirodalmi.",
+          "Nem folyamatos: táblázat, űrlap, grafikon, menetrend, térkép."
+        ],
+        "solution": "a) **szakmai-tudományos** (orvosi) színtér, **nem folyamatos** (táblázat).\nb) **publicisztikai**, **folyamatos**, digitális.\nc) **hivatalos**, **nem folyamatos** (űrlap).\nd) **tudományos-ismeretterjesztő**, **folyamatos**."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Állítsd helyre a szöveg mondatainak sorrendjét, és indokold a kohéziós eszközökkel!\n\n(A) *Ezért a középkori másolók átkot írtak a kódexek végére.*\n(B) *Egy-egy kézzel másolt könyv elkészítése hónapokig, akár évekig tartott.*\n(C) *Az átok a tolvajt és a könyvet rongálót fenyegette.*\n(D) *Így a kódex rendkívül értékes, féltett tárgy volt.*",
+        "hints": [
+          "Melyik mondat nem utal vissza semmire? Az lesz az első.",
+          "Az *Így* és az *Ezért* következtetést jelöl: mi lehet az oka?",
+          "Az *Az átok* határozott névelővel már ismert dologra utal."
+        ],
+        "solution": "Helyes sorrend: **B – D – A – C**.\n\n- **B** az első: nincs benne visszautalás, új témát vezet be (*Egy-egy … könyv* – határozatlan értelmű).\n- **D**: *Így* – következtetés a hosszú munkából; *a kódex* – a *könyv* rokon értelmű, pontosító megnevezése.\n- **A**: *Ezért* – következtetés az értékességből; bevezeti az *átok* fogalmát.\n- **C**: *Az átok* – határozott névelővel visszautal az előző mondat új elemére (az előző réma lesz a téma)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj egy 5–6 mondatos **motivációs levél törzsszöveget** egy nyári ifjúsági önkéntes programra (pl. könyvtári olvasótábor segítője) való jelentkezéshez! Figyelj a szerkezetre és a hangnemre.",
+        "hints": [
+          "Szerkezet: hivatkozás a felhívásra → miért éppen ez a program → mit nyújtasz (konkrét példával) → zárás, rendelkezésre állás.",
+          "Kerüld az általános frázisokat; egy konkrét élmény többet ér.",
+          "Hangnem: udvarias, tárgyszerű, pozitív; magázó megszólítás."
+        ],
+        "solution": "Minta:\n\n*Tisztelt Programkoordinátor!*\n\n*A városi könyvtár honlapján olvastam a nyári olvasótábor önkéntes segítőinek felhívását, és szeretnék jelentkezni. Két éve rendszeresen olvasok fel gyerekeknek a helyi óvodában, ezért tudom, milyen sokat jelent nekik egy jól megválasztott mese. Iskolánk diákújságjában rovatot vezetek, így a foglalkozások előkészítésében, plakátok és rövid ismertetők írásában is tudnék segíteni. Szeretném megtapasztalni, hogyan lehet a könyveket játékosan megszerettetni, mert később pedagógusnak készülök. Július egész hónapjában rendelkezésre állok, és örömmel vennék részt egy személyes beszélgetésen.*\n\n*Tisztelettel: …*\n\nÉrtékelés: hivatkozás a felhívásra; konkrét, ellenőrizhető tapasztalat; indoklás (miért ez a program); udvarias megszólítás és elköszönés; egy oldalnál nem hosszabb."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat. Olvasd el a (saját, kitalált) szövegrészt!\n\n*(1) A városi méhészet ma már nem különcség, hanem egyre több nagyváros tudatos programja. (2) A háztetőkön elhelyezett kaptárak a parkok és erkélyek virágaiból gyűjtenek, és a rovarok segítik a növények beporzását. (3) Több nagyváros híres középületeinek tetején is méhek élnek. (4) Ezek a kaptárak azonban gondos felügyeletet igényelnek. (5) A méhész rendszeresen ellenőrzi őket, és figyel arra, hogy a közelben élők biztonságban legyenek.*\n\na) Fogalmazd meg a szövegrész témáját egy összetett mondatban! (1 pont)\nb) Bizonyítsd két nyelvtani példával a (4)–(5) mondatból, hogy azok a (2) mondatban említett kaptárakra vonatkoznak! (2 pont)\nc) Milyen logikai viszony van a (3) és a (4) mondat között? (1 pont)\nd) Adj 3–5 szavas, a teljes szövegrészt összegző címet! Tulajdonnevet ne használj! (1 pont)",
+        "hints": [
+          "A téma: miről szól és mit állít róla – az egész részletre vonatkozzon, legyen benne legalább két tagmondat.",
+          "Nyelvtani példa = névmás vagy névmási visszautalás. Keresd a többes számú mutató és személyes névmásokat!",
+          "A (4) mondatban van egy árulkodó kötőszó."
+        ],
+        "solution": "a) Pl. *A szöveg azt mutatja be, hogy a városi méhészet egyre elterjedtebb, de a háztetőkön tartott méhek gondos felügyeletet igényelnek.* (összetett mondat, a szöveg egészére vonatkozik)\n\nb) **Ezek (a kaptárak)** – mutató névmás, visszautalás (4); **őket** – személyes névmás, visszautalás (5). Csak olyan példa ér pontot, amely ténylegesen visszautal a kaptárakra (többes számú névmás).\n\nc) **Ellentétes** viszony (*azonban*): a (3) a méhészet sikeres, látványos példáját hozza, a (4) a nehézségére, felelősségére fordítja a figyelmet.\n\nd) Pl. *Méhek a város tetején* / *A városi méhészet előnyei és feladatai* (3–5 szó, névelővel számolva, tulajdonnév nélkül)."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tételhez kapcsolódó feladat. A tétellapon a következő (kitalált) plakátszöveget kapod: *„»Légy híve rendületlenül« – a jó ügynek is! Önkéntes véradás a gimnázium aulájában, május 12-én. Gyere el, adj vért, ments életet!”*\n\nMutasd be 6–8 mondatban, milyen **szövegközi kapcsolat** jelenik meg a plakáton, mi a **funkciója**, és milyen **szövegtípusba** sorolható a plakát (közlésmód, színtér, megjelenés)!",
+        "hints": [
+          "Az idézőjeles rész Vörösmarty *Szózat*ának nyitósorait idézi fel (*Hazádnak rendületlenűl / Légy híve, oh magyar*) – milyen jelentésmódosulás jön létre az új helyzetben?",
+          "A szöveg további része felszólító módú – mi az elsődleges funkció?",
+          "Megjelenés: írott, nyomtatott vagy digitális, folyamatos-e?"
+        ],
+        "solution": "Minta-felelet:\n\n*A plakát idézőjelben, de forrásmegjelölés nélkül, átrendezve emeli be a Szózat nyitó sorainak fordulatát – ez **vendégszöveg**, pontosabban **parafrázis**, amely egyben **utalás** egy közismert hazafias versre. Az eredeti szövegben a hazához való hűségről van szó, a plakáton a kifejezés új jelentést kap: a „jó ügy”, a segítségnyújtás melletti kitartást, felelősségvállalást sugallja. A felidézés funkciója a figyelemfelkeltés és az, hogy a közösségi felelősség érzését erősítse; a fennkölt hang és a hétköznapi helyzet találkozása emlékezetessé teszi a szöveget. A plakát további része felszólító (*Gyere el, adj vért, ments életet!*), ezért elsődleges funkciója **felhívó**, közlésformája **meggyőző**. Színtere közéleti-iskolai, megjelenése írott, rövid, kevert szöveg (kép és szöveg együtt is lehet). Műfaja felhívás, plakát.*\n\nÉrtékelés: a szövegközi forma megnevezése; az eredeti és az új jelentés összevetése; a funkció; a szövegtípus pontos besorolása (lásd még [[ny-kommunikacio]])."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A szöveg ismérvei",
+      "back": "témaegység, kohézió (összefüggés), lezártság, szerkezeti egység, kommunikációs funkció"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Grammatikai kapcsolóelemek",
+      "back": "névmás (vissza-/előreutalás), névelő, kötőszó, egyeztetés, egységes igeidő, utalószó, ellipszis"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Jelentésbeli kapcsolóelemek",
+      "back": "kulcsszó, ismétlés, szinonima, körülírás, fölé-/alárendelt fogalom, ellentét, témaháló, cím"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Anafora és katafora (szövegtanban)",
+      "back": "Anafora: visszautalás korábbi elemre. Katafora: előreutalás később következő elemre („Ezt jegyezd meg: …”)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Téma és réma",
+      "back": "Téma: az ismert elem, amiről beszélünk. Réma: az új közlés róla. Az előző réma gyakran a következő mondat témája."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tételmondat",
+      "back": "A bekezdés fő gondolatát kimondó mondat; leggyakrabban az elején áll, a többi mondat kifejti, példázza."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Folyamatos és nem folyamatos szöveg",
+      "back": "Folyamatos: mondatokból, bekezdésekből áll (cikk, levél). Nem folyamatos: táblázat, grafikon, menetrend, űrlap, térkép. Kevert: pl. weboldal."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvhasználati színterek szerinti szövegtípusok",
+      "back": "mindennapi, közéleti és hivatalos, tudományos (ismeretterjesztő), publicisztikai, szépirodalmi"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Logikai viszonyok – kötőszópróba",
+      "back": "kapcsolat: és; ellentét: de, azonban; következtetés: ezért, tehát; választás: vagy; magyarázat: mert, ugyanis"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Intertextualitás formái",
+      "back": "idézet, vendégszöveg, utalás (allúzió), parafrázis, paródia, mottó, mém; a fogalom: Julia Kristeva (1960-as évek második fele)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Az idézőjel funkciói",
+      "back": "szó szerinti idézet; cím; nem szó szerint (átvitt, ironikus) értendő kifejezés jelölése"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Motivációs levél",
+      "back": "Legfeljebb egy oldal; indokolja a jelentkezést (miért itt, mit nyújtok), konkrét példákkal, udvarias, tárgyszerű hangnemben."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Csernicskó István – Dudics Katalin – Karmacsi Zoltán: Szövegtani alapismeretek (II. Rákóczi Ferenc Kárpátaljai Magyar Főiskola, 2024)",
+      "url": "https://kme.org.ua/wp-content/uploads/2024/05/csernicsko_dudics_karmacsi_szovegtan_jegyzet.pdf"
+    },
+    {
+      "title": "Wikipédia: Intertextualitás",
+      "url": "https://hu.wikipedia.org/wiki/Intertextualitás"
+    },
+    {
+      "title": "Európai Ifjúsági Portál: Motivációs levél írása (útmutató)",
+      "url": "https://youth.europa.eu/sites/default/files/drafting_a_cover_letter_hu_1.pdf"
+    },
+    {
+      "title": "Európai Ifjúsági Portál: Hogyan legyen kiemelkedő az önéletrajzod?",
+      "url": "https://youth.europa.eu/sites/default/files/making_your_cv_standout_hu_0.pdf"
+    },
+    {
+      "title": "PISA (TU München): Reading Literacy – folyamatos, nem folyamatos és kevert szövegek",
+      "url": "https://www.pisa.tum.de/en/pisa/kompetenzbereiche/lesekompetenz/"
+    },
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Előadásvázlatok a Stilisztika c. tantárgyból (hivatalos stílus műfajai, levél)",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/stilisztika_eloadasvazlatok_web.pdf"
+    }
+  ],
+  "unverified": [],
+  "minutes": 40,
+  "oneMinute": [
+    "A szöveg témájában egységes, lezárt, összefüggő nyelvi egység, amelynek kommunikációs funkciója van.",
+    "A mondatokat grammatikai (névmás, névelő, kötőszó) és jelentésbeli (kulcsszó, szinonima) kapcsolóelemek fűzik össze.",
+    "A bekezdés egy részgondolatot fejt ki; ezt a tételmondat mondja ki.",
+    "A szövegközi kapcsolat formái: idézet, utalás, parafrázis, paródia.",
+    "Az önéletrajz, a motivációs levél és a kérvény kötött szerkezetű, tárgyszerű szöveg."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Téma és cím az I. feladatlapon",
+      "text": "Visszatérő feladat: a szöveg **témája egy összetett mondatban**, illetve **3–6 szavas cím** szövegegységekhez. A cím fedje le az összes megadott bekezdést, és tartsd be a szószámot és a tulajdonnév-tilalmat."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Vissza- és előreutalás",
+      "text": "- **Visszautalás (anafora):** korábbi elemre mutat (*Kölcsey… **Ő** akkor…*).\n- **Előreutalás (katafora):** később következőre mutat (***Ezt** jegyezd meg: …*)."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Kötőszópróba",
+      "text": "Tedd a két mondat közé: *és* – kapcsolat, *de* – ellentét, *ezért* – következtetés, *vagy* – választás, *mert* – magyarázat. Az a jó, amelyiknél nem változik a jelentés."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Az idézőjel nem mindig idézet",
+      "text": "Jelölhet szó szerinti idézetet, címet, de átvitt vagy ironikus szóhasználatot is (*„száműzetés”*). A funkciók megkülönböztetése az érettségin pontot ér."
+    }
+  ]
+}

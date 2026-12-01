@@ -1,0 +1,152 @@
+[
+ {
+  "id": "ady-endre--gog-es-magog",
+  "author": "ady-endre",
+  "title": "Góg és Magóg fia vagyok én…",
+  "published": "1906 (Új versek, nyitóvers)",
+  "genre": "lírai költemény – ars poetica",
+  "theme": "A lázadó, újító költő hitvallása: keleti eredet és nyugati megújulás, az új dal joga a hagyományos közegben.",
+  "structure": "Négy versszak; kérdés és dacos válasz; ellentétek (Verecke–Dévény, régi–új), záró kép: a győztes új dal.",
+  "keys": [
+   "programvers, kötetnyitó prológus",
+   "Kelet–Nyugat ellentét",
+   "a lírai én mint lázadó próféta",
+   "„új időknek új dalai”"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+ },
+ {
+  "id": "ady-endre--a-hortobagy-poetaja",
+  "author": "ady-endre",
+  "title": "A Hortobágy poétája",
+  "published": "1906 (Új versek, A magyar Ugaron ciklus nyitóverse)",
+  "genre": "lírai költemény",
+  "theme": "A szépségre érzékeny ember (poéta) elfojtott sorsa a durva, közönyös pusztai világban.",
+  "structure": "Paradox cím; a lélek gazdagsága és a környezet sivársága ellentétére épül; tragikus zárlat.",
+  "keys": [
+   "tehetség és közeg ellentéte",
+   "a magyar Ugar-sors",
+   "Hortobágy mint szimbolikus táj"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+ },
+ {
+  "id": "ady-endre--a-magyar-ugaron",
+  "author": "ady-endre",
+  "title": "A magyar Ugaron",
+  "published": "1906 (Új versek, a ciklus címadó, záró verse)",
+  "genre": "látomásos tájvers, szimbolista költemény",
+  "theme": "Az elmaradott, műveletlen ország, ahol a szépség (virág) elvadul és elpusztul.",
+  "structure": "Látomásos táj; a keresés (virág) és az elnyelés (gaz) ellentéte; központi szimbólum az ugar.",
+  "keys": [
+   "ugar = föld / ország / lélek",
+   "termékenység és műveletlenség ellentéte",
+   "a kritika mögött hazaszeretet"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+ },
+ {
+  "id": "ady-endre--heja-nasz-az-avaron",
+  "author": "ady-endre",
+  "title": "Héja-nász az avaron",
+  "published": "1906 (Új versek, Léda asszony zsoltárai ciklus záróverse)",
+  "genre": "szerelmi költemény (Léda-vers)",
+  "theme": "A szerelem mint két ragadozó madár harca és nászrepülése, amely őszi pusztulásba torkollik.",
+  "structure": "Mozgalmas képsor: vándorlás, nászrepülés, zuhanás; az ősz és az avar a végpusztulás jele.",
+  "keys": [
+   "szerelem = harc",
+   "héja-metafora",
+   "ősz, avar, halál motívuma",
+   "nász és hullás ellentéte"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+ },
+ {
+  "id": "ady-endre--elbocsato-szep-uzenet",
+  "author": "ady-endre",
+  "title": "Elbocsátó, szép üzenet",
+  "published": "1912 (kötetben: A magunk szerelme, 1913)",
+  "genre": "szerelmi költemény, búcsúvers",
+  "theme": "A Léda-kapcsolat lezárása: a lírai én fölényes, kegyetlen leszámolása a szerelemmel.",
+  "structure": "Monológszerű megszólítás; a múlt átértékelése; a „szép” üzenet ironikus.",
+  "keys": [
+   "szakításvers",
+   "irónia a címben",
+   "önimádat és leszámolás",
+   "a szerelem mint a költő alkotása"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek08.htm"
+ },
+ {
+  "id": "ady-endre--a-sion-hegy-alatt",
+  "author": "ady-endre",
+  "title": "A Sion-hegy alatt",
+  "published": "1908 (Az Illés szekerén, A Sion-hegy alatt ciklus)",
+  "genre": "istenes vers",
+  "theme": "Az Istent kereső, de imádkozni már nem tudó ember találkozása egy különös, öreg Úrral.",
+  "structure": "Látomásos jelenet; a gyermekkori ima foszlányai; a találkozás meghiúsul.",
+  "keys": [
+   "Isten-keresés",
+   "gyermekkor emléke",
+   "a hit elvesztésének fájdalma",
+   "szimbolikus helyszín (Sion-hegy)"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek03.htm"
+ },
+ {
+  "id": "ady-endre--orizem-a-szemed",
+  "author": "ady-endre",
+  "title": "Őrizem a szemed",
+  "published": "1918 (A halottak élén, Vallomás a szerelemről ciklus)",
+  "genre": "szerelmi költemény (Csinszka-vers)",
+  "theme": "A szerelem mint menedék és megtartó hűség a háborús pusztulás közepette.",
+  "structure": "Dalszerű, egyszerű, ismétlésekre épülő szerkezet; a kéz és a szem motívuma.",
+  "keys": [
+   "szerelem = menedék",
+   "öregedés és hűség",
+   "a külvilág pusztulása",
+   "ismétlés, egyszerű nyelv"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek10.htm"
+ },
+ {
+  "id": "ady-endre--emlekezes-egy-nyar-ejszakara",
+  "author": "ady-endre",
+  "title": "Emlékezés egy nyár-éjszakára",
+  "published": "A halottak élén (1918), Ember az embertelenségben ciklus",
+  "genre": "látomásos, háborús költemény",
+  "theme": "A háború kitörésének éjszakája mint a világrend felborulása és kozmikus katasztrófa.",
+  "structure": "Visszaemlékező keret; különös, babonás jelek felsorolása; refrénszerű ismétlések.",
+  "keys": [
+   "apokaliptikus látomás",
+   "emlékezés",
+   "a humánum válsága",
+   "ismétlés, refrén"
+  ],
+  "lessons": [
+   "ir-ady"
+  ],
+  "source": "https://mek.oszk.hu/00500/00588/html/versek10.htm"
+ }
+]

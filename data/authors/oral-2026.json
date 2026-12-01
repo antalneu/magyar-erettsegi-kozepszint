@@ -1,0 +1,13 @@
+[
+ {
+  "id": "agatha-christie",
+  "name": "Agatha Christie",
+  "born": "1890",
+  "died": "1976",
+  "lessons": [
+   "ir-hatarterulet"
+  ],
+  "summary": "Angol írónő, a klasszikus detektívregény egyik legismertebb mestere. Visszatérő nyomozói közül a legismertebb a belga Hercule Poirot és Miss Marple. A *Gyilkosság az Orient expresszen* (1934) és a *Halál a Níluson* (1937) Poirot-regény. Művei a zárt helyszínre, a korlátozott számú gyanúsítottra és a logikai rejtvényre épülnek. Nem közkincs szerző: tőle ne idézz hosszabban.",
+  "publicDomain": false
+ }
+]

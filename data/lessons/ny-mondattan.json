@@ -1,0 +1,374 @@
+{
+  "id": "ny-mondattan",
+  "title": "A nyelvi rendszer III.: szószerkezetek, mondatrészek, mondattan",
+  "topic": "ny-t4",
+  "overview": {
+    "goal": "Megtanulod felismerni és megnevezni a szószerkezeteket (alaptag + bővítmény), a mondatrészeket (állítmány, alany, tárgy, határozó, jelző), a mondatfajtákat és az egyszerű, illetve összetett mondatok típusait, és szerkezeti vázlatot (ágrajzot) készíteni egy összetett mondatról. Emellett gyakorlod, hogyan írj olyan mondatot, amely egy előírt nyelvtani feltételnek is megfelel – ez az érettségin külön pontot ér.",
+    "examUse": "**Írásbeli, I. feladatlap – felismerés:** gyakori kérés a *tárgyas szószerkezet* (2024. május, 2024. október), a *helyhatározós szószerkezet* (2024. október), az *értelmező jelzős szószerkezet* (2025. október) és a *tárgyi alárendelő összetett mondat* (2024. október, 2025. október) kikeresése a szövegből.\n\nAz útmutató hangsúlyozza, hogy szószerkezetnél csak **szószerkezet** (legalább két szó) fogadható el.\n\n**Írásbeli – mondatalkotás:** a válaszmondatnak nyelvi feltételt is teljesítenie kell, pl. *minőségjelzős szószerkezetet tartalmazzon*, *alárendelő összetett mondat legyen* (2025. május), *2 tagmondatból álló alárendelő összetett mondat* (2026. május), vagy a válasz szavait a megadott **mondatrészek** (alany, állítmány, birtokos jelző, tárgy) fölé kell írni (2026. május); ilyenkor jellemzően 1 pont jár a tartalomra és 1 a nyelvi megfelelésre.\n\nA mondatok közti **logikai viszony** felismerése (2026. október) a mellérendelés ismeretére épül.\n\n**Szóbeli:** a szószerkezetek és a mondattan önálló nyelvi tétel lehet.",
+    "prereq": [
+      "ny-alaktan-szofajok"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szószerkezet (szintagma)",
+      "def": "Legalább két **önálló jelentésű szó** nyelvtani kapcsolata a mondatban. Az alárendelő szerkezetben az egyik tag az **alaptag** (ez a meghatározó, „irányító” tag), a másik a **bővítmény** (ez az alaptagot pontosítja, kiegészíti): *szép **vers*** – alaptag: *vers*, bővítmény: *szép*. Viszonyszó (névelő, névutó, kötőszó) önmagában nem szerkezeti tag: a *ház előtt* egyetlen mondatrész."
+    },
+    {
+      "term": "hozzárendelő szószerkezet",
+      "def": "Az **alany és az állítmány** kapcsolata (*A diák **olvas***). A két tag kölcsönösen feltételezi egymást, és számban, személyben **egyeztetjük** őket (*a diákok olvasnak*). Ez a mondat alapszerkezete; az iskolai elemzésben külön csoportként (predikatív szerkezetként) kezeljük."
+    },
+    {
+      "term": "alárendelő szószerkezet",
+      "def": "A bővítmény mondatrészi szerepe szerint: **alanyos** (igenévi alaptaggal: *anyám főzte (ebéd)*), **tárgyas** (*verset olvas, könyvet keresni*), **határozós** (*versben szerepel, gyorsan fut, tegnap érkezett*), **jelzős**: minőségjelzős (*régi vers*), mennyiségjelzős (*három vers*), birtokos jelzős (*a költő verse*), értelmező jelzős (*Arany, a balladaíró*). A bővítmény kérdése az alaptagra irányul: *Mit olvas?* → verset."
+    },
+    {
+      "term": "mellérendelő szószerkezet",
+      "def": "A tagok **egyenrangúak**, egyik sem bővítménye a másiknak, ugyanazt a mondatrészi szerepet töltik be. Fajtái a logikai viszony szerint: **kapcsolatos** (*Petőfi és Arany*), **ellentétes** (*szegény, de becsületes*), **választó** (*vers vagy novella*), **következtető** (*fáradt, tehát lassú*), **magyarázó** (*sokan, azaz több mint százan*)."
+    },
+    {
+      "term": "állítmány",
+      "def": "A mondat legfontosabb része, a mondat alanyáról állít valamit. Kérdései: *Mit csinál? Mi történik vele? Milyen? Mi? Ki?* Fajtái: **igei** (*A költő **ír**.*), **névszói** (*A vers **szép**.* – jelen idő E/3, T/3, ahol a *van* elmarad), **névszói-igei** (*A vers szép **volt**.* / *Tanár **lesz**.*)."
+    },
+    {
+      "term": "alany",
+      "def": "Akiről vagy amiről az állítmány állít valamit. Kérdése: *Ki? Mi?* (*Ki ír?* → *a költő*). Általában ragtalan főnév vagy névmás; lehet **rejtett** (az állítmány személyragja jelzi: *Írok.* → én), ilyenkor nincs kiírva."
+    },
+    {
+      "term": "tárgy",
+      "def": "A cselekvés tárgyát jelöli, az igei (vagy igenévi) alaptag bővítménye. Kérdése: *Kit? Mit?* Jele többnyire a **-t tárgyrag** (*verset ír*), de lehet ragtalan is (*Látlak?* – rejtett tárgy; *Megírtam a leckém.* – birtokos személyjeles ragtalan tárgy). Lehet főnévi igenév is (*Szeret **olvasni**.*)."
+    },
+    {
+      "term": "határozó",
+      "def": "Az állítmány (vagy más ige, igenév, melléknév) körülményét fejezi ki. Fő fajtái és kérdéseik: **hely** (*hol? honnan? hová?*), **idő** (*mikor? mióta? meddig?*), **mód** (*hogyan?*), **ok** (*miért? mi okból?*), **cél** (*miért? mi célból?*), **eszköz** (*mivel?*), **társ** (*kivel?*), **állapot** (*milyen állapotban?*), **eredet** (*miből? kiből lett?*), **eredmény** (*mivé? kivé lett?*), **részes** (*kinek? minek?*). Jelölheti határozórag, névutó, vagy lehet határozószó, határozói igenév."
+    },
+    {
+      "term": "jelző",
+      "def": "Névszói alaptag (főleg főnév) bővítménye; mindig a jelzett szó **előtt** áll – kivéve az értelmező jelzőt. **Minőségjelző** (*Milyen? Melyik?*: *régi könyv*), **mennyiségjelző** (*Hány? Mennyi?*: *három könyv*), **birtokos jelző** (*Kinek a …? Minek a …?*: *a diák(nak a) könyve*), **értelmező jelző** (a jelzett szó **után** áll, vesszővel elválasztva, ugyanazt a ragot kapja, mint a jelzett szó, és újra megnevezi vagy pontosítja: *Jókainak, a nagy mesemondónak*)."
+    },
+    {
+      "term": "a mondat fajtái",
+      "def": "**Szerkezet szerint:** egyszerű és összetett. Az egyszerű mondat lehet **tőmondat** (csak alany és állítmány: *A hó esik.*) vagy **bővített** (*A hó csendesen esik a kertben.*); lehet **teljes** vagy **hiányos** (*Holnap?*). Az összetett mondat két vagy több **tagmondatból** áll. **Mondatfajta (a beszélő szándéka) szerint:** kijelentő, kérdő (eldöntendő: *Jössz?* – kiegészítendő: *Mikor jössz?*), felkiáltó, felszólító, óhajtó (*Bárcsak itt lennél!*)."
+    },
+    {
+      "term": "alárendelő összetett mondat",
+      "def": "A **főmondatból** és a **mellékmondatból** áll; a mellékmondat a főmondat valamelyik mondatrészét fejti ki. A főmondatban gyakran **utalószó** áll (*azt, az, ott, akkor, úgy, azért*), amely a mellékmondatra mutat; ez el is maradhat, de mindig odaérthető. A mellékmondatot kötőszó (*hogy, mert, ha, mint*) vagy vonatkozó névmás (*aki, ami, amely, ahol*) vezeti be. Fajtái a kifejtett mondatrész szerint: **alanyi** (*Az a baj, hogy késik.*), **állítmányi** (*Ő az, akit kerestél.*), **tárgyi** (*Azt hiszem, hogy igaza van.*), **határozói** (*Azért maradt, mert esett.*), **jelzői** (*Az a könyv, amelyet olvasok, izgalmas.*)."
+    },
+    {
+      "term": "mellérendelő összetett mondat és szerkezeti vázlat",
+      "def": "A **mellérendelő** összetett mondat tagmondatai egyenrangúak; fajtái a szószerkezetekéhez hasonlóan **kapcsolatos** (*és, s, is, sőt*), **ellentétes** (*de, azonban, hanem*), **választó** (*vagy, akár–akár*), **következtető** (*tehát, ezért, így*), **magyarázó** (*ugyanis, hiszen, azaz*). A **szerkezeti vázlat** (ágrajz) a tagmondatok viszonyát ábrázolja: a tagmondatokat számozzuk; az alárendelt mellékmondat a főmondat **alá** kerül, típusjelöléssel (pl. tárgyi), a mellérendelt tagmondatok **egymás mellé**, a viszony megnevezésével (pl. ellentétes)."
+    }
+  ],
+  "method": "**A) Szószerkezet keresése a szövegben (pl. „tárgyas szószerkezet”)**\n\n1. Keresd meg a kért **bővítményt** a kérdésével: tárgyas → *kit? mit?* (-t ragos szó); helyhatározós → *hol? honnan? hová?*; minőségjelzős → *milyen?* + főnév; értelmező jelzős → főnév + vessző + ugyanolyan ragos főnév.\n2. Keresd meg mellé az **alaptagot**: tárgyas szerkezetnél az igét vagy igenevet, amelyhez a tárgy tartozik (*könyvet* ← *keresni*), jelzősnél a főnevet.\n3. **Írd le mindkét tagot** (a névelő maradhat): *könyvet keresni*, *versben szerepel*, *régi nyomdák*. Egyetlen szó beírása nem szószerkezet – erre nem jár pont.\n4. Ellenőrizd, hogy a két szó **közvetlen** kapcsolatban van-e: a bővítmény valóban az adott alaptagot bővíti.\n\n**B) Mondatelemzés – egyszerű mondat**\n\n1. Keresd meg az **állítmányt** (Mit állít a mondat? Melyik az ige vagy a névszói állítmány?).\n2. Kérdezz rá az alanyra: *Ki? Mi?* + állítmány. Ha nincs kiírva, rejtett alany.\n3. Az állítmányról kérdezve keresd meg a **tárgyat** (kit? mit?) és a **határozókat** (hol? mikor? hogyan? stb.).\n4. Minden névszói mondatrésznél nézd meg, van-e **jelzője** (milyen? hány? kinek a? – és a vesszővel utána álló értelmező).\n5. Rajzold fel: felül az alany–állítmány, alatta a bővítmények, vonallal kötve az alaptagjukhoz.\n\n**C) Összetett mondat elemzése szerkezeti vázlattal**\n\n1. **Tagold:** számold meg az állítmányokat – ahány állítmány, annyi tagmondat. Jelöld a határokat (a vesszők és a kötőszavak segítenek).\n2. **Keresd meg a főmondatot:** az a tagmondat, amely önállóan is megállna, és ehhez kapcsolódik a mellékmondat (gyakran utalószó van benne: *azt, akkor, azért*).\n3. **Döntsd el a viszonyt:** ha az egyik tagmondat a másik mondatrészét fejti ki → **alárendelés**; ha egyenrangúak → **mellérendelés**.\n4. **Nevezd meg a típust:** alárendelésnél tedd ki (vagy gondold oda) az utalószót, és kérdezz rá: *Azt hiszem* – mit hiszek? → **tárgyi**; *Azért maradt* – miért? → **okhatározói**. Mellérendelésnél a kötőszó vagy a jelentés dönt (*de* → ellentétes, *tehát* → következtető).\n5. **Rajzold fel:** 1. tagmondat (főmondat) felül, alatta vonallal a 2. (mellékmondat), mellé a típus; mellérendelésnél a két tagmondat egy szinten, közöttük a viszony neve.\n\n**D) Mondatalkotás előírt feltétellel (2 pont: tartalom + forma)**\n\n1. Először a **tartalmat** fogalmazd meg a szöveg alapján (a kérdésre feleljen!).\n2. Utána öntsd a kért **formába**: alárendelő összetett mondatnál építs be biztos kötőszót (*mert, hogy, amely, ha*); tárgyi alárendelésnél *azt … hogy*; minőségjelzőnél *milyen?* kérdésre felelő melléknevet egy főnév elé.\n3. **Számold meg a tagmondatokat**, ha a feladat megadja (pl. „2 tagmondatból álló”): több vagy kevesebb tagmondat esetén elveszíted a nyelvi pontot.\n4. Mondatrész-sablonos feladatnál (alany – állítmány – birtokos jelző – tárgy) minden rovatba **egy-egy, valóban az adott szerepű** szót írj, és a mondat egészében is legyen értelmes és helyes (egyeztetés!).",
+  "examples": [
+    {
+      "title": "Szószerkezetek kikeresése",
+      "task": "Keress a szövegben egy-egy példát! *A kis falu lakói minden nyáron három koncertet rendeznek a templom előtt. A vendégeket Kovács Anna, a polgármester köszönti.*\n\na) tárgyas szószerkezet b) helyhatározós szószerkezet c) birtokos jelzős szószerkezet d) értelmező jelzős szószerkezet e) mennyiségjelzős szószerkezet",
+      "solution": "a) *koncertet rendeznek* vagy *vendégeket köszönti*\nb) *(a templom előtt) rendeznek* – a névutós *templom előtt* egyetlen mondatrész (helyhatározó), az alaptag az ige\nc) *falu lakói* (kinek a lakói?)\nd) *Kovács Anna, a polgármester*\ne) *három koncertet*\n\nFigyeld meg: minden válasz legalább két önálló szó. A *minden nyáron* időhatározó (a *minden* itt általános névmás jelzői szerepben), ezért mennyiségjelzős példának bizonytalan – válaszd inkább a számnévi *három koncertet*."
+    },
+    {
+      "title": "Egyszerű mondat elemzése",
+      "task": "Elemezd a mondatrészeket! *A fiatal Jókai lelkesen olvasta Petőfi verseit.*",
+      "solution": "- **állítmány:** *olvasta* (igei)\n- **alany:** *Jókai* (ki olvasta?)\n- **tárgy:** *verseit* (mit olvasta?)\n- **módhatározó:** *lelkesen* (hogyan olvasta?)\n- **minőségjelző:** *fiatal* (milyen Jókai?)\n- **birtokos jelző:** *Petőfi* (kinek a verseit?)\n\nSzószerkezetek: *Jókai olvasta* – hozzárendelő; *verseit olvasta* – tárgyas; *lelkesen olvasta* – határozós; *fiatal Jókai* – minőségjelzős; *Petőfi verseit* – birtokos jelzős."
+    },
+    {
+      "title": "Összetett mondat szerkezeti vázlattal",
+      "task": "Készíts szerkezeti vázlatot, és nevezd meg a tagmondatok viszonyát! *Azt hallottam, hogy a szerkesztő elutasította a kéziratot, de a szerző nem adta fel.*",
+      "solution": "**Tagolás:** 1. *Azt hallottam,* | 2. *hogy a szerkesztő elutasította a kéziratot,* | 3. *de a szerző nem adta fel.*\n\n**Viszonyok:**\n- 1. → 2.: alárendelés; a főmondat utalószava *azt* – *Mit hallottam?* → **tárgyi mellékmondat**.\n- 2. ↔ 3.: **ellentétes mellérendelés** (*de*): a két tény szembenáll egymással.\n\n**Vázlat:**\n- felső szint: 1. főmondat (*Azt hallottam*)\n- alatta, vonallal: 2. tárgyi mellékmondat\n- a 2. mellett, egy szinten: 3. tagmondat, közöttük „ellentétes”\n\nEz **többszörösen összetett mondat**: alárendelést és mellérendelést is tartalmaz."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Szószerkezet helyett csak egy szót ír (pl. tárgyas szerkezetre csak a *könyvet* szót).",
+      "fix": "A szószerkezet mindig legalább két önálló szó: a bővítmény ÉS az alaptag (*könyvet keresni*). Az egyetlen szót a javító nem fogadhatja el."
+    },
+    {
+      "mistake": "Az értelmező jelzőt minőségjelzőnek nézi, vagy az értelmező jelzős szerkezetből elhagyja a jelzett szót.",
+      "fix": "Az értelmező jelző a jelzett szó után áll, vessző választja el, és ugyanazt a ragot kapja: *a nemzet mesemondója, Jókai Mór*. Mindkét tagot írd le!"
+    },
+    {
+      "mistake": "Tárgyi alárendelő összetett mondatnak olyan mondatot választ, amelyben a mellékmondat nem a tárgyat fejti ki (pl. *Az a baj, hogy késik* – ez alanyi).",
+      "fix": "Tedd ki az utalószót, és kérdezz rá: *Azt hiszem, hogy…* → mit hiszek? → tárgyi. *Az a baj, hogy…* → mi a baj? → alanyi. A tárgyi mondat gyakran mondás, gondolkodás, érzékelés igéje után jön (*tudom, hiszem, látom, mondta*)."
+    },
+    {
+      "mistake": "„2 tagmondatból álló alárendelő összetett mondat” helyett három tagmondatot ír, vagy két külön mondatot.",
+      "fix": "Számold meg az állítmányokat: pontosan kettő legyen, és egy mondatban, kötőszóval vagy vonatkozó névmással kapcsolva (*…azért volt sikeres, mert…*)."
+    },
+    {
+      "mistake": "Összekeveri a mellérendelő fajtákat: a *hiszen/ugyanis* mondatot következtetőnek, a *tehát/ezért* mondatot magyarázónak nevezi.",
+      "fix": "Következtető: az első tagmondat az ok, a második a következmény (*Esett, ezért otthon maradtunk.*). Magyarázó: a második tagmondat indokolja vagy magyarázza az elsőt (*Otthon maradtunk, ugyanis esett.*)."
+    },
+    {
+      "mistake": "Egyeztetési hiba a saját mondatban (*A diákok és a tanár elment* / *Egy csomó ember jöttek*).",
+      "fix": "Az állítmány számban és személyben igazodik az alanyhoz; több alany esetén többes számot használunk (*A diákok és a tanár elmentek*), a mennyiségjelzős (*sok, egy csomó, három*) alany mellett egyes számot (*Sok ember jött.*)."
+    }
+  ],
+  "summary": [
+    "A szószerkezet legalább két önálló szó nyelvtani kapcsolata; az alárendelő szerkezetben alaptag és bővítmény van.",
+    "A szószerkezetek fajtái: hozzárendelő (alany–állítmány), alárendelő (alanyos, tárgyas, határozós, jelzős) és mellérendelő (kapcsolatos, ellentétes, választó, következtető, magyarázó).",
+    "A mondatrészek: állítmány (igei, névszói, névszói-igei), alany, tárgy, határozók (hely, idő, mód, ok, cél, eszköz, társ stb.), jelzők (minőség-, mennyiség-, birtokos, értelmező).",
+    "Az értelmező jelző a jelzett szó után áll, vesszővel elválasztva, és ugyanazt a ragot kapja.",
+    "Mondatfajták a beszélő szándéka szerint: kijelentő, kérdő (eldöntendő/kiegészítendő), felkiáltó, felszólító, óhajtó; szerkezet szerint egyszerű és összetett.",
+    "Az alárendelő összetett mondat főmondatból és mellékmondatból áll; a mellékmondat típusát a kifejtett mondatrész (utalószó) adja: alanyi, állítmányi, tárgyi, határozói, jelzői.",
+    "A szerkezeti vázlatban a tagmondatokat számozzuk; az alárendelt tagmondat a főmondat alá, a mellérendelt mellé kerül, a viszony megnevezésével.",
+    "Előírt nyelvi feltételű mondatalkotásnál előbb a tartalom, aztán a forma: ellenőrizd a kért szerkezetet, a tagmondatok számát és az egyeztetést."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik tárgyas szószerkezet?",
+        "options": [
+          "versben szerepel",
+          "a költő verse",
+          "verset ír",
+          "szép vers"
+        ],
+        "answer": 2,
+        "explain": "A *verset ír* szerkezetben a *verset* (mit ír?) tárgy, az *ír* az alaptag. A *versben szerepel* határozós, a *költő verse* birtokos jelzős, a *szép vers* minőségjelzős."
+      },
+      {
+        "q": "Melyik példában van értelmező jelző?",
+        "options": [
+          "Arany János kései balladái",
+          "a balladák legnagyobb mestere",
+          "három híres, régi ballada",
+          "Aranyt, a balladák mesterét"
+        ],
+        "answer": 3,
+        "explain": "Az *Aranyt, a balladák mesterét* szerkezetben a jelző a jelzett szó után áll, vessző választja el, és ugyanazt a ragot (*-t*) kapja. A *három híres, régi ballada* vesszője csak két mellérendelt jelzőt választ el – ott nincs értelmező."
+      },
+      {
+        "q": "Milyen mellékmondat van a mondatban? *Azt mondta, hogy holnap érkezik.*",
+        "options": [
+          "alanyi",
+          "tárgyi",
+          "jelzői",
+          "határozói"
+        ],
+        "answer": 1,
+        "explain": "Az utalószó *azt* (tárgyragos): mit mondott? → *hogy holnap érkezik*. Ez tárgyi mellékmondat."
+      },
+      {
+        "q": "Milyen viszony van a tagmondatok között? *Elfáradt, ezért korán lefeküdt.*",
+        "options": [
+          "következtető mellérendelés",
+          "magyarázó mellérendelés",
+          "ellentétes mellérendelés",
+          "okhatározói alárendelés"
+        ],
+        "answer": 0,
+        "explain": "Az első tagmondat az ok, a második a következmény, a kötőszó *ezért*: következtető mellérendelés. Magyarázó lenne fordított sorrendben: *Korán lefeküdt, ugyanis elfáradt.*"
+      },
+      {
+        "q": "Milyen állítmány van a mondatban? *A nagyapám tanár volt.*",
+        "options": [
+          "igei: a *volt* az állítmány",
+          "névszói: a *tanár* az állítmány",
+          "névszói-igei: *tanár volt*",
+          "igei, a *tanár* pedig alany"
+        ],
+        "answer": 2,
+        "explain": "A *tanár volt* névszóból és a *volt* segédigéből áll: névszói-igei állítmány. Az alany a *nagyapám*. Jelen időben (*A nagyapám tanár.*) névszói lenne."
+      },
+      {
+        "q": "Melyik mondatfajta a *Bárcsak nyár lenne már!*?",
+        "options": [
+          "felszólító",
+          "óhajtó",
+          "felkiáltó",
+          "kijelentő"
+        ],
+        "answer": 1,
+        "explain": "A beszélő vágyát fejezi ki (*bárcsak* + feltételes mód): óhajtó mondat."
+      },
+      {
+        "q": "Melyik mondatrész a kiemelt elem? *A diákok **busszal** utaztak a versenyre.*",
+        "options": [
+          "társhatározó",
+          "állapothatározó",
+          "helyhatározó",
+          "eszközhatározó"
+        ],
+        "answer": 3,
+        "explain": "Mivel utaztak? → *busszal*: eszközhatározó. Társhatározó akkor lenne, ha *kivel?* kérdésre felelne (*a tanárukkal*)."
+      },
+      {
+        "q": "Hány tagmondatból áll? *Amikor megérkeztünk, már mindenki várt ránk, de az előadás csak később kezdődött.*",
+        "options": [
+          "kettő",
+          "négy",
+          "három",
+          "egy"
+        ],
+        "answer": 2,
+        "explain": "Három állítmány van (*megérkeztünk, várt, kezdődött*), tehát három tagmondat: időhatározói alárendelés + ellentétes mellérendelés."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Határozd meg a szószerkezetek fajtáját! a) *gyorsan fut* b) *a tanár könyve* c) *almát eszik* d) *öt diák* e) *okos, de lusta* f) *Petőfi, a költő* g) *a gyerekek játszanak*",
+        "hints": [
+          "Kérdezz az alaptag felől a bővítményre: *Hogyan fut? Kinek a könyve? Mit eszik?*",
+          "Ha a két tag egyenrangú, mellérendelő; ha alany és állítmány, hozzárendelő."
+        ],
+        "solution": "a) határozós (módhatározós) alárendelő\nb) birtokos jelzős alárendelő\nc) tárgyas alárendelő\nd) mennyiségjelzős alárendelő\ne) ellentétes mellérendelő\nf) értelmező jelzős\ng) hozzárendelő (alany–állítmány)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állapítsd meg a mondatfajtát (a beszélő szándéka szerint)! Kérdő mondatnál add meg, eldöntendő vagy kiegészítendő! a) *Ki írta a Toldit?* b) *Csukd be az ablakot!* c) *De szép ez a táj!* d) *Elolvastad a regényt?* e) *Bárcsak sikerülne a vizsga!* f) *A vizsga májusban lesz.*",
+        "hints": [
+          "Az eldöntendő kérdésre igennel vagy nemmel lehet felelni.",
+          "A felszólító mondatban felszólító módú ige van, az óhajtóban gyakran *bárcsak* + feltételes mód."
+        ],
+        "solution": "a) kérdő – kiegészítendő\nb) felszólító\nc) felkiáltó\nd) kérdő – eldöntendő\ne) óhajtó\nf) kijelentő"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Elemezd a mondatrészeket, és nevezd meg a mondatban lévő szószerkezeteket! *Tegnap a szomszéd kislány egy régi fényképet mutatott nekünk a padláson.*",
+        "hints": [
+          "Kezdd az állítmánnyal (*mutatott*), majd kérdezz: ki? mit? kinek? mikor? hol?",
+          "A jelzőknél kérdezz a főnevekről: milyen kislány? milyen fényképet?"
+        ],
+        "solution": "- állítmány: *mutatott* (igei)\n- alany: *kislány*; minőségjelzője: *szomszéd* (milyen kislány?)\n- tárgy: *fényképet*; minőségjelzője: *régi* (az *egy* határozatlan névelő)\n- időhatározó: *tegnap*\n- részeshatározó: *nekünk* (kinek mutatott?)\n- helyhatározó: *(a) padláson* (hol mutatott?)\n\nSzószerkezetek: *kislány mutatott* (hozzárendelő), *fényképet mutatott* (tárgyas), *tegnap mutatott*, *nekünk mutatott*, *padláson mutatott* (határozós), *szomszéd kislány*, *régi fényképet* (minőségjelzős)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Tagold a mondatot, készíts szerkezeti vázlatot, és nevezd meg a mellékmondatok fajtáját! *Aki korán kel, az akkor is dolgozhat, amikor mások még alszanak.*",
+        "hints": [
+          "Három állítmány van: *kel, dolgozhat, alszanak*.",
+          "Keresd az utalószavakat a főmondatban: *az* (ki dolgozhat?) és *akkor* (mikor dolgozhat?)."
+        ],
+        "solution": "**Tagolás:** 1. *Aki korán kel,* | 2. *az akkor is dolgozhat,* | 3. *amikor mások még alszanak.*\n\n- Főmondat: **2.** (*az akkor is dolgozhat*).\n- 1. → 2.: utalószó *az* (ki dolgozhat?) → **alanyi mellékmondat** (a mellékmondat itt megelőzi a főmondatot).\n- 3. → 2.: utalószó *akkor* (mikor dolgozhat?) → **időhatározói mellékmondat**.\n\n**Vázlat:** felül a 2. főmondat, alatta két ág: az 1. (alanyi) és a 3. (időhatározói). A két mellékmondat egymással nincs közvetlen viszonyban."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat (saját szöveg). Keressen egy-egy példát a szövegrészből! (5 pont)\n\n*„Bartók Béla, a 20. század egyik legnagyobb zeneszerzője, fiatalon kezdte gyűjteni a népdalokat. Fonográffal járta a falvakat, és a parasztházakban több ezer dallamot rögzített. Azt remélte, hogy a parasztzene megújíthatja a műzenét.”*\n\n- tárgyas szószerkezet: ______\n- helyhatározós szószerkezet: ______\n- értelmező jelzős szószerkezet: ______\n- mennyiségjelzős szószerkezet: ______\n- tárgyi alárendelő összetett mondat: ______",
+        "hints": [
+          "Tárgyas és helyhatározós szószerkezetnél a bővítményt és az alaptagot is írd le!",
+          "Értelmező jelző: vesszővel elválasztott, a jelzett szó után álló szerkezet. Mennyiségjelző: *hány? mennyi?*",
+          "A tárgyi mellékmondat kérdése: *mit gondolt?*"
+        ],
+        "solution": "- tárgyas szószerkezet: *gyűjteni a népdalokat*, *járta a falvakat*, *dallamot rögzített* vagy *megújíthatja a műzenét*\n- helyhatározós szószerkezet: *parasztházakban rögzített* (hol rögzített?). Csapda: a *járta a falvakat* tárgyas, a *fonográffal járta* eszközhatározós – a *-t* tárgyragos szó nem helyhatározó.\n- értelmező jelzős szószerkezet: *Bartók Béla, a 20. század egyik legnagyobb zeneszerzője*\n- mennyiségjelzős szószerkezet: *több ezer dallamot* (vagy *ezer dallamot*)\n- tárgyi alárendelő összetett mondat: *Azt remélte, hogy a parasztzene megújíthatja a műzenét.* (mit remélt?)\n\n**Pontozás (saját):** helyes válaszonként 1 pont; szószerkezetnél egyetlen szó 0 pont."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú mondatalkotás. Miért fontos a népdalgyűjtés? Válaszoljon három mondatban!\n\na) Az 1. mondat tartalmazzon **minőségjelzős szószerkezetet**!\nb) A 2. mondat **2 tagmondatból álló, okhatározói alárendelő összetett mondat** legyen!\nc) A 3. mondatban a megadott sorrendben szerepeljen: **alany – állítmány – birtokos jelző – tárgy**!\n\n(6 pont: mondatonként 1 pont a tartalomra, 1 pont a nyelvi követelményre)",
+        "hints": [
+          "Minőségjelző: *milyen?* kérdésre felelő szó egy főnév előtt (*régi dallamok*).",
+          "Okhatározói alárendelés: *azért … mert*; számold meg, pontosan két állítmány legyen.",
+          "A birtokos jelző a tárgy előtt áll és a tárgyat bővíti: *a falu dalait*."
+        ],
+        "solution": "Lehetséges válaszok:\n\na) *A népdalgyűjtők a **régi dallamokat** mentették meg az eltűnéstől.* (minőségjelző: *régi*)\nb) *A gyűjtés azért volt sürgős, mert az idősebb énekesek tudása velük együtt elveszhetett volna.* (2 tagmondat; okhatározói mellékmondat, utalószó: *azért*)\nc) *Bartók | rögzítette | a falu | dalait.* (alany: *Bartók*; állítmány: *rögzítette*; birtokos jelző: *a falu*; tárgy: *dalait*)\n\nEllenőrző lista: a tartalom a kérdésre felel? A kért szerkezet biztosan benne van? A tagmondatok száma stimmel? Az alany és az állítmány egyeztetve van?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Alaptag és bővítmény",
+      "back": "Alaptag: a szószerkezet meghatározó tagja (szép **vers**). Bővítmény: az alaptagot pontosító tag (**szép** vers)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A szószerkezetek három fő típusa",
+      "back": "hozzárendelő (alany–állítmány), alárendelő (alanyos, tárgyas, határozós, jelzős), mellérendelő (kapcsolatos, ellentétes, választó, következtető, magyarázó)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Az állítmány fajtái",
+      "back": "igei (ír), névszói (szép), névszói-igei (szép volt, tanár lesz)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A jelzők fajtái és kérdéseik",
+      "back": "minőség (milyen? melyik?), mennyiség (hány? mennyi?), birtokos (kinek a …?), értelmező (a jelzett szó után, vesszővel, azonos raggal)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Értelmező jelző – felismerés",
+      "back": "A jelzett szó után áll, vessző választja el, ugyanazt a ragot kapja: Jókainak, a nagy mesemondónak."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Mondatfajták a beszélő szándéka szerint",
+      "back": "kijelentő, kérdő (eldöntendő / kiegészítendő), felkiáltó, felszólító, óhajtó"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Alárendelő összetett mondat részei",
+      "back": "főmondat + mellékmondat; utalószó (azt, az, ott, akkor, azért); kötőszó (hogy, mert, ha) vagy vonatkozó névmás (aki, ami, amely)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A mellékmondatok fajtái",
+      "back": "alanyi, állítmányi, tárgyi, határozói (hely, idő, mód, ok, cél, feltétel…), jelzői"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tárgyi mellékmondat – próba",
+      "back": "Tedd ki az *azt* utalószót, és kérdezz: Azt hiszem, hogy… → mit hiszek? → tárgyi."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Következtető vagy magyarázó mellérendelés?",
+      "back": "Következtető: ok → következmény (…, ezért/tehát …). Magyarázó: állítás → indoklás (…, ugyanis/hiszen …)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szerkezeti vázlat (ágrajz)",
+      "back": "Tagmondatok számozva; alárendelt a főmondat alá (típussal), mellérendelt mellé (a viszony nevével)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ELTE BTK, Grammatikai gyakorlókönyv: Szintagmatan (szószerkezetek)",
+      "url": "https://gepeskonyv.btk.elte.hu/adatok/Magyar/31Lakatos/Gramm_gyak_pdf%20(E)/Grammatikai_gyak_06.06.30.pdf/10%20Szintagmatan.pdf"
+    },
+    {
+      "title": "ELTE BTK, Grammatikai gyakorlókönyv: Az összetett mondatok",
+      "url": "https://gepeskonyv.btk.elte.hu/adatok/Magyar/31Lakatos/Gramm_gyak_pdf%20(E)/Grammatikai_gyak_06.06.30.pdf/19%20Az%20%f6sszetett%20mondatok.pdf"
+    },
+    {
+      "title": "Szegedi Tudományegyetem, elektronikus tananyag: Szóösszetétel (alárendelő és mellérendelő viszony)",
+      "url": "https://eta.bibl.u-szeged.hu/1490/12/szoosszetetelea9.pdf"
+    }
+  ],
+  "unverified": [
+    "Az értelmező jelzős szerkezet besorolása a szakirodalomban vitatott (alárendelő jelzős vagy sajátos, mellérendelés-szerű szerkezet); a lecke az iskolai gyakorlatot követi, és külön típusként nevezi meg."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A szószerkezet legalább két önálló szó kapcsolata: alaptag + bővítmény.",
+    "A mondatrészek – állítmány, alany, tárgy, határozó, jelző – a kérdésükkel kereshetők meg.",
+    "Az értelmező jelző a jelzett szó után áll, vesszővel elválasztva, ugyanazzal a raggal.",
+    "Összetett mondatban ahány állítmány, annyi tagmondat; a viszony alárendelő vagy mellérendelő.",
+    "A mellékmondat fajtáját az utalószó dönti el: tedd ki, és kérdezz rá."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Szószerkezet = legalább két szó",
+      "text": "Ha szószerkezetet kérnek (pl. *tárgyas*, *értelmező jelzős*), a bővítményt ÉS az alaptagot is írd le (*könyvet keresni*). Előírt feltételű mondatalkotásnál jellemzően 1 pont jár a tartalomra és 1 a nyelvi megfelelésre."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Következtető vagy magyarázó?",
+      "text": "- *ezért, tehát*: az első tagmondat az ok, a második a következmény → **következtető**.\n- *ugyanis, hiszen*: a második tagmondat indokolja az elsőt → **magyarázó**."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Utalószó-próba",
+      "text": "*Azt mondta, hogy…* → mit mondott? → **tárgyi**. *Az a baj, hogy…* → mi a baj? → **alanyi**. Ha az utalószó nincs kiírva, gondold oda, és úgy kérdezz."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Számold meg az állítmányokat",
+      "text": "„2 tagmondatból álló” mondatnál pontosan két állítmány legyen, egy mondaton belül, kötőszóval kapcsolva – három tagmondat vagy két külön mondat esetén elveszik a nyelvi pont."
+    }
+  ]
+}

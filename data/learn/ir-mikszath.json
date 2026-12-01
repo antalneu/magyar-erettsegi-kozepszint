@@ -1,0 +1,152 @@
+{
+  "id": "ir-mikszath",
+  "goals": [
+    "Felismered egy részletben a mikszáthi elbeszélő jegyeit: kiszólás, kerülgetés, anekdotikus előadás, irónia és együttérzés.",
+    "Párosítod a szereplőket a művekkel, a novellákat a két kötettel (A tót atyafiak, A jó palócok), és megnevezed a műfajt.",
+    "Kimutatod egy novellában a balladisztikus jegyeket: tragikus sors, sűrítés, kihagyás, jelképes zárókép.",
+    "Elmagyarázod a Szent Péter esernyője szerkezetét, és azt, hogyan kezeli az elbeszélő a csoda és a valóság viszonyát.",
+    "Megindokolod szóban, miért áll Mikszáth a romantika és a realizmus határán."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Hogyan bánt Mikszáth az anekdotikus próza hagyományával?",
+      "options": [
+        "Elutasította, és csak az európai realista mintákat követte",
+        "Szó szerint lejegyezte, mint egy népdalgyűjtő",
+        "Csak a nemesi anekdotákat gyűjtötte egy kötetbe",
+        "Nagy irodalommá emelte, és ironikusan meg is kérdőjelezte"
+      ],
+      "answer": 3,
+      "explain": "A lecke szerint Mikszáth a magyar anekdotikus hagyományt nagy irodalommá emelte, és egyúttal ironikusan meg is kérdőjelezte.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mi hozta meg Mikszáth első sikerét 1878 után?",
+      "options": [
+        "A Szent Péter esernyője című első regénye",
+        "A szegedi árvíz idején írt karcolatai",
+        "Képviselőként tartott parlamenti beszédei",
+        "A Pesti Hírlapban közölt szerelmes versei"
+      ],
+      "answer": 1,
+      "explain": "A Szegedi Napló munkatársaként a nagy árvíz idején írt karcolatai hozták az első sikert; a regények csak az 1890-es években születtek.",
+      "basis": "literature.career"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mi jellemzi a kerülgető (digresszív) elbeszélést?",
+      "options": [
+        "Kitérők, amelyek jelentősége csak később derül ki",
+        "Szigorúan időrendi, kitérő nélküli, tárgyszerű közlés",
+        "Az elbeszélő teljesen láthatatlan, sosem kommentál",
+        "Csak párbeszédekből álló, drámaszerű előadásmód"
+      ],
+      "answer": 0,
+      "explain": "Az elbeszélő látszólag mellékes kitérőkbe téved, és csak később derül ki ezek jelentősége a szereplők megértéséhez.",
+      "basis": "concepts[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Kiket nevez a lecke dzsentrinek?",
+      "options": [
+        "A meggazdagodott városi kereskedő- és bankárpolgárságot",
+        "A felvidéki tót pásztorokat és családjaikat",
+        "Az elszegényedő, de úri életmódhoz ragaszkodó nemességet",
+        "A föld nélküli zsellérparasztságot a palóc falvakban"
+      ],
+      "answer": 2,
+      "explain": "A dzsentri a 19. század második felében elszegényedő, de rangjához és úri életmódjához ragaszkodó közép- és kisnemesség.",
+      "basis": "concepts[6]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A lecke tippje szerint mi a mikszáthi elbeszélésmód legbiztosabb jele egy részletben?",
+      "options": [
+        "A hosszú, pontos tájleírások sora",
+        "Az elbeszélő kiszólásai és elkalandozásai",
+        "A szereplők belső monológjai, tudatfolyam",
+        "A kötött, rímes verses forma használata"
+      ],
+      "answer": 1,
+      "explain": "A tipp szerint keresd meg, hol szól ki az elbeszélő az olvasóhoz, hol kalandozik el, hol ironikus vagy együttérző – ez a legbiztosabb jel.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mi köti össze a Szent Péter esernyője két cselekményszálát?",
+      "options": [
+        "Veronka titkos levelezése",
+        "A besztercebányai bírósági per",
+        "A glogovai templom felújítása",
+        "Maga az esernyő"
+      ],
+      "answer": 3,
+      "explain": "Az értelmezési szempontok szerint a regény két szálát az esernyő köti össze: a glogovai legendát és Gyuri nyomozását.",
+      "basis": "literature.interpretation"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Mit jelképez Az a fekete folt zárlatában a felégett hely?",
+      "options": [
+        "A megtört életet és a meg nem bocsátott bűnt",
+        "A herceg végső győzelmét és korlátlan hatalmát",
+        "A falu újjászületését a pusztító tűz után",
+        "A bacsa és a lánya kibékülését a végén"
+      ],
+      "answer": 0,
+      "explain": "A kidolgozott példa szerint a fekete folt, ahol nem nő többé semmi, a megtört élet és a meg nem bocsátott bűn emlékjele.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Hogyan viszonyul az elbeszélő a glogovaiak „csodájához”?",
+      "options": [
+        "Komolyan veszi, és valódi csodaként mutatja be",
+        "Kegyetlenül kigúnyolja a babonás falusiakat",
+        "Ironikusan mutatja be, de nem gúnyolja ki a hívőket",
+        "Semleges marad, sehol nem árulja el, mi történt"
+      ],
+      "answer": 2,
+      "explain": "Az elbeszélő ironikusan mutatja be a hiedelem keletkezését, de nem gúnyolja ki a hívő embereket – egyszerre leleplező és megértő.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Melyik novella–kötet párosítás helyes?",
+      "options": [
+        "A néhai bárány – A tót atyafiak",
+        "Bede Anna tartozása – A tót atyafiak",
+        "Az a fekete folt – A jó palócok",
+        "Az a fekete folt – A tót atyafiak"
+      ],
+      "answer": 3,
+      "explain": "A tót atyafiak a felvidéki szlovák hegyvidék világa (Az a fekete folt), A jó palócok a palóc vidéké (A néhai bárány, Bede Anna tartozása).",
+      "basis": "mistakes[3]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Kik haladnak a lecke szerint Mikszáth nyomán a dzsentri ábrázolásában?",
+      "options": [
+        "Krúdy Gyula és Móricz Zsigmond",
+        "Jókai Mór és Arany János",
+        "Petőfi Sándor és Vörösmarty Mihály",
+        "Cervantes és Gárdonyi Géza"
+      ],
+      "answer": 0,
+      "explain": "A kapcsolódások szerint Krúdy és Móricz dzsentriábrázolása Mikszáth nyomán halad; Jókai az elődje volt.",
+      "basis": "literature.connections"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# generált és ideiglenes fájlok
+build/
+tmp/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

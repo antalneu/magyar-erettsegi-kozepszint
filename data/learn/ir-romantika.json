@@ -1,0 +1,180 @@
+{
+ "id": "ir-romantika",
+ "goals": [
+  "Felsorolod a romantika fő jellemzőit (egyéniség, eredetiség, szabályok elvetése, műfajkeveredés, nemzeti múlt), és elkülöníted a klasszicizmustól és a realizmustól.",
+  "Kiszűröd egy korstílus-feladatban a romantikára nem jellemző állítást, és megnevezed, melyik korstílushoz tartozik.",
+  "Összeveted a byroni hőst és a fölösleges embert egy-egy példával.",
+  "Időrendbe állítod a magyar romantika mérföldköveit az Aurorától a Nemzeti dalig.",
+  "Elhelyezed a magyar romantikát a reformkorban, és kapcsolod Vörösmarty, Petőfi, Arany és Jókai műveihez."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mivel szemben állítja előtérbe a romantika az érzelmet és a képzeletet?",
+   "options": [
+    "A barokk vallásosságával",
+    "A felvilágosodás racionalizmusával",
+    "A realizmus társadalomrajzával",
+    "A szimbolizmus látomásaival"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a romantika a felvilágosodás racionalizmusával és a klasszicista szabályokkal szemben jelent meg.",
+   "basis": "concepts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Miért rendült meg a felvilágosodás észbe vetett hite a romantika korára?",
+   "options": [
+    "A reneszánsz újjászületése miatt",
+    "A népköltészet felfedezése miatt",
+    "A forradalmi remények kudarca miatt",
+    "A nyelvújítás sikertelensége miatt"
+   ],
+   "answer": 2,
+   "explain": "A történelmi háttér szerint a francia forradalom és a napóleoni háborúk után a forradalmi remények kiábrándulásba fordultak.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0c",
+   "q": "Melyik a helyes időrend?",
+   "options": [
+    "Himnusz – Aurora – Zalán futása",
+    "Zalán futása – Himnusz – Aurora",
+    "Aurora – Zalán futása – Himnusz",
+    "Aurora – Himnusz – Zalán futása"
+   ],
+   "answer": 3,
+   "explain": "A lecke évszámai szerint: Aurora (1821 ősze), Himnusz (1823), Zalán futása (1825).",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi jellemzi a fölösleges embert?",
+   "options": [
+    "Tétlen, unatkozik, nem talál célt",
+    "Lázadó, kalandokat keres, száműzött",
+    "Vallásos, aszkéta, lemond a világról",
+    "Tárgyilagos, tipikus társadalmi alak"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a fölösleges ember művelt, tehetséges, de nem talál feladatot, unatkozik, tétlen.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik alak példázza a romantikában a groteszk és a fenséges egymás mellé állítását?",
+   "options": [
+    "Childe Harold",
+    "Tatjána",
+    "Quasimodo",
+    "Lenszkij"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint Quasimodo torz külseje és nemes lelke a groteszk és a fenséges együttesének példája.",
+   "basis": "concepts[9]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mi a romantikus irónia a lecke szerint?",
+   "options": [
+    "Az alkotó fölénye saját műve fölött",
+    "A szereplők gúnyos párbeszéde",
+    "A klasszicista szabályok szigorú betartása",
+    "A népköltészet humoros elemei"
+   ],
+   "answer": 0,
+   "explain": "Az értelmezési szempontok szerint a romantikus irónia az alkotó fölénye a mű fölött: kiszólások, a fikció leleplezése.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Miben különbözik a romantika a realizmustól a módszer szerint?",
+   "options": [
+    "A romantika tárgyilagos, a realizmus eszményít",
+    "Mindkettő a hármas egységet követi",
+    "A romantika eszményít, végletekben gondolkodik",
+    "A realizmus a középkort, a romantika a jelent ábrázolja"
+   ],
+   "answer": 2,
+   "explain": "A módszer szerint a realizmus tárgyilagos, tipikus társadalomrajzot keres, a romantika viszont eszményít és végletekben gondolkodik.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Miért tragikus Anyegin tétlensége a kidolgozott példa szerint?",
+   "options": [
+    "Lázadása miatt száműzik a hazájából",
+    "Elszalasztja a szerelmet, tragédiát okoz",
+    "A görög szabadságharcban hal meg",
+    "A forradalom elveszi a vagyonát"
+   ],
+   "answer": 1,
+   "explain": "A példa szerint Anyegin elszalasztja Tatjána szerelmét, és Lenszkij halálát okozza a párbajban.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mi jellemzi a magyar romantikában az 1830-as éveket a példa értelmezése szerint?",
+   "options": [
+    "A népies romantika és a forradalom",
+    "Az Aurora-kör indulása",
+    "A Nyugat folyóirat megalapítása",
+    "Az intézmények kiépülése"
+   ],
+   "answer": 3,
+   "explain": "Az időrendi példa értelmezése szerint az 1830-as évek az intézmények (pl. Kisfaludy Társaság) kiépülésének kora.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik állítás igaz Jókairól a lecke szerint?",
+   "options": [
+    "Realista szerző, tárgyilagos ábrázolással",
+    "Klasszicista, a mértéket követi",
+    "Romantikus szerző, nem realista",
+    "A szimbolizmus első magyar alakja"
+   ],
+   "answer": 2,
+   "explain": "A gyakori hibák szerint Jókait nem helyes realistának nevezni: ő romantikus, Mikszáth átmenet.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért téves azt mondani, hogy a magyar romantika 1849-cel véget ért?",
+   "options": [
+    "Mert a romantika csak 1900-ban kezdődött",
+    "Mert a forradalom előtt nem volt romantika",
+    "Mert Vörösmarty klasszicista költő volt",
+    "Mert Arany balladáiban, Jókainál tovább él"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint a szabadságharc után is élt: Vörösmarty kései lírája, Arany balladái, Madách és Jókai is romantikus vonásokat mutat.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik korstílus viszi tovább a romantika látomásos örökségét a lecke kapcsolatai szerint?",
+   "options": [
+    "a klasszicizmus",
+    "a szimbolizmus",
+    "a barokk",
+    "a naturalizmus"
+   ],
+   "answer": 1,
+   "explain": "A kapcsolatok szerint a szimbolizmus a romantika látomásos örökségét folytatja.",
+   "basis": "literature.connections"
+  }
+ ]
+}

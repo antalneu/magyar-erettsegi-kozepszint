@@ -1,0 +1,166 @@
+{
+ "id": "ir-kortars",
+ "goals": [
+  "Eldöntöd a vizsga évéből visszaszámolva, hogy egy mű kortársnak számít-e a követelmény szerint, és megindokolod.",
+  "Kiválasztasz egy kortárs szerzőt, és legalább két művével bemutatod a világlátását és a kifejezésmódját szöveges példákkal.",
+  "Megfogalmazod egy kortárs mű által felvetett konkrét etikai, történeti, lélektani vagy társadalmi kérdést egy jelenethez kötve.",
+  "Felismered egy kortárs szövegben a jellegzetes eszközöket: irónia, paródia, intertextualitás, élőbeszédszerűség, füzérszerű szerkezet.",
+  "Elmondod szóban a kortárs tételt a javasolt időbeosztással, rövid, pontos idézetekkel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Hány kortárs tétel van a szóbelin, és mire kell ezért készülnöd?",
+   "options": [
+    "Egy tétel; egy szerzőt legalább két művel ismerj",
+    "Három tétel; minden szerzőtől egy-egy művet ismerj",
+    "Nincs ilyen tétel, a kortárs csak írásbelin jöhet",
+    "Két tétel; két szerzőtől egy-egy verset tanulj meg"
+   ],
+   "answer": 0,
+   "explain": "A szóbelin az 5. témakör pontosan 1 tételt kap, gyakran szerzőmegnevezés nélkül, ezért egy szerzőt legalább két művel kell alaposan ismerni.",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mit kell a követelmény szerint bemutatnod egy kortárs tételben?",
+   "options": [
+    "A szerző teljes életrajzát, minden pontos évszámmal együtt",
+    "Csak a cselekményt, időrendben, részletesen",
+    "A világlátást, a kifejezésmódot és a felvetett kérdést",
+    "A mű díjait, eladási számait és a kritikák listáját"
+   ],
+   "answer": 2,
+   "explain": "A tételben a világlátást és kifejezésmódot, egy műrészlet értelmezését és a mű által felvetett kérdést kell bemutatni.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi a novellafüzér a lecke meghatározása szerint?",
+   "options": [
+    "Egyetlen hosszú novella, fejezetekre bontva",
+    "Különböző szerzők novelláiból összeállított antológia",
+    "Versekből és novellákból vegyesen álló kötet",
+    "Önálló novellák, amelyeket közös elem egésszé fűz"
+   ],
+   "answer": 3,
+   "explain": "A novellafüzér önálló novellák sorozata, amelyeket közös elbeszélő, szereplő vagy motívum köt össze regényszerű egésszé.",
+   "basis": "concepts[6]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mi adja a visszatekintő (retrospektív) elbeszélés jelentésének egy részét?",
+   "options": [
+    "A sok párbeszéd és a gyors, drámai tempó",
+    "A gyermeki és a felnőtt nézőpont feszültsége",
+    "A mindentudó elbeszélő tárgyilagos kívülállása",
+    "A szigorúan kötött, rímes verses forma"
+   ],
+   "answer": 1,
+   "explain": "A felnőtt elbeszélő idézi fel gyerekkorát; az akkori gyermeki és a mai felnőtt nézőpont feszültsége hordozza a jelentés egy részét.",
+   "basis": "concepts[7]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Egy szerző pályája jóval 1997 előtt kezdődött. Melyik művét használd a 2027-es tételben?",
+   "options": [
+    "A legelső, pályakezdő kötetét",
+    "Bármelyiket, hiszen a szerző él",
+    "A harminc éven belül keletkezett művét",
+    "Mindig a legrégebbi, már klasszikussá vált művét"
+   ],
+   "answer": 2,
+   "explain": "A módszer első lépése szerint ellenőrizd az időhatárt, és régebben indult pálya esetén a harminc éven belüli művet használd.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Melyik a jó megfogalmazás A Gézagyerek felvetett kérdésére?",
+   "options": [
+    "Hogyan rombolhatja a jó szándék is a másságot?",
+    "A mű arra tanít, hogy mindig segítsünk másokon.",
+    "A dráma egy kis faluban, egy kőfejtőben játszódik.",
+    "A darab azt mutatja meg, hogy legyünk jó emberek."
+   ],
+   "answer": 0,
+   "explain": "A tipp szerint általános tanulság helyett konkrét kérdést kell megfogalmazni, és jelenethez kötni – például a jó szándék romboló erejét.",
+   "basis": "callouts[2]"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Milyen történeti kérdést vet fel a kidolgozott példa szerint a Vonalkód?",
+   "options": [
+    "A reformkor nemzeti és nyelvi küzdelmeit",
+    "A török hódoltság alatti falusi életet",
+    "A második világháborús front borzalmait és hőseit",
+    "A Kádár-kor hétköznapjait, az elhallgatott múltat"
+   ],
+   "answer": 3,
+   "explain": "A Vonalkód a Kádár-kori hétköznapokat idézi fel: a nyugati áruk státuszát, a határokat és az elhallgatott múltat, például 1956 emlékét.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért nem kortárs mű 2027-ben Örkény István Egyperces novellák című kötete?",
+   "options": [
+    "Mert a szerzője már nem él",
+    "Mert az 1960-as évek végén jelent meg",
+    "Mert novellákból áll, nem pedig versekből",
+    "Mert nem szerepel a tankönyvekben"
+   ],
+   "answer": 1,
+   "explain": "A határ a vizsga éve mínusz harminc év, kb. 1997; az 1968-as első kiadás ennél jóval korábbi. A szerző élete nem számít.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Hogyan idézz egy kortárs, nem közkincs műből a szóbelin?",
+   "options": [
+    "Hosszan, hogy lássák, mennyit olvastál belőle",
+    "Emlékezetből, nagyjából pontosan",
+    "Röviden, pontosan, a többit saját szavaiddal",
+    "Sehogy, kortárs műből tilos idézni"
+   ],
+   "answer": 2,
+   "explain": "Kortárs műből rövid, pontos idézet elég; a lényeget saját szavaiddal foglald össze, és csak a memoritert idézd szó szerint.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Mivel javítsd azt, ha Varró Dánielt „csak viccesnek” mutatod be?",
+   "options": [
+    "Azzal, hogy csak a gyerekverseiről beszélsz",
+    "Azzal, hogy felsorolod az összes díját",
+    "Azzal, hogy a humort teljesen kihagyod",
+    "Azzal, hogy kiemeled a humor mögötti formatudást"
+   ],
+   "answer": 3,
+   "explain": "A javítás szerint emeld ki a humor mögötti formatudást és a hagyománnyal folytatott párbeszédet; a könnyed hang komoly érzelmeket is hordoz.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik magyar szerző groteszkjéhez köti a lecke Háy János drámáját?",
+   "options": [
+    "Örkény Istvánéhoz",
+    "Arany Jánoséhoz",
+    "Kosztolányi Dezsőéhez",
+    "Weöres Sándoréhoz"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint Háy groteszk drámája Örkény groteszkjéhez és Beckett abszurdjához köthető; Arany és Weöres Varróhoz, Kosztolányi Tóth Krisztinához kapcsolódik.",
+   "basis": "literature.connections"
+  }
+ ]
+}

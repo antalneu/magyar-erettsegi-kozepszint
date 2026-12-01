@@ -1,0 +1,124 @@
+[
+ {
+  "id": "csokonai-vitez-mihaly",
+  "name": "Csokonai Vitéz Mihály",
+  "born": "1773",
+  "died": "1805",
+  "lessons": [
+   "ir-csokonai"
+  ],
+  "publicDomain": true,
+  "summary": "A magyar felvilágosodás legnagyobb költője, a **stílusszintézis** mestere: verseiben rokokó, szentimentalizmus, klasszicizmus és népiesség ötvöződik. Debrecenben született és halt meg; a Debreceni Kollégiumból 1795-ben eltávolították. 1796-ban Pozsonyban kiadta a *Diétai Magyar Múzsa* című verses lapot, 1797-ben Komáromban megismerte Vajda Juliánnát (Lillát). Fő művei: a Lilla-versek (*A Reményhez*, *Tartózkodó kérelem*), gondolati költemények (*Az estve*, *Konstancinápoly*), *A tihanyi Ekhóhoz*, a *Dorottya* (komikus eposz, 1804). Lásd: [[ir-csokonai]]."
+ },
+ {
+  "id": "kazinczy-ferenc",
+  "name": "Kazinczy Ferenc",
+  "born": "1759",
+  "died": "1831",
+  "lessons": [
+   "ir-csokonai",
+   "ir-berzsenyi-kolcsey"
+  ],
+  "publicDomain": true,
+  "summary": "A magyar felvilágosodás irodalmi életének szervezője, a **nyelvújítás** vezéralakja. Baróti Szabó Dáviddal és Batsányi Jánossal 1787-ben megalapította a Kassai Magyar Társaságot, amelynek folyóirata, a *Magyar Museum* 1788-tól jelent meg. A Martinovics-mozgalommal való kapcsolata miatt 1794 decemberében letartóztatták, 1801-ben szabadult. Széphalmon élt; levelezésével és kritikáival egy nemzedék (köztük Berzsenyi és Kölcsey) pályáját egyengette. Epigrammagyűjteménye a *Tövisek és virágok* (1811)."
+ },
+ {
+  "id": "berzsenyi-daniel",
+  "name": "Berzsenyi Dániel",
+  "born": "1776",
+  "died": "1836",
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "publicDomain": true,
+  "summary": "A magyar klasszicizmus legnagyobb költője. Egyházashetyén született, Sopronban tanult, élete nagy részét Niklán, gazdálkodással töltötte. Verseit Kis János és Kazinczy segítségével adták ki (*Versei*, 1813). Időmértékes ódái (*A magyarokhoz*) és elégiái (*A közelítő tél*) az antik formát szenvedélyes tartalommal töltik meg. Kölcsey 1817-es recenziója után alig írt verset; 1830-ban az Akadémia egyik első vidéki rendes tagja lett. Lásd: [[ir-berzsenyi-kolcsey]]."
+ },
+ {
+  "id": "kolcsey-ferenc",
+  "name": "Kölcsey Ferenc",
+  "born": "1790",
+  "died": "1838",
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "publicDomain": true,
+  "summary": "Költő, kritikus, politikus; pályája a klasszicizmusból a romantika és a nemzeti gondolat felé vezet. Sződemeteren született, korán árva lett, Csekén élt. 1823-ban írta a *Himnusz*t, amely Erkel Ferenc zenéjével (1844) nemzeti énekké vált. További fő művei: *Vanitatum vanitas* (1823), *Huszt* (1831), *Zrínyi második éneke* (1838), *Parainesis Kölcsey Kálmánhoz*. 1832–1835 között országgyűlési követ, a reformellenzék szónoka volt. Lásd: [[ir-berzsenyi-kolcsey]]."
+ },
+ {
+  "id": "dante-alighieri",
+  "name": "Dante Alighieri",
+  "born": "1265",
+  "died": "1321",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "Firenzei költő, a középkor és a reneszánsz határán álló világirodalmi óriás. Ifjúkori szerelme, Beatrice (Portinari) halála (1290) után írta a *Vita nuová*t. 1302-ben politikai okokból száműzték Firenzéből; Ravennában halt meg 1321-ben. Főműve az *Isteni színjáték*: 100 énekben, tercinában beszéli el a túlvilági utat. Népnyelvű (toszkán) költészete az olasz irodalmi nyelv alapja lett. Magyarra Babits Mihály fordította."
+ },
+ {
+  "id": "francesco-petrarca",
+  "name": "Francesco Petrarca",
+  "born": "1304",
+  "died": "1374",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "Itáliai költő és tudós, a reneszánsz **humanizmus** atyja. 1327-ben Avignonban, egy templomban látta meg Laurát, aki 1348-ban a pestisben halt meg. A Laura iránti szerelem verseit a *Daloskönyv* (*Canzoniere*) 366 darabja gyűjti össze; kedvelt formája, a szonett európai mintává vált. 1341-ben Rómában költővé koronázták."
+ },
+ {
+  "id": "giovanni-boccaccio",
+  "name": "Giovanni Boccaccio",
+  "born": "1313",
+  "died": "1375",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "Itáliai író, a reneszánsz próza megteremtője. Főműve a *Dekameron* (1348–1353): 100 novella keretes szerkezetben, amelyet a firenzei pestis elől vidékre menekült tíz fiatal mesél el tíz nap alatt. A mű az európai novella mintája lett. Dante tisztelője volt, a *Pokol* első énekeihez magyarázatot írt."
+ },
+ {
+  "id": "francois-villon",
+  "name": "François Villon",
+  "born": "1431 körül",
+  "died": "1463 után",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "A késő középkor francia költője, kalandos, sokszor törvényen kívüli élettel; 1463 januárja után nyoma vész. Fő művei a *Kis testamentum* (1456) és a *Nagy testamentum* (1461–1462), amelyekbe balladáit is beillesztette (pl. *Ballada a hajdani hölgyekről*). Költészetében a halál, a szegénység és az élet szeretete feszül egymásnak. (Magyar fordításai nem közkincsek, ezért csak tartalmilag tárgyaljuk.)"
+ },
+ {
+  "id": "miguel-de-cervantes",
+  "name": "Miguel de Cervantes",
+  "born": "1547",
+  "died": "1616",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "Spanyol író, a késő reneszánsz nagy alakja. Főműve a *Don Quijote* (I. rész 1605, II. rész 1615), a lovagregények paródiája, amelyet az első modern regények egyikének tartanak. A képzelet és a valóság, az eszmény és a hétköznapi józanság (Don Quijote és Sancho Panza) ellentéte a mű alapja."
+ },
+ {
+  "id": "voltaire",
+  "name": "Voltaire (François-Marie Arouet)",
+  "born": "1694",
+  "died": "1778",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "A francia felvilágosodás vezéralakja, filozófus, író, a vallási türelmetlenség és az előítéletek bírálója. Párizsban született és halt meg. Legismertebb műve a *Candide* (1759), szatirikus filozófiai regény, amely a „lehetséges világok legjobbika” optimista tanát gúnyolja ki."
+ },
+ {
+  "id": "johann-wolfgang-goethe",
+  "name": "Johann Wolfgang Goethe",
+  "born": "1749",
+  "died": "1832",
+  "lessons": [
+   "ir-vilag-kozepkor-felvilagosodas"
+  ],
+  "publicDomain": true,
+  "summary": "A német irodalom legnagyobb alakja (Frankfurt am Main, 1749 – Weimar, 1832). Ifjúkori levélregénye, *Az ifjú Werther szenvedései* (1774) a *Sturm und Drang* és a szentimentalizmus kulcsműve, egész Európában „Werther-lázat” keltett. Később a weimari klasszika vezéralakja lett; fő műve a *Faust* (I. rész 1808, II. rész 1832)."
+ }
+]

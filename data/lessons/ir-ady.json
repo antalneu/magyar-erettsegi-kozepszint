@@ -1,0 +1,468 @@
+{
+  "id": "ir-ady",
+  "title": "Ady Endre",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Ady Endre költői pályáját és szimbolista kifejezésmódját, a nagy kötetek témaköreit (ars poetica, magyarság, Léda- és Csinszka-versek, istenes és háborús versek), és megtanulod 8 kulcsvers értelmezésének fő szempontjait.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a szerző–cím–kötet–téma párosítás, gondolattérkép (pl. szerelmi versek: Léda / Csinszka), hibajavítás, versrészlet felismerése.\n- **Írásbeli II.:** Ady-vers műértelmezésre is kijöhet, a témakifejtő esszében pedig motívumként (éjszaka, ugar, Isten, szerelem mint harc) vagy életműként.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. Ady szerelmi lírája, magyarság-versei, istenes versei), memoriterrel.",
+    "prereq": [
+      "ir-vilag-modern",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "szimbolizmus",
+      "def": "A 19. század végén Franciaországban kialakult irányzat (Baudelaire, Verlaine, Rimbaud). A jelkép (szimbólum) nem egy dolgot jelöl, hanem kimondhatatlan lelkiállapotot, sejtelmet sugall; fontos a zeneiség és a hangulat. Ady ennek a magyar megteremtője."
+    },
+    {
+      "term": "szimbólum (jelkép)",
+      "def": "Olyan kép, amelynek a fogalmi része nincs kimondva, ezért több jelentést is hordozhat (pl. az *ugar* egyszerre parlagon hagyott föld, elmaradott ország és meg nem művelt lélek)."
+    },
+    {
+      "term": "látomásos (vizionárius) vers",
+      "def": "A valóságos táj vagy helyzet álomszerű, gyakran rémisztő képsorrá alakul, amely belső vagy történelmi állapotot fejez ki (pl. *A magyar Ugaron*, *Kocsi-út az éjszakában*)."
+    },
+    {
+      "term": "ars poetica",
+      "def": "Költői hitvallás: a költő szerepéről, feladatáról, a költészet céljáról szóló vers. Adynál: a *Góg és Magóg fia vagyok én…* és az *Új vizeken járok*."
+    },
+    {
+      "term": "Léda-versek",
+      "def": "A Diósyné Brüll Adélhoz (Ady nevében: Léda) írt szerelmi versek (1903–1912). A szerelem bennük harc, gyötrelem, halállal összefonódó szenvedély; a nő gyakran egyenrangú, sőt fölényes társ."
+    },
+    {
+      "term": "Csinszka-versek",
+      "def": "A feleségéhez, Boncza Bertához (Csinszka) írt versek (1915-től). A háború pusztulásával szemben a szerelem menedék, a hűség és a megtartó társ élménye."
+    },
+    {
+      "term": "istenes versek",
+      "def": "Ady Isten-képe változó: hol gyermeki emlék, hol a halál vagy a remény jelképe, hol bizonytalan, kereső viszony. Fő gyűjtőhelyük *Az Illés szekerén* (1908) *A Sion-hegy alatt* című ciklusa."
+    },
+    {
+      "term": "kötetkompozíció, ciklus",
+      "def": "Ady tudatosan szerkesztett köteteket: egy nyitóvers (prológus) után ciklusokba rendezte a verseket. Az *Új versek* (1906) ciklusai pl.: Léda asszony zsoltárai, A magyar Ugaron, A daloló Páris, Szűz ormok vándora."
+    },
+    {
+      "term": "Nyugat (folyóirat)",
+      "def": "1908-ban indult modern irodalmi folyóirat; Ady már az első számban szerepelt, a lap vezéralakja lett. Bővebben: [[ir-nyugat]]."
+    },
+    {
+      "term": "háborús (háborúellenes) versek",
+      "def": "Az első világháború idején írt versek, elsősorban *A halottak élén* (1918) kötetben: az embertelenség elleni tiltakozás, a pusztulás látomása, a humánum őrzése (*Emlékezés egy nyár-éjszakára*, *Ember az embertelenségben*)."
+    }
+  ],
+  "method": "**Így dolgozz egy Ady-verssel (írásban és szóban):**\n\n1. **Helyezd el a pályán.** Melyik kötetből való, melyik témakörhöz tartozik (ars poetica, magyarság, szerelem – Léda vagy Csinszka –, Isten, élet-halál, háború)? Már ez fél értelmezés.\n2. **Keresd meg a központi szimbólumot.** Adynál szinte mindig van egy uralkodó kép (ugar, héja, éjszaka, kapu, szem). Írd le a szó szerinti jelentését, majd 2–3 átvitt jelentését.\n3. **Figyeld a beszélő szerepét.** Ki a lírai én? Próféta, lázadó, magyar „Messiás”, szerelmes harcos, Istent kereső ember, a háború túlélője? Hogyan viszonyul a közösséghez?\n4. **Nézd meg a szerkezetet.** Van-e ellentét (régi–új, Kelet–Nyugat, élet–halál)? Hol fordul meg a vers? Mit nyomatékosít az ismétlés, a refrén?\n5. **Hangulat és nyelv.** Archaizálás (régies szavak), szokatlan szóösszetételek, nagy kezdőbetűs fogalmak (Élet, Halál, Isten), szinesztézia, alliteráció.\n6. **Kapcsold a korszakhoz.** Szimbolizmus, a Nyugat, a századelő Magyarországa (elmaradottság, úri világ), az első világháború.\n7. **Fogalmazd meg a tézist egy mondatban**, pl. „A *Héja-nász az avaron* a szerelmet közös pusztulásba vezető harcként ábrázolja.” Ezt bizonyítsd 3–4 szöveghellyel.\n\n**Szóbeli tételnél** 4 lépésben építs: életrajzi keret (2–3 mondat) → a tétel témaköre a pályán → 2 vers részletesen → memoriter + összegzés. Lásd: [[sz-szobeli]].",
+  "examples": [
+    {
+      "title": "1. Gondolattérkép: Ady szerelmi lírája",
+      "task": "Rendezd két csoportba a következőket: *Héja-nász az avaron*, *Őrizem a szemed*, *Elbocsátó, szép üzenet*, *Lédával a bálban*, Boncza Berta, Diósyné Brüll Adél! Nevezd meg a két csoportot, és írj mindegyikhez egy jellemző vonást!",
+      "solution": "**Léda-versek:** Diósyné Brüll Adél, *Héja-nász az avaron* (Új versek, 1906), *Lédával a bálban* (Vér és arany, 1907), *Elbocsátó, szép üzenet* (A magunk szerelme, 1913 – a szakítás verse). Jellemző: a szerelem harc, szenvedély és pusztulás, a két fél egymás ellenfele is.\n\n**Csinszka-versek:** Boncza Berta, *Őrizem a szemed* (A halottak élén, 1918). Jellemző: a szerelem menedék és hűség, a háborús pusztulás közepette megtartó erő.\n\n*Tipp:* az ilyen feladatban mindig figyelj a kötetre is – a Léda-versek a korai, a Csinszka-versek a kései kötetekben vannak."
+    },
+    {
+      "title": "2. Központi szimbólum értelmezése: A magyar Ugaron",
+      "task": "Magyarázd meg, mit jelent az *ugar* szimbólum a versben, és milyen ellentétre épül a költemény!",
+      "solution": "Az **ugar** szó szerint megműveletlen, parlagon hagyott föld. A versben ez **a századelő elmaradott Magyarországának** jelképe, ahol a szép és értékes dolgok (a virág) elvadulnak, elfojtódnak. A lírai én virágot keres, de a gaz (dudva, muhar) körülfonja, „lehúzza”.\n\nAz ellentét: **a lehetőségekben gazdag föld (ős, buja) – és a műveletlenség, elvadultság**. A föld termékeny lenne, de senki sem műveli: ez a tehetség és a kulturális megújulás elfojtására utal. A vers a *Új versek* „A magyar Ugaron” ciklusának címadó és záró darabja, a ciklus első verse pedig *A Hortobágy poétája*, amely hasonlóan a költő sorsát mutatja a műveletlen közegben.\n\n> Elvadult tájon gázolok:\n> Ős, buja földön dudva, muhar.\n— Ady Endre: A magyar Ugaron (1905)"
+    },
+    {
+      "title": "3. Ars poetica: Góg és Magóg fia vagyok én…",
+      "task": "Miért nyitja Ady ezzel a verssel az *Új versek* kötetet? Milyen költői szerepet vállal?",
+      "solution": "A vers a kötet **programadó nyitánya (prológusa)**. A lírai én egyszerre keleti, ősi eredetű (Góg és Magóg – bibliai-legendás, a magyarság keleti eredetére utaló nevek, Verecke) és a nyugati újítás hozója (Dévénynél akar betörni „Új időknek új dalaival”). A szerep: **a lázadó, újító költő**, aki tudja, hogy a hagyománytisztelő közeg (a „kaput, falat” döngető én hiába zörget) elutasítja, mégis vállalja a harcot. A záró kép dacos: az új dal akkor is „győztes” és magyar marad, ha gyalázzák.\n\n> Góg és Magóg fia vagyok én,\n> Hiába döngetek kaput, falat\n> S mégis megkérdem tőletek:\n> Szabad-e sírni a Kárpátok alatt?\n— Ady Endre: Góg és Magóg fia vagyok én… (Új versek, 1906)"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Léda és Csinszka összekeverése (pl. az *Őrizem a szemed*-et Lédához kötni).",
+      "fix": "Léda = Diósyné Brüll Adél, 1903–1912, korai kötetek; Csinszka = Boncza Berta, feleség 1915-től, kései versek (*A halottak élén*)."
+    },
+    {
+      "mistake": "A szimbólumot egyetlen jelentésre szűkíteni („az ugar = Magyarország, és kész”).",
+      "fix": "A szimbólum lényege a többértelműség: nevezz meg legalább két jelentésréteget (táj – ország – lélek)."
+    },
+    {
+      "mistake": "Életrajzi pletykával helyettesíteni az elemzést (pl. a Léda-viszony részleteit mesélni).",
+      "fix": "Az életrajz csak keret: a vers képeiből, szerkezetéből érvelj."
+    },
+    {
+      "mistake": "Az *Új versek* évszámát vagy jelentőségét elrontani.",
+      "fix": "*Új versek* – 1906: a modern magyar líra kezdete, a 20. századi magyar költészet nyitánya."
+    },
+    {
+      "mistake": "Az istenes verseket hagyományos vallásos áhítatként tárgyalni.",
+      "fix": "Ady istenélménye kereső, ellentmondásos: Isten hol gyermekkori emlék, hol a halál, hol a remény jelképe."
+    },
+    {
+      "mistake": "Memoriternél sorrendcsere vagy szócsere.",
+      "fix": "A memoritert szöveghűen tanuld; ellenőrizd a hiteles szöveget a szöveggyűjteményben vagy a MEK-en."
+    }
+  ],
+  "summary": [
+    "Ady Endre (1877–1919) a magyar szimbolizmus megteremtője; az *Új versek* (1906) a modern magyar líra kezdete.",
+    "Köteteit tudatosan szerkesztette: nyitóvers + ciklusok; a fő témakörök: ars poetica, magyarság, szerelem, Isten, pénz, élet-halál, később a háború.",
+    "Ars poeticáiban a lázadó, újító, prófétai költő szerepét vállalja (*Góg és Magóg fia vagyok én…*, *Új vizeken járok*).",
+    "Magyarság-verseiben az elmaradott ország és a tehetség elfojtása a fő téma (*A magyar Ugaron*, *A Hortobágy poétája*); a kritika mögött mély hazaszeretet áll.",
+    "A Léda-szerelem harc és pusztulás (*Héja-nász az avaron*), a szakítás verse az *Elbocsátó, szép üzenet*; a Csinszka-versekben a szerelem menedék (*Őrizem a szemed*).",
+    "Istenes verseiben (*A Sion-hegy alatt*) Isten-kereső, bizonytalan, gyermeki emlékekből táplálkozó viszony jelenik meg.",
+    "*A halottak élén* (1918) háborús verseiben a humánum megőrzése és a pusztulás látomása áll középpontban (*Emlékezés egy nyár-éjszakára*).",
+    "Nyelvére jellemző a szimbólum, a látomás, az archaizálás, a nagy kezdőbetűs fogalmak és az erős zeneiség."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik kötet jelent meg 1906-ban, és tekinthető a modern magyar líra kezdetének?",
+        "options": [
+          "Vér és arany",
+          "A halottak élén",
+          "Még egyszer",
+          "Új versek"
+        ],
+        "answer": 3,
+        "explain": "Az *Új versek* (1906) Ady harmadik kötete, de az első, amelyben már teljes fegyverzetben jelenik meg szimbolista lírája."
+      },
+      {
+        "q": "Ki volt Léda?",
+        "options": [
+          "Brüll Adél",
+          "Boncza Berta",
+          "Dénes Zsófia",
+          "Sárvári Anna"
+        ],
+        "answer": 0,
+        "explain": "Léda = Diósyné Brüll Adél; Boncza Berta Csinszka, Sárvári Anna pedig Juhász Gyula Annája."
+      },
+      {
+        "q": "Melyik vers a Léda-szerelem lezárása?",
+        "options": [
+          "Kocsi-út az éjszakában",
+          "Elbocsátó, szép üzenet",
+          "Héja-nász az avaron",
+          "A Sion-hegy alatt"
+        ],
+        "answer": 1,
+        "explain": "Az *Elbocsátó, szép üzenet* (1912) a szakítás verse; a *A magunk szerelme* (1913) kötetben jelent meg."
+      },
+      {
+        "q": "Melyik kötetben található az *Emlékezés egy nyár-éjszakára*?",
+        "options": [
+          "Az Illés szekerén",
+          "Szeretném, ha szeretnének",
+          "A halottak élén",
+          "Új versek"
+        ],
+        "answer": 2,
+        "explain": "*A halottak élén* (1918) a háborús évek kötete; a vers az „Ember az embertelenségben” ciklusban van."
+      },
+      {
+        "q": "Mi a *Héja-nász az avaron* központi metaforája?",
+        "options": [
+          "a szerelem mint biztos, csendes kikötő",
+          "a szerelem mint gyermekkori emlék",
+          "a szerelem mint alázatos imádság",
+          "a szerelmesek mint két ragadozó madár"
+        ],
+        "answer": 3,
+        "explain": "A két héja egymást is tépő, szenvedélyes nászrepülése a harcként és pusztulásként élt szerelem képe."
+      },
+      {
+        "q": "Melyik NEM az *Új versek* egyik ciklusa?",
+        "options": [
+          "Ember az embertelenségben",
+          "Léda asszony zsoltárai",
+          "A daloló Páris",
+          "A magyar Ugaron"
+        ],
+        "answer": 0,
+        "explain": "Az „Ember az embertelenségben” *A halottak élén* (1918) ciklusa."
+      },
+      {
+        "q": "Melyik folyóirat első számában szerepelt Ady már 1908-ban?",
+        "options": [
+          "Holnap",
+          "Szép Szó",
+          "Nyugat",
+          "Új Idők"
+        ],
+        "answer": 2,
+        "explain": "A *Nyugat* 1908-ban indult; Ady a lap vezéralakja lett. A *Holnap* nagyváradi antológia volt (1908)."
+      },
+      {
+        "q": "Melyik vers található *Az Illés szekerén* (1908) kötet istenes ciklusában?",
+        "options": [
+          "Kocsi-út az éjszakában",
+          "A Sion-hegy alatt",
+          "A Hortobágy poétája",
+          "Lédával a bálban"
+        ],
+        "answer": 1,
+        "explain": "*A Sion-hegy alatt* a kötet első ciklusának címadó verse is."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a verseket a kötetekkel! Versek: *Góg és Magóg fia vagyok én…*, *Kocsi-út az éjszakában*, *Elbocsátó, szép üzenet*, *Őrizem a szemed*. Kötetek: *Új versek*, *Szeretném, ha szeretnének*, *A magunk szerelme*, *A halottak élén*.",
+        "hints": [
+          "A kötetek időrendje: 1906 – 1909 – 1913 – 1918.",
+          "A szakítás verse 1912-ben született, a Csinszka-vers a háború idején."
+        ],
+        "solution": "*Góg és Magóg…* – *Új versek* (1906, nyitóvers); *Kocsi-út az éjszakában* – *Szeretném, ha szeretnének* (1909); *Elbocsátó, szép üzenet* – *A magunk szerelme* (1913); *Őrizem a szemed* – *A halottak élén* (1918)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Sorolj fel Ady költészetéből öt témakört, és mindegyikhez írj egy verscímet!",
+        "hints": [
+          "Gondolj a kötetek ciklusaira: szerelem, magyarság, Isten …",
+          "A háború is külön témakör."
+        ],
+        "solution": "Például: **ars poetica** – *Góg és Magóg fia vagyok én…*; **magyarság** – *A magyar Ugaron*; **Léda-szerelem** – *Héja-nász az avaron*; **Csinszka-szerelem** – *Őrizem a szemed*; **istenes versek** – *A Sion-hegy alatt*; **háború** – *Emlékezés egy nyár-éjszakára*. (Bármely öt helyes pár elfogadható.)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze a *Héja-nász az avaron* és az *Őrizem a szemed* szerelemfelfogását 6–8 mondatban!",
+        "hints": [
+          "Milyen képpel jelenik meg a szerelem az egyikben és a másikban?",
+          "Gondolj a kor különbségére: 1905 körül és a háború idején.",
+          "Figyeld a mozgást: rohanás, repülés kontra mozdulatlan őrzés."
+        ],
+        "solution": "A **Héja-nász** (Új versek, Léda-vers) a szerelmet két ragadozó madár harcaként ábrázolja: a nászrepülés egyben marakodás, a vers végén a zárósor szerint a pár együtt pusztul el („S lehullunk az őszi avaron.”), vagyis a szenvedély pusztulásba vezet. Az őszi táj, a vándorlás és a vér képei mozgalmasak, drámaiak. Az **Őrizem a szemed** (A halottak élén, Csinszka-vers) ezzel szemben csendes, nyugodt: a lírai én vénülő kézzel fogja a társ kezét, és őrzi a szemét. A szerelem itt nem harc, hanem **menedék és megtartó hűség** a háború pusztulásával szemben. A vers egyszerű, dalszerű, ismétlésekre épül, ami a biztonság érzetét erősíti. A két vers együtt mutatja Ady szerelmi lírájának fejlődését: a szenvedélyes, önpusztító viszonytól a társ megtalálásáig."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Értelmezd *A Hortobágy poétája* című vers címét és alaphelyzetét! Hogyan kapcsolódik a vers *A magyar Ugaron*-hoz?",
+        "hints": [
+          "Ki a „poéta” a versben, és milyen környezetben él?",
+          "Mindkét vers ugyanabban a ciklusban van."
+        ],
+        "solution": "A cím paradox: a **Hortobágy** a pusztai, földhözragadt pásztorvilág, a **poéta** a szépség, a művészet embere. A vers főszereplője csordát őriz, lelkében szépségek, álmok születnek, de a durva, közönyös környezet miatt ezek elhalnak, nem kapnak hangot. A vers így **a tehetség elfojtásáról** szól az elmaradott Magyarországon. Ugyanez a gondolat *A magyar Ugaron*-ban is: ott a virágot nyeli el a gaz. Mindkét vers az *Új versek* „A magyar Ugaron” ciklusában van: az egyik nyitja, a másik zárja a ciklust."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (kb. 10–12 pontban):** Mutasd be Ady Endre szerelmi költészetének változását legalább három vers alapján! Térj ki a két szerelmi kapcsolat szerepére, a képalkotásra és a szerelemfelfogás változására!",
+        "hints": [
+          "Építs időrendet: Új versek → Vér és arany → A magunk szerelme → A halottak élén.",
+          "Minden vershez egy központi kép + egy értelmező mondat kell.",
+          "A befejezésben fogalmazz meg egy összegző tételt a változásról."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Ady a szerelmi líra megújítója; a szerelem nála létkérdés, nem idill.\n2. Életrajzi keret röviden: Léda (Diósyné Brüll Adél, 1903–1912) – Csinszka (Boncza Berta, házasság 1915).\n3. **Héja-nász az avaron** (Új versek, 1906): a szerelem két ragadozó harca, őszi pusztulás, halál-motívum.\n4. Elemzési szempont: dinamikus mozgásképek, ősz–avar–vér, „nász” és „hullás” ellentéte.\n5. **Lédával a bálban** (Vér és arany, 1907): a pár és a mulatozó tömeg ellentéte; a szerelem halállal fenyegető, kívülálló.\n6. **Elbocsátó, szép üzenet** (1912): a szakítás – a lírai én fölényes, kegyetlen gesztusa; a szerelem önimádatként leleplezve.\n7. Fordulat: a háború és a házasság → új szerelemfelfogás.\n8. **Őrizem a szemed** (A halottak élén, 1918): csend, hűség, egymás megtartása, dalszerű ismétlések.\n9. Összevetés: harc → menedék; egyenrangú ellenfél → társ; halál mint szenvedély vége → halál mint fenyegető külső világ.\n10. Kapcsolódás: Petőfi hitvesi lírája (Szendrey Júlia) – más, idillikusabb szerelemfelfogás; lásd [[ir-petofi]].\n11. Befejezés: Ady szerelmi lírája a modern ember magányát és társkeresését fejezi ki.\n\n*Értékelésnél fontos:* a tézis világos legyen, minden állítást szöveges példa támasszon alá, és legyen összevetés, ne csak egymás után sorolás. Lásd még: [[sz-temakifejto-eletmu]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmező feladat (gyakorló):** Olvasd el az *Emlékezés egy nyár-éjszakára* című verset a szöveggyűjteményből, és írj 3 bekezdésnyi értelmezést arról, hogyan jelenik meg a háború kitörésének élménye a versben! (A vers szövegét a szöveggyűjteményben vagy a MEK Ady-kötetében találod.)",
+        "hints": [
+          "Figyeld az ismétlődő sorkezdő formulát és a refrénszerű sorokat.",
+          "Milyen természeti és mitikus képek jelzik a rendellenességet?",
+          "Hogyan viszonyul a múlt (emlékezés) a jelenhez?"
+        ],
+        "solution": "**Lehetséges értelmezés vázlata:**\n\n1. **Alaphelyzet és cím:** a lírai én visszaemlékezik az 1914-es nyári éjszakára, amikor kitört a háború. Az emlékezés nézőpontja megmutatja, hogy az az éjszaka a „régi világ” végét jelentette.\n2. **Képalkotás:** a vers természetellenes, babonás, apokaliptikus jelenségek sorát rajzolja meg (riadt állatok, furcsa fények, félelmetes égi jelek). A világ rendje felborul, ez **látomásos** ábrázolás. A visszatérő, ismétlődő sorok (refrénszerű kijelentések az éjszaka „különösségéről”) a szorongást fokozzák.\n3. **Jelentés:** a háború nemcsak politikai esemény, hanem **erkölcsi és kozmikus katasztrófa**: az emberség elvész, a lírai én is megrendül. A vers *A halottak élén* (1918) kötet „Ember az embertelenségben” ciklusának második darabja; a ciklus címe is jelzi Ady célját: a humánum megőrzését a pusztulásban.\n\n*Ellenőrizd:* van-e tézis, idéztél-e rövid szöveghelyeket, és kitértél-e a refrén / ismétlés funkciójára."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Ady a **századforduló** Magyarországának költője: a gazdasági fejlődés mellett megmaradt a feudális-úri társadalom, a nagybirtok, a szegénység és a kivándorlás. Európában a **szimbolizmus** és a szecesszió hódított (Baudelaire, Verlaine; lásd [[ir-vilag-modern]]). Ady párizsi útjai (1904-től többször) közvetlen kapcsolatot teremtettek a francia modernséggel. 1908-ban indult a **Nyugat**, és ugyanebben az évben jelent meg Nagyváradon a *Holnap* antológia: a magyar irodalmi modernség kezdete. Ady körül éles viták folytak – a konzervatív kritika „érthetetlennek” és hazafiatlannak tartotta. Az első világháború (1914–1918) alatt háborúellenes költőként a humánum hangja lett. Lásd még: [[ir-nyugat]].",
+    "career": "- **1877. november 22.:** születik Érmindszenten (ma Romániában), elszegényedett kisnemesi családban.\n- Iskolák: Nagykároly (piarista gimnázium), Zilah (református kollégium); jogi tanulmányok Debrecenben, majd újságírás.\n- **1899:** *Versek* (Debrecen); **1900-tól Nagyvárad**, újságíró (*Szabadság*, *Nagyváradi Napló*). **1903:** *Még egyszer*; megismeri **Lédát** (Diósyné Brüll Adél).\n- **1904-től** többször Párizsban; a *Budapesti Napló* munkatársa.\n- **1906: *Új versek*** – a modern magyar líra kezdete. Majd: *Vér és arany* (1907), *Az Illés szekerén* (1908), *Szeretném, ha szeretnének* (1909), *A Minden-Titkok versei* (1910), *A menekülő Élet* (1912), *A magunk szerelme* (1913), *Ki látott engem?* (1914).\n- **1908:** a *Nyugat* indulásától munkatárs, később a lap egyik szerkesztője.\n- **1912:** szakítás Lédával (*Elbocsátó, szép üzenet*).\n- **1915:** házasság **Boncza Bertával (Csinszka)**; Csucsán él.\n- **1918:** *A halottak élén* – a háborús versek kötete.\n- **1919. január 27.:** meghal Budapesten. Posztumusz kötet: *Az utolsó hajók* (1923).",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** Ady lírai énje nagyszabású, gyakran mitizált alak: lázadó, próféta, a „magyar Messiás”, aki a megváltás helyett szenvedést kap. Az *Új vizeken járok* bátor újítója vállalja a magányt.\n- **Magyarság-kép:** egyszerre ostorozó és szerető. Az *Ugar*, a *Hortobágy* a műveletlen, közönyös közeg; a kritika azonban a felemelkedés vágyából fakad. Gyakran ellentétekben gondolkodik: Kelet–Nyugat, régi–új, úr–paraszt.\n- **Szerelem:** a Léda-versekben harc, birtoklás, élet és halál határán álló szenvedély (*Héja-nász az avaron*); a szakítás versében fölényes leszámolás. A Csinszka-versekben a megtartó, csendes társ (*Őrizem a szemed*).\n- **Isten:** nem dogmatikus hit, hanem kereső viszony: gyermeki emlék, vigasz, a halál vagy a remény jelképe (*A Sion-hegy alatt* – a lírai én nem tud imádkozni, csak a gyermekkori imádság foszlányait találja).\n- **Élet-halál, pénz:** a halál vonzó és rettenetes (*A halál rokona*), a pénz („Disznófejű Nagyúr”) a lélek ellensége.\n- **Háború:** *A halottak élén* a humánum őrzése, a pusztulás látomása (*Emlékezés egy nyár-éjszakára*), a magyarság féltése.\n- **Nyelv:** szimbólumok, látomások, archaizálás, szóösszetételek, nagy kezdőbetűs fogalmak, erős ritmus (gyakran ütemhangsúlyos és időmértékes elemek keveredése – ún. szimultán verselés), zeneiség.",
+    "motifs": [
+      "ugar",
+      "éjszaka",
+      "ősz, avar",
+      "héja / ragadozó madár",
+      "kapu, fal",
+      "Isten",
+      "halál",
+      "pénz (Disznófejű Nagyúr)",
+      "hajó, víz",
+      "szem, kéz (Csinszka-versek)"
+    ],
+    "connections": "- **Petőfi** öröksége: a forradalmár, közösségi költő szerepe; Ady *A forradalmár Petőfi* címmel válogatást is szerkesztett. Lásd [[ir-petofi]].\n- **Vajda János** és **Baudelaire** – a modern, szorongó lírai én előzményei.\n- **Babits** és a Nyugat költői Adyhoz képest határozták meg magukat; Babits a *Petőfi koszorúi* című vitában és Ady halála után is foglalkozott vele ([[ir-babits]]).\n- **József Attila** pályakezdésére Ady erős hatással volt, később kritikusan is viszonyult hozzá ([[ir-jozsef-attila]]).\n- Témakifejtő esszéhez: éjszaka-motívum (Ady – Babits *Esti kérdés* – József Attila), lásd [[sz-temakifejto-motivum]].",
+    "authors": [
+      "ady-endre"
+    ],
+    "works": [
+      "ady-endre--gog-es-magog",
+      "ady-endre--a-hortobagy-poetaja",
+      "ady-endre--a-magyar-ugaron",
+      "ady-endre--heja-nasz-az-avaron",
+      "ady-endre--elbocsato-szep-uzenet",
+      "ady-endre--a-sion-hegy-alatt",
+      "ady-endre--orizem-a-szemed",
+      "ady-endre--emlekezes-egy-nyar-ejszakara"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Ady első igazi modern kötete és éve",
+      "back": "*Új versek* – 1906"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Léda valódi neve",
+      "back": "Diósyné Brüll Adél (kapcsolat: 1903–1912)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Csinszka valódi neve",
+      "back": "Boncza Berta, Ady felesége 1915-től"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Elbocsátó, szép üzenet* – mikor, miről?",
+      "back": "1912, a Lédával való szakítás verse; kötet: *A magunk szerelme* (1913)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Őrizem a szemed* – kötet, téma",
+      "back": "*A halottak élén* (1918); Csinszka-vers, a szerelem mint menedék a háborúban"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A Sion-hegy alatt* – kötet, téma",
+      "back": "*Az Illés szekerén* (1908); istenes vers, Isten-keresés, gyermeki imák emléke"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Góg és Magóg fia vagyok én…* szerepe",
+      "back": "Az *Új versek* nyitóverse, ars poetica: a lázadó, újító költő"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szimbólum",
+      "back": "Többértelmű jelkép, amelynek fogalmi jelentése nincs kimondva (pl. ugar, héja)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Látomásos vers",
+      "back": "A valóság álomszerű, gyakran rémisztő képsorrá alakul (pl. *A magyar Ugaron*, *Kocsi-út az éjszakában*)"
+    },
+    {
+      "kind": "korszak",
+      "front": "A Nyugat indulása és Ady szerepe",
+      "back": "1908; Ady az első számtól szerepel, a lap vezéralakja"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Emlékezés egy nyár-éjszakára* – kötet, téma",
+      "back": "*A halottak élén* (1918); a háború kitörésének apokaliptikus látomása"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Kocsi-út az éjszakában* – kötet",
+      "back": "*Szeretném, ha szeretnének* (1909); a világ széttöredezettsége, a „csonka Hold” képe"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ady Endre – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Endre_Ady"
+    },
+    {
+      "title": "Albert Tezla: Hungarian Authors – Ady Endre szócikk (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f01.htm"
+    },
+    {
+      "title": "Ady Endre összes költeményei – tartalomjegyzék (MEK)",
+      "url": "https://mek.oszk.hu/00500/00588/html/index.htm"
+    },
+    {
+      "title": "Ady: Új versek – ciklusok (MEK)",
+      "url": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+    },
+    {
+      "title": "Ady: Az Illés szekerén – ciklusok (MEK)",
+      "url": "https://mek.oszk.hu/00500/00588/html/versek03.htm"
+    },
+    {
+      "title": "Ady: Szeretném, ha szeretnének – ciklusok (MEK)",
+      "url": "https://mek.oszk.hu/00500/00588/html/versek04.htm"
+    },
+    {
+      "title": "Ady: A halottak élén – ciklusok (MEK)",
+      "url": "https://mek.oszk.hu/00500/00588/html/versek10.htm"
+    }
+  ],
+  "unverified": [
+    "Az *Emlékezés egy nyár-éjszakára* 1917-es keletkezési éve és *A magyar Ugaron* 1905-ös keletkezési éve saját ismereten alapul (a kötetbeli helyük MEK-forrással ellenőrzött).",
+    "A kötetek évszámai forrásonként eltérnek (pl. *Vér és arany* 1907/1908, *Szeretném, ha szeretnének* 1909/1910, *A Minden-Titkok versei* 1910/1911); a leckében az angol Wikipedia, illetve a MEK kötetfejlécei szerinti évet adtam meg.",
+    "A *Góg és Magóg fia vagyok én…*, *A magyar Ugaron* és a *Héja-nász az avaron* idézett sorait a MEK összkiadással ellenőriztük; a rövid szövegközi utalásokat („magyar Messiás”, „Disznófejű Nagyúr”, „csonka Hold”, „régi világ”) nem vetettük össze a hiteles szöveggel."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Ady Endre (1877–1919) a magyar szimbolizmus megteremtője; az *Új versek* (1906) a modern magyar líra kezdete.",
+    "Köteteit tudatosan szerkesztette; fő témái az ars poetica, a magyarság, a szerelem, az Isten, az élet-halál és a háború.",
+    "Ars poeticáiban a lázadó, újító, prófétai költő szerepét vállalja.",
+    "A Léda-szerelem harc és pusztulás, a Csinszka-versekben a szerelem menedék.",
+    "Nyelvét a szimbólum, a látomás, az archaizálás és az erős zeneiség jellemzi."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–kötet–téma párosítás, gondolattérkép (szerelmi versek: Léda / Csinszka), versrészlet felismerése.\n- **Szóbeli:** életmű-tétel (szerelmi líra, magyarság-versek, istenes versek) memoriterrel."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 2,
+      "title": "Jegyezd meg: a szimbólum",
+      "text": "Adynál szinte mindig van egy uralkodó kép (ugar, héja, éjszaka, kapu). A szimbólum **többértelmű**: elemzésben nevezz meg legalább két jelentésréteget (pl. táj – ország – lélek)."
+    },
+    {
+      "kind": "memoriter",
+      "step": 2,
+      "title": "Memoriter: Góg és Magóg fia vagyok én…",
+      "text": "> Góg és Magóg fia vagyok én,\n> Hiába döngetek kaput, falat\n> S mégis megkérdem tőletek:\n> Szabad-e sírni a Kárpátok alatt?\n— Ady Endre: Góg és Magóg fia vagyok én… (Új versek, 1906)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: Léda vagy Csinszka?",
+      "text": "**Léda** = Diósyné Brüll Adél (1903–1912, korai kötetek). **Csinszka** = Boncza Berta, a feleség 1915-től (kései versek, pl. *Őrizem a szemed*)."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Góg és Magóg fia vagyok én…",
+      "author": "Ady Endre",
+      "authorDied": 1919,
+      "text": "Góg és Magóg fia vagyok én,\nHiába döngetek kaput, falat\nS mégis megkérdem tőletek:\nSzabad-e sírni a Kárpátok alatt?\n\nVerecke híres útján jöttem én,\nFülembe még ősmagyar dal rivall,\nSzabad-e Dévénynél betörnöm\nÚj időknek új dalaival?\n\nFülembe forró ólmot öntsetek\nLegyek az új, az énekes Vazul,\nNe halljam az élet új dalait,\nTiporjatok reám durván, gazul.\n\nDe addig sírva, kínban, mit se várva\nMégiscsak száll új szárnyakon a dal\nS ha elátkozza százszor Pusztaszer,\nMégis győztes, mégis új és magyar.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Ady Endre összes versei (MEK 00588), eredeti helyesírással"
+    },
+    {
+      "title": "A magyar Ugaron",
+      "author": "Ady Endre",
+      "authorDied": 1919,
+      "text": "Elvadult tájon gázolok:\nŐs, buja földön dudva, muhar.\nEzt a vad mezőt ismerem,\nEz a magyar Ugar.\n\nLehajlok a szent humuszig:\nE szűzi földön valami rág.\nHej, égig-nyúló giz-gazok,\nHát nincsen itt virág?\n\nVad indák gyűrűznek körül,\nMíg a föld alvó lelkét lesem,\nRégmult virágok illata\nBódít szerelmesen.\n\nCsönd van. A dudva, a muhar,\nA gaz lehúz, altat, befed\nS egy kacagó szél suhan el\nA nagy Ugar felett.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Ady Endre összes versei (MEK 00588), eredeti helyesírással"
+    },
+    {
+      "title": "Lédával a bálban",
+      "author": "Ady Endre",
+      "authorDied": 1919,
+      "text": "Sikolt a zene, tornyosul, omlik\nParfümös, boldog, forró, ifju pára\nS a rózsakoszorús ifjak, leányok\nRettenve néznek egy fekete párra.\n\n»Kik ezek?« S mi bús csöndben belépünk.\nHalál-arcunk sötét fátyollal óvjuk\nS hervadt, régi rózsa-koszoruinkat\nA víg teremben némán szerte-szórjuk.\n\nElhal a zene s a víg teremben\nTéli szél zúg s elalusznak a lángok.\nMi táncba kezdünk és sírva, dideregve\nRebbennek szét a boldog mátka-párok.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Ady Endre összes versei (MEK 00588), eredeti helyesírással"
+    },
+    {
+      "title": "Őrizem a szemed",
+      "author": "Ady Endre",
+      "authorDied": 1919,
+      "text": "Már vénülő kezemmel\nFogom meg a kezedet,\nMár vénülő szememmel\nŐrizem a szemedet.\n\nVilágok pusztulásán\nŐsi vad, kit rettenet\nŰz, érkeztem meg hozzád\nS várok riadtan veled.\n\nMár vénülő kezemmel\nFogom meg a kezedet,\nMár vénülő szememmel\nŐrizem a szemedet.\n\nNem tudom, miért, meddig\nMaradok meg még neked,\nDe a kezedet fogom\nS őrizem a szemedet.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Ady Endre összes versei (MEK 00588), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Ady Endre: A magyar Ugaron",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Ady Endre* A magyar Ugaron *című versét! Mutassa be a tájkép szimbolikus jelentését, a lírai én és a táj viszonyát, és fogalmazza meg véleményét a vers zárlatáról!*\n\nA szülőföldhöz fűződő viszonyunk ritkán egyszerű: lehet benne szeretet és csalódás egyszerre. Ady Endre *A magyar Ugaron* című verse az *Új versek* (1906) kötet egyik legismertebb darabja, és ezt a kettős viszonyt mutatja meg. Tézisem az, hogy a vers egy elhanyagolt táj képében a korabeli magyar valóság elmaradottságát fejezi ki, a lírai én pedig hiába keresi benne az értéket, a táj végül legyőzi őt.\n\nA vers első versszaka megteremti a szimbolikus tájat. A lírai én „Elvadult tájon gázolok”, ahol a föld „Ős, buja”, de csak gaz, dudva és muhar terem rajta. Az ugar a megműveletlen, pihenő földet jelenti, Ady azonban nagybetűvel írja: „Ez a magyar Ugar.” A nagybetű jelzi, hogy nem egy konkrét mezőről, hanem szimbólumról van szó. A föld termékeny lehetne, de senki sem műveli: ez a kép a lehetőségeit elpazarló országot jelképezi.\n\nA második versszakban a lírai én közelebb hajol a földhöz: „Lehajlok a szent humuszig”. A föld „szent” és „szűzi”, vagyis a beszélő tiszteli, és értéket remél benne. A kérdés („Hát nincsen itt virág?”) azonban a csalódást fejezi ki. A virág itt a szépség, a kultúra, az alkotás jelképe, amely nem tud kinőni a gaz közül. A beszélő és a táj viszonya kettős: szereti ezt a földet, de fáj neki, hogy terméketlen.\n\nA harmadik versszakban a táj szinte élőlényként viselkedik. A „Vad indák gyűrűznek” a lírai én körül, aki „a föld alvó lelkét” lesi, és „Régmult virágok illata” bódítja. A múlt értékei tehát valaha léteztek, de ma már csak emlékként, illatként élnek. A bódulat veszélyes: a táj elaltatja azt, aki megérteni próbálja.\n\nA vers formája és hangzása is hozzájárul a jelentéshez. A négysoros versszakok rövid sorai tömörek, a mondatok gyakran egy-egy sorra szorítkoznak, és ez a szaggatottság a nehéz, lassú gázolást érzékelteti. Az alliterációk és a mély magánhangzók („dudva, muhar”, „buja földön”) tompa, súlyos hangzást adnak. A versszakok második és negyedik sora rímel, a negyedik sor pedig mindig rövidebb, mintha a versszak végén elakadna a lendület. A kulcsszavak ellentétes jelentéseket hordoznak: a föld „szent” és „szűzi”, ugyanakkor „valami rág” benne, a virágok illata „szerelmesen” bódít, de el is altat. Ez a kettősség Ady szimbolista látásmódjának jellemzője: a szimbólum nem egyértelmű, hanem több jelentést sűrít magába. Az Ugar így egyszerre szeretett szülőföld és fojtogató, pusztító erő.\n\nA zárlat a vers csúcspontja. „Csönd van.” A rövid mondat drámai szünetet teremt, majd a gaz „lehúz, altat, befed”. A három ige fokozást alkot, és a beszélő teljes vereségét mutatja: a táj magába temeti. Az utolsó két sorban „egy kacagó szél suhan el / A nagy Ugar felett.” A kacagás gúnyos, mintha maga a táj nevetne a hiábavaló küzdelmen. Véleményem szerint ez a zárlat azért erős, mert nem ad megoldást: a lírai én elbukik, és ez a bukás felrázza az olvasót. Ady nem gyűlöletből, hanem fájdalmas szeretetből bírálja hazáját, és ez a szeretet teszi hitelessé a verset ma is. Ady verse ezért nem csupán korának bírálata, hanem minden olyan közösség számára tanulságos, amely nem használja ki értékeit. A kacagó szél képe azt is jelzi, hogy a közöny és a tétlenség gyakran erősebb, mint az egyén legjobb szándéka."
+    },
+    {
+      "title": "A szerelem változó képe Ady Endre költészetében",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan változik a szerelem képe Ady Endre költészetében! Elemzését legalább három, különböző pályaszakaszból származó versre alapozza!*\n\nAdy Endre szerelmi költészete gyökeresen szakított a 19. századi hagyománnyal. Nála a szerelem nem idill, hanem küzdelem, szenvedély, halállal fenyegető erő. Tézisem az, hogy Ady szerelmi lírájában a szerelem képe a pálya során megváltozik: a Léda-versek a halállal összefonódó, démoni szenvedélyt mutatják, az *Elbocsátó, szép üzenet* a szakítás gőgös gesztusa, a Csinszka-versek pedig a háború idején a menedéket, a megtartó hűséget jelenítik meg.\n\nA Léda-versek korai darabja a *Lédával a bálban* (*Vér és arany*, 1907). A vers egy bál képével indul: „Sikolt a zene”, a teremben boldog, „rózsakoszorús” fiatalok táncolnak. Ekkor lép be „egy fekete pár”, a lírai én és Léda. Halál-arcukat „sötét fátyollal” óvják, és „hervadt, régi rózsa-koszoruinkat” szórják szét a teremben. Belépésükkel elhal a zene, „Téli szél zúg”, a boldog párok pedig sírva menekülnek. A szerelem itt kívülálló, félelmetes, halállal rokon érzés, amely a hétköznapi boldogságot is elpusztítja.\n\nAz *Elbocsátó, szép üzenet* (1912) a Léda-kapcsolat lezárása. A vers különös szakítóvers: a lírai én azt állítja, hogy ő emelte fel Lédát, és nélküle a nő semmit sem ér. A hang gőgös, sőt kegyetlen, ugyanakkor a túlzó önérzet mögött a sértettség és a fájdalom is érezhető. A szerelem itt már nem közös sors, hanem a lírai én önmeghatározásának eszköze.\n\nA háború idején született Csinszka-versekben gyökeresen más hang szól. Az *Őrizem a szemed* (*A halottak élén*, 1918) egyszerű, dalszerű vers. A lírai én „vénülő kezemmel” fogja meg a kedves kezét, és „Világok pusztulásán” érkezik meg hozzá, mint egy rettegő „Ősi vad”. A háborús világ fenyegetésével szemben a szerelem menedéket ad. Az ismétlések és a keretes szerkezet a megtartás, a ragaszkodás érzését erősítik. A zárlat („De a kezedet fogom / S őrizem a szemedet”) bizonytalan jövőben is kitart a hűség mellett.\n\nA szerelem képének változásához az élethelyzet változása is hozzájárult. A Léda-kapcsolat idején Ady fiatal, Párizst megjárt lázadó volt, akinek szerelme egy férjes asszonyhoz kötődött, és ez a társadalmi szokásokkal való szembenállást is jelentette. Ezért szerelmi lírája ekkor harcos, kihívó, gyakran a halál és a pusztulás képeivel teli. A *Lédával a bálban* fekete párja a boldog, hétköznapi társaságtól elkülönülő, kiválasztott és egyben kárhozott szerelmesek képe. A Csinszka-versek idején a költő már beteg és megöregedett, a világháború pedig az egész európai kultúrát fenyegette. Ebben a helyzetben a szerelem már nem a lázadás, hanem a megmaradás eszköze lett. Az *Őrizem a szemed* „Ősi vad” képe a háborútól megriadt, menedéket kereső embert mutatja, aki a kedves mellett talál biztonságot.\n\nA három vers összevetéséből kiderül, hogy Ady szerelmi lírája a démoni szenvedélytől a csendes, megtartó szeretetig jut el. Változik a nyelv is: a korai versek zsúfolt szimbólumai helyére a kései versekben egyszerű, dalszerű formák lépnek. Véleményem szerint ez az ív azért hiteles, mert a szerelem képe a költő élethelyzetével együtt alakul: a fiatal lázadó számára harc, az öregedő, háborútól megrendült ember számára menedék. Ady szerelmi költészete így nemcsak két nő iránti érzelmek története, hanem annak is bizonyítéka, hogy a szerelem képe a történelmi és személyes tapasztalatok hatására mélyen átalakulhat. A kései versek egyszerűsége talán éppen azért hat erősebben, mert minden díszítés nélkül mondja ki a ragaszkodást."
+    }
+  ]
+}

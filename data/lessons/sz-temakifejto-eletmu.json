@@ -1,0 +1,377 @@
+{
+ "id": "sz-temakifejto-eletmu",
+ "title": "Témakifejtő dolgozat/esszé: egy életmű témája, egy verstípus vagy műfaj",
+ "topic": "sz-t2",
+ "minutes": 40,
+ "oneMinute": [
+  "Az életmű-feladatban egy téma vagy szerep változását követed végig egy szerző különböző pályaszakaszain.",
+  "A verstípus-feladatban több szerző művén mutatod meg egy típus közös és egyedi vonásait.",
+  "Életműnél idővonallal kezdj, verstípusnál a típus meghatározásával.",
+  "Az életrajz csak a változás magyarázatára szolgál, nem a dolgozat tárgya.",
+  "Bizonytalan évszám helyett elég a pontos relatív időrend."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "A két altípus sávfeltételei",
+   "text": "- **Életmű:** a téma alakulását végig kell követned a kért számú, valóban eltérő korszakból vett művön, a további kért szempontokkal (pl. beszédmód).\n- **Verstípus:** a kért számú illő mű különböző szerzőktől; a típus sajátosságai, az élethelyzet és a képek helyes értelmezése.\n\nMindkettőnél sokat számít a tárgyi pontosság: a korszakok sorrendje és jellege legyen helyes."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Létösszegző vers",
+   "text": "Visszatekintés az életútra, a múlt és a jelen szembesítése, mérlegvonás. Gyakori benne az önmegszólítás és az évszak-, napszak-, utazás- vagy hajózáskép."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Átvezetés = lezárás + változás",
+   "text": "A jó korszakváltó mondat lezárja az előző szakasz jellemzőjét, és megnevezi, mi változik (*„A háború éveiben ez a magatartás megtörik…”*)."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Életrajzi tartalommondás",
+   "text": "Ha a dolgozat fele a költő életéről szól, a művekről alig, az értelmezésre kevés pont jut. Életrajzi tényt csak egy-egy mondatban, a változás magyarázataként írj."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod a témakifejtő dolgozat két „szerkezetigényes” változatát: (1) egy téma vagy költőszerep alakulását egy szerző pályáján, különböző alkotói korszakok művein át; (2) egy verstípus vagy műfaj (pl. létösszegző vers, ars poetica) sajátosságait több szerző példáján. Megtanulod a korszakolást, a verstípus meghatározását és a változás bemutatását.",
+  "examUse": "A II. feladatlap (150 perc, 40 pont) B) feladata.\n\n- **2024 májusában** Babits Mihály ars poeticájának alakulását kellett végigkövetni legalább három, különböző alkotói korszakból származó mű alapján, a lírai beszédmódokra is kitérve.\n- **2026 májusában** a létösszegző verstípus sajátosságait kellett bemutatni három különböző magyar költő versén, a számvetés élethelyzetével és a létösszegzést kifejező motívumokkal, képekkel.\n\nAz életmű-feladat a kötelező szerzők pályaismeretére épít (szóbelin is: a művek elhelyezése az életműben), a verstípus-feladat a műfaji tájékozottságra. A szöveggyűjtemény itt is segít.",
+  "prereq": [
+   "sz-szovegalkotas-alapjai"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "Életmű",
+   "def": "Egy szerző összes műve a pálya egészében. A témakifejtőben nem az életrajz, hanem egy téma vagy szerep változása a lényeg, a művek tanúsága alapján."
+  },
+  {
+   "term": "Alkotói korszak (pályaszakasz)",
+   "def": "A pálya egy jól elkülöníthető szakasza, amelyet közös téma, hangnem, költőszerep vagy stílus jellemez (pl. Babits korai, háborús és kései pályaszakasza). A „különböző alkotói korszakból” feltétel azt jelenti, hogy nem választhatsz három művet ugyanabból a szakaszból."
+  },
+  {
+   "term": "Ars poetica (költői hitvallás)",
+   "def": "A költészet céljáról, a költő feladatáról, szerepéről szóló mű. Egy életművön belül gyakran változik: ez a változás lehet a dolgozat tárgya."
+  },
+  {
+   "term": "Költőszerep",
+   "def": "Az a magatartás, amelyben a költő megjelenik: pl. a tömegtől elkülönülő művész, a nép vezetője, a közösség lelkiismerete, értékőrző, próféta, közvetítő."
+  },
+  {
+   "term": "Verstípus",
+   "def": "Téma és beszédhelyzet szerint körülhatárolt verscsoport, amely nem feltétlenül műfaj: pl. létösszegző vers, ars poetica, tájvers, hitvesi vers, istenes vers."
+  },
+  {
+   "term": "Létösszegző (számvető) vers",
+   "def": "Verstípus, amelyben a beszélő visszatekint addigi életére, értelmezi és értékeli azt. Jellemző rá a múlt és a jelen szembesítése, gyakran az önmegszólítás, valamint évszak-, napszak-, utazás- vagy hajózásképek."
+  },
+  {
+   "term": "Számvetés élethelyzete",
+   "def": "Az a helyzet, amelyből a beszélő megszólal: öregedés, betegség, egy életszakasz lezárulása, születésnap, magány, egy táj vagy emlék felidézése. A 2026. májusi kiírás külön kérte ennek értelmezését."
+  },
+  {
+   "term": "Időszembesítés",
+   "def": "A múlt és a jelen (néha a jövő) állapotainak, értékeinek összevetése a versben; a létösszegzés alapművelete."
+  },
+  {
+   "term": "Lírai beszédmód változása",
+   "def": "Az, ahogyan a szerző megszólalása pályája során módosul: tárgyias → vallomásos, szónoki → halk, klasszicizáló → egyszerű, dalszerű stb. Gyakran külön feladatszempont."
+  },
+  {
+   "term": "Fejlődésvonal (ív)",
+   "def": "A dolgozat gerince életmű-feladatnál: honnan hová jut a szerző az adott témában, és mi magyarázza a fordulatokat (történelmi esemény, magánéleti válság, betegség)."
+  }
+ ],
+ "method": "**Két altípus – két kiinduló kérdés**\n\n- **Életmű-feladat:** *Hogyan változik egy téma vagy szerep a pálya során?* → egy szerző, legalább három mű **különböző** alkotói korszakokból, időrendben.\n- **Verstípus-/műfajfeladat:** *Mi teszi ezeket a műveket egy típussá, és miben különböznek?* → több (általában három) **különböző** szerző, a típus meghatározásával kezdve.\n\n**Lépések (150 perc)**\n\n1. **A kiírás szétszedése (5–8 perc).** Formai előírások (egy szerző vagy különböző szerzők; hány mű; különböző korszakok; magyar költők) és tartalmi kérések (pl. *kövesse végig az alakulását*, *térjen ki a beszédmódra*, *mutassa be a sajátosságokat*, *térjen ki az élethelyzetre*, *ismertesse a motívumokat, képeket*). Számozd meg őket.\n2. **Életmű-feladatnál: korszakolás (10 perc).** Írj fel egy idővonalat 3 (legfeljebb 4) szakasszal. Minden szakaszhoz: 1 mű + egy szó a szerepről/témáról + egy szó a beszédmódról + ha szükséges, egy mondat a fordulat okáról. Életrajzi adatot **csak** akkor írj, ha biztos vagy benne, és magyarázza a változást.\n3. **Verstípus-feladatnál: meghatározás (5–10 perc).** Írd le 3–4 jegyben, mi a típus lényege (pl. létösszegző vers: visszatekintés, időszembesítés, értékelés, gyakori önmegszólítás, jellegzetes toposzok). Ezek lesznek a művenkénti vizsgálat szempontjai.\n4. **Műválasztás és szöveghelyek (10–15 perc).** A szöveggyűjteményben ellenőrizd a címeket, és keress művenként 1–2 rövid idézhető helyet. Életmű-feladatnál a korszakok legyenek valóban eltérők; verstípusnál a művek mutassanak eltérő élethelyzetet vagy képvilágot.\n5. **Tézis (5 perc).** Életmű: *honnan hová?* (pl. *az elkülönülő művész szerepétől a közösségért felelős költő, végül a prófétai közvetítő szerepéig*). Verstípus: *mi a közös és mi az egyedi?*\n6. **Megírás (75–85 perc).** Bevezetés: a téma/típus meghatározása + tézis. Tárgyalás: korszakonként (illetve művenként) egy bekezdés, a bekezdés elején a szakasz vagy a mű jellemző **állítása**, utána szöveghely, értelmezés, a beszédmód vagy a kép funkciója; a bekezdések között **változást jelző átvezetés** (*a háború éveiben ez a magatartás megtörik…*). Befejezés: az ív összegzése, vélemény.\n7. **Ellenőrzés (15 perc).** Különböző korszakok / különböző szerzők? Minden kért szempont (beszédmód, élethelyzet, motívumok) megvan? Nincs-e életrajzi tartalommondás? Pontos-e az időrend? 500–800 szó?\n\n**Hogyan pontoznak?** (a 2024. májusi és a 2026. májusi útmutató és a Témakifejtő értékelő lap alapján, saját szavakkal) – Életmű-feladatnál a legfelső tartalmi sávhoz a téma alakulásának **végigkövetése**, a kért számú, valóban eltérő korszakból vett mű és a további kért szempontok (pl. beszédmód) teljesítése kell. Verstípus-feladatnál: a kért számú releváns mű különböző szerzőktől, a típus sajátosságainak és az élethelyzetnek a bemutatása, valamint a motívumok, képek helyes értelmezése. A tárgyi pontosság itt különösen számít: a korszakok sorrendje és jellege legyen helyes. Kapcsolódó leckék: [[sz-szovegalkotas-alapjai]], [[sz-temakifejto-motivum]], [[ir-babits]], [[ir-ady]], [[ir-kosztolanyi]], [[ir-petofi]].",
+ "examples": [
+  {
+   "title": "Korszakolás: Babits Mihály ars poeticájának alakulása (2024. május)",
+   "task": "A 2024. májusi B) feladat Babits Mihály költői hitvallásának alakulását kérte legalább három, különböző alkotói korszakból származó mű alapján, a lírai beszédmódok jellegzetességeire is kitérve. Készíts idővonalat és bekezdéstervet!",
+   "solution": "**Idővonal (3 szakasz):**\n\n- **Korai pálya** – *In Horatium* (az 1909-es *Levelek Iris koszorújából* nyitóverse) és *A lírikus epilógja* (a kötet zárása): a tömegtől elkülönülő, újító művész; a „mindenség” versbe foglalásának vágya és a bezártság felismerése. Beszédmód: tárgyias, klasszicizáló, filozofikus.\n- **Háborús évek** – *Húsvét előtt* (1916): kilépés az elefántcsonttoronyból, a béke és az emberség szószólója. Beszédmód: szónoki, áradó, közösségi.\n- **Kései pálya** – *Cigány a siralomházban*, *Csak posta voltál*, végül a *Jónás könyve* (Nyugat, 1938): értékőrző, közvetítő, végül prófétai szerep. Beszédmód: vallomásos, bibliai példázat, önironikus.\n\n**Bekezdésterv:** bevezetés (az ars poetica mint a költő önmeghatározása; tézis: Babits útja az elkülönüléstől a felelősségvállalásig vezet) → korai pálya → háborús fordulat → kései szakasz → befejezés (az ív összegzése, vélemény).\n\n**Figyeld meg:** a beszédmód-szempontot nem külön bekezdésben, hanem **minden korszaknál** érdemes teljesíteni – így a változás is látszik. Részletesebben: [[ir-babits]]."
+  },
+  {
+   "title": "Verstípus meghatározása és élethelyzetek: a létösszegző vers (2026. május)",
+   "task": "A 2026. májusi B) feladat a létösszegző verstípus sajátosságait kérte három különböző magyar költő versén, a számvetésre alkalmas élethelyzettel és a létösszegzést kifejező motívumokkal, képekkel. Tervezd meg a dolgozatot!",
+   "solution": "**1. A típus meghatározása (a bevezetésbe):** a létösszegző versben a beszélő visszatekint addigi életére, és mérleget von; jellemző a múlt és a jelen szembesítése, gyakori az önmegszólítás, a képvilágban pedig az évszakok (ősz, tél), a napszakok (alkony, hajnal) és az életút–utazás, hajózás toposza.\n\n**2. Művenkénti terv (élethelyzet – motívum, kép – értékelés):**\n- **Berzsenyi Dániel: *Osztályrészem*** – élethelyzet: egy életszakasz lezárulta, a csendes vidéki élet elfogadása; kép: hajózás, révbe érés; értékelés: bölcs, rezignált beletörődés az emberi sorsba.\n- **Arany János: *Epilogus*** – élethelyzet: az öregedő, beteg költő pályájának zárása; kép: az élet mint utazás, a meg nem valósult vágyak; értékelés: befejezetlenségérzet, keserű egyenleg.\n- **Kosztolányi Dezső: *Hajnali részegség*** – élethelyzet: álmatlan éjszaka, hajnali ablak; kép: a csillagos ég mint égi ünnep; értékelés: az élet utólag felismert, ünnepi értéke.\n\n**3. Összevetés:** mindhárom versben időszembesítés zajlik, de az egyenleg eltér: belenyugvás – hiányérzet – hálás rácsodálkozás.\n\nA kiírás három szempontja így mindhárom műnél teljesül (sajátosság, élethelyzet, motívum)."
+  },
+  {
+   "title": "Változást jelző átvezetések: Ady Endre szerelmi lírájának alakulása",
+   "task": "Saját gyakorló feladat: *„Mutassa be, hogyan változik a szerelem ábrázolása Ady Endre költészetében! Elemzésében legalább három, különböző pályaszakaszból származó versre támaszkodjék!”* Írj két átvezető mondatot a korszakok között!",
+   "solution": "**Választott művek:** [[w:ady-endre--heja-nasz-az-avaron]] (1906, *Új versek*), [[w:ady-endre--elbocsato-szep-uzenet]] (1912; kötetben 1913), [[w:ady-endre--orizem-a-szemed]] (1918, *A halottak élén*).\n\n**Átvezetés 1 → 2:** *A Léda-versek harcként és pusztulásként megélt szenvedélye hat évvel később keserű leszámolásba fordul: az* Elbocsátó, szép üzenet *beszélője már nem társként, hanem saját alkotásaként tekint egykori szerelmére.*\n\n**Átvezetés 2 → 3:** *A világháború éveiben, a Csinszka-versekben a szerelem egészen új arcát mutatja: nem harc és nem gőg többé, hanem menedék, amely az öregedő és a pusztuló világtól megrettent embert megtartja.*\n\nAz átvezetés mindig két dolgot tesz: **lezárja** az előző szakasz jellemzőjét, és **megnevezi a változást**. Részletesebben: [[ir-ady]]."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Életrajzi tartalommondás: a dolgozat fele a költő életének eseményeiről szól, a művekről alig.",
+   "fix": "Életrajzi tényt csak egy-egy mondatban, a változás magyarázataként írj; a bekezdések súlya a műveken legyen."
+  },
+  {
+   "mistake": "Három mű ugyanabból a pályaszakaszból, holott a kiírás különböző korszakokat kért.",
+   "fix": "Idővonalat rajzolj, és minden szakaszhoz egy művet rendelj; ellenőrizd, valóban eltérő-e a szerep, a téma vagy a beszédmód."
+  },
+  {
+   "mistake": "A verstípust nem határozod meg, ezért a művenkénti elemzésnek nincs közös mércéje.",
+   "fix": "A bevezetésben 3–4 jegyben mondd ki a típus lényegét, és a tárgyalásban ezeket keresd minden versben."
+  },
+  {
+   "mistake": "Kimarad egy kért szempont (beszédmód, élethelyzet, motívumok, képek).",
+   "fix": "Ezeket ne egy külön bekezdésbe gyűjtsd a végére, hanem művenként teljesítsd – így a változás vagy az eltérés is látszik."
+  },
+  {
+   "mistake": "Tárgyi tévedés: rossz időrend, összekevert kötetek, bizonytalan évszámok.",
+   "fix": "Évszámot csak biztos tudás esetén írj; ha bizonytalan vagy, elég a relatív időrend (*pályája kezdetén*, *a háború éveiben*, *kései verseiben*)."
+  },
+  {
+   "mistake": "A művek egymás mellett állnak, nincs megmutatva az ív vagy az összevetés.",
+   "fix": "Bekezdésenként változást jelző átvezetés, a befejezésben pedig az ív egy mondatos összegzése (*honnan hová jutott*)."
+  }
+ ],
+ "summary": [
+  "Az életmű-feladatban egy téma vagy költőszerep változását követed végig, legalább három, különböző pályaszakaszból vett művön.",
+  "A verstípus-feladatban több különböző szerző művein mutatod meg egy típus közös jegyeit és egyedi változatait.",
+  "Életmű-feladatnál idővonallal, korszakolással kezdj; verstípusnál a típus meghatározásával.",
+  "Az életrajz csak a változás magyarázatára szolgál, nem a dolgozat tárgya.",
+  "A létösszegző vers lényege a visszatekintés, az időszembesítés és az életút értékelése.",
+  "A kért szempontokat (beszédmód, élethelyzet, képek) művenként érdemes teljesíteni.",
+  "A változást jelző átvezetések teszik láthatóvá a fejlődésvonalat.",
+  "Bizonytalan évszám helyett elég a pontos relatív időrend."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Mit jelent a „legalább három, különböző alkotói korszakból származó mű” előírás?",
+    "options": [
+     "Három mű három különböző szerzőtől",
+     "Három mű ugyanabból a verseskötetből",
+     "Egy szerző három műve, eltérő szakaszokból",
+     "Három különböző műnemhez tartozó alkotás"
+    ],
+    "answer": 2,
+    "explain": "Egy szerző pályájának különböző szakaszaiból kell választani, hogy a változás bemutatható legyen."
+   },
+   {
+    "q": "Mi a létösszegző vers legfontosabb jegye?",
+    "options": [
+     "Visszatekintés és mérlegvonás az életről",
+     "A természet aprólékos, festői leírása",
+     "Szerelmi vallomás a kedveshez fordulva",
+     "Felszólítás a közösség minden tagjához"
+    ],
+    "answer": 0,
+    "explain": "A létösszegzés lényege a visszatekintés és a mérlegvonás, gyakran időszembesítéssel."
+   },
+   {
+    "q": "Melyik toposz NEM jellemző a létösszegző versekre?",
+    "options": [
+     "Ősz, tél",
+     "Alkony, este",
+     "Életút, hajózás, révbe érés",
+     "Lakodalmi mulatság, ifjú kezdet"
+    ],
+    "answer": 3,
+    "explain": "Az évszak-, napszak- és utazásképek a lezárulás, az összegzés képei; a lakodalom inkább kezdetet jelképez."
+   },
+   {
+    "q": "Életmű-feladatnál mi legyen a bevezetés tézise?",
+    "options": [
+     "A szerző születési helye és éve",
+     "A téma vagy szerep változásának íve",
+     "Az, hogy a szerző nagy költő volt",
+     "A választott művek címének felsorolása"
+    ],
+    "answer": 1,
+    "explain": "A tézis a fejlődésvonalat mondja ki; ezt bizonyítják a korszakonkénti bekezdések."
+   },
+   {
+    "q": "A kiírás a lírai beszédmódra is kíváncsi. Hol teljesítsd legjobban?",
+    "options": [
+     "Csak a befejezésben, egy összegző mondatban",
+     "Csak az első műnél, rögtön a bevezetés után",
+     "Minden korszaknál röviden, a változást mutatva",
+     "Sehol, mert ez nem számít tartalmi szempontnak"
+    ],
+    "answer": 2,
+    "explain": "A beszédmód változása maga is az ív része; művenként jellemezve mutatható meg."
+   },
+   {
+    "q": "Mit tegyél, ha nem vagy biztos egy vers keletkezési évében?",
+    "options": [
+     "Írj egy valószínűnek tűnő évszámot",
+     "Hagyd ki az egész verset a dolgozatból",
+     "Írd mellé, hogy „kb.”, bármilyen évszámmal",
+     "Hagyd el, és adj pontos relatív időrendet"
+    ],
+    "answer": 3,
+    "explain": "A téves adat tárgyi tévedés; a relatív időrend elég, ha helyes."
+   },
+   {
+    "q": "Mi a különbség a verstípus és a műfaj között?",
+    "options": [
+     "Nincs köztük semmilyen érdemi különbség",
+     "A verstípus téma és beszédhelyzet szerinti csoport",
+     "A verstípus csak a 20. századi lírára jellemző",
+     "A műfaj mindig rövidebb szöveg, mint a verstípus"
+    ],
+    "answer": 1,
+    "explain": "A létösszegző vers vagy az ars poetica megjelenhet többféle műfajban (elégia, óda, dal) is."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Döntsd el a következő (saját gyakorló) kiírásokról, hogy életmű-feladat vagy verstípus-feladat, és írd ki a formai előírásokat! (a) *„Mutassa be a hitvesi líra sajátosságait legalább három magyar költő versei alapján!”* (b) *„Kövesse végig, hogyan változik a költőszerep Petőfi Sándor pályáján, legalább három versre támaszkodva!”*",
+    "hints": [
+     "Egy szerző vagy több szerző?",
+     "Keresd a darabszámot és a „különböző” szót."
+    ],
+    "solution": "(a) **Verstípus-feladat** (hitvesi líra); formai előírás: legalább 3 mű, **több (különböző) költőtől**, magyar szerzők.\n\n(b) **Életmű-feladat**; formai előírás: **egy szerző** (Petőfi), legalább 3 vers; a „pályáján” szó miatt érdemes **különböző időszakokból** választani."
+   },
+   {
+    "level": "alap",
+    "prompt": "Fogalmazd meg 3–4 jegyben a **létösszegző vers** meghatározását úgy, hogy a bevezetésben is használni tudd!",
+    "hints": [
+     "Mit tesz a beszélő az idővel?",
+     "Milyen képek, toposzok jellemzők?"
+    ],
+    "solution": "Lehetséges meghatározás: *A létösszegző versben a beszélő egy lezárulásra figyelmeztető élethelyzetből (öregedés, betegség, egy korszak vége) visszatekint addigi életére; a múltat és a jelent szembesíti, mérleget von, és gyakran önmagát szólítja meg. Képvilágában az ősz, az alkony, az életút és a hajózás toposzai térnek vissza.*"
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Készíts háromszakaszos idővonalat (szakasz – mű – szerep/téma – beszédmód) **Petőfi Sándor költőszerepének** alakulásához, legalább három versre!",
+    "hints": [
+     "Gondolj a népies dalokra, a programversre és a forradalmi lírára.",
+     "A XIX. század költői (1847) programvers, a Nemzeti dal 1848-ban született.",
+     "A beszédmódnál: dalszerű – programadó, szónoki – mozgósító."
+    ],
+    "solution": "Egy lehetséges megoldás:\n- **korai, népies szakasz** – pl. népies dalok és *Az alföld* (1844): a költő mint a nép egyszerű fia, aki a maga tájáról és érzéseiről szól; beszédmód: dalszerű, személyes, közvetlen;\n- **programadó szakasz** – *A XIX. század költői* (1847): a költő a nép vezetője, aki a társadalmi igazság felé vezet; beszédmód: szónoki, felszólító, ítélkező;\n- **forradalmi szakasz** – *Nemzeti dal* (1848): a költő a cselekvő közösség hangja; beszédmód: mozgósító, refrénes, kérdés-felelet szerkezet.\n\nTézis-javaslat: Petőfi költőszerepe a személyes dalostól a közösség vezetőjén át a forradalom szószólójáig tágul. Részletek: [[ir-petofi]]."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj 4–5 mondatos tárgyalási bekezdést a **létösszegző vers** feladathoz egy általad jól ismert versről (pl. Kosztolányi Dezső: *Hajnali részegség*)! A bekezdés térjen ki az élethelyzetre és egy jellemző képre!",
+    "hints": [
+     "Kezdj állítással a vers létösszegző jellegéről.",
+     "Nevezd meg az élethelyzetet (pl. álmatlan éjszaka, hajnal).",
+     "Egy kép + funkció: mit fejez ki a létösszegzésből?"
+    ],
+    "solution": "Értékelési szempontok a saját bekezdésedhez:\n- **állítással** indul (pl. *Kosztolányi versében a létösszegzés nem a veszteségek számbavétele, hanem az élet utólagos ünneplése*);\n- megnevezi az **élethelyzetet** (álmatlan éjszaka, hajnali ablak, a csillagos ég látványa);\n- legalább egy **kép** funkcióval (az ég mint égi bál – a lét ünnepi, felemelő rendje);\n- kimondja az **értékelést** (a beszélő hálát érez, de búcsúzik is);\n- **átvezet** egy másik vershez (pl. *Míg itt…, addig Aranynál…*)."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Készíts vázlatot és tézist (megírás nélkül) a következő saját, érettségi típusú feladathoz: *„Mutassa be, hogyan változik a szerelem ábrázolása Ady Endre költészetében! Elemzésében legalább három, különböző pályaszakaszból származó versre támaszkodjék! Térjen ki a lírai beszédmód változására is! Írásműve 500–800 szó terjedelmű legyen!”*",
+    "hints": [
+     "Szakaszok: Léda-versek a pálya elején, a szakítás, a Csinszka-versek a háború idején.",
+     "Művek: Héja-nász az avaron, Elbocsátó, szép üzenet, Őrizem a szemed.",
+     "Beszédmód: látomásos, szimbolikus → gőgös, ironikus → egyszerű, dalszerű."
+    ],
+    "solution": "Lásd a lecke **vázlatpéldáját** (4. lépés: Kidolgozott példák, a példák után). Ellenőrző lista: három különböző pályaszakasz; minden versnél szerelemfelfogás + egy kép vagy eszköz funkcióval + beszédmód; változást jelző átvezetések; a befejezés kimondja az ívet (harc → leszámolás → menedék) és indokolt véleményt ad; tervezett terjedelem 600–700 szó."
+   }
+  ]
+ },
+ "writing": {
+  "type": "Témakifejtő dolgozat/esszé – egy életmű témája, illetve egy verstípus vagy műfaj (II. feladatlap, B feladat)",
+  "template": [
+   "Bevezetés (3–5 mondat): a téma, szerep vagy verstípus meghatározása → a választott művek/korszakok jelzése → tézis (életműnél: az ív; verstípusnál: közös és egyedi vonások).",
+   "Tárgyalás – korszakonként vagy művenként egy-egy bekezdés: jellemző állítás → szöveghely → értelmezés (szerep, élethelyzet, kép, beszédmód funkcióval) → változást vagy eltérést jelző átvezetés.",
+   "Összegző-összevető bekezdés: az ív (honnan hová) vagy a típus változatainak összefoglalása.",
+   "Befejezés (3–4 mondat): visszatérés a tézishez, indokolt saját vélemény."
+  ],
+  "rubricId": "temakifejto",
+  "outline": "**Vázlatpélda – saját gyakorló feladat: „Mutassa be, hogyan változik a szerelem ábrázolása Ady Endre költészetében, legalább három, különböző pályaszakaszból származó vers alapján! Térjen ki a lírai beszédmód változására is!”**\n\n1. **Bevezetés:** a szerelmi líra mint a költő önmeghatározásának terepe; Adynál a szerelem sosem idilli. **Tézis:** Ady szerelemfelfogása a harcként és pusztulásként megélt szenvedélytől a gőgös leszámoláson át a megtartó, oltalmazó szerelemig jut el – és ezzel együtt beszédmódja is a látomásostól az egyszerű, dalszerű felé halad.\n2. **Léda-versek – a pálya elején:** [[w:ady-endre--heja-nasz-az-avaron]] (1906, *Új versek*) – a szerelmesek két héja, akik nászukban is marják egymást; az ősz és az avar a pusztulás jele. Beszédmód: szimbolikus, látomásos, mozgalmas képsor. Átvezetés: a harc egyszer véget ér.\n3. **A szakítás:** [[w:ady-endre--elbocsato-szep-uzenet]] (1912; kötetben: *A magunk szerelme*, 1913) – a beszélő fölényesen, kegyetlenül számol le a kapcsolattal, a nőt saját alkotásának tekinti; a cím „szép” jelzője ironikus. Beszédmód: monológszerű, gőgös, ironikus.\n4. **Csinszka-versek – a háború idején:** [[w:ady-endre--orizem-a-szemed]] (1918, *A halottak élén*) – a szerelem menedék és hűség a pusztuló világban; a kéz és a szem motívuma, az öregedés tudata. Beszédmód: egyszerű, dalszerű, ismétlésekre épülő.\n5. **Összegzés:** harc → leszámolás → menedék; a nagy, látomásos képektől a csendes, egyszerű szavakig.\n6. **Befejezés:** visszatérés a tézishez; vélemény: a kései versek egyszerűsége azért hat erősebben, mert a nagy gesztusok helyett a puszta együttlétet mutatja értéknek.\n\nEz egy lehetséges felépítés; más versekkel és más tézissel is maximális pontszámú dolgozat írható. A pályáról részletesen: [[ir-ady]]."
+ },
+ "samples": [
+  {
+   "title": "MINTA – bevezetés életmű-feladathoz (saját szöveg, nem teljes dolgozat)",
+   "text": "Egy költő szerelmes versei sokat elárulnak arról, hogyan látja önmagát és a világot. Ady Endre szerelmi lírája ebből a szempontból különösen beszédes, mert pályája során gyökeresen megváltozott. Dolgozatomban három, különböző pályaszakaszból származó versén keresztül követem végig ezt a változást. Úgy látom, Ady útja a harcként és pusztulásként megélt szenvedélytől a gőgös leszámoláson át a megtartó, oltalmazó szerelemig vezet, és ezzel együtt hangja is a nagy, látomásos képektől az egyszerű, halk szavak felé halad."
+  },
+  {
+   "title": "MINTA – bevezetés verstípus-feladathoz (saját szöveg, részlet)",
+   "text": "Vannak pillanatok, amikor az ember megáll, és visszanéz: mit ért el, mit mulasztott el, mi maradt meg mindabból, amire vágyott. A létösszegző vers ezt a pillanatot rögzíti. Beszélője egy lezárulásra figyelmeztető élethelyzetből tekint vissza életére, szembesíti a múltat a jelennel, és mérleget von – gyakran az ősz, az alkony vagy az életút képeivel. Dolgozatomban Berzsenyi Dániel, Arany János és Kosztolányi Dezső egy-egy versén mutatom be, hogy ugyanaz a számvetés mennyire eltérő egyenleghez vezethet."
+  },
+  {
+   "title": "MINTA – korszakváltást jelző tárgyalási bekezdés (saját szöveg, részlet)",
+   "text": "A háború évei Babits pályáján is fordulatot hoztak. Az a költő, aki korai verseiben a tömegtől elkülönülő, csak a beavatottaknak szóló művészként határozta meg magát, most kilépett a közösség elé, és a béke, az emberség nevében szólalt meg. A *Húsvét előtt* áradó, szónoki mondatai már nem a klasszikus forma tökéletességét keresik, hanem a meghallgatást: a vers hangja maga is jelzi, hogy a költészet Babits számára ekkor erkölcsi felelősséggé vált."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "Életmű-feladat vs. verstípus-feladat",
+   "back": "Életmű: egy szerző, téma/szerep változása különböző korszakokon át. Verstípus: több szerző, egy típus közös és egyedi vonásai."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Alkotói korszak",
+   "back": "A pálya közös témával, hangnemmel, szereppel vagy stílussal jellemezhető szakasza."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Ars poetica",
+   "back": "A költészet céljáról, a költő szerepéről szóló mű; egy életművön belül változhat."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Létösszegző vers",
+   "back": "Visszatekintés az addigi életre, időszembesítés, értékelés; gyakori önmegszólítás; ősz, alkony, életút, hajózás képei."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Számvetés élethelyzete",
+   "back": "Öregedés, betegség, egy életszakasz lezárulása, álmatlan éjszaka, emlék felidézése – ahonnan a beszélő megszólal."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Időszembesítés",
+   "back": "Múlt és jelen (néha jövő) állapotainak, értékeinek összevetése a versben."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Változást jelző átvezetés",
+   "back": "Lezárja az előző szakasz jellemzőjét, és megnevezi az újat (pl. „A háború éveiben ez a magatartás megtörik…”)."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Babits ars poeticájának három szakasza",
+   "back": "Korai: *In Horatium*, *A lírikus epilógja* – elkülönülő művész; háborús: *Húsvét előtt* – a béke szószólója; kései: *Csak posta voltál*, *Jónás könyve* – közvetítő, próféta."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Ady szerelmi lírájának íve",
+   "back": "*Héja-nász az avaron* (1906) – harc; *Elbocsátó, szép üzenet* (1912) – leszámolás; *Őrizem a szemed* (1918) – menedék."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Életmű- és verstípus-feladatok 2024–2026",
+   "back": "2024. máj.: Babits ars poeticájának alakulása; 2026. máj.: a létösszegző vers három különböző költőnél."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás 23–25. o.; 2.1 Életművek, közös követelmények, 13. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2024. május és 2026. május – II. feladatlap, témakifejtő feladat (src/pdf/k_magyir_24maj_*.pdf, k_magyir_26maj_*.pdf)"
+  },
+  {
+   "title": "Az oldal szerzői leckéi és műadatlapjai (ir-ady, ir-babits, ir-kosztolanyi, ir-petofi) – a műadatok forrásai ott szerepelnek"
+  },
+  {
+   "title": "MEK – Ady Endre összes versei: Új versek (1906), tartalomjegyzék",
+   "url": "https://mek.oszk.hu/00500/00588/html/versek01.htm"
+  },
+  {
+   "title": "MEK – Ady Endre összes versei: A halottak élén (1918), tartalomjegyzék",
+   "url": "https://mek.oszk.hu/00500/00588/html/versek10.htm"
+  },
+  {
+   "title": "Wikipedia: Mihály Babits",
+   "url": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_Babits"
+  }
+ ],
+ "unverified": [
+  "Az *In Horatium* mint a *Levelek Iris koszorújából* nyitóverse külön forrással nem ellenőrzött (az oldal mű-adatlapja alapján). Ellenőriztük: a kötet 1909-es megjelenését és záróversét, *A lírikus epilógja* címűt (MEK, Wikipedia); az Ady-versek évét és kötetét (MEK összkiadás); a *Húsvét előtt* 1916-os felolvasását és a *Jónás könyve* 1938-as megjelenését (Wikipedia). A Petőfi-évszámok az oldal MEK-hivatkozású mű-adatlapjaival egyeznek.",
+  "Berzsenyi Dániel: Osztályrészem és Arany János: Epilogus jellemzése a 2026. májusi útmutató példalistáján és közismert értelmezésen alapul; keletkezési évet szándékosan nem adtunk meg."
+ ]
+}

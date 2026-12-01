@@ -1,0 +1,58 @@
+[
+ {
+  "id": "jokai-mor",
+  "name": "Jókai Mór",
+  "born": "1825",
+  "died": "1904",
+  "lessons": [
+   "ir-jokai",
+   "ir-romantika"
+  ],
+  "publicDomain": true,
+  "summary": "A magyar romantikus próza legnagyobb alakja, „a nagy mesemondó”. Komáromban született, Pápán Petőfi iskolatársa és barátja lett; 1847-től az *Életképek* szerkesztője, 1848 márciusában a pesti ifjúság egyik vezetője. Felesége Laborfalvi Róza színésznő. A bukás után történelmi regényeivel vigasztalt (*Egy magyar nábob*, 1853), a kiegyezés után írta legismertebb műveit (*A kőszívű ember fiai*, 1869; *Fekete gyémántok*, 1870; *Az arany ember*, 1872). Országgyűlési képviselő, 1897-től a főrendiház tagja; 1904-ben halt meg Budapesten. Lásd: [[ir-jokai]]."
+ },
+ {
+  "id": "mikszath-kalman",
+  "name": "Mikszáth Kálmán",
+  "born": "1847",
+  "died": "1910",
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "publicDomain": true,
+  "summary": "A 19. század második felének legnagyobb magyar elbeszélője, az anekdotikus próza mestere. Szklabonyán, a palóc vidéken született; hosszú nehéz évek után *A tót atyafiak* (1881) és *A jó palócok* (1882) novelláival lett országosan ismert. 1887-től országgyűlési képviselő. Fő regényei: *Szent Péter esernyője* (1895), *Beszterce ostroma*, *Új Zrínyiász* (1898), *Különös házasság* (1900), *A Noszty fiú esete Tóth Marival* (1908). Ironikus, kerülgető, kiszólásokkal teli elbeszélésmódja a romantika és a realizmus határán áll. Lásd: [[ir-mikszath]]."
+ },
+ {
+  "id": "george-gordon-byron",
+  "name": "George Gordon Byron (Lord Byron)",
+  "born": "1788",
+  "died": "1824",
+  "lessons": [
+   "ir-romantika"
+  ],
+  "publicDomain": true,
+  "summary": "Az angol romantika egyik legnagyobb költője; róla kapta nevét a lázadó, magányos, önpusztító „byroni hős”. A *Childe Harold zarándokútja* első énekeinek megjelenése (1812) után egyik napról a másikra híres lett. Fő műve még a *Don Juan* (1819–1824 között jelent meg). A görög szabadságharc támogatójaként halt meg Missolonghiban 1824-ben. Lásd: [[ir-romantika]]."
+ },
+ {
+  "id": "alekszandr-puskin",
+  "name": "Alekszandr Szergejevics Puskin",
+  "born": "1799",
+  "died": "1837",
+  "lessons": [
+   "ir-romantika"
+  ],
+  "publicDomain": true,
+  "summary": "Az orosz romantika legnagyobb alakja, a modern orosz irodalmi nyelv megteremtője. Korai művei romantikus elbeszélő költemények (*Ruszlán és Ludmilla*, 1820; *A kaukázusi fogoly*). Főműve az *Anyegin* (1825–1833) verses regény, amelynek hőse a „fölösleges ember” első nagy alakja. Párbajban szerzett sebesülésébe halt bele. Lásd: [[ir-romantika]]."
+ },
+ {
+  "id": "victor-hugo",
+  "name": "Victor Hugo",
+  "born": "1802",
+  "died": "1885",
+  "lessons": [
+   "ir-romantika"
+  ],
+  "publicDomain": true,
+  "summary": "A francia romantika vezéralakja. A *Cromwell* (1827) és a *Hernani* (1830) – utóbbi bemutatója botrányt kavart a klasszicista szabályok megsértése miatt – a romantikus dráma győzelmét hozta. Regényei: *A párizsi Notre-Dame* (1831), *A nyomorultak* (1862). III. Napóleon 1851-es államcsínye után közel két évtizedig száműzetésben élt (Jersey, Guernsey). Lásd: [[ir-romantika]]."
+ }
+]

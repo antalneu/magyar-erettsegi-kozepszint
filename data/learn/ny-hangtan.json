@@ -1,0 +1,166 @@
+{
+ "id": "ny-hangtan",
+ "goals": [
+  "Felsorolod sorrendben a nyelvi szinteket a hangtól a szövegig, és megmondod, mi az új tulajdonság egy-egy szinten.",
+  "Csoportosítod a magánhangzókat és a mássalhangzókat, és felismered a zengőhangokat.",
+  "Megnevezed a hangtörvényt egy szóban (részleges és teljes hasonulás, összeolvadás, rövidülés, kiesés) a kiejtés alapján.",
+  "Kiválasztasz egy megadott szövegrészből egyetlen, betűhíven kimásolt szót írásban jelölt teljes hasonulásra vagy részleges hasonulásra.",
+  "Megindokolod a szóelemző írásmóddal, miért nem jelöli az írás a hangtörvények többségét."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi a különbség a hang és a morféma között a nyelvi szintek rendszerében?",
+   "options": [
+    "A hang a legkisebb jelentéses egység, a morféma jelentés nélküli",
+    "A hangnak csak jelentésmegkülönböztető szerepe van, a morféma jelentéses",
+    "Mindkettő önálló jelentésű egység, csak a hosszuk különbözik egymástól",
+    "A morféma a szószerkezet része, a hang a mondaté"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a hangnak még nincs jelentése, csak megkülönböztet (kar – kör), a morféma viszont a legkisebb jelentéses egység.",
+   "basis": "concepts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mit érdemes beírni az I. feladatlap rovatába, ha részleges hasonulásra kérnek példát?",
+   "options": [
+    "A szót és mellé a kiejtését szögletes zárójelben",
+    "Két-három példát, hogy legalább egy biztosan jó legyen",
+    "Egyetlen szót a megadott szövegrészből, betűhíven",
+    "A hangtörvényt tartalmazó teljes szószerkezetet"
+   ],
+   "answer": 2,
+   "explain": "Az érettségi tipp szerint egy rovatba egyetlen szót írj, csak a megadott szövegrészből, pontosan kimásolva.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért NEM jó példa a *szemben* szó zöngésség szerinti részleges hasonulásra?",
+   "options": [
+    "Mert az m zengőhang, nem vesz részt a zöngésségi hasonulásban",
+    "Mert a -ben rag magas hangrendű, ezért nem vesz részt hasonulásban",
+    "Mert az m és a b képzési helye egészen eltérő",
+    "Mert itt írásban jelölt teljes hasonulás történik"
+   ],
+   "answer": 0,
+   "explain": "Az m, n, ny, l, r, j zengőhangok, ezért mellettük nincs zöngésség szerinti hasonulás – ezt emeli ki a lecke is.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik toldalékolás mutatja az ajakműködés szerinti illeszkedést?",
+   "options": [
+    "kérni – járni",
+    "házban – kézben",
+    "kocsiban – békának",
+    "kézhez – körhöz"
+   ],
+   "answer": 3,
+   "explain": "A háromalakú toldaléknál a magas hangrendű szavakon belül is választunk ajakréses és ajakkerekítéses alak között (kézhez – körhöz).",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "A módszer szerint mivel kezdd egy hangtörvény felismerését?",
+   "options": [
+    "Megkeresed a szóban a kettőzött betűket",
+    "Kimondod a szót, és felírod a kiejtését",
+    "Eldöntöd a hangtörvény irányát",
+    "Megnézed, jelöli-e az írás a változást"
+   ],
+   "answer": 1,
+   "explain": "Az első lépés a szó természetes kimondása és a kiejtés felírása, mert nem a betűképből kell kiindulni.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Melyik szó jó példa részleges hasonulásra a gyorsszűrő szerint?",
+   "options": [
+    "szövegben",
+    "kenyérben",
+    "esetben",
+    "autóval"
+   ],
+   "answer": 2,
+   "explain": "Az eset + ben határán zöngétlen t áll zöngés b előtt. A szövegben g-je és b-je is zöngés, ezért ott nincs hasonulás.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "A kidolgozott példa öt hangtörvényéből melyiket jelöli az írás?",
+   "options": [
+    "a kertben részleges hasonulását",
+    "a mondta kiesését",
+    "a barátságos összeolvadását",
+    "a vízzel teljes hasonulását"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint a vízzel előreható, írásban jelölt teljes hasonulás; a többi jelenséget az írás nem mutatja.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért *papírhoz* (és nem papírhez) a helyes alak?",
+   "options": [
+    "Mert az í semleges, így a mély a dönt",
+    "Mert az utolsó magánhangzó ajakkerekítéses",
+    "Mert a -hoz egyalakú, nem illeszkedik",
+    "Mert a szó magas hangrendű, csak magas hangja van"
+   ],
+   "answer": 0,
+   "explain": "A papír vegyes szó, de az í semleges viselkedésű, ezért a mély a határozza meg a toldalékot.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Valaki a *hallgat* szót írja írásban jelölt teljes hasonulásra. Mi a hiba?",
+   "options": [
+    "A hallgat igei szó, csak névszóban lehet hasonulás",
+    "A kettőzés a tőhöz tartozik, nem tő és rag határán jön létre",
+    "Az ll zengőhang, ezért csak részleges hasonulás lehet",
+    "Valójában összeolvadás, mert két hangból új lesz"
+   ],
+   "answer": 1,
+   "explain": "A jelölt teljes hasonulás mássalhangzóra végződő tő és -val/-vel, -vá/-vé határán keletkezik; a hallgat kettőzése a tő része.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Melyik állítás javítja helyesen az összeolvadás és a teljes hasonulás összekeverését?",
+   "options": [
+    "Összeolvadásnál a második hang hat az elsőre",
+    "Teljes hasonulásnál egy hang kiesik a kiejtésből teljesen",
+    "Összeolvadásnál két hangból egy harmadik, új hang lesz",
+    "Teljes hasonulásnál a hosszú hang rövidebb lesz"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint teljes hasonulásnál a hang a meglévő másikhoz igazodik (kézzel), összeolvadásnál új hang keletkezik (látja).",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mi következik a szóelemző írásmódból a hangtörvényekre nézve?",
+   "options": [
+    "Minden hasonulást kettőzött betűvel jelölünk",
+    "Csak a részleges hasonulásokat jelöljük",
+    "A kiejtett alakot írjuk le, ahogy halljuk",
+    "A hangtörvények többségét nem jelöljük"
+   ],
+   "answer": 3,
+   "explain": "Az összefoglalás szerint a szóelemző elv miatt a legtöbb hangtörvény jelöletlen, csak néhány eset látszik írásban.",
+   "basis": "summary[5]"
+  }
+ ]
+}

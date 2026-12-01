@@ -1,0 +1,456 @@
+{
+  "id": "ir-drama-vilag",
+  "title": "Színház és dráma a világirodalomban: Szophoklész, Shakespeare, Molière, Ibsen, Csehov",
+  "topic": "ir-t7",
+  "overview": {
+    "goal": "Megérted, hogyan változott a dráma és a színház az antik görög tragédiától Shakespeare-en és Molière-en át a 19. század végi realista drámáig (Ibsen, Csehov), és mindegyik szerzőtől legalább egy művet értelmezni tudsz a saját kora színházában.",
+    "examUse": "Írásbeli I. (irodalmi feladatlap): drámarészlet azonosítása (pl. 2024 májusában Antigoné-részlet a benne szereplő istenekkel), műnem–műfaj–mű besorolás (2026 októberében tragédia és az Antigoné a dráma műnemébe), fogalom–szerző párosítás dominóban (2025 októberében Ibsen és az analitikus dráma). Írásbeli II.: témakifejtő esszében drámai hősök döntései (2026 októberében magányos hősök epikában, drámában). Szóbeli: a 7. témakörből kötelezően 1 világirodalmi drámatétel van a tételsorban.",
+    "prereq": [
+      "ir-antik-biblia",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "dráma (műnem)",
+      "def": "Párbeszédekre és cselekvésre épülő műnem, amelyet színpadi előadásra szánnak. Nincs benne elbeszélő: a szereplők szavaiból és tetteiből áll össze a történet; az író hangja csak a szerzői utasításokban (instrukciókban) hallható."
+    },
+    {
+      "term": "tragédia",
+      "def": "Drámai műfaj, amelyben a hős értékes, de végzetes konfliktusba kerül a világgal, más emberekkel vagy önmagával, és bukása (rendszerint halála) elkerülhetetlen. A néző megrendülése a cél."
+    },
+    {
+      "term": "komédia (vígjáték)",
+      "def": "Drámai műfaj, amely nevetségessé teszi az emberi gyengeségeket, hibás magatartásokat (képmutatás, fösvénység, hiúság), és a végén helyreáll a rend. Molière jellemkomédiái ennek klasszikus példái."
+    },
+    {
+      "term": "katarzis",
+      "def": "Arisztotelész Poétikájából ismert fogalom: a tragédia a szánalom és a félelem felkeltésével megtisztítja, megrendíti a nézőt. Ma tágabban: mély, felszabadító érzelmi megrendülés."
+    },
+    {
+      "term": "kar (khórosz)",
+      "def": "A görög tragédia énekelve-táncolva megszólaló csoportja (jellemzően 12–15 tag). Kommentálja a cselekményt, a közösség hangját, erkölcsi ítéletét képviseli; vezetője a karvezető (koryphaiosz)."
+    },
+    {
+      "term": "drámai konfliktus",
+      "def": "Két egymást kizáró érték, akarat vagy erő ütközése, amely a cselekményt mozgatja (pl. az Antigonéban az isteni-családi törvény és az állami parancs)."
+    },
+    {
+      "term": "drámai szerkezet",
+      "def": "A cselekmény hagyományos íve: expozíció (alaphelyzet) – bonyodalom – kibontakozás – tetőpont – megoldás (tragédiában: katasztrófa). Shakespeare és Molière drámái 5 felvonásosak."
+    },
+    {
+      "term": "deus ex machina",
+      "def": "Szó szerint: isten a gépből. A görög színházban daruszerű szerkezet (mékhané) emelte a színre az isteneket; ma minden olyan váratlan, kívülről érkező megoldást így nevezünk, amely nem a cselekmény belső logikájából fakad (pl. a király tisztje a Tartuffe végén)."
+    },
+    {
+      "term": "monológ, magánbeszéd",
+      "def": "Egy szereplő hosszabb, egyedül elmondott szövege, amely belső vívódását, gondolatait tárja a néző elé (pl. Hamlet nagy monológjai a létről és a cselekvésről)."
+    },
+    {
+      "term": "jellemkomédia",
+      "def": "Olyan vígjáték, amelynek középpontjában egy eltúlzott emberi tulajdonság (fösvénység, képmutatás) megszállottja áll; a komikum a jellemből fakad, nem a véletlen helyzetekből."
+    },
+    {
+      "term": "analitikus (retrospektív) szerkezet",
+      "def": "A dráma a múltban történt döntő események fokozatos feltárására épül: a jelen válsága abból fakad, ami korábban történt, és amit a szereplők most tudnak meg (Szophoklész: Oidipusz király; Ibsen: Babaház, A vadkacsa)."
+    },
+    {
+      "term": "hangulatdráma, szubtextus",
+      "def": "Csehov drámatípusa: kevés a látványos cselekmény, a szereplők gyakran elbeszélnek egymás mellett, a lényeg a kimondatlanban, a szünetekben, a sorok között (szubtextus) rejlik."
+    }
+  ],
+  "method": "**Így értelmezz egy drámát vagy drámarészletet**\n\n1. **Helyezd el a művet a korában.** Melyik színházra írták? (Görög ünnepi verseny, Erzsébet-kori nyitott színház, XIV. Lajos udvara, 19. század végi polgári színház.) Ez megmagyarázza a szerkezetet, a szereplők számát, a verses vagy prózai formát.\n2. **Nevezd meg a műfajt** (tragédia, komédia, polgári dráma, „komédiának” nevezett tragikomédia), és indokold egy-két jeggyel.\n3. **Rajzold fel a szereplők viszonyrendszerét.** Ki kivel áll szemben, ki kinek a szövetségese? Ki a főhős, ki az ellenfele, kik a közvetítő alakok (pl. Iszméné, Horatio, Dorine, Relling)?\n4. **Fogalmazd meg a drámai konfliktust egy mondatban:** *X értéke ütközik Y értékével.* Ne csak azt mondd, mi történik, hanem hogy milyen értékek ütköznek.\n5. **Kövesd a szerkezetet:** expozíció – bonyodalom – tetőpont – megoldás. Analitikus drámánál figyeld, mikor és hogyan derül ki a múlt titka.\n6. **Részletnél kérdezd meg:** hol tart a cselekmény, mit tud ekkor a néző és mit a szereplő (drámai irónia), milyen nyelvi eszközökkel érvel vagy vívódik a szereplő.\n7. **Zárd az értelmezést a mű kérdésével:** milyen etikai, lélektani vagy társadalmi kérdést vet fel ma is (lelkiismeret és törvény, cselekvés és tétlenség, képmutatás, önazonosság, egy korszak vége)?\n\n**Szóbeli tipp:** a 15 perces vizsgán az irodalmi tétel kb. 7–8 perc. Egy drámatételnél 1 perc kor és színház, 4–5 perc a mű konfliktusa és egy részlet értelmezése, 1–2 perc a mű mai kérdése.",
+  "examples": [
+    {
+      "title": "Konfliktus megfogalmazása – Antigoné",
+      "task": "Fogalmazd meg egy-két mondatban Szophoklész *Antigoné* című tragédiájának alapkonfliktusát, és nevezd meg, mi teszi mindkét felet érthetővé!",
+      "solution": "Antigoné az istenek íratlan törvénye és a testvéri kötelesség nevében eltemeti bátyját, Polüneikészt, Kreón király pedig az állam rendje nevében megtiltotta a hazaáruló temetését. **Két érték ütközik: az isteni-családi törvény és az emberi-állami törvény.**\n\nMindkét fél érthető: Kreón a háború után a város rendjét akarja megszilárdítani, Antigoné viszont olyan kötelességet teljesít, amelyet szerinte egyetlen uralkodó parancsa sem írhat felül. A tragédia abból fakad, hogy egyik fél sem enged; Kreón csak Teiresziasz figyelmeztetése után változtat a döntésén, de akkor már késő."
+    },
+    {
+      "title": "Színháztörténeti háttér – miért nincs díszlet Shakespeare-nél?",
+      "task": "Magyarázd meg, hogyan függ össze a *Hamlet* gyakori helyszínváltása és a sok monológ az Erzsébet-kori színház (pl. a Globe) felépítésével!",
+      "solution": "A Globe színházat 1599-ben építette Shakespeare társulata (Lord Chamberlain's Men) a Temze déli partján. Nyitott, többszintes, körszerű épület volt, a színpad mélyen benyúlt a nézőtérbe, a földszinten állva nézték az előadást a legolcsóbb jegyet váltók.\n\nMivel nem volt változtatható díszlet, a helyszínt és az időt **a szöveg teremtette meg** (a szereplők elmondják, hol vannak, milyen napszak van). Ezért válthat a dráma könnyen helyszínt a bástyáról a palotába vagy a temetőbe. A benyúló színpad közel hozta a színészt a nézőhöz, így a monológ bizalmas, „a nézőnek szóló” gondolkodássá válhatott – Hamlet tépelődései ezt használják ki."
+    },
+    {
+      "title": "Ibsen és az analitikus szerkezet – Babaház",
+      "task": "Mutasd be röviden, miért nevezhető analitikus drámának Ibsen *Babaház* (*Nóra*) című műve!",
+      "solution": "A dráma jelenében egy karácsony körüli néhány nap történik, de a válság oka a múltban van: Nóra évekkel korábban titokban kölcsönt vett fel férje gyógyulásáért, és ehhez meghamisította apja aláírását. A darab során ez a múltbeli tett fokozatosan derül ki (Krogstad zsarolása, a levél), és a feltárás robbantja ki a jelen konfliktusát.\n\nA végén nemcsak a titok derül ki, hanem a házasság igazi természete is: Helmer számára a jó hírnév fontosabb, mint felesége. Nóra felismeri, hogy „babaként” élt, és elhagyja a családját – a becsapódó ajtó a mű jelképévé vált."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Az Antigonét úgy mutatod be, mintha Antigoné lenne a „jó”, Kreón a „gonosz”.",
+      "fix": "A tragédia lényege, hogy mindkét fél valódi értéket képvisel. Emeld ki Kreón szempontját is (a város rendje), és azt, hogy bukását a hajthatatlansága és a figyelmeztetések semmibevétele okozza."
+    },
+    {
+      "mistake": "Összekevered az Oidipusz királyt és az Antigonét a cselekmény időrendjében és keletkezésében.",
+      "fix": "A mitológiai történet sorrendje: Oidipusz király – Oidipusz Kolónoszban – Antigoné. Szophoklész azonban az Antigonét írta meg korábban (Kr. e. 442 körül)."
+    },
+    {
+      "mistake": "A Tartuffe-öt egyszerűen „vallásellenes” darabnak nevezed.",
+      "fix": "Molière a képmutatást, a vallásosságot álarcként használó csalót és a vakon hívő Orgont teszi nevetségessé, nem a hitet magát. A darab tiltásának története (1664 után) épp e félreértésről szól."
+    },
+    {
+      "mistake": "Csehov drámáit cselekményszegénynek, ezért „unalmasnak” vagy hibásnak minősíted.",
+      "fix": "A kevés külső esemény tudatos dramaturgiai döntés: a feszültség a kimondatlanban, a hangulatban, a szereplők elszalasztott lehetőségeiben rejlik (szubtextus)."
+    },
+    {
+      "mistake": "A dráma tartalmát mondod el értelmezés helyett.",
+      "fix": "A cselekményt csak annyira idézd fel, amennyi az állításodhoz kell; minden bekezdés egy értelmező gondolatot (konfliktus, jellem, motívum, kérdés) bizonyítson."
+    },
+    {
+      "mistake": "Fordítót nem nevezel meg, vagy egy idegen nyelvű dráma idézetét az eredeti szerzőnek tulajdonítod szó szerint.",
+      "fix": "Idegen nyelvű dráma magyar szövege mindig egy fordító munkája (pl. Hamlet: Arany János, 1867; Antigoné: Trencsényi-Waldapfel Imre). Szóban is említsd: „Arany János fordításában…”."
+    }
+  ],
+  "summary": [
+    "A görög tragédia a Dionüszosz-ünnepek versenyein született; egy szerző három tragédiát és egy szatírjátékot mutatott be, legfeljebb három színésszel és karral.",
+    "Szophoklész Antigonéjában az isteni-családi és az állami törvény ütközik; a tragédia mindkét felet érthetővé teszi.",
+    "Shakespeare a nyitott, díszlet nélküli Erzsébet-kori színházra írt (Globe, 1599): a szöveg teremti a helyszínt, a monológ a hős belső világát tárja fel.",
+    "A Hamlet a cselekvés és a tétovázás, a látszat és a valóság drámája; magyarul Arany János 1867-es fordítása a klasszikus.",
+    "Molière jellemkomédiái (Tartuffe, A fösvény) egy-egy eltúlzott tulajdonságot (képmutatás, fösvénység) tesznek nevetségessé; a rendet a végén gyakran külső erő állítja helyre.",
+    "Ibsen polgári drámái analitikus szerkezetűek: a jelen válságát a múlt titkainak feltárása robbantja ki (Babaház, A vadkacsa).",
+    "Csehov hangulatdrámáiban a lényeg a kimondatlanban rejlik; a Cseresznyéskert egy társadalmi osztály és egy korszak búcsúja.",
+    "A drámaelemzés kulcsa: kor és színház → műfaj → szereplők viszonyrendszere → konfliktus → szerkezet → a mű mai kérdése."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik ünnephez kötődtek az athéni tragédiaversenyek?",
+        "options": [
+          "az olümpiai játékokhoz",
+          "a Pánathénaia-ünnephez",
+          "a Dionüszosz-ünnepekhez",
+          "az eleusziszi misztériumokhoz"
+        ],
+        "answer": 2,
+        "explain": "A tragédiaversenyek a város Dionüszosz-ünnepéhez (Nagy Dionüszia) kötődtek; három szerző versengett, mindegyik három tragédiával és egy szatírjátékkal."
+      },
+      {
+        "q": "Mi Antigoné tettének közvetlen oka a drámában?",
+        "options": [
+          "Megszegi Kreón tilalmát, és eltemeti bátyját.",
+          "Bosszút akar állni Kreónon egy régi sérelemért.",
+          "Haimónt akarja megmenteni a száműzetéstől.",
+          "Meg akarja szerezni magának Thébai trónját."
+        ],
+        "answer": 0,
+        "explain": "Kreón megtiltotta a hazaárulónak tekintett Polüneikész eltemetését; Antigoné az istenek törvényére hivatkozva mégis elvégzi a temetési szertartást."
+      },
+      {
+        "q": "Melyik állítás igaz a Globe színházra?",
+        "options": [
+          "Fedett udvari színház volt, festett díszletekkel.",
+          "XIV. Lajos építtette Molière társulatának.",
+          "Shakespeare halála után, 1640 körül nyílt meg.",
+          "Nyitott épület volt, mélyen benyúló színpaddal."
+        ],
+        "answer": 3,
+        "explain": "A Globe-ot 1599-ben építette a Lord Chamberlain's Men; nyitott, háromszintes épület volt benyúló színpaddal. 1613-ban leégett, 1614-ben újjáépítették, 1642-ben bezárták."
+      },
+      {
+        "q": "Ki a Tartuffe-ben a képmutató vendég vak híve, a családfő?",
+        "options": [
+          "Cléante",
+          "Orgon",
+          "Damis",
+          "Valère"
+        ],
+        "answer": 1,
+        "explain": "Orgon annyira elvakult Tartuffe iránt, hogy lányát is hozzá akarja adni és vagyonát is ráíratja; csak az asztal alá bújva győződik meg a csaló igazi arcáról."
+      },
+      {
+        "q": "Melyik fogalom illik leginkább Ibsen drámáira?",
+        "options": [
+          "az abszurd dráma értelmetlen, üres világa",
+          "a commedia dell'arte rögtönzése",
+          "az analitikus (retrospektív) szerkezet",
+          "a deus ex machina és a kórus"
+        ],
+        "answer": 2,
+        "explain": "Ibsen polgári drámáiban a múltbeli titok fokozatos feltárása robbantja ki a jelen konfliktusát – ez az analitikus szerkezet. (A 2025. októberi feladatlap dominójában is Ibsen és az analitikus dráma tartozott össze.)"
+      },
+      {
+        "q": "Mi történik a Cseresznyéskert végén?",
+        "options": [
+          "Ranyevszkaja az árverésen visszavásárolja a birtokot.",
+          "Lopahin feleségül veszi Varját, és a kert megmarad.",
+          "Trofimov dühében felgyújtja a cseresznyéskertet.",
+          "A család elköltözik, Firsz bezárva marad a házban."
+        ],
+        "answer": 3,
+        "explain": "A birtokot Lopahin vette meg, a kertet kivágják; a távozók véletlenül bezárják az öreg inast, Firszt, a háttérben fejszecsapások hallatszanak – a zárókép egy korszak végének jelképe."
+      },
+      {
+        "q": "Melyik Molière-vígjáték alapja Plautus Aulularia (Bögre) című komédiája?",
+        "options": [
+          "A fösvény",
+          "Tartuffe",
+          "A mizantróp",
+          "Don Juan"
+        ],
+        "answer": 0,
+        "explain": "A fösvény (1668) prózai, öt felvonásos jellemkomédia; Harpagon alakja és sok helyzete Plautus Aulularia című művére megy vissza."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Sorold a következőket a megfelelő szerzőhöz (Szophoklész, Shakespeare, Molière, Ibsen, Csehov): *Harpagon; Hjalmar Ekdal; Kreón; Ranyevszkaja; Polonius; Iszméné; Nóra; Orgon.*",
+        "hints": [
+          "Kettő görög mitológiai név, kettő francia vígjáték szereplője.",
+          "Hjalmar és Nóra norvég drámákból valók, Ranyevszkaja orosz földbirtokosnő."
+        ],
+        "solution": "- Szophoklész: Kreón, Iszméné (Antigoné)\n- Shakespeare: Polonius (Hamlet)\n- Molière: Harpagon (A fösvény), Orgon (Tartuffe)\n- Ibsen: Hjalmar Ekdal (A vadkacsa), Nóra (Babaház)\n- Csehov: Ranyevszkaja (Cseresznyéskert)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a színházi fogalmakat a meghatározásokkal: *kar, szkéné, orkhésztra, katarzis.*\n\na) kör alakú játéktér, ahol a kar táncolt és énekelt\nb) a néző lelki megtisztulása, megrendülése\nc) a játéktér mögötti épület, háttérfal, öltöző\nd) a közösség hangját megszólaltató, énekelve-táncolva szereplő csoport",
+        "hints": [
+          "Az orkhésztra szó eredeti jelentése „táncolóhely”.",
+          "A katarzis Arisztotelész Poétikájából ismert fogalom."
+        ],
+        "solution": "kar – d); szkéné – c); orkhésztra – a); katarzis – b)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bekezdést arról, miben hasonlít és miben különbözik a görög tragédia és Shakespeare tragédiája (szereplők száma, kar, helyszín és idő kezelése, nyelv, hős)!",
+        "hints": [
+          "A görög tragédiában legfeljebb három színész volt, és ott volt a kar; Shakespeare-nél sok szereplő van, kar nincs.",
+          "Gondold végig a helyszín- és időváltás szabadságát a díszlet nélküli Erzsébet-kori színpadon.",
+          "Közös: a nemes hős bukása, a sors vagy saját döntése által."
+        ],
+        "solution": "Mintamegoldás: Mindkét tragédiatípusban egy kiemelkedő hős bukik el egy megoldhatatlan konfliktusban, és mindkettő a néző megrendítésére törekszik. A görög tragédiát legfeljebb három színész adta elő maszkban, a cselekményt a kar énekei tagolták és kommentálták. Shakespeare-nél nincs kar, viszont sok szereplő és több cselekményszál van. A görög tragédia egy helyszínen, rövid idő alatt játszódik, Shakespeare szabadon vált helyszínt és időt, hiszen a díszlet nélküli színpadon a szöveg teremti meg a teret. Shakespeare keveri a tragikus és a komikus elemeket (pl. a sírásók jelenete a Hamletben), a görög tragédia ezt nem teszi. A görög hős sorsa gyakran az istenek akaratához kötött, Shakespeare hőse inkább saját jellemének és döntéseinek foglya."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 5–7 mondatban, hogyan teszi nevetségessé Molière a képmutatást a *Tartuffe*-ben, és miért nevezhető a megoldás deus ex machinának!",
+        "hints": [
+          "Ki leplezi le Tartuffe-öt, és milyen csellel?",
+          "A darab végén ki menti meg Orgont a letartóztatástól és a kilakoltatástól?"
+        ],
+        "solution": "Tartuffe álszent jámborságával teljesen elvakítja Orgont, aki lányát is hozzá akarja adni, fiát kitagadja, vagyonát pedig ráíratja. A komikum abból fakad, hogy mindenki látja a csalást – Dorine, a szolgáló, Cléante, a józan sógor –, csak Orgon nem. Elmira csellel leplezi le: Orgon az asztal alól hallja, ahogy Tartuffe az ő feleségét próbálja elcsábítani. Ekkor azonban már késő: Tartuffe jogilag a ház ura, és feljelenti Orgont. A végső fordulatot a király tisztje hozza, aki Tartuffe-öt tartóztatja le, mert az uralkodó átlátott a csalón. Ez a megoldás nem a szereplők tetteiből következik, hanem kívülről érkezik – ezért deus ex machina."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé (500–800 szó), a 2026. októberi feladat mintájára saját változatban:** Mutasd be két világirodalmi dráma (pl. Szophoklész: *Antigoné*; Shakespeare: *Hamlet*; Ibsen: *Babaház*) egy-egy hősének döntését! Milyen helyzet kényszeríti őket önálló döntésre, mi motiválja őket, és milyen következményekkel jár a döntésük mások életére nézve? Fogalmazd meg a véleményedet is: lehet-e ma is hasonló döntéseket hozni?",
+        "hints": [
+          "Szerkezet: bevezetés (a döntés mint drámai pillanat) – 1. hős – 2. hős – összevetés – saját vélemény – zárás.",
+          "Minden hősnél három kérdésre válaszolj: helyzet, motiváció, következmény (másokra is!).",
+          "Az összevetésnél keress közös pontot: mindhárom hős egy külső rendet (állam, udvar, házasság) kérdőjelez meg."
+        ],
+        "solution": "**Vázlat és kulcsgondolatok:**\n\n1. **Bevezetés:** a drámában a hős döntése a cselekmény motorja; a döntés pillanatában válik láthatóvá, ki is ő valójában.\n2. **Antigoné:** helyzet – Kreón tilalma; motiváció – az istenek íratlan törvénye és a testvéri szeretet; következmény – saját halála, Haimón és Eurüdiké öngyilkossága, Kreón összeomlása. A döntés etikai tisztasága és tragikus ára együtt teszi naggyá.\n3. **Nóra (Babaház):** helyzet – a titok kiderül, Helmer reakciója leleplezi a házasságot; motiváció – önmaga megismerésének igénye; következmény – elhagyja férjét és gyermekeit. A döntés nem halállal, hanem egy új, bizonytalan élet kezdetével zárul.\n4. **Összevetés:** mindkét hős egy addig természetesnek hitt rend (állami parancs, polgári házasság) ellen lép fel, és vállalja a magányt. Antigoné tette a közösség előtt, nyíltan történik, Nóráé a magánszféra belső forradalma.\n5. **Saját vélemény:** pl. a lelkiismereti döntések ma is a hétköznapokban születnek (kiállni valaki mellett, felmondani egy igazságtalan helyzetben); érdemes konkrét, de általánosítható példát hozni.\n6. **Zárás:** a döntés ára a drámában mindig a magány – ezért érezzük őket hősnek.\n\n**Értékelési szempontok (saját összefoglalásban):** a feladat minden elemére kitér-e (helyzet, motiváció, következmény, vélemény), helytállóak-e a műismereti adatok, van-e összevetés, tagolt-e a szöveg, és megfelel-e a terjedelemnek."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Antik görög színház (Kr. e. 5. század).** Az athéni tragédia vallási ünnephez, a Dionüszosz-ünnepekhez kötődött. A Nagy Dionüszián három tragédiaköltő versengett, mindegyik három tragédiával és egy szatírjátékkal. A színház részei: a domboldalba épített nézőtér (theatron), a kör alakú játéktér (orkhésztra), a mögötte álló épület (szkéné) és a bejáratok (parodosz). Csak férfiak játszottak, maszkban; egyszerre legfeljebb három színész volt a színen, mellettük a kar. A tragédia jeleneteit (epeiszodion) a kar énekei (sztaszimon) választják el.\n\n**Erzsébet-kori angol színház (16–17. század fordulója).** Shakespeare társulata (Lord Chamberlain's Men, 1603-tól King's Men) 1599-ben építette fel a Globe színházat a Temze déli partján. A nyitott, háromszintes épület kb. 3000 nézőt fogadott, a földszinten állva nézték az előadást. A benyúló színpadon nem volt változtatható díszlet, a női szerepeket fiúk, fiatal férfiak játszották. A Globe 1613-ban leégett, 1614-ben újjáépítették, 1642-ben a parlament bezáratta a londoni színházakat. A mai rekonstrukció 1997-ben nyílt meg.\n\n**Francia klasszicizmus (17. század).** Molière XIV. Lajos udvarának és a párizsi közönségnek írt. A klasszicista dráma szabályokat követett (öt felvonás, gyakran verses forma, hármas egység igénye), a vígjáték célja a nevetésen keresztül való erkölcsi javítás volt.\n\n**A 19. század vége: realista polgári dráma.** Ibsen és Csehov a hétköznapi polgári életet vitték színre, prózában, lélektani hitelességgel. Csehov Sirályát 1896-ban Szentpéterváron kifütyülték, de 1898-ban a Moszkvai Művész Színházban Sztanyiszlavszkij rendezésében sikert aratott – ez a modern, lélektani színjátszás egyik kiindulópontja.",
+    "interpretation": "**Szophoklész: Antigoné (Kr. e. 442 körül).** Thébai, a testvérháború után. Kreón megtiltja a várost megtámadó Polüneikész eltemetését; Antigoné az istenek törvényére hivatkozva mégis elvégzi a szertartást. Húga, Iszméné óvatos, engedelmes alkat, ő Antigoné ellenpontja. Kreón élve befalaztatja Antigonét; fia, Haimón, Antigoné jegyese hiába kér kegyelmet. Teiresziasz jóslata után Kreón enged, de későn: Antigoné felakasztja magát, Haimón és Kreón felesége, Eurüdiké is öngyilkos lesz. A kar híres éneke az ember nagyságáról és veszélyességéről szól:\n\n> Sok van, mi csodálatos,\n> De az embernél nincs semmi csodálatosabb.\n— Szophoklész: Antigoné (Trencsényi-Waldapfel Imre fordítása)\n\nAntigoné önmeghatározása egyetlen sorban: „Gyűlölni nem születtem én, szeretni csak.” (Trencsényi-Waldapfel Imre fordítása).\n\n**Értelmezési kulcsok:**\n\n- isteni és emberi törvény\n- egyén és állam\n- a zsarnoki hatalom vaksága\n- a kar mint a közösség lelkiismerete\n\n**Shakespeare: Hamlet (1599–1601 között).** Hamlet dán királyfi apja szellemétől megtudja, hogy nagybátyja, Claudius gyilkolta meg, aki elvette az anyját, Gertrudot is. A bosszú kötelessége és a kétely között vergődik; őrültséget színlel, majd a vándorszínészekkel eljátszatja a gyilkosságot, hogy Claudius reakciójából bizonyosságot szerezzen. Tévedésből megöli Poloniust; Ophélia beleőrül és vízbe fullad; a végső párviadalban mindenki elpusztul (Gertrud, Laertes, Claudius, Hamlet), a trónt a norvég Fortinbras kapja.\n\n**Értelmezési kulcsok:**\n\n- látszat és valóság\n- gondolkodás és cselekvés\n- az erkölcsileg romlott udvar\n- a színház a színházban\n\n**Molière: Tartuffe (végleges változat 1669) és A fösvény (1668).** A Tartuffe öt felvonásos, verses (alexandrinus) jellemkomédia a képmutatásról; első, háromfelvonásos változatát 1664-ben Versailles-ban mutatták be, majd betiltották. A fösvény prózai jellemkomédia: Harpagon pénzimádata eltorzítja a családi kapcsolatokat, gyermekei boldogságát is feláldozná.\n\n**Ibsen: Babaház (1879) és A vadkacsa (1884).** A Babaházban a titkok feltárása leleplezi a „babaházzá” vált házasságot. A vadkacsában az idealista Gregers Werle az „igazság” nevében leleplezi a barátja, Hjalmar családjának múltját; a meghasadt családban a 14 éves Hedvig agyonlövi magát. Relling doktor szerint az élethazugság elvétele az átlagembertől a boldogságát is elveszi. A padláson élő, sebzett vadkacsa a család törékeny álomvilágának jelképe.\n\n**Csehov: Cseresznyéskert (bemutató: 1904).** Ranyevszkaja eladósodott birtokát árverésen a jobbágyivadék kereskedő, Lopahin veszi meg, és kivágatja a kertet. A szereplők a múltba menekülnek, nem cselekszenek. Csehov komédiának nevezte, Sztanyiszlavszkij tragédiaként rendezte. A kert egy életforma és egy társadalmi osztály elmúlásának jelképe.",
+    "motifs": [
+      "temetés és íratlan törvény",
+      "szellem, színlelt őrület",
+      "színház a színházban",
+      "álarc, képmutatás",
+      "pénz és fösvénység",
+      "titok, hamis aláírás, levél",
+      "élethazugság",
+      "a sebzett vadkacsa",
+      "a kert kivágása, fejszecsapás",
+      "a becsapódó ajtó"
+    ],
+    "connections": "- Az antik alapokhoz lásd: [[ir-antik-biblia]]; a műnemekhez, műfajokhoz: [[ir-poetika]]; a reneszánsz és klasszicizmus korstílusához: [[ir-vilag-kozepkor-felvilagosodas]].\n- A magyar drámával való összevetéshez: [[ir-drama-magyar]] (Katona Bánk bánja shakespeare-i hatást mutat; Madách Az ember tragédiája történelmi színei; Örkény groteszkje).\n- Shakespeare magyarul: Vörösmarty Mihály a Lear királyt (1856), Petőfi Sándor a Coriolanust (1848), Arany János a Hamletet (1867) fordította; mindhárom fordító közkincs.\n- Antigoné és Nóra döntése jó párhuzam a témakifejtő esszéhez (magányos hős, lelkiismeret és közösségi elvárás) – lásd [[sz-temakifejto-motivum]].\n- A Hamlet motívumai (látszat és valóság, a cselekvésképtelen értelmiségi) a modern irodalomban is visszatérnek – [[ir-vilag-modern]].",
+    "authors": [
+      "szophoklesz",
+      "william-shakespeare",
+      "moliere",
+      "henrik-ibsen",
+      "anton-csehov"
+    ],
+    "works": [
+      "szophoklesz--antigone",
+      "szophoklesz--oidipusz-kiraly",
+      "william-shakespeare--hamlet",
+      "william-shakespeare--romeo-es-julia",
+      "moliere--tartuffe",
+      "moliere--a-fosveny",
+      "henrik-ibsen--babahaz",
+      "henrik-ibsen--a-vadkacsa",
+      "anton-csehov--cseresznyeskert",
+      "anton-csehov--siraly"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Szophoklész – melyik művét kell ismerni, és mi az alapkonfliktusa?",
+      "back": "Antigoné (Kr. e. 442 körül): isteni-családi törvény (Antigoné) kontra állami parancs (Kreón)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "katarzis",
+      "back": "A tragédia hatása (Arisztotelész): szánalom és félelem révén a néző megtisztulása, megrendülése."
+    },
+    {
+      "kind": "korszak",
+      "front": "A görög színház részei",
+      "back": "theatron (nézőtér), orkhésztra (kör alakú játéktér a karnak), szkéné (háttérépület, öltöző), parodosz (bejárat)."
+    },
+    {
+      "kind": "korszak",
+      "front": "Globe színház",
+      "back": "1599, Shakespeare társulata építette; nyitott, benyúló színpad, díszlet nélkül; 1613-ban leégett, 1614-ben újjáépült, 1642-ben bezárták."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Hamlet – ki fordította magyarra a klasszikus változatot, mikor?",
+      "back": "Arany János, 1867."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Tartuffe – műfaj, forma, kulcsszereplők",
+      "back": "Jellemkomédia 5 felvonásban, alexandrinusokban (végleges változat 1669); Tartuffe, a képmutató – Orgon, a vak híve – Elmira, Dorine, Cléante."
+    },
+    {
+      "kind": "fogalom",
+      "front": "deus ex machina",
+      "back": "„Isten a gépből”: kívülről érkező, váratlan megoldás (pl. a király tisztje a Tartuffe végén)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "analitikus dráma",
+      "back": "A múlt titkainak fokozatos feltárása robbantja ki a jelen válságát (Oidipusz király, Ibsen: Babaház, A vadkacsa)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Ibsen: A vadkacsa – a kulcsfogalom",
+      "back": "Élethazugság: Relling szerint ha elveszed az átlagembertől, a boldogságát is elveszed; Gregers „igazság-követelése” Hedvig halálához vezet."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Csehov: Cseresznyéskert – bemutató, zárókép",
+      "back": "1904, Moszkvai Művész Színház (Sztanyiszlavszkij). A család elmegy, Firsz bezárva marad, a kertet kivágják."
+    },
+    {
+      "kind": "fogalom",
+      "front": "szubtextus",
+      "back": "A kimondott szöveg mögötti, ki nem mondott jelentés – Csehov drámáinak kulcsa (szünetek, egymás mellett elbeszélő párbeszédek)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Szophoklész: Antigoné (Trencsényi-Waldapfel Imre fordítása) – MEK",
+      "url": "https://mek.oszk.hu/00500/00500/00500.htm"
+    },
+    {
+      "title": "Sophocles – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sophocles"
+    },
+    {
+      "title": "Antigone (Sophocles play) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)"
+    },
+    {
+      "title": "Theatre of ancient Greece – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece"
+    },
+    {
+      "title": "William Shakespeare – magyar Wikipédia",
+      "url": "https://hu.wikipedia.org/wiki/William_Shakespeare"
+    },
+    {
+      "title": "Hamlet – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hamlet"
+    },
+    {
+      "title": "Globe Theatre – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Globe_Theatre"
+    },
+    {
+      "title": "Arany János 1867-es Hamlet-fordítása (Hull University repository, disszertáció)",
+      "url": "https://hull-repository.worktribe.com/OutputFile/4212658"
+    },
+    {
+      "title": "Molière – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+    },
+    {
+      "title": "Tartuffe – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tartuffe"
+    },
+    {
+      "title": "The Miser – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Miser"
+    },
+    {
+      "title": "Henrik Ibsen – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+    },
+    {
+      "title": "A Doll's House – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A_Doll%27s_House"
+    },
+    {
+      "title": "The Wild Duck – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wild_Duck"
+    },
+    {
+      "title": "Anton Chekhov – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anton_Chekhov"
+    },
+    {
+      "title": "The Cherry Orchard – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Cherry_Orchard"
+    },
+    {
+      "title": "Szophoklész: Oedipus király (Csiky Gergely fordítása) – Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/66100"
+    },
+    {
+      "title": "Boy player – Wikipedia (női szerepek az angol reneszánsz színházban)",
+      "url": "https://en.wikipedia.org/wiki/Boy_player"
+    },
+    {
+      "title": "Catharsis – LitCharts (Arisztotelész: Poétika)",
+      "url": "https://www.litcharts.com/lit/poetics/terms/catharsis"
+    },
+    {
+      "title": "Unities – Britannica (a hármas egység a francia klasszicizmusban)",
+      "url": "https://kids.britannica.com/students/article/unities/339160"
+    }
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A görög tragédia a Dionüszosz-ünnepek versenyein született; legfeljebb három színész és a kar adta elő.",
+    "Szophoklész *Antigoné*jában az isteni-családi törvény és az állami parancs ütközik, és mindkét fél érthető.",
+    "Shakespeare díszlet nélküli színpadra írt: a szöveg teremti a helyszínt, a monológ a hős belső világát mutatja (*Hamlet*).",
+    "Molière jellemkomédiái (*Tartuffe*, *A fösvény*) egy-egy eltúlzott tulajdonságot tesznek nevetségessé.",
+    "Ibsen drámáiban a múlt titkai robbantják ki a válságot; Csehovnál a lényeg a kimondatlanban rejlik."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** drámarészlet azonosítása (pl. *Antigoné*-részlet), műnem–műfaj–mű besorolás, fogalom–szerző párosítás (pl. Ibsen – analitikus dráma).\n- **Írásbeli II.:** témakifejtő esszében drámai hősök döntései.\n- **Szóbeli:** a tételsorban 1 világirodalmi drámatétel van."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Jegyezd meg",
+      "text": "- **katarzis:** a tragédia megrendítő, megtisztító hatása (Arisztotelész: szánalom és félelem)\n- **analitikus szerkezet:** a múlt titkainak feltárása (*Oidipusz király*, *Babaház*)\n- Globe színház: 1599; a *Hamlet* klasszikus fordítása: Arany János, 1867"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: a konfliktus egy mondatban",
+      "text": "Fogalmazd meg így: *X értéke ütközik Y értékével.* Pl. *Antigoné*: az isteni-családi törvény ütközik az állami paranccsal. Ne csak azt mondd, mi történik, hanem hogy milyen értékek ütköznek."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: jó és gonosz",
+      "text": "Antigoné nem a „jó”, Kreón nem a „gonosz”: mindkettő valódi értéket képvisel. Kreón bukását a hajthatatlansága és a figyelmeztetések semmibevétele okozza."
+    }
+  ]
+}

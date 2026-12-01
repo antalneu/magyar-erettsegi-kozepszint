@@ -1,0 +1,381 @@
+{
+ "id": "sz-temakifejto-motivum",
+ "title": "Témakifejtő dolgozat/esszé: motívum, toposz, téma több szerző műveiben",
+ "topic": "sz-t2",
+ "minutes": 50,
+ "oneMinute": [
+  "A témakifejtő dolgozat egy gondolatmenet, amelyet több mű bizonyít – nem kiselemzések sora.",
+  "Először válaszd szét a formai előírásokat (műszám, szerzők, műnem, kor) és a tartalmi kéréseket.",
+  "Olyan műveket válassz, amelyekben a téma központi, és eltérő jelentést mutat.",
+  "Az összevetés – hasonlóság, különbség, változás – adja az esszé értékét.",
+  "Ha a kiírás véleményt kér, annak külön, érvelő bekezdés jár."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Mi kell a legfelső sávhoz?",
+   "text": "- a kért számú, a témához valóban illő mű, a megkötések szerint (pl. különböző szerzők);\n- a téma jelentése minden műben kifejtve, helyes értelmezéssel;\n- valódi összevetés a művek között;\n- ha a kiírás kéri: hangulat, poétikai eszközök, vélemény.\n\nAz útmutató műlistája csak példa – bármely illő mű teljes értékű."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Motívum vagy toposz?",
+   "text": "**Motívum:** visszatérő, jelentést hordozó elem (tárgy, kép, napszak, évszak). **Toposz:** a hagyományban évszázadok óta újrahasznált kép vagy gondolati sablon (pl. élet mint utazás)."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Jelentéskártya",
+   "text": "Művenként egy sor: *mű – jelentés – szöveghely – eszköz és hatás – kapcsolat a többivel*. Ha a „jelentés” rovat üres, vagy ugyanaz, mint a többinél, cserélj művet."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Kevesebb mű vagy azonos szerző",
+   "text": "Ha három különböző szerzőt kértek, két Ady-vers csak egy szerzőnek számít. A formai előírásokat írd ki külön oszlopba, és tarts egy tartalék művet is."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod, hogyan írj 500–800 szavas témakifejtő dolgozatot egy motívumról, toposzról vagy témáról (pl. este és éjszaka, út, történelem, magányos hős) legalább három különböző szerző művein keresztül: hogyan határozd meg a témát, hogyan válassz műveket, és hogyan kapcsold össze őket valódi összevetéssé.",
+  "examUse": "A II. feladatlap (150 perc, 40 pont) B) feladata a témakifejtő dolgozat/esszé irodalmi témakörben, irodalmi művekhez kötődően.\n\n2024 és 2026 között négyszer jött motívum- vagy témaközpontú kiírás:\n\n- az este, az éjszaka jelentései magyar lírában (2024. okt.),\n- a történelem mint visszatérő irodalmi téma (2025. máj.),\n- az út, az utazás toposza (2025. okt.),\n- magányos hősök döntései epikában és drámában (2026. okt.).\n\nA kiírás jellemzően megszabja a művek számát (legalább három vagy három–öt), hogy különböző szerzőktől legyenek, és néha a műnemet, a korokat vagy azt, hogy magyar és/vagy világirodalmi művek jöhetnek szóba. A II. feladatlaphoz szöveggyűjteményt kapsz. A korokat összekötő tematikus tételek a szóbelin is előfordulhatnak.",
+  "prereq": [
+   "sz-szovegalkotas-alapjai"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "Témakifejtő dolgozat/esszé",
+   "def": "A II. feladatlap B) feladattípusa: egy irodalmi témát (motívumot, toposzt, hőstípust, életművet, verstípust) több mű értelmezésével fejtesz ki 500–800 szóban. Nem művek egymás utáni elemzése, hanem egy gondolatmenet, amelyet a művek bizonyítanak."
+  },
+  {
+   "term": "Motívum",
+   "def": "Visszatérő, jelentést hordozó elem (tárgy, kép, helyzet, napszak, évszak). Egy művön belül is változhat a jelentése, a különböző szerzőknél pedig egészen eltérő tartalmakat kaphat."
+  },
+  {
+   "term": "Toposz",
+   "def": "Az irodalmi hagyományban évszázadok óta újra és újra használt, közismert kép vagy gondolati sablon (pl. élet mint utazás, élet mint hajózás, éjszaka mint a halál előképe). Ereje éppen abból fakad, hogy az olvasó felismeri a hagyományt, és figyeli, mit kezd vele az adott szerző."
+  },
+  {
+   "term": "Téma",
+   "def": "A mű tárgya, alapkérdése (pl. történelem, szerelem, magány, felelősség). A témakifejtőben gyakran kérdést is kapsz hozzá (pl. miért tér vissza, milyen körülmények között születik a döntés)."
+  },
+  {
+   "term": "Jelentésváltozat (jelentésmező)",
+   "def": "A motívum egy-egy lehetséges értelme. Pl. az éjszaka lehet a nyugalom, az elmélkedés, a szerelem ideje, de a félelemé, a magányé, a pusztulásé is. A dolgozat ereje, hogy több, egymástól eltérő változatot mutat be."
+  },
+  {
+   "term": "Formai előírás",
+   "def": "A kiírás számszerű és körülíró feltételei: hány mű, hány különböző szerzőtől, milyen műnemből, milyen korokból, magyar vagy világirodalmi. Ezek teljesítése nélkül a dolgozat nem kerülhet a legfelső tartalmi sávba."
+  },
+  {
+   "term": "Összevetés",
+   "def": "A művek közti hasonlóság, különbség és változás kimondása (pl. ugyanaz a motívum az egyik versben menedék, a másikban fenyegetés). Ettől lesz a dolgozat esszé, nem pedig három különálló kiselemzés."
+  },
+  {
+   "term": "Rendezőelv",
+   "def": "Az a szempont, amely szerint a tárgyalási bekezdéseket sorba rakod: jelentés szerint (csoportosító), időrendben (a toposz változása a korokon át), vagy ellentétes párokban."
+  },
+  {
+   "term": "Hangulatteremtő erő",
+   "def": "Az, hogy a motívum milyen érzelmi színezetet ad a műnek (pl. nyugodt, ünnepélyes, szorongó, baljós). Ha a kiírás kéri, művenként meg kell nevezni, és szöveghellyel igazolni."
+  },
+  {
+   "term": "Tematikus tartalék",
+   "def": "Felkészülési lista: a gyakori témákhoz (út, éjszaka, ősz, történelem, szerelem, háború, magányos hős, ars poetica, létösszegzés) 3–4 biztosan ismert mű, mindegyikhez egy idézhető részlettel és egy mondatos értelmezéssel."
+  }
+ ],
+ "method": "**Témakifejtés motívumról, toposzról, témáról – lépésenként (150 perc)**\n\n1. **A kiírás szétszedése (5–8 perc).** Két oszlopot készíts. Bal oldalra a **formai előírások** kerülnek (pl. *legalább három mű*, *különböző szerzőtől*, *lírai alkotás*, *különböző korok*, *bármely műnemből*, *magyar ÉS/VAGY világirodalmi*). Jobb oldalra a **tartalmi kérések**: minden felszólító ige egy szempont (pl. *mutassa be a jelentéseit*, *fejtse ki, milyen hangulatot teremt*, *térjen ki a poétikai-nyelvi eszközökre*, *fejtse ki véleményét*). Számozd meg őket – ezek lesznek a javító feladatspecifikus szempontjai.\n2. **A téma meghatározása (5 perc).** Írj le 3–5 lehetséges jelentést (jelentésmezőt). Pl. az út lehet: hazatérés, kaland és tapasztalatszerzés, lelki megtisztulás, eltévedés és céltalanság, menekülés a küldetés elől. Ebből lesz a bevezetés témameghatározása és a tárgyalás váza.\n3. **Műválasztás (10–15 perc).** Olyan műveket válassz, amelyekben a téma **központi**, nem csak egyszer felbukkanó elem, és amelyeket **biztosan** ismersz. Lehetőleg mutassanak **eltérő** jelentést (és ha a kiírás engedi, eltérő kort, műnemet). A szöveggyűjteményben ellenőrizd a szerző nevét, a pontos címet, és keress művenként 1–2 rövid, idézhető helyet. A kértnél több mű nem baj, de a kért szám alatt maradni súlyos hiány.\n4. **Jelentéskártya művenként (10 perc).** Egy-egy sor: *mű – a motívum jelentése – szöveghely – eszköz és hatás – kapcsolat a többi művel*. Ha a kártyán a „jelentés” rovat üres vagy ugyanaz, mint a többinél, cserélj művet.\n5. **Rendezőelv és tézis (5 perc).** Döntsd el, jelentés szerint, időrendben vagy ellentétpárokban haladsz. A tézis egy mondat arról, mit mutat meg a művek együttese (pl. *az éjszaka a vizsgált versekben a világ rendjére kérdező ember ideje – ez a kérdés hol nyugalomhoz, hol rémülethez vezet*).\n6. **Megírás (75–85 perc).** Bevezetés: a téma meghatározása + a választott művek bejelentése + tézis. Tárgyalás: műveként vagy jelentésenként egy bekezdés, mindegyik **állítással** indul (*Babitsnál az este nem pihenést, hanem kérdezést hoz.*), utána szöveghely, magyarázat, és a bekezdés végén **összevető átvezetés** (*Míg itt…, addig a következő versben…*). Ha véleményt kérnek, annak **külön bekezdés** jár. Befejezés: visszatérés a tézishez, a közös vonások és eltérések összegzése.\n7. **Arányok.** Egy 650 szavas dolgozatban nagyjából: bevezetés 80–100 szó, művenként 130–170 szó, összevető/vélemény bekezdés 80–100 szó, befejezés 60–80 szó.\n8. **Ellenőrzés (15 perc).** Megvan a kért számú mű, különböző szerzőktől? Minden számozott szempontra van bekezdés? Van összevetés, nem csak egymás mellé tett elemzés? Pontosak a címek és az idézetek? 500–800 szó?\n\n**Hogyan pontoznak?** (a 2024–2026-os útmutatók és a Témakifejtő értékelő lap alapján, saját szavakkal) – A legfelső tartalmi sávhoz az kell, hogy a kért számú, a témához valóban illő művet válaszd, a téma jelentését mindegyikben kifejtsd, és a műveket helyesen értelmezd; ha a kiírás külön kéri a hangulatot, a poétikai eszközöket vagy a véleményedet, az is a feltételek közé tartozik. Az útmutatók példalistája csak lehetőség: bármely más, a kiírásnak megfelelő műválasztás teljes értékű. A szövegszerkezet és a nyelvi igényesség 5–5 pont, a helyesírási és íráskép-levonás külön jön. Kapcsolódó leckék: [[sz-szovegalkotas-alapjai]], [[sz-temakifejto-eletmu]], [[ir-poetika]].",
+ "examples": [
+  {
+   "title": "A kiírás szétszedése: az út, az utazás toposza (2025. október)",
+   "task": "A 2025. októberi B) feladat az út, az utazás toposzának jelentéseit kérte magyar és/vagy világirodalmi művekben, a poétikai-nyelvi eszközök bemutatásával, három–öt különböző szerző alkotásán keresztül. Bontsd formai előírásokra és tartalmi kérésekre, és tervezz hozzá műválasztást!",
+   "solution": "**Formai előírások:** 3–5 mű; mind különböző szerzőtől; magyar és/vagy világirodalom (bármelyik, vegyesen is); műnem nincs megkötve.\n\n**Tartalmi kérések:** (1) a toposz **különböző** jelentései; (2) a jelentések kifejtése a választott művekben; (3) a **poétikai-nyelvi eszközök**, amelyekkel a szerző megjeleníti.\n\n**Egy lehetséges műválasztás (jelentés szerint rendezve):**\n- Homérosz: *Odüsszeia* – az út mint **hazatérés**; a kalandok próbatételek, a cél az otthon és a család;\n- Dante: *Isteni színjáték* – az út mint **lelki vándorlás**: a pokoltól a megtisztuláson át a megváltásig;\n- Ady Endre: *Az eltévedt lovas* – az út mint **eltévedés**, a cél elvesztése, a múlt sötét erdejébe visszatévedő ember;\n- Babits Mihály: *Jónás könyve* – az út mint **menekülés a küldetés elől**, majd kényszerű vállalása.\n\n**Tézis-javaslat:** a vizsgált művekben az út mindig átalakulás: az utazó nem ugyanaz érkezik meg, aki elindult – vagy éppen az a tragédia, hogy sehová sem érkezik.\n\nFigyeld meg: a (3) szempont miatt művenként legalább egy eszközt (pl. eposzi kellék, allegória, szimbólum, ismétlés) meg kell nevezni **funkcióval**."
+  },
+  {
+   "title": "Jelentéskártya és összevetés: az este, az éjszaka motívuma",
+   "task": "Készíts jelentéskártyát három versre az este–éjszaka témához (Babits Mihály: *Esti kérdés*; Ady Endre: *Kocsi-út az éjszakában*; Kosztolányi Dezső: *Hajnali részegség*), majd fogalmazz meg egy összevető mondatot!",
+   "solution": "**Jelentéskártyák:**\n\n- **Babits: *Esti kérdés*** – az este az **elmélkedés** ideje: a beszélő a lét értelmére kérdez; a nyitó kép az estét puha, „bársonytakaró”-hoz hasonlítja; a hosszan hömpölygő mondatok a gondolkodás folyamatát utánozzák. Hangulat: nyugodt, majd egyre nyugtalanítóbb.\n- **Ady: *Kocsi-út az éjszakában*** – az éjszaka a **széthullás** tapasztalata: a csonka hold és a „Minden Egész eltörött” sor a világ és a lélek töredezettségét jelképezi; a keretes ismétlés bezártságot sugall. Hangulat: komor, szorongó.\n- **Kosztolányi: *Hajnali részegség*** – az álmatlan éjszaka végén a csillagos ég **ünnepi látvánnyá** (égi bállá) válik; az éjszaka itt a rácsodálkozás és a létösszegzés ideje. Hangulat: emelkedett, ünnepélyes, mégis búcsúzó.\n\n**Összevető mondat:** *Mindhárom versben az éjszaka a magára maradt ember önvizsgálatának ideje, ám míg Ady beszélője a széthullott világot látja benne, Kosztolányié éppen az éjszaka végén pillantja meg az élet ünnepi rendjét.*\n\nA kártyából rögtön látszik, hogy a három vers **három eltérő** jelentést hordoz – ez a jó műválasztás jele."
+  },
+  {
+   "title": "Vélemény-szempont kezelése: magányos hősök (2026. október)",
+   "task": "A 2026. októberi feladat azt kérte, hogy legalább három epikai vagy drámai mű olyan magányos hősét mutasd be, aki mások életét is meghatározó, súlyos következményű döntést hoz; térj ki a döntést kiváltó körülményekre és arra, léteznek-e ma is ilyen hősök. Tervezd meg a dolgozat szerkezetét!",
+   "solution": "**Szempontok:** (1) a döntést kiváltó **körülmények**; (2) legalább **három** epikai/drámai hős, akinek döntése **másokra is kihat**, és **súlyos következménnyel** jár; (3) **vélemény**: léteznek-e ma magányos hősök.\n\n**Bekezdésterv:**\n1. Bevezetés: a magányos döntés mint erkölcsi próba; tézis: a magányos hős attól tragikus, hogy döntését senki sem hozhatja meg helyette, de a következményeit mások is viselik.\n2. Szophoklész: *Antigoné* – a testvére eltemetésének tilalma (Kreón parancsa) szembekerül az isteni törvénnyel és a lelkiismerettel; döntése a saját halálán túl Haimón és Eurüdiké halálához is vezet.\n3. Shakespeare: *Hamlet* – az apja meggyilkolásáról szerzett tudás egyedül őt terheli; a bosszú halogatása és végrehajtása az udvar szinte minden szereplőjének sorsát eldönti.\n4. Jókai Mór: *Az arany ember* – Tímár Mihály titokban megtartja a rábízott kincset; kettős élete Tímea, Noémi és saját sorsát is meghatározza.\n5. Összevetés: körülmények (külső parancs, titok, lelkiismeret), a magány oka, a következmények köre.\n6. **Vélemény – külön bekezdés:** érvekkel és egy mai példatípussal (pl. aki egy közösségben egyedül áll ki egy igazságtalanság ellen, és vállalja ennek árát).\n7. Befejezés.\n\nA vélemény nem egy odavetett zárómondat: a javító külön szempontként nézi."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Kevesebb mű a kértnél, vagy két mű ugyanattól a szerzőtől, amikor különböző szerzőket kértek.",
+   "fix": "A formai előírásokat írd ki külön oszlopba, és ellenőrzéskor pipáld ki. Legyen egy tartalék műved is arra az esetre, ha az egyikről kevés derül ki."
+  },
+  {
+   "mistake": "Három különálló miniatűr elemzés, átkötés és összevetés nélkül.",
+   "fix": "Minden tárgyalási bekezdés végére tegyél összevető átvezetést (*míg…, addig…*, *ezzel szemben…*, *hasonlóan…*), és írj egy összegző-összevető bekezdést a befejezés előtt."
+  },
+  {
+   "mistake": "Tartalommondás: a cselekmény vagy a vers végigmesélése a motívum értelmezése helyett.",
+   "fix": "A bekezdés első mondata mondja ki, MIT jelent a motívum az adott műben; a cselekményből csak annyit idézz fel, amennyi ezt bizonyítja."
+  },
+  {
+   "mistake": "Olyan mű választása, amelyben a téma csak mellékesen, egy-egy sorban jelenik meg.",
+   "fix": "Csak olyan művet válassz, amelyben a téma szervező erő (címben, szerkezetben, zárlatban, a hős döntésében). Jelentéskártyával ellenőrizd, van-e érdemi mondanivalód róla."
+  },
+  {
+   "mistake": "Kimarad a kiírás egyik kérése, gyakran a hangulat, a poétikai-nyelvi eszközök vagy a vélemény.",
+   "fix": "Számozd meg a szempontokat, és a vázlat minden bekezdése mellé írd oda, melyiket teljesíti. A véleménynek külön bekezdést adj."
+  },
+  {
+   "mistake": "Pontatlan cím, keveredő szerzők, emlékezetből „idézett”, torz szöveg.",
+   "fix": "A szöveggyűjteményben ellenőrizd a címet és az idézetet; amit nem tudsz pontosan, azt idézőjel nélkül, saját szavaiddal mondd el."
+  }
+ ],
+ "summary": [
+  "A témakifejtő dolgozat egy gondolatmenet, amelyet több mű bizonyít – nem művenkénti kiselemzések sora.",
+  "Először a formai előírásokat (műszám, különböző szerzők, műnem, kor) és a tartalmi kéréseket válaszd szét.",
+  "A bevezetésben határozd meg a témát, a toposzt vagy a motívumot, és fogalmazz tézist.",
+  "Olyan műveket válassz, amelyekben a téma központi, és amelyek eltérő jelentésváltozatokat mutatnak.",
+  "Művenként mondd ki a motívum jelentését, és igazold rövid szöveghellyel vagy pontos utalással.",
+  "Az összevetés (hasonlóság, különbség, változás) adja az esszé értékét.",
+  "Ha a kiírás véleményt kér, annak külön, érvelő bekezdés jár.",
+  "Az útmutatók műlistája csak példa: bármely, a kiírásnak megfelelő műválasztás teljes értékű."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Mi a toposz?",
+    "options": [
+     "Egy mű egyszeri, egyedi költői képe",
+     "A vers rímképlete és strófaszerkezete",
+     "A szerző egy fontos életrajzi adata",
+     "A hagyományban újra és újra használt kép"
+    ],
+    "answer": 3,
+    "explain": "A toposz hagyományos, felismerhető kép vagy gondolat (pl. élet mint utazás); az esszében az a kérdés, mit kezd vele az adott szerző."
+   },
+   {
+    "q": "A kiírás: „Legalább három, különböző szerzőtől származó lírai alkotás…”. Melyik műválasztás felel meg?",
+    "options": [
+     "Egy Ady-, egy Babits- és egy Kosztolányi-vers",
+     "Két Ady-vers és egy Babits-vers",
+     "Egy Ady-vers, egy Babits-vers és egy Jókai-regény",
+     "Egy Babits-vers és egy Kosztolányi-vers"
+    ],
+    "answer": 0,
+    "explain": "Három lírai mű kell, mind más szerzőtől; a regény nem lírai alkotás, két Ady-vers pedig csak egy szerzőnek számít."
+   },
+   {
+    "q": "Mi a legfontosabb különbség a témakifejtő esszé és három különálló versértelmezés között?",
+    "options": [
+     "Az esszé rövidebb, és kevesebb példát tartalmaz",
+     "Az esszében nem kell a művekből idézni",
+     "Az esszét az összevetés és egy közös tézis szervezi",
+     "Az esszében csak egyetlen szempont lehet"
+    ],
+    "answer": 2,
+    "explain": "Az összevetés (hasonlóság, különbség, változás) és a tézis köti össze a műveket."
+   },
+   {
+    "q": "Melyik a legjobb nyitó mondat egy tárgyalási bekezdéshez?",
+    "options": [
+     "Babits Mihály 1883-ban született Szekszárdon.",
+     "Az Esti kérdésben az este a létről való töprengés ideje.",
+     "Az Esti kérdés a magyar líra egyik leghíresebb verse.",
+     "Most az Esti kérdésről fogok írni néhány fontos gondolatot."
+    ],
+    "answer": 1,
+    "explain": "A bekezdés értelmező állítással induljon, amely a motívum jelentését mondja ki; a többi életrajz, közhely vagy bejelentés."
+   },
+   {
+    "q": "A kiírás véleményt is kér. Hogyan teljesítsd?",
+    "options": [
+     "Egy mondatban, a dolgozat legvégén",
+     "A bevezetés első mondatában",
+     "Sehogy, mert a vélemény nem ér pontot",
+     "Külön bekezdésben, érvvel és példával"
+    ],
+    "answer": 3,
+    "explain": "A vélemény önálló feladatszempont: kifejtve, indokolva kell megfogalmazni."
+   },
+   {
+    "q": "Mit tegyél, ha a kértnél (három) több művet is ismersz a témához?",
+    "options": [
+     "Írj mindegyikről röviden, minél többről",
+     "Csak egyet válassz, de azt nagyon részletesen",
+     "Hármat-négyet fejts ki, a többit csak említsd meg",
+     "Írj ötről, mert a több mű több pontot ér"
+    ],
+    "answer": 2,
+    "explain": "A pontot a kifejtett, szövegre épülő értelmezés hozza; a felsorolás nem. A további utalás nem von le, de nem helyettesíti a kifejtést."
+   },
+   {
+    "q": "Melyik rendezőelv mutatja meg legjobban a toposz változását a korokon át?",
+    "options": [
+     "Időrendi elrendezés",
+     "Ábécérend a szerzők neve szerint",
+     "A művek terjedelme szerinti sorrend",
+     "Véletlenszerű sorrend"
+    ],
+    "answer": 0,
+    "explain": "Az időrendi sorrend a változást teszi láthatóvá; a jelentés szerinti csoportosítás pedig a jelentésváltozatokat – mindkettő jó, ha tudatos."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Gyűjtsd ki a formai előírásokat és a tartalmi kéréseket a következő (saját gyakorló) kiírásból: *„Mutassa be a kert motívumának jelentéseit legalább három, különböző korszakban alkotó magyar szerző műveiben! Fejtse ki, milyen értékeket képvisel a kert a választott alkotásokban, és milyen poétikai eszközök teremtik meg a hangulatát!”*",
+    "hints": [
+     "Formai előírás minden, ami számot, kort, nyelvet, műnemet ír elő.",
+     "A tartalmi kéréseket a felszólító igék vezetik be: mutassa be, fejtse ki."
+    ],
+    "solution": "**Formai előírások:** legalább 3 mű; különböző szerzők; **különböző korszakok**; magyar szerzők; műnem nincs megkötve.\n\n**Tartalmi kérések:** (1) a kert motívumának **jelentései**; (2) a kert által képviselt **értékek**; (3) a hangulatot teremtő **poétikai eszközök**.\n\nA „különböző korszakban” feltétel miatt pl. három 20. századi költő nem elég."
+   },
+   {
+    "level": "alap",
+    "prompt": "Írj legalább öt jelentésváltozatot (jelentésmezőt) az **út, utazás** toposzához, és mindegyikhez egy szóban add meg, milyen hangulat kapcsolódhat hozzá!",
+    "hints": [
+     "Gondolj a cél felől: hazaérkezés, megtisztulás, menekülés.",
+     "Gondolj a cél hiányára is: eltévedés, bolyongás."
+    ],
+    "solution": "Lehetséges változatok:\n- hazatérés (*Odüsszeia*) – vágyakozó;\n- kaland, tapasztalatszerzés, felnőtté válás – izgatott, derűs;\n- lelki vándorlás, megtisztulás (Dante) – ünnepélyes;\n- eltévedés, céltalanság (Ady: *Az eltévedt lovas*) – baljós;\n- menekülés a küldetés elől (Babits: *Jónás könyve*) – feszült, ironikus;\n- az élet útja, életút-összegzés (pl. hajózás-, utazástoposz létösszegző versekben) – elégikus."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj két összevető átvezető mondatot: (a) egy hasonlóságot, (b) egy különbséget kiemelőt az alábbi két megfigyelés között! *Babits Esti kérdés: az este az elmélkedés, a kérdezés ideje.* – *Ady Kocsi-út az éjszakában: az éjszaka a világ és a lélek széthullását mutatja.*",
+    "hints": [
+     "Hasonlóság: mindkét versben magányos ember szembesül valamivel.",
+     "Különbség: kötőszavak – míg, ezzel szemben, viszont."
+    ],
+    "solution": "(a) *Mindkét versben az éjszaka a magára maradt beszélő számára teszi kérdésessé a világ rendjét.*\n\n(b) *Míg Babitsnál az est puha takaróként borul a tájra, és a kérdezés nyugodt elmélkedésből indul, Adynál az éjszaka maga is töredezett és néma: itt már nem kérdés, hanem tapasztalat, hogy „Minden Egész eltörött”.*"
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Készíts jelentéskártyát (mű – a téma jelentése – szöveghely/eszköz – hangulat vagy következmény) **három** általad jól ismert műre a **történelem mint irodalmi téma** feladathoz (2025. május típusa), különböző korok szerzőitől, bármely műnemből!",
+    "hints": [
+     "Válassz eltérő funkciókat: nemzeti önkép erősítése, figyelmeztetés, emlékezés, a jelen bírálata.",
+     "Lehet köztük regény, ballada és óda is.",
+     "A kártya „jelentés” rovata ne ismétlődjön."
+    ],
+    "solution": "Egy lehetséges megoldás:\n- **Arany János: *Szondi két apródja*** – a történelmi múlt mint **erkölcsi példa** (hűség és hősiesség a zsarnoksággal szemben); eszköz: párbeszédes balladaszerkezet, két szólam szembeállítása; hangulat: gyászos, emelkedett.\n- **Gárdonyi Géza: *Egri csillagok*** – a történelem mint **közösségi önkép és helytállás**; eszköz: kalandos cselekmény, hősök, nagy csatajelenetek; hatás: azonosulás, büszkeség.\n- **Vörösmarty Mihály: *Szózat*** – a történelem mint **figyelmeztetés és kötelesség** a jelen számára; eszköz: múltidézés, felszólítás, ünnepélyes óda-hangnem.\n\nÖsszevetés: a múlt mindhárom műben a jelenhez szól, de másként – példát ad, azonosulást teremt, illetve cselekvésre szólít."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Készíts vázlatot és tézist (megírás nélkül) a következő saját, érettségi típusú feladathoz: *„Mutassa be a szülőföld, az otthon témájának különböző megjelenési formáit legalább három, különböző szerzőtől származó lírai alkotásban! Fejtse ki, milyen érzelmi viszony fűzi a lírai ént a megidézett tájhoz, és milyen képek fejezik ki ezt! Írásműve 500–800 szó terjedelmű legyen!”*",
+    "hints": [
+     "Szempontok: (1) a téma különböző megjelenési formái, (2) a lírai én érzelmi viszonya, (3) a képek szerepe.",
+     "Választhatsz pl. Petőfi Sándor: Az alföld, Ady Endre: A magyar Ugaron, Radnóti Miklós: Nem tudhatom… közül, vagy más, biztosan ismert verset.",
+     "A tézis mondja ki, hogyan változik az otthonhoz fűződő viszony: szeretet – kettősség – féltés."
+    ],
+    "solution": "**Tézis:** a szülőföld a vizsgált versekben sosem csupán táj, hanem a beszélő önazonosságának tükre – ezért szólhat róla szeretettel, keserű kettősséggel vagy féltő aggodalommal.\n\n**Vázlat:**\n1. Bevezetés: a szülőföld mint toposz; a tájleírás és az önmeghatározás összefonódása; tézis.\n2. Petőfi Sándor: *Az alföld* – a szeretet és büszkeség viszonya; a hegyvidék elutasítása és a síkság választása, a tájelemek felsorolása, a zárlat személyes vallomása. (1–3. szempont)\n3. Ady Endre: *A magyar Ugaron* – kettős viszony: a táj szépsége és elhanyagoltsága; szimbolikus kép (ugar, gaz), ellentétek; a hangulat keserű, fojtott. (1–3.)\n4. Radnóti Miklós: *Nem tudhatom…* – a háború idején a táj emlékekkel és emberekkel telített; a kívülről (repülőről) látott térkép és a belülről ismert otthon ellentéte; féltő, védelmező viszony. (1–3.)\n5. Összevetés: mindegyik versben a táj önmeghatározás, de a viszony a büszke választástól a kettősségen át a féltésig változik.\n6. Befejezés: visszatérés a tézishez; rövid vélemény a téma mai érvényességéről.\n\nEllenőrző lista: három különböző szerző; minden versnél kép + funkció + érzelmi viszony; összevető bekezdés; tervezett terjedelem 600–700 szó."
+   }
+  ]
+ },
+ "writing": {
+  "type": "Témakifejtő dolgozat/esszé – motívum, toposz vagy téma több szerző műveiben (II. feladatlap, B feladat)",
+  "template": [
+   "Bevezetés (3–5 mondat): a téma, toposz vagy motívum meghatározása 2–3 jelentésváltozattal → a választott művek bejelentése → tézis.",
+   "Tárgyalás 1–3(–5) (műveként vagy jelentésenként egy-egy bekezdés): értelmező állítás → rövid szöveghely vagy pontos utalás → magyarázat (jelentés, hangulat, eszköz funkcióval) → összevető átvezetés.",
+   "Összevető bekezdés: közös vonások, eltérések, változás a korokon vagy beszédmódokon át.",
+   "Vélemény-bekezdés (ha a kiírás kéri): saját álláspont érvekkel és példával.",
+   "Befejezés (3–4 mondat): visszatérés a tézishez, a gondolatmenet lezárása."
+  ],
+  "rubricId": "temakifejto",
+  "outline": "**Vázlatpélda – saját gyakorló feladat: „Mutassa be az este, az éjszaka motívumának jelentéseit legalább három magyar költő lírájában, és fejtse ki, milyen hangulatot teremt a motívum!”** (Közkincs művek: Babits Mihály, Ady Endre, Kosztolányi Dezső versei.)\n\n1. **Bevezetés:** az éjszaka kettőssége – nyugalom és elmélkedés, de félelem és pusztulás ideje is. A három választott vers három eltérő arcát mutatja. **Tézis:** az éjszaka a vizsgált versekben a magára maradt ember önvizsgálatának ideje; ami változik, az a felismerés: kérdés, széthullás vagy ünnepi rácsodálkozás.\n2. **Babits Mihály: *Esti kérdés*** – az este puha takaróként érkezik (hasonlat), a hosszú, hömpölygő mondatok az elmélkedés folyamatát utánozzák; a nyugodt képekből a lét értelmére irányuló kérdések nőnek ki. Hangulat: csendes, majd nyugtalanító. Átvezetés: a kérdezésből Adynál már bizonyosság lesz – a rossz bizonyossága.\n3. **Ady Endre: *Kocsi-út az éjszakában*** – a csonka hold és a néma, sivár éjszaka a széthullott világ jelképe; a „Minden Egész eltörött” sor általánosít; a keretes ismétlés a kitörés lehetetlenségét érzékelteti. Hangulat: komor, szorongó. Átvezetés: ezzel szemben Kosztolányinál az éjszaka végén a rend és az ünnep tárul fel.\n4. **Kosztolányi Dezső: *Hajnali részegség*** – az álmatlan éjszaka után az ablakból nézett csillagos ég égi bállá változik (metaforasor); a látvány a beszélőt élete összegzésére készteti. Hangulat: emelkedett, ünnepélyes, búcsúzó.\n5. **Összevetés:** mindhárom vers beszélője egyedül van, és az éjszakában a világ egészére kérdez; a válasz azonban a kételytől a kétségbeesésen át a hálás rácsodálkozásig ível. A hangulat így a nyugtalanítótól az ünnepélyesig terjed.\n6. **Befejezés:** visszatérés a tézishez; rövid vélemény: az éjszaka azért marad a líra egyik legtermékenyebb motívuma, mert a külvilág elcsendesedése a belső hangot teszi hallhatóvá.\n\nEz egy lehetséges felépítés; más versekkel (pl. Csokonai Vitéz Mihály: *Az estve*, Ady Endre: *Emlékezés egy nyár-éjszakára*, József Attila: *Külvárosi éj*) és más tézissel is maximális pontszámú dolgozat írható."
+ },
+ "samples": [
+  {
+   "title": "MINTA – bevezetés témameghatározással és tézissel (saját szöveg, nem teljes dolgozat)",
+   "text": "Az éjszaka az irodalom egyik legősibb toposza, és talán a legkétarcúbb is. Elhozza a nyugalmat és a csendet, amelyben az ember végre önmagára figyelhet, de a sötétség a bizonytalanság, a félelem és az elmúlás képzetét is felidézi. Dolgozatomban Babits Mihály, Ady Endre és Kosztolányi Dezső egy-egy versén keresztül azt vizsgálom, mi történik a magára maradt emberrel az éjszaka csendjében. Úgy látom, mindhárom versben önvizsgálat zajlik, a felismerés azonban egészen más: Babitsnál kérdés, Adynál széthullás, Kosztolányinál ünnepi rácsodálkozás."
+  },
+  {
+   "title": "MINTA – összevető átvezetés két mű között (saját szöveg, részlet)",
+   "text": "Babits versében tehát az este még gondolkodásra hív, a kérdések nyugodt képekből születnek. Ady *Kocsi-út az éjszakában* című költeményében viszont már nincs mit kérdezni: a csonka hold és a néma, sivár táj nem elmélkedésre késztet, hanem azt a fájdalmas bizonyosságot közli, hogy a világ elvesztette egységét. A két vers között így nemcsak a hangulat különbözik, hanem a beszélő helyzete is: az egyik szemlélődik, a másik egy zötykölődő kocsiban, a sötétben kiszolgáltatottan halad."
+  },
+  {
+   "title": "MINTA – vélemény-bekezdés (saját szöveg, részlet)",
+   "text": "Véleményem szerint ma is léteznek magányos hősök, csak ritkán látjuk őket. Nem királyi paranccsal vagy kísértettel kerülnek szembe, hanem egy osztály, egy munkahely vagy egy baráti kör hallgatólagos szabályaival. Aki egyedül szól az igazságtalanság ellen, ugyanazt a döntést hozza, mint Antigoné: vállalja, hogy kívül kerül a közösségen. Az ő következményeik kisebbek, de a döntés szerkezete ugyanaz – és éppen ezért érthetjük meg ma is a régi tragédiák hőseit."
+  },
+  {
+   "title": "Teljes mintadolgozat (minta – nem az egyetlen helyes megoldás)",
+   "text": "*Saját gyakorló kiírás (a lecke vázlatpéldája): Mutassa be az este, az éjszaka motívumának jelentéseit legalább három magyar költő lírájában, és fejtse ki, milyen hangulatot teremt a motívum!*\n\nNapközben, emberek között ritkán jut időnk arra, hogy a nagy kérdéseken gondolkodjunk; este, amikor elcsendesedik a világ, ezek a kérdések szinte maguktól előjönnek. Talán ezért lett az este és az éjszaka a líra egyik legtermékenyebb motívuma. Jelentése kettős: egyszerre a pihenés, az elmélyülés napszaka és a sötétség, a bizonytalanság, sőt az elmúlás jelképe. A Nyugat első nemzedékéhez tartozó Babits Mihály, Ady Endre és Kosztolányi Dezső egy-egy verse a motívum három különböző arcát mutatja meg. Tézisem az, hogy a vizsgált versekben az éjszaka a magára maradt ember önvizsgálatának ideje, a felismerés azonban mindegyikben más: kérdés, széthullás, illetve ünnepi rácsodálkozás.\n\nBabits Mihály *Esti kérdés* című gondolati költeményében az este az elmélkedés ideje. A vers nyitóképe az estét „fekete, síma bársonytakaró”-hoz hasonlítja, amelyet egy óriási dajka terít a világra. A hasonlat a gondoskodás és a biztonság érzetét kelti, mintha a természet ringatná álomba az embert. Ebben a nyugalomban születnek meg azonban a kérdések: a beszélő a lét céljáról és értelméről kérdez, a kérdések pedig egyre tágulnak, a közeli dolgoktól a végtelen felé. A gondolatmenet csúcspontja egy paradoxon: „miért nő a fü, hogyha majd leszárad?” A hosszan hömpölygő, sorokon átívelő mondatok magát a gondolkodás folyamatát utánozzák. A hangulat így a meghitt nyugalomtól a nyugtalanító bizonytalanságig jut el: az este kérdést hoz, de választ nem ad.\n\nBabits beszélője tehát még kérdez, Ady Endre *Kocsi-út az éjszakában* című versében viszont már a legrosszabb válasz érkezett meg. A vers egy éjszakai utazás élményéből indul, de a táj hamar a lélek tájává válik. A nyitósor, a „Milyen csonka ma a Hold,” a teljesség hiányát jelzi: a hold, amely a nyugalom és a szépség hagyományos képe lehetne, itt megcsonkult. A néma, sivár éjszakában a beszélő egy rossz szekéren, kiszolgáltatottan halad. A vers középpontjában álló „Minden Egész eltörött” sor általánosít: nemcsak a látvány, hanem a világ, a szerelem és a lélek egysége is széthullott. A nagybetűs „Egész” elvont fogalommá emeli a teljességet, a sor ismétlése pedig azt sugallja, hogy ebből az állapotból nincs kiút. Adynál az éjszaka nem elmélkedésre hív, hanem a széthullás fájdalmas bizonyosságát közli; hangulata komor, szorongó.\n\nEgészen más élményt hoz az éjszaka Kosztolányi Dezső kései versében, a *Hajnali részegség*ben. A beszélő egy barátjához fordul, és kötetlen, szinte csevegő hangon meséli el, hogy egy álmatlan éjszakán az ablakhoz lépett. Előbb a szemközti házak hétköznapi látványát írja le, majd feltekint a csillagos égre, és ez a pillanat mindent megváltoztat. Az égbolt metaforasorban ünnepi bállá alakul: „az égbe bál van, minden este bál van”. Az ismétlés azt hangsúlyozza, hogy ez az ünnep mindig is ott volt, csak a beszélő nem vette észre. A látvány hatására a lírai én számot vet az életével, és megfogalmazza a vers kulcsgondolatát: egy ismeretlen úrnak „vendége voltam”. Az éjszaka itt a rácsodálkozás és a hála ideje; a hangulat emelkedett, ünnepélyes, de a búcsú tudata is átszövi.\n\nA három vers összevetéséből kitűnik, hogy a beszélők helyzete hasonló: mindhárman egyedül vannak az éjszakában, és a látványból a világ egészére vonatkozó következtetésre jutnak. A különbség a felismerésben rejlik: Babitsnál a kérdés nyitva marad, Adynál a válasz a széthullás, Kosztolányinál az élet ünnepi értelme. A költői eszközök is ehhez igazodnak: a meghitt hasonlat és a kérdések halmozása, a csonka hold szimbóluma és a nyomatékos ismétlés, illetve a bál nagyívű metaforája más-más hangulatot teremt, a nyugtalanítótól a komoron át az ünnepélyesig. Érdekes, hogy a legsötétebb éjszaka Adyé, a legfényesebb pedig az életét összegző Kosztolányié.\n\nAz este és az éjszaka tehát mindhárom versben az önvizsgálat ideje, de ugyanaz a napszak kérdést, kétségbeesést és hálát is szülhet. Véleményem szerint a motívum azért marad ma is érvényes, mert az éjszaka elcsendesíti a külvilágot, és hallhatóvá teszi a belső hangot. Egy álmatlan éjszakán mi is gyakran kérdezzük meg magunktól, jó irányba halad-e az életünk. A három költő ezekre a pillanatokra három különböző, de egyaránt hiteles választ ad.\n\n**Hol szerez pontot ez a dolgozat?** (a [[sz-temakifejto-motivum]] lecke önértékelő lapjának szempontjai szerint)\n\n- **A kiírás minden eleme:** három különböző költő verse; a motívum jelentése és az általa teremtett hangulat művenként és az összevetésben is megjelenik.\n- **A téma értelmezése:** a bevezetés meghatározza a motívum kettős jelentését, és erre épít tézist.\n- **Illő, pontosan megnevezett művek:** szerző és cím pontosan; a három vers három eltérő jelentést hordoz, ezért a műválasztás „dolgozik”.\n- **Művenként érdemi értelmezés:** állítás – rövid idézet – magyarázat; tartalommondás helyett jelentés és hangulat.\n- **Összevetés:** külön összevető bekezdés (hasonlóság, különbség), és már a bekezdések közötti átvezetések is összevetnek („Babits beszélője tehát még kérdez…”).\n- **Poétikai eszközök funkcióval:** hasonlat, paradoxon, szimbólum, ismétlés, metafora – mindegyik a hangulathoz kötve.\n- **Tárgyi pontosság:** a szerzők és címek pontosak, a bizonytalan adatokat (évszámokat) a dolgozat nem kockáztatja; az idézetek betűhívek.\n- **Önálló, indokolt vélemény:** a befejezésben, mai tapasztalathoz kötve.\n- **Szerkezet és terjedelem:** bevezetés tézissel, három műelemző és egy összevető bekezdés, befejezés; kb. 620 szó (a kért 500–800 között).\n- **Nyelvi igényesség:** értekező hangnem, változatos kötőszók és mondatszerkezetek, pontos szakszavak."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "Témakifejtő dolgozat/esszé",
+   "back": "II. feladatlap B) feladata: egy irodalmi témát több mű értelmezésével fejtesz ki 500–800 szóban, közös gondolatmenettel."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Toposz",
+   "back": "Az irodalmi hagyományban újra és újra használt, közismert kép vagy gondolati sablon (pl. élet = utazás, hajózás)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Motívum",
+   "back": "Visszatérő, jelentést hordozó elem; jelentése művenként és művön belül is változhat."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Formai előírások – mit keress?",
+   "back": "Műszám (legalább 3 / 3–5), különböző szerzők, műnem, korok, magyar és/vagy világirodalom."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Jelentéskártya",
+   "back": "Mű – a motívum jelentése – szöveghely – eszköz és hatás – kapcsolat a többi művel."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Összevető átvezetés",
+   "back": "„Míg…, addig…”, „ezzel szemben…”, „hasonlóan…” – a bekezdések végén köti össze a műveket."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Rendezőelvek",
+   "back": "Jelentés szerint csoportosító, időrendi (változás), ellentétpárokra épülő."
+  },
+  {
+   "kind": "fogalom",
+   "front": "A vélemény-szempont",
+   "back": "Külön, érvelő bekezdés érvvel és példával – nem egy odavetett zárómondat."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Motívum-, témaközpontú B) feladatok 2024–2026",
+   "back": "2024. okt.: este, éjszaka; 2025. máj.: történelem; 2025. okt.: út, utazás; 2026. okt.: magányos hősök döntései."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Este–éjszaka: három eltérő jelentés",
+   "back": "Babits: *Esti kérdés* – elmélkedés; Ady: *Kocsi-út az éjszakában* – széthullás; Kosztolányi: *Hajnali részegség* – ünnepi rácsodálkozás."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás 23–25. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2024. október, 2025. május, 2025. október, 2026. október – II. feladatlap, témakifejtő feladat (src/pdf/k_magyir_*_fl.pdf, *_ut.pdf)"
+  },
+  {
+   "title": "Az oldal szerzői leckéi (műadatok): Ady Endre, Babits Mihály, Kosztolányi Dezső – lásd [ir-ady], [ir-babits], [ir-kosztolanyi] leckék forrásai"
+  },
+  {
+   "title": "Szöveggyűjtemény – XX. századi magyar líra (Babits: Esti kérdés; Ady: Kocsi-út az éjszakában; Kosztolányi: Hajnali részegség) – a mintadolgozat idézeteinek ellenőrzéséhez",
+   "url": "https://kme.org.ua/wp-content/uploads/2024/09/szoveggyujtemeny_xx_szazad_lira.pdf"
+  },
+  {
+   "title": "MEK – Ady Endre összes versei: Szeretném, ha szeretnének (1909) – Kocsi-út az éjszakában",
+   "url": "https://mek.oszk.hu/00500/00588/html/vers0403.htm"
+  },
+  {
+   "title": "MEK – Babits Mihály válogatott versei (Athenaeum olvasótára) – Esti kérdés",
+   "url": "https://www.mek.oszk.hu/14600/14636/14636.htm"
+  }
+ ],
+ "unverified": [
+  "A mintadolgozatban idézett *Hajnali részegség*-sorokat (Kosztolányi Dezső) nem vetettük össze hiteles szöveggel. (A Babits- és Ady-idézeteket – *Esti kérdés*: „fekete, síma bársonytakaró”, „miért nő a fü, hogyha majd leszárad?”; *Kocsi-út az éjszakában*: „Milyen csonka ma a Hold,”, „Minden Egész eltörött” – a MEK szövegével ellenőriztük.)",
+  "A saját gyakorló feladatokban említett további művek (pl. Radnóti Miklós: Nem tudhatom…, Gárdonyi Géza: Egri csillagok, Vörösmarty Mihály: Szózat) jellemzése általános, közismert értelmezés; részletadatot (évszám) szándékosan nem adtunk meg."
+ ]
+}

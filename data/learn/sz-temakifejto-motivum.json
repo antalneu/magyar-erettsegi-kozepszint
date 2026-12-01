@@ -1,0 +1,152 @@
+{
+  "id": "sz-temakifejto-motivum",
+  "goals": [
+    "Szétválasztod a kiírás formai előírásait (műszám, különböző szerzők, műnem, kor) és tartalmi kéréseit két oszlopba.",
+    "Meghatározod egy motívum vagy toposz 3–5 jelentésváltozatát, és ehhez eltérő jelentést mutató, biztosan ismert műveket választasz.",
+    "Jelentéskártyát készítesz művenként: mű – jelentés – szöveghely – eszköz és hatás – kapcsolat a többivel.",
+    "Összevető átvezetésekkel és egy összevető bekezdéssel kapcsolod össze a műveket egy közös tézis alá.",
+    "Ha a kiírás kéri, külön érvelő bekezdésben, érvvel és példával fejted ki a véleményedet."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi igaz a javítási útmutató műlistájára a lecke szerint?",
+      "options": [
+        "Kötelező, csak ezekből a művekből választhatsz.",
+        "Csak példa, bármely illő mű teljes értékű.",
+        "Legalább egy művet onnan kell választanod.",
+        "Kizárólag világirodalmi műveket tartalmaz."
+      ],
+      "answer": 1,
+      "explain": "Az útmutató műlistája csak példa: bármely, a kiírásnak megfelelő műválasztás teljes értékű.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Milyen műveket érdemes választani a témakifejtő dolgozathoz?",
+      "options": [
+        "amelyekben a téma csak egyetlen sorban bukkan fel",
+        "amelyek mind pontosan ugyanazt a jelentést mutatják",
+        "amelyeket alig ismersz, de érdekesnek tűnnek",
+        "amelyekben a téma központi, és eltérő jelentésű"
+      ],
+      "answer": 3,
+      "explain": "Olyan műveket válassz, amelyekben a téma központi, és eltérő jelentést mutat. A mellékes előfordulás kevés mondanivalót ad.",
+      "basis": "oneMinute[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Melyik a toposz példája a lecke szerint?",
+      "options": [
+        "az élet mint utazás",
+        "egy novellában visszatérő tárgy",
+        "egy versben ismétlődő évszak",
+        "egy műben visszatérő napszak"
+      ],
+      "answer": 0,
+      "explain": "A toposz a hagyományban évszázadok óta újrahasznált kép, pl. az élet mint utazás. A visszatérő tárgy, évszak, napszak motívum.",
+      "basis": "callouts[1], concepts[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mitől erős egy dolgozat a jelentésváltozatok szempontjából?",
+      "options": [
+        "minden műben ugyanazt a jelentést találja meg",
+        "csak a motívum legismertebb jelentését említi",
+        "több, egymástól eltérő változatot mutat be",
+        "a jelentés helyett a cselekményt meséli el"
+      ],
+      "answer": 2,
+      "explain": "A fogalmak szerint a dolgozat ereje, hogy a motívum több, egymástól eltérő jelentésváltozatát mutatja be.",
+      "basis": "concepts[4]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Mit jelez, ha a jelentéskártyán egy mű „jelentés” rovata ugyanaz, mint a többinél?",
+      "options": [
+        "hogy a mű különösen jó választás",
+        "hogy a tézist ki kell húznod",
+        "hogy több idézet kell abból a műből",
+        "hogy érdemes másik művet választani"
+      ],
+      "answer": 3,
+      "explain": "A lecke tanácsa: ha a „jelentés” rovat üres, vagy ugyanaz, mint a többinél, cserélj művet.",
+      "basis": "callouts[2], method 4."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Hová kerül a módszer szerint az összevető átvezetés (pl. „Míg itt…, addig…”)?",
+      "options": [
+        "csak a bevezetés legelső mondatába",
+        "a tárgyalási bekezdések végére",
+        "a dolgozat címébe, a szöveg elé",
+        "kizárólag a vélemény-bekezdésbe"
+      ],
+      "answer": 1,
+      "explain": "A módszer szerint minden tárgyalási bekezdés végére összevető átvezetés kerül, így lesz a művekből egy gondolatmenet.",
+      "basis": "method 6."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Az út-toposzról szóló 2025. októberi kiírásban melyik elem formai előírás?",
+      "options": [
+        "a toposz különböző jelentéseinek bemutatása",
+        "a poétikai-nyelvi eszközök bemutatása",
+        "3–5 mű, mind különböző szerzőtől",
+        "a jelentések kifejtése a választott művekben"
+      ],
+      "answer": 2,
+      "explain": "A műszám és a különböző szerzők feltétele formai előírás. A jelentések és az eszközök bemutatása tartalmi kérés.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "A jelentéskártyák szerint mit jelent az éjszaka Ady Kocsi-út az éjszakában című versében?",
+      "options": [
+        "a széthullás tapasztalatát",
+        "az ünnepi rácsodálkozást",
+        "a nyugodt elmélkedést",
+        "a hazatérés örömét"
+      ],
+      "answer": 0,
+      "explain": "A kártya szerint Adynál az éjszaka a széthullás tapasztalata. Az elmélkedés Babitsnál, az ünnepi látvány Kosztolányinál jelenik meg.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Nem emlékszel pontosan egy idézetre. Mit tegyél a lecke szerint?",
+      "options": [
+        "Írd idézőjelbe úgy, ahogy nagyjából emlékszel.",
+        "Mondd el saját szavaiddal, idézőjel nélkül.",
+        "Találj ki helyette egy hasonló hangzású sort.",
+        "Hagyd ki az egész művet a dolgozatodból."
+      ],
+      "answer": 1,
+      "explain": "Ellenőrizd a szöveggyűjteményben; amit nem tudsz pontosan, azt idézőjel nélkül, saját szavaiddal mondd el.",
+      "basis": "mistakes[5]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mi kerüljön a bevezetésbe az összefoglalás szerint?",
+      "options": [
+        "a választott művek teljes cselekménye",
+        "a vélemény, részletes érvekkel",
+        "a szerzők fontos életrajzi adatai",
+        "a téma meghatározása és a tézis"
+      ],
+      "answer": 3,
+      "explain": "A bevezetésben határozd meg a témát, a toposzt vagy a motívumot, és fogalmazz tézist.",
+      "basis": "summary[2]"
+    }
+  ]
+}

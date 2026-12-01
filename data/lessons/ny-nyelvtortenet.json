@@ -1,0 +1,403 @@
+{
+  "id": "ny-nyelvtortenet",
+  "title": "A magyar nyelv története: rokonság, korszakok, nyelvemlékek, nyelvújítás",
+  "topic": "ny-t2",
+  "overview": {
+    "goal": "Megérted, hogyan változik a nyelv, honnan tudjuk, hogy a magyar az uráli (finnugor) nyelvek közé tartozik, melyek a nyelvtörténet korszakai és legfontosabb nyelvemlékei, milyen rétegekből áll a szókészletünk, és mit hozott a nyelvújítás.",
+    "examUse": "**Szóbeli:** a 2. témakörből (A magyar nyelv története) 2–4 tétel van a nyelvi tételsorban – tipikusan a rokonság, a korszakok és nyelvemlékek, valamint a szókészlet rétegei és a nyelvújítás. A tételhez kapott szövegrészletből (pl. egy nyelvemlék mai átirata, egy nyelvújítás kori szólista) kell kiindulnod.\n\n**Írásbeli I. feladatlap:** a szövegértési-nyelvi feladatsor rendszeresen kérdez idegen szavak, szakszavak jelentését (pl. 2024. október: *identitás*, *lakonikus*; 2026. május: *honorácior*, *antológia*), és ehhez jól jön, ha tudod, mi az idegen szó és mi a jövevényszó.\n\nAz irodalmi feladatlapon a régi magyar irodalom korszakjegyei is előjöhetnek ([[ir-regi-magyar]]).",
+    "prereq": [
+      "ny-kommunikacio"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "nyelvi változás",
+      "def": "A nyelv folyamatosan változik (hangok, toldalékok, szavak, jelentések), de lassan és rendszerszerűen, ezért a beszélők egy nemzedéken belül alig veszik észre. A leggyorsabban a **szókészlet** változik (új szavak születnek, régiek elavulnak), a nyelvtani rendszer sokkal állandóbb."
+    },
+    {
+      "term": "nyelvrokonság",
+      "def": "Két nyelv akkor rokon, ha egy közös alapnyelvből (ősnyelvből) fejlődtek ki. A rokonságot **szabályos hangmegfelelések** az alapszókincsben (testrészek, rokonsági nevek, számnevek, természeti jelenségek) és **nyelvtani egyezések** bizonyítják – nem néhány hasonló hangzású szó."
+    },
+    {
+      "term": "uráli nyelvcsalád, finnugor és ugor ág",
+      "def": "A magyar az uráli nyelvcsaládba tartozik; ennek nagyobb része a finnugor ág (ide tartozik pl. a finn, az észt, a számi), a szamojéd nyelvek külön ágat alkotnak. Legközelebbi rokonaink az **obi-ugor** nyelvek: a **manysi (vogul)** és a **hanti (osztják)** – velük alkotjuk az ugor csoportot."
+    },
+    {
+      "term": "nyelvtörténeti korszakok",
+      "def": "**Előmagyar kor** (az uráli, finnugor, ugor együttélés), **ősmagyar kor** (az ugor egység felbomlásától a honfoglalásig, kb. Kr. e. 1000 – 895/896; írásos emlék nincs), **ómagyar kor** (895/896–1526), **középmagyar kor** (1526–1772), **újmagyar kor** (1772–1920, a nyelvújítás korától), **legújabb (mai) magyar kor** (1920-tól napjainkig; egyes felosztásokban *újabb magyar kor*)."
+    },
+    {
+      "term": "szórvány, glossza, szövegemlék",
+      "def": "**Szórvány:** idegen (többnyire latin) nyelvű szövegben elszórtan előforduló magyar szó, főleg hely- és személynév (pl. a Tihanyi alapítólevél magyar szavai). **Glossza:** lapszélre vagy sorok közé írt magyar magyarázó szó, jegyzet. **Szövegemlék:** összefüggő magyar nyelvű szöveg (pl. Halotti beszéd és könyörgés)."
+    },
+    {
+      "term": "Tihanyi alapítólevél (1055)",
+      "def": "I. András király a tihanyi bencés apátság alapításakor kiadott latin nyelvű oklevele; kb. 58 magyar szót tartalmaz, a legrégebbi, eredeti formájában fennmaradt nyelvemlékünk ilyen szórványokkal. Leghíresebb része: *feheruuaru rea meneh hodu utu rea* (’Fehérvárra menő hadi útra’). Ma Pannonhalmán őrzik."
+    },
+    {
+      "term": "Halotti beszéd és könyörgés (1192–1195)",
+      "def": "Első összefüggő magyar nyelvű szövegemlékünk: egy temetési prédikáció (227 szó) és egy könyörgés (47 szó), összesen 274 szó. A latin nyelvű **Pray-kódexben** maradt fenn, ma az Országos Széchényi Könyvtárban őrzik. Kezdete mai átírásban: *Látjátok, feleim, szümtükkel, mik vagyunk: isa, por és hamu vagyunk.*"
+    },
+    {
+      "term": "Ómagyar Mária-siralom (13. század, lejegyzés kb. 1300)",
+      "def": "Első fennmaradt magyar nyelvű versünk, Mária fia keresztre feszítése feletti fájdalmát szólaltatja meg. Egy latin siralomének (planctus) szabad átköltése. A **Leuveni kódexben** maradt fenn; 1922-ben fedezték fel, a kódex 1982-ben került magyar tulajdonba. Kezdősora: *Volék sirolm tudotlan* (’siralmat nem ismerő voltam’)."
+    },
+    {
+      "term": "a szókészlet rétegei",
+      "def": "**Ősi örökség** (uráli, finnugor, ugor eredetű szavak: *hal, víz, kéz, vér, apa, vas*), **belső keletkezésű szavak** (a magyarban alakultak ki: szóteremtéssel – hangutánzó, hangulatfestő szavak –, szóalkotással, pl. képzéssel, összetétellel), **jövevényszók** (régen átvett, a magyar hangrendszerhez idomult szavak: *tej, híd, szó, homok, király, templom*), **nemzetközi műveltségszók** (sok nyelvben meglévő, többnyire latin-görög eredetű szavak: *demokrácia, telefon*), **idegen szavak** (érezhetően idegen hangzású, gyakran idegen írású szavak: *identitás, lakonikus, show*)."
+    },
+    {
+      "term": "nyelvújítás",
+      "def": "A 18. század végén – 19. század elején zajló mozgalom, amely a magyart alkalmassá tette a tudomány, az irodalom, a közélet nyelvének: több ezer új szót alkottak, és felújították, egységesítették a nyelvet. Tágabb értelemben az 1770-es évektől (Bessenyei György fellépésétől) a Magyar Nyelvőr megindulásáig (1872) tart, a szűkebb mozgalom kb. 1790–1820 között zajlott; vezéralakja **Kazinczy Ferenc**. A **neológusok** az újítást támogatták, az **ortológusok** a hagyományos nyelvhasználatot védték."
+    },
+    {
+      "term": "Mondolat (1813) és Felelet a Mondolatra (1815)",
+      "def": "A **Mondolat** az ortológusok gúnyirata, amely a torznak tartott új szavakat gyűjtötte össze (címlapján Kazinczy karikatúrájával). Erre válaszolt **Kölcsey Ferenc és Szemere Pál** a **Felelet a Mondolatra** című írással, amely a nyelvújítók álláspontját védte."
+    }
+  ],
+  "method": "**Hogyan dolgozz egy nyelvtörténeti szöveggel vagy szólistával (szóbeli tétel, írásbeli szómagyarázat)?**\n\n1. **Helyezd el az időben.** Mikor keletkezett a szöveg, melyik nyelvtörténeti korszakba tartozik (ómagyar: 896–1526, középmagyar: 1526–1772, újmagyar: 1772–1920)? Kézírásos vagy nyomtatott?\n   - Legkorábbi fennmaradt magyar nyelvű könyvünk a kézírásos **Jókai-kódex**: szövege a 14. század végéről való, a fennmaradt másolat az 1440-es évek körül készült.\n   - A **könyvnyomtatás** a középmagyar korban terjedt el: első nyomtatott magyar könyvünk 1533-ban Krakkóban jelent meg, Sylvester János Új testamentuma 1541-ben, a Károli Gáspár vezette fordítás, a Vizsolyi Biblia 1590-ben.\n2. **Határozd meg a nyelvemlék típusát.** Szórvány (magyar szavak idegen nyelvű szövegben), glossza (magyarázó szó a lapszélen) vagy szövegemlék (összefüggő magyar szöveg)?\n3. **Keress változást és állandóságot.** Vesd össze a régi alakot a maival: mely szavak érthetők ma is (*por, hamu, vagyunk*), melyek avultak el vagy változtak meg (*isa* ’bizony, íme’; *szümtükkel* ’szemetekkel’)? Hangalak, toldalék vagy jelentés változott?\n4. **Sorold rétegbe a szavakat.** Kérdezd meg: (a) ősi örökség-e (alapszókincs: testrész, rokonság, természet, számnév)? (b) a magyarban keletkezett-e (hangutánzó, képzett, összetett szó)? (c) átvétel-e? Ha átvétel:\n   - régen jött, és már nem érezzük idegennek → jövevényszó;\n   - sok nyelvben megvan → nemzetközi műveltségszó;\n   - ma is idegenszerű → idegen szó.\n5. **Nyelvújítás kori szónál nevezd meg a szóalkotási módot.** Képzés (*történelem, tengerész*), összetétel (*folyóirat, szemüveg*), elvonás (*vizsgál → vizsga*), csonkítás (*címer → cím*), összevonás (*híg anyag → higany*), régi szó felújítása (*fegyelem*), nyelvjárási szó átvétele (*burgonya, hullám*). Ehhez lásd még: [[ny-alaktan-szofajok]].\n6. **Ismeretlen idegen szó jelentését a szövegkörnyezetből** következtesd ki (az írásbelin ez a feladat!), és fogalmazd meg rokon értelmű magyar szóval.\n7. **Szóbelin építsd fel a feleletet:** fogalom – időrend – példák – jelentőség (miért fontos ma is, pl. a nyelvújítás nélkül nem lenne magyar tudományos nyelv).",
+  "examples": [
+    {
+      "title": "Szórvány, glossza vagy szövegemlék?",
+      "task": "Sorold be a következőket: a) *feheruuaru rea meneh hodu utu rea* (Tihanyi alapítólevél); b) Halotti beszéd és könyörgés; c) Ómagyar Mária-siralom. Indokold!",
+      "solution": "a) **Szórvány**: a Tihanyi alapítólevél latin nyelvű oklevél, a magyar szavak (helynevek, határleírás) csak elszórtan szerepelnek benne.\n\nb) **Szövegemlék**: összefüggő magyar prózai szöveg (temetési beszéd + könyörgés, 274 szó), első ilyen emlékünk (1192–1195).\n\nc) **Szövegemlék**, mégpedig első fennmaradt magyar **versünk**: összefüggő magyar költői szöveg egy latin kódexben."
+    },
+    {
+      "title": "A szókészlet rétegei",
+      "task": "Melyik réteghez tartoznak a szavak? *kéz, csilingel, király, demokrácia, homok, lájkol, vér, folyóirat*",
+      "solution": "- **ősi örökség:** *kéz, vér* (alapszókincs: testrészek, testnedvek)\n- **belső keletkezésű:** *csilingel* (hangutánzó, szóteremtéssel), *folyóirat* (összetétel – a nyelvújítás korából)\n- **jövevényszó:** *király* (szláv), *homok* (török eredetű) – ma már nem érezzük idegennek\n- **nemzetközi műveltségszó:** *demokrácia* (görög eredetű, sok nyelvben megvan)\n- **idegen szó / új átvétel:** *lájkol* (angol *like* + magyar -l képző; a tő még érezhetően idegen, szlengszerű)"
+    },
+    {
+      "title": "Nyelvújítási szóalkotás",
+      "task": "Hogyan keletkeztek a nyelvújítás korában a következő szavak? *vizsga, cím, higany, történelem, fegyelem*",
+      "solution": "- *vizsga*: **szóelvonás** – a *vizsgál* igéből elhagyták a vélt képzőt (-l).\n- *cím*: **szócsonkítás** – a *címer* szó végét levágták.\n- *higany*: **szóösszevonás** – *híg anyag*.\n- *történelem*: **szóképzés** – *történik* tő + *-elem* képző.\n- *fegyelem*: **régi szó felújítása**.\n\nTipp: az elvonás és a csonkítás különbsége, hogy elvonásnál egy (valódi vagy vélt) **képzőt** hagyunk el, csonkításnál a szó végét önkényesen vágjuk le."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "„A magyar rokona a finn, mert sok szó hasonlít.” – a rokonságot hangzásbeli hasonlósággal bizonyítani.",
+      "fix": "A rokonság bizonyítéka a **szabályos hangmegfelelés** az alapszókincsben és a **nyelvtani egyezések**. Ráadásul a finn távolabbi rokon; a legközelebbiek a manysi (vogul) és a hanti (osztják)."
+    },
+    {
+      "mistake": "A Tihanyi alapítólevelet „első magyar nyelvű szövegünknek” nevezni.",
+      "fix": "Latin nyelvű oklevél magyar **szórványokkal** (1055). Az első összefüggő magyar szöveg a **Halotti beszéd és könyörgés** (1192–1195), az első vers az **Ómagyar Mária-siralom**."
+    },
+    {
+      "mistake": "A jövevényszót és az idegen szót összemosni.",
+      "fix": "A **jövevényszó** régen jött, beilleszkedett a magyar hangrendszerbe, ma nem érezzük idegennek (*iskola, király*). Az **idegen szó** ma is idegenszerű, gyakran idegen írással (*show, identitás*)."
+    },
+    {
+      "mistake": "Azt hinni, hogy a nyelvújítás csak „szógyártás” volt, és minden új szava megmaradt.",
+      "fix": "Sok sikertelen, torz alkotás is született (ezeket gúnyolta a Mondolat), ezek elhaltak. A mozgalom a szókincs bővítése mellett a stílus megújítását és a nyelv egységesítését is szolgálta."
+    },
+    {
+      "mistake": "Évszámok keverése: Halotti beszéd 1055, Tihanyi 1192.",
+      "fix": "Rögzítsd párban: **Tihanyi alapítólevél – 1055 – szórvány; Halotti beszéd – 1192–1195 – első szövegemlék; Ómagyar Mária-siralom – kb. 1300 (13. század vége) – első vers.**"
+    }
+  ],
+  "summary": [
+    "A nyelv folyamatosan változik; leggyorsabban a szókészlet, leglassabban a nyelvtani rendszer.",
+    "A magyar az uráli nyelvcsalád finnugor ágába, azon belül az ugor csoportba tartozik; legközelebbi rokonai a manysi (vogul) és a hanti (osztják).",
+    "A rokonság bizonyítéka a szabályos hangmegfelelés és a nyelvtani egyezés; úttörő munkák: Sajnovics János (1770) és Gyarmathi Sámuel (1799).",
+    "Korszakok: ősmagyar (a honfoglalásig), ómagyar (896–1526), középmagyar (1526–1772), újmagyar (1772–1920), legújabb magyar (1920-tól).",
+    "Fő nyelvemlékek: Tihanyi alapítólevél (1055, szórványok), Halotti beszéd és könyörgés (1192–1195, első szövegemlék), Ómagyar Mária-siralom (kb. 1300, első vers).",
+    "A szókészlet rétegei: ősi örökség, belső keletkezésű szavak, jövevényszók, nemzetközi műveltségszók, idegen szavak.",
+    "A nyelvújítás (kb. 1790–1820 a fő szakasza) Kazinczy vezetésével a magyart a tudomány és az irodalom nyelvévé tette; a neológus–ortológus vita jelképe a Mondolat (1813) és a Felelet a Mondolatra (1815).",
+    "Nyelvújítási szóalkotási módok: képzés, összetétel, elvonás, csonkítás, összevonás, régi és nyelvjárási szavak felújítása."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik nyelvek a magyar legközelebbi rokonai?",
+        "options": [
+          "a finn és az észt nyelv",
+          "a manysi és a hanti",
+          "a török és a mongol",
+          "a számi és a mordvin"
+        ],
+        "answer": 1,
+        "explain": "A magyar a manysival (vogul) és a hantival (osztják) alkotja az ugor csoportot; a finn és az észt a finnugor ág távolabbi tagjai."
+      },
+      {
+        "q": "Mi a Tihanyi alapítólevél (1055) nyelvemlék-típusa?",
+        "options": [
+          "szövegemlék",
+          "glossza",
+          "szórványemlék",
+          "nyomtatott emlék"
+        ],
+        "answer": 2,
+        "explain": "Latin nyelvű oklevél, amelyben magyar szavak (főleg helynevek) szórványosan fordulnak elő."
+      },
+      {
+        "q": "Melyik kódexben maradt fenn a Halotti beszéd és könyörgés?",
+        "options": [
+          "Leuveni kódex",
+          "Jókai-kódex",
+          "Bécsi kódex",
+          "Pray-kódex"
+        ],
+        "answer": 3,
+        "explain": "A Pray-kódexben (1192–1195); a Leuveni kódex az Ómagyar Mária-siralmat őrzi."
+      },
+      {
+        "q": "Melyik szó jövevényszó?",
+        "options": [
+          "király",
+          "kéz",
+          "csörög",
+          "show"
+        ],
+        "answer": 0,
+        "explain": "A király szláv eredetű, régen jött, teljesen beilleszkedett. A kéz ősi örökség, a csörög hangutánzó (belső keletkezésű), a show idegen szó."
+      },
+      {
+        "q": "Milyen szóalkotási móddal jött létre a *higany* szó?",
+        "options": [
+          "szóelvonás",
+          "szócsonkítás",
+          "szóösszevonás",
+          "szóképzés"
+        ],
+        "answer": 2,
+        "explain": "A *híg anyag* kifejezés két szavának összevonásából."
+      },
+      {
+        "q": "Kik írták a Felelet a Mondolatra című művet (1815)?",
+        "options": [
+          "Kazinczy Ferenc és Bessenyei György",
+          "Kölcsey Ferenc és Szemere Pál",
+          "Sajnovics János és Gyarmathi Sámuel",
+          "Vörösmarty Mihály és Bajza József"
+        ],
+        "answer": 1,
+        "explain": "Kölcsey és Szemere válaszolt a nyelvújítókat gúnyoló Mondolatra."
+      },
+      {
+        "q": "Melyik korszakhatár köthető a mohácsi csatához?",
+        "options": [
+          "az ősmagyar és az ómagyar kor határa",
+          "a középmagyar és az újmagyar kor határa",
+          "az ómagyar és a középmagyar kor határa",
+          "az újmagyar és a legújabb magyar kor határa"
+        ],
+        "answer": 2,
+        "explain": "A mohácsi csata (1526) zárja az ómagyar kort: az ómagyar kor 896-tól 1526-ig, a középmagyar 1526-tól 1772-ig tart."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a nyelvemlékeket az évszámukkal és a típusukkal!\n\nNyelvemlékek: Tihanyi alapítólevél; Halotti beszéd és könyörgés; Ómagyar Mária-siralom.\n\nÉvszámok: kb. 1300; 1055; 1192–1195.\n\nTípusok: első fennmaradt magyar vers; szórványemlék; első összefüggő magyar prózai szövegemlék.",
+        "hints": [
+          "A legkorábbi emlék latin nyelvű oklevél.",
+          "A vers a legkésőbbi a háromból."
+        ],
+        "solution": "- Tihanyi alapítólevél – 1055 – szórványemlék\n- Halotti beszéd és könyörgés – 1192–1195 – első összefüggő magyar prózai szövegemlék\n- Ómagyar Mária-siralom – kb. 1300 (13. század vége) – első fennmaradt magyar vers"
+      },
+      {
+        "level": "alap",
+        "prompt": "Sorold a szavakat a szókészlet rétegeibe (ősi örökség, belső keletkezésű, jövevényszó, nemzetközi műveltségszó, idegen szó)!\n\n*víz, zizeg, templom, telefon, hal, tej, okostelefon, feedback*",
+        "hints": [
+          "Az alapszókincs (természet, élelem) gyakran ősi.",
+          "A tej régi átvétel (iráni eredetű), a templom latin eredetű jövevényszó."
+        ],
+        "solution": "- ősi örökség: *víz, hal*\n- belső keletkezésű: *zizeg* (hangutánzó), *okostelefon* (összetétel a magyarban)\n- jövevényszó: *templom* (latin), *tej* (iráni)\n- nemzetközi műveltségszó: *telefon*\n- idegen szó: *feedback*"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Nevezd meg a nyelvújítási szóalkotás módját!\n\na) *vizsgál → vizsga* b) *címer → cím* c) *levegő ég → lég* d) *tenger + -ész → tengerész* e) *szem + üveg → szemüveg* f) *aggastyán* (régi szó újra használatba véve)",
+        "hints": [
+          "Elvonásnál a szó végéről egy képzőnek érzett elemet hagyunk el.",
+          "Összevonásnál két szóból egy rövidebb, harmadik szó lesz."
+        ],
+        "solution": "a) szóelvonás; b) szócsonkítás; c) szóösszevonás; d) szóképzés; e) szóösszetétel; f) régi szó felújítása."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Magyarázd meg 3–4 mondatban, mi a különbség a nyelvi változás két oldala, a **változás** és az **állandóság** között! Hozz példát a Halotti beszéd kezdőmondatából (*Látjátok, feleim, szümtükkel, mik vagyunk: isa, por és hamu vagyunk.*)!",
+        "hints": [
+          "Keress ma is érthető szavakat és olyanokat, amelyek kihaltak vagy megváltoztak.",
+          "A *szüm* a *szem* régi alakja; az *isa* jelentése ’bizony, íme’."
+        ],
+        "solution": "A nyelv egyszerre változik és őriz: a nyelvtani rendszer és az alapszókincs nagyon állandó, a hangalak, a toldalékok formája és a szókészlet viszont változik. A mondatban a *por, hamu, látjátok, vagyunk* lényegében ma is érthető (állandóság), a *szümtükkel* ma *szemetekkel* (hangalak- és toldalékváltozás), az *isa* szó pedig kihalt (szókészleti változás). A *feleim* ma *testvéreim, embertársaim* jelentésben archaikus megszólítás – jelentésváltozásra is példa."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Az írásbeli I. feladatlap mintájára: egy ismeretterjesztő szövegben ezt olvasod: *„A tudós polihisztor volt: a botanikától a zeneelméletig számos területen alkotott, s mindezt lakonikus tömörséggel foglalta össze.”*\n\na) Mit jelent a szövegkörnyezet alapján a *polihisztor* és a *lakonikus* szó? (2 pont)\n\nb) A szókészlet melyik rétegébe sorolod ezeket a szavakat? Indokold! (2 pont)\n\nc) Adj meg egy-egy nyelvújítás kori magyar szót, amely képzéssel, illetve összetétellel keletkezett! (2 pont)",
+        "hints": [
+          "A *poli-* ’sok’ jelentésű görög előtag; a mondat is felsorol több tudományterületet.",
+          "Idegen szó: ma is idegenszerű hangzású, jelentését sokan nem ismerik; nemzetközi műveltségszó: sok európai nyelvben megvan.",
+          "Gondolj a *történelem, tengerész, folyóirat, szemüveg* szavakra."
+        ],
+        "solution": "a) *polihisztor*: sokféle tudományban jártas, sokoldalú tudós; *lakonikus*: rövid, tömör, lényegre törő.\n\nb) Mindkettő **idegen szó** (görög eredetű, ma is idegenszerű hangalakú), egyúttal a művelt nyelvhasználatban sok európai nyelvben meglévő **nemzetközi műveltségszó** is lehet – mindkét válasz elfogadható, ha az indoklás jó (nem illeszkedtek be teljesen, a beszélők érzik idegen eredetüket).\n\nc) Képzés: *történelem* (történ- + -elem), *tengerész*; összetétel: *folyóirat*, *szemüveg*.\n\nÉrtékelési szempont saját szavakkal: a jelentést a szövegkörnyezethez illően, rokon értelmű szóval add meg; a rétegbe sorolás csak indoklással ér pontot."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tételvázlat: *A szókészlet rétegei és a nyelvújítás.* Készíts 6–8 pontos vázlatot, amelyben minden pontnál legalább egy saját példa is szerepel, és mondd el 4–5 percben!",
+        "hints": [
+          "Haladj a legrégebbi rétegtől a legújabbig.",
+          "A nyelvújításnál térj ki az okokra, a vitára és a szóalkotási módokra is."
+        ],
+        "solution": "Lehetséges vázlat:\n1. Bevezetés: a szókészlet a nyelv legváltozékonyabb része.\n2. Ősi örökség: uráli–finnugor–ugor alapszókincs (*kéz, vér, víz, hal, apa*).\n3. Belső keletkezés: szóteremtés (hangutánzó: *csörög*, hangulatfestő: *kullog*) és szóalkotás (képzés, összetétel).\n4. Jövevényszók forrásai: iráni (*tej, híd*), török (*szó, homok*), szláv (*király*), latin (*templom*), német (*polgár, sógor*).\n5. Nemzetközi műveltségszók és idegen szavak (*demokrácia* vs. *feedback*); az idegenszó-használat mértéke ([[ny-nyelv-tarsadalom|nyelvművelés]]).\n6. Nyelvújítás: okai (a magyar alkalmatlan volt a tudomány nyelvének), időszaka (fő szakasz kb. 1790–1820), Kazinczy, neológusok–ortológusok, Mondolat (1813) – Felelet (1815).\n7. Szóalkotási módok példákkal (*vizsga, cím, higany, szemüveg, fegyelem, burgonya*).\n8. Jelentőség: ma is használt tudományos és köznyelvi szavaink nagy része ekkor született."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Legközelebbi nyelvrokonaink",
+      "back": "A manysi (vogul) és a hanti (osztják) – az obi-ugor nyelvek; velük alkotjuk az ugor csoportot az uráli nyelvcsaládon belül."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Sajnovics János és Gyarmathi Sámuel",
+      "back": "Sajnovics: Demonstratio… (1770) – a magyar és a számi (lapp) nyelv rokonsága. Gyarmathi: Affinitas… (1799) – a finnugor rokonság nyelvtani bizonyítása."
+    },
+    {
+      "kind": "korszak",
+      "front": "Az ómagyar kor határai",
+      "back": "896 (honfoglalás) – 1526 (mohácsi csata)."
+    },
+    {
+      "kind": "korszak",
+      "front": "A középmagyar kor határai és jellemzője",
+      "back": "1526–1772; a könyvnyomtatás és a reformáció kora (pl. Sylvester János Új testamentuma 1541, Vizsolyi Biblia 1590)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tihanyi alapítólevél",
+      "back": "1055, I. András; latin oklevél kb. 58 magyar szóval (szórványemlék). „feheruuaru rea meneh hodu utu rea”. Pannonhalmán őrzik."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Halotti beszéd és könyörgés",
+      "back": "1192–1195, Pray-kódex; első összefüggő magyar szövegemlék (274 szó). „Látjátok, feleim…”"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Ómagyar Mária-siralom",
+      "back": "Első fennmaradt magyar vers (13. század vége, kb. 1300), Leuveni kódex; latin planctus átköltése; 1922-ben fedezték fel."
+    },
+    {
+      "kind": "fogalom",
+      "front": "szórvány – glossza – szövegemlék",
+      "back": "Szórvány: magyar szó idegen nyelvű szövegben. Glossza: lapszéli/sorközi magyarázó szó. Szövegemlék: összefüggő magyar szöveg."
+    },
+    {
+      "kind": "fogalom",
+      "front": "jövevényszó vs. idegen szó",
+      "back": "Jövevényszó: régen átvett, beilleszkedett (király, templom). Idegen szó: ma is idegenszerű, gyakran idegen írású (show, identitás)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvújítás: időszak, vezéralak, vita",
+      "back": "Fő szakasz kb. 1790–1820 (tágabban 1770-es évek – 1872); Kazinczy Ferenc; neológusok (újítók) vs. ortológusok (hagyományőrzők)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Mondolat – Felelet a Mondolatra",
+      "back": "Mondolat (1813): az ortológusok gúnyirata. Felelet (1815): Kölcsey Ferenc és Szemere Pál válasza a nyelvújítók védelmében."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvújítási szóalkotás – példák",
+      "back": "képzés: történelem; összetétel: folyóirat; elvonás: vizsgál → vizsga; csonkítás: címer → cím; összevonás: híg anyag → higany; felújítás: fegyelem; nyelvjárási: burgonya."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia (angol): Establishing charter of the abbey of Tihany",
+      "url": "https://en.wikipedia.org/wiki/Establishing_charter_of_the_abbey_of_Tihany"
+    },
+    {
+      "title": "Wikipedia (angol): Funeral Sermon and Prayer",
+      "url": "https://en.wikipedia.org/wiki/Funeral_Sermon_and_Prayer"
+    },
+    {
+      "title": "Wikipédia: Ómagyar Mária-siralom",
+      "url": "https://hu.wikipedia.org/wiki/%C3%93magyar_M%C3%A1ria-siralom"
+    },
+    {
+      "title": "Wikipedia (angol): Lamentations of Mary",
+      "url": "https://en.wikipedia.org/wiki/Lamentations_of_Mary"
+    },
+    {
+      "title": "Wikipédia: Nyelvújítás",
+      "url": "https://hu.wikipedia.org/wiki/Nyelv%C3%BAj%C3%ADt%C3%A1s"
+    },
+    {
+      "title": "Fazekas Mihály Gimnázium: A magyar nyelv története – korszakok, nyelvemlékek (oktatási segédanyag)",
+      "url": "https://magyar.fazekas.hu/wp-content/uploads/2026/01/A-MAGYAR-NYELV-TORTENETE-korszakok-nyelvemlekek-1.pdf"
+    },
+    {
+      "title": "Wikipedia (angol): History of the Hungarian language",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Hungarian_language"
+    },
+    {
+      "title": "Wikipedia (angol): Uralic languages",
+      "url": "https://en.wikipedia.org/wiki/Uralic_languages"
+    },
+    {
+      "title": "Wikipedia (angol): János Sajnovics",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Sajnovics"
+    },
+    {
+      "title": "Wikipedia (angol): Sámuel Gyarmathi",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1muel_Gyarmathi"
+    },
+    {
+      "title": "OSZK: Jókai Codex",
+      "url": "https://oszk.hu/en/publications/jokai-codex"
+    },
+    {
+      "title": "Wikipedia (angol): Vizsoly Bible",
+      "url": "https://en.wikipedia.org/wiki/Vizsoly_Bible"
+    },
+    {
+      "title": "Magyar Nyelv (ELTE OJS): tanulmány a Kölcsey Ferenc és Szemere Pál által írt Felelet a Mondolatráról",
+      "url": "https://ojs.elte.hu/magyarnyelv/article/view/13046"
+    },
+    {
+      "title": "Tóth Valéria: A magyar nyelvtörténet korszakolása (Debreceni Egyetem, oktatási anyag)",
+      "url": "https://mnytud.arts.unideb.hu/tananyag/tothv/korszakolas.pdf"
+    }
+  ],
+  "unverified": [
+    "A *lájkol* és *feedback* szavak rétegbe sorolása oktatási célú egyszerűsítés; a *zizeg, csilingel, csörög, kullog* példák belső keletkezését nem ellenőriztük külön forrásból."
+  ],
+  "minutes": 35,
+  "oneMinute": [
+    "A magyar az uráli nyelvcsalád ugor ágába tartozik; legközelebbi rokonai a manysi és a hanti.",
+    "A rokonságot szabályos hangmegfelelések és nyelvtani egyezések bizonyítják, nem a hasonló hangzás.",
+    "Fő nyelvemlékek: Tihanyi alapítólevél (1055), Halotti beszéd és könyörgés (1192–1195), Ómagyar Mária-siralom (kb. 1300).",
+    "Szókészletünk rétegei: ősi örökség, belső keletkezésű szavak, jövevényszók, nemzetközi műveltségszók, idegen szavak.",
+    "A nyelvújítás új szavakkal a tudomány és az irodalom nyelvévé tette a magyart."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Szóbeli tétel és szómagyarázat",
+      "text": "A szóbelin 2–4 nyelvtörténeti tétel lehet (rokonság, korszakok és nyelvemlékek, szókészlet, nyelvújítás), mindig a kapott szövegből kiindulva. Az írásbelin idegen szavak jelentését kell a szövegkörnyezetből megadnod."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Három nyelvemlék, három évszám",
+      "text": "- **Tihanyi alapítólevél** – 1055 – szórványok\n- **Halotti beszéd és könyörgés** – 1192–1195 – első összefüggő szöveg\n- **Ómagyar Mária-siralom** – kb. 1300 – első vers"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Korszakhatárok kapaszkodóval",
+      "text": "Honfoglalás (895/896) → **Mohács (1526)** → **1772** (a nyelvújítás kora) → **1920**. A négy határpont között: ómagyar, középmagyar, újmagyar, legújabb magyar kor."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "A Tihanyi nem az első magyar szöveg",
+      "text": "A Tihanyi alapítólevél **latin** oklevél magyar szórványokkal. Az első összefüggő magyar szöveg a Halotti beszéd és könyörgés."
+    }
+  ]
+}

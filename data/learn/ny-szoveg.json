@@ -1,0 +1,152 @@
+{
+  "id": "ny-szoveg",
+  "goals": [
+    "Megfogalmazod egy szöveg témáját egy összetett mondatban, és 3–6 szavas összegző címet adsz szövegegységeknek a formai megkötések betartásával.",
+    "Megnevezed a grammatikai és a jelentésbeli kapcsolóelemeket (névmási utalás, névelő, kötőszó, szinonima, fölérendelt fogalom), és megmondod, mire utalnak.",
+    "Meghatározod két mondat logikai viszonyát (kapcsolat, ellentét, következtetés, választás) kötőszópróbával.",
+    "Felismered a szövegközi kapcsolat formáit (idézet, utalás, parafrázis, paródia), és megmagyarázod a funkciójukat.",
+    "Felsorolod a kérvény kötelező elemeit, és konkrét példákkal megírod egy motivációs levél indoklását."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mire figyelj, ha több bekezdésnek 3–6 szavas, összegző címet kell adnod?",
+      "options": [
+        "Fedje le az összes bekezdést, és tartsd a szószámot.",
+        "Elég, ha az első bekezdés fő gondolatát foglalja össze.",
+        "A névelőt nem kell beleszámolni a megadott szószámba.",
+        "Mindig tulajdonnévvel kezdődjön, hogy pontosabb legyen."
+      ],
+      "answer": 0,
+      "explain": "A cím fedje le az összes megadott bekezdést, és tartsd be a szószámot és a tulajdonnév-tilalmat. A névelő is beleszámít.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Miért nem szöveg még néhány egymás mellé rakott, össze nem függő mondat?",
+      "options": [
+        "Mert nincs benne legalább öt különálló bekezdés.",
+        "Mert nem szerepel benne idézet vagy irodalmi utalás.",
+        "Mert hiányzik belőle a témaegység és az összefüggés.",
+        "Mert nem minden mondata kijelentő mondat."
+      ],
+      "answer": 2,
+      "explain": "A szöveg ismérve a témaegység, az összefüggés (kohézió), a lezártság és a szerkezeti egység. Egy mondathalmaz ettől még nem szöveg.",
+      "basis": "oneMinute[0], concepts[0]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mit jelez a határozott névelő (a könyvtár) a határozatlannal (egy könyvtár) szemben?",
+      "options": [
+        "hogy új információt vezet be",
+        "hogy ismert dologról van szó",
+        "hogy ez a szöveg kulcsszava",
+        "hogy előreutalás következik"
+      ],
+      "answer": 1,
+      "explain": "A határozatlan névelő új információt vezet be, a határozott már ismertet. Ez is grammatikai kapcsolóelem.",
+      "basis": "concepts[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "„A könyvtárat tavaly újították fel.” Melyik rész a mondat rémája?",
+      "options": [
+        "a könyvtárat",
+        "az egész mondat",
+        "csak a névelő",
+        "tavaly újították fel"
+      ],
+      "answer": 3,
+      "explain": "A téma az ismert elem (a könyvtár), a réma az új közlés róla: hogy tavaly újították fel.",
+      "basis": "concepts[4]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Azt kell bizonyítanod, hogy egy szövegrész két dologra vonatkozik. Melyik nyelvi jel segít a módszer szerint?",
+      "options": [
+        "egy többes számú névmás, például a rájuk",
+        "egy egyes számú személyes névmás, például az ő",
+        "egy határozatlan névelő a mondat elején",
+        "egy felkiáltójel a mondat legvégén"
+      ],
+      "answer": 0,
+      "explain": "A módszer szerint a többes számú névmás (hozzájuk, rájuk, ezeket) bizonyíthatja, hogy az állítás több dologra vonatkozik.",
+      "basis": "method (A) 2."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Megnevezted egy újságcím szövegközi kapcsolatának formáját. Mit kell még megadnod a módszer szerint?",
+      "options": [
+        "az eredeti mű teljes szövegét, szó szerint idézve",
+        "a cikk stílusrétegét és pontos műfaját",
+        "a szerző születési évét és helyét",
+        "a funkcióját, pl. ironizál vagy tekintélyt ad"
+      ],
+      "answer": 3,
+      "explain": "A módszer harmadik lépése a funkció: tekintélyt kölcsönöz, ironizál, hangulatot teremt vagy új jelentést ad az eredetinek.",
+      "basis": "method (E) 3."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A papiruszról szóló példában miért jelentésbeli kapcsolóelem „az anyag” kifejezés?",
+      "options": [
+        "Mutató névmásként utal vissza a papiruszra.",
+        "Ellentétes kötőszóként két tulajdonságot köt össze.",
+        "Fölérendelt fogalomként áll a papirusz helyett.",
+        "Következtető viszonyt jelöl a két mondat között."
+      ],
+      "answer": 2,
+      "explain": "Az anyag a papirusz fölérendelt fogalma, ezért jelentésbeli kapcsolóelem. A mutató névmás az Ezt, az ellentét a de, a következtetés az Ezért.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Miért komikus az az újságcím, amely a Hamlet ismert sorát parkolási kérdésre formálja át?",
+      "options": [
+        "Mert jelölt, forrással ellátott, szó szerinti idézetet közöl.",
+        "Mert a fennkölt drámai kérdés hétköznapi témával ütközik.",
+        "Mert Petőfi forradalmi versének sorát idézi fel.",
+        "Mert egy nem folyamatos szöveg, például menetrend része."
+      ],
+      "answer": 1,
+      "explain": "A kidolgozott példa szerint ez parafrázis vagy paródia: a fennkölt kérdés és a hétköznapi téma ütköztetése kelt komikus hatást.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Melyik mondat illik egy jó motivációs levélbe a lecke szerint?",
+      "options": [
+        "Jó a kommunikációs készségem, és nagyon szeretek tanulni.",
+        "A tavalyi diákprojektben én szerveztem a csapat munkáját.",
+        "Az önéletrajzomban minden adatom megtalálható, lásd ott.",
+        "Szia! Nagyon szeretnék nálatok dolgozni, írjatok vissza!"
+      ],
+      "answer": 1,
+      "explain": "A motivációs levél konkrét példákkal indokol, tárgyszerű hangnemben. Az általános frázis, az önéletrajz ismétlése és a bizalmas hang hiba.",
+      "basis": "mistakes[5]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mi pótolja az írott szövegben a szóbeli szöveg szövegfonetikai eszközeit (hangsúly, szünet, tempó)?",
+      "options": [
+        "a kulcsszavak",
+        "a bekezdések",
+        "a tételmondatok",
+        "az írásjelek"
+      ],
+      "answer": 3,
+      "explain": "Az összefoglalás szerint az írott szövegben a szövegfonetikai eszközöket az írásjelek pótolják.",
+      "basis": "summary[5]"
+    }
+  ]
+}

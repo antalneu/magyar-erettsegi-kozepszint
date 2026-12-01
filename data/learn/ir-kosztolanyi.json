@@ -1,0 +1,152 @@
+{
+ "id": "ir-kosztolanyi",
+ "goals": [
+  "Besorolsz egy Kosztolányi-verset a korai, a középső vagy a kései (Számadás) szakaszba, és megindokolod a hangneme, nézőpontja alapján.",
+  "Megmagyarázod a Boldog, szomorú dal kettős szerkezetét: a polgári jólét leltárát és a lelki hiányt.",
+  "Bemutatod a Hajnali részegség gondolati ívét a hétköznapi helyzettől a számvető zárlatig.",
+  "Megindokolod, miért lélektani regény az Édes Anna, és miért nem vezethető vissza a gyilkosság egyetlen okra.",
+  "Párosítod Kosztolányi műveit a műfajukkal, és elkülöníted tőlük a gyakran összekevert műveket (pl. Hetedik ecloga)."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik csoportba tartozott Kosztolányi a lecke szerint?",
+   "options": [
+    "A Nyugat második nemzedékébe, Radnóti Miklós mellé",
+    "A népi írók körébe, Németh László mellé",
+    "A Nyugat első nemzedékébe, Ady és Babits mellé",
+    "Az avantgárd aktivistákhoz, Kassák mellé"
+   ],
+   "answer": 2,
+   "explain": "Kosztolányi a Nyugat első nemzedékének tagja volt Ady, Babits, Juhász Gyula és Tóth Árpád mellett; a lapban 1908-tól publikált.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mi volt Kosztolányi 1929-es írása, Az írástudatlanok árulása?",
+   "options": [
+    "Ady-bírálat, amely nagy vihart kavart",
+    "Elismerő kritika Babits Jónás könyvéről",
+    "Verseskötet a magyar nyelv szépségéről",
+    "Shakespeare-fordításainak hosszú előszava"
+   ],
+   "answer": 0,
+   "explain": "A pályarajz szerint ez a Különvélemény Ady Endréről alcímű cikk nagy vihart kavart, a Nyugat körében is.",
+   "basis": "literature.career"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mit jelent az ősz toposza Kosztolányinál a lecke szerint?",
+   "options": [
+    "A forradalmi megújulást és a jövőbe vetett reményt",
+    "A beérkezettséget és a halál közelségét",
+    "A gyermekkor felhőtlen, gondtalan boldogságát",
+    "A falusi munka és az aratás közösségi örömét"
+   ],
+   "answer": 1,
+   "explain": "A toposz állandósult jelentésű kép; Kosztolányinál az ősz a beérkezettség és a halálközelség toposza (például az Őszi reggeliben).",
+   "basis": "concepts[8]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mi a szerepvers lényege A szegény kisgyermek panaszaiban?",
+   "options": [
+    "A költő nyíltan, saját nevén vall felnőtt életéről",
+    "Egy történelmi hős szájába ad hosszú politikai beszédet",
+    "Egy gyermek mesét mond el párbeszédes formában",
+    "Szorongó gyermek hangján szól, felnőtt emlékezésen át"
+   ],
+   "answer": 3,
+   "explain": "A versek egy szorongó, érzékeny kisgyermek szemszögéből láttatják a világot, de a felnőtt költő emlékező tudatán át.",
+   "basis": "concepts[1]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "A módszer szerint mire figyelj Kosztolányi hangnemében?",
+   "options": [
+    "A játékos és a tragikus keveredésére",
+    "A kizárólag ünnepélyes, ódai hangvételre",
+    "A vallásos, áhítatos hang egyeduralmára",
+    "A nyers, agitatív, politikai hangütésre"
+   ],
+   "answer": 0,
+   "explain": "Kosztolányi gyakran keveri a játékost és a tragikust, a könnyedet és a megrendítőt – ezt már a Boldog, szomorú dal címe is mutatja.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Melyik pályaszakaszhoz köti a lecke a szabadvers felé fordulást (Meztelenül)?",
+   "options": [
+    "A korai lírához (1907–1910-es évek)",
+    "A középső szakaszhoz (Kenyér és bor, Meztelenül)",
+    "A kései szakaszhoz (Számadás-ciklus)",
+    "Csak a prózához, a regények korához"
+   ],
+   "answer": 1,
+   "explain": "A módszer szerint a középső szakaszra a polgári ember kettőssége, a kiábrándulás és a szabadvers jellemző, a Meztelenül kötettel.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi történik a Boldog, szomorú dal második részében?",
+   "options": [
+    "A lírai én tovább sorolja a megszerzett javait",
+    "A lírai én elhagyja családját, és útnak indul",
+    "Párbeszéd kezdődik a feleség és a költő között",
+    "Fordulat jön: a javak mögött hiányérzet tátong"
+   ],
+   "answer": 3,
+   "explain": "Az első rész leltárát fordulat követi: a lírai én úgy érzi, elvesztette ifjúkori álmait, a nagyobb, transzcendens célt.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mit jelent a „részegség” a Hajnali részegség kidolgozott elemzésében?",
+   "options": [
+    "Egy barátokkal átmulatott, vidám éjszaka emlékét",
+    "A súlyos betegség okozta lázas, zavaros éjszakai álmot",
+    "Az eksztatikus pillanatot, amikor az ég bálnak tűnik",
+    "A szomszédok zajos, hajnali ünneplését"
+   ],
+   "answer": 2,
+   "explain": "Az ablakból feltekintve a csillagos ég ünnepi bálként tárul fel; ez az eksztatikus pillanat a vers „részegsége”.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Hogyan javítsd ki azt az állítást, hogy Kosztolányi „könnyed, felszínes” költő?",
+   "options": [
+    "Igaz, hiszen verseiben nincs komoly, mély téma",
+    "Nála a nyelvi játék és a halálfélelem összetartozik",
+    "Igaz, mert csak a rímekre és a dallamra figyelt, a tartalomra nem",
+    "Nem igaz, mert kizárólag politikai verseket írt"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a játékosság és a halálfélelem összetartozik: a nyelvi játék a mulandósággal szembeni szépségteremtés.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Milyen szembeállítást kínál a lecke Babits és Kosztolányi között?",
+   "options": [
+    "Babits népies, Kosztolányi avantgárd költő volt",
+    "Babits prózaíró, Kosztolányi csak lírikus volt",
+    "Babits ellenezte, Kosztolányi támogatta a Nyugat indulását",
+    "Babits erkölcsi, Kosztolányi esztétikai beállítottságú"
+   ],
+   "answer": 3,
+   "explain": "A kapcsolódások szerint a két egyetemi barát közül Babits erkölcsi, Kosztolányi esztétikai beállítottsága gyakran szembeállítható.",
+   "basis": "literature.connections"
+  }
+ ]
+}

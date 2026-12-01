@@ -1,0 +1,3002 @@
+{
+ "areas": [
+  {
+   "id": "irodalom",
+   "title": "Irodalom"
+  },
+  {
+   "id": "nyelv",
+   "title": "Nyelvtan és nyelvi ismeretek"
+  },
+  {
+   "id": "szoveg",
+   "title": "Szövegértés és szövegalkotás"
+  }
+ ],
+ "topics": [
+  {
+   "id": "ir-t1",
+   "area": "irodalom",
+   "title": "Életművek a magyar irodalomból – kötelező szerzők",
+   "reqRef": "2.1 / 1. témakör",
+   "lessons": [
+    "ir-vorosmarty",
+    "ir-petofi",
+    "ir-arany",
+    "ir-jokai",
+    "ir-mikszath",
+    "ir-ady",
+    "ir-babits",
+    "ir-kosztolanyi",
+    "ir-herczeg",
+    "ir-jozsef-attila"
+   ],
+   "intro": "Ebben a témakörben a tíz kötelező szerző – Vörösmarty, Petőfi, Arany, Jókai, Mikszáth, Ady, Babits, Kosztolányi, Herczeg Ferenc és József Attila – életművét tanulod: pályakép, fő művek, értelmezési szempontok. Ez a vizsga gerince: az irodalmi szóbeli tételsor 20 tételéből 10 ebből a témakörből jön, memoriterrel. Az írásbeli I. irodalmi feladatlapján gyakori a szerző–cím–műfaj–év párosítás és az idézetfelismerés. A II. feladatlapon e szerzők művei gyakran a műértelmezés bázisszövegei (pl. Arany-ballada, Babits-vers), és a témakifejtő esszében is ők adják a legtöbb példát."
+  },
+  {
+   "id": "ir-t2",
+   "area": "irodalom",
+   "title": "Szerzők, művek, korszakok a régi magyar irodalomból a 18. század végéig",
+   "reqRef": "2.1 / 2. témakör",
+   "lessons": [
+    "ir-regi-magyar",
+    "ir-csokonai"
+   ],
+   "intro": "A régi magyar irodalmat ismered meg a 18. század végéig: Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen és Csokonai Vitéz Mihály műveit a reneszánsz, a barokk és a felvilágosodás korstílusában. A szóbeli tételsorban 1 tétel tartozik ide. Az írásbeli I. irodalmi feladatlapján rendszeresen előkerül: a Balassi-strófa, a *Szigeti veszedelem* műfaja, a korstílusok felismerése és a Csokonai-memoriter. A II. feladatlapon egy Csokonai-vers műértelmezésre is kijöhet, a szerelmi líra pedig jó esszétéma."
+  },
+  {
+   "id": "ir-t3",
+   "area": "irodalom",
+   "title": "Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából",
+   "reqRef": "2.1 / 3. témakör",
+   "lessons": [
+    "ir-berzsenyi-kolcsey",
+    "ir-nyugat",
+    "ir-proza-20",
+    "ir-lira-20",
+    "ir-masodik-felszazad"
+   ],
+   "intro": "Választható 19–20. századi szerzők portréit és korszakmetszeteit tanulod: Berzsenyit és Kölcseyt, a Nyugat költőit és prózaíróit (pl. Juhász Gyula, Tóth Árpád, Karinthy, Móricz, Krúdy, Márai), Radnótit és a 20. századi lírát, valamint a 20. század második felének irodalmát (pl. Örkény, Szabó Magda, Nagy László). A szóbeli tételsorban 2 tétel jön ebből a témakörből. Az írásbeli I.-en gyakori a szerző–mű–műfaj párosítás, a stílusirányzat felismerése és a memoriter-kiegészítés (pl. *Himnusz*). A II. feladatlapon sokszor innen jön a műértelmezés bázisszövege – Márai- és Örkény-novella is volt már."
+  },
+  {
+   "id": "ir-t4",
+   "area": "irodalom",
+   "title": "Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "reqRef": "2.1 / 4. témakör",
+   "lessons": [
+    "ir-hataron-tul"
+   ],
+   "intro": "A trianoni békeszerződés (1920) után született határon túli magyar irodalommal ismerkedsz meg Erdélyből, a Délvidékről, a Felvidékről és Kárpátaljáról – Áprilytól, Reményiktől és Dsidától Tamásin, Kányádin és Sütőn át Gion Nándorig és Kovács Vilmosig. A szóbeli tételsorban pontosan 1 tétel tartozik ide: egy szerző néhány művét, egy részlet értelmezését és memoritert kell bemutatnod. Az írásbeli II. feladatlapon határon túli szerző verse vagy prózája is lehet a műértelmezés bázisszövege, a témakifejtő esszében pedig a szülőföld, az otthon és a történelem témájához adnak jó érveket."
+  },
+  {
+   "id": "ir-t5",
+   "area": "irodalom",
+   "title": "Művek a kortárs magyar irodalomból",
+   "reqRef": "2.1 / 5. témakör",
+   "lessons": [
+    "ir-kortars"
+   ],
+   "intro": "A kortárs magyar irodalmat tanulod: a vizsga előtti utolsó harminc évben keletkezett műveket, mintaként Varró Dániel, Tóth Krisztina és Háy János egy-egy művével. Megtanulod, hogyan mutasd be egy élő szerző világlátását, kifejezésmódját és a művei által felvetett kérdéseket. A szóbeli tételsorban 1 kortárs tétel van, gyakran szerzőmegnevezés nélkül, ezért egy szerzőt legalább két művel kell ismerned. Az írásbeli II. feladatlapon kortárs szöveg is lehet a műértelmezés bázisszövege."
+  },
+  {
+   "id": "ir-t6",
+   "area": "irodalom",
+   "title": "Művek a világirodalomból",
+   "reqRef": "2.1 / 6. témakör",
+   "lessons": [
+    "ir-antik-biblia",
+    "ir-realizmus",
+    "ir-vilag-modern"
+   ],
+   "intro": "A világirodalom nagy korszakait járod be: az antikvitást és a Bibliát, a realizmust, valamint a modernséget a szimbolizmustól az avantgárdig és a 20. századig. A szóbeli tételsorban 2 tétel jön ebből a témakörből. Az írásbeli I. irodalmi feladatlapján gyakori a korstílus felismerése, a szereplő–mű–szerző párosítás és a bibliai, antik utalásokról szóló igaz–hamis állítás. A II. feladatlap témakifejtő esszéjében az antik és bibliai előképek, valamint a világirodalmi művek (pl. Gogol, Kafka) erős érvek lehetnek."
+  },
+  {
+   "id": "ir-t7",
+   "area": "irodalom",
+   "title": "Színház és dráma",
+   "reqRef": "2.1 / 7. témakör",
+   "lessons": [
+    "ir-drama-vilag",
+    "ir-drama-magyar"
+   ],
+   "intro": "A színház és a dráma történetét tanulod az antik görög tragédiától Shakespeare-en, Molière-en, Ibsenen és Csehovon át a magyar drámáig (Katona: *Bánk bán*, Madách: *Az ember tragédiája*, Örkény: *Tóték*). Megtanulod megfogalmazni egy dráma konfliktusát, és értelmezni egy drámarészletet. A szóbeli tételsorban 2 tétel tartozik ide: egy világirodalmi és egy magyar dráma. Az írásbeli I.-en drámarészlet-azonosítás és műfaji besorolás fordul elő; a II. feladatlapon drámarészlet is lehet bázisszöveg, és a drámai hősök döntései esszétémaként is előkerültek."
+  },
+  {
+   "id": "ir-t8",
+   "area": "irodalom",
+   "title": "Az irodalom határterületei vagy regionális irodalom",
+   "reqRef": "2.1 / 8. témakör",
+   "lessons": [
+    "ir-hatarterulet"
+   ],
+   "intro": "Az irodalom határterületeit vagy egy régió irodalmát tanulod: a népköltészetet (különösen a népballadát), az irodalmi művek filmes, zenés, képregényes adaptációit, a gyermek- és ifjúsági irodalmat, a szórakoztató irodalmat és a regionális irodalmat. A szóbeli tételsorban 1 tétel van ebből a témakörből – az iskolád dönti el, melyik területből. Az írásbeli I. szövegértési és irodalmi feladataiban adaptációról, filmes feldolgozásról is lehet kérdés, a balladai műfaj ismerete pedig a II. feladatlap műértelmezésénél is hasznos."
+  },
+  {
+   "id": "ir-t9",
+   "area": "irodalom",
+   "title": "Értelmezési szintek, megközelítések: poétika és korszakok",
+   "reqRef": "2.2",
+   "lessons": [
+    "ir-poetika",
+    "ir-vilag-kozepkor-felvilagosodas",
+    "ir-romantika"
+   ],
+   "intro": "Az irodalomértés alapeszközeit tanulod: a műnemeket, műfajokat, versformákat és a verstant (poétika), valamint a korstílusok változását a középkortól a romantikáig. Ezek nélkül a szerzői leckéket sem tudod igazán használni, ezért érdemes ezzel kezdeni. Az írásbeli I. irodalmi feladatlapján szinte mindig van műnemi-műfaji vagy verstani kérdés, és gyakori a korstílus felismerése (pl. a barokk vagy a romantika jegyei). A II. feladatlapon és a szóbelin a pontos fogalomhasználat ér pontot."
+  },
+  {
+   "id": "ny-t1",
+   "area": "nyelv",
+   "title": "Kommunikáció",
+   "reqRef": "1. Magyar nyelv / 1. témakör",
+   "lessons": [
+    "ny-kommunikacio"
+   ],
+   "intro": "A kommunikáció alapjait tanulod: a kommunikáció tényezőit és funkcióit, a nem nyelvi jeleket, a tömegkommunikációt és a reklám működését. Az írásbeli I. szövegértési feladatsorának első kérdései gyakran ide tartoznak: meg kell adni a szöveg elsődleges kommunikációs funkcióját, műfaját, vagy azt, hogy dialogikus vagy monologikus. A szóbeli nyelvi tételsorban 2–4 tétel jön ebből a témakörből."
+  },
+  {
+   "id": "ny-t2",
+   "area": "nyelv",
+   "title": "A magyar nyelv története",
+   "reqRef": "1. Magyar nyelv / 2. témakör",
+   "lessons": [
+    "ny-nyelvtortenet"
+   ],
+   "intro": "A magyar nyelv történetét tanulod: a nyelvrokonságot, a nyelvtörténeti korszakokat és nyelvemlékeket, a szókészlet rétegeit és a nyelvújítást. A szóbeli nyelvi tételsorban 2–4 tétel van ebből a témakörből, és általában egy szövegrészletből (pl. egy nyelvemlék mai átirata, egy nyelvújítás kori szólista) kell kiindulnod. Az írásbeli I. szövegértési-nyelvi feladatsora rendszeresen kérdez idegen szavakról, szakszavakról is."
+  },
+  {
+   "id": "ny-t3",
+   "area": "nyelv",
+   "title": "Ember és nyelvhasználat",
+   "reqRef": "1. Magyar nyelv / 3. témakör",
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ],
+   "intro": "Azt tanulod, hogyan függ össze a nyelv és a társadalom: a nyelvváltozatokat (köznyelv, nyelvjárás, csoportnyelvek), a nyelvet mint jelrendszert, a magyar nyelvet a Kárpát-medencében és a nyelvművelést. A szóbeli nyelvi tételsorban 2–4 tétel jön innen. A tétellap gyakran rövid szöveget, táblázatot vagy térképet ad (pl. nyelvjárási szöveg, szlenges beszélgetés), és akkor jó a felelet, ha a fogalmakat a mellékleten mutatod be."
+  },
+  {
+   "id": "ny-t4",
+   "area": "nyelv",
+   "title": "A nyelvi rendszer",
+   "reqRef": "1. Magyar nyelv / 4. témakör",
+   "lessons": [
+    "ny-hangtan",
+    "ny-helyesiras",
+    "ny-alaktan-szofajok",
+    "ny-mondattan"
+   ],
+   "intro": "A nyelvi rendszert tanulod: a hangtant, az alaktant és a szófajtant, a mondattant, valamint a helyesírás szabályait. Az írásbeli I. feladatlap „keressen egy-egy példát a szövegből” feladatai szinte mindig innen kérdeznek – pl. hasonulást, igenevet, névmást, szószerkezetet vagy alárendelő összetett mondatot. A helyesírás az egész írásbelire vonatkozik: legfeljebb 8 pont vonható le miatta. A szóbeli nyelvi tételsorban is 2–4 tétel tartozik ide."
+  },
+  {
+   "id": "ny-t5",
+   "area": "nyelv",
+   "title": "A szöveg",
+   "reqRef": "1. Magyar nyelv / 5. témakör",
+   "lessons": [
+    "ny-szoveg"
+   ],
+   "intro": "A szöveg felépítését tanulod: a szövegösszefüggést (kohéziót) és a kapcsolóelemeket, a témát és a szerkezetet, a cím szerepét és a szövegtípusokat. Az írásbeli I. szövegértési feladatsorában sok kérdés szövegtani: a téma megfogalmazása, cím hozzárendelése vagy írása szövegegységekhez, képaláírás, grammatikai kapcsolóelemek keresése. A II. feladatlapon a szövegszerkezet külön 5 pontot ér, a szóbeli nyelvi tételsorban pedig 2–4 tétel van ebből a témakörből."
+  },
+  {
+   "id": "ny-t6",
+   "area": "nyelv",
+   "title": "A retorika alapjai",
+   "reqRef": "1. Magyar nyelv / 6. témakör",
+   "lessons": [
+    "ny-retorika"
+   ],
+   "intro": "A retorika alapjait tanulod: az érvelést (tétel, érv, bizonyítás, cáfolat), a szónoki beszéd felépítését és a meggyőzés eszközeit (ethosz, pathosz, logosz). Az írásbeli I. feladatlapon visszatérő feladat, hogy a szövegből érveket kell kiemelni és saját szavaiddal megfogalmazni. A II. feladatlap esszéjében és a szóbeli feleletben is az érvelés hozza a pontokat; a nyelvi tételsorban 2–4 tétel jön ebből a témakörből."
+  },
+  {
+   "id": "ny-t7",
+   "area": "nyelv",
+   "title": "Stílus és jelentés",
+   "reqRef": "1. Magyar nyelv / 7. témakör",
+   "lessons": [
+    "ny-stilus",
+    "ny-stiluseszkozok"
+   ],
+   "intro": "A stílus és a jelentés világát tanulod: a stílusrétegeket (pl. tudományos, publicisztikai, hivatalos), a stílusértéket, a szójelentés típusait, valamint a szóképeket és az alakzatokat. Az írásbeli I. szövegértési részében szinte minden évben van stílusréteg-kérdés, az irodalmi részben pedig rendszeres feladat egy versrészlet szóképének kiválasztása (pl. metafora, szinesztézia, allegória). A szóbeli nyelvi tételsorban 2–4 tétel tartozik ide."
+  },
+  {
+   "id": "ny-t8",
+   "area": "nyelv",
+   "title": "Digitális kommunikáció",
+   "reqRef": "1. Magyar nyelv / 8. témakör",
+   "lessons": [
+    "ny-digitalis"
+   ],
+   "intro": "A digitális kommunikációt tanulod: a digitális szövegtípusokat, a netnyelv jellemzőit, a prezentációt, az internetes forráskritikát és a pontos hivatkozást. A szóbeli nyelvi tételsorban pontosan 1 tétel van ebből a témakörből; a melléklet gyakran chatbeszélgetés, közösségimédia-bejegyzés, honlaprészlet vagy prezentációs dia. Az írásbeli I. szövegértési részében a forrásmegjelölés értelmezése is visszatérő kérdés."
+  },
+  {
+   "id": "sz-t1",
+   "area": "szoveg",
+   "title": "Szövegértés – az I. feladatlap szövegértési-nyelvi része",
+   "reqRef": "A) Kompetenciák 1.; C) Vizsgaleírás – I. feladatlap",
+   "lessons": [
+    "sz-szovegertes"
+   ],
+   "intro": "A szövegértést gyakorolod: hogyan olvass és válaszolj az írásbeli I. feladatlap szövegértési-nyelvi részében. Ez a rész 40 pontot ér, és az irodalmi feladatlappal együtt 90 perc alatt kell megoldani (a feladatlapok kb. 60 + 30 perces beosztást javasolnak). Az alapszöveg egy vagy két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg; szöveggyűjtemény nem, helyesírási szótár viszont használható."
+  },
+  {
+   "id": "sz-t2",
+   "area": "szoveg",
+   "title": "Szövegalkotás – a II. feladatlap feladattípusai",
+   "reqRef": "A) Kompetenciák 2., 4.; C) Vizsgaleírás – II. feladatlap",
+   "lessons": [
+    "sz-szovegalkotas-alapjai",
+    "sz-muertelmezo-lira",
+    "sz-muertelmezo-epika",
+    "sz-temakifejto-motivum",
+    "sz-temakifejto-eletmu"
+   ],
+   "intro": "A szövegalkotást tanulod az írásbeli II. feladatlapra (150 perc, 40 pont, 500–800 szó): a műértelmező szövegalkotást (vers, illetve próza vagy drámarészlet alapján) és a témakifejtő esszét (motívum, téma vagy életmű, verstípus alapján). Megismered, mit kér a tartalmi minőség (30 pont), a szövegszerkezet (5 pont) és a nyelvi igényesség (5 pont). A korábbi feladatsorokban Arany-ballada, Babits-vers, Márai- és Örkény-novella volt a bázisszöveg, esszétémának pedig például az út, utazás toposza és a létösszegző versek. Az érvelés és a szerkesztés a szóbelin is visszaköszön."
+  },
+  {
+   "id": "sz-t3",
+   "area": "szoveg",
+   "title": "A szóbeli vizsga",
+   "reqRef": "A) Kompetenciák 3.; C) Vizsgaleírás – szóbeli vizsga",
+   "lessons": [
+    "sz-szobeli"
+   ],
+   "intro": "A szóbeli vizsgára készülsz: a 15 perces felelet egy magyar nyelvi és egy irodalmi tételből áll, és 50 pontot ér a 150-ből. Megtanulod, hogyan épülnek fel a tételek, hogyan oszd be az idődet, és mire figyel a bizottság (irodalom 25, nyelv 15, a két felelet nyelvi minősége 10 pont). A tételcímek nyilvánosak, a feladatokat viszont csak a vizsgán ismered meg, ezért a felelettechnikát érdemes előre begyakorolni."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sz-szovegertes",
+   "topic": "sz-t1",
+   "title": "Szövegértés: olvasási stratégiák és az I. feladatlap szövegértési-nyelvi feladatai",
+   "owner": "szoveg",
+   "order": 1,
+   "prereq": [],
+   "reqItems": [
+    "K-1-1",
+    "K-1-2",
+    "K-1-3",
+    "K-1-4",
+    "NY-5-4",
+    "VL-reszek",
+    "VL-segedeszkoz",
+    "VL-I-szovegertes"
+   ],
+   "summary": "Hogyan olvass és jegyzetelj egy 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveget, és hogyan válaszolj pontosan a 40 pontos szövegértési-nyelvi feladatsor tipikus kérdéseire."
+  },
+  {
+   "id": "ny-kommunikacio",
+   "topic": "ny-t1",
+   "title": "A kommunikáció: tényezők, funkciók, pragmatika és tömegkommunikáció",
+   "owner": "nyelv",
+   "order": 2,
+   "prereq": [],
+   "reqItems": [
+    "NY-1-1",
+    "NY-1-2",
+    "NY-1-3",
+    "NY-1-4",
+    "NY-1-5",
+    "NY-1-6"
+   ],
+   "summary": "A kommunikációs folyamat tényezői és funkciói, a nem nyelvi jelek, a beszédaktusok és az együttműködési elv, valamint a tömegkommunikáció, a médiaműfajok és a reklám."
+  },
+  {
+   "id": "ny-szoveg",
+   "topic": "ny-t5",
+   "title": "A szöveg: szövegösszefüggés, szerkezet, szövegtípusok, intertextualitás",
+   "owner": "nyelv",
+   "order": 3,
+   "prereq": [
+    "ny-kommunikacio"
+   ],
+   "reqItems": [
+    "NY-5-1",
+    "NY-5-2",
+    "NY-5-3",
+    "NY-5-4",
+    "NY-5-5",
+    "NY-5-6",
+    "K-2-5"
+   ],
+   "summary": "A szöveg fogalma, kohéziója, szerkezeti egységei, a szóbeli és írott szövegek különbségei, a szövegtípusok, a gyakorlati szövegek (önéletrajz, motivációs levél, kérvény) és a szövegköziség."
+  },
+  {
+   "id": "ir-poetika",
+   "topic": "ir-t9",
+   "title": "Műnemek, műfajok, verstan és poétikai alapfogalmak",
+   "owner": "lit-regi",
+   "order": 4,
+   "prereq": [],
+   "reqItems": [
+    "IR-22-mufaj-1",
+    "IR-22-mufaj-2",
+    "IR-22-mufaj-3",
+    "VL-I-irodalmi",
+    "K-4-1"
+   ],
+   "summary": "A líra, epika, dráma műfajai, az időmértékes, ütemhangsúlyos és szimultán verselés, a rímképletek és a poétikai fogalmak – az irodalmi feladatlap és minden elemzés alapja."
+  },
+  {
+   "id": "ny-stilus",
+   "topic": "ny-t7",
+   "title": "Stílus és jelentés: szójelentés, stílusárnyalatok, stílusrétegek",
+   "owner": "nyelv",
+   "order": 5,
+   "prereq": [
+    "ny-szoveg"
+   ],
+   "reqItems": [
+    "NY-7-1",
+    "NY-7-2",
+    "NY-7-4"
+   ],
+   "summary": "A szavak jelentésszerkezete (többjelentésű szó, homonima, szinonima), az alkalmi és állandó stílusérték, a stílusárnyalatok és a stílusrétegek jellemzői."
+  },
+  {
+   "id": "ny-stiluseszkozok",
+   "topic": "ny-t7",
+   "title": "Stíluseszközök: szóképek, alakzatok, hangszimbolika",
+   "owner": "nyelv",
+   "order": 6,
+   "prereq": [
+    "ny-stilus"
+   ],
+   "reqItems": [
+    "NY-7-3"
+   ],
+   "summary": "A szóképek (metafora, metonímia, szinesztézia, allegória, szimbólum stb.), az alakzatok, a hangszimbolika és a mondatstilisztikai eszközök felismerése és hatásuk magyarázata."
+  },
+  {
+   "id": "ir-antik-biblia",
+   "topic": "ir-t6",
+   "title": "Az antikvitás és a Biblia",
+   "owner": "lit-regi",
+   "order": 7,
+   "prereq": [
+    "ir-poetika"
+   ],
+   "reqItems": [
+    "IR-6-antik-biblia",
+    "IR-6-alt",
+    "IR-22-motivum-2"
+   ],
+   "summary": "Az európai irodalom két alapja: a görög-római mitológia, eposz, líra és a Biblia műfajai, történetei, motívumai, hőstípusai."
+  },
+  {
+   "id": "ny-nyelvtortenet",
+   "topic": "ny-t2",
+   "title": "A magyar nyelv története: rokonság, korszakok, nyelvemlékek, nyelvújítás",
+   "owner": "nyelv",
+   "order": 8,
+   "prereq": [
+    "ny-kommunikacio"
+   ],
+   "reqItems": [
+    "NY-2-1",
+    "NY-2-2",
+    "NY-2-3",
+    "NY-2-4"
+   ],
+   "summary": "A magyar nyelv rokonsága, nyelvtörténeti korszakai, legfontosabb nyelvemlékei, szókészletének rétegei és a nyelvújítás."
+  },
+  {
+   "id": "ir-vilag-kozepkor-felvilagosodas",
+   "topic": "ir-t9",
+   "title": "Világirodalmi korszakok a középkortól a felvilágosodásig",
+   "owner": "lit-regi",
+   "order": 9,
+   "prereq": [
+    "ir-antik-biblia"
+   ],
+   "reqItems": [
+    "IR-22-korszak"
+   ],
+   "summary": "Korszak-áttekintés: a középkor, a reneszánsz, a barokk és a felvilágosodás világlátása és kifejezésmódja néhány jellemző mű alapján."
+  },
+  {
+   "id": "ir-regi-magyar",
+   "topic": "ir-t2",
+   "title": "Régi magyar irodalom: Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen",
+   "owner": "lit-regi",
+   "order": 10,
+   "prereq": [
+    "ir-vilag-kozepkor-felvilagosodas"
+   ],
+   "reqItems": [
+    "IR-2-janus",
+    "IR-2-balassi",
+    "IR-2-zrinyi",
+    "IR-2-mikes",
+    "IR-2-reformacio-vallasos",
+    "IR-2-reformacio-vilagi",
+    "IR-2-barokk",
+    "IR-2-kuruc",
+    "IR-22-irtort",
+    "IR-2-alt-1",
+    "IR-2-alt-2",
+    "IR-2-alt-3"
+   ],
+   "summary": "A magyar irodalom a humanizmustól a 18. századig: Janus Pannonius, a reformáció irodalma, Balassi, a barokk Zrínyi, a kuruc kor lírája és Mikes Kelemen levelei."
+  },
+  {
+   "id": "ir-csokonai",
+   "topic": "ir-t2",
+   "title": "Csokonai Vitéz Mihály és a felvilágosodás",
+   "owner": "lit-regi",
+   "order": 11,
+   "prereq": [
+    "ir-regi-magyar"
+   ],
+   "reqItems": [
+    "IR-2-csokonai",
+    "IR-2-alt-1",
+    "IR-2-alt-2",
+    "IR-2-alt-3"
+   ],
+   "summary": "A magyar felvilágosodás és Csokonai stílusszintézise: rokokó, szentimentalizmus, klasszicizmus a Lilla-versekben és a gondolati lírában."
+  },
+  {
+   "id": "ny-hangtan",
+   "topic": "ny-t4",
+   "title": "A nyelvi rendszer I.: nyelvi szintek és hangtan",
+   "owner": "nyelv",
+   "order": 12,
+   "prereq": [],
+   "reqItems": [
+    "NY-4-1",
+    "NY-4-2"
+   ],
+   "summary": "A nyelvi szintek, a magánhangzók és mássalhangzók rendszere, valamint a hangtörvények (hangkapcsolódási szabályok)."
+  },
+  {
+   "id": "ny-helyesiras",
+   "topic": "ny-t4",
+   "title": "Helyesírás és központozás a gyakorlatban",
+   "owner": "nyelv",
+   "order": 13,
+   "prereq": [
+    "ny-hangtan"
+   ],
+   "reqItems": [
+    "NY-4-2",
+    "K-2-2",
+    "VL-irasbeli-ertekeles"
+   ],
+   "summary": "A helyesírás alapelvei, a hangtörvények és a helyesírás kapcsolata, a leggyakoribb hibatípusok és a központozás – hogy elkerüld a legfeljebb 8 pontos levonást."
+  },
+  {
+   "id": "ir-berzsenyi-kolcsey",
+   "topic": "ir-t3",
+   "title": "Berzsenyi Dániel és Kölcsey Ferenc",
+   "owner": "lit-19",
+   "order": 14,
+   "prereq": [
+    "ir-csokonai"
+   ],
+   "reqItems": [
+    "IR-3-berzsenyi",
+    "IR-3-kolcsey",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "A klasszicizmus és a romantika határán: Berzsenyi ódái és elégiái, Kölcsey Himnusza és nemzeti-gondolati lírája."
+  },
+  {
+   "id": "ir-romantika",
+   "topic": "ir-t9",
+   "title": "A romantika: európai irodalom és a magyar reformkor",
+   "owner": "lit-19",
+   "order": 15,
+   "prereq": [
+    "ir-berzsenyi-kolcsey"
+   ],
+   "reqItems": [
+    "IR-6-romantika",
+    "IR-6-alt",
+    "IR-22-korszak",
+    "IR-22-irtort"
+   ],
+   "summary": "Korszakóra: a romantika eszmeisége, műfajai és hőstípusai a világirodalomban és a magyar reformkor irodalmában."
+  },
+  {
+   "id": "ir-vorosmarty",
+   "topic": "ir-t1",
+   "title": "Vörösmarty Mihály",
+   "owner": "lit-19",
+   "order": 16,
+   "prereq": [
+    "ir-romantika"
+   ],
+   "reqItems": [
+    "IR-1-vorosmarty",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Vörösmarty pályája a nemzeti eposztól a Szózaton és a gondolati költészeten át a kései látomásos lírájáig."
+  },
+  {
+   "id": "ir-petofi",
+   "topic": "ir-t1",
+   "title": "Petőfi Sándor",
+   "owner": "lit-19",
+   "order": 17,
+   "prereq": [
+    "ir-romantika"
+   ],
+   "reqItems": [
+    "IR-1-petofi",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Petőfi tájlírája, szerelmi és forradalmi költészete, valamint elbeszélő költeményei."
+  },
+  {
+   "id": "ir-arany",
+   "topic": "ir-t1",
+   "title": "Arany János",
+   "owner": "lit-19",
+   "order": 18,
+   "prereq": [
+    "ir-petofi"
+   ],
+   "reqItems": [
+    "IR-1-arany",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Arany epikája (Toldi), balladái és lírája a nagykőrösi évektől az Őszikékig."
+  },
+  {
+   "id": "sz-szovegalkotas-alapjai",
+   "topic": "sz-t2",
+   "title": "A szövegalkotás alapjai és az értékelési szempontok",
+   "owner": "szoveg",
+   "order": 19,
+   "prereq": [
+    "sz-szovegertes",
+    "ny-szoveg"
+   ],
+   "reqItems": [
+    "K-2-1",
+    "K-2-2",
+    "K-2-3",
+    "K-2-6",
+    "K-4-1",
+    "VL-II-valasztas",
+    "VL-irasbeli-ertekeles"
+   ],
+   "summary": "A II. feladatlap közös alapjai: feladatválasztás, anyaggyűjtés, vázlat, szerkezet, idézés, terjedelem (500–800 szó), valamint a 30+10 pontos értékelés és a helyesírási-íráskép levonások."
+  },
+  {
+   "id": "sz-muertelmezo-lira",
+   "topic": "sz-t2",
+   "title": "Műértelmező szövegalkotás: lírai mű értelmezése",
+   "owner": "szoveg",
+   "order": 20,
+   "prereq": [
+    "sz-szovegalkotas-alapjai",
+    "ir-poetika"
+   ],
+   "reqItems": [
+    "VL-II-muertelmezo",
+    "K-2-4",
+    "K-1-4",
+    "IR-22-mufaj-3"
+   ],
+   "summary": "Lépésről lépésre egy vers szempontú, problémaközpontú értelmezése: beszédhelyzet, motívumok, képek, poétikai eszközök és jelentésük."
+  },
+  {
+   "id": "ny-alaktan-szofajok",
+   "topic": "ny-t4",
+   "title": "A nyelvi rendszer II.: szóelemek és szófajok",
+   "owner": "nyelv",
+   "order": 21,
+   "prereq": [
+    "ny-hangtan"
+   ],
+   "reqItems": [
+    "NY-4-3"
+   ],
+   "summary": "A szótő és a toldalékok (képző, jel, rag) szerepe a szóalakban, valamint a magyar szófaji rendszer: alapszófajok, viszonyszók, mondatszók."
+  },
+  {
+   "id": "ir-jokai",
+   "topic": "ir-t1",
+   "title": "Jókai Mór",
+   "owner": "lit-19",
+   "order": 22,
+   "prereq": [
+    "ir-romantika"
+   ],
+   "reqItems": [
+    "IR-1-jokai",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Jókai romantikus regényművészete, hőstípusai és értékvilága, középpontban Az arany emberrel."
+  },
+  {
+   "id": "ir-realizmus",
+   "topic": "ir-t6",
+   "title": "A realizmus: európai regény és a magyar próza – Gárdonyi Géza",
+   "owner": "lit-19",
+   "order": 23,
+   "prereq": [
+    "ir-romantika"
+   ],
+   "reqItems": [
+    "IR-6-realizmus",
+    "IR-6-alt",
+    "IR-3-gardonyi",
+    "IR-22-korszak",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "Korszakóra: a realista regény jellemzői a világirodalomban, és a magyar próza a századfordulón Gárdonyi Géza művein keresztül."
+  },
+  {
+   "id": "ir-mikszath",
+   "topic": "ir-t1",
+   "title": "Mikszáth Kálmán",
+   "owner": "lit-19",
+   "order": 24,
+   "prereq": [
+    "ir-realizmus"
+   ],
+   "reqItems": [
+    "IR-1-mikszath",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Mikszáth anekdotikus elbeszélésmódja, novellái és regényei a romantika és a realizmus határán."
+  },
+  {
+   "id": "sz-muertelmezo-epika",
+   "topic": "sz-t2",
+   "title": "Műértelmező szövegalkotás: novella, regényrészlet, drámarészlet értelmezése",
+   "owner": "szoveg",
+   "order": 25,
+   "prereq": [
+    "sz-szovegalkotas-alapjai",
+    "ir-poetika"
+   ],
+   "reqItems": [
+    "VL-II-muertelmezo",
+    "K-2-4",
+    "K-1-5"
+   ],
+   "summary": "Epikai és drámai szöveg értelmezése a feladat szempontjai szerint: elbeszélésmód, szerkezet, szereplők, motívumok és üzenet bemutatása."
+  },
+  {
+   "id": "ny-mondattan",
+   "topic": "ny-t4",
+   "title": "A nyelvi rendszer III.: szószerkezetek, mondatrészek, mondattan",
+   "owner": "nyelv",
+   "order": 26,
+   "prereq": [
+    "ny-alaktan-szofajok"
+   ],
+   "reqItems": [
+    "NY-4-4",
+    "NY-4-5"
+   ],
+   "summary": "A szintagmák típusai, a mondatrészek felismerése, a mondatfajták, az egyszerű és összetett mondat elemzése szerkezeti vázlattal."
+  },
+  {
+   "id": "ir-drama-vilag",
+   "topic": "ir-t7",
+   "title": "Színház és dráma a világirodalomban: Szophoklész, Shakespeare, Molière, Ibsen, Csehov",
+   "owner": "lit-hatar",
+   "order": 27,
+   "prereq": [
+    "ir-antik-biblia",
+    "ir-poetika"
+   ],
+   "reqItems": [
+    "IR-7-szophoklesz",
+    "IR-7-shakespeare",
+    "IR-7-moliere",
+    "IR-7-ibsen-csehov",
+    "IR-7-alt-1",
+    "IR-7-alt-2",
+    "IR-7-alt-3"
+   ],
+   "summary": "A görög tragédia, a shakespeare-i színház, Molière vígjátéka és a 19. század végi dráma (Ibsen, Csehov) a saját koruk színházában."
+  },
+  {
+   "id": "ir-drama-magyar",
+   "topic": "ir-t7",
+   "title": "Magyar dráma: Katona József, Madách Imre, Örkény István és a 20. századi magyar dráma",
+   "owner": "lit-hatar",
+   "order": 28,
+   "prereq": [
+    "ir-drama-vilag",
+    "ir-romantika"
+   ],
+   "reqItems": [
+    "IR-7-katona",
+    "IR-7-madach",
+    "IR-7-orkeny",
+    "IR-7-20-magyar",
+    "IR-7-alt-1",
+    "IR-7-alt-2",
+    "IR-7-alt-3"
+   ],
+   "summary": "A Bánk bán és Az ember tragédiája, Örkény groteszk drámája és egy további 20. századi magyar dráma értelmezése."
+  },
+  {
+   "id": "ny-retorika",
+   "topic": "ny-t6",
+   "title": "A retorika alapjai: a beszéd felépítése és az érvelés",
+   "owner": "nyelv",
+   "order": 29,
+   "prereq": [
+    "ny-szoveg"
+   ],
+   "reqItems": [
+    "NY-6-1",
+    "NY-6-2",
+    "K-3-1",
+    "K-3-2"
+   ],
+   "summary": "A meggyőző beszéd felépítése az anyaggyűjtéstől az előadásig, a szónoki beszéd fajtái, az érvtípusok, a cáfolat és a gyakori érvelési hibák."
+  },
+  {
+   "id": "ir-vilag-modern",
+   "topic": "ir-t6",
+   "title": "Világirodalom: a modernség a szimbolizmustól az avantgárdig és a 20. század",
+   "owner": "lit-hatar",
+   "order": 30,
+   "prereq": [
+    "ir-realizmus"
+   ],
+   "reqItems": [
+    "IR-6-modernseg",
+    "IR-6-20-szazad",
+    "IR-6-alt",
+    "IR-22-korszak"
+   ],
+   "summary": "A szimbolizmus, impresszionizmus, avantgárd irányzatok és a 20. századi világirodalom egy-két kiemelkedő műve."
+  },
+  {
+   "id": "ir-ady",
+   "topic": "ir-t1",
+   "title": "Ady Endre",
+   "owner": "lit-20",
+   "order": 31,
+   "prereq": [
+    "ir-vilag-modern"
+   ],
+   "reqItems": [
+    "IR-1-ady",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Ady szimbolista lírája: a kötetek témakörei, magyarság- és szerelmi versek, istenes és háborús költészet."
+  },
+  {
+   "id": "ir-babits",
+   "topic": "ir-t1",
+   "title": "Babits Mihály",
+   "owner": "lit-20",
+   "order": 32,
+   "prereq": [
+    "ir-ady"
+   ],
+   "reqItems": [
+    "IR-1-babits",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Babits pályája a szecessziós-impresszionista indulástól a Jónás könyvéig; az ars poetica és a költői szerep változásai."
+  },
+  {
+   "id": "ir-nyugat",
+   "topic": "ir-t3",
+   "title": "A Nyugat és a modernség: Juhász Gyula, Tóth Árpád, Karinthy Frigyes",
+   "owner": "lit-20",
+   "order": 33,
+   "prereq": [
+    "ir-ady"
+   ],
+   "reqItems": [
+    "IR-3-juhasz",
+    "IR-3-toth-arpad",
+    "IR-3-karinthy",
+    "IR-22-irtort",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "Korszak-áttekintés a Nyugatról és a magyar modernségről, valamint a nemzedék három alkotója: Juhász Gyula, Tóth Árpád és Karinthy Frigyes."
+  },
+  {
+   "id": "ir-kosztolanyi",
+   "topic": "ir-t1",
+   "title": "Kosztolányi Dezső",
+   "owner": "lit-20",
+   "order": 34,
+   "prereq": [
+    "ir-babits"
+   ],
+   "reqItems": [
+    "IR-1-kosztolanyi",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Kosztolányi lírája és prózája: A szegény kisgyermek panaszaitól a Hajnali részegségig, az Édes Anna lélektani regénye."
+  },
+  {
+   "id": "ir-herczeg",
+   "topic": "ir-t1",
+   "title": "Herczeg Ferenc",
+   "owner": "lit-20",
+   "order": 35,
+   "prereq": [
+    "ir-mikszath"
+   ],
+   "reqItems": [
+    "IR-1-herczeg",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "Herczeg Ferenc pályája: társadalmi és történelmi regények, novellák, drámák; középpontban egy-két jellemző mű."
+  },
+  {
+   "id": "ir-proza-20",
+   "topic": "ir-t3",
+   "title": "A 20. század első felének prózája: Móricz Zsigmond, Krúdy Gyula, Márai Sándor",
+   "owner": "lit-20",
+   "order": 36,
+   "prereq": [
+    "ir-nyugat"
+   ],
+   "reqItems": [
+    "IR-3-moricz",
+    "IR-3-krudy",
+    "IR-3-marai",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "Három prózaíró, három látásmód: Móricz realista paraszt- és dzsentriábrázolása, Krúdy álomszerű, emlékező prózája, Márai polgári világa."
+  },
+  {
+   "id": "ir-jozsef-attila",
+   "topic": "ir-t1",
+   "title": "József Attila",
+   "owner": "lit-20",
+   "order": 37,
+   "prereq": [
+    "ir-kosztolanyi"
+   ],
+   "reqItems": [
+    "IR-1-jozsef-attila",
+    "IR-1-alt-1",
+    "IR-1-alt-2",
+    "IR-1-alt-3",
+    "IR-1-alt-4"
+   ],
+   "summary": "József Attila költészete a tájlíra és a szociális líra nagy verseitől a kései létösszegző versekig."
+  },
+  {
+   "id": "ir-lira-20",
+   "topic": "ir-t3",
+   "title": "Líra a két világháború között és a háborúban: Szabó Lőrinc, Illyés Gyula, Radnóti Miklós",
+   "owner": "lit-20",
+   "order": 38,
+   "prereq": [
+    "ir-jozsef-attila"
+   ],
+   "reqItems": [
+    "IR-3-szabo-lorinc",
+    "IR-3-illyes",
+    "IR-3-radnoti",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "Szabó Lőrinc tárgyias-gondolati lírája, Illyés népi elkötelezettsége és Radnóti eclogái, erőltetett menet idején írt versei."
+  },
+  {
+   "id": "ny-nyelv-tarsadalom",
+   "topic": "ny-t3",
+   "title": "Ember és nyelvhasználat: jelek, nyelvváltozatok, nyelvi norma",
+   "owner": "nyelv",
+   "order": 39,
+   "prereq": [
+    "ny-kommunikacio"
+   ],
+   "reqItems": [
+    "NY-3-1",
+    "NY-3-2",
+    "NY-3-3",
+    "NY-3-4",
+    "NY-3-5"
+   ],
+   "summary": "Nyelv és gondolkodás, a nyelv mint jelrendszer, a köznyelv, a nyelvjárások, a csoport- és rétegnyelvek, a magyar nyelv helyzete a Kárpát-medencében és a nyelvművelés."
+  },
+  {
+   "id": "ir-masodik-felszazad",
+   "topic": "ir-t3",
+   "title": "A 20. század második fele: Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda",
+   "owner": "lit-20",
+   "order": 40,
+   "prereq": [
+    "ir-lira-20"
+   ],
+   "reqItems": [
+    "IR-3-pilinszky",
+    "IR-3-weores",
+    "IR-3-nagy-laszlo",
+    "IR-3-orkeny",
+    "IR-3-szabo-magda",
+    "IR-3-bovitheto",
+    "IR-3-alt-1",
+    "IR-3-alt-2",
+    "IR-3-alt-3"
+   ],
+   "summary": "Pilinszky, Weöres és Nagy László lírája, Örkény egypercesei és Szabó Magda regényei – a 20. század második felének sokszínű látásmódjai."
+  },
+  {
+   "id": "ir-hataron-tul",
+   "topic": "ir-t4",
+   "title": "A 20. századi határon túli magyar irodalom",
+   "owner": "lit-hatar",
+   "order": 41,
+   "prereq": [
+    "ir-lira-20"
+   ],
+   "reqItems": [
+    "IR-4-aprily",
+    "IR-4-dsida",
+    "IR-4-gion",
+    "IR-4-kanyadi",
+    "IR-4-kovacs-vilmos",
+    "IR-4-remenyik",
+    "IR-4-suto",
+    "IR-4-tamasi",
+    "IR-4-wass",
+    "IR-4-bovitheto",
+    "IR-4-alt-1",
+    "IR-4-alt-2",
+    "IR-4-alt-3"
+   ],
+   "summary": "Erdélyi, délvidéki, felvidéki és kárpátaljai metszetek: Áprily, Reményik, Dsida, Tamási, Wass, Kányádi, Sütő, Gion Nándor és Kovács Vilmos."
+  },
+  {
+   "id": "ir-kortars",
+   "topic": "ir-t5",
+   "title": "A kortárs magyar irodalom",
+   "owner": "lit-hatar",
+   "order": 42,
+   "prereq": [
+    "ir-masodik-felszazad"
+   ],
+   "reqItems": [
+    "IR-5-1",
+    "IR-5-2",
+    "IR-5-3"
+   ],
+   "summary": "Hogyan értelmezz egy, az utolsó harminc évben megjelent művet: szerző- és műválasztás, világlátás, kifejezésmód, felvetett kérdések."
+  },
+  {
+   "id": "ny-digitalis",
+   "topic": "ny-t8",
+   "title": "Digitális kommunikáció: új szóbeliség, internetes szövegek, forráskritika",
+   "owner": "nyelv",
+   "order": 43,
+   "prereq": [
+    "ny-kommunikacio",
+    "ny-szoveg"
+   ],
+   "reqItems": [
+    "NY-8-1",
+    "NY-8-2",
+    "NY-8-3",
+    "NY-8-4",
+    "NY-8-5"
+   ],
+   "summary": "A digitális kommunikáció jellemzői és szövegtípusai, a chat-nyelv, a prezentáció, az internetes források megbízhatósága, a hivatkozás és az új médiumok hatása."
+  },
+  {
+   "id": "ir-hatarterulet",
+   "topic": "ir-t8",
+   "title": "Az irodalom határterületei és a regionális irodalom",
+   "owner": "lit-hatar",
+   "order": 44,
+   "prereq": [
+    "ir-poetika"
+   ],
+   "reqItems": [
+    "IR-8-nepkolteszet",
+    "IR-8-adaptacio",
+    "IR-8-gyermek-ifjusagi",
+    "IR-8-szorakoztato",
+    "IR-8-mufajok",
+    "IR-8-mitosz-kultusz",
+    "IR-8-regio-hagyomany",
+    "IR-8-regio-szerzok"
+   ],
+   "summary": "Népköltészet, adaptáció, ifjúsági és szórakoztató irodalom, népszerű műfajok – vagy egy régió, település irodalmi hagyománya."
+  },
+  {
+   "id": "sz-temakifejto-motivum",
+   "topic": "sz-t2",
+   "title": "Témakifejtő dolgozat/esszé: motívum, toposz, téma több szerző műveiben",
+   "owner": "szoveg",
+   "order": 45,
+   "prereq": [
+    "sz-szovegalkotas-alapjai"
+   ],
+   "reqItems": [
+    "VL-II-temakifejto",
+    "IR-22-motivum-1",
+    "IR-22-motivum-2",
+    "K-2-3"
+   ],
+   "summary": "Hogyan mutass be egy motívumot, toposzt vagy témát (pl. út, éjszaka, történelem, magányos hős) három-öt különböző szerző művein keresztül, összehasonlítva és saját véleménnyel."
+  },
+  {
+   "id": "sz-temakifejto-eletmu",
+   "topic": "sz-t2",
+   "title": "Témakifejtő dolgozat/esszé: egy életmű témája, egy verstípus vagy műfaj",
+   "owner": "szoveg",
+   "order": 46,
+   "prereq": [
+    "sz-szovegalkotas-alapjai"
+   ],
+   "reqItems": [
+    "VL-II-temakifejto",
+    "K-1-5",
+    "IR-1-alt-1",
+    "IR-22-mufaj-1"
+   ],
+   "summary": "Témakifejtés egy szerző pályáján (pl. ars poetica alakulása) vagy egy verstípus, műfaj (pl. létösszegző vers) több példáján át, korszakolva és értelmezve."
+  },
+  {
+   "id": "sz-szobeli",
+   "topic": "sz-t3",
+   "title": "A szóbeli vizsga: tételkifejtés és felelettechnika",
+   "owner": "szoveg",
+   "order": 47,
+   "prereq": [
+    "ny-retorika"
+   ],
+   "reqItems": [
+    "K-3-1",
+    "K-3-2",
+    "K-4-2",
+    "VL-szobeli-altalanos",
+    "VL-szobeli-nyelv",
+    "VL-szobeli-irodalom",
+    "VL-szobeli-ertekeles",
+    "IR-1-alt-3"
+   ],
+   "summary": "A 15 perces szóbeli felépítése: felkészülés a tétellappal, a nyelvi és az irodalmi felelet szerkezete, memoriterek, nyelvi minőség és a 25+15+10 pontos értékelés."
+  }
+ ],
+ "requirements": [
+  {
+   "id": "K-1-1",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 1. Szövegértés",
+   "text": "Információk feldolgozása és megítélése; célirányos, mérlegelő kiválasztásuk és újrarendezésük a témának és az olvasási célnak megfelelően.",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "K-1-2",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 1. Szövegértés",
+   "text": "Nyomtatott és elektronikus információforrások (egynyelvű szótár, lexikon, enciklopédia, sajtó, Magyar Elektronikus Könyvtár) ismerete, használata; etikus információhasználat.",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "K-1-3",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 1. Szövegértés",
+   "text": "Nyelvi, kommunikációs és irodalmi ismeretek alkalmazása szövegek értelmezésében, létrehozásában, összevetésében; személyes állásfoglalás kialakítása gondolatokról, véleményekről.",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "K-1-4",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 1. Szövegértés",
+   "text": "Irodalmi és nem irodalmi szövegek értelmezése a műfajnak és a szempontnak megfelelő eljárással; a gondolatmenet, műfaj, szerkezet, grammatika és stílus jelentéshordozó szerepének megfogalmazása szépirodalmi, tudományos, publicisztikai és gyakorlati szövegekben.",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-szovegertes",
+    "sz-muertelmezo-lira"
+   ]
+  },
+  {
+   "id": "K-1-5",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 1. Szövegértés",
+   "text": "Annak bemutatása, hogyan fejezi ki az irodalom a különböző korok emberének tapasztalatait és erkölcsi kérdéseit; szövegen belüli és szövegek közötti utalások megfogalmazása; tárgyszerű és személyes reagálás olvasmányokra szóban és írásban.",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-muertelmezo-epika",
+    "sz-temakifejto-eletmu"
+   ]
+  },
+  {
+   "id": "K-2-1",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Olvasottságon alapuló tájékozottság és személyes vélemény megfogalmazása különböző témákban és műfajokban; tájékoztató, érvelő és esszé típusú szövegek írása (pl. kulturális örökség, emberi kapcsolatok, erkölcsi kérdések, tömegkommunikáció).",
+   "pdfPage": 1,
+   "lessons": [
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "K-2-2",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép.",
+   "pdfPage": 2,
+   "lessons": [
+    "ny-helyesiras",
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "K-2-3",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Kérdés, probléma írásbeli megvitatása érveléssel; több nézőpontot mérlegelő önálló vélemény, következtetés megfogalmazása.",
+   "pdfPage": 2,
+   "lessons": [
+    "sz-szovegalkotas-alapjai",
+    "sz-temakifejto-motivum"
+   ]
+  },
+  {
+   "id": "K-2-4",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Műalkotások (irodalom, színház, film, képzőművészet, zene, építészet) keltette élmény, vélemény és értékelés kifejezése írásban.",
+   "pdfPage": 2,
+   "lessons": [
+    "sz-muertelmezo-lira",
+    "sz-muertelmezo-epika"
+   ]
+  },
+  {
+   "id": "K-2-5",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi normáinak alkalmazása.",
+   "pdfPage": 2,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "K-2-6",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 2. Írásbeli szövegalkotás",
+   "text": "Az információk célirányos, etikus és elemző felhasználása a saját szövegben (pl. pontos idézés, hivatkozás).",
+   "pdfPage": 2,
+   "lessons": [
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "K-3-1",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 3. Szóbeli szövegalkotás, beszéd",
+   "text": "A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett szóbeli közlés.",
+   "pdfPage": 2,
+   "lessons": [
+    "ny-retorika",
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "K-3-2",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 3. Szóbeli szövegalkotás, beszéd",
+   "text": "A nyilvános megszólalás nyelvi és viselkedésbeli szabályainak alkalmazása (élőbeszéd, felolvasás, memoriter szöveghű előadása, kiselőadás); a beszéd zenei eszközeinek (artikuláció, tempó, hangerő, hangsúly, hanglejtés, szünet) tudatos használata.",
+   "pdfPage": 2,
+   "lessons": [
+    "ny-retorika",
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "K-4-1",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 4. Fogalomhasználat",
+   "text": "Szövegértelmezés, olvasmányélmény, vélemény fogalmilag pontos előadása; erkölcsi, esztétikai, poétikai, retorikai és stilisztikai fogalmak önálló, helyzetnek megfelelő használata.",
+   "pdfPage": 2,
+   "lessons": [
+    "ir-poetika",
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "K-4-2",
+   "area": "szoveg",
+   "topicRef": "A) Kompetenciák – 4. Fogalomhasználat",
+   "text": "Fogalmak összefüggéseinek és változó jelentésének megértése, példákkal való igazolása; a számon kérhető fogalmak köre a Kerettantervek 5–12. évfolyamos fogalomanyaga.",
+   "pdfPage": 2,
+   "lessons": [
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "NY-1-1",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – A nyelv mint kommunikáció",
+   "text": "A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, szövegek elemzésével; a nyelv szerepe a kommunikációban.",
+   "pdfPage": 3,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-1-2",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – Pragmatika",
+   "text": "A sikeres nyelvhasználat: a társalgás összetevői, beszédaktusok, az együttműködési elv, udvariassági formák.",
+   "pdfPage": 3,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-1-3",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – Nyelvi és vizuális kommunikáció",
+   "text": "A nem nyelvi jelek és kifejezőeszközök (gesztus, mimika, térközszabályozás, tekintet, külső megjelenés, testtartás, csend).",
+   "pdfPage": 3,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-1-4",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – A kommunikáció működése",
+   "text": "Szóbeliség és írásbeliség; a szövegfajták tartalmi-formai jegyeinek kapcsolata a kommunikációs folyamattal; közlésmódok (párbeszéd, történetmondás, levél, üzenet, feljegyzés, köszönés, megszólítás) funkciói.",
+   "pdfPage": 3,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-1-5",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – Személyközi kommunikáció",
+   "text": "Kommunikációs zavar, manipuláció, elvárás és megfelelés a személyközi kommunikációban.",
+   "pdfPage": 4,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-1-6",
+   "area": "nyelv",
+   "topicRef": "1. témakör: Kommunikáció – A tömegkommunikáció",
+   "text": "Üzenetek céljának, szándékának felismerése; tény és vélemény, tájékoztatás és véleményközlés megkülönböztetése; a kommunikáció típusai (személyes, csoportos, nyilvános, tömeg); médiaműfajok; a tömegkommunikáció jellemzői, funkciói, nyelvi és képi eszközei; internetes felületek; a reklám működése és hatása.",
+   "pdfPage": 4,
+   "lessons": [
+    "ny-kommunikacio"
+   ]
+  },
+  {
+   "id": "NY-2-1",
+   "area": "nyelv",
+   "topicRef": "2. témakör: A magyar nyelv története – A nyelv mint történeti képződmény",
+   "text": "Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében.",
+   "pdfPage": 4,
+   "lessons": [
+    "ny-nyelvtortenet"
+   ]
+  },
+  {
+   "id": "NY-2-2",
+   "area": "nyelv",
+   "topicRef": "2. témakör: A magyar nyelv története – A magyar nyelv rokonsága",
+   "text": "A magyar nyelv rokonságára vonatkozó elméletek.",
+   "pdfPage": 4,
+   "lessons": [
+    "ny-nyelvtortenet"
+   ]
+  },
+  {
+   "id": "NY-2-3",
+   "area": "nyelv",
+   "topicRef": "2. témakör: A magyar nyelv története – Nyelvtörténeti korszakok",
+   "text": "A magyar nyelvtörténet fő korszakai; kézírásos és nyomtatott nyelvemlékek (pl. Tihanyi alapítólevél, Halotti beszéd és könyörgés, Ómagyar Mária-siralom); a nyelvújítás lényege és jelentősége példákkal.",
+   "pdfPage": 5,
+   "lessons": [
+    "ny-nyelvtortenet"
+   ]
+  },
+  {
+   "id": "NY-2-4",
+   "area": "nyelv",
+   "topicRef": "2. témakör: A magyar nyelv története – A szókészlet alakulása",
+   "text": "A szókészlet rétegei: ősi örökség, belső keletkezésű szavak, jövevényszók, nemzetközi műveltségszók, idegen szavak.",
+   "pdfPage": 5,
+   "lessons": [
+    "ny-nyelvtortenet"
+   ]
+  },
+  {
+   "id": "NY-3-1",
+   "area": "nyelv",
+   "topicRef": "3. témakör: Ember és nyelvhasználat – Ember és nyelv",
+   "text": "A nyelv és a gondolkodás, a nyelv és a megismerés kapcsolata.",
+   "pdfPage": 5,
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ]
+  },
+  {
+   "id": "NY-3-2",
+   "area": "nyelv",
+   "topicRef": "3. témakör: Ember és nyelvhasználat – Jelek és jelrendszerek",
+   "text": "A nyelv mint jelrendszer; jelek és jelrendszerek a nyelvi és nem nyelvi közlésben.",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ]
+  },
+  {
+   "id": "NY-3-3",
+   "area": "nyelv",
+   "topicRef": "3. témakör: Ember és nyelvhasználat – Nyelvváltozatok",
+   "text": "Anyanyelvünk rétegződése: köznyelvi változatok, csoport- és rétegnyelvek; a nyelvjárások és a nyelvi norma; egynyelvű szótárak.",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ]
+  },
+  {
+   "id": "NY-3-4",
+   "area": "nyelv",
+   "topicRef": "3. témakör: Ember és nyelvhasználat – Nyelv és társadalom",
+   "text": "A hazai nemzetiségek nyelvhasználata; a magyar nyelv helyzete a Kárpát-medencében; nyelvi identitás, nyelvi sokszínűség.",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ]
+  },
+  {
+   "id": "NY-3-5",
+   "area": "nyelv",
+   "topicRef": "3. témakör: Ember és nyelvhasználat – Nyelv és politika, nyelvművelés",
+   "text": "Nyelvi tervezés, nyelvpolitika, nyelvművelés, a nyelvi norma; a mai magyar nyelvművelés.",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-nyelv-tarsadalom"
+   ]
+  },
+  {
+   "id": "NY-4-1",
+   "area": "nyelv",
+   "topicRef": "4. témakör: A nyelvi rendszer – A nyelv mint jelrendszer",
+   "text": "A nyelvi szintek (hang, morféma, szó, szószerkezet, mondat, szöveg).",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-hangtan"
+   ]
+  },
+  {
+   "id": "NY-4-2",
+   "area": "nyelv",
+   "topicRef": "4. témakör: A nyelvi rendszer – Hangtan",
+   "text": "A magán- és mássalhangzók rendszere; a hangkapcsolódási szabályosságok (hangtörvények) típusai és összefüggésük a helyesírással.",
+   "pdfPage": 6,
+   "lessons": [
+    "ny-hangtan",
+    "ny-helyesiras"
+   ]
+  },
+  {
+   "id": "NY-4-3",
+   "area": "nyelv",
+   "topicRef": "4. témakör: A nyelvi rendszer – Alaktan és szótan",
+   "text": "A morfémák, szóelemek szerepe és helyes használata a szóalakban és a szószerkezetekben; a szófaji rendszer: alapszófajok, viszonyszók, mondatszók.",
+   "pdfPage": 7,
+   "lessons": [
+    "ny-alaktan-szofajok"
+   ]
+  },
+  {
+   "id": "NY-4-4",
+   "area": "nyelv",
+   "topicRef": "4. témakör: A nyelvi rendszer – A mondat szintagmatikus szerkezete",
+   "text": "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata.",
+   "pdfPage": 7,
+   "lessons": [
+    "ny-mondattan"
+   ]
+  },
+  {
+   "id": "NY-4-5",
+   "area": "nyelv",
+   "topicRef": "4. témakör: A nyelvi rendszer – Mondattan",
+   "text": "A mondat fogalma; típusai szerkezet és mondatfajta szerint; egyszerű és összetett mondatok felismerése, elemzése szerkezeti vázlattal; helyes mondatszerkesztés.",
+   "pdfPage": 7,
+   "lessons": [
+    "ny-mondattan"
+   ]
+  },
+  {
+   "id": "NY-5-1",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – A szöveg és a kommunikáció",
+   "text": "A szöveg fogalma, jellemzői; szöveg, szövegösszefüggés, beszédhelyzet; a címzett szerepe a szöveg megalkotásában.",
+   "pdfPage": 7,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-5-2",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – A szöveg szóban és írásban",
+   "text": "A szóbeliség és írásbeliség hatása a szövegformálásra; tájékoztató, érvelő, meggyőző, vitázó szövegek egyszerűbb műfajai; szövegfonetikai eszközök és írásjelek kifejező használata.",
+   "pdfPage": 8,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-5-3",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – A szöveg szerkezete és jelentése",
+   "text": "Szöveg és mondat viszonya; szövegtípusok felépítése, egységei (bekezdés, tömb, szakasz); szövegméret; szövegkohézió, témaháló és cím.",
+   "pdfPage": 8,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-5-4",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – Szövegértelmezés",
+   "text": "A szövegértés és szövegfeldolgozás technikái, olvasási típusok és stratégiák; a téma értelmezése mindennapi, ismeretterjesztő és szépirodalmi szövegben; szövegfonetikai eszközök és írásjelek szerepe az értelmezésben.",
+   "pdfPage": 8,
+   "lessons": [
+    "sz-szovegertes",
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-5-5",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – Az intertextualitás",
+   "text": "A szövegköziség és a vendégszöveg jelenségeinek értelmezése irodalmi és nem irodalmi szövegekben.",
+   "pdfPage": 8,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-5-6",
+   "area": "nyelv",
+   "topicRef": "5. témakör: A szöveg – A szövegtípusok",
+   "text": "Szövegtípusok megjelenés, műfaj és nyelvhasználati színtér szerint; digitális és hagyományos, folyamatos és nem folyamatos szövegek; társalgási és írott monologikus közlésmódok; továbbtanuláshoz és munkához szükséges szövegek (önéletrajz, motivációs levél, hivatalos levél, kérvény, alkalmi beszéd); az esszé műfaji jellemzői.",
+   "pdfPage": 8,
+   "lessons": [
+    "ny-szoveg"
+   ]
+  },
+  {
+   "id": "NY-6-1",
+   "area": "nyelv",
+   "topicRef": "6. témakör: A retorika alapjai – A nyilvános beszéd",
+   "text": "A retorika mint a meggyőzés művelete; a beszéd felépítése és megszerkesztése az anyaggyűjtéstől a megszólalásig; kiselőadás és vizsgafelelet felépítése; állásinterjú; a szónoki beszéd fajtái (tanácsadó, törvényszéki, alkalmi).",
+   "pdfPage": 9,
+   "lessons": [
+    "ny-retorika"
+   ]
+  },
+  {
+   "id": "NY-6-2",
+   "area": "nyelv",
+   "topicRef": "6. témakör: A retorika alapjai – Érvelés, megvitatás, vita",
+   "text": "A kulturált vita szabályai, a befolyásolás módszerei; tétel, bizonyítás, cáfolat, érv és ellenérv; az érvelő beszéd felépítése, érvtípusok, az érvek elrendezése; a leggyakoribb érvelési hibák; a hatásos előadásmód eszközei.",
+   "pdfPage": 9,
+   "lessons": [
+    "ny-retorika"
+   ]
+  },
+  {
+   "id": "NY-7-1",
+   "area": "nyelv",
+   "topicRef": "7. témakör: Stílus és jelentés – Szóhasználat és stílus",
+   "text": "Stílus és jelentés a mindennapi, a szakmai és a szépirodalmi nyelvhasználatban; stílusárnyalatok (neutrális, gúnyos, patetikus, népies, familiáris, archaikus, bizalmas, választékos) felismerése, hatásuk; alkalmi és állandó stílusérték, stílushatás.",
+   "pdfPage": 10,
+   "lessons": [
+    "ny-stilus"
+   ]
+  },
+  {
+   "id": "NY-7-2",
+   "area": "nyelv",
+   "topicRef": "7. témakör: Stílus és jelentés – A szójelentés",
+   "text": "A nyelvi szintek stílusértéke; a szójelentés szerkezete; egy- és többjelentésű szó, homonima, szinonima, hasonló alakú szópár, ellentétes jelentés; egy- és kétnyelvű szótárak használata.",
+   "pdfPage": 10,
+   "lessons": [
+    "ny-stilus"
+   ]
+  },
+  {
+   "id": "NY-7-3",
+   "area": "nyelv",
+   "topicRef": "7. témakör: Stílus és jelentés – Stíluseszközök",
+   "text": "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok.",
+   "pdfPage": 11,
+   "lessons": [
+    "ny-stiluseszkozok"
+   ]
+  },
+  {
+   "id": "NY-7-4",
+   "area": "nyelv",
+   "topicRef": "7. témakör: Stílus és jelentés – Stílusréteg, stílusváltozat",
+   "text": "A stílusrétegek felismerése és elemzése: társalgási, tudományos és szakmai, közéleti és hivatalos, publicisztikai stílus (tipográfia, képi világ közlésértéke).",
+   "pdfPage": 11,
+   "lessons": [
+    "ny-stilus"
+   ]
+  },
+  {
+   "id": "NY-8-1",
+   "area": "nyelv",
+   "topicRef": "8. témakör: Digitális kommunikáció – Ismérvek",
+   "text": "A digitális kommunikáció jellemzői, szövegtípusai, az új digitális nyelv.",
+   "pdfPage": 11,
+   "lessons": [
+    "ny-digitalis"
+   ]
+  },
+  {
+   "id": "NY-8-2",
+   "area": "nyelv",
+   "topicRef": "8. témakör: Digitális kommunikáció – Társadalmi aspektusok",
+   "text": "Az információs társadalom hatása a nyelvhasználatra (szövegszerkesztés, internetes kommunikáció, e-mail); az új „szóbeliség” (chat) jelenségei.",
+   "pdfPage": 12,
+   "lessons": [
+    "ny-digitalis"
+   ]
+  },
+  {
+   "id": "NY-8-3",
+   "area": "nyelv",
+   "topicRef": "8. témakör: Digitális kommunikáció – Digitális szövegtípusok",
+   "text": "Digitális és hagyományos, folyamatos és nem folyamatos szövegek jellemzői.",
+   "pdfPage": 12,
+   "lessons": [
+    "ny-digitalis"
+   ]
+  },
+  {
+   "id": "NY-8-4",
+   "area": "nyelv",
+   "topicRef": "8. témakör: Digitális kommunikáció – Digitális szemléltetés",
+   "text": "Az előadás szemléltetésének módjai (bemutatás, prezentáció).",
+   "pdfPage": 12,
+   "lessons": [
+    "ny-digitalis"
+   ]
+  },
+  {
+   "id": "NY-8-5",
+   "area": "nyelv",
+   "topicRef": "8. témakör: Digitális kommunikáció – Elektronikus írásbeliség, média",
+   "text": "Internetes és írott szövegek összevetése; internetes adatkeresés, források megbízhatósága; információk összevetése, következtetés, pontos és etikus hivatkozás; hagyományos és új médiumok (honlap, blog, vlog, közösségi platformok) és társadalmi hatásuk.",
+   "pdfPage": 12,
+   "lessons": [
+    "ny-digitalis"
+   ]
+  },
+  {
+   "id": "IR-1-ady",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Ady Endre – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-ady"
+   ]
+  },
+  {
+   "id": "IR-1-arany",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Arany János – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-arany"
+   ]
+  },
+  {
+   "id": "IR-1-babits",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Babits Mihály – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-babits"
+   ]
+  },
+  {
+   "id": "IR-1-herczeg",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Herczeg Ferenc – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-herczeg"
+   ]
+  },
+  {
+   "id": "IR-1-jokai",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Jókai Mór – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-jokai"
+   ]
+  },
+  {
+   "id": "IR-1-jozsef-attila",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: József Attila – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-jozsef-attila"
+   ]
+  },
+  {
+   "id": "IR-1-kosztolanyi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Kosztolányi Dezső – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-kosztolanyi"
+   ]
+  },
+  {
+   "id": "IR-1-mikszath",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Mikszáth Kálmán – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-mikszath"
+   ]
+  },
+  {
+   "id": "IR-1-petofi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Petőfi Sándor – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-petofi"
+   ]
+  },
+  {
+   "id": "IR-1-vorosmarty",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Kötelező szerző: Vörösmarty Mihály – életmű-szintű ismeret a témakör általános követelményei szerint.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-vorosmarty"
+   ]
+  },
+  {
+   "id": "IR-1-alt-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "A főbb művek szövegismeretre épülő értelmezése; kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek elhelyezése az életműben és a korszakban.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-vorosmarty",
+    "ir-petofi",
+    "ir-arany",
+    "ir-jokai",
+    "ir-mikszath",
+    "ir-ady",
+    "ir-babits",
+    "ir-kosztolanyi",
+    "ir-herczeg",
+    "ir-jozsef-attila",
+    "sz-temakifejto-eletmu"
+   ]
+  },
+  {
+   "id": "IR-1-alt-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Az életmű jellemzőinek bemutatása néhány lírai és/vagy egy–három epikai, drámai mű értelmezésével (korstílus, téma, műfaj, kompozíció, motívumok, jelentésrétegek, világlátás).",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-vorosmarty",
+    "ir-petofi",
+    "ir-arany",
+    "ir-jokai",
+    "ir-mikszath",
+    "ir-ady",
+    "ir-babits",
+    "ir-kosztolanyi",
+    "ir-herczeg",
+    "ir-jozsef-attila"
+   ]
+  },
+  {
+   "id": "IR-1-alt-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Műrészletek értelmezése; memoriterek szöveghű és kifejező előadása.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-vorosmarty",
+    "ir-petofi",
+    "ir-arany",
+    "ir-jokai",
+    "ir-mikszath",
+    "ir-ady",
+    "ir-babits",
+    "ir-kosztolanyi",
+    "ir-herczeg",
+    "ir-jozsef-attila",
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "IR-1-alt-4",
+   "area": "irodalom",
+   "topicRef": "2.1 / 1. témakör: Életművek a magyar irodalomból – kötelező szerzők",
+   "text": "Művekről szóló olvasatok, vélemények megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései.",
+   "pdfPage": 13,
+   "lessons": [
+    "ir-vorosmarty",
+    "ir-petofi",
+    "ir-arany",
+    "ir-jokai",
+    "ir-mikszath",
+    "ir-ady",
+    "ir-babits",
+    "ir-kosztolanyi",
+    "ir-herczeg",
+    "ir-jozsef-attila"
+   ]
+  },
+  {
+   "id": "IR-2-janus",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható szerző: Janus Pannonius.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-balassi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható szerző: Balassi Bálint.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-zrinyi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható szerző: Zrínyi Miklós.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-mikes",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható szerző: Mikes Kelemen.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-csokonai",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható szerző: Csokonai Vitéz Mihály.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-csokonai"
+   ]
+  },
+  {
+   "id": "IR-2-reformacio-vallasos",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható korszak: a reformáció vallásos irodalma, az anyanyelvű kultúra születése.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-reformacio-vilagi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható korszak: a reformáció világi irodalma.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-barokk",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható korszak: a barokk irodalma.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-kuruc",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Választható korszak: népszerű világi költészet a 17–18. században, a kuruc kor lírája.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar"
+   ]
+  },
+  {
+   "id": "IR-2-alt-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Az életmű (korszak) néhány jellemzőjének bemutatása néhány lírai és/vagy egy–három epikai, drámai mű értelmezésével (korstílus, téma, műfaj, kompozíció, motívumok, világlátás).",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar",
+    "ir-csokonai"
+   ]
+  },
+  {
+   "id": "IR-2-alt-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "A világlátás és a kifejezésmód sajátosságainak bemutatása egy-két mű lényegre törő értelmezésével; műrészletek értelmezése.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar",
+    "ir-csokonai"
+   ]
+  },
+  {
+   "id": "IR-2-alt-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 2. témakör: Régi magyar irodalom a 18. század végéig – választható szerzők, korszakok",
+   "text": "Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-regi-magyar",
+    "ir-csokonai"
+   ]
+  },
+  {
+   "id": "IR-3-berzsenyi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Berzsenyi Dániel.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-berzsenyi-kolcsey"
+   ]
+  },
+  {
+   "id": "IR-3-gardonyi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Gárdonyi Géza.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-realizmus"
+   ]
+  },
+  {
+   "id": "IR-3-illyes",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Illyés Gyula.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-lira-20"
+   ]
+  },
+  {
+   "id": "IR-3-juhasz",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Juhász Gyula.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-nyugat"
+   ]
+  },
+  {
+   "id": "IR-3-karinthy",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Karinthy Frigyes.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-nyugat"
+   ]
+  },
+  {
+   "id": "IR-3-kolcsey",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Kölcsey Ferenc.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-berzsenyi-kolcsey"
+   ]
+  },
+  {
+   "id": "IR-3-krudy",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Krúdy Gyula.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-proza-20"
+   ]
+  },
+  {
+   "id": "IR-3-marai",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Márai Sándor.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-proza-20"
+   ]
+  },
+  {
+   "id": "IR-3-moricz",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Móricz Zsigmond.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-proza-20"
+   ]
+  },
+  {
+   "id": "IR-3-nagy-laszlo",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Nagy László.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-orkeny",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Örkény István.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-pilinszky",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Pilinszky János.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-radnoti",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Radnóti Miklós.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-lira-20"
+   ]
+  },
+  {
+   "id": "IR-3-szabo-lorinc",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Szabó Lőrinc.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-lira-20"
+   ]
+  },
+  {
+   "id": "IR-3-szabo-magda",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Szabó Magda.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-toth-arpad",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Tóth Árpád.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-nyugat"
+   ]
+  },
+  {
+   "id": "IR-3-weores",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Választható szerző: Weöres Sándor.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-bovitheto",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "A lista egy, a felsoroltakhoz hasonló jelentőségű szerzővel bővíthető.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-alt-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Az életmű (korszak) néhány jellemzőjének bemutatása néhány lírai és/vagy egy–három epikai, drámai mű értelmezésével (korstílus, téma, műfaj, kompozíció, motívumok, világlátás).",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-berzsenyi-kolcsey",
+    "ir-realizmus",
+    "ir-nyugat",
+    "ir-proza-20",
+    "ir-lira-20",
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-alt-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "A világlátás és a kifejezésmód sajátosságainak bemutatása egy-két mű lényegre törő értelmezésével; műrészletek értelmezése.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-berzsenyi-kolcsey",
+    "ir-realizmus",
+    "ir-nyugat",
+    "ir-proza-20",
+    "ir-lira-20",
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-3-alt-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 3. témakör: Portrék, metszetek, látásmódok a 19–20. század magyar irodalmából – választható szerzők",
+   "text": "Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései.",
+   "pdfPage": 14,
+   "lessons": [
+    "ir-berzsenyi-kolcsey",
+    "ir-realizmus",
+    "ir-nyugat",
+    "ir-proza-20",
+    "ir-lira-20",
+    "ir-masodik-felszazad"
+   ]
+  },
+  {
+   "id": "IR-4-aprily",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Áprily Lajos.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-dsida",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Dsida Jenő.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-gion",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Gion Nándor.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-kanyadi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Kányádi Sándor.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-kovacs-vilmos",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Kovács Vilmos.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-remenyik",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Reményik Sándor.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-suto",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Sütő András.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-tamasi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Tamási Áron.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-wass",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Választható szerző: Wass Albert.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-bovitheto",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "A lista egy, a felsoroltakhoz hasonló jelentőségű szerzővel bővíthető.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-alt-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Az életmű (korszak) néhány jellemzőjének bemutatása néhány lírai és/vagy egy–három epikai, drámai mű értelmezésével (korstílus, téma, műfaj, kompozíció, motívumok, világlátás).",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-alt-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "A világlátás és a kifejezésmód sajátosságainak bemutatása egy-két mű lényegre törő értelmezésével; műrészletek értelmezése.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-4-alt-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 4. témakör: Metszetek a 20. századi délvidéki, erdélyi, felvidéki és kárpátaljai irodalomból",
+   "text": "Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései.",
+   "pdfPage": 15,
+   "lessons": [
+    "ir-hataron-tul"
+   ]
+  },
+  {
+   "id": "IR-5-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 5. témakör: Művek a kortárs magyar irodalomból",
+   "text": "Kortárs mű: a vizsgát megelőző utolsó harminc évben írt, bemutatott vagy megjelent alkotás; legalább egy szerző néhány lírai, drámai vagy epikai művének értelmezése.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-kortars"
+   ]
+  },
+  {
+   "id": "IR-5-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 5. témakör: Művek a kortárs magyar irodalomból",
+   "text": "A kortárs mű(vek) világlátásának és kifejezésmódjának bemutatása lényegre törő értelmezéssel; műrészletek értelmezése; memoriter; olvasatok, vélemények megértése.",
+   "pdfPage": 16,
+   "lessons": [
+    "ir-kortars"
+   ]
+  },
+  {
+   "id": "IR-5-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 5. témakör: Művek a kortárs magyar irodalomból",
+   "text": "A kortárs művekben felvetett etikai, történeti, lélektani vagy társadalmi kérdések.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-kortars"
+   ]
+  },
+  {
+   "id": "IR-6-antik-biblia",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "Az európai irodalom alapvető hagyományai: az antikvitás és a Biblia (műfajok, témák, motívumok, hőstípusok).",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-antik-biblia"
+   ]
+  },
+  {
+   "id": "IR-6-romantika",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "Választható világirodalmi korszak: a romantika.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-romantika"
+   ]
+  },
+  {
+   "id": "IR-6-realizmus",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "Választható világirodalmi korszak: a realizmus.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-realizmus"
+   ]
+  },
+  {
+   "id": "IR-6-modernseg",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "Választható világirodalmi korszak: a századfordulós modernség a szimbolizmustól az avantgárdig.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-vilag-modern"
+   ]
+  },
+  {
+   "id": "IR-6-20-szazad",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "Választható világirodalmi korszak: a 20. század.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-vilag-modern"
+   ]
+  },
+  {
+   "id": "IR-6-alt",
+   "area": "irodalom",
+   "topicRef": "2.1 / 6. témakör: Művek a világirodalomból",
+   "text": "A választott korszak jellemzőinek és egy-két kiemelkedő alkotásának bemutatása; világlátás és kifejezésmód; műrészletek értelmezése; a művek etikai, történeti, gondolati, filozófiai kérdései.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-antik-biblia",
+    "ir-romantika",
+    "ir-realizmus",
+    "ir-vilag-modern"
+   ]
+  },
+  {
+   "id": "IR-7-szophoklesz",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Szophoklész egy műve.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-drama-vilag"
+   ]
+  },
+  {
+   "id": "IR-7-shakespeare",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Shakespeare egy műve.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-drama-vilag"
+   ]
+  },
+  {
+   "id": "IR-7-moliere",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Molière egy műve.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-drama-vilag"
+   ]
+  },
+  {
+   "id": "IR-7-katona",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Katona József: Bánk bán.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-madach",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Madách Imre: Az ember tragédiája.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-ibsen-csehov",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Egy 19. századi dráma (Ibsen vagy Csehov).",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-vilag"
+   ]
+  },
+  {
+   "id": "IR-7-orkeny",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Örkény István egy drámája.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-20-magyar",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Egy 20. századi magyar dráma.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-alt-1",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "A dráma világlátásának és kifejezésmódjának bemutatása lényegre törő értelmezéssel; drámarészletek értelmezése.",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-drama-vilag",
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-alt-2",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "Színház és dráma az adott mű korában (színháztörténeti háttér).",
+   "pdfPage": 17,
+   "lessons": [
+    "ir-drama-vilag",
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-7-alt-3",
+   "area": "irodalom",
+   "topicRef": "2.1 / 7. témakör: Színház és dráma",
+   "text": "A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-drama-vilag",
+    "ir-drama-magyar"
+   ]
+  },
+  {
+   "id": "IR-8-nepkolteszet",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: a népköltészet.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-adaptacio",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: az irodalom filmen, televízióban, rádióban, dalszövegben, digitális közlésben – az adaptáció.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-gyermek-ifjusagi",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: a gyermek- és ifjúsági irodalom.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-szorakoztato",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: a szórakoztató irodalom hatáskeltő eszközei (értékvilág, kalandosság, csattanó, szójáték).",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-mufajok",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: egy-két tipikus műfaj (útirajz, detektívregény, kalandregény, képregény, sci-fi, humoros irodalom, dalszöveg, sanzon, vicc, reklámvers, sms-vers) jellemzői.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-mitosz-kultusz",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Határterület: mítosz, mese és kultusz; film- és könyvsikerek, divatjelenségek korunk kultúrájában.",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-regio-hagyomany",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Regionális irodalom: egy régió, tájegység, település irodalmi hagyományai (nemzetiségi, etnikai kisebbségek irodalma, folklór).",
+   "pdfPage": 18,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-8-regio-szerzok",
+   "area": "irodalom",
+   "topicRef": "2.1 / 8. témakör: Az irodalom határterületei VAGY Regionális irodalom",
+   "text": "Regionális irodalom: tájhoz, településhez kötődő szerzők; tájak, régiók, társadalmi problémák megjelenítése irodalmi művekben.",
+   "pdfPage": 19,
+   "lessons": [
+    "ir-hatarterulet"
+   ]
+  },
+  {
+   "id": "IR-22-motivum-1",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Témák, motívumok, toposzok",
+   "text": "Szépirodalmi művek gondolati, tematikus, motivikus egyezéseinek és különbségeinek összevetése.",
+   "pdfPage": 19,
+   "lessons": [
+    "sz-temakifejto-motivum"
+   ]
+  },
+  {
+   "id": "IR-22-motivum-2",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Témák, motívumok, toposzok",
+   "text": "Témák, motívumok, toposzok változatainak felismerése, értelmezése (pl. hegy, kert, sziget, út, évszakok, alászállás, felnőtté válás, bűn és bűnhődés, vándorlás, háború, Trianon, holokauszt, diktatúrák, elidegenedés).",
+   "pdfPage": 19,
+   "lessons": [
+    "ir-antik-biblia",
+    "sz-temakifejto-motivum"
+   ]
+  },
+  {
+   "id": "IR-22-mufaj-1",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Műfajok, poétika",
+   "text": "Műnemek és műfajok felismerése.",
+   "pdfPage": 19,
+   "lessons": [
+    "ir-poetika",
+    "sz-temakifejto-eletmu"
+   ]
+  },
+  {
+   "id": "IR-22-mufaj-2",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Műfajok, poétika",
+   "text": "Alapvető versformák felismerése; a kerettanterv törzsanyagában szereplő verstani ismeretek.",
+   "pdfPage": 19,
+   "lessons": [
+    "ir-poetika"
+   ]
+  },
+  {
+   "id": "IR-22-mufaj-3",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Műfajok, poétika",
+   "text": "Poétikai fogalmak alkalmazása művek bemutatásában, értelmezésében.",
+   "pdfPage": 19,
+   "lessons": [
+    "ir-poetika",
+    "sz-muertelmezo-lira"
+   ]
+  },
+  {
+   "id": "IR-22-korszak",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Korszakok, stílustörténet",
+   "text": "A kifejezésmód és a világlátás változása a különböző korszakokban a középkortól napjainkig.",
+   "pdfPage": 20,
+   "lessons": [
+    "ir-vilag-kozepkor-felvilagosodas",
+    "ir-romantika",
+    "ir-realizmus",
+    "ir-vilag-modern"
+   ]
+  },
+  {
+   "id": "IR-22-irtort",
+   "area": "irodalom",
+   "topicRef": "2.2 Értelmezési szintek, megközelítések – Irodalomtörténet",
+   "text": "A magyar irodalom- és művelődéstörténet főbb korszakainak néhány jellemzője.",
+   "pdfPage": 20,
+   "lessons": [
+    "ir-regi-magyar",
+    "ir-romantika",
+    "ir-nyugat"
+   ]
+  },
+  {
+   "id": "VL-reszek",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – A vizsga részei",
+   "text": "Középszinten az írásbeli 240 perc/100 pont (I. feladatlap 90 perc, 40+20 pont; II. feladatlap 150 perc, 40 pont), a szóbeli 15 perc/50 pont; helyesírás legfeljebb −8, íráskép legfeljebb −2 pont.",
+   "pdfPage": 22,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "VL-segedeszkoz",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Segédeszközök",
+   "text": "Írásbelin nyomtatott helyesírási szótár (teremenként 4 példány), a II. feladatlaphoz irodalmi szöveggyűjtemény (9–12. évf.) mindenkinek; az I. feladatlaphoz szöveggyűjtemény nem használható. Szóbelin szöveggyűjtemény és a tételhez illő nyomtatott ismerethordozó.",
+   "pdfPage": 21,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "VL-I-szovegertes",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – I. feladatlap: szövegértési-nyelvi feladatsor",
+   "text": "Egy vagy két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg; kérdések: azonosítás, értelmezés, összefüggések (grammatikai, stilisztikai, cím–szöveg), kommunikatív és műfaji jellemzők, szerkezet, a szöveg visszaépítése (vázlat, kivonat, fürtábra, tömörítés); néhány nyelvi feladat.",
+   "pdfPage": 24,
+   "lessons": [
+    "sz-szovegertes"
+   ]
+  },
+  {
+   "id": "VL-I-irodalmi",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – I. feladatlap: irodalmi feladatlap",
+   "text": "20 pontos, 4–6 kérdés- vagy feladatcsoportból álló feladatlap: korstílusok, stílusjegyek, műnemi-műfaji tájékozottság, verstan (felismerés szintjén), kötelező memoriterek, műismeret, a szöveg megalkotottságának eszközei; feladattípusok pl. táblázat, igaz-hamis, sorrend, párosítás, kiegészítés.",
+   "pdfPage": 24,
+   "lessons": [
+    "ir-poetika"
+   ]
+  },
+  {
+   "id": "VL-II-valasztas",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – II. feladatlap: választás",
+   "text": "A II. feladatlapon két feladat közül kell választani (A: műértelmező szöveg, B: témakifejtő dolgozat/esszé); a választást jelölni kell, az elvetett kidolgozást át kell húzni, különben a sorrendben első számít; a feladattal nem azonosítható dolgozat nem értékelhető.",
+   "pdfPage": 23,
+   "lessons": [
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "VL-II-muertelmezo",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – II. feladatlap: A) műértelmező szöveg",
+   "text": "Egy mű vagy műrészlet problémaközpontú, értelmező bemutatása adott szempontok szerint, 500–800 szóban; bázisszöveg lehet lírai mű, szépprózai mű vagy részlet, drámarészlet a magyar irodalom bármely korszakából; a szerző ismerete, részletnél a teljes mű ismerete nem elvárás.",
+   "pdfPage": 25,
+   "lessons": [
+    "sz-muertelmezo-lira",
+    "sz-muertelmezo-epika"
+   ]
+  },
+  {
+   "id": "VL-II-temakifejto",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – II. feladatlap: B) témakifejtő dolgozat/esszé",
+   "text": "Témakifejtő dolgozat vagy esszé írása irodalmi témakörben, irodalmi művekhez kötődően, 500–800 szóban.",
+   "pdfPage": 25,
+   "lessons": [
+    "sz-temakifejto-motivum",
+    "sz-temakifejto-eletmu"
+   ]
+  },
+  {
+   "id": "VL-irasbeli-ertekeles",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Az írásbeli értékelése",
+   "text": "Értékelés központi javítási-értékelési útmutató alapján: szövegértési-nyelvi 40, irodalmi 20, szövegalkotás 40 pont (tartalmi minőség 30, nyelvi minőség 10 = szövegszerkezet 5 + nyelvi igényesség 5); helyesírás (súlyos, enyhe hibák, központozás) −8, íráskép −2; a vizsgázó eltérő véleménye megengedett.",
+   "pdfPage": 25,
+   "lessons": [
+    "ny-helyesiras",
+    "sz-szovegalkotas-alapjai"
+   ]
+  },
+  {
+   "id": "VL-szobeli-altalanos",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Szóbeli vizsga: általános szabályok",
+   "text": "A szóbeli egy nyelvi és egy irodalmi tétel feladatának megoldása és kifejtése; 20 nyelvi és 20 irodalmi tétel külön tételsorban; a témakör- és tételcímek nyilvánosak, a feladatok nem; évente tételsoronként legalább 3 tétel változik.",
+   "pdfPage": 26,
+   "lessons": [
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "VL-szobeli-nyelv",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Szóbeli: magyar nyelvi tételsor",
+   "text": "A nyelvi tételsorban az 1–7. témakörhöz legalább 2, a 8.-hoz 1 tétel tartozik, egy témakörben legfeljebb 4; a feladat egy szövegből/dokumentumból és utasításból áll, és egy nyelvi, kommunikációs jelenségre kérdez rá.",
+   "pdfPage": 26,
+   "lessons": [
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "VL-szobeli-irodalom",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Szóbeli: irodalmi tételsor",
+   "text": "Az irodalmi tételsor kötött eloszlású (10 kötelező szerző, 1 régi magyar, 2 választható 19–20. századi, 1 határon túli, 1 kortárs, 2 világirodalmi, 2 dráma – 1 magyar és 1 világirodalmi –, 1 határterületi/regionális); a feladat kiemelt szempontot és konkrét műveket jelöl meg; lehetnek korokat összekötő tételek; ugyanaz a mű két tételben nem szerepelhet.",
+   "pdfPage": 27,
+   "lessons": [
+    "sz-szobeli"
+   ]
+  },
+  {
+   "id": "VL-szobeli-ertekeles",
+   "area": "szoveg",
+   "topicRef": "C) Vizsgaleírás – középszint – Szóbeli: értékelés",
+   "text": "Szóbeli 50 pont: irodalom tartalmi minősége 25, nyelv tartalmi minősége 15, a két felelet nyelvi minősége együtt 10 pont; tartalmi és nyelvi értékelési kritériumok szerint.",
+   "pdfPage": 28,
+   "lessons": [
+    "sz-szobeli"
+   ]
+  }
+ ],
+ "oral": {
+  "source": "Az iskola 2027-es szóbeli tételsora (a feltöltött tételcímek alapján)",
+  "year": 2027,
+  "nyelv": [
+   {
+    "n": 1,
+    "topicRef": "Kommunikáció",
+    "title": "A kommunikációs folyamat tényezői és funkciói"
+   },
+   {
+    "n": 2,
+    "topicRef": "Kommunikáció",
+    "title": "Nyelvi és vizuális kommunikáció – a kommunikáció nem nyelvi formái"
+   },
+   {
+    "n": 3,
+    "topicRef": "A magyar nyelv története",
+    "title": "A magyar nyelv rokonsága és a rokonság bizonyítékai"
+   },
+   {
+    "n": 4,
+    "topicRef": "A magyar nyelv története",
+    "title": "A nyelvtörténet forrásai: kézírásos és nyomtatott nyelvemlékek"
+   },
+   {
+    "n": 5,
+    "topicRef": "A magyar nyelv története",
+    "title": "A nyelvújítás jelentősége és szóalkotási módjai"
+   },
+   {
+    "n": 6,
+    "topicRef": "Ember és nyelvhasználat",
+    "title": "A nyelv mint jelrendszer; nyelvtípusok"
+   },
+   {
+    "n": 7,
+    "topicRef": "Ember és nyelvhasználat",
+    "title": "Társadalmi nyelvváltozatok és a norma"
+   },
+   {
+    "n": 8,
+    "topicRef": "Ember és nyelvhasználat",
+    "title": "A mai magyar nyelvművelés kérdései és feladatai"
+   },
+   {
+    "n": 9,
+    "topicRef": "A nyelvi rendszer",
+    "title": "A hangkapcsolódási szabályosságok és a helyesírás"
+   },
+   {
+    "n": 10,
+    "topicRef": "A nyelvi rendszer",
+    "title": "A szófaji rendszer"
+   },
+   {
+    "n": 11,
+    "topicRef": "A nyelvi rendszer",
+    "title": "Állandósult szókapcsolatok a társalgási nyelvben"
+   },
+   {
+    "n": 12,
+    "topicRef": "A nyelvi rendszer",
+    "title": "Az egyszerű mondat szószerkezetei"
+   },
+   {
+    "n": 13,
+    "topicRef": "A szöveg",
+    "title": "A szövegösszefüggés jelentésbeli kapcsolóelemei"
+   },
+   {
+    "n": 14,
+    "topicRef": "Kommunikáció",
+    "title": "A szóbeliség és az írásbeliség hatása a szövegformálásra"
+   },
+   {
+    "n": 15,
+    "topicRef": "A retorika alapjai",
+    "title": "A nyilvános beszéd – a beszéd felépítése, a szónoklat szerkesztésének lépései"
+   },
+   {
+    "n": 16,
+    "topicRef": "A retorika alapjai",
+    "title": "Az érv felépítése és típusai; érv és ellenérv"
+   },
+   {
+    "n": 17,
+    "topicRef": "A retorika alapjai",
+    "title": "Szóbeli retorikai műfajok: hozzászólás, felszólalás, kiselőadás"
+   },
+   {
+    "n": 18,
+    "topicRef": "Stílus és jelentés",
+    "title": "A tudományos stílus ismérvei"
+   },
+   {
+    "n": 19,
+    "topicRef": "Stílus és jelentés",
+    "title": "A szóképek szerepe a köznyelvi és az irodalmi szövegekben"
+   },
+   {
+    "n": 20,
+    "topicRef": "Digitális kommunikáció",
+    "title": "Digitális kommunikáció: jellemzők, szövegtípusok, az új digitális nyelv"
+   }
+  ],
+  "irodalom": [
+   {
+    "n": 1,
+    "topicRef": "Életművek – Vörösmarty Mihály",
+    "title": "Haza és emberiség Vörösmarty Mihály reformkori lírájában"
+   },
+   {
+    "n": 2,
+    "topicRef": "Életművek – Petőfi Sándor",
+    "title": "Petőfi Sándor tájköltészete"
+   },
+   {
+    "n": 3,
+    "topicRef": "Életművek – Arany János",
+    "title": "Arany János epikus költészete – a Toldi és a Toldi estéje"
+   },
+   {
+    "n": 4,
+    "topicRef": "Életművek – Jókai Mór",
+    "title": "Romantika és realizmus Jókai Mór Az arany ember című művében"
+   },
+   {
+    "n": 5,
+    "topicRef": "Életművek – Mikszáth Kálmán",
+    "title": "Női alakok Mikszáth Kálmán A jó palócok című kötetében"
+   },
+   {
+    "n": 6,
+    "topicRef": "Életművek – Herczeg Ferenc",
+    "title": "Herczeg Ferenc, a publicista"
+   },
+   {
+    "n": 7,
+    "topicRef": "Életművek – Ady Endre",
+    "title": "Ady Endre szerelmi költészete"
+   },
+   {
+    "n": 8,
+    "topicRef": "Életművek – Babits Mihály",
+    "title": "Babits Mihály Jónás könyve és Jónás imája elemzése"
+   },
+   {
+    "n": 9,
+    "topicRef": "Életművek – Kosztolányi Dezső",
+    "title": "Kosztolányi Édes Anna című regényének világa"
+   },
+   {
+    "n": 10,
+    "topicRef": "Életművek – József Attila",
+    "title": "József Attila nagy gondolati költeményei"
+   },
+   {
+    "n": 11,
+    "topicRef": "Választható szerzők a régi magyar irodalomból – Csokonai",
+    "title": "A stílusirányzatok sokfélesége Csokonai Vitéz Mihály költészetében"
+   },
+   {
+    "n": 12,
+    "topicRef": "Választható szerzők: Portrék, metszetek, látásmódok – Móricz Zsigmond",
+    "title": "Társadalmi problémák megjelenítése Móricz Zsigmond Úri muri című regényében"
+   },
+   {
+    "n": 13,
+    "topicRef": "Választható szerzők: Portrék, metszetek, látásmódok – Radnóti Miklós",
+    "title": "Antik hagyományok továbbélése Radnóti Miklós költészetében"
+   },
+   {
+    "n": 14,
+    "topicRef": "Metszetek a 20. századi erdélyi irodalomból – Dsida Jenő",
+    "title": "Dsida Jenő életművének jellemzői néhány lírai mű bemutatásával"
+   },
+   {
+    "n": 15,
+    "topicRef": "Művek a kortárs magyar irodalomból – Grecsó Krisztián",
+    "title": "Egy szabadon választott novella értelmezése Grecsó Krisztián Harminc év napsütés c. kötetéből"
+   },
+   {
+    "n": 16,
+    "topicRef": "Művek a világirodalomból – A homéroszi eposzok",
+    "title": "A homéroszi eposzok világképe és embereszménye"
+   },
+   {
+    "n": 17,
+    "topicRef": "Művek a világirodalomból – Az orosz realizmus",
+    "title": "A felesleges ember típusa Tolsztoj Ivan Iljics halála című kisregényében"
+   },
+   {
+    "n": 18,
+    "topicRef": "Színház és dráma – Shakespeare",
+    "title": "A reneszánsz dráma jellegzetességei Shakespeare Rómeó és Júlia című tragédiájában"
+   },
+   {
+    "n": 19,
+    "topicRef": "Színház és dráma – Madách Imre",
+    "title": "Madách Imre: Az ember tragédiája című drámai költemény szerkezeti sajátosságai"
+   },
+   {
+    "n": 20,
+    "topicRef": "Regionális irodalom",
+    "title": "Eger megjelenése az irodalomban"
+   }
+  ]
+ },
+ "notes": [
+  "FORRÁS: minden adat a src/pdf/magy_nyelv_es_irod_2024_e.pdf-ből (36 oldal) származik; a pdfPage a PDF fizikai oldalszáma (a szövegfájl lapdobás-jelei alapján). A dokumentum fejléce: közzététel 2021. július 16., alkalmazás kezdő dátuma 2022. január 1. (1. o.). Csak a középszint oszlop került be; az emelt szintű pontokat és a 29–36. oldali emelt vizsgaleírást kihagytam.",
+  "ÍRÁSBELI – ÖSSZESEN: középszinten 240 perc, 100 pont (21. o. táblázat; 22. o.).",
+  "ÍRÁSBELI – I. FELADATLAP: 90 perc; szövegértési-nyelvi feladatsor 40 pont + irodalmi feladatlap 20 pont = 60 pont (22. o. táblázat: „90 perc … 40+20 pont”; 23. o.; pontösszesítés 25. o.). A 90 perc leteltével az I. feladatlapot beszedik; az I. feladatlaphoz szöveggyűjtemény NEM használható (23. o.). A szövegértési szöveg egy vagy két összefüggő, 800–1000 szavas ismeretterjesztő vagy publicisztikai szöveg (24. o.). Az irodalmi feladatlap 20 pont, 4–6 kérdés- vagy feladatcsoport köré szerveződik (24. o.). A 2024–2026-os feladatlapok „Fontos tudnivalók” része 60 perc – 30 perc időmegosztást javasol (ez a feladatlapon áll, nem a vizsgaleírásban).",
+  "ÍRÁSBELI – II. FELADATLAP: 150 perc, 40 pont (22–23. o.); terjedelem 500–800 szó (25. o.). Választás: A) műértelmező szövegalkotás – egy mű vagy műrészlet problémaközpontú, értelmező bemutatása; B) témakifejtő dolgozat/esszé irodalmi témakörben (23. o., 25. o.). Az A) bázisszövege lírai mű, szépprózai mű/részlet vagy drámarészlet lehet a magyar irodalom bármely korszakából; a szerző ismerete és részletnél a teljes mű ismerete nem elvárás (25. o.). Pontozás: tartalmi minőség 30 pont, nyelvi minőség 10 pont (szövegszerkezet 5 + nyelvi igényesség 5) (25. o.). Helyesírás: legfeljebb −8 pont, íráskép: legfeljebb −2 pont (22. o., 25. o.). A választást jelölni kell; az elvetett kidolgozást át kell húzni, különben a feladatlap sorrendjében első számít (23. o.).",
+  "ÍRÁSBELI SEGÉDESZKÖZÖK: a vizsgázó semmit nem hoz; a vizsgaszervező nyomtatott helyesírási szótárt (tantermenként 4 példány) biztosít az I. és II. részhez, a II. feladatlaphoz pedig a tankönyvjegyzékben szereplő irodalmi szöveggyűjteményt (9–12. évf.) minden vizsgázónak (21. o., 23. o.).",
+  "SZÓBELI: 15 perc, 50 pont (21–22. o.); egy magyar nyelvi és egy irodalmi tétel kifejtése (22. o., 26. o.). Pontok: irodalom tartalmi minősége 25, magyar nyelv tartalmi minősége 15, a két felelet nyelvi minősége együtt 10 pont = 50 (22. o., 28. o.). Tartalmi kritériumok: irodalmi, nyelvi, kulturális tájékozottság; tárgyi tudás; szövegismeret, szövegértés; feladatmegoldó képesség; gondolatgazdagság; önálló vélemény; a feladat kifejtettsége. Nyelvi kritériumok: rendszerezés, lényegkiemelés; logikus gondolatmenet; világos, tagolt szöveg- és mondatszerkesztés; megfelelő szókincs; érthető előadásmód (28. o.).",
+  "SZÓBELI SEGÉDESZKÖZÖK: a tankönyvjegyzékben szereplő irodalmi szöveggyűjtemény (9–12. évf., tantermenként 5-5 példány), valamint a tételhez tartozó kötet vagy más nyomtatott ismerethordozó megfelelő részlete (pl. internetes oldal nyomtatott változata, egynyelvű szótár, művelődéstörténeti térkép, képzőművészeti album); ezeket a vizsgaszervező biztosítja (21. o., 26. o.).",
+  "FELKÉSZÜLÉSI IDŐ: a dokumentum NEM tartalmaz felkészülési időt a szóbelire (csak azt, hogy a segédeszközök a felkészüléshez és a kifejtéshez használhatók, 26. o.). Ezt más ügynökök ne a PDF-re hivatkozva adják meg; ha szerepeltetik, jelöljék a forrást (általános vizsgaszabályzat) vagy tegyék az unverified listába.",
+  "ÍRÁSBELI–SZÓBELI ARÁNY: írásbeli 100 pont, szóbeli 50 pont, összesen 150 pont (21. o. táblázat) – vagyis 2:1 (kb. 67% : 33%). Az arányt a dokumentum szövegesen nem mondja ki, a pontszámokból következik.",
+  "SZÓBELI TÉTELSOR SZABÁLYAI: 20 magyar nyelvi és 20 irodalmi tétel, külön tételsorban; a témakör- és tételcímeket a május–júniusi vizsgaidőszak előtt legalább 60 nappal nyilvánosságra kell hozni, a feladatokat nem (22. o., 26. o.); mindkét tételsorban évente legalább 3 tételt módosítani kell (26. o.). Nyelv: az 1–7. témakörhöz 2–4, a 8. (Digitális kommunikáció) témakörhöz pontosan 1 tétel (26. o.). Irodalom: 1. kötelező szerzők 10; 2. régi magyar 1; 3. választható 19–20. századi szerzők 2; 4. határon túli 1; 5. kortárs 1; 6. világirodalom 2; 7. színház és dráma 2 (1 magyar, 1 világirodalmi); 8. határterületek vagy regionális irodalom 1 (27. o.). Ugyanaz a mű két tételben nem szerepelhet; lehetnek különböző korok műveit összekötő (tematikus, motivikus, műfaji, archetipikus, stiláris, poétikai) tételek; ha a feladat engedi, a vizsgázó választhat a megjelölt szerzők, művek közül (27. o.). A nyelvi feladat egy szövegből/dokumentumból és utasításból áll (26–27. o.); az irodalmi feladat kiemelt szempontot és konkrét szerzőt, művet, részletet jelöl meg, és tartalmazhat felvezető dokumentumot (27–28. o.).",
+  "MINTATÉTELSOR: a curriculum.json oral része saját összeállítású MINTA, nem hivatalos tételsor. Darabszámok: nyelv 3-3-3-3-3-2-2-1 (1–8. témakör); irodalom 10-1-2-1-1-2-2(1 magyar + 1 világ)-1. Korokat összekötő tételek: Balassi–Csokonai (szerelmi líra), Berzsenyi–Radnóti (antik hagyomány), Homérosz–Teremtés könyve (toposzok, hőstípusok). A kortárs tétel szándékosan nem nevez meg szerzőt (az iskola/vizsgázó választja; az „utolsó harminc év” mindig a vizsga évéhez mérendő, 16. o.).",
+  "ELTÉRÉS A DOKUMENTUMON BELÜL: a 2. irodalmi témakör címe a követelményben „a régi magyar irodalomból a 18. század végéig” (13. o.), a szóbeli tételsor-táblázatban „a 16–18. századból” (27. o.); Janus Pannonius (15. század) mégis a 2. témakör szerzői között szerepel (14. o.). A 4. témakör sorrendje is eltér (délvidéki, erdélyi… 15. o. vs. a 27. o. táblázat).",
+  "ÉRTELMEZÉSI DÖNTÉS – VILÁGIRODALOM: középszinten a 6. témakörben az antikvitás és a Biblia alapvető hagyomány, választható korszakok a romantika, a realizmus, a századfordulós modernség (szimbolizmustól az avantgárdig) és a 20. század (17. o.); a középkor, reneszánsz, felvilágosodás világirodalma itt csak EMELT szinten választható korszak. Ezért az ir-vilag-kozepkor-felvilagosodas lecke a 2.2 „Korszakok, stílustörténet” középszintű követelményére (a kifejezésmód és világlátás változása a középkortól napjainkig, 20. o.) épül, és háttér a 7. témakör Shakespeare-, Molière-drámáihoz, valamint a régi magyar irodalomhoz.",
+  "ÉRTELMEZÉSI DÖNTÉS – KÖVETELMÉNYTÉTELEK: minden ismeretkör (táblázatsor) középszintű tartalma külön tétel (NY-x-y); a szerzői témakörök közös, minden szerzőre vonatkozó pontjai témakörönként „alt” tételek (IR-1-alt-1…4, IR-2/3/4-alt-1…3, IR-7-alt-1…3); minden kötelező és választható szerző, korszak, dráma külön tétel. A kompetenciák (A rész, 1–2. o.) K-x-y, a vizsgaleírás középszintű elemei (C rész, 21–28. o.) VL-… azonosítót kaptak, ezek area-ja „szoveg”. Az „emelt szinten is” közös kompetenciák középszinten is érvényesek, a „Kizárólag emelt szinten” pontokat kihagytam.",
+  "ÉRTELMEZÉSI DÖNTÉS – HELYESÍRÁS: a követelmény nem ír külön helyesírási témakört, de a kompetenciák között szerepel a „biztos helyesírás” (2. o.), a hangtanban a hangkapcsolódási szabályok és a helyesírás összefüggése (6. o.), és az írásbelin −8 pont vonható le (25. o.); ezért kapott önálló leckét (ny-helyesiras).",
+  "ÉRTELMEZÉSI DÖNTÉS – POÉTIKA: a 2.2 „Műfajok, poétika” pontjai (műnemek, műfajok, versformák, verstan, 19. o.) és az irodalmi feladatlap (24. o.) közös alapja az ir-poetika lecke (owner: lit-regi, mert ennél az ownernél volt kapacitás; tartalmilag korszakfüggetlen).",
+  "ÉRTELMEZÉSI DÖNTÉS – CSOPORTOSÍTÁS: Gárdonyi Géza a realizmus korszakleckébe került (lit-19); Örkény István választható szerzőként (ir-masodik-felszazad, lit-20) és drámaíróként (ir-drama-magyar, lit-hatar) is szerepel; a színház-dráma leckék a feladatkiosztás szerint lit-hatar ownerhez tartoznak, a 7. témakör szóbeli szabálya (1 magyar + 1 világirodalmi tétel) miatt két leckében.",
+  "MEMORITEREK ÉS FOGALMAK: a követelmény több helyen előírja a memoriterek szöveghű előadását (13–17. o.), de konkrét memoriterlistát nem ad; a számon kérhető fogalmak köre a Kerettantervek 5–12. évfolyamos előírásai (2. o.). A leckék a memoritereket a kerettanterv/iskolai lista alapján jelöljék, ne a PDF-re hivatkozva.",
+  "HIVATALOS FELADATLAPOK (src/text/k_magyir_*_fl.txt) – a vizsgaleírást megerősítik: I. feladatlap 90 perc, 40+20 pont; II. feladatlap 150 perc, 500–800 szó, mindig „MŰÉRTELMEZŐ SZÖVEGALKOTÁS: EGY MŰ ÉRTELMEZÉSE” és „MŰÉRTELMEZŐ SZÖVEGALKOTÁS: TÉMAKIFEJTŐ DOLGOZAT/ESSZÉ ÍRÁSA”. Műértelmező: 2024. máj. Karinthy: Az olasz fagylaltos (novella); 2024. okt. Márai: A válasz (novella); 2025. máj. Örkény-novella; 2025. okt. Arany: A hamis tanú (ballada); 2026. máj. Arany: A tölgyek alatt (vers); 2026. okt. Babits: Alkonyi prológus (vers). Témakifejtő: 2024. máj. Babits ars poeticája az életműben; 2024. okt. az este, éjszaka motívuma magyar lírában; 2025. máj. a történelem mint irodalmi téma; 2025. okt. az út, utazás toposza; 2026. máj. létösszegző versek; 2026. okt. magányos hősök döntései epikában, drámában. Ezért a szövegalkotás 2+2 típusleckére bomlik (líra / epika-dráma; motívum-téma több szerzőnél / életmű-verstípus)."
+ ]
+}

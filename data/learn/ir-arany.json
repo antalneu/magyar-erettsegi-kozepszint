@@ -1,0 +1,152 @@
+{
+ "id": "ir-arany",
+ "goals": [
+  "Elhelyezed Arany fő műveit a pálya négy szakaszában (Szalonta, Nagykőrös, Pest, Őszikék).",
+  "Megkülönbözteted a történelmi és a lélektani balladát, és mindkettőre hozol példát.",
+  "Kimutatod egy balladában a balladai homályt, a refrén szerepét és a bűn–bűnhődés szerkezetét.",
+  "Megindokolod, miért szólnak áttételesen a jelenről a bukás utáni történelmi balladák.",
+  "Elmondod szóban egy Arany-tétel vázlatát két mű részletes elemzésével és memoriterrel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Miért jelentősek a lecke szerint a nagykőrösi történelmi balladák?",
+   "options": [
+    "mert a cenzúra miatt áttételesen szóltak a jelenről",
+    "mert Arany ezekkel nyerte el a társasági díjat",
+    "mert ezek a kiegyezés ünneplésére születtek",
+    "mert ezekben Arany a népies hőst teremtette meg"
+   ],
+   "answer": 0,
+   "explain": "Az 1849 utáni önkényuralom cenzúrája miatt sok költő történelmi témán keresztül beszélt a jelenről; ez adja a balladák jelentőségét.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik jegy köti a balladát a drámához?",
+   "options": [
+    "a történet időrendi elbeszélése az elejétől",
+    "a versforma, a refrén és a hangulat",
+    "a párbeszédek és a sűrített konfliktus",
+    "a huszonnégy énekes, tágas szerkezet"
+   ],
+   "answer": 2,
+   "explain": "A ballada három műnem határán áll: az epikus elem a történet, a lírai a forma és a refrén, a drámai a párbeszéd és a sűrített konfliktus.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mit ábrázol elsősorban a lélektani ballada?",
+   "options": [
+    "egy történelmi mondát áttételesen",
+    "egy népies hős győzelmes útját",
+    "az élet egészének mérlegét",
+    "a bűn utáni lelki folyamatot"
+   ],
+   "answer": 3,
+   "explain": "A lélektani ballada a bűn utáni lelkiismeret-furdalást és a megtörő tudatot mutatja, mint az Ágnes asszonyban.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit vizsgálj a refrénnél a módszer szerint?",
+   "options": [
+    "hány szótagból áll, és hol van benne a rím",
+    "változik-e, és mit árul el a szereplő tudatáról",
+    "melyik népdalból vette át a költő szó szerint",
+    "hány versszak után tér vissza pontosan a refrén szövege"
+   ],
+   "answer": 1,
+   "explain": "A módszer 4. lépése: figyeld, változik-e a refrén, és mit árul el a szereplő tudatáról.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Hol érvényesül a lecke szerint az erkölcsi világrend Arany balladáiban?",
+   "options": [
+    "a bűnös lelkiismeretében",
+    "a bíróság szigorú ítéletében",
+    "egy csodás isteni beavatkozásban",
+    "a falu közösségének bosszújában"
+   ],
+   "answer": 0,
+   "explain": "Az értelmezés szerint az erkölcsi rend Aranynál a lélekben érvényesül: a bűnös nem kerülheti el a lelkiismeret ítéletét.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mit fejez ki az Ágnes asszonyban, hogy a folt nem jön ki a lepedőből?",
+   "options": [
+    "a bírák végül mégis kivégzik az asszonyt",
+    "a férj még él, és hazatér a börtönből",
+    "a bűn nem mosható le, a bűnhődés belső",
+    "Ágnes ártatlan, csak rosszul mosott"
+   ],
+   "answer": 2,
+   "explain": "A külső büntetés elmarad, de a lelkiismeret és az őrület teljes belső bűnhődést jelent.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mit jelképeznek A walesi bárdok énekesei a 2. példa szerint?",
+   "options": [
+    "a költői helytállást a zsarnokkal szemben",
+    "a hatalmat dicsőítő udvari költészetet",
+    "a meghódított walesi nép gyáva megalkuvását",
+    "a király győzelmét ünneplő népdalokat"
+   ],
+   "answer": 0,
+   "explain": "A zsarnokot dicsőíteni nem hajlandó, inkább a máglyát választó bárdok a költői helytállás jelképei.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Valaki a Toldi főhősét Arany korabeli parasztlegénynek tartja. Mi a javítás?",
+   "options": [
+    "Mátyás király udvari vitéze volt",
+    "egy skót ballada szereplője",
+    "Nagy Lajos korában élt nemesifjú",
+    "a szabadságharc egyik honvédje"
+   ],
+   "answer": 2,
+   "explain": "Toldi Miklós a 14. században, Nagy Lajos korában élt nemesifjú, aki paraszti munkát végez; ebben teremti meg Arany a népies hőst.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Melyik párosítás mutatja helyesen a két balladatípust?",
+   "options": [
+    "A walesi bárdok – lélektani; Ágnes asszony – történelmi",
+    "A walesi bárdok – történelmi; Ágnes asszony – lélektani",
+    "Szondi két apródja – lélektani; Ágnes asszony – történelmi",
+    "Tengeri-hántás – történelmi; A walesi bárdok – lélektani"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint A walesi bárdok és a Szondi két apródja történelmi, az Ágnes asszony és a Tengeri-hántás lélektani ballada.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mi Arany kapcsolata Madách Az ember tragédiájával?",
+   "options": [
+    "ő írta meg a mű bibliai színeit",
+    "ő fordította le először angolra",
+    "vándorszínészként ő játszotta Lucifert",
+    "nyelvileg átnézte, és ismertté tette"
+   ],
+   "answer": 3,
+   "explain": "A kapcsolódások szerint Arany nyelvileg átnézte Madách művét, és bevezette az irodalmi köztudatba.",
+   "basis": "literature.connections"
+  }
+ ]
+}

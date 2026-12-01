@@ -1,0 +1,366 @@
+{
+  "id": "ny-hangtan",
+  "title": "A nyelvi rendszer I.: nyelvi szintek és hangtan",
+  "topic": "ny-t4",
+  "overview": {
+    "goal": "Áttekinted, hogyan épül fel a nyelv a hangtól a szövegig (nyelvi szintek), megismered a magánhangzók és a mássalhangzók rendszerét, és megtanulod biztosan felismerni a hangtörvényeket: a magánhangzók illeszkedését, valamint a mássalhangzók részleges és teljes hasonulását, összeolvadását, rövidülését és kiesését. A cél, hogy egy szövegből gyorsan ki tudd emelni a kért hangjelenséget, és meg tudd magyarázni, miért írjuk úgy a szót, ahogy írjuk.",
+    "examUse": "**Írásbeli, I. feladatlap (szövegértési-nyelvi rész):** a nyelvi „keressen egy-egy példát” típusú feladatokban rendszeresen előfordul hangtani elem: *írásban jelölt teljes hasonulás* (2024. május, 2026. május), *részleges hasonulás* (2024. október).\n\nIlyenkor egyetlen, a megadott szövegrészből helyesen kimásolt **szót** kell beírni, egy példa általában 1 pontot ér (a teljes feladatcsoport 5 pont).\n\n**Írásbeli – helyesírás:** a hangtörvények ismerete segít a szóelemző írásmód alkalmazásában (lásd [[ny-helyesiras]]).\n\n**Szóbeli:** a 4. témakörből (A nyelvi rendszer) hangtani tétel is lehet: a hangrendszer bemutatása, a hangtörvények csoportosítása és helyesírási összefüggéseik, példákkal egy adott szövegből.",
+    "prereq": []
+  },
+  "concepts": [
+    {
+      "term": "nyelvi szintek",
+      "def": "A nyelv egymásra épülő egységekből áll: **hang (fonéma) → szóelem (morféma) → szó → szószerkezet → mondat → szöveg**. Minden szint a kisebb egységekből épül fel, és új tulajdonsággal bővül: a hangnak még nincs jelentése, csak jelentésmegkülönböztető szerepe (*kar – kör*); a morféma a legkisebb jelentéses egység (*kert-ek-ben*); a szó önálló jelentésű egység; a szószerkezet szavak nyelvtani kapcsolata; a mondat a gondolatközlés alapegysége; a szöveg a legnagyobb, összefüggő egység. A szóelemekről [[ny-alaktan-szofajok]], a szószerkezetről és a mondatról [[ny-mondattan]], a szövegről [[ny-szoveg]] szól részletesen."
+    },
+    {
+      "term": "beszédhang és betű",
+      "def": "A **hang** a kiejtett, hallható egység, a **betű** ennek írott jele. Nem mindig egy hang = egy betű: a *sz, cs, gy, ty, ny, zs, dz, ly* kétjegyű, a *dzs* háromjegyű betű, mégis **egy** hangot jelöl; a *j* hangot kétféle betű (*j, ly*) jelöli (hagyomány). A hosszú mássalhangzót kettőzéssel jelöljük (*kassza, hallgat*), kétjegyűnél csak az első betűt kettőzzük (*asszony, meggy*). Hangtani elemzésnél mindig a **kiejtésből** indulj ki, ne a betűkből!"
+    },
+    {
+      "term": "a magánhangzók rendszere",
+      "def": "A köznyelvben **14 magánhangzó** van: *a, á, e, é, i, í, o, ó, ö, ő, u, ú, ü, ű*. Csoportosításuk: **a nyelv vízszintes mozgása szerint** magas (elöl képzett: *e, é, i, í, ö, ő, ü, ű*) és mély (hátul képzett: *a, á, o, ó, u, ú*); **a nyelv függőleges mozgása (nyelvállás) szerint** alsó (*a, á, e*), középső (*é, o, ó, ö, ő*) és felső (*i, í, u, ú, ü, ű*) nyelvállású; **az ajkak működése szerint** ajakkerekítéses (*a, o, ó, u, ú, ö, ő, ü, ű*) és ajakréses (*á, e, é, i, í*); **időtartam szerint** rövid és hosszú. Az *a – á* és az *e – é* pár tagjai nemcsak hosszúságban, hanem hangszínben is különböznek."
+    },
+    {
+      "term": "hangrend",
+      "def": "A szó magánhangzói szerint a szó lehet **magas hangrendű** (csak magas magánhangzó: *szépség, könyv*), **mély hangrendű** (csak mély: *asztal, kapu*) vagy **vegyes hangrendű** (mély és magas is: *bika, kocsi, sofőr*). Az *i, í, é, e* „semleges” viselkedésű: a *kocsi, csikó, béka* mély hangrendű toldalékot kap (*kocsiban, békának*)."
+    },
+    {
+      "term": "magánhangzó-illeszkedés",
+      "def": "A toldalék magánhangzója igazodik a tőhöz. **Hangrendi illeszkedés:** a kétalakú toldalékok magas vagy mély változata kapcsolódik (*házban – kézben, várna – kérne*). **Ajakműködés szerinti illeszkedés:** a háromalakú toldalékoknál a magas hangrendű szavakon belül is választunk ajakréses és ajakkerekítéses változat között (*házhoz – kézhez – körhöz; hatszor – kétszer – ötször*). Vannak **egyalakú** toldalékok is, ezek nem illeszkednek (*-ni: kérni, járni; -i: debreceni*). Vegyes hangrendű szavaknál ingadozás is lehet (*fotelban ~ fotelben*)."
+    },
+    {
+      "term": "a mássalhangzók rendszere",
+      "def": "A köznyelvben **25 mássalhangzó** van. Legfontosabb csoportosításuk a hangszalagok működése szerint: **zöngés–zöngétlen párok**: *b–p, d–t, g–k, gy–ty, v–f, z–sz, zs–s, dz–c, dzs–cs*; **pár nélküli zöngétlen**: *h*; **zöngés, de pár nélküli zengőhangok**: *m, n, ny, l, r, j*. A zengőhangok nem vesznek részt a zöngésség szerinti hasonulásban. Időtartam szerint a mássalhangzók is lehetnek rövidek és hosszúak (*hal – hall, szál – száll*)."
+    },
+    {
+      "term": "hangtörvény (hangkapcsolódási szabályosság)",
+      "def": "Szabályos hangváltozás, amely akkor lép fel, amikor két hang (főleg két mássalhangzó, gyakran szóelemek határán) egymás mellé kerül. Iránya szerint lehet **hátraható** – a második hang hat az elsőre (*népdal* [nébdal]) – vagy **előreható** – az első hat a másodikra (*kézzel*: a *z* hat a *-val v*-jére). A magyar helyesírás a hangtörvények többségét **nem jelöli** (szóelemző írásmód)."
+    },
+    {
+      "term": "részleges hasonulás",
+      "def": "Az egyik mássalhangzó **csak egy tulajdonságában** igazodik a szomszédjához. **Zöngésség szerinti:** zöngétlen mássalhangzó zöngés zörejhang előtt zöngéssé válik (*kertben* [kerdben], *népdal* [nébdal], *versben* [verzsben]), zöngés pedig zöngétlen előtt zöngétlenné (*rögtön* [röktön], *dobsz* [dopsz], *vízpart* [víszpart]). **Képzés helye szerinti:** az *n* ajakhang (*b, p, m*) előtt *m*-mé válik (*színpad* [szímpad], *azonban* [azomban]). Írásban **nem jelöljük**."
+    },
+    {
+      "term": "teljes hasonulás",
+      "def": "Az egyik mássalhangzó **teljesen azonossá válik** a szomszédjával. Írásban **jelölt** esetek: a *-val/-vel* és a *-vá/-vé* rag *v*-je mássalhangzó után (*bottal, kézzel, dátummal, vízzé*) – ez az érettségin keresett „írásban jelölt teljes hasonulás”; valamint a felszólító mód *-j* jele *s, sz, z, dz* végű igéknél (*olvass, hozz, nézz*). Írásban **jelöletlen**: *egészség* [egésség], *község* [kösség], valamint a *gy, ny, ty* + *j* kapcsolat, ahol a *j* lesz azonos az előtte álló hanggal (*hagyja* [haggya], *hányja* [hánnya], *anyja* [annya]), és az *l + j*, ahol az *l* hasonul a *j*-hez (*tolja* [tojja])."
+    },
+    {
+      "term": "összeolvadás",
+      "def": "Két szomszédos mássalhangzó **egy harmadik, új (többnyire hosszú) hanggá** olvad össze. Leggyakoribb esetei: *t, d, n* + *j*: *látja* [láttya], *adja* [aggya], *fonja* [fonnya]; *t + sz*: *látszik* [láccik]; *t + s*: *barátság* [baráccság]. Írásban **nem jelöljük**: *látja*, nem *láttya*."
+    },
+    {
+      "term": "rövidülés és kiesés",
+      "def": "**Rövidülés:** a hosszú mássalhangzó egy másik mássalhangzó mellett röviden hangzik: *jobbra* [jobra], *állni* [álni], *sakkban* [sakban]. **Kiesés:** három mássalhangzó torlódásakor a középső elmarad a kiejtésben: *mondta* [monta], *mindnyájan* [minnyájan]. Egyik sincs jelölve: a szót a szóelemzés elve szerint írjuk."
+    },
+    {
+      "term": "tőbeli magánhangzó-változások",
+      "def": "A toldalékolás a tő magánhangzóit is érintheti: **tővégi magánhangzó-nyúlás** (*alma – almát, kefe – kefét*), **magánhangzó-kiesés** (*bokor – bokrot, szerelem – szerelmet*), **magánhangzó-rövidülés** (*kéz – kezet, víz – vizet*). Két magánhangzó találkozásakor (hiátus) a kiejtésben *j* ejtődhet közéjük (*dió* [dijó]), ezt nem írjuk. A tőváltozatokról bővebben: [[ny-alaktan-szofajok]]."
+    }
+  ],
+  "method": "**Hogyan ismerj fel egy hangtörvényt? – 6 lépés**\n\n1. **Mondd ki a szót hangosan, természetes tempóban**, és írd fel a kiejtését szögletes zárójelben (pl. *kézzel* → [kézzel], *mondja* → [monygya]). Ne a betűképből indulj ki!\n2. **Keresd meg a szóelemek határát** (tő + toldalék vagy összetétel tagjai): *kéz | zel*, *mond | ja*, *nép | dal*. A hangtörvények szinte mindig itt jelentkeznek.\n3. **Hasonlítsd össze az írott és a kiejtett alakot.** Ahol eltérés van, ott hangtörvényt találtál.\n4. **Nevezd meg a változást** ezzel a kérdéssorral:\n   - Csak a zöngésség változott (*b* → *p*, *t* → *d*)? → **zöngésség szerinti részleges hasonulás**.\n   - Csak a képzés helye változott (*n* → *m*)? → **képzés helye szerinti részleges hasonulás**.\n   - Az egyik hang teljesen olyan lett, mint a másik (*v* → *z*)? → **teljes hasonulás**.\n   - Két hangból egy harmadik, új hang lett (*t + j* → *tty*)? → **összeolvadás**.\n   - Hosszú hang rövid lett (*bb* → *b*)? → **rövidülés**.\n   - Egy hang eltűnt (*ndt* → *nt*)? → **kiesés**.\n5. **Döntsd el az irányt:** a második hang hatott az elsőre (hátraható), vagy fordítva (előreható)?\n6. **Nézd meg, jelöli-e az írás.** A jelölt esetek köre szűk: *-val/-vel, -vá/-vé* mássalhangzó után, a felszólító mód egyes alakjai (*olvass, hozz*). Minden más hasonulást a szóelemző írásmód miatt nem jelölünk.\n\n**Gyorsszűrő az I. feladatlaphoz**\n\n- *Írásban jelölt teljes hasonulás* kell? Keresd a mássalhangzóra végződő tő után álló **-val/-vel, -vá/-vé** ragot: kettőzött mássalhangzót látsz a tő és a rag határán (*kézirattal, dátummal, megújulókkal*).\n- *Részleges hasonulás* kell? Keress zöngés és zöngétlen zörejhang találkozását a szóelemhatáron: **zöngétlen + -ban/-ben, -ból/-ből, -ba/-be** (*versben, kertben, esetben* – de a *szövegben* nem jó, mert a *g* és a *b* is zöngés!), vagy **zöngés + -k-, -t-, -sz-, -ság/-ség, -kor, -tól/-től** (*imádkozik, szövegként, rögtön*).\n- Ellenőrizd, hogy a szó **a megadott szövegrészben** van-e, és **betűhíven, helyesen** másold ki – a helyesírás itt is számít.\n- Egy rovatba **egy szót** írj; ha szószerkezetet vagy több példát írsz, a javító nem fogadhatja el.",
+  "examples": [
+    {
+      "title": "Hangtörvények egy mondatban",
+      "task": "Keresd meg és nevezd meg a hangtörvényeket! *A barátságos házigazda vízzel kínálta a vendéget, aztán a kertben mondta el a hírt.*",
+      "solution": "- *barátságos* – [baráccságos]: **összeolvadás** (*t + s* → *cs*), jelöletlen.\n- *vízzel* – víz + vel: a *v* azonossá válik a *z*-vel: **teljes hasonulás, előreható, írásban jelölt**.\n- *aztán* – [asztán]: a *z* zöngétlenné válik a *t* előtt: **zöngésség szerinti részleges hasonulás, hátraható**, jelöletlen.\n- *kertben* – [kerdben]: a *t* zöngéssé válik a *b* előtt: **zöngésség szerinti részleges hasonulás**, jelöletlen.\n- *mondta* – [monta]: **kiesés** (a *d* elmarad a mássalhangzó-torlódásban), jelöletlen.\n\nFigyeld meg: az öt jelenségből csak egyet jelöl az írás – ez a szóelemző írásmód lényege."
+    },
+    {
+      "title": "Egy szóban több hangtörvény: mondja",
+      "task": "Írd fel a *mondja* szó kiejtését, és nevezd meg a benne működő hangtörvényeket!",
+      "solution": "Kiejtés: [monygya] (a *gy* hosszan hangzik).\n\n1. *d + j* → [ggy]: **összeolvadás** (két hangból egy új, hosszú hang lesz).\n2. Az *n* a *gy* előtt [ny]-nyé válik: **képzés helye szerinti részleges hasonulás** (hátraható).\n3. A hosszú [ggy] az *ny* mellett röviden is ejthető: **rövidülés**.\n\nÍrásban mindhármat elhanyagoljuk: *mondja* (tő: *mond*, toldalék: *-ja*) – a szó szerkezete így marad felismerhető."
+    },
+    {
+      "title": "Hangrendi és ajakműködés szerinti illeszkedés",
+      "task": "Toldalékold a szavakat a *-hoz/-hez/-höz* és a *-ban/-ben* raggal, és magyarázd meg a választást! *ablak, szék, tükör, sofőr, papír*",
+      "solution": "- *ablakhoz, ablakban* – mély hangrendű szó, mély toldalék (hangrendi illeszkedés).\n- *székhez, székben* – magas hangrendű, ajakréses utolsó magánhangzó → *-hez*.\n- *tükörhöz, tükörben* – magas hangrendű, ajakkerekítéses utolsó magánhangzó → *-höz* (**ajakműködés szerinti illeszkedés**).\n- *sofőrhöz, sofőrben* – vegyes hangrendű szó, de az utolsó szótag magas, ajakkerekítéses magánhangzója dönt.\n- *papírhoz, papírban* – vegyes szó, de az *í* semleges, ezért a mély *a* dönt.\n\nA *-hoz/-hez/-höz* háromalakú, a *-ban/-ben* kétalakú toldalék."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A betűket nézi a hangok helyett: pl. azt hiszi, hogy az *asszony* szóban két különböző hang (*s, z*) hasonul, vagy hogy a *sz* két hang.",
+      "fix": "Hangtani elemzés előtt mindig mondd ki a szót. A *sz, cs, gy, ty, ny, zs, dz* és a *dzs* egyetlen hangot jelöl; a kettőzött betű egy hosszú hangot."
+    },
+    {
+      "mistake": "Írásban jelölt teljes hasonulásnak olyan szót ír, amelyben a kettőzés a tőhöz tartozik (*hallgat, kassza, könnyű*), vagy magánhangzó utáni *-val/-vel* alakot (*házával, autóval*).",
+      "fix": "A jelölt teljes hasonulás a **mássalhangzóra végződő tő + -val/-vel, -vá/-vé** határán keletkezik: *bot + val → bottal*. Magánhangzó után a *v* megmarad (*autóval*), ott nincs hasonulás."
+    },
+    {
+      "mistake": "Zöngésségi hasonulást keres zengőhangok mellett: pl. *kenyérben, almában, szemben* szóban „részleges hasonulást” jelöl meg.",
+      "fix": "Az *m, n, ny, l, r, j* nem vesz részt a zöngésség szerinti hasonulásban. A részleges (zöngésségi) hasonuláshoz két zörejhang kell, amelyek közül az egyik zöngés, a másik zöngétlen (*kertben, rögtön*)."
+    },
+    {
+      "mistake": "Összekeveri az összeolvadást és a teljes hasonulást: a *látja* szót teljes hasonulásnak, a *kézzel* szót összeolvadásnak nevezi.",
+      "fix": "Teljes hasonulás: az egyik hang olyan lesz, mint a **meglévő** másik (*z + v* → *zz*). Összeolvadás: mindkét hang eltűnik, és egy **harmadik, új** hang keletkezik (*t + j* → *tty*)."
+    },
+    {
+      "mistake": "Szószerkezetet vagy mondatrészletet ír a rovatba (*régi kézirattal*), vagy több példát sorol fel.",
+      "fix": "Ha a feladat egy hangjelenségre kér példát, **egy szót** írj. Több szó vagy több példa esetén a válasz nem fogadható el, mert nem egyértelmű, melyiket szántad megoldásnak."
+    },
+    {
+      "mistake": "Nem a megadott szövegegységből választ példát, vagy hibásan másolja ki a szót.",
+      "fix": "Az utasítás jellemzően megnevezi a szövegrészt (pl. „a 6. szövegegységből”). Csak onnan vegyél példát, és betűhíven másold ki – a helyesírási hiba a teljes dolgozat levonásába beszámít."
+    }
+  ],
+  "summary": [
+    "A nyelvi szintek: hang → szóelem (morféma) → szó → szószerkezet → mondat → szöveg; a hangnak csak jelentésmegkülönböztető szerepe van.",
+    "A köznyelvben 14 magánhangzó és 25 mássalhangzó van; a betű és a hang nem mindig felel meg egymásnak (sz, cs, dzs, ly).",
+    "A magánhangzókat a nyelv vízszintes és függőleges mozgása, az ajakműködés és az időtartam szerint csoportosítjuk; ebből következik a hangrendi és az ajakműködés szerinti illeszkedés.",
+    "A mássalhangzók zöngés–zöngétlen párokat alkotnak; a h pár nélküli zöngétlen, az m, n, ny, l, r, j zengőhang, ezek nem vesznek részt a zöngésségi hasonulásban.",
+    "A mássalhangzó-törvények: részleges hasonulás (zöngésség és képzés helye szerint), teljes hasonulás, összeolvadás, rövidülés, kiesés.",
+    "A helyesírás szóelemző elve miatt a hangtörvények többségét nem jelöljük; írásban jelölt a -val/-vel, -vá/-vé teljes hasonulása mássalhangzó után (és a felszólító mód néhány alakja).",
+    "Az érettségin a hangtani kérdésre egy, a megadott szövegrészből betűhíven kimásolt szóval válaszolj."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik sor tartalmazza helyesen a nyelvi szinteket a legkisebbtől a legnagyobbig?",
+        "options": [
+          "szó – hang – mondat – szöveg – szószerkezet – szóelem",
+          "hang – szóelem – szó – szószerkezet – mondat – szöveg",
+          "hang – szó – szóelem – mondat – szószerkezet – szöveg",
+          "szóelem – hang – szó – mondat – szószerkezet – szöveg"
+        ],
+        "answer": 1,
+        "explain": "A hangokból szóelemek (morfémák), azokból szavak, a szavakból szószerkezetek, ezekből mondatok, a mondatokból szöveg épül fel."
+      },
+      {
+        "q": "Melyik szóban van írásban jelölt teljes hasonulás?",
+        "options": [
+          "kassza",
+          "autóval",
+          "levéllel",
+          "egészség"
+        ],
+        "answer": 2,
+        "explain": "*levél + vel → levéllel*: a rag *v*-je azonossá vált az *l*-lel, és ezt kettőzéssel jelöljük. A *kassza* kettőzése a tőhöz tartozik, az *autóval* magánhangzó utáni, az *egészség* hasonulását nem jelöljük."
+      },
+      {
+        "q": "Milyen hangtörvény működik a *látja* szóban?",
+        "options": [
+          "teljes hasonulás",
+          "zöngésség szerinti részleges hasonulás",
+          "kiesés",
+          "összeolvadás"
+        ],
+        "answer": 3,
+        "explain": "A *t + j* kapcsolatból egy harmadik, új hang lesz: [láttya]. Ez összeolvadás, írásban nem jelöljük."
+      },
+      {
+        "q": "Melyik szóban van zöngésség szerinti részleges hasonulás?",
+        "options": [
+          "kalapban",
+          "kenyérben",
+          "almával",
+          "szemben"
+        ],
+        "answer": 0,
+        "explain": "*kalap + ban* [kalabban]: a zöngétlen *p* a zöngés *b* előtt zöngéssé válik. A többi szóban zengőhang (*r, m*) vagy magánhangzó áll a határon, ott nincs zöngésségi hasonulás."
+      },
+      {
+        "q": "Melyik mássalhangzópár NEM zöngés–zöngétlen pár?",
+        "options": [
+          "v – f",
+          "zs – s",
+          "m – p",
+          "gy – ty"
+        ],
+        "answer": 2,
+        "explain": "Az *m* zengőhang, nincs zöngétlen párja; a *p* zöngés párja a *b*."
+      },
+      {
+        "q": "Melyik toldalék háromalakú (ajakműködés szerint is illeszkedik)?",
+        "options": [
+          "a -ban rag",
+          "a -hoz rag",
+          "a -ni képző",
+          "a -nak rag"
+        ],
+        "answer": 1,
+        "explain": "A *-hoz* háromalakú: *házhoz – kézhez – körhöz*, tehát ajakműködés szerint is illeszkedik. A *-ban/-ben* és a *-nak/-nek* kétalakú, a *-ni* egyalakú (*kérni, járni*)."
+      },
+      {
+        "q": "Mi történik a *színpad* szó kiejtésében?",
+        "options": [
+          "zöngésség szerinti részleges hasonulás",
+          "jelöletlen teljes hasonulás",
+          "képzés helye szerinti részleges hasonulás",
+          "összeolvadás, új hang keletkezik"
+        ],
+        "answer": 2,
+        "explain": "[szímpad]: az *n* a *p* ajakhang előtt *m*-mé válik – csak a képzés helye változik, ez részleges hasonulás. Zöngésségi hasonulás nem lehet, mert az *n* zengőhang; új hang sem keletkezik, és az *n* nem lesz *p*."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Csoportosítsd a hangokat! Melyik zöngés, melyik zöngétlen, és melyik zengőhang? *b, sz, r, h, gy, c, ny, v, l, k*",
+        "hints": [
+          "A zengőhangokat egy rövid listában tanultad: m, n, ny, l, r, j.",
+          "A párok: b–p, d–t, g–k, gy–ty, v–f, z–sz, zs–s, dz–c, dzs–cs; a h pár nélküli zöngétlen."
+        ],
+        "solution": "- **Zöngés zörejhang:** *b, gy, v*\n- **Zöngétlen:** *sz, h, c, k*\n- **Zengőhang:** *r, ny, l*\n\nA *h* zöngétlen, de nincs zöngés párja."
+      },
+      {
+        "level": "alap",
+        "prompt": "Írd le a szavak kiejtését, és nevezd meg a hangtörvényt! a) *népdal* b) *hagyja* c) *állni* d) *dobsz*",
+        "hints": [
+          "Mondd ki hangosan a szavakat, és figyeld a szóelemek határát.",
+          "Kérdezd meg: csak a zöngésség változott, egy új hang keletkezett, vagy egy hosszú hang rövidült?"
+        ],
+        "solution": "a) [nébdal] – zöngésség szerinti részleges hasonulás (hátraható).\nb) [haggya] – teljes hasonulás (*gy + j*: a *j* azonossá válik a *gy*-vel; előreható). Vigyázz: ez NEM összeolvadás, mert nem keletkezik új hang – összeolvadás a *t/d/n + j* kapcsolatban van (*látja, adja, fonja*).\nc) [álni] – rövidülés (a hosszú *ll* mássalhangzó mellett).\nd) [dopsz] – zöngésség szerinti részleges hasonulás (zöngés *b* → zöngétlen *p* az *sz* előtt)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Keress a szövegben egy-egy példát! *A kirándulók rögtön elindultak a hegytetőre. Útközben egy forrásnál pihentek, a vizet kulaccsal merítették, aztán a csúcson fényképezőgéppel örökítették meg a látványt.*\n\na) írásban jelölt teljes hasonulás\nb) zöngésség szerinti részleges hasonulás\nc) kiejtésben összeolvadás (ha nincs, írd meg, miért nincs!)",
+        "hints": [
+          "Az a) pontban a mássalhangzóra végződő tő + *-val/-vel* kapcsolatát keresd.",
+          "A b) pontban zöngés és zöngétlen zörejhang találkozását keresd: *g + t, z + t, t + k*…",
+          "A *kulaccsal* is jó lehet: *kulacs + val* – figyeld meg a kétjegyű betű kettőzését."
+        ],
+        "solution": "a) *kulaccsal* vagy *fényképezőgéppel* (*kulacs + val, gép + pel*: a *v* teljesen hasonul, és ezt jelöljük; a *cs* kettőzésekor csak az első betűt kettőzzük).\nb) *rögtön* [röktön], *hegytetőre* [hetytetőre] vagy *aztán* [asztán] – mindháromban zöngés zörejhang válik zöngétlenné egy zöngétlen előtt. Az *Útközben* NEM jó: a *t* és a *k* is zöngétlen, nincs változás.\nc) A szövegben nincs *t/d/gy/n/l + j* vagy *t + sz/s* kapcsolat szóelemhatáron, ezért összeolvadásra nincs példa. (Ha a mondat így szólna: *a vizet kulaccsal merítik, és* ***átadják*** *egymásnak*, az *átadják* [átaggyák] jó példa lenne.)\n\nTanulság: mindig ellenőrizd a kiejtést, mert nem minden mássalhangzó-találkozás hasonulás."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Magyarázd meg, melyik helyesírási elv érvényesül, és milyen hangtörvény rejlik az írásmód mögött! a) *barátság* b) *tollal* c) *színpad* d) *nézz* (felszólító mód)",
+        "hints": [
+          "Ha a hangtörvényt nem jelöljük, a szóelemző írásmód érvényesül.",
+          "A *tollal* szóban három *l* „találkozna”: ez az egyszerűsítés esete."
+        ],
+        "solution": "a) *barátság* [baráccság]: összeolvadás (*t + s*), jelöletlen – **szóelemző írásmód**.\nb) *tollal* (*toll + val*): teljes hasonulás, jelölt; a három azonos betű helyett kettőt írunk – **egyszerűsítő írásmód**.\nc) *színpad* [szímpad]: képzés helye szerinti részleges hasonulás, jelöletlen – **szóelemző írásmód**.\nd) *nézz* (*néz + j*): a felszólító mód jele teljesen hasonul, és ezt jelöljük. A helyesírási elvekről: [[ny-helyesiras]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat (saját szöveg). Keressen egy-egy példát az alábbi szövegrészből! (4 pont)\n\n*„Az egykori postakocsik útvonalát ma kerékpárosok járják. A régi fogadókban turisták pihennek, a falvak lakói helyi termékekkel várják őket, és szívesen adják el saját sajtjukat is. Aki a tájat szereti, egy kézzel rajzolt térképpel indul útnak.”*\n\n- írásban jelölt teljes hasonulás: ______\n- zöngésség szerinti részleges hasonulás: ______\n- összeolvadás: ______\n- magas hangrendű szó: ______",
+        "hints": [
+          "Írásban jelölt teljes hasonulás: kettőzött mássalhangzó a mássalhangzóra végződő tő és a *-val/-vel* határán – több is van a szövegben.",
+          "Részleges hasonulás: zöngétlen zörejhang + *-ban/-ben* a szóelemhatáron. Összeolvadás: *t, d, gy* + *j* a tő és a toldalék határán.",
+          "Magas hangrendű szóban csak *e, é, i, í, ö, ő, ü, ű* lehet; a *régi* vagy a *helyi* rövid, biztos példa."
+        ],
+        "solution": "- **írásban jelölt teljes hasonulás:** *termékekkel*, *kézzel* vagy *térképpel* (a rag *v*-je azonossá válik a tő végi mássalhangzóval, és ezt kettőzéssel jelöljük).\n- **zöngésség szerinti részleges hasonulás:** *fogadókban* [fogadógban] (a zöngétlen *k* a zöngés *b* előtt zöngéssé válik) vagy *egykori* [etykori] (a zöngés *gy* a zöngétlen *k* előtt zöngétlenné válik).\n- **összeolvadás:** *adják* [aggyák] vagy *sajtjukat* [sajttyukat] (*d + j*, illetve *t + j* → új, hosszú hang).\n- **magas hangrendű szó:** *régi, helyi, termékekkel, kézzel, térképpel, szereti* – bármelyik jó.\n\nCsapdák: a *járják* és a *várják* NEM összeolvadás (az *r* és a *j* nem olvad össze); az *egykori* vegyes hangrendű, tehát nem magas.\n\n**Pontozás (saját):** helyes példánként 1 pont; szószerkezet vagy több példa beírása esetén 0 pont."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tételvázlat: *A hangtörvények és a helyesírás kapcsolata.* Készíts 6–8 pontos vázlatot, amelyhez minden hangtörvénynél egy saját példát is rendelsz!",
+        "hints": [
+          "Kezdd a nyelvi szintekkel és a hang fogalmával, majd térj át a mássalhangzók csoportosítására (zöngés–zöngétlen).",
+          "A végén mondd ki az összefüggést: a szóelemző írásmód miatt a legtöbb hasonulást nem jelöljük – nevezd meg a kivételeket is."
+        ],
+        "solution": "1. A hang helye a nyelvi szintek között; hang és betű különbsége.\n2. A magánhangzók rendszere röviden → hangrendi és ajakműködés szerinti illeszkedés (*házban – kézben; házhoz – kézhez – körhöz*).\n3. A mássalhangzók zöngés–zöngétlen párjai, a zengőhangok.\n4. Részleges hasonulás: zöngésség szerint (*népdal* [nébdal]), képzés helye szerint (*színpad* [szímpad]).\n5. Teljes hasonulás: jelöletlen (*egészség*) és jelölt (*kézzel, vízzé*).\n6. Összeolvadás (*látja* [láttya]), rövidülés (*jobbra* [jobra]), kiesés (*mondta* [monta]).\n7. Összefüggés a helyesírással: szóelemző írásmód – a szó szerkezete felismerhető marad; kivételek: *-val/-vel, -vá/-vé*, felszólító mód (*olvass*); egyszerűsítés (*tollal, asszonnyal*).\n8. Zárás: miért hasznos ez a gyakorlatban (helyesírási döntések, pl. *dobd, adj, látja*)."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A nyelvi szintek sorrendje",
+      "back": "hang → szóelem (morféma) → szó → szószerkezet → mondat → szöveg"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hány magán- és hány mássalhangzó van a köznyelvben?",
+      "back": "14 magánhangzó és 25 mássalhangzó."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Zöngés–zöngétlen párok",
+      "back": "b–p, d–t, g–k, gy–ty, v–f, z–sz, zs–s, dz–c, dzs–cs; h: pár nélküli zöngétlen; m, n, ny, l, r, j: zengőhangok."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hangrendi illeszkedés",
+      "back": "A kétalakú toldalék a tő hangrendjéhez igazodik: házban – kézben, várna – kérne."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Ajakműködés szerinti illeszkedés",
+      "back": "Háromalakú toldalék: házhoz – kézhez – körhöz; hatszor – kétszer – ötször."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Zöngésség szerinti részleges hasonulás",
+      "back": "Csak a zöngésség változik: népdal [nébdal], rögtön [röktön], kertben [kerdben]. Nem jelöljük."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Képzés helye szerinti részleges hasonulás",
+      "back": "Az n ajakhang előtt m lesz: színpad [szímpad], azonban [azomban]. Nem jelöljük."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Írásban jelölt teljes hasonulás",
+      "back": "Mássalhangzó után a -val/-vel, -vá/-vé v-je: bottal, kézzel, dátummal, vízzé (és: olvass, hozz)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Összeolvadás",
+      "back": "Két hangból egy harmadik, új hang: látja [láttya], adja [aggya], látszik [láccik]. Nem jelöljük."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Rövidülés és kiesés",
+      "back": "Rövidülés: jobbra [jobra], állni [álni]. Kiesés: mondta [monta]. Egyiket sem jelöljük."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hátraható és előreható hasonulás",
+      "back": "Hátraható: a 2. hang hat az elsőre (népdal). Előreható: az 1. hang hat a másodikra (kézzel)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Debreceni Egyetem, Magyar Nyelvtudományi Tanszék: Fonetikai gyakorlatok – A mássalhangzó-törvények",
+      "url": "https://mnytud.arts.unideb.hu/tananyag/fongyak/08fongyak-mshtorv.pdf"
+    },
+    {
+      "title": "Debreceni Egyetem, Magyar Nyelvtudományi Tanszék: Fonetikai gyakorlatok – A magánhangzó-törvények",
+      "url": "https://mnytud.arts.unideb.hu/tananyag/fongyak/07fongyak-mghtorv.pdf"
+    },
+    {
+      "title": "Debreceni Egyetem: Hangtan – zöngeképzés (oktatási segédanyag)",
+      "url": "https://mnytud.arts.unideb.hu/tananyag/hangtan/dia4/03-3hangtan-zongekepzes.pdf"
+    },
+    {
+      "title": "PPKE BTK: A magyar hangtan alapjai (oktatási jegyzet)",
+      "url": "https://btk.ppke.hu/uploads/articles/4090/file/forroo_hangtan_rev1.pdf"
+    },
+    {
+      "title": "Csernicskó–Karmacsi–Híres-László–Dudics: Hangtan (egyetemi jegyzet, 2021) – 14 magánhangzó, 25 mássalhangzó a köznyelvben",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/csernicsko_karmacsi_hires-laszlo_dudics_hangtan_2021.pdf"
+    }
+  ],
+  "unverified": [],
+  "minutes": 40,
+  "oneMinute": [
+    "A nyelv szintjei: hang → szóelem → szó → szószerkezet → mondat → szöveg.",
+    "A köznyelvben 14 magánhangzó és 25 mássalhangzó van; hangtani elemzésnél a kiejtésből indulj ki, ne a betűkből.",
+    "A toldalék magánhangzója igazodik a tőhöz: ez a hangrendi és az ajakműködés szerinti illeszkedés (házhoz – kézhez – körhöz).",
+    "A mássalhangzó-törvények: részleges és teljes hasonulás, összeolvadás, rövidülés, kiesés.",
+    "A szóelemző írásmód miatt a legtöbbet nem jelöljük; jelölt a -val/-vel, -vá/-vé teljes hasonulása mássalhangzó után (kézzel, vízzé)."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Egy szó, a megadott szövegrészből",
+      "text": "Az I. feladatlapon gyakran kérnek példát *írásban jelölt teljes hasonulásra* vagy *részleges hasonulásra*. Egy rovatba **egyetlen szót** írj, csak a megadott szövegrészből, betűhíven kimásolva – egy jó példa általában 1 pont."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Zengőhangok: m, n, ny, l, r, j",
+      "text": "Ezek nem vesznek részt a zöngésség szerinti hasonulásban, ezért a *kenyérben, szemben* nem jó példa. A *h* pár nélküli zöngétlen."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Jelölt teljes hasonulás – gyorskeresés",
+      "text": "Keresd a mássalhangzóra végződő tő + **-val/-vel, -vá/-vé** határán a kettőzött betűt: *kézzel, dátummal, vízzé*. Magánhangzó után nincs hasonulás (*autóval*)."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Összeolvadás ≠ teljes hasonulás",
+      "text": "- Teljes hasonulás: az egyik hang olyan lesz, mint a másik (*kézzel*).\n- Összeolvadás: két hangból egy **harmadik, új** hang lesz (*látja* [láttya])."
+    }
+  ]
+}

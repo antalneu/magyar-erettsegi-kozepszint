@@ -1,0 +1,166 @@
+{
+  "id": "ir-masodik-felszazad",
+  "goals": [
+    "Elhelyezed a korszak szerzőit 1945 utáni történelmi és kultúrpolitikai keretben (tiltott, tűrt, támogatott), és példát hozol a hallgatásra kényszerítésre.",
+    "Párosítod az öt szerzőt a látásmódjukkal és egy-egy kulcsművükkel (Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda).",
+    "Megfejtesz egy egyperces novellát: szövegtípus, szerkezet, csattanó és a ki nem mondott jelentés alapján.",
+    "Elemzed az ellenpontozó szerkezetet és a fa motívumát a Meddig él egy fa? című novellában.",
+    "Bemutatod szóban egy választható szerző életmű-metszetét rövid, pontos idézetekkel, saját szavaiddal értelmezve."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi történt Szabó Magda 1949-es Baumgarten-díjával?",
+      "options": [
+        "Babitstól személyesen vette át",
+        "Tiltakozásul visszautasította",
+        "Még aznap visszavonták tőle",
+        "Csak évtizedekkel később kapta meg"
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint a díjat még aznap visszavonták, és Szabó Magda évekig nem publikálhatott – a diktatúra kultúrpolitikájának példája.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Miből élt Weöres Sándor, amikor 1950–56 között nem közölték a verseit?",
+      "options": [
+        "Műfordításból",
+        "Vegyészmérnöki munkából",
+        "Hódmezővásárhelyi tanításból",
+        "Grafikusi megbízásokból"
+      ],
+      "answer": 0,
+      "explain": "Weöres ezekben az években műfordításból élt. A vegyészmérnöki munka Örkényhez, a tanítás Szabó Magdához, a grafika Nagy Lászlóhoz köthető.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Milyen távlatban szemléli Pilinszky a koncentrációs táborok szenvedését?",
+      "options": [
+        "Tárgyilagos történészi beszámolóként",
+        "Groteszk, nevettető helyzetek sorában",
+        "Népmesei, végül jó véget érő történetként",
+        "A passió, Krisztus szenvedése távlatában"
+      ],
+      "answer": 3,
+      "explain": "A tárgyias-szakrális lírában a tárgyak bibliai jelentést kapnak; Pilinszky a táborok szenvedését a passió távlatában szemléli.",
+      "basis": "concepts[1]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mi ötvöződik Nagy László képvilágában a lecke szerint?",
+      "options": [
+        "Antik időmértékes formák és latin idézetek",
+        "Népköltészeti elemek és modern, burjánzó képek",
+        "Hivatalos szövegtípusok és groteszk, ironikus csattanók",
+        "Nagyvárosi plakátok és rideg újságnyelv"
+      ],
+      "answer": 1,
+      "explain": "Nagy László verseiben a népköltészet (népdal, ráolvasás, ballada) és a modern, burjánzó, szürrealisztikus képek ötvöződnek.",
+      "basis": "concepts[5]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint melyik látásmód illik Szabó Magdához?",
+      "options": [
+        "Lélektani-erkölcsi regény: emlékezés, bűn, felelősség",
+        "Groteszk próza: a 20. századi ember abszurd helyzetei",
+        "Játékos, zenei líra: a teljesség keresése",
+        "Szakrális, tömör líra: szenvedés és kegyelem"
+      ],
+      "answer": 0,
+      "explain": "A módszer szerint Szabó Magda a lélektani-erkölcsi regény szerzője; a groteszk Örkény, a játékos líra Weöres, a szakrális Pilinszky jellemzője.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "A lecke tippje szerint mit vizsgálj egy egyperces megfejtésekor?",
+      "options": [
+        "A versszakok számát és a rímképletet",
+        "A szerző életrajzát és díjait, pontos évszámokkal együtt",
+        "A szövegtípust, a szerkezetet és a ki nem mondottat",
+        "A hosszú idézetek pontos, szó szerinti átírását"
+      ],
+      "answer": 2,
+      "explain": "A tipp szerint nézd meg a szövegtípust (hirdetés, közlemény), a szerkezetet (ellenpont, csattanó), és fogalmazd meg, mit nem mond ki a szöveg.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Mit jelképez a Meddig él egy fa? novellában a megvásárolt fa?",
+      "options": [
+        "A háború pusztítását és a front közeledtét",
+        "A túlélést, a halál utáni folytatódást",
+        "A faiskolás család gazdagságát, sikerét",
+        "A két asszony közötti ellenségeskedést"
+      ],
+      "answer": 1,
+      "explain": "A helyén maradó, gondozott fa a túlélés, a folytatódás jelképe: a halálos beteg asszony a halála után is élő valamihez akar tartozni.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Mi teremti meg a Négysoros egységét, ha mondatai logikailag nem kapcsolódnak?",
+      "options": [
+        "Egy hosszú, összefüggő történet",
+        "Két szereplő párbeszéde",
+        "Egy refrén szabályos ismétlése",
+        "A hangulat és a motívumok"
+      ],
+      "answer": 3,
+      "explain": "A vers négy önálló mondatát nem a logika, hanem a közös hangulat és a motívumok (például a szenvedéstörténetre utalók) kötik egységbe.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Miért hiba Weöres Sándort csak gyermekköltőként bemutatni?",
+      "options": [
+        "Mert valójában soha nem írt gyermekverset",
+        "Mert életművében kizárólag drámák szerepelnek",
+        "Mert filozofikus, formakísérletező költő is",
+        "Mert a Bóbita nem az ő kötete volt"
+      ],
+      "answer": 2,
+      "explain": "A gyermekversek részben kényszerből születtek; Weöres filozofikus, mitológiai és formakísérletező nagy költő is (Psyché).",
+      "basis": "mistakes[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4b",
+      "q": "Mi a pontosabb jellemzés, ha valaki Pilinszkyt pusztán „vallásos költőnek” nevezi?",
+      "options": [
+        "A lágerekkel szembesülő tragikus líra, amely kérdez",
+        "Derűs, nyugtató válaszokat adó, áhítatos költészet",
+        "Politikai agitáció vallásos jelképek álarcában",
+        "Játékos gyermekversek bibliai témákról"
+      ],
+      "answer": 0,
+      "explain": "Pilinszky hite meghatározó, de költészete a 20. század botrányával szembesülő tragikus líra: kérdéseket tesz fel, nem nyugtató válaszokat ad.",
+      "basis": "mistakes[1]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Kinek a közlésmódjával rokonítja a lecke Pilinszky Négysorosát?",
+      "options": [
+        "Babits Mihályéval",
+        "József Attiláéval",
+        "Petőfi Sándoréval",
+        "Arany Jánoséval"
+      ],
+      "answer": 1,
+      "explain": "A kapcsolódások szerint a Négysoros tömör, magányt sűrítő közlésmódja József Attilával rokon; Babits Weöres pártfogója volt.",
+      "basis": "literature.connections"
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+[
+ {
+  "id": "janus-pannonius--pannonia-dicserete",
+  "author": "janus-pannonius",
+  "title": "Pannonia dicsérete",
+  "genre": "epigramma (latin nyelvű)",
+  "theme": "A költő büszkén hirdeti, hogy már nemcsak Itália, hanem Pannónia (Magyarország) földje is terem költeményeket – és ennek ő maga a bizonyítéka.",
+  "structure": "Rövid, csattanós, disztichonos epigramma; a csattanó a költői öntudat kimondása.",
+  "keys": [
+   "humanista költői öntudat",
+   "Pannónia – Itália szembeállítás",
+   "az epigramma csattanója"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/01100/01149/html/janusp.htm"
+ },
+ {
+  "id": "janus-pannonius--egy-dunantuli-mandulafarol",
+  "author": "janus-pannonius",
+  "title": "Egy dunántúli mandulafáról",
+  "published": "1466",
+  "genre": "elégia (latin nyelvű)",
+  "theme": "A télvégén túl korán kivirágzó mandulafát elpusztítja a fagy – a kép a korán érkező, környezetében magányos humanista költő sorsának jelképe.",
+  "structure": "Rövid, egyetlen központi képre (szimbólumra) épülő elégia.",
+  "keys": [
+   "szimbolikus természeti kép",
+   "humanista önarckép",
+   "idő előtti szépség és törékenység"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/6.html"
+ },
+ {
+  "id": "janus-pannonius--bucsu-varadtol",
+  "author": "janus-pannonius",
+  "title": "Búcsú Váradtól",
+  "published": "1451",
+  "genre": "búcsúvers (latin nyelvű elégikus költemény)",
+  "theme": "Váradtól, a szent királyok városától búcsúzik a költő, mielőtt visszatér Itáliába; a város emlékeit, műveltségét idézi fel.",
+  "structure": "Teljes címe szerint a váradi szent királyoktól vesz búcsút; megszólításokra épülő búcsúvers.",
+  "keys": [
+   "búcsú és útnak indulás",
+   "Várad mint humanista központ",
+   "megszólítás"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/6.html"
+ },
+ {
+  "id": "balassi-balint--egy-katonaenek",
+  "author": "balassi-balint",
+  "title": "Egy katonaének (In laudem confiniorum)",
+  "genre": "vitézi ének (dal)",
+  "theme": "A végvári élet dicsérete: a vitézek szabad, szép élete, a tavaszi természet és a harci dicsőség.",
+  "structure": "Megszólítással és retorikai kérdéssel induló, Balassi-strófákban írt, dallamra énekelt vers.",
+  "keys": [
+   "reneszánsz életöröm",
+   "végvári vitézi eszmény",
+   "tavaszi természet",
+   "nótajelzés – énekelt líra"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/15100/15110/fulszoveg.html"
+ },
+ {
+  "id": "balassi-balint--hogy-juliara-talala",
+  "author": "balassi-balint",
+  "title": "Hogy Júliára talála, így köszöne neki",
+  "published": "1588–89 (Júlia-ciklus)",
+  "genre": "szerelmes vers (dal)",
+  "theme": "A kedves, Júlia (Losonczy Anna) váratlan megpillantásának öröme; a költő magasztaló, halmozott megszólításokkal köszönti.",
+  "structure": "A Júlia-ciklus darabja; halmozó, metaforikus megszólításokra épül.",
+  "keys": [
+   "a kedves eszményítése",
+   "halmozás, metafora",
+   "reneszánsz szerelmi líra"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/8.html"
+ },
+ {
+  "id": "balassi-balint--adj-mar-csendesseget",
+  "author": "balassi-balint",
+  "title": "Adj már csendességet…",
+  "genre": "istenes vers",
+  "theme": "Fohász Istenhez lelki békéért, nyugalomért a nyugtalan, bűnökkel terhes élet után.",
+  "structure": "Istenhez forduló, könyörgő beszédhelyzet; ima-jellegű vers.",
+  "keys": [
+   "istenes költészet",
+   "bűnbánat és lelki béke",
+   "fohász"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://hungarianconservative.com/?p=14792"
+ },
+ {
+  "id": "balassi-balint--szep-magyar-komedia",
+  "author": "balassi-balint",
+  "title": "Szép magyar komédia",
+  "published": "1588–89",
+  "genre": "komédia (pásztorjáték)",
+  "theme": "Szerelmi történet pásztori környezetben; Castelletti *Amarilli* című olasz művének átdolgozása, Júliának ajánlva.",
+  "structure": "Dráma; nyomtatásban csak töredéke jelent meg, teljes kéziratos másolata 1958-ban került elő.",
+  "keys": [
+   "reneszánsz szerelmi téma",
+   "reneszánsz pásztorjáték",
+   "Júlia-kultusz"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/8.html"
+ },
+ {
+  "id": "zrinyi-miklos--szigeti-veszedelem",
+  "author": "zrinyi-miklos",
+  "title": "Szigeti veszedelem (Obsidio Szigetiana)",
+  "published": "1651 (Adriai tengernek Syrenaia, Bécs)",
+  "genre": "eposz",
+  "theme": "A költő dédapjának, a szigetvári hősnek az 1566-os ostromban vállalt hősi halála; Isten büntetése és kegyelme, a mártírium és az erkölcsi győzelem.",
+  "structure": "15 ének, Zrínyi-strófák (négy felező tizenkettes bokorrímmel); propozíció, invokáció Szűz Máriához, csodás elemek (angyalok, ördögök); epizódok: Deli Vid és Demirhám, Delimán és Kumilla.",
+  "keys": [
+   "barokk teocentrikus világkép",
+   "mártírium, erkölcsi győzelem",
+   "eposzi kellékek keresztény átformálása",
+   "Vergilius és Homérosz mintája"
+  ],
+  "lessons": [
+   "ir-regi-magyar",
+   "ir-poetika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Siege_of_Sziget"
+ },
+ {
+  "id": "zrinyi-miklos--az-torok-afium-ellen-valo-orvossag",
+  "author": "zrinyi-miklos",
+  "title": "Az török áfium ellen való orvosság",
+  "published": "1660–61 (nyomtatásban 1705)",
+  "genre": "politikai értekezés (próza)",
+  "theme": "A török elleni önálló magyar hadsereg és összefogás programja; Machiavelli hadtudományi gondolatait alkalmazza Magyarországra. Más címén: *Ne bántsd a magyart*.",
+  "structure": "Érvelő prózai mű; kéziratban terjedt, nyomtatásban először 1705-ben jelent meg.",
+  "keys": [
+   "nemzeti önvédelem",
+   "politikai próza",
+   "barokk retorika"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Zrínyi_Miklós_(költő)"
+ },
+ {
+  "id": "mikes-kelemen--torokorszagi-levelek",
+  "author": "mikes-kelemen",
+  "title": "Törökországi levelek",
+  "published": "1717–1758 (első kiadás 1794)",
+  "genre": "fiktív levélgyűjtemény (szépprózai levél)",
+  "theme": "A Rákóczi-emigráció mindennapjai Törökországban, a honvágy, a hűség, a humor és az erkölcsi elmélkedés.",
+  "structure": "207 levél egy kitalált nagynénihez („édes néném”, P. E. grófné); az első Gallipoliból (1717. október 10.), a többség Rodostóból kelt.",
+  "keys": [
+   "fiktív levélforma",
+   "honvágy és irónia",
+   "bujdosás, száműzetés",
+   "csevegő, személyes próza"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://www.mek.oszk.hu/00800/00879/00879.pdf"
+ },
+ {
+  "id": "sylvester-janos--uj-testamentum",
+  "author": "sylvester-janos",
+  "title": "Új testamentum",
+  "published": "1541 (Újsziget)",
+  "genre": "bibliafordítás",
+  "theme": "Az Újszövetség teljes magyar fordítása, a reformáció anyanyelvűségi programja jegyében.",
+  "structure": "Fordítás; a kötetben disztichonokban írt magyar vers is szerepel.",
+  "keys": [
+   "reformáció és anyanyelv",
+   "magyar disztichon",
+   "nyomtatott magyar könyv"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/7.html"
+ },
+ {
+  "id": "karoli-gaspar--vizsolyi-biblia",
+  "author": "karoli-gaspar",
+  "title": "Vizsolyi Biblia (Szent Biblia)",
+  "published": "1590 (Vizsoly)",
+  "genre": "bibliafordítás",
+  "theme": "A teljes Biblia (Ó- és Újszövetség) első magyar protestáns fordítása.",
+  "structure": "Ószövetség (a protestáns kánonban 39 könyv) és Újszövetség; Mantskovit Bálint vizsolyi nyomdájában készült.",
+  "keys": [
+   "reformáció",
+   "a magyar irodalmi nyelv formálása",
+   "bibliai műfajok és toposzok forrása"
+  ],
+  "lessons": [
+   "ir-regi-magyar",
+   "ir-antik-biblia"
+  ],
+  "source": "https://mek.oszk.hu/00100/00161/html/index.html"
+ },
+ {
+  "id": "heltai-gaspar--szaz-fabula",
+  "author": "heltai-gaspar",
+  "title": "Száz fabula",
+  "published": "1566 (Kolozsvár)",
+  "genre": "fabula (állatmese) gyűjtemény",
+  "theme": "Aiszóposz meséinek átdolgozása; a tanulságok a korabeli magyar társadalom bűneit, visszásságait bírálják.",
+  "structure": "Rövid állatmesék, mindegyik után részletes, a korabeli magyar viszonyokra alkalmazott tanulsággal.",
+  "keys": [
+   "tanító célú próza",
+   "társadalombírálat",
+   "reformáció világi irodalma"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/7.html"
+ },
+ {
+  "id": "bornemisza-peter--magyar-elektra",
+  "author": "bornemisza-peter",
+  "title": "Magyar Elektra",
+  "published": "1558 (Bécs)",
+  "genre": "tragédia (átdolgozás)",
+  "theme": "Szophoklész *Élektrá*jának átdolgozása: a zsarnok elleni bosszú és a jogos ellenállás kérdése.",
+  "structure": "Dráma; az eredetitől eltérően a zsarnokot a színen ölik meg.",
+  "keys": [
+   "antik minta magyar átdolgozása",
+   "zsarnokság és ellenállás",
+   "korai magyar dráma"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/7.html"
+ },
+ {
+  "id": "tinodi-lantos-sebestyen--cronica",
+  "author": "tinodi-lantos-sebestyen",
+  "title": "Cronica",
+  "published": "1554 (Kolozsvár)",
+  "genre": "históriás énekek gyűjteménye",
+  "theme": "A török elleni harcok egykorú eseményei (pl. Szeged, Temesvár, Eger ostroma) verses, énekelt tudósításként.",
+  "structure": "Énekelt, verses elbeszélések.",
+  "keys": [
+   "históriás ének",
+   "végvári harcok",
+   "hírközlő, tudósító szerep"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/7.html"
+ },
+ {
+  "id": "pazmany-peter--kalauz",
+  "author": "pazmany-peter",
+  "title": "Isteni igazságra vezérlő kalauz",
+  "published": "1613 (Pozsony)",
+  "genre": "hitvitázó értekezés (próza)",
+  "theme": "A katolikus hit igazságának bizonyítása a protestánsokkal szemben – az ellenreformáció fő magyar nyelvű műve.",
+  "structure": "Terjedelmes, érvelő prózai mű barokk körmondatokkal.",
+  "keys": [
+   "barokk próza",
+   "ellenreformáció",
+   "retorikus érvelés"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://mek.oszk.hu/02000/02042/html/9.html"
+ },
+ {
+  "id": "homerosz--iliasz",
+  "author": "homerosz",
+  "title": "Iliász",
+  "published": "Kr. e. 8. sz. vége (a kutatók többsége szerint)",
+  "genre": "eposz",
+  "theme": "Akhilleusz haragja a tízéves trójai háború utolsó heteiben: Agamemnón elveszi Briszéiszt, Akhilleusz kivonul a harcból; Patroklosz halála után visszatér, megöli Hektórt, majd kiadja holttestét Priamosznak.",
+  "structure": "24 ének, kb. 15 700 sor, hexameter; Hektór temetésével zárul.",
+  "keys": [
+   "a haragvó hős",
+   "hősi becsület és gyász",
+   "eposzi kellékek"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Iliad"
+ },
+ {
+  "id": "homerosz--odusszeia",
+  "author": "homerosz",
+  "title": "Odüsszeia",
+  "published": "Kr. e. 8. sz. vége (a kutatók többsége szerint)",
+  "genre": "eposz",
+  "theme": "Odüsszeusz tízéves hazatérése a trójai háború után Ithakára, ahol leszámol a felesége, Pénelopé kezére pályázó kérőkkel.",
+  "structure": "24 ének, kb. 12 100 sor, hexameter; in medias res kezdés, 1–4. ének: Télemakheia, 9–12. ének: Odüsszeusz saját elbeszélése (Polüphémosz, Kirké, alvilág, szirének).",
+  "keys": [
+   "hazatérés (nosztosz)",
+   "a leleményes, vándorló hős",
+   "alászállás az alvilágba",
+   "hűség (Pénelopé)"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Odyssey"
+ },
+ {
+  "id": "szapho--aphroditehez",
+  "author": "szapho",
+  "title": "Aphroditéhez",
+  "published": "Kr. e. 7–6. sz.",
+  "genre": "óda (himnikus szerelmi vers)",
+  "theme": "A beszélő Aphrodité segítségét kéri viszonzatlan szerelmében.",
+  "structure": "Szapphó egyetlen biztosan teljes verse; szapphói strófákban.",
+  "keys": [
+   "személyes szerelmi líra",
+   "istenséghez forduló beszédhelyzet",
+   "szapphói strófa"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sappho"
+ },
+ {
+  "id": "vergilius--aeneis",
+  "author": "vergilius",
+  "title": "Aeneis",
+  "published": "Kr. e. 29–19 (befejezetlen; halála után kiadva)",
+  "genre": "eposz",
+  "theme": "A trójai Aeneas útja Trója pusztulásától Itáliáig, ahol utódai megalapítják Rómát; Dido, a karthágói királynő tragikus szerelme.",
+  "structure": "12 ének, hexameter; Róma nemzeti eposza Augustus korából.",
+  "keys": [
+   "a kötelességtudó hős (pius Aeneas)",
+   "küldetés és lemondás",
+   "nemzeti eposz"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Virgil"
+ },
+ {
+  "id": "vergilius--eclogak",
+  "author": "vergilius",
+  "title": "Eclogák (Bucolica)",
+  "published": "Kr. e. 39–38 k.",
+  "genre": "ecloga (pásztori költemény)",
+  "theme": "Pásztorok beszélgetései, dalversenyei, a vidéki élet idillje és a polgárháborús kor fenyegetettsége.",
+  "structure": "10 hexameteres költemény, gyakran párbeszédes formában, Theokritosz mintájára.",
+  "keys": [
+   "idill és fenyegetettség",
+   "párbeszédes forma",
+   "továbbélés: Radnóti eclogái"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Virgil"
+ },
+ {
+  "id": "horatius--odak",
+  "author": "horatius",
+  "title": "Ódák (Carmina)",
+  "published": "I–III. könyv: Kr. e. 23; IV. könyv később",
+  "genre": "óda",
+  "theme": "Életbölcselet (carpe diem, arany középút), barátság, szerelem, a mulandóság és a költői halhatatlanság.",
+  "structure": "4 könyv; görög eredetű lírai versformák latin nyelven.",
+  "keys": [
+   "carpe diem (I. 11.)",
+   "arany középút (II. 10.)",
+   "Exegi monumentum (III. 30.)"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Horace"
+ },
+ {
+  "id": "ovidius--atvaltozasok",
+  "author": "ovidius",
+  "title": "Átváltozások (Metamorphoses)",
+  "published": "Kr. u. 8-ra befejezve",
+  "genre": "elbeszélő költemény (mitológiai eposz)",
+  "theme": "Kb. 250 mítosz az átváltozásokról, a világ teremtésétől Julius Caesar istenüléséig (pl. Daidalosz és Ikarosz, Orpheusz és Eurüdiké, Narkisszosz).",
+  "structure": "15 könyv, hexameter, folyamatos elbeszélésként összefűzött történetek.",
+  "keys": [
+   "mítoszok tárháza",
+   "átváltozás mint alapmotívum",
+   "az európai művészet forrása"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ovid"
+ },
+ {
+  "id": "catullus--odi-et-amo",
+  "author": "catullus",
+  "title": "Odi et amo (85. vers)",
+  "genre": "epigramma",
+  "theme": "A szerelem ellentmondásos érzései: gyűlölet és szeretet egyszerre, a megmagyarázhatatlan gyötrődés.",
+  "structure": "Egyetlen disztichon (hexameter + pentameter).",
+  "keys": [
+   "ellentét, paradoxon",
+   "személyes szerelmi líra (Lesbia)",
+   "tömörség"
+  ],
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Catullus_85"
+ }
+]

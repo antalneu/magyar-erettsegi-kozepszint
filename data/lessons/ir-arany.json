@@ -1,0 +1,452 @@
+{
+  "id": "ir-arany",
+  "title": "Arany János",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Arany János pályáját a szalontai évektől az Őszikékig: a *Toldi* népies epikáját, a nagykőrösi évek lírai válságát és balladáit, valamint a kései, összegző költészetet. 8 kulcsmű értelmezési szempontjait és a ballada műfaji sajátosságait úgy tanulod meg, hogy írásban és szóban is biztosan alkalmazd őket.",
+    "examUse": "- **Írásbeli I.:** szerző–mű–műfaj–év párosítás, balladák felismerése, ballada-fogalmak (balladai homály, sűrítés, párbeszédesség).\n- **Írásbeli II.:** Arany különösen gyakori a műértelmezésnél: 2025 októberében *A hamis tanú* (ballada), 2026 májusában *A tölgyek alatt* (kései vers) volt a választható feladat. A témakifejtő esszében a bűn–bűnhődés, a létösszegzés (pl. *Epilógus*) vagy az ars poetica témájához jó anyag.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. balladák: bűn és bűnhődés; a *Toldi*; az Őszikék) memoriterrel.",
+    "prereq": [
+      "ir-petofi",
+      "ir-romantika",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "ballada",
+      "def": "Epikai, lírai és drámai elemeket egyesítő rövid verses mű (Greguss Ágost meghatározása szerint „tragédia dalban elbeszélve”). Tömör, drámai cselekmény, párbeszédek, sokszor tragikus vég."
+    },
+    {
+      "term": "balladai homály",
+      "def": "A ballada szándékos kihagyásai: az elbeszélő nem mond el mindent, az olvasónak kell kikövetkeztetnie az előzményeket, okokat (pl. az *Ágnes asszony*ban a gyilkosság körülményeit)."
+    },
+    {
+      "term": "lélektani ballada",
+      "def": "A bűn utáni lelki folyamatot, a lelkiismeret-furdalást és a megtörő tudatot ábrázolja (pl. *Ágnes asszony*, *Tengeri-hántás*)."
+    },
+    {
+      "term": "történelmi ballada",
+      "def": "Történelmi eseményt vagy mondát dolgoz fel, gyakran áttételesen a jelenre utalva (pl. *A walesi bárdok*, *Szondi két apródja* – a szabadságharc utáni elnyomás idején)."
+    },
+    {
+      "term": "elbeszélő költemény",
+      "def": "Verses epikai mű, kevesebb szereplővel, kisebb terjedelemmel, mint az eposz. A *Toldi* (1846) Arany legismertebb elbeszélő költeménye; trilógia része (*Toldi estéje*, *Toldi szerelme*)."
+    },
+    {
+      "term": "nagykőrösi évek",
+      "def": "1851–1860: Arany gimnáziumi tanár Nagykőrösön. A szabadságharc bukása utáni lelki válság, a fájdalmas önvizsgálat és a balladaköltészet első nagy korszaka."
+    },
+    {
+      "term": "Őszikék",
+      "def": "Arany kései verseinek ciklusa: 1877 nyarától, hosszú hallgatás után írt versek, főként a Margitszigeten. Gyulai Páltól 1856-ban kapott *Kapcsos könyv*be jegyezte; életében csak kevés jelent meg belőlük."
+    },
+    {
+      "term": "létösszegző vers",
+      "def": "Az élet egészére visszatekintő, mérleget vonó költemény. Aranynál: *Epilógus* (1877). A 2026. májusi érettségi témakifejtő feladata is a létösszegző versekről szólt."
+    },
+    {
+      "term": "szerepvers, kettős szólam",
+      "def": "A balladákban a különböző hangok (elbeszélő, szereplők, refrén) egymás mellett szólnak; pl. a *Szondi két apródja* két egymást váltó szólamra épül."
+    },
+    {
+      "term": "refrén",
+      "def": "Visszatérő sor vagy sorpár; Arany balladáiban a lelki állapot vagy a sors változását jelzi (pl. az *Ágnes asszony* könyörgő refrénje)."
+    }
+  ],
+  "method": "**Így dolgozz egy Arany-művel:**\n\n1. **Helyezd el a pályán.** Négy nagy szakasz: *szalontai korszak* (1840-es évek: *Az elveszett alkotmány*, *Toldi*), *a bukás utáni válság és Nagykőrös* (1850–1860: lírai önvizsgálat, első balladák), *a pesti évek* (1860–1877: szerkesztő, akadémiai hivatal, fordítás, *Buda halála*), *Őszikék* (1877-től: kései líra és balladák).\n2. **Balladánál** írd fel a cselekményt időrendben, és jelöld, mit hagy ki az elbeszélő (balladai homály). Melyik szakasz a bűn, melyik a bűnhődés?\n3. **Keresd a szerkezeti elvet:** egyszólamú vagy többszólamú? Keretes? Körkörös (vissza a kezdő képhez)? Párhuzamok, fokozás?\n4. **Figyeld a refrént:** változik-e? Mit árul el a szereplő tudatáról?\n5. **Lírai verseknél** keresd az énképet: alázat, kétség, lemondás, a költői hivatás kérdése, a nemzet sorsa a bukás után.\n6. **Nyelv és forma:** Arany a magyar nyelv legnagyobb mestere; figyeld a tájnyelvi, archaikus szavakat, a felező tizenkettest (*Toldi*), a balladák skót eredetű versformáit.\n7. **Kapcsold a korhoz:** 1849 utáni önkényuralom, cenzúra – sok vers áttételesen beszél a jelenről.\n\n**Szóbeli tételnél:** pályakép röviden → a tétel témája → 2 mű részletesen (cselekmény, szerkezet, értelmezés) → memoriter → kitekintés. Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Toldi* – az Előhang és az első ének eleje.\n- *A walesi bárdok* – első 4–5 versszak.\n- *Családi kör* – első két versszak.\n- *Ágnes asszony* – első két versszak a refrénnel.\n\n> Edward király, angol király\n> Léptet fakó lován:\n> Hadd látom, úgymond, mennyit ér\n> A velszi tartomány.\n— Arany János: A walesi bárdok (1857)",
+  "examples": [
+    {
+      "title": "1. Ballada-elemzés lépésről lépésre: Ágnes asszony",
+      "task": "Írd le az *Ágnes asszony* cselekményét időrendben, jelöld a balladai homályt, és magyarázd meg, mit jelent a vers végén a patakban mosó, megőszült asszony képe!",
+      "solution": "**Időrend:** (kimondatlan előzmény: Ágnes szeretője megöli a férjet, az asszony bűnrészes) → Ágnes a patakban mossa a véres lepedőt → elfogják, börtönbe kerül → a bíróság elé állítják; a bírák szánalomból hazaengedik, azzal a feltétellel, hogy mossa a leplet → Ágnes éveken át mossa, megőszül, megtörik.\n\n**Balladai homály:** a gyilkosság maga, Ágnes pontos szerepe és a szerető sorsa nem derül ki teljesen; csak töredékekből (a bírák szavai, Ágnes zavaros mentegetőzése) következtetünk.\n\n**A záró kép:** a folt nem jön ki a lepedőből – a bűn nem mosható le. A külső büntetés elmarad, de a **belső bűnhődés** (lelkiismeret, őrület) teljes. A megőszülés és a refrén (könyörgés az irgalomért) a lélek felbomlását mutatja. Ez a **lélektani ballada** lényege."
+    },
+    {
+      "title": "2. Történelmi ballada és áttétel: A walesi bárdok",
+      "task": "Mi a vers történelmi alapja, és miért értették a kortársak a jelenről szóló műnek?",
+      "solution": "**Történelmi alap:** I. Edward angol király a monda szerint Wales meghódítása után kivégeztette a walesi bárdokat (énekmondókat), mert dalaik ébren tartották a szabadság emlékét. Arany ezt a mondát dolgozta fel.\n\n**Áttétel:** a hagyomány szerint 1857-ben, Ferenc József magyarországi látogatásakor a költőktől üdvözlő verset vártak, és Arany ehelyett írta meg a balladát: a zsarnokot dicsőíteni nem hajlandó, inkább a máglyát választó bárdok a **költői helytállás** jelképei. A vers csak 1863-ban jelenhetett meg (a *Koszorú*ban).\n\n**Szerkezet:** Edward bejárja a „néma” tájat → lakoma, három bárd egymás után megtagadja a dicsőítést (öreg, ifjú, harmadik, aki kéretlenül lép elő) → ötszáz bárd máglyán hal meg → Edward Londonban bűntudattól gyötörve, a bárdok dalát hallja. A zsarnok is **bűnhődik**: lelkiismerete üldözi."
+    },
+    {
+      "title": "3. Időrend és pálya: Toldi és Őszikék",
+      "task": "Melyik mű tartozik a pálya elejéhez, és melyik a végéhez? *Toldi*, *Letészem a lantot*, *Szondi két apródja*, *Epilógus*. Indokold egy-egy jellemzővel!",
+      "solution": "- *Toldi* (1846, megjelent 1847) – pályakezdés, Kisfaludy Társaság díja; népies, optimista hősi történet.\n- *Letészem a lantot* (a szabadságharc bukása után) – a Petőfi elvesztése miatti gyász és a költői elnémulás verse.\n- *Szondi két apródja* (nagykőrösi korszak, 1856) – történelmi ballada a hűségről, a bukás utáni helyzetre utalva.\n- *Epilógus* (1877, Őszikék) – létösszegzés a pálya végén.\n\nAz ív: közösségi lelkesedés → gyász és válság → helytállás áttételes formában → személyes számvetés."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Arany minden balladáját „történelmi balladának” nevezni.",
+      "fix": "Különböztesd meg a **történelmi** (*A walesi bárdok*, *Szondi két apródja*) és a **lélektani** balladát (*Ágnes asszony*, *Tengeri-hántás*). Sok balladában mindkét réteg megvan."
+    },
+    {
+      "mistake": "A *Toldi* főhősét Arany korabeli parasztlegénynek tartani.",
+      "fix": "Toldi Miklós Nagy Lajos király korában (14. század) élt nemesifjú; a forrás Ilosvai Selymes Péter 16. századi históriás éneke. Arany a népies hőst a nemesi származású, de paraszti munkát végző Toldiban teremti meg."
+    },
+    {
+      "mistake": "Az Őszikéket Arany fiatalkori ciklusának hinni, mert „ősz” = szeptember.",
+      "fix": "Az Őszikék a pálya **őszén**, 1877-től született kései versek. A cím az életkorra, a kései alkotókorszakra utal."
+    },
+    {
+      "mistake": "A ballada műfaját csak epikai műfajként kezelni.",
+      "fix": "A ballada **három műnem határán** áll: epikus (történet), lírai (versforma, refrén, hangulat), drámai (párbeszédek, sűrített konfliktus)."
+    },
+    {
+      "mistake": "A *Családi kör*t egyszerű idillként elemezni.",
+      "fix": "A meghitt esti életkép mögött ott van a szabadságharc emléke (a vándor alakja, a háború utáni idő); az idill a nehéz kor menedéke, ezért nem teljesen felhőtlen."
+    }
+  ],
+  "summary": [
+    "Arany János (1817–1882) a magyar irodalom legnagyobb epikus költője és nyelvművésze; Petőfi barátja és pályatársa.",
+    "A *Toldi* (1846) népies elbeszélő költemény, amellyel 1847-ben elnyerte a Kisfaludy Társaság díját; ezzel kezdődött Petőfivel való barátsága.",
+    "A szabadságharc bukása és Petőfi halála után lírai válságba került; a nagykőrösi években (1851–1860) a fájdalmas önvizsgálat mellett balladákat írt.",
+    "Balladái a műfaj csúcsai: történelmi balladák (*A walesi bárdok*, *Szondi két apródja*) és lélektani balladák (*Ágnes asszony*) – fő témájuk a bűn és bűnhődés, a hűség és a helytállás.",
+    "Pesten (1860-tól) a Kisfaludy Társaság igazgatója, folyóiratok szerkesztője, majd az Akadémia titkára, főtitkára; jelentős Shakespeare- és Arisztophanész-fordító.",
+    "Az Őszikék (1877-től) a kései líra és a második balladakorszak: létösszegzés (*Epilógus*), kései lélektani balladák (*Tengeri-hántás*).",
+    "Arany epikájában és balladáiban a sűrítés, a kihagyás, a párbeszéd és a refrén drámai erejű; a magyar nyelv szókincsének kivételes gazdagsága jellemzi."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Hol és mikor született Arany János?",
+        "options": [
+          "Kiskőrös, 1823",
+          "Nagykőrös, 1817",
+          "Nagyszalonta, 1817",
+          "Kisújszállás, 1817"
+        ],
+        "answer": 2,
+        "explain": "1817. március 2-án született Nagyszalontán. Nagykőrösön 1851 és 1860 között tanított, Kisújszálláson 1834-ben segédtanító volt; Kiskőrös Petőfi szülőhelye."
+      },
+      {
+        "q": "Melyik művéért kapta Arany 1847-ben a Kisfaludy Társaság díját?",
+        "options": [
+          "Toldi",
+          "Toldi szerelme",
+          "Az elveszett alkotmány",
+          "Buda halála"
+        ],
+        "answer": 0,
+        "explain": "1846-ban *Az elveszett alkotmány*, 1847-ben a *Toldi* nyerte el a díjat. A *Toldi* után kezdődött barátsága Petőfivel."
+      },
+      {
+        "q": "Melyik ballada lélektani ballada elsősorban?",
+        "options": [
+          "A walesi bárdok",
+          "Szondi két apródja",
+          "Rákócziné",
+          "Ágnes asszony"
+        ],
+        "answer": 3,
+        "explain": "Az *Ágnes asszony* a bűn utáni lelki folyamatot, a megőrülést ábrázolja – a lélektani ballada mintapéldája."
+      },
+      {
+        "q": "Miért csak 1863-ban jelenhetett meg *A walesi bárdok*?",
+        "options": [
+          "Mert Arany évekre elveszítette a vers kéziratát.",
+          "A cenzúra miatt: a zsarnokság bírálataként olvasható.",
+          "Mert előbb angolul írta, és le kellett fordítani.",
+          "Mert Petőfi halála után nem akart verset kiadni."
+        ],
+        "answer": 1,
+        "explain": "Az 1857-es császárlátogatáshoz kapcsolódó vers a zsarnok dicsőítésének megtagadásáról szól; a cenzúra miatt csak később, álcázva jelent meg."
+      },
+      {
+        "q": "Mit jelent a „balladai homály”?",
+        "options": [
+          "A balladák jellegzetes éjszakai, sötét helyszíneit",
+          "A ballada komor, szomorú, reménytelen hangulatát",
+          "A kihagyást: az okokat az olvasónak kell kitalálnia",
+          "A régies, tájnyelvi, nehezen érthető szavakat"
+        ],
+        "answer": 2,
+        "explain": "A balladai homály a kihagyásos, sűrített elbeszélésmód következménye: nem minden derül ki, a hiányokat az olvasó tölti ki."
+      },
+      {
+        "q": "Mi az Őszikék?",
+        "options": [
+          "Arany kései verseinek ciklusa, 1877-től",
+          "Arany pályakezdő verseinek gyűjteménye",
+          "A *Toldi*-trilógia második része",
+          "Petőfi kései verseinek egyik ciklusa"
+        ],
+        "answer": 0,
+        "explain": "Az Őszikék 1877 nyarától született kései versek ciklusa (*Epilógus*, *Tengeri-hántás*, *Vörös Rébék*, *Híd-avatás* stb.)."
+      },
+      {
+        "q": "Melyik a *Toldi* forrása?",
+        "options": [
+          "Gergei Albert *Árgirus*-históriája",
+          "Zrínyi Miklós *Szigeti veszedelem*e",
+          "Egy walesi népmonda a bárdokról",
+          "Ilosvai Selymes Péter históriás éneke"
+        ],
+        "answer": 3,
+        "explain": "Arany Ilosvai Selymes Péter 16. századi Toldi-énekéből merített; egyes énekek előtt Ilosvai-sorok állnak mottóként. Az *Árgirus* Vörösmarty *Csongor és Tündé*jének forrása."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Írd a művek mellé a műfajukat! *Toldi*, *Ágnes asszony*, *Epilógus*, *A walesi bárdok*, *Családi kör*. Műfajok: elbeszélő költemény, lélektani ballada, történelmi ballada, létösszegző vers (elégikus hangú), életkép.",
+        "hints": [
+          "Két ballada van, de különböző típusú.",
+          "Az életkép egy hétköznapi jelenetet fest le."
+        ],
+        "solution": "- *Toldi* – elbeszélő költemény\n- *Ágnes asszony* – lélektani ballada\n- *Epilógus* – létösszegző vers (elégikus hangú)\n- *A walesi bárdok* – történelmi ballada\n- *Családi kör* – életkép"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe: a) Akadémiai főtitkár lesz; b) Nagykőrösre költözik tanárnak; c) elnyeri a *Toldi*val a Kisfaludy Társaság díját; d) elkezdi az Őszikék verseit; e) Pestre költözik, a Kisfaludy Társaság igazgatója lesz.",
+        "hints": [
+          "Nagykőrös 1851 – Pest 1860.",
+          "Az Őszikék a legkésőbbi."
+        ],
+        "solution": "c) 1847 → b) 1851 → e) 1860 → a) 1870-es évek eleje → d) 1877 nyara."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be a *Szondi két apródja* szerkezetét és fő gondolatát 6–8 mondatban!",
+        "hints": [
+          "Hány szólam szól a versben, és kik a beszélők?",
+          "Mi a török követ ajánlata, és mit válaszolnak az apródok?",
+          "Gondolj a keletkezés idejére (a szabadságharc után)."
+        ],
+        "solution": "**Mintamegoldás:** A ballada Drégely várának 1552-es ostromához kapcsolódik: Szondi György a túlerővel szemben hősi halált halt. A vers két szólamra épül: az egyik a két apród éneke, amely urukat, Szondit dicsőíti; a másik a török követ csábító beszéde, aki arra biztatja őket, hogy Ali basát énekeljék meg, és ajándékot ígér. A két szólam váltakozik, és nem találkozik: az apródok nem válaszolnak közvetlenül, hanem tovább éneklik halott uruk hőstetteit – ez a **hűség** megtagadhatatlan gesztusa. A szerkezet drámai: a fenyegetés és csábítás fokozódik, a hűség nem inog. Áttételesen a szabadságharc utáni helyzetre utal: a költő ne a győztest dicsőítse, hanem őrizze a legyőzöttek emlékét. Így a *Szondi két apródja* és *A walesi bárdok* rokon művek."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze a *Toldi* és az *Epilógus* hangulatát és világképét!",
+        "hints": [
+          "A *Toldi*: fiatal hős, erő, igazság, jutalom.",
+          "Az *Epilógus*: visszatekintés, lemondás, a vágyak késői teljesülése."
+        ],
+        "solution": "A *Toldi* (1846) a pálya elején született, derűs, bizakodó mű: a megalázott, de erős és becsületes Toldi Miklós végül a király kegyét és vitézi rangot nyer; a világ rendje igazságos, az érdem elnyeri jutalmát. Az *Epilógus* (1877) a pálya végén vonja meg az élet mérlegét: a lírai én úgy látja, hogy élete nagy részét a kötelesség, a hivatal és mások szolgálata vitte el, vágyai (független alkotás, nyugalom) csak későn, öregen teljesülnek. A hangulat elégikus, rezignált. A két mű közti különbség a pálya ívét mutatja: a közösségi optimizmustól a személyes, csendes számvetésig."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat:** *Arany János balladái: bűn és bűnhődés* (*Ágnes asszony*, *Szondi két apródja*). Készíts kb. 10 pontos vázlatot, jelöld a memoritert is!",
+        "hints": [
+          "Kezdd a ballada műfajával és Arany két balladakorszakával.",
+          "Az *Ágnes asszony*: belső bűnhődés; a *Szondi*: a bűn itt a hűtlenség lenne – a hűség megőrzése a fő érték.",
+          "Térj ki *A walesi bárdok* zsarnokának bűnhődésére is kitekintésként."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Arany a magyar ballada megteremtője; „tragédia dalban elbeszélve”.\n2. Két korszak: nagykőrösi balladák (1850-es évek) és Őszikék-balladák (1877-től).\n3. Műfaji jegyek: sűrítés, balladai homály, párbeszéd, refrén; epikus–lírai–drámai elemek.\n4. *Ágnes asszony* (1853): cselekmény időrendben, kihagyások.\n5. Értelmezés: a külső büntetés elmarad, a lelkiismeret ítél; a mosás mint kényszeres cselekvés, a folt mint a bűn jele; megőszülés, refrén.\n6. **Memoriter:** az *Ágnes asszony* első két versszaka.\n7. *Szondi két apródja*: történelmi háttér (Drégely, 1552), két szólam.\n8. Értelmezés: a csábítás elutasítása, hűség a halott úrhoz – áttételesen a szabadságharc utáni magatartás.\n9. Összevetés: az egyikben a bűn és következménye, a másikban az erkölcsi helytállás, amely nem hajlandó bűnt elkövetni.\n10. Kitekintés: *A walesi bárdok* – a zsarnok lelki bűnhődése; *A hamis tanú* (Őszikék) – az esküszegő bűnhődése.\n11. Zárás: Arany balladáiban az erkölcsi világrend a lélekben érvényesül.\n\nLásd még: [[sz-szobeli]], [[sz-muertelmezo-lira]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmezés-gyakorlat (vázlat):** Készíts vázlatot egy 500–800 szavas dolgozathoz, amely a *Családi kör* életképét értelmezi! Szempontok: a kép felépítése (tér, szereplők), a hangulat, a vándor alakjának szerepe.",
+        "hints": [
+          "Haladj a vers „kameramozgása” szerint: kint (udvar, állatok) → bent (konyha, család).",
+          "Ki lehet a vándor, és mit jelent az ő megjelenése a szabadságharc után?",
+          "Fogalmazz tézist: idill és történelem viszonya."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Arany a bukás után az otthon, a család idilljében keres menedéket; tézis: a *Családi kör* idillje mögött a történelmi veszteség emléke húzódik.\n2. Nyitókép: este, nyugalom, a falusi udvar (eperfa, állatok) – a természet és a munka rendje.\n3. Közelítés: a ház belseje, a családtagok (apa, anya, gyerekek) egymás után kerülnek elénk – életkép, festőiség.\n4. A vándor (szegény jövevény) megjelenése: a család befogadja, és a beszélgetésben felidéződik a háború – a szabadságharc utáni kor sebei.\n5. Hangulat: meghittség, de az idill törékeny; a múlt sebei jelen vannak.\n6. Forma: a nyitósor ismétlődése keretet ad, a versforma egyenletes, nyugodt ritmusa.\n7. Fogalmak: életkép, idill, keretes szerkezet, népiesség.\n8. Befejezés: az otthon a nemzeti tragédia után a megmaradás helye.\n\n*Megjegyzés:* az érettségin a szerkezet (bevezetés–tárgyalás–befejezés), a tézis és a szövegre hivatkozás legalább olyan fontos, mint az ötletek. Lásd: [[sz-muertelmezo-lira]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Arany pályája a **reformkor** népiességétől a **kiegyezés** utáni évtizedekig ível. Az 1840-es években a népiesség programja – a népköltészet és a nép mint irodalmi érték – Petőfivel közös ügye ([[ir-petofi]]). Az 1849-es bukás után az **önkényuralom** idején a cenzúra miatt sok költő áttételesen (történelmi témán, mondán keresztül) szólt a jelenről: ez magyarázza a nagykőrösi történelmi balladák jelentőségét.\n\nAz 1860-as évektől Pesten Arany az irodalmi élet középpontja: szerkesztő, a Kisfaludy Társaság igazgatója, az Akadémia tisztségviselője. A korszak európai irodalmában a romantika után a **realizmus** erősödött ([[ir-realizmus]]); Arany kései lírája a lélektani mélység és a személyes hang felé fordul. Korszakháttér: [[ir-romantika]].",
+    "career": "- **1817. március 2.:** születik Nagyszalontán, szegény református családban.\n- **1833:** a debreceni református kollégium diákja; 1834-ben Kisújszálláson segédtanító. **1836:** rövid ideig vándorszínész.\n- **1839:** Nagyszalontán aljegyző, később másodjegyző. **1840:** feleségül veszi Ercsey Juliannát (gyermekeik: Juliska és László).\n- **1846:** *Az elveszett alkotmány* elnyeri a Kisfaludy Társaság díját. **1847:** a *Toldi* is díjat nyer, és megjelenik; kezdődik barátsága **Petőfivel**.\n- **1848–49:** a szabadságharc idején nemzetőr, majd a debreceni kormány belügyminisztériumában fogalmazó.\n- **1850–1851:** lírai válság (*Letészem a lantot*, 1850); rövid ideig nevelő a Tisza családnál Geszten.\n- **1851 októberétől 1860-ig:** tanár a nagykőrösi református gimnáziumban; balladák, a nagyrészt még 1847–48-ban írt *Toldi estéje* befejezése és kiadása (1854), kisebb költemények kötete (1856). **1858:** az Akadémia tagja.\n- **1860:** Pestre költözik, a Kisfaludy Társaság igazgatója; *Szépirodalmi Figyelő* (1860–62), majd *Koszorú* (1863–65) szerkesztője. **1864:** *Buda halála*; Shakespeare-fordítások (*Szentivánéji álom*, *Hamlet*, *János király*).\n- **1865:** lánya, Juliska halála – hosszú hallgatás a lírában. Az Akadémia titkára, majd főtitkára (az 1870-es évek végéig).\n- **1877 nyarától:** az Őszikék versei, főként a Margitszigeten. **1879:** *Toldi szerelme*; **1880:** Arisztophanész-fordítások.\n- **1882. október 22.:** meghal Budapesten, egy héttel a Petőfi-szobor avatása után.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Népies epika – a *Toldi*:** a testi erő és a lelki nemesség egysége; a megalázott, jogtalanul hátrányba került hős igazságot nyer. A nemzeti hős népies alakban jelenik meg (paraszti munka, anyához való kötődés).\n- **Válság és önvizsgálat:** 1849 után a költő hivatásának értelme kérdőjeleződik meg (*Letészem a lantot*): Petőfi elvesztése, az ifjúság és a közösségi lelkesedés vége.\n- **Balladák – bűn és bűnhődés:** az erkölcsi világrend Aranynál a lélekben érvényesül; a bűnös nem kerülheti el a lelkiismeret ítéletét (*Ágnes asszony*, *A walesi bárdok* zsarnoka, *A hamis tanú*).\n- **Hűség és helytállás:** a legyőzöttek emlékének őrzése (*Szondi két apródja*, 1856), a zsarnok dicsőítésének megtagadása (*A walesi bárdok*).\n- **Idill és történelem:** a családi otthon a megmaradás helye (*Családi kör*), de az idillbe betör a történelem.\n- **Kései líra – Őszikék:** a független, magának író költő; számvetés (*Epilógus*), az öregség, a természet és az emlékezés témái (pl. *A tölgyek alatt*), második balladakorszak (*Tengeri-hántás*, *Vörös Rébék*, *Híd-avatás*, *A hamis tanú*).\n- **Nyelv és forma:** páratlan szókincs, tájnyelvi és archaikus elemek, felező tizenkettes, skót balladák formái, mesteri rímtechnika.",
+    "motifs": [
+      "bűn és lelkiismeret",
+      "folt, vér, mosás (Ágnes asszony)",
+      "hűség",
+      "ének, dal, lant – a költői hivatás",
+      "zsarnok és dalnok",
+      "este, otthon, család",
+      "erő és lelki nemesség (Toldi)",
+      "őrület",
+      "öregség, ősz",
+      "víz, patak, híd"
+    ],
+    "connections": "- **Petőfi** barátsága: a *Toldi* után Petőfi levéllel és verssel köszöntötte (1847. február); közös népies program ([[ir-petofi]]).\n- **Vörösmarty** romantikus eposzai (*Zalán futása*) után Arany a népies hőskölteményt teremtette meg ([[ir-vorosmarty]]).\n- **Madách Imre** *Az ember tragédiájá*t Arany nyelvileg átnézte és bevezette az irodalmi köztudatba ([[ir-drama-magyar]]).\n- **Shakespeare**-fordításai a magyar Shakespeare-kultusz alapjai ([[ir-drama-vilag]]).\n- A 20. században Babits és Kosztolányi is Arany nyelvművészetét tartotta mércének; a létösszegző versek hagyományához kapcsolódik pl. Babits és Kosztolányi kései lírája ([[ir-babits]], [[ir-kosztolanyi]]).\n- Témakifejtő esszéhez: bűn és bűnhődés (Arany-balladák – Szophoklész), létösszegzés ([[sz-temakifejto-eletmu]]).",
+    "authors": [
+      "arany-janos"
+    ],
+    "works": [
+      "arany-janos--toldi",
+      "arany-janos--leteszem-a-lantot",
+      "arany-janos--csaladi-kor",
+      "arany-janos--agnes-asszony",
+      "arany-janos--szondi-ket-aprodja",
+      "arany-janos--a-walesi-bardok",
+      "arany-janos--epilogus",
+      "arany-janos--tengeri-hantas"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Arany születése és halála",
+      "back": "1817. március 2., Nagyszalonta – 1882. október 22., Budapest"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Toldi* – év, műfaj, díj",
+      "back": "1846 (megj. 1847); elbeszélő költemény; Kisfaludy Társaság díja, 1847"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "A Toldi-trilógia részei",
+      "back": "*Toldi* (1846, megjelent 1847), *Toldi estéje* (megjelent 1854), *Toldi szerelme* (1879)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Nagykőrösi évek",
+      "back": "1851–1860: gimnáziumi tanár; válság, balladák (pl. *Ágnes asszony*, *Szondi két apródja*, *A walesi bárdok*)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A walesi bárdok* – keletkezés, megjelenés",
+      "back": "Írta 1857-ben (Ferenc József látogatása idején), megjelent 1863-ban"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Ballada (Greguss Ágost meghatározása)",
+      "back": "„Tragédia dalban elbeszélve” – epikus, lírai és drámai elemek egysége"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Balladai homály",
+      "back": "Szándékos kihagyás: az előzményeket, okokat az olvasó következteti ki"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Őszikék",
+      "back": "Kései versciklus 1877 nyarától (Margitsziget, *Kapcsos könyv*): *Epilógus*, *Tengeri-hántás*, *Vörös Rébék*, *Híd-avatás*"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Ágnes asszony* – típus és fő gondolat",
+      "back": "Lélektani ballada; a bűn nem mosható le, a lelkiismeret ítél"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Arany pesti tisztségei",
+      "back": "Kisfaludy Társaság igazgatója (1860), *Szépirodalmi Figyelő*, *Koszorú* szerkesztője, akadémiai titkár, majd főtitkár"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Buda halála*",
+      "back": "1864; a tervezett hun trilógia első része (elbeszélő költemény)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Albert Tezla: Hungarian Authors – Arany János (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+    },
+    {
+      "title": "János Arany – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Arany"
+    },
+    {
+      "title": "The Bards of Wales – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/The_Bards_of_Wales"
+    },
+    {
+      "title": "Arany János: Őszikék – MEK virtuális kiállítás",
+      "url": "https://mek.oszk.hu/00500/00596/html/index.htm"
+    },
+    {
+      "title": "Őszikék – a ciklus versei (MEK)",
+      "url": "https://mek.oszk.hu/00500/00596/html/ciklus/index.html"
+    },
+    {
+      "title": "A Kapcsos könyv (MEK)",
+      "url": "https://mek.oszk.hu/00500/00596/html/kapcsoskonyv/index.html"
+    },
+    {
+      "title": "Arany János költészete – Petőfi 1847. február 4-i levele (MEK)",
+      "url": "https://mek.oszk.hu/00500/00596/html/pallas/kolteszete.html"
+    },
+    {
+      "title": "Hungarian literature: The 19th century – Britannica",
+      "url": "https://www.britannica.com/art/Hungarian-literature/The-19th-century"
+    },
+    {
+      "title": "Arany János: A walesi bárdok (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/A_walesi_b%C3%A1rdok"
+    },
+    {
+      "title": "Arany János balladái – kétnyelvű kiadás, versenkénti keltezéssel (Ágnes asszony: 1853; Szondi két apródja: 1856. június) (MEK)",
+      "url": "https://www.mek.oszk.hu/00500/00593/00593.pdf"
+    }
+  ],
+  "unverified": [
+    "A *Családi kör* (1851) és a *Letészem a lantot* (1850) keletkezési éve saját ismereten alapul; a megnyitott források dátum nélkül említik őket, ezért a leckében korszakhoz kötve szerepelnek.",
+    "Az akadémiai főtitkári megbízatás kezdete forrásonként eltér (az angol Wikipedia szerint 1865-től főtitkár; más források szerint 1865/1866 titkár, főtitkár 1870/1871-től); a leckében óvatosan fogalmaztam.",
+    "A *Toldi* Ilosvai-mottói, a *Szondi két apródja* szerkezetének leírása, a *Családi kör* vándoralakjának, valamint a *Tengeri-hántás* és az *Epilógus* tartalmi összefoglalása saját olvasaton alapul."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Arany János (1817–1882) a magyar irodalom legnagyobb epikus költője és nyelvművésze, Petőfi barátja és pályatársa.",
+    "A *Toldi* (1846) népies elbeszélő költeménnyel 1847-ben elnyerte a Kisfaludy Társaság díját.",
+    "A szabadságharc bukása után lírai válságba került; a nagykőrösi években (1851–1860) balladákat írt.",
+    "Balladái történelmi (*A walesi bárdok*) vagy lélektani (*Ágnes asszony*) típusúak; fő témájuk a bűn és bűnhődés.",
+    "Az Őszikék (1877-től) a kései, összegző líra és a második balladakorszak."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–mű–műfaj párosítás, balladák felismerése, ballada-fogalmak (balladai homály, sűrítés, párbeszédesség).\n- **Írásbeli II.:** Arany-mű gyakran jön műértelmezésre (2025. október: *A hamis tanú*, 2026. május: *A tölgyek alatt*)."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Jegyezd meg: a ballada",
+      "text": "A ballada **három műnem határán** áll: epikus (történet), lírai (forma, refrén) és drámai (párbeszéd, sűrített konfliktus). Típusai Aranynál: **történelmi** (*A walesi bárdok*, *Szondi két apródja*) és **lélektani** (*Ágnes asszony*, *Tengeri-hántás*)."
+    },
+    {
+      "kind": "memoriter",
+      "step": 2,
+      "title": "Memoriter: A walesi bárdok",
+      "text": "> Edward király, angol király\n> Léptet fakó lován:\n> Hadd látom, úgymond, mennyit ér\n> A velszi tartomány.\n— Arany János: A walesi bárdok (1857)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: Őszikék",
+      "text": "Az Őszikék nem fiatalkori versek: a cím a pálya **őszére** utal, a ciklus 1877-től született kései verseket és balladákat gyűjt."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "A walesi bárdok",
+      "author": "Arany János",
+      "authorDied": 1882,
+      "text": "Edward király, angol király\nLéptet fakó lován:\nHadd látom, úgymond, mennyit ér\nA velszi tartomány.\n\nVan-e ott folyó és földje jó?\nLegelőin fű kövér?\nHasznált-e a megöntözés:\nA pártos honfivér?\n\nS a nép, az istenadta nép,\nHa oly boldog-e rajt’\nMint akarom, s mint a barom,\nMelyet igába hajt?\n\nFelség! valóban koronád\nLegszebb gyémántja Velsz:\nFöldet, folyót, legelni jót,\nHegy-völgyet benne lelsz.\n\nS a nép, az istenadta nép\nOly boldog rajta, Sire!\nKunyhói mind hallgatva, mint\nMegannyi puszta sir.\n\nEdward király, angol király\nLéptet fakó lován:\nKörötte csend amerre ment,\nÉs néma tartomány.\n\nMontgomery a vár neve,\nHol aznap este szállt;\nMontgomery, a vár ura,\nVendégli a királyt.\n\nVadat és halat, s mi jó falat\nSzem-szájnak ingere,\nSürgő csoport, száz szolga hord,\nHogy nézni is tereh;\n\nS mind, amiket e szép sziget\nÉtelt-italt terem;\nS mind, ami bor pezsegve forr\nTúl messzi tengeren.\n\nTi urak, ti urak! hát senkisem\nKoccint értem pohárt?\nTi urak, ti urak!... ti velsz ebek!\nNe éljen Eduárd?\n\nVadat és halat, s mi az ég alatt\nSzem-szájnak kellemes,\nAzt látok én: de ördög itt\nBelül minden nemes.\n\nTi urak, ti urak, hitvány ebek!\nNe éljen Eduárd?\nHol van, ki zengje tetteim -\nElő egy velszi bárd!\n\nEgymásra néz a sok vitéz,\nA vendég velsz urak;\nOrcáikon, mint félelem,\nSápadt el a harag.\n\nSzó bennszakad, hang fennakad,\nLehellet megszegik. -\nAjtó megől fehér galamb,\nŐsz bárd emelkedik.\n\nItt van, király, ki tetteidet\nElzengi, mond az agg;\nS fegyver csörög, haló hörög\nAmint húrjába csap.\n\n„Fegyver csörög, haló hörög,\nA nap vértóba száll,\nVérszagra gyűl az éji vad:\nTe tetted ezt, király!\n\nLevágva népünk ezrei,\nHalomba, mint kereszt,\nHogy sirva tallóz aki él:\nKirály, te tetted ezt!”\n\nMáglyára! el! igen kemény -\nParancsol Eduárd -\nHa! lágyabb ének kell nekünk;\nS belép egy ifju bárd.\n\n„Ah! lágyan kél az esti szél\nMilford-öböl felé;\nSzüzek siralma, özvegyek\nPanasza nyög belé.\n\nNe szülj rabot, te szűz! anya\nNe szoptass csecsemőt!...”\nS int a király. S elérte még\nA máglyára menőt.\n\nDe vakmerőn s hivatlanúl\nElőáll harmadik;\nKobzán a dal magára vall,\nEz íge hallatik:\n\n„Elhullt csatában a derék -\nNo halld meg Eduárd:\nNeved ki diccsel ejtené,\nNem él oly velszi bárd.\n\nEmléke sír a lanton még -\nNo halld meg Eduárd:\nÁtok fejedre minden dal,\nMelyet zeng velszi bárd.”\n\nMeglátom én! - S parancsot ád\nKirály rettenetest:\nMáglyára, ki ellenszegűl,\nMinden velsz énekest!\n\nSzolgái szét száguldanak,\nOrszág-szerin, tova.\nMontgomeryben így esett\nA híres lakoma. -\n\nS Edward király, angol király\nVágtat fakó lován;\nKörötte ég földszint az ég:\nA velszi tartomány.\n\nÖtszáz, bizony, dalolva ment\nLángsírba velszi bárd:\nDe egy se birta mondani\nHogy: éljen Eduárd. -\n\nHa, ha! mi zúg?... mi éji dal\nLondon utcáin ez?\nFelköttetem a lord-majort,\nHa bosszant bármi nesz!\n\nÁll néma csend; légy szárnya bent,\nSe künn, nem hallatik:\n„Fejére szól, ki szót emel!\nKirály nem alhatik.”\n\nHa, ha! elő síp, dob, zene!\nHarsogjon harsona:\nFülembe zúgja átkait\nA velszi lakoma...\n\nDe túl zenén, túl síp-dobon,\nRiadó kürtön át:\nÖtszáz énekli hangosan\nA vértanúk dalát.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Arany János összes versei (MEK 00597), eredeti helyesírással"
+    },
+    {
+      "title": "Ágnes asszony",
+      "author": "Arany János",
+      "authorDied": 1882,
+      "text": "Ballada\n\nÁgnes asszony a patakban\nFehér lepedőjét mossa;\nFehér leplét, véres leplét\nA futó hab elkapdossa.\nOh! irgalom atyja, ne hagyj el.\n\nOdagyűl az utcagyermek:\nÁgnes asszony, mit mos kelmed?\n„Csitt te, csitt te! csibém vére\nKeveré el a gyolcs leplet.”\nOh! irgalom atyja, ne hagyj el.\n\nÖsszefutnak a szomszédnők:\nÁgnes asszony, hol a férjed?\n„Csillagom, hisz ottbenn alszik!\nNe menjünk be, mert fölébred.”\nOh! irgalom atyja, ne hagyj el.\n\nJön a hajdu: Ágnes asszony,\nA tömlöcbe gyere mostan.\n„Jaj, galambom, hogy’ mehetnék,\nMíg e foltot ki nem mostam!”\nOh! irgalom atyja, ne hagyj el.\n\nMély a börtön: egy sugár-szál\nOdaférni alig képes;\nEgy sugár a börtön napja,\nÉje pedig rémtül népes.\nOh! irgalom atyja, ne hagyj el.\n\nSzegény Ágnes naphosszanta\nNéz e kis világgal szembe,\nNéz merően, - a sugárka\nMind belefér egy fél szembe.\nOh! irgalom atyja, ne hagyj el.\n\nMert, alighogy félre fordul,\nRémek tánca van körűle;\nHa ez a kis fény nem volna,\nÚgy gondolja: megőrülne.\nOh! irgalom atyja, ne hagyj el.\n\nÍm azonban, időtelve,\nBörtönének zárja nyílik:\nÁgnes a törvény előtt\nMegáll szépen, ahogy illik.\nOh! irgalom atyja, ne hagyj el.\n\nÖltözetjét rendbe hozza,\nKendőjére fordít gondot,\nSzöghaját is megsimítja\nNehogy azt higgyék: megbomlott.\nOh! irgalom atyja, ne hagyj el.\n\nHogy belép, a zöld asztalnál\nTisztes őszek ülnek sorra;\nSzánalommal néznek ő rá,\nEgy se mérges, vagy mogorva.\nOh! irgalom atyja, ne hagyj el.\n\n„Fiam, Ágnes, mit miveltél?\nSzörnyü a bűn, terhes a vád;\nKi a tettet végrehajtá\nSzeretőd ím maga vall rád.”\nOh! irgalom atyja, ne hagyj el.\n\n„Ő bitón fog veszni holnap,\nŐ, ki férjedet megölte;\nHoltig vizen és kenyéren\nRaboskodva bünhödöl te.”\nOh! irgalom atyja, ne hagyj el.\n\nKörültekint Ágnes asszony,\nMeggyőződni ép eszérül;\nHallja a hangot, érti a szót,\nS míg azt érti: „meg nem őrül.”\nOh! irgalom atyja, ne hagyj el.\n\nDe amit férjéről mondtak\nA szó oly visszásan tetszik;\nAz világos csak, hogy őt\nHaza többé nem eresztik.\nOh! irgalom atyja, ne hagyj el.\n\nNosza sírni, kezd zokogni,\nSűrü záporkönnye folyván:\nLiliomról pergő harmat,\nHulló vizgyöngy hattyu tollán.\nOh! irgalom atyja, ne hagyj el.\n\n„Méltóságos nagy uraim!\nNézzen Istent kegyelmetek:\nSürgetős munkám van otthon,\nFogva én itt nem űlhetek.”\nOh! irgalom atyja, ne hagyj el.\n\n„Mocsok esett lepedőmön,\nKi kell a vérfoltot vennem!\nJaj, ha e szenny ott maradna,\nHová kéne akkor lennem!”\nOh! irgalom atyja ne hagyj el.\n\nÖsszenéz a bölcs törvényszék\nHallatára ily panasznak.\nCsendesség van. Hallgat a száj,\nCsupán a szemek szavaznak.\nOh! irgalom atyja, ne hagyj el.\n\n„Eredj haza, szegény asszony!\nMosd fehérre mocskos lepled;\nEredj haza, Isten adjon\nErőt ahhoz és kegyelmet.”\nOh! irgalom atyja, ne hagyj el.\n\nS Ágnes asszony a patakban\nLepedőjét újra mossa;\nFehér leplét, tiszta leplét\nA futó hab elkapdossa.\nOh! irgalom atyja, ne hagyj el\n\nMert hiában tiszta a gyolcs,\nBenne többé semmi vérjel:\nÁgnes azt még egyre látja\nS épen úgy, mint akkor éjjel.\nOh! irgalom atyja, ne hagyj el.\n\nVirradattól késő estig\nÁll a vízben, széke mellett:\nHab zilálja rezgő árnyát,\nHaja fürtét kósza szellet.\nOh! irgalom atyja, ne hagyj el.\n\nHoldvilágos éjjelenkint,\nMikor a víz fodra csillog,\nMaradozó csattanással,\nFehér sulyka messze villog.\nOh! irgalom atyja, ne hagyj el.\n\nÉs ez így megy évrül-évre;\nTélen-nyáron, szünet nélkül;\nHarmat-arca hő napon ég,\nGyönge térde fagyban kékül.\nOh! irgalom atyja, ne hagyj el.\n\nŐszbe fordul a zilált haj,\nMár nem holló, nem is ében;\nTorz-alakú ránc verődik\nSzanaszét a síma képen.\nOh! irgalom atyja, ne hagyj el.\n\nS Ágnes asszony a patakban\nRégi rongyát mossa, mossa -\nFehér leple foszlányait\nA szilaj hab elkapdossa.\nOh! irgalom atyja, ne hagyj el.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Arany János összes versei (MEK 00597), eredeti helyesírással"
+    },
+    {
+      "title": "Epilogus",
+      "author": "Arany János",
+      "authorDied": 1882,
+      "text": "Az életet már megjártam.\nTöbbnyire csak gyalog jártam,\nGyalog bizon’...\nLegfölebb ha omnibuszon.\n\nLáttam sok kevély fogatot,\nFényes tengelyt, cifra bakot:\nS egy a lelkem!\nSoha meg se’ irigyeltem.\n\nNem törődtem bennülővel,\nHetyke úrral, cifra nővel:\nHogy’ áll orra\nAz út szélin baktatóra.\n\nHa egy úri lócsiszárral\nTalálkoztam s bevert sárral:\nNem pöröltem, -\nFélreálltam, letöröltem.\n\nHiszen az útfélen itt-ott,\nEgy kis virág nekem nyitott:\nAzt leszedve,\nMegvolt szívem minden kedve.\n\nAz életet, ím, megjártam;\nNem azt adott, amit vártam:\nNéha többet,\nKérve, kellve, kevesebbet.\n\nAda címet, bár nem kértem,\nS több a hír-név, mint az érdem:\nNagyravágyva,\nBételt volna keblem vágya.\n\nKik hiúnak és kevélynek -\nTudom, boldognak is vélnek:\nS boldogságot\nIrígy nélkül még ki látott?\n\nBárha engem titkos métely\nFölemészt: az örök kétely;\nS pályám bére\nÉgető, mint Nessus vére.\n\nMily temérdek munka várt még!...\nMily kevés, amit beválték\nFélbe’-szerbe’\nS hány reményem hagyott cserbe’!...\n\nAz életet már megjártam;\nMit szivembe vágyva zártam,\nAzt nem hozta,\nAttól makacsul megfoszta.\n\nEgy kis független nyugalmat,\nMelyben a dal megfoganhat,\nKértem kérve:\nS ő halasztá évrül-évre.\n\nCsöndes fészket zöld lomb árnyán,\nHova múzsám el-elvárnám,\nMely sajátom;\nBenne én és kis családom.\n\nMunkás, vidám öregséget,\nHol, mit kezdtem, abban véget...\nEnnyi volt csak;\nS hogy megint ültessek, oltsak.\n\nMost, ha adná is már, késő:\nEgy nyugalom vár, a végső:\nMert hogy’ szálljon,\nBár kalitja már kinyitva,\nRab madár is, szegett szárnyon?",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Arany János összes versei (MEK 00597), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Arany János: Ágnes asszony",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Arany János* Ágnes asszony *című balladáját! Mutassa be, hogyan jelenik meg a bűn és a bűnhődés, milyen szerepe van a refrénnek és a balladai homálynak, és fogalmazza meg véleményét a zárlatról!*\n\nA lelkiismeret nem hagyja nyugodni azt, aki bűnt követett el, még akkor sem, ha a külső büntetés elmarad. Arany János 1853-ban, nagykőrösi éveiben írt *Ágnes asszony* című lélektani balladája ezt a tapasztalatot mutatja meg egy falusi asszony sorsán keresztül. Tézisem az, hogy a ballada nem a bűntett történetére, hanem a bűntudat lélektani folyamatára épül, és a refrén, valamint a kihagyásos szerkezet teszi átélhetővé, hogyan vezet a feldolgozatlan bűn az őrületig.\n\nA ballada egy hétköznapinak tűnő jelenettel kezdődik: Ágnes asszony a patakban egy véres lepedőt mos. Az utcagyerekek kérdésére azt feleli, hogy „csibém vére” festette meg a gyolcsot. A hazugság az olvasó számára is sejteti, hogy valami szörnyűség történt, de a pontos eseményeket a vers nem mondja ki. Ez a balladai homály: csak fokozatosan, töredékekből derül ki, hogy Ágnes férjét a szeretője megölte, és az asszony bűnrészes. A kihagyások miatt az olvasó figyelme a tettről az asszony lelkiállapotára terelődik.\n\nA második szerkezeti egység a börtön és a bírák elé állítás. Ágnes nem a büntetéstől fél, hanem attól, hogy nem mehet haza mosni, mert a folt ott maradt a lepedőn. A bírák megszánják, és hazaengedik, hogy mossa fehérre a leplét. Az ítélet valójában nem a bíróságé, hanem a lelkiismereté: a külső büntetés helyett a belső bűnhődés kezdődik el.\n\nA harmadik egység az évtizedeken át tartó mosás. Ágnes asszony hajnaltól késő estig, sőt holdvilágos éjjeleken is a patakban áll. A lepedő már tiszta, „Benne többé semmi vérjel”, ő azonban egyre látja a foltot. Az idő múlását a természet és az asszony testének változása jelzi: haja „Őszbe fordul”, arcára ráncok verődnek. Minden versszak végén visszatér a refrén: „Oh! irgalom atyja, ne hagyj el.” A refrén kívülről szól, mintha egy narrátor vagy a közösség kérné az irgalmat az asszony számára. Az ismétlés monotóniája a mosás végtelen, értelmetlen mozdulatait idézi fel.\n\nA ballada formája is a lélektani folyamatot szolgálja. A versszakok rövidek, négy sorból és a refrénből állnak, a sorok ütemhangsúlyosak és dalszerűek. Ez az egyszerű, népies forma ellentétben áll a borzalmas tartalommal, és ez a feszültség teszi különösen nyugtalanítóvá a verset. A párbeszédek is fontos szerepet kapnak: a gyerekek, a szomszédasszonyok és a bírák kérdései egyre közelebb visznek az igazsághoz, Ágnes válaszai azonban kitérők. A „Csillagom, hisz ottbenn alszik!” mondat például azt mutatja, hogy az asszony már a tett után sem képes szembenézni azzal, ami történt. A drámai jelenetek és a narrátori részek váltakozása Greguss Ágost híres meghatározását idézi: a ballada olyan, mint egy dalban elbeszélt tragédia. Az *Ágnes asszony* ezt a meghatározást a lélek belső drámájával tölti meg.\n\nA zárlatban Ágnes asszony már csak „Régi rongyát mossa, mossa”: a megzavarodott öregasszony tovább ismétli értelmetlenné vált mozdulatát. A bűnhődés tehát nem ér véget, nincs feloldás, csak az irgalom reménye marad a refrénben. Véleményem szerint a zárlat azért megrendítő, mert a ballada nem ítélkezik az asszony felett. Arany részvéttel mutatja be a bűnöst, és azt sugallja, hogy a legsúlyosabb büntetést mindenki önmagában hordja. Ez a lélektani mélység teszi a balladát ma is hitelessé. A ballada arra is figyelmeztet, hogy a bűn feldolgozása nem a külső büntetéssel kezdődik és nem is azzal ér véget. Aki nem tud szembenézni tettével, az a saját lelkében marad rab, ahogy Ágnes asszony is a patak és a lepedő foglya lesz."
+    },
+    {
+      "title": "A bűn és a bűnhődés Arany János balladáiban",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be a bűn és a bűnhődés motívumát Arany János balladáiban! Elemzését legalább három balladára alapozza, és térjen ki a balladai homály szerepére is!*\n\nArany János balladái a magyar irodalom legsűrűbb, legdrámaibb művei közé tartoznak. Visszatérő témájuk a bűn és a bűnhődés, vagyis az, hogy a vétkes ember hogyan szembesül tettével. Tézisem az, hogy Arany balladáiban a bűnhődés mindig belülről, a lelkiismeretből fakad, és a balladai homály, a kihagyásos előadásmód éppen ezt a belső folyamatot teszi középponttá. Ezt három balladán mutatom be: az *Ágnes asszony* (1853), *A walesi bárdok* (1857) és a *Tetemre hívás* (1877) alapján.\n\nAz *Ágnes asszony* egy falusi asszony bűnhődését mutatja be. Ágnes bűnrészes férje meggyilkolásában, de a történetet a vers csak töredékesen, utalásokból tárja elénk. A bírák nem zárják börtönbe, hanem hazaküldik, hogy mossa a lepedőt. A mosás évekig tart; a gyolcs már tiszta, Ágnes azonban továbbra is látja rajta a vérfoltot. A refrén („Oh! irgalom atyja, ne hagyj el.”) a részvét és az irgalom kérését fejezi ki. Itt a bűnhődés teljesen lélektani: a büntetést az asszony saját lelkiismerete szabja ki.\n\n*A walesi bárdok* történelmi ballada, de a bűnhődés itt is a lélekben zajlik. I. Edward angol király a meghódított Walesben lakomát tart, és azt kívánja, hogy a bárdok dicsőítsék őt. A bárdok egymás után megtagadják ezt, és a zsarnok gyilkosságairól énekelnek, ezért a király máglyára küldi őket. A ballada utolsó része Londonban játszódik: Edward nem tud aludni, fülében a bárdok dala zúg, és a vértanúk éneke őrületbe kergeti. A kihagyás itt a helyszínváltásban rejlik: a máglya és a londoni éjszaka között nem látjuk, mi történik, csak a következményt. A bűnhődés tehát a hatalmas uralkodót is utoléri, mert lelkiismeretét nem tudja elhallgattatni.\n\nA kései *Tetemre hívás* a nagykőrösi balladák lélektani irányát viszi tovább. Benőt holtan találják, apja tetemre hívást rendel el, mert a régi hiedelem szerint a holttest sebe megnyílik, ha gyilkosa közeledik. A seb Kund Abigél előtt kezd vérezni. Kiderül, hogy a lány tréfából adta Benőnek a tőrt, és arra biztatta, hogy szúrja le magát, ha szereti. A bűn itt nem szándékos gyilkosság, hanem könnyelműség, a bűnhődés azonban így is kegyetlen: Abigél megőrül. A homály abban rejlik, hogy a ballada sokáig nem mondja ki, mi történt.\n\nA három balladában a forma is a bűnhődés ábrázolását szolgálja. Az *Ágnes asszony* refrénje minden versszak után visszatér, és ezzel a végtelen ismétlést, a soha véget nem érő mosást érzékelteti. *A walesi bárdok* hármas szerkezetű: a lakoma, a bárdok éneke és a londoni éjszaka egymásra épülő jelenetei fokozzák a feszültséget, a bárdok egyre keményebb szavai pedig a király dühét és bűnét is növelik. A *Tetemre hívás* a régi népi hiedelmet, a tetemre hívás szertartását használja fel, és ez a hiedelem lesz a lelkiismeret külső jele. Közös a balladákban, hogy a bűnös nem kerülheti el a szembesülést: a vérfolt, a vértanúk dala vagy a vérző seb mind azt jelzi, hogy a tett nem tűnik el nyomtalanul. Arany így a népi ballada hagyományát a modern lélektani ábrázolással kapcsolja össze.\n\nA három ballada összevetéséből kiderül, hogy Aranyt nem a bűntett izgalma érdekli, hanem a bűnös ember lelke. A bűnhődés minden esetben az őrület vagy annak határa, vagyis az, hogy a bűnös nem tud együtt élni a tettével. Véleményem szerint ez a lélektani igazság teszi Arany balladáit modernné: a lelkiismeret erejéről szólnak, amely a külső büntetésnél is erősebb."
+    }
+  ]
+}

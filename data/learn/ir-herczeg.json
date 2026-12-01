@@ -1,0 +1,166 @@
+{
+ "id": "ir-herczeg",
+ "goals": [
+  "Elhelyezed Herczeget a nemzeti-konzervatív irányban, és szembeállítod a Nyugat modernségével.",
+  "Megkülönbözteted a pálya két vonulatát: a derűs társadalomrajzolót és a történelmi írót, egy-egy művel.",
+  "Szétválasztod Az élet kapuja és a Bizánc valós és kitalált szereplőit, és megnevezed a fő szereplőket.",
+  "Megmagyarázod, hogyan lesz Herczegnél a történelmi tárgy a nemzeti sors példázata (Bizánc, Az élet kapuja).",
+  "Összeveted Herczeg, Mikszáth és Móricz dzsentriábrázolását egy témakifejtő esszében vagy szóbeli tételben."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi volt Herczeg helye a századforduló kettévált irodalmi életében?",
+   "options": [
+    "a Nyugat modernségének legfőbb szervezője",
+    "a népi írók mozgalmának egyik fiatal alapítója",
+    "az avantgárd folyóiratok szerkesztője",
+    "a nemzeti-konzervatív hagyomány vezéralakja"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint a Nyugat a modernséget, Herczeg és köre a nemzeti-konzervatív hagyományt képviselte.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mit jelent, hogy Németh G. Béla Herczeget „a lektűr magyar mesterének” nevezte?",
+   "options": [
+    "lekicsinyelte, mert lektűrt írt",
+    "elismerte mesterségbeli tudását",
+    "azt állította, hogy csak fordított",
+    "a Nyugat költői közé sorolta"
+   ],
+   "answer": 1,
+   "explain": "A lecke kiemeli, hogy a megnevezés nem lekicsinylés, hanem a mesterségbeli tudás elismerése.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mit jelent, hogy Herczegnél a történelmi tárgy példázat?",
+   "options": [
+    "a mű pontos, dokumentumszerű, tudományos történelemkönyv",
+    "a múlt eseménye a jelen kérdéseire is választ keres",
+    "a múlt eseményei csak díszletek a szerelemhez",
+    "a szerző a jövőt jósolja meg tudományosan"
+   ],
+   "answer": 1,
+   "explain": "A történelmi tárgy nem öncélú: a múlt eseménye a jelen kérdéseire, például a nemzeti sorsra keres választ.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik szereplő kitalált Az élet kapujában?",
+   "options": [
+    "Bakócz Tamás",
+    "X. Leó pápa",
+    "II. Gyula pápa",
+    "Vértesi Tamás"
+   ],
+   "answer": 3,
+   "explain": "A módszer szerint Bakócz Tamás és X. Leó valós alak, Vértesi Tamás és Fiametta kitalált szereplő.",
+   "basis": "callouts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Kinek a szemével látjuk gyakran a nagy eseményeket Herczeg történelmi regényeiben?",
+   "options": [
+    "egy fiatal, kitalált szereplőével",
+    "mindig a király vagy a pápa szemével",
+    "egy mindentudó, idős krónikáséval",
+    "a győztes ellenség vezérének szemével"
+   ],
+   "answer": 0,
+   "explain": "A módszer 4. lépése szerint gyakran egy fiatal, kitalált szereplő, például Vértesi Tamás szemével látjuk az eseményeket.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mit jelent a „kulcs” Az élet kapuja címének magyarázatában?",
+   "options": [
+    "a török szultán elrejtett kincstárát",
+    "Bakócz esztergomi palotáját",
+    "a pápaságot, Szent Péter kulcsait",
+    "a Medici család bankját"
+   ],
+   "answer": 2,
+   "explain": "A kaput csak Szent Péter kulcsaival, vagyis a pápaság tekintélyével lehetne megnyitni; Bakócz kudarcával a kapu bezárul.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mi okozza a 2. példa szerint Bizánc bukását a külső ellenségen túl?",
+   "options": [
+    "a császár gyávasága és gyors, titkos menekülése",
+    "a genovai zsoldosok hiánya a csatában",
+    "egy földrengés, amely ledönti a falakat",
+    "az előkelők széthúzása, önzése és árulása"
+   ],
+   "answer": 3,
+   "explain": "A bukás nemcsak a török túlerő miatt következik be: a bizánci előkelők széthúzása, önzése és árulásai belülről bomlasztják a birodalmat.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3c",
+   "q": "A Gyurkovics-lányokban az elbeszélő előre elárulja, hogy minden lány férjhez megy. Miből fakad akkor a feszültség?",
+   "options": [
+    "abból, ki hal meg a végén",
+    "abból, hogyan mennek férjhez",
+    "abból, ki lesz a gyilkos",
+    "abból, ki nyeri meg a párbajt"
+   ],
+   "answer": 1,
+   "explain": "A példa szerint a feszültség nem a „mi lesz?”, hanem a „hogyan?” kérdéséből fakad: minden fejezet egy udvarlástörténet.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Egy diák a Bizáncot regénynek nevezi. Mi a javítás?",
+   "options": [
+    "történelmi tragédia, vagyis dráma",
+    "elbeszélő költemény, versben",
+    "társasági vígjáték, könnyed szalondarab",
+    "anekdotikus novelláskötet"
+   ],
+   "answer": 0,
+   "explain": "A Bizánc dráma (történelmi tragédia, bemutató: 1904); Herczeg történelmi regényei a Pogányok, A hét sváb, Az élet kapuja, Pro libertate!",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Hogyan írd helyesen a szerző nevét az érettségin?",
+   "options": [
+    "Herceg, c-vel, mai módon",
+    "Hertzeg, tz-vel, német módra",
+    "Herczeg, cz-vel, betűhíven",
+    "Herczek, k-val a végén"
+   ],
+   "answer": 2,
+   "explain": "A helyes írásmód Herczeg: a régi családnévírású neveket betűhíven kell írni, különben helyesírási hibának számít.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Miben különbözik Herczeg és Mikszáth dzsentriábrázolása?",
+   "options": [
+    "Herczeg rokonszenvező, Mikszáth ironikus-kritikus",
+    "Herczeg ironikus-kritikus, Mikszáth rokonszenvező",
+    "mindketten kíméletlenül leleplezik a dzsentrit",
+    "egyikük sem írt soha a dzsentri világáról"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint a dzsentri ábrázolásának két útja: Mikszáth ironikus-kritikus, Herczeg rokonszenvező.",
+   "basis": "literature.connections"
+  }
+ ]
+}

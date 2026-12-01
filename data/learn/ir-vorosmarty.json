@@ -1,0 +1,166 @@
+{
+ "id": "ir-vorosmarty",
+ "goals": [
+  "Felvázolod Vörösmarty pályájának három szakaszát, és mindegyikhez hozzárendeled a kulcsműveket.",
+  "Megkülönbözteted a Szózatot a Himnusztól szerző, év és címzett szerint.",
+  "Elemzed a Szózat keretes szerkezetét és idősíkjait.",
+  "Megnevezed a Gondolatok a könyvtárban kiinduló kérdését, pesszimista érveit és záró fordulatát.",
+  "Elmondod szóban a Szózatot memoriterként, és a műveket a nemzet sorsa témájához kapcsolod."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Kihez szól a Szózat, szemben a Himnusszal?",
+   "options": [
+    "Istenhez, imádságként",
+    "A nemzethez, felszólításként",
+    "A szeretett nőhöz, vallomásként",
+    "Az emberiséghez, panaszként"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a Himnusz Istenhez szóló imádság, a Szózat a nemzethez szóló felszólítás.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Melyik szerep illik Vörösmartyhoz a reformkorban a pályakép szerint?",
+   "options": [
+    "A Nyugat folyóirat szerkesztője",
+    "A Kisfaludy Társaság ellenfele",
+    "A Pesti Napló hivatalos cenzora",
+    "Az Athenaeum egyik szerkesztője"
+   ],
+   "answer": 3,
+   "explain": "A pályakép szerint 1837-től Bajzával és Toldyval az Athenaeum folyóirat szerkesztője volt.",
+   "basis": "literature.career"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik műfaj jellemzője a hirtelen hangulatváltás és a csapongó, végletes érzelem?",
+   "options": [
+    "óda",
+    "nemzeti eposz",
+    "rapszódia",
+    "drámai költemény"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a rapszódia szenvedélyes, csapongó műfaj hirtelen hangulatváltásokkal; példája A vén cigány.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mit jelent, hogy az Előszó látomás (vízió)?",
+   "options": [
+    "A történelmet mitikus szintre emeli",
+    "Tárgyilagos krónikát ad a csatákról",
+    "Egy szerelmi élményt idéz fel részletesen",
+    "Egy könyv tartalmát foglalja össze előre"
+   ],
+   "answer": 0,
+   "explain": "A fogalom szerint a látomás kozmikus képsorral a történelmet mitikus szintre emeli; az Előszó így jeleníti meg a szabadságharcot.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mi a közös a Gondolatok a könyvtárban és A vén cigány szerkezetében?",
+   "options": [
+    "Mindkettő hexameterben íródott",
+    "Mindkettő a honfoglalást dolgozza fel",
+    "Mindkettőben fordulat van a végén",
+    "Mindkettő keretes, azonos versszakokkal"
+   ],
+   "answer": 2,
+   "explain": "A tipp szerint mindkét versben fordulat van: az egyik a cselekvés vállalásával, a másik a reménnyel zárul.",
+   "basis": "callouts[3]"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mit vizsgál Vörösmarty *Az emberek* és a Gondolatok a könyvtárban című versében?",
+   "options": [
+    "A szerelem boldogságát",
+    "A honfoglalás hőseit",
+    "A cigányzene szépségét",
+    "Halad-e a világ"
+   ],
+   "answer": 3,
+   "explain": "Az értelmezési szempontok szerint mindkét vers kérdése az, hogy halad-e a világ; a költő kimondja kétségeit.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi a két jövőbeli lehetőség a Szózatban a szerkezeti elemzés szerint?",
+   "options": [
+    "A forradalom vagy a kiegyezés",
+    "A honfoglalás vagy a tatárjárás",
+    "Az emigráció vagy a bujdosás",
+    "Jobb kor vagy nagyszerű halál"
+   ],
+   "answer": 3,
+   "explain": "A kidolgozott példa szerint a jövő két lehetősége: eljön a jobb kor, vagy a nagyszerű halál következik.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Melyik a pesszimista érvek egyike a Gondolatok a könyvtárban elemzésében?",
+   "options": [
+    "A könyveket ma már senki sem olvassa",
+    "A papír a szegények rongyaiból van",
+    "A könyvtár leégett a háborúban",
+    "A tudósok nem írnak magyar nyelven"
+   ],
+   "answer": 1,
+   "explain": "A példa szerint a könyvek papírja a szegények rongyaiból készül, miközben folytatódik a nyomor és az elnyomás.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Mit képvisel a három vándor a Csongor és Tündében?",
+   "options": [
+    "A három évszakot",
+    "A szerelem három fokát",
+    "A pénz, a hatalom és a tudás útját",
+    "A múlt, a jelen és a jövő idősíkját"
+   ],
+   "answer": 2,
+   "explain": "A gyakori hibák javítása szerint Kalmár, Fejedelem és Tudós a pénz, a hatalom és a tudás útját képviseli.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért ironikus-tragikus az *Előszó* cím?",
+   "options": [
+    "Mert egy kötet tényleges bevezetője",
+    "Mert Petőfi kötetéhez írta ajánlásul",
+    "Mert a vers a Szózat közvetlen folytatása",
+    "Mert meg nem valósult mű előszava"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint a vers egy elmaradt jövő, egy meg nem valósult mű előszava, valójában a bukás látomásos összegzése.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Kiknek a költészete folytatja Vörösmarty kétségekkel teli gondolati líráját a lecke szerint?",
+   "options": [
+    "Ady és Babits",
+    "Csokonai és Berzsenyi",
+    "Balassi és Zrínyi",
+    "Kazinczy és Kölcsey"
+   ],
+   "answer": 0,
+   "explain": "Az összefoglalás és a kapcsolatok szerint Vörösmarty Ady és Babits gondolati költészetének előzménye.",
+   "basis": "summary[7]"
+  }
+ ]
+}

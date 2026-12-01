@@ -1,0 +1,152 @@
+{
+ "id": "ir-berzsenyi-kolcsey",
+ "goals": [
+  "Meghatározod egy Berzsenyi- vagy Kölcsey-vers műfaját, verselését és korstílusát (vers–műfaj–verselés–korstílus párosítás).",
+  "Elhelyezed a két költőt a klasszicizmus és a romantika határán, és megindokolod, miért klasszicista Berzsenyi.",
+  "Összeveted, hogyan használja a múlt–jelen ellentétet A magyarokhoz és a Huszt, és mi a két vers következtetése.",
+  "Helyesen datálod a Himnusz befejezését, megjelenését és megzenésítését, és megkülönbözteted a Szózattól.",
+  "Felmondod a Himnusz, a Huszt vagy A közelítő tél memoriterét, és egy szóbeli tételbe építed."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Milyen történelmi háttér előtt születtek Berzsenyi hazafias ódái?",
+   "options": [
+    "a napóleoni háborúk idején",
+    "az 1832–36-os országgyűlés alatt",
+    "Kölcsey 1817-es kritikája után",
+    "az Aurora évkönyv indulásakor"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a napóleoni háborúk idején (1805–1807) születtek Berzsenyi hazafias ódái.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mit jelzett Kölcsey pályáján a Rákóczi, hajh című óda (1817)?",
+   "options": [
+    "a megismerkedést Kazinczyval",
+    "az országgyűlési pálya kezdetét",
+    "a klasszicizmustól való eltávolodást",
+    "a teljes visszatérést az antik formákhoz"
+   ],
+   "answer": 2,
+   "explain": "A pályarajz szerint a Rákóczi, hajh már a klasszicizmustól való eltávolodást jelzi.",
+   "basis": "literature.career"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik jellemző illik az ódára, de nem az elégiára?",
+   "options": [
+    "mérsékelt, szomorkás és emlékező a hangja, mint egy sóhaj",
+    "emelkedett hangon magasztos tárgyat dicsőít",
+    "rövid, csattanóval zárul, disztichonban",
+    "az elmúlás és a veszteség a fő tárgya"
+   ],
+   "answer": 1,
+   "explain": "Az óda emelkedett, ünnepélyes műfaj; az elégia mérsékelt, szomorkás, az elmúlásról szól, a csattanó az epigrammára jellemző.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Miben tér el a Himnusz verselése a Huszt verselésétől?",
+   "options": [
+    "a Himnusz disztichon, a Huszt ütemhangsúlyos",
+    "mindkettő alkaioszi strófában íródott",
+    "mindkettő ütemhangsúlyos, népdalszerű",
+    "a Himnusz ütemhangsúlyos, a Huszt disztichon"
+   ],
+   "answer": 3,
+   "explain": "A módszer szerint Kölcseynél vegyes a verselés: a Huszt disztichon, a Himnusz ütemhangsúlyos.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mire figyelj a módszer szerint, ha egy versben múlt–jelen ellentétet találsz?",
+   "options": [
+    "hány évszám szerepel a versben",
+    "melyik évben adták ki először a verset",
+    "mi a vers következtetése belőle",
+    "hány versszakos a költemény"
+   ],
+   "answer": 2,
+   "explain": "A 4. lépés szerint azt kell figyelni, mi a következtetés: intés, ima, cselekvésre szólítás vagy reménytelenség.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi a tájleírás szerepe A közelítő télben az 1. példa szerint?",
+   "options": [
+    "a lírai én lelkiállapotát vetíti ki",
+    "öncélú, pontos képet ad egy kertről",
+    "a napóleoni háború csatáit idézi fel",
+    "Kazinczy niklai birtokát mutatja be"
+   ],
+   "answer": 0,
+   "explain": "A példa szerint a tájleírás nem öncélú: az őszi táj az elmúlás és a fiatalság elvesztésének képe.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miben különbözik A magyarokhoz és a Huszt következtetése a 3. példa szerint?",
+   "options": [
+    "Berzsenyi cselekvésre szólít, Kölcsey ostoroz",
+    "mindkét vers a múlt siratásában marad meg",
+    "mindkét vers Isten szánalmáért könyörög",
+    "Berzsenyi ostoroz, Kölcsey cselekvésre szólít"
+   ],
+   "answer": 3,
+   "explain": "Mindkét vers a múlt nagyságából indul, de Berzsenyi a jelen romlását ostorozza, Kölcsey elfordul a múlttól, és cselekvésre szólít.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Mi a különbség a Himnusz és a Szózat megszólítottja között?",
+   "options": [
+    "a Himnusz a nemzethez, a Szózat Istenhez szól",
+    "a Himnusz Istenhez, a Szózat a nemzethez szól",
+    "mindkettő Istenhez szóló imádság",
+    "mindkettő Kölcsey verse, csak más évből"
+   ],
+   "answer": 1,
+   "explain": "A Himnusz Kölcsey imája, a Szózat Vörösmarty műve, amely a magyarokhoz beszél.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Egy diák Berzsenyit romantikus költőnek nevezi. Mi szól ez ellen a lecke szerint?",
+   "options": [
+    "népdalszerű, ütemhangsúlyos, laza verselése és formái",
+    "antik műfajok, időmérték, Horatius-i eszmény",
+    "Erkel Ferenccel közös megzenésítései",
+    "országgyűlési beszédei a reformokról"
+   ],
+   "answer": 1,
+   "explain": "Berzsenyi a klasszicizmus költője: antik műfajok, időmértékes verselés, Horatius-i eszmény; romantikus vonásai csak árnyalják ezt.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Kiknél élnek tovább a 20. században Berzsenyi antik formái és Horatius-kultusza?",
+   "options": [
+    "Csokonainál és Kazinczynál",
+    "Petőfinél és Aranynál",
+    "Adynál és Vörösmartynál",
+    "Radnótinál és Babitsnál"
+   ],
+   "answer": 3,
+   "explain": "A kapcsolódások szerint Radnóti eklogái és Babits klasszicizmusa viszi tovább Berzsenyi antik hagyományát.",
+   "basis": "literature.connections"
+  }
+ ]
+}

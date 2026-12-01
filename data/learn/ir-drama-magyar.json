@@ -1,0 +1,152 @@
+{
+ "id": "ir-drama-magyar",
+ "goals": [
+  "Párosítod a négy magyar drámát a szerzőjével, műfajával és korával (nemzeti dráma, drámai költemény, groteszk tragikomédia, parabola).",
+  "Megfogalmazod egy mondatban a Bánk bán, Az ember tragédiája és a Tóték alapkonfliktusát.",
+  "Megmagyarázod Az ember tragédiája keretes, álomszerű szerkezetét és a zárlat jelentését.",
+  "Kimutatod a Tótékban a komikus és a tragikus réteg összefonódását, vagyis a groteszket.",
+  "Elmondod szóban egy magyar drámatétel vázlatát: kor és színház, konfliktus, kulcsjelenet, mai érvényesség."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Milyen színházi helyzetben született a Bánk bán a lecke szerint?",
+   "options": [
+    "már a Nemzeti Színház mutatta be azonnal",
+    "még nem volt állandó pesti magyar kőszínház",
+    "Paulay Ede rendezte rögtön a pályázat után",
+    "a cenzúra minden magyar előadást támogatott"
+   ],
+   "answer": 1,
+   "explain": "Az 1810-es években a magyar színjátszás vándortársulatokra szorult; az állandó pesti kőszínház csak 1837-ben nyílt meg.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miben különbözik a drámai költemény a szokásos színpadi drámától?",
+   "options": [
+    "mindig vidám, zenés darab, sok dallal",
+    "csak egyetlen szereplő beszél benne végig",
+    "rövid, egyfelvonásos népi tréfa a faluról",
+    "elsősorban olvasásra szánt, filozófiai mű"
+   ],
+   "answer": 3,
+   "explain": "A drámai költemény drámai formájú, de elsősorban olvasásra szánt mű, amely az emberiség sorsát, a történelem értelmét vizsgálja.",
+   "basis": "concepts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mi Bánk tragikus vétsége a lecke szerint?",
+   "options": [
+    "megöli a királynét, mielőtt tisztán látna",
+    "csatlakozik Petur lázadásához a király ellen",
+    "elárulja a király tervét Ottónak és Biberachnak",
+    "szándékosan megmérgezi Melindát a palotában"
+   ],
+   "answer": 0,
+   "explain": "Bánk vétsége, hogy a királynét megöli, mielőtt tisztán látná a helyzetet, közben pedig elhanyagolta családját.",
+   "basis": "concepts[3]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik konfliktus-megfogalmazás tartozik a módszer szerint a Tótékhoz?",
+   "options": [
+    "a királyhoz való hűség ütközik a nép iránti felelősséggel",
+    "a kételkedő értelem ütközik a remény és küzdés értékével",
+    "az alkalmazkodás ütközik az emberi méltósággal",
+    "a szerelem ütközik a vallási törvénnyel és a szülőkkel"
+   ],
+   "answer": 2,
+   "explain": "A módszer 4. lépése szerint Tótékban az alkalmazkodás áll szemben az emberi méltósággal; a hűség a Bánk bán, a kétely a Tragédia konfliktusa.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Kit sorol a módszer a Bánk bán szereplői közül a közvetítők közé?",
+   "options": [
+    "Tiborcot",
+    "Gertrudist",
+    "Ottót",
+    "Biberachot"
+   ],
+   "answer": 3,
+   "explain": "A viszonyrendszer-vázlat szerint Gertrudis és Ottó a hatalom, Bánk, Petur és Tiborc a másik oldal, Biberach a közvetítő.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Miért magánéleti és közéleti tragédia egyszerre a Bánk bán az 1. példa szerint?",
+   "options": [
+    "mert a mű két külön, egymástól független darabból áll",
+    "mert a két szál a királyné megölésében ér össze",
+    "mert Bánk csak a családjával törődik",
+    "mert a közéleti szál a végén elmarad"
+   ],
+   "answer": 1,
+   "explain": "A közéleti és a magánéleti szál nem válik szét: a királyné és Bánk összecsapásában ér össze, ettől nemzeti dráma és személyes tragédia.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért fontos, hogy a Tragédia történeti színei álomként jelennek meg?",
+   "options": [
+    "mert így a jövő nem végleges, Ádám dönthet",
+    "mert így Lucifer végleg győz az Úr felett",
+    "mert az álom a színházi díszlet miatt kell",
+    "mert Ádám az álomban örökre megváltozik"
+   ],
+   "answer": 0,
+   "explain": "A 2. példa szerint az álomforma miatt a jövő nem végleges: Ádám felébred, és szabadon dönthet.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Valaki Madách Luciferét egyszerű ördögnek tartja. Mi a javítás?",
+   "options": [
+    "egy vidám népmesei figura, aki csak tréfál és ugrál",
+    "Éva egyik alakja a történeti színekben",
+    "a kétely, a tagadás és a hideg értelem szelleme",
+    "az Úr hűséges szolgája, aki sosem lázad"
+   ],
+   "answer": 2,
+   "explain": "Madách Lucifere a tagadás, a kétely, a hideg értelem szelleme, Ádám vitapartnere és a fejlődés ösztönzője is.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért hiba Gertrudist a Bánk bánban puszta gonosznak beállítani?",
+   "options": [
+    "mert Ottó tettében közvetlenül nem vétkes",
+    "mert valójában ő a mű főhőse",
+    "mert ő menti meg végül Melindát Ottótól",
+    "mert a mű végén ő bünteti Bánkot"
+   ],
+   "answer": 0,
+   "explain": "Gertrudis felelős az udvar romlottságáért, de Ottó tettében közvetlenül nem vétkes; a mű ereje a felelősség összetettsége.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik művekkel vetik össze gyakran Az ember tragédiáját?",
+   "options": [
+    "Kleist Kohlhaas Mihályával és Örkény egyperceseivel",
+    "Erkel operájával és Katona Bánk bánjával",
+    "Goethe Faustjával és Milton Elveszett paradicsomával",
+    "Shakespeare vígjátékaival és Sütő András történelmi drámáival"
+   ],
+   "answer": 2,
+   "explain": "A kapcsolódások szerint a Tragédiát gyakran Goethe Faustjával és Milton Elveszett paradicsomával vetik össze.",
+   "basis": "literature.connections"
+  }
+ ]
+}

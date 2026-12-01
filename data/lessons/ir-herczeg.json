@@ -1,0 +1,409 @@
+{
+  "id": "ir-herczeg",
+  "title": "Herczeg Ferenc",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Herczeg Ferenc pályáját a századvég sikeres társadalmi regényeitől és vígjátékaitól a nagy történelmi művekig (*Bizánc*, *Az élet kapuja*, *Pro libertate!*); megtanulod 7 mű legfontosabb adatait és értelmezési szempontjait, és azt, hogyan használja Herczeg a történelmi tárgyat a nemzeti sors példázataként.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** Herczeg a 2024-től érvényes követelményben új kötelező szerző, ezért adatkérdések várhatók: 2026 májusában hibajavító feladat kérdezett rá, hogy melyik lapot alapította (helyesen: *Új Idők*), és *Az élet kapuja* szereplőit is meg kellett nevezni (Bakócz Tamás, Vértesi Tamás, Fiametta, Medici bíboros).\n- **Írásbeli II.:** a 2025. májusi témakifejtő feladat (a történelem irodalmi ábrázolása) útmutatója a *Pro libertate!*, *Az élet kapuja* és a *Bizánc* címét is lehetséges példaként sorolja – történelmi témájú esszében Herczeg jó választás.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. történelmi regény és dráma, a dzsentri humoros ábrázolása).",
+    "prereq": [
+      "ir-mikszath",
+      "ir-realizmus"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "társadalmi regény (dzsentriregény)",
+      "def": "A kortárs társadalom egy rétegét, életmódját és értékrendjét bemutató regény. Herczeg korai sikerei (*A Gyurkovics-lányok*, 1893; *A Gyurkovics-fiúk*, 1895) a vidéki dzsentri és a katonatiszti világ derűs, humoros rajzai; Herczeg nem leleplezi ezt a világot (mint Mikszáth vagy Móricz), hanem rokonszenvvel ábrázolja."
+    },
+    {
+      "term": "anekdotikus elbeszélésmód",
+      "def": "Kerek, csattanóra kifutó, élőbeszédszerű történetmondás, amelyet a 19. századi magyar prózából (Jókai, Mikszáth) örökölt Herczeg. A *Gyurkovics*-regényekben a fejezetek egy-egy önálló, mulatságos történetként is olvashatók."
+    },
+    {
+      "term": "lektűr (szórakoztató irodalom)",
+      "def": "Könnyen olvasható, a széles olvasóközönségnek szóló, de igényes megformálású próza. Németh G. Béla irodalomtörténész Herczeget „a lektűr magyar mesteré”-nek nevezte; ez nem lekicsinylés, hanem a mesterségbeli tudás elismerése."
+    },
+    {
+      "term": "történelmi regény",
+      "def": "Múltbeli korban játszódó regény, amelyben valós történelmi alakok és kitalált szereplők együtt jelennek meg. Herczeg legfontosabb történelmi regényei: *Pogányok* (1902), *A hét sváb* (1916), *Az élet kapuja* (1919), *Pro libertate!* (1936)."
+    },
+    {
+      "term": "történelmi példázat (parabola)",
+      "def": "A történelmi tárgy nem öncélú: a múlt eseménye a jelen kérdéseire (nemzeti sors, összefogás vagy széthúzás, a nagyhatalmak közé szorult ország helyzete) is választ keres. Így olvasható a *Bizánc* (a belső romlás miatt elbukó birodalom) és *Az élet kapuja* (a magára maradt magyarság)."
+    },
+    {
+      "term": "történelmi dráma / tragédia",
+      "def": "Történelmi tárgyú színpadi mű, amelyben a hős bukása szükségszerű. Herczeg legsikeresebb drámája a *Bizánc* (bemutató: 1904, Nemzeti Színház), amely Konstantinápoly 1453-as elestének utolsó napját dolgozza fel; további történelmi drámája az *Ocskay brigadéros* (1901, kuruc kori téma)."
+    },
+    {
+      "term": "társasági (szalon)vígjáték",
+      "def": "Az előkelő társaság életéből vett, szellemes párbeszédekre épülő vígjáték. Herczeg *A kék róka* (1917) című darabja nemzetközi siker lett (Németországban 1938-ban film is készült belőle *Der Blaufuchs* címmel)."
+    },
+    {
+      "term": "konklávé",
+      "def": "A pápaválasztó bíborosok zárt gyűlése. *Az élet kapuja* csúcspontja az 1513-as konklávé, amelyen Bakócz Tamás esztergomi érsek a pápai trónra pályázik, de a bíborosok a Medici családból származó jelöltet (X. Leó) választják meg."
+    },
+    {
+      "term": "Új Idők",
+      "def": "Herczeg által 1894 decemberében alapított, általa 1944-ig szerkesztett, a polgári és úri középosztálynak szóló, igényes szépirodalmi-társasági hetilap; a nemzeti-konzervatív irodalmi irány egyik fő fóruma. (Vigyázz: NEM az *Életképek*, az Petőfi korának lapja!)"
+    },
+    {
+      "term": "nemzeti-konzervatív irány",
+      "def": "A századforduló és a két világháború közötti irodalmi élet egyik nagy vonulata, amely a hagyományos (nemzeti, keresztény, történeti) értékeket helyezte előtérbe, szemben a *Nyugat* modernségével. Herczeg ennek legtekintélyesebb szervezője volt (Petőfi Társaság-elnök, akadémikus, az *Új Idők* szerkesztője). Lásd: [[ir-nyugat]]."
+    }
+  ],
+  "method": "### A pálya két vonulata\n\n- **a derűs társadalomrajzoló** (1890-es évek – 1910-es évek): dzsentri, katonatiszt, vidéki kisváros, házasságszerzés, anekdotikus humor (*A Gyurkovics-lányok*, *A Gyurkovics-fiúk*), valamint a társasági vígjáték (*A kék róka*);\n- **a történelmi író** (1900-as évektől): nemzeti sorskérdések múltbeli példákon (*Pogányok*, *Bizánc*, *A hét sváb*, *Az élet kapuja*, *Pro libertate!*).\n\n### Így dolgozz egy Herczeg-művel\n\n1. **Döntsd el, melyik „Herczeget” olvasod:** a derűs társadalomrajzolót vagy a történelmi írót (lásd fent a két vonulatot)?\n2. **Történelmi műnél tisztázd a valós hátteret.** Melyik korban vagyunk (1453 Konstantinápoly; 1512–1513 Róma; 1848–49; Rákóczi kora)? Ki valós szereplő (Bakócz Tamás, X. Leó, XI. Konstantin) és ki kitalált (Vértesi Tamás, Fiametta)?\n3. **Keresd a példázatot.** Mit mond a múlt a jelennek? Herczegnél gyakori kérdések: széthúzás és árulás (*Bizánc*), a nagyhatalmak között magára maradt magyarság (*Az élet kapuja*), a nemzetiségek hűsége a közös hazához (*A hét sváb*).\n4. **Figyeld a cselekményszerkesztést.** Herczeg jó „mesélő”: feszült cselekmény, drámai fordulatok, hatásos jelenetek (konklávé, ostrom). Történelmi regényeiben gyakran egy fiatal, kitalált szereplő szemével látjuk a nagy eseményeket (pl. Vértesi Tamás Bakócz mellett).\n5. **Társadalmi regénynél figyeld a nézőpontot.** Herczeg rokonszenvvel, humorral ábrázolja a dzsentrit – hasonlítsd össze Mikszáth ironikus-kritikus ([[ir-mikszath]]) és Móricz kíméletlen ([[ir-proza-20]]) ábrázolásával.\n6. **Helyezd el a korban.** Herczeg a századforduló legnépszerűbb írója, a nemzeti-konzervatív irány vezéralakja, a *Nyugat* modernségével szemben a hagyományos elbeszélő prózát viszi tovább; 1945 után művei évtizedekig nem jelenhettek meg, újrafelfedezése az utóbbi évtizedekben történt.\n7. **Fogalmazz tézist**, pl. „*Az élet kapuja* egy kudarcba fulladó pápaválasztás történetén keresztül a magyarság magára hagyatottságát és a mohácsi tragédia előérzetét ábrázolja.”\n\n**Esszében (történelmi téma):** Herczeget állítsd párba egy romantikus történelmi regénnyel (Jókai: [[ir-jokai]]) vagy Arany történelmi balladáival ([[ir-arany]]) – a kérdés mindig az, hogyan lesz a múlt a jelen tükre. Lásd: [[sz-temakifejto-eletmu]].",
+  "examples": [
+    {
+      "title": "1. Az élet kapuja – cselekmény és címértelmezés",
+      "task": "Foglald össze *Az élet kapuja* cselekményét 6–8 mondatban, és magyarázd meg a cím jelentését!",
+      "solution": "**Cselekmény:** A regény 1512–1513-ban, a reneszánsz Rómában játszódik. Bakócz Tamás esztergomi érsek, bíboros (a regényben gyakran „a patriárka”) pápa akar lenni, hogy a Szentszék tekintélyével keresztény szövetséget hozzon létre a török ellen, és így megmentse Magyarországot. Mellette van keresztfia és unokaöccse, a fiatal **Vértesi Tamás**, aki keresztapja ügyeit intézi; Tamás szerelmes lesz **Fiamettába**, a római kurtizánba, akiről kiderül, hogy kémkedett ellene. II. Gyula pápa halála után összeül a **konklávé**: Bakócz az első próbaszavazáson nyolc szavazatot kap, de az olasz többségű bíborosi testület végül a **Medici bíborost (X. Leó)** választja meg – Bakócz maga is rá szavaz. A csalódott Bakócz hazaindul, és keresztes hadjáratot tervez a török ellen; a regény végén a hadjárat vezéreként **Dózsa György** nevét mondja ki. Az olvasó tudja, hogy ebből a keresztes hadból 1514-ben parasztháború lesz, a török elleni összefogás elmarad, és 1526-ban Mohács következik.\n\n**A cím jelentése:** a regény egyik római szereplője, Cardulo prelátus fogalmazza meg:\n\n> Azt lehetne mondani: a magyarok ma az Élet Kapujában ülnek.\n> A kapun túl van az ő nemzeti jövendőjük, a kapun innen a pogány rabság, a nyomorúság, a pusztulás.\n> Ezt a kaput csak Szent Péter kulcsaival lehet megnyitni.\n— Herczeg Ferenc: Az élet kapuja (1919)\n\nA „kapu” tehát a nemzet túlélésének lehetősége, a „kulcs” a pápaság (Szent Péter kulcsai). Bakócz kudarcával a kapu bezárul: a regény a **magyarság magára maradásának** tragédiája."
+    },
+    {
+      "title": "2. A Bizánc mint példázat",
+      "task": "Miért olvasható a *Bizánc* (1904) példázatként? Írj 5–6 mondatot!",
+      "solution": "A dráma **Konstantinápoly 1453-as ostromának utolsó napján** játszódik: XI. Konstantin császár a genovai zsoldosok (vezérük Giustiniani) segítségével védi a várost a török túlerő ellen. A bukás azonban nemcsak a külső ellenség miatt következik be: a bizánci előkelők **széthúzása, önzése, árulásai** belülről bomlasztják a birodalmat. A császár tisztességes, hősies alak, de magára marad egy romlott, csak saját érdekét néző udvarban. A mű tehát erkölcsi kérdést tesz fel: **egy nemzet akkor pusztul el, amikor belülről felbomlik**. Így a történelmi tárgy a mindenkori közösségekhez szól – egyes kritikusok később a 20. század elején szétesett államok allegóriájaként is olvasták (bár a mű 1904-ben, jóval az első világháború előtt született). A *Bizánc* a magyar színháztörténet egyik legnagyobb sikere volt: 1905 és 1944 között Budapesten 78 alkalommal játszották."
+    },
+    {
+      "title": "3. A Gyurkovics-lányok – a dzsentri derűs képe",
+      "task": "Mutasd be, miben különbözik Herczeg dzsentriábrázolása (*A Gyurkovics-lányok*, 1893) Mikszáthétól és Móriczétól!",
+      "solution": "*A Gyurkovics-lányok* egy vidéki úri család története: az anya, Gyurkovicsné célja, hogy eladósorban lévő lányait sorra férjhez adja. Az elbeszélő már az elején elárulja, hogy a lányok mind férjhez mennek, a feszültség tehát nem a „mi lesz?”, hanem a **„hogyan?”** kérdéséből fakad – minden fejezet egy-egy mulatságos udvarlás- és házasságtörténet. Az elbeszélésmód **anekdotikus**, a hangnem **derűs, humoros**.\n\n- **Herczeg:** rokonszenvvel ábrázolja a dzsentrit; a hibák (könnyelműség, rangkórság) mulatságosak, nem végzetesek.\n- **Mikszáth** ([[ir-mikszath]]): ironikus-kritikus; a dzsentri életmód tarthatatlanságát mutatja meg (pl. *Beszterce ostroma*, *Szent Péter esernyője* egyes alakjai).\n- **Móricz** ([[ir-proza-20]]): kíméletlen, leleplező; az *Úri muri* vagy a *Rokonok* a dzsentri világ erkölcsi és anyagi csődjét ábrázolja.\n\nGintli Tibor irodalomtörténész szerint a mű „virtuóz” szórakoztató irodalom, amelyet az irodalomtörténet-írás részben éppen azért nem becsült meg, mert humorosan írt a dzsentriről."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A nevet „Herceg Ferenc” alakban írni.",
+      "fix": "A helyes írásmód **Herczeg** (cz-vel – régi családnévírás). A régi írásmódú neveket betűhíven kell írni; az érettségin ez helyesírási hibának számít."
+    },
+    {
+      "mistake": "Azt állítani, hogy Bakócz Tamás *Az élet kapujá*ban pápa lesz.",
+      "fix": "Bakócz **elbukik** a konklávén; a Medici bíborost (X. Leó) választják meg. A regény lényege éppen a kudarc és annak következménye (Dózsa-féle keresztes had → parasztháború → Mohács)."
+    },
+    {
+      "mistake": "A *Bizánc*ot regénynek nevezni.",
+      "fix": "A *Bizánc* **dráma** (történelmi tragédia, bemutató: 1904). Herczeg regényei közül a történelmiek: *Pogányok*, *A hét sváb*, *Az élet kapuja*, *Pro libertate!*"
+    },
+    {
+      "mistake": "Herczeg lapjának az *Életképek*et vagy a *Nyugat*ot megadni.",
+      "fix": "Herczeg az **Új Idők** című lapot alapította (1894) és szerkesztette 1944-ig. A *Nyugat* a vele ellentétes, modern irány folyóirata volt."
+    },
+    {
+      "mistake": "Herczeget a Nyugat-nemzedékhez sorolni, mert kortársuk volt.",
+      "fix": "Herczeg a **nemzeti-konzervatív** irány vezéralakja, a hagyományos elbeszélő próza folytatója; a *Nyugat* modernségével szemben állt (bár Ady például elismerően írt róla)."
+    },
+    {
+      "mistake": "Kihagyni a pályaképből, miért „hiányzott” Herczeg évtizedekig az iskolai tananyagból.",
+      "fix": "Egy mondat elég: konzervatív politikai szerepe (Tisza István híve, a Revíziós Liga elnöke 1927–1945) miatt 1945 után kiszorították az irodalmi életből, művei az 1980-as évekig nem jelenhettek meg itthon."
+    }
+  ],
+  "summary": [
+    "Herczeg Ferenc (Versec, 1863 – Budapest, 1954) a századforduló legnépszerűbb magyar prózaírója és drámaírója, a nemzeti-konzervatív irodalmi irány vezéralakja.",
+    "Pályáját derűs, anekdotikus társadalmi regényekkel kezdte (*A Gyurkovics-lányok*, 1893; *A Gyurkovics-fiúk*, 1895), amelyek rokonszenvvel és humorral ábrázolják a dzsentri világát.",
+    "1894 decemberében megalapította az *Új Idők* című hetilapot, amelyet 1944-ig szerkesztett; országgyűlési képviselő, Tisza István híve, a Petőfi Társaság elnöke, akadémikus volt.",
+    "Legsikeresebb drámája, a *Bizánc* (1904) Konstantinápoly 1453-as elestét a belső széthúzás és árulás tragédiájaként mutatja be; társasági vígjátéka, *A kék róka* (1917) nemzetközi siker lett.",
+    "*Az élet kapuja* (1919) Bakócz Tamás sikertelen pápaválasztásának (1513) történetén keresztül a magára maradt magyarság sorsát ábrázolja; 1925–1927 között háromszor jelölték vele Nobel-díjra.",
+    "Történelmi regényei (*Pogányok*, *A hét sváb*, *Pro libertate!*) a nemzeti múlt identitásformáló példáit állítják az olvasó elé.",
+    "1945 után kiszorult az irodalmi életből, művei évtizedekig nem jelenhettek meg; ma a középszintű érettségi kötelező szerzője."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik lapot alapította Herczeg Ferenc 1894 végén?",
+        "options": [
+          "Életképek",
+          "Új Idők",
+          "A Hét",
+          "Nyugat"
+        ],
+        "answer": 1,
+        "explain": "Az *Új Idők*et Herczeg alapította és 1944-ig szerkesztette. Az *Életképek* Petőfi korának lapja, a *Nyugat* 1908-ban indult modern folyóirat, *A Hét* Kiss József lapja volt."
+      },
+      {
+        "q": "Ki lesz a pápa *Az élet kapuja* konklávéján?",
+        "options": [
+          "Bakócz Tamás, a magyar bíboros",
+          "Cardulo prelátus",
+          "II. Gyula pápa",
+          "a Medici bíboros (X. Leó)"
+        ],
+        "answer": 3,
+        "explain": "II. Gyula halála után a konklávé a Medici bíborost választja meg (X. Leó néven); Bakócz elbukik, és maga is rá szavaz."
+      },
+      {
+        "q": "Melyik történelmi eseményt dolgozza fel a *Bizánc*?",
+        "options": [
+          "Konstantinápoly elestét (1453)",
+          "Nándorfehérvár ostromát (1456)",
+          "a mohácsi csatát (1526)",
+          "a tatárjárást (1241–42)"
+        ],
+        "answer": 0,
+        "explain": "A dráma a bizánci főváros török ostromának utolsó napján játszódik, főhőse XI. Konstantin császár."
+      },
+      {
+        "q": "Milyen műfajú *A kék róka* (1917)?",
+        "options": [
+          "történelmi tragédia",
+          "elbeszélő költemény",
+          "társasági (szalon)vígjáték",
+          "romantikus novellaciklus"
+        ],
+        "answer": 2,
+        "explain": "*A kék róka* szellemes társasági vígjáték, amely külföldön is nagy sikert aratott."
+      },
+      {
+        "q": "Melyik állítás IGAZ *A Gyurkovics-lányok*ra?",
+        "options": [
+          "A dzsentri világ erkölcsi csődjét kíméletlenül leleplezi.",
+          "Derűs, anekdotikus regény egy úri család lányainak férjhez adásáról.",
+          "Kuruc kori történelmi regény Rákóczi egyik tisztjéről.",
+          "Verses regény egy vidéki kisváros katonatisztjeiről."
+        ],
+        "answer": 1,
+        "explain": "A mű humoros, rokonszenvező társadalomrajz; az első állítás inkább Móricz (pl. *Úri muri*) dzsentriábrázolására illik."
+      },
+      {
+        "q": "Kinek a nevét mondja ki Bakócz Tamás *Az élet kapuja* végén a keresztes had vezéreként?",
+        "options": [
+          "Dózsa Györgyé",
+          "Hunyadi Jánosé",
+          "Kinizsi Pálé",
+          "Szapolyai Jánosé"
+        ],
+        "answer": 0,
+        "explain": "A zárlat Dózsa György nevével előrevetíti az 1514-es parasztháborút: a török elleni összefogás helyett belső polgárháború következik."
+      },
+      {
+        "q": "Melyik művéért jelölték Herczeget háromszor (1925–1927) irodalmi Nobel-díjra?",
+        "options": [
+          "Bizánc",
+          "Pro libertate!",
+          "A hét sváb",
+          "Az élet kapuja"
+        ],
+        "answer": 3,
+        "explain": "A Magyar Tudományos Akadémia *Az élet kapuja* című regényével terjesztette fel Herczeget."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a műfajukkal és az évszámukkal! Művek: *A Gyurkovics-lányok*, *Bizánc*, *A kék róka*, *Az élet kapuja*. Évszámok: 1893, 1904, 1917, 1919. Műfajok: történelmi tragédia, társasági vígjáték, humoros társadalmi regény, történelmi regény.",
+        "hints": [
+          "A legkorábbi mű még a pálya derűs, „dzsentris” szakaszából való.",
+          "A konklávés regény az első világháború utáni évben jelent meg."
+        ],
+        "solution": "*A Gyurkovics-lányok* – 1893 – humoros társadalmi regény; *Bizánc* – 1904 – történelmi tragédia; *A kék róka* – 1917 – társasági vígjáték; *Az élet kapuja* – 1919 – történelmi regény."
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? Javítsd a hamis állításokat!\na) Herczeg Ferenc Versecen született.\nb) Herczeg a *Nyugat* első nemzedékének tagja volt.\nc) *Az élet kapuja* a reneszánsz Rómában játszódik.\nd) Herczeg az *Életképek* című lapot alapította.\ne) A *Bizánc* főhőse XI. Konstantin császár.",
+        "hints": [
+          "Két állítás hamis.",
+          "Gondold végig, melyik irodalmi irányhoz és melyik laphoz tartozott Herczeg."
+        ],
+        "solution": "a) igaz; b) **hamis** – Herczeg a nemzeti-konzervatív irány vezéralakja volt, nem a *Nyugat* szerzője; c) igaz; d) **hamis** – az *Új Idők*et alapította (1894); e) igaz."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Magyarázd meg 5–7 mondatban, hogyan kapcsolódik össze *Az élet kapujá*ban a magánélet szála (Vértesi Tamás és Fiametta) és a történelmi szál (Bakócz pápaválasztása)!",
+        "hints": [
+          "Kinek az érdekében dolgozik Vértesi Tamás Rómában?",
+          "Mi derül ki Fiamettáról?",
+          "Gondolj a bizalom és árulás motívumára mindkét szálban."
+        ],
+        "solution": "Vértesi Tamás Bakócz keresztfia és unokaöccse, aki Rómában keresztapja ügyeit intézi, vagyis a magánélet szereplője közvetlenül benne áll a nagypolitikában. Szerelme, Fiametta, a római kurtizán, kémkedik ellene: a fiatalember személyes csalódása kicsiben ugyanazt mutatja, amit Bakócz nagyban él át. Bakócz is úgy érzi, elárulták – bukását annak tulajdonítja, hogy II. Gyula kémje volt a palotájában, és ismerte titkait. Mindkét szálban a magyarok idegenek a ravasz, cselszövő római világban: jóhiszeműségük, becsvágyuk és lelkesedésük kevés a hatalmi játszmákhoz. A két szál tehát egymást tükrözi: a magánéleti kudarc a történelmi kudarc előképe. Így a regény a magyarság magára maradásának élményét személyes és nemzeti szinten egyaránt megjeleníti."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze 6–8 mondatban, hogyan használja a történelmi tárgyat Herczeg a *Bizánc*ban és *Az élet kapujá*ban!",
+        "hints": [
+          "Mindkét műben egy ország (birodalom) sorsa a tét – melyik pusztul el belülről, melyik hagyatik magára kívülről?",
+          "Milyen műnemben/műfajban íródott a két mű?",
+          "Mi a közös tanulság?"
+        ],
+        "solution": "Mindkét mű a 15–16. század fordulójának egy sorsdöntő pillanatát ragadja meg, és a török hódítás árnyékában játszódik. A *Bizánc* (1904) dráma: Konstantinápoly utolsó napján a birodalom elsősorban **belülről**, az előkelők önzése, széthúzása és árulása miatt bukik el, a hős császár magára marad. *Az élet kapuja* (1919) regény: itt a magyarság **kívülről** marad magára – Bakócz nem tudja megszerezni a pápai trónt, így a nyugati keresztény összefogás elmarad. A drámában a tragédia bekövetkezik a színen, a regényben csak előre sejlik (Dózsa neve, majd az olvasó tudása Mohácsról). Mindkét mű példázat: a múlton keresztül a nemzeti lét feltételeiről (összefogás, erkölcsi tartás, szövetségesek) gondolkodik. A *Bizánc* inkább erkölcsi figyelmeztetés, *Az élet kapuja* inkább a magárahagyottság elégikus-tragikus élménye – az első világháború végén, az összeomlás évében megjelent regény ezt a kortársak számára különösen megrendítően fogalmazta meg."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (a 2025. májusi feladat mintájára):** Hogyan válik a történelem a jelen tükrévé a magyar irodalomban? Mutasd be a kérdést legalább három szerző egy-egy művén, amelyek közül az egyik Herczeg Ferenc műve legyen!",
+        "hints": [
+          "Herczeg mellé válassz egy romantikus (Jókai, Arany) és egy 20. századi (Móricz *Erdély*e, Babits *Jónás könyve*) példát.",
+          "Minden műnél válaszolj: milyen múltbeli eseményt dolgoz fel, és mit üzen vele a saját korának?",
+          "A befejezésben mondd ki a közös vonást és a különbségeket (azonosulás, figyelmeztetés, allegória)."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés – tézis:** a történelmi tárgyú irodalom nemcsak a múltat idézi fel, hanem a közösség önképét alakítja, figyelmeztet vagy példát mutat.\n2. **Arany János: A walesi bárdok** (romantika, ballada): a 13. századi Wales elnyomása mögött a szabadságharc utáni Magyarország; a hatalommal szembeni erkölcsi ellenállás példázata ([[ir-arany]]).\n3. **Jókai Mór: A kőszívű ember fiai** (romantikus történelmi regény): az 1848–49-es szabadságharc identitásképző, felemelő története ([[ir-jokai]]).\n4. **Herczeg Ferenc: Az élet kapuja** (1919): Bakócz kudarca 1513-ban – a magyarság magára maradása, a mohácsi tragédia előérzete; az első világháború utáni összeomlás évében a kortársak saját sorsukra ismertek benne. Kiegészítésként: a *Bizánc* (1904) a belső széthúzás veszélyére figyelmeztet.\n5. **Összevetés:** Jókainál felemelő azonosulás, Aranynál burkolt politikai üzenet (allegória), Herczegnél tragikus példázat és figyelmeztetés.\n6. **Befejezés:** a történelmi tárgy minden korban a jelen kérdéseire felel – ezért olvassuk ma is.\n\n*Értékelési szempontok saját szavakkal:* legyen világos tézis, legalább három különböző szerző műve, mindegyiknél a történelmi tárgy és a jelenre vonatkozó jelentés kapcsolata, valamint a művek közötti összevetés. Lásd: [[sz-temakifejto-eletmu]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Herczeg a **dualizmus kori** Magyarország és a **két világháború közötti** időszak meghatározó írója. Pályája a századvégen indult, amikor a nagyvárosi polgári olvasóközönség igényes, szórakoztató olvasmányt keresett – ezt elégítették ki társadalmi regényei, vígjátékai és az általa alapított *Új Idők* (1894). A századfordulón az irodalmi élet kettévált: a *Nyugat* (1908) a modernséget, Herczeg és köre a **nemzeti-konzervatív** hagyományt képviselte; Herczeg Tisza István politikájának híve, országgyűlési képviselő, a Petőfi Társaság elnöke és akadémikus volt. Az első világháború és Trianon után a nemzeti sors kérdései kerültek műveinek középpontjába; 1927 és 1945 között a Magyar Revíziós Liga elnöke volt. 1945 után politikai múltja miatt kiszorították az irodalmi életből, műveit az 1980-as évekig nem adták ki itthon; újrafelfedezése az utóbbi évtizedekben történt (2019: Herczeg Ferenc-díj, Herczeg Ferenc Társaság). Lásd: [[ir-realizmus]], [[ir-nyugat]].",
+    "career": "- **1863. szeptember 22.:** születik Versecen (ma Vršac, Szerbia), sziléziai eredetű német polgárcsaládban; eredeti neve Herzog Ferenc. Apja Versec polgármestere volt.\n- Gimnázium Temesváron, Szegeden és Fehértemplomban; jogi tanulmányok Budapesten (1881–1884). Ügyvédjelölt, de a pálya nem vonzza.\n- **1889:** párbajban megöl egy katonatisztet, ezért három hónap fogházat kap.\n- **1890:** *Fenn és lenn* – első regénye irodalmi szenzáció. **1891:** a *Budapesti Hírlap* munkatársa, a Petőfi Társaság tagja; **1892:** *Mutamur* (első novelláskötet). **1893:** a Kisfaludy Társaság tagja.\n- **1893:** *A Gyurkovics-lányok*; **1894 december:** megalapítja az *Új Idők*et (szerkeszti 1944-ig); **1895:** *A Gyurkovics-fiúk*.\n- **1896–1918** (megszakítással): Versec országgyűlési képviselője, Tisza István híve; **1899:** az MTA levelező tagja. **1904:** a Petőfi Társaság elnöke (Jókai halála után).\n- **Drámák:** *Ocskay brigadéros* (1901), *Bizánc* (1904), *A kék róka* (1917). **Regények:** *Pogányok* (1902), *A hét sváb* (1916), *Az élet kapuja* (1919).\n- **1919:** a Tanácsköztársaság idején eltávolítják az *Új Idők* éléről.\n- **1925–1927:** háromszor jelölik Nobel-díjra *Az élet kapuja* című regényéért.\n- **1927–1945:** a Magyar Revíziós Liga elnöke.\n- **1933, 1939:** *Emlékezései* (*A várhegy*, *A gótikus ház*); **1936:** *Pro libertate!*\n- **1945 után:** kiszorul az irodalmi életből, visszavonultan él.\n- **1954. február 24.:** meghal Budapesten. Befejezetlen emlékiratai három kötetben 1993-ban jelentek meg.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A történelem mint példázat:** Herczeg történelmi műveiben a múlt sorsdöntő pillanatai (Bizánc bukása, az 1513-as konklávé, Rákóczi kora, 1848–49) a nemzeti lét feltételeiről szólnak: összefogás vagy széthúzás, hűség vagy árulás, szövetségesek vagy magárahagyottság.\n- **A magyarság magára maradása:** *Az élet kapuja* központi gondolata – a nyugati keresztény világ nem segít, a „kapu” bezárul; a zárlat Dózsa nevével a belső katasztrófát is előrevetíti.\n- **Erkölcsi tartás és romlás:** a *Bizánc*ban a tisztességes, hősies uralkodó áll szemben a romlott, önző udvarral.\n- **A dzsentri rokonszenvező rajza:** a korai regények humoros, anekdotikus hangja; a hibák mulatságosak, nem végzetesek – ellentétben Mikszáth iróniájával és Móricz kritikájával.\n- **Mesterségbeli tudás:** feszült cselekményvezetés, hatásos jelenetek, szellemes párbeszédek, tiszta, választékos nyelv – Herczeg a széles közönségnek írt, de igényesen.\n- **A nemzetiségek és a haza:** *A hét sváb* a bánáti svábok 1848–49-es hazafiságát mutatja be – Herczeg maga is német családból származott.",
+    "motifs": [
+      "kapu, kulcs (Szent Péter kulcsai)",
+      "pápaválasztás, konklávé",
+      "ostrom, a város bukása",
+      "árulás, kémkedés",
+      "a magára maradt nemzet",
+      "Kelet és Nyugat ütközése",
+      "házasságszerzés, udvarlás",
+      "a dzsentri úri világ"
+    ],
+    "connections": "- **Mikszáth Kálmán:** a dzsentri ábrázolásának két útja – Mikszáth ironikus-kritikus, Herczeg rokonszenvező; Ady 1906-ban így felelt arra, ki lesz Mikszáth utódja: „Mikszáth: Mikszáth és Herczeg: Herczeg.” ([[ir-mikszath]])\n- **Jókai Mór:** a romantikus történelmi regény hagyománya; Herczeg Jókai halála után lett a Petőfi Társaság elnöke ([[ir-jokai]]).\n- **Móricz Zsigmond:** a dzsentri kritikus ábrázolása (*Úri muri*, *Rokonok*), a történelmi példázat (*Erdély*-trilógia) ([[ir-proza-20]]).\n- **Katona József: Bánk bán**, **Arany János történelmi balladái:** a hatalom bírálata történelmi „lepel” mögött ([[ir-drama-magyar]], [[ir-arany]]).\n- **A Nyugat:** az ellentétes, modern irodalmi irány ([[ir-nyugat]]).\n- **Témakifejtő esszé:** a történelem irodalmi ábrázolása (2025. május) – [[sz-temakifejto-eletmu]].",
+    "authors": [
+      "herczeg-ferenc"
+    ],
+    "works": [
+      "herczeg-ferenc--a-gyurkovics-lanyok",
+      "herczeg-ferenc--poganyok",
+      "herczeg-ferenc--bizanc",
+      "herczeg-ferenc--a-het-svab",
+      "herczeg-ferenc--a-kek-roka",
+      "herczeg-ferenc--az-elet-kapuja",
+      "herczeg-ferenc--pro-libertate"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Herczeg Ferenc születése és halála",
+      "back": "Versec, 1863 – Budapest, 1954"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Herczeg lapja (alapítás éve)",
+      "back": "*Új Idők* – 1894 (1944-ig szerkesztette)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A Gyurkovics-lányok* – év, műfaj",
+      "back": "1893; humoros, anekdotikus társadalmi regény a dzsentri világáról"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Bizánc* – év, műfaj, téma",
+      "back": "1904 (Nemzeti Színház); történelmi tragédia; Konstantinápoly bukása (1453), belső széthúzás és árulás"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az élet kapuja* – év, helyszín, főszereplők",
+      "back": "1919; Róma, 1512–1513; Bakócz Tamás, Vértesi Tamás, Fiametta, a Medici bíboros (X. Leó)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az élet kapuja* – a cím jelentése",
+      "back": "A magyarság az „Élet Kapujában” ül: túl rajta a nemzeti jövő, innen a pusztulás; a kaput csak Szent Péter kulcsai (a pápaság) nyithatnák meg."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A kék róka* – év, műfaj",
+      "back": "1917; társasági (szalon)vígjáték, nemzetközi siker"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Herczeg történelmi regényei",
+      "back": "*Pogányok* (1902), *A hét sváb* (1916), *Az élet kapuja* (1919), *Pro libertate!* (1936)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "konklávé",
+      "back": "A pápaválasztó bíborosok zárt gyűlése – *Az élet kapuja* csúcspontja (1513)."
+    },
+    {
+      "kind": "korszak",
+      "front": "Herczeg helye az irodalmi életben",
+      "back": "A nemzeti-konzervatív irány vezéralakja (Petőfi Társaság-elnök, akadémikus, az *Új Idők* szerkesztője) – a *Nyugat* modernségével szemben."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Herczeg Nobel-jelölése",
+      "back": "1925–1927 között háromszor, *Az élet kapuja* című regényéért."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ferenc Herczeg – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_Herczeg"
+    },
+    {
+      "title": "Albert Tezla: Hungarian Authors – Herczeg Ferenc (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f08.htm"
+    },
+    {
+      "title": "Herczeg Ferenc: Az élet kapuja – Project Gutenberg (szöveg)",
+      "url": "https://www.gutenberg.org/cache/epub/75035/pg75035-images.html"
+    },
+    {
+      "title": "Az élet kapuja – Project Gutenberg bibliográfiai adatlap",
+      "url": "https://www.gutenberg.org/ebooks/75035"
+    },
+    {
+      "title": "Byzantium (play) – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Byzantium_(play)"
+    },
+    {
+      "title": "Kelemen Miklós: Ferenc Herczeg (MTA REAL, 2024)",
+      "url": "https://real.mtak.hu/215717/1/Ferenc_Herczeg_Kelemen_Mikl%C3%B3s_MTA-2024.pdf"
+    },
+    {
+      "title": "Mák Ferenc: A templomépítők méltósága – Herczeg Ferenc és a Délvidék emlékezete (Létünk, 2024)",
+      "url": "https://epa.hu/00900/00997/00063/pdf/EPA00997_letunk_2024_01-04_125-152.pdf"
+    },
+    {
+      "title": "Magyartanítás / Magyaróra 2024/4 – Herczeg-tanulmányok",
+      "url": "https://anyanyelvapolo.hu/wp-content/uploads/Magyarora_2024_4.pdf"
+    },
+    {
+      "title": "Ferenc Herczeg – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Ferenc-Herczeg"
+    }
+  ],
+  "unverified": [
+    "A *Pro libertate!* (1936) tartalmáról csak annyit sikerült megerősíteni, hogy kétkötetes történelmi regény, amely II. Rákóczi Ferenc korához kapcsolódik; részletes cselekményt ezért nem közlünk.",
+    "A *Pogányok* megjelenési éve: Tezla és Mák Ferenc szerint 1902, egy másik tanulmány egy 1905-ös kiadást említ.",
+    "Az MTA rendes taggá választásának éve a forrásokban eltér (1903 vagy 1910), ezért a leckében csak a levelező tagság (1899) évszáma szerepel.",
+    "*A kék róka* cselekményét nem ellenőriztük, ezért csak a műfaj, az évszám és a siker szerepel."
+  ],
+  "minutes": 42,
+  "oneMinute": [
+    "Herczeg Ferenc (1863–1954) a századforduló legnépszerűbb prózaírója és drámaírója, a nemzeti-konzervatív irány vezéralakja.",
+    "Korai regényei (*A Gyurkovics-lányok*) derűsen, rokonszenvvel ábrázolják a dzsentri világát.",
+    "1894 decemberében megalapította az *Új Idők* című hetilapot, és 1944-ig szerkesztette.",
+    "Történelmi műveiben a múlt a nemzeti sors példázata: a *Bizánc* (1904) dráma, *Az élet kapuja* (1919) regény.",
+    "1945 után kiszorult az irodalmi életből; ma a középszintű érettségi kötelező szerzője."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** adatkérdések – pl. melyik lapot alapította (*Új Idők*), *Az élet kapuja* szereplői (Bakócz Tamás, Vértesi Tamás, Fiametta, Medici bíboros).\n- **Írásbeli II.:** történelmi témájú esszében jó példa (*Bizánc*, *Az élet kapuja*, *Pro libertate!*).\n- **Szóbeli:** életmű-tétel."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- 1863, Versec – 1954, Budapest\n- 1894: megalapítja az *Új Idők*et (szerkeszti 1944-ig)\n- 1904: *Bizánc* (dráma)\n- 1919: *Az élet kapuja* (regény) – 1925–1927 között háromszor jelölték vele Nobel-díjra"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: valós vagy kitalált?",
+      "text": "Történelmi műnél mindig válaszd szét a valós szereplőket (Bakócz Tamás, X. Leó, XI. Konstantin) és a kitaláltakat (Vértesi Tamás, Fiametta). Az érettségin a szereplők megnevezése is pontot ér."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hibák",
+      "text": "- A név írása **Herczeg** (cz-vel), nem „Herceg”.\n- A *Bizánc* **dráma**, nem regény.\n- *Az élet kapujá*ban Bakócz **nem lesz pápa**: a Medici bíborost választják meg."
+    }
+  ],
+  "samples": [
+    {
+      "title": "A nemzeti sors kérdései Herczeg Ferenc történelmi műveiben",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan jelennek meg a nemzeti sors kérdései Herczeg Ferenc történelmi műveiben! Elemzését legalább három műre alapozza!*\n\nHerczeg Ferenc a századforduló legnépszerűbb prózaírója és drámaírója volt, akinek történelmi műveiben a múlt a jelen számára hordoz tanulságot. Tézisem az, hogy Herczeg történelmi alkotásaiban a nemzet sorsát a belső összefogás vagy széthúzás dönti el, és a múlt eseményei figyelmeztetésként szólnak a jelenhez. Ezt a *Bizánc* (1904), *Az élet kapuja* (1919) és *A hét sváb* (1916) alapján mutatom be.\n\nA *Bizánc* történelmi tragédia, amely Konstantinápoly 1453-as ostromának utolsó napján játszódik. A város a török túlerővel néz szembe, de a belső széthúzás, az árulás és az önzés még a külső ellenségnél is nagyobb veszélyt jelent. XI. Konstantin császár hősiesen kitart, de a pusztulást nem tudja megakadályozni. A dráma azt mutatja meg, hogy egy birodalom nemcsak a külső támadás miatt bukik el, hanem a belső megosztottság miatt is. A mű bemutatása a magyar színháztörténet egyik nagy sikere lett.\n\n*Az élet kapuja* a reneszánsz Rómában, 1512–1513-ban játszódik. A regény középpontjában Bakócz Tamás esztergomi érsek áll, aki pápa szeretne lenni, és ezzel Magyarország helyzetét is erősíteni akarja a török fenyegetéssel szemben. A pápaválasztáson azonban vereséget szenved, a bíborosok mást választanak. A regény a nagy magyar lehetőség elvesztését mutatja be. A zárlat Dózsa György nevének felbukkanásával előrevetíti az 1514-es parasztháborút, vagyis azt, hogy a török elleni összefogás helyett belső polgárháború következik.\n\n*A hét sváb* az 1848–49-es szabadságharc idején játszódik, és a bánáti svábok hazafiságát mutatja be. A regény hősei német anyanyelvűek, de magyar hazafiként harcolnak a szabadságért. Herczeg, aki maga is német családból származott, azt állítja, hogy a haza iránti hűség nem a nyelven, hanem a vállalt közösségen múlik. A regény a nemzetiségek összefogásának lehetőségét és értékét mutatja meg.\n\nHerczeg történelmi műveinek szemlélete a saját korából is érthető. A századforduló Magyarországán a millennium ünneplése után egyre több feszültség jelent meg: a nemzetiségi kérdés, a politikai viták és a társadalmi ellentétek. Herczeg a múlt nagy fordulópontjait azért választotta, mert ezekben a jelen problémáit láthatta tükröződni. A *Bizánc*ot később sokan a belső széthúzás általános példázataként is olvasták, *Az élet kapuja* pedig a világháború és az összeomlás után jelent meg, amikor a nemzeti lehetőségek elvesztése különösen fájdalmas élmény volt. Herczeg stílusa elegáns, szórakoztató és jól szerkesztett, ezért művei széles olvasóközönséghez jutottak el. A nemzeti-konzervatív szemlélet mellett is igyekezett árnyalt képet adni, és szereplőit nem egyszerűen jókra és rosszakra osztotta, hanem emberi gyengeségeikkel együtt ábrázolta őket.\n\nA három mű összevetéséből kiderül, hogy Herczeg számára a nemzeti sors kulcsa a belső egység. A *Bizánc* és *Az élet kapuja* a széthúzás tragédiáját, *A hét sváb* pedig az összefogás erejét mutatja be. Véleményem szerint Herczeg történelmi művei ma is tanulságosak, mert arra figyelmeztetnek, hogy egy közösség legnagyobb ellensége gyakran a saját megosztottsága. Herczeg életműve ugyanakkor vitatott is, hiszen nemzeti-konzervatív szemlélete miatt a modern irodalom képviselői gyakran bírálták. Történelmi műveinek kérdései azonban ma is gondolkodásra késztetnek: arról szólnak, hogyan lehet egy közösség erős a külső veszélyekkel szemben. Számomra ezért Herczeg műveinek legfontosabb tanulsága az, hogy a közös cél érdekében félre kell tenni a személyes érdekeket és ellentéteket. Ez a gondolat a mai közösségek számára is megszívlelendő, akár egy nemzetről, akár egy kisebb közösségről van szó."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "id": "ny-kommunikacio",
+  "title": "A kommunikáció: tényezők, funkciók, pragmatika és tömegkommunikáció",
+  "topic": "ny-t1",
+  "overview": {
+    "goal": "Megtanulod megnevezni egy beszédhelyzet tényezőit, felismerni egy szöveg vagy megnyilatkozás elsődleges kommunikációs funkcióját és szándékát, elemezni a nem nyelvi jeleket, a beszédaktusokat és az együttműködési elvet, valamint eligazodni a tömegkommunikáció műfajai között: meg tudod különböztetni a tényt a véleménytől, a tájékoztató műfajt a véleményközlőtől, és érted, hogyan hat a reklám.",
+    "examUse": "**Írásbeli, I. feladatlap (szövegértés):** az első feladat gyakran a teljes szövegre kérdez rá. Volt már, hogy ezt kellett megadni:\n\n- az **elsődleges kommunikációs funkciót** (felhívó – tájékoztató – kapcsolatteremtő, 2024. október);\n- a szöveg **műfaját** (interjú – esszé – riport, 2024. október; interjú vagy riport, 2025. május);\n- **a kommunikáció irányát**: dialogikus vagy monologikus a szöveg (2025. május);\n- az **interjú három műfaji jellegzetességét** a szöveg példáival (2026. május).\n\n**II. feladatlap:** 2024 októberében a műértelmező feladat (Márai Sándor: *A válasz*) kifejezetten a szereplők **nyelvi és nem nyelvi kommunikációjának** értelmezését kérte – a gesztusok, a hallgatás, az udvariassági formák elemzése tehát irodalmi elemzésben is pontot ér.\n\n**Szóbeli:** a Kommunikáció témakörből a tételsorban 2–4 nyelvi tétel szerepel (pl. a kommunikáció tényezői és funkciói, nem nyelvi kommunikáció, tömegkommunikáció és reklám).",
+    "prereq": []
+  },
+  "concepts": [
+    {
+      "term": "kommunikáció",
+      "def": "Információcsere, közlésfolyamat: az **adó** egy **kód** (pl. a magyar nyelv) segítségével **üzenetet** juttat el egy **csatornán** keresztül a **vevőhöz**, és az üzenet valamire, a **valóságra** (kontextusra) vonatkozik. A nyelvi kommunikáció mellett mindig jelen van a **nem nyelvi** (testbeszéd, hanghordozás) is. A kommunikáció lehet **egyirányú** (rádióhír, plakát) vagy **kétirányú** (beszélgetés), ahol a szerepek felcserélődnek, és a vevő **visszajelzést** ad."
+    },
+    {
+      "term": "a kommunikáció tényezői és a beszédhelyzet",
+      "def": "Roman Jakobson modellje szerint hat tényező van: **adó** (feladó, beszélő), **vevő** (címzett, hallgató), **üzenet** (a közlemény), **kód** (közös jelrendszer), **csatorna** (fizikai közeg: hanghullám, papír, képernyő), **valóság/kontextus** (amiről szó van). A **beszédhelyzet** ezen felül a kommunikáció **helye, ideje**, a résztvevők **viszonya** (ismerősök? hivatalos helyzet? alá-fölérendelt?) és **előzetes ismeretei** – ez dönti el, mit és hogyan illik mondani."
+    },
+    {
+      "term": "a kommunikáció funkciói",
+      "def": "Minden tényezőhöz tartozik egy funkció; egy közlésben több is jelen lehet, de általában **egy az elsődleges**. **Tájékoztató/ismeretközlő** (referenciális – a valóságra irányul: *A vonat 8-kor indul.*), **kifejező/érzelemkifejező** (emotív – az adó érzelmei: *De jó, hogy itt vagy!*), **felhívó** (konatív – a vevőt akarja cselekvésre bírni: *Gyere ide!*), **kapcsolatteremtő, -fenntartó** (fatikus – a csatornára irányul: *Halló, hallasz?*), **metanyelvi** (a kódra vonatkozik: *A „himnusz” szót kisbetűvel írjuk.*), **esztétikai/poétikai** (magára az üzenet formájára irányul: rím, ritmus, szójáték)."
+    },
+    {
+      "term": "kommunikációs cél és szándék",
+      "def": "Amit a beszélő el akar érni: tájékoztatni, meggyőzni, szórakoztatni, kapcsolatot ápolni, cselekvésre késztetni. A **nyílt szándék** a közlés felszínén is látszik (*Kérem, csukja be az ablakot!*), a **rejtett szándék** csak következtetéssel érthető (pl. egy „tárgyilagosnak” álcázott termékismertető valójában vásárlásra ösztönöz). Az érettségin gyakran az a kérdés: *mi a szöveg elsődleges célja?*"
+    },
+    {
+      "term": "nem nyelvi jelek",
+      "def": "A beszédet kísérő vagy helyettesítő jelek: **gesztus** (kéz- és karmozdulat), **mimika** (arcjáték), **tekintet** (szemkontaktus, kerülése), **testtartás, fejtartás**, **térközszabályozás**, **érintés**, **külső megjelenés** (öltözet, ápoltság), **csend, hallgatás**, valamint a beszéd hangzása: hangerő, hanglejtés, tempó, szünet. Szerepük: **kiegészítik, megerősítik, helyettesítik, módosítják vagy cáfolják** a szóbeli üzenetet. Ha a szó és a testbeszéd ellentmond egymásnak, a hallgató többnyire a nem nyelvi jelnek hisz."
+    },
+    {
+      "term": "térközszabályozás (proxemika)",
+      "def": "Az, hogy mekkora távolságot tartunk a másiktól. Edward T. Hall amerikai antropológus négy zónát írt le: **intim** (kb. 45 cm-ig – családtagok, pár), **személyes** (kb. 45–120 cm – barátok, ismerősök), **társasági** (kb. 1,2–3,7 m – hivatalos ügyintézés, munkatársak), **nyilvános** (kb. 3,7 m fölött – előadás, beszéd). A távolságok kultúránként eltérnek; ha valaki indokolatlanul belép a személyes zónánkba, az kellemetlen, akár fenyegető is lehet."
+    },
+    {
+      "term": "beszédaktus",
+      "def": "John L. Austin brit filozófus felismerése: a megnyilatkozással **cselekszünk** is (ígérünk, kérünk, figyelmeztetünk, bocsánatot kérünk). **Közvetlen** beszédaktusban a forma és a szándék egybeesik (*Csukd be az ablakot!* – felszólítás), **közvetett** beszédaktusban eltér: *Be tudnád csukni az ablakot?* formailag kérdés, valójában kérés; *Hideg van itt.* formailag kijelentés, de lehet kérés is. A közvetett forma gyakran udvariasabb."
+    },
+    {
+      "term": "együttműködési elv és társalgási maximák",
+      "def": "Paul Grice angol nyelvfilozófus szerint a beszélgetőtársak feltételezik, hogy a másik együttműködik: hozzászólása illik a beszélgetés céljához. Négy szabály (maxima): **mennyiség** (annyi információt adj, amennyi kell – se többet, se kevesebbet), **minőség** (igazat mondj, ne állíts olyat, amire nincs bizonyítékod), **relevancia/viszony** (a tárgyhoz tartozzon, amit mondasz), **mód** (világosan, egyértelműen, röviden, rendezetten fogalmazz). Ha valaki szándékosan megszegi valamelyiket (pl. ironikusan túloz), a hallgató **rejtett jelentést** keres mögötte."
+    },
+    {
+      "term": "udvariassági formák, köszönés, megszólítás",
+      "def": "A társas viszonyt kifejező nyelvi formák: **tegezés** (bizalmas, egyenrangú viszony), **magázás** (*Ön, maga*, ill. *tetszik* + főnévi igenév: *Hogy tetszik lenni?*), **köszönésformák** (*Jó napot kívánok!* – *Szia!* – *Kezét csókolom!*), **megszólítások** (*Tisztelt Igazgató Úr!*, *Kedves Anna!*). A helyzetnek nem megfelelő forma udvariatlanságnak vagy éppen távolságtartásnak hat. A szóbeli és írásbeli közlésmódok (párbeszéd, történetmondás, levél, üzenet, feljegyzés) mind más-más formát kívánnak."
+    },
+    {
+      "term": "kommunikációs zavar és manipuláció",
+      "def": "**Zavar** bármelyik tényezőnél keletkezhet: zaj a csatornában, eltérő kód (idegen szakszó, más nyelv), hiányzó közös előismeret, a szó és a testbeszéd ellentmondása, félreértett szándék. A **manipuláció** rejtett befolyásolás: a beszélő úgy próbálja irányítani a másik gondolkodását, döntését, hogy valódi szándékát elleplezi – pl. érzelmekre hat érvek helyett, elhallgat, féligazságot mond, hamis választást kínál, nyomást gyakorol („csak ma!”). Az **elvárás és megfelelés** a szerepekhez kötött viselkedést jelenti (pl. vizsgán, állásinterjún)."
+    },
+    {
+      "term": "a kommunikáció típusai és a tömegkommunikáció",
+      "def": "A résztvevők száma szerint: **személyes** (két ember), **csoportos** (osztály, család, csapat), **nyilvános** (egy beszélő, sok hallgató, pl. ünnepi beszéd), **tömegkommunikáció** (intézményes adó – sajtó, rádió, televízió, internetes portál – nagy, szétszórt, ismeretlen közönség; jellemzően egyirányú, a visszajelzés közvetett). A tömegkommunikáció funkciói: **tájékoztatás, véleményformálás, szórakoztatás, ismeretterjesztés, közösségteremtés**, és a reklámokon keresztül **gazdasági** szerep. Az internetes felületek (portálok, blogok, közösségi média) elmossák a határt a tömeg- és a személyes kommunikáció között – erről bővebben: [[ny-digitalis]]."
+    },
+    {
+      "term": "tény és vélemény; tájékoztató és véleményközlő műfajok",
+      "def": "**Tény:** ellenőrizhető, igaz vagy hamis voltában eldönthető állítás (*A Himnuszt Kölcsey Ferenc írta.*). **Vélemény:** értékelés, állásfoglalás, amellyel lehet egyetérteni vagy vitatkozni (*A Himnusz a legszebb magyar vers.*); árulkodó jelei az értékelő melléknevek, a *szerintem, úgy gondolom, nyilvánvaló* típusú kifejezések. **Tájékoztató műfajok:** hír, tudósítás, riport, interjú, közlemény. **Véleményközlő műfajok:** vezércikk, kommentár, jegyzet, glossza, kritika (recenzió), nyílt levél, esszé. Az **interjú** kérdés–felelet szerkezetű párbeszéd egy szakértővel vagy közszereplővel, a **riport** a riporter helyszíni tapasztalatait, több szereplő megszólaltatását dolgozza fel."
+    },
+    {
+      "term": "a reklám működése",
+      "def": "A reklám elsődleges funkciója **felhívó**: vásárlásra, cselekvésre késztet. Gyakran idézett lélektani modellje az **AIDA**, amelyet az amerikai reklámszakember, E. St. Elmo Lewis nevéhez kötnek: figyelemfelkeltés (*attention*), érdeklődés (*interest*), vágykeltés (*desire*), cselekvésre ösztönzés (*action*). Nyelvi eszközei: szlogen, rím, ritmus, szójáték, felszólító mód, közvetlen megszólítás (*Te is megérdemled!*), túlzás, a márkanév ismétlése; képi eszközei: szín, arc, híresség, tipográfia. Meg kell különböztetni a **hirdetéstől**, amely tárgyszerűen tájékoztat (pl. apróhirdetés)."
+    }
+  ],
+  "method": "**A) Beszédhelyzet elemzése (szóbeli tétel, irodalmi jelenet, köznapi helyzet)**\n\n1. Nevezd meg az **adót** és a **vevőt** – és a köztük lévő **viszonyt** (ismerősök? hivatalos helyzet? alá-fölérendelt?).\n2. Határozd meg a **csatornát** (élőszó, telefon, levél, képernyő) és a **kódot** (milyen nyelv, nyelvváltozat, szaknyelv).\n3. Írd le a **helyet, időt**, és hogy mi a **téma** (valóság).\n4. Mondd ki a **célt, szándékot**: mit akar elérni az adó?\n5. Nézd meg a **nem nyelvi jeleket** (gesztus, mimika, tekintet, távolság, hallgatás), és azt, hogy erősítik-e vagy ellentmondanak-e a szavaknak.\n6. Ha zavart érzékelsz, mondd meg, **melyik tényezőnél** keletkezett.\n\n**B) Az elsődleges funkció kiválasztása (I. feladatlap, „igaz állítás aláhúzása”)**\n\n1. Kérdezd meg: **mire irányul elsősorban** a szöveg? Valóságra → tájékoztató; a beszélő érzéseire → kifejező; a vevő cselekvésére → felhívó; a kapcsolat fenntartására → kapcsolatteremtő; a nyelvre → metanyelvi; a formára → esztétikai.\n2. A szöveg **egészét** nézd, ne egy-egy mondatot: egy ismeretterjesztő interjúban lehet felkiáltás is, de a szöveg elsődlegesen **tájékoztat**.\n3. Ellenőrizd a műfajjal: hír, interjú, ismeretterjesztő cikk → általában tájékoztató; reklám, felhívás, plakát → felhívó; köszöntés, csevegés → kapcsolatteremtő.\n\n**C) Tény és vélemény elkülönítése**\n\n1. Tedd fel a kérdést: **ellenőrizhető-e** az állítás (adat, dátum, forrás)?\n2. Keresd a **véleményjelzőket**: értékelő melléknév (*kiváló, botrányos*), módosítószó (*nyilván, talán*), *szerintem, úgy vélem*.\n3. Figyelj a **keverékre**: *A kiváló rendező tavaly forgatta a filmet.* – a forgatás ténye ellenőrizhető, a *kiváló* vélemény.\n\n**D) Médiaműfaj felismerése**\n\n1. Ki beszél? Ha **kérdés–felelet** váltakozik egy megnevezett szakértővel → interjú (dialogikus).\n2. Ha a szerző **helyszíni** tapasztalatait írja le, többeket megszólaltat → riport.\n3. Ha egy személyes **gondolatmenetet**, véleményt fejt ki egy problémáról → esszé, jegyzet, kommentár.\n4. Indokolj **a szövegből vett példával** (ez külön pontot ér: a 2026. májusi feladatban a műfaji jegyhez a szöveg idézett példáját is meg kellett adni).",
+  "examples": [
+    {
+      "title": "Beszédhelyzet elemzése egy hétköznapi jelenetben",
+      "task": "Elemezd a beszédhelyzetet és a kommunikáció tényezőit!\n\n*Iskolai folyosó, szünet. Bence odamegy az osztályfőnökéhez, és lehajtott fejjel, a padlót nézve mondja: „Tanárnő, elnézést, a dolgozatot holnap tudom csak hozni.” A tanárnő összefonja a karját, és csak ennyit felel: „Értem.”*",
+      "solution": "- **Adó:** Bence (majd a válasznál a tanárnő); **vevő:** az osztályfőnök (majd Bence). A viszony **alá-fölérendelt**, hivatalos-iskolai.\n- **Csatorna:** élőszó (hanghullám) + látvány; **kód:** magyar köznyelv, udvarias megszólítás és bocsánatkérés (*Tanárnő, elnézést*).\n- **Valóság (téma):** a késve leadott dolgozat; **hely, idő:** iskolai folyosó, szünet.\n- **Cél, szándék:** Bence bocsánatot kér és haladékot kér – ez **közvetett beszédaktus**: formailag kijelentés (*holnap tudom csak hozni*), valójában kérés.\n- **Nem nyelvi jelek:** a lehajtott fej és a kerülő tekintet bűntudatot, zavart fejez ki; a tanárnő összefont karja elutasító, zárt testtartás. Az *Értem.* szó semleges, de a testtartással együtt **rosszallást** jelez – a nem nyelvi jel módosítja a szóbeli üzenetet.\n- **Funkciók:** Bence közlésében a tájékoztató mellett a **felhívó** (engedélykérés) és a **kifejező** (bűntudat) funkció is jelen van."
+    },
+    {
+      "title": "Kommunikációs funkciók hozzárendelése",
+      "task": "Melyik az elsődleges funkció az alábbi közlésekben?\n\na) *Halló, ott vagy még? Nagyon recseg a vonal.*\nb) *A könyvtár hétfőn zárva tart.*\nc) *Iratkozz fel a hírlevelünkre még ma!*\nd) *A „cirka” szó jelentése: körülbelül.*\ne) *Jaj, de örülök, hogy sikerült a vizsgád!*\nf) *Pörög a reggel, ropog a kifli!* (kitalált reklámszlogen, amely a hangzással, ritmussal játszik)",
+      "solution": "a) **kapcsolatteremtő/fenntartó** – a csatorna működését ellenőrzi.\nb) **tájékoztató** – ellenőrizhető tényt közöl a valóságról.\nc) **felhívó** – felszólító mód, a vevő cselekvésére irányul.\nd) **metanyelvi** – a nyelv egy elemét (egy szó jelentését) magyarázza.\ne) **kifejező (érzelemkifejező)** – az adó érzelmét fejezi ki, felkiáltó mondat.\nf) **esztétikai** – az üzenet formája (ritmus, hangismétlés, párhuzam) kerül előtérbe; reklámként természetesen a felhívó cél is jelen van – egy közlésben tehát több funkció is lehet, a kérdés mindig az, melyik **uralkodó**."
+    },
+    {
+      "title": "Tény, vélemény és műfaj egy rövid sajtószövegben",
+      "task": "Olvasd el a (kitalált) szöveget, és válaszolj!\n\n*„Tegnap délután átadták a felújított városi könyvtárat. Az épületben 40 új számítógép és egy gyermekrészleg kapott helyet. A beruházás a város legjobb döntése volt az elmúlt évtizedben – mondta lapunknak egy olvasó. Szerintünk is ideje volt már.”*\n\na) Melyik mondat tartalmaz tényt, melyik véleményt?\nb) Tisztán tájékoztató műfajú-e a szöveg?",
+      "solution": "a) **Tény:** az 1. és 2. mondat (időpont, átadás, 40 számítógép – ellenőrizhető). **Vélemény:** a 3. mondat (*a város legjobb döntése* – értékelés, egy olvasó véleménye idézve) és a 4. mondat (*Szerintünk is…* – a szerkesztőség véleménye).\nb) **Nem:** az első két mondat hírértékű tájékoztatás, de a negyedik mondatban a lap saját véleményt fűz hozzá. A tiszta **hír** csak tényeket közöl; a vélemény a kommentár, jegyzet, vezércikk műfajába tartozik. A jó újságírói gyakorlat elkülöníti a kettőt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A funkciót egyetlen kiragadott mondat alapján határozza meg (pl. egy felkiáltó mondat miatt az egész ismeretterjesztő interjút „kifejezőnek” mondja).",
+      "fix": "Az **elsődleges** funkciót a szöveg egésze, a műfaj és a cél dönti el. Egy interjú vagy ismeretterjesztő cikk tipikusan **tájékoztató** akkor is, ha vannak benne érzelmes mondatok."
+    },
+    {
+      "mistake": "Összekeveri a csatornát és a kódot (pl. „a kód a telefon”).",
+      "fix": "A **csatorna** a fizikai közeg (hanghullám, papír, telefonvonal, képernyő), a **kód** a jelrendszer (magyar nyelv, jelnyelv, Morse-ábécé, közlekedési táblák)."
+    },
+    {
+      "mistake": "A kapcsolatteremtő funkciót „üres beszédnek” tartja, és nem ismeri fel (pl. *Na, mi újság?*, *Ugye?*, *Halló!*).",
+      "fix": "A **fatikus** megnyilatkozás célja nem az információ, hanem a kapcsolat megnyitása, fenntartása, lezárása – ez is valódi funkció. Köszönések, *ugye*-kérdések, telefonos *halló* tartoznak ide."
+    },
+    {
+      "mistake": "Tényként kezel minden olyan állítást, amely magabiztosan van megfogalmazva vagy számot tartalmaz.",
+      "fix": "A kérdés az, **ellenőrizhető-e**. *Nyilvánvaló, hogy ez a legjobb megoldás* – vélemény, bármilyen határozott. A számadat is lehet hamis, de **elvileg ellenőrizhető**, ezért tényállítás."
+    },
+    {
+      "mistake": "Interjút és riportot összekever, vagy a műfaji jegyhez nem ad példát.",
+      "fix": "Interjú: **párbeszédes** (kérdező + megnevezett interjúalany), a válaszoló szakértelme, személyes élményei kerülnek előtérbe. Riport: a riporter **helyszíni** tapasztalatai, több megszólaló, leíró részek. A feladat gyakran kéri, hogy a jellegzetességet **a szövegből vett példával** igazold – ezt ne hagyd ki."
+    },
+    {
+      "mistake": "A szóbelin a tényezőket felsorolja, de nem alkalmazza a tétellapon kapott szövegre.",
+      "fix": "A tétel mindig egy szöveghez/helyzethez kötött feladat. Minden fogalmat **konkrétan a kapott anyagon** mutass be (ki az adó, mi a csatorna, mi a szándék, milyen nem nyelvi jel látszik a képen)."
+    }
+  ],
+  "summary": [
+    "A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna, valóság (kontextus); a beszédhelyzet ezeken túl a helyet, időt és a résztvevők viszonyát is magában foglalja.",
+    "Minden tényezőhöz egy funkció tartozik: tájékoztató, kifejező, felhívó, kapcsolatteremtő, metanyelvi, esztétikai – egy szövegben több is lehet, de egy az elsődleges.",
+    "A nem nyelvi jelek (gesztus, mimika, tekintet, térköz, testtartás, külső megjelenés, csend) kiegészítik, helyettesítik vagy módosítják a szavakat.",
+    "Beszéddel cselekszünk is (beszédaktus); közvetett beszédaktusban a forma (kérdés, kijelentés) és a szándék (kérés) eltér.",
+    "Az együttműködési elv négy maximája: mennyiség, minőség, relevancia, mód; tudatos megszegésük rejtett jelentést hoz létre.",
+    "A tény ellenőrizhető, a vélemény értékelés; a hír, tudósítás, riport, interjú tájékoztató, a vezércikk, kommentár, jegyzet, glossza, kritika véleményközlő műfaj.",
+    "A tömegkommunikáció intézményes, egyirányú, nagy és ismeretlen közönséghez szól; funkciói: tájékoztatás, véleményformálás, szórakoztatás, ismeretterjesztés.",
+    "A reklám elsődlegesen felhívó funkciójú: figyelmet kelt, érdeklődést és vágyat ébreszt, cselekvésre ösztönöz – gyakran rejtett, manipulatív eszközökkel."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik tényezőhöz kapcsolódik a metanyelvi funkció?",
+        "options": [
+          "a csatornához",
+          "a vevőhöz",
+          "a kódhoz",
+          "a valósághoz"
+        ],
+        "answer": 2,
+        "explain": "A metanyelvi funkció a nyelvről, a kódról szól (pl. egy szó jelentésének, helyesírásának magyarázata)."
+      },
+      {
+        "q": "„Be tudnád csukni az ablakot?” – Mi ez a megnyilatkozás?",
+        "options": [
+          "közvetett beszédaktus: kérdő forma, valójában kérés",
+          "közvetlen beszédaktus: valódi kérdés a képességre",
+          "metanyelvi közlés: magáról a nyelvről szól",
+          "kapcsolatteremtő közlés: csak a kontaktust tartja"
+        ],
+        "answer": 0,
+        "explain": "A beszélő nem a képességére kíváncsi, hanem kér: a forma (kérdő mondat) és a szándék (kérés) eltér, ez a közvetett beszédaktus."
+      },
+      {
+        "q": "Melyik állítás tény?",
+        "options": [
+          "A film túl hosszú és unalmas.",
+          "A filmet 2023-ban mutatták be a mozik.",
+          "Szerintem ez a rendező legjobb munkája.",
+          "Nyilvánvalóan ez az év filmje."
+        ],
+        "answer": 1,
+        "explain": "A bemutató éve ellenőrizhető adat. A többi mondatban értékelő kifejezés (*unalmas, legjobb, nyilvánvalóan*) jelzi a véleményt."
+      },
+      {
+        "q": "Melyik műfaj véleményközlő?",
+        "options": [
+          "hír",
+          "tudósítás",
+          "közlemény",
+          "glossza"
+        ],
+        "answer": 3,
+        "explain": "A glossza rövid, ironikus, csattanós véleménycikk. A hír, tudósítás és közlemény tájékoztató műfaj."
+      },
+      {
+        "q": "Egy ismerős túl közel áll hozzánk egy hivatalos ügyintézés közben, és ez kellemetlen. Melyik nem nyelvi jelrendszerről van szó?",
+        "options": [
+          "arcjáték (mimika)",
+          "kézmozdulat (gesztus)",
+          "térközszabályozás",
+          "hanglejtés, hangsúly"
+        ],
+        "answer": 2,
+        "explain": "A beszélgetőtársak közti távolság a térközszabályozás (proxemika) körébe tartozik; hivatalos helyzetben a társasági távolság az elvárt."
+      },
+      {
+        "q": "Valaki a „Hány óra van?” kérdésre a teljes napirendjét elmondja. Melyik maximát sérti?",
+        "options": [
+          "a minőség maximáját",
+          "a mennyiség maximáját",
+          "a mód (érthetőség) maximáját",
+          "egyiket sem sérti"
+        ],
+        "answer": 1,
+        "explain": "Több információt ad, mint amennyi a kérdéshez kell – ez a mennyiség maximájának megsértése (és a relevanciáé is sérülhet)."
+      },
+      {
+        "q": "Mi jellemző a tömegkommunikációra?",
+        "options": [
+          "kétirányú, azonnali visszajelzéssel működik",
+          "kis, személyesen ismert közönséghez szól",
+          "kizárólag írott formában valósul meg",
+          "intézményes adó, nagy közönség, egyirányú"
+        ],
+        "answer": 3,
+        "explain": "A tömegkommunikáció adója intézmény (szerkesztőség, csatorna), közönsége nagy és ismeretlen; a visszajelzés közvetett és késleltetett."
+      },
+      {
+        "q": "A „Na, mizu? Minden oké?” üzenet elsődleges funkciója:",
+        "options": [
+          "kapcsolatteremtő",
+          "tájékoztató",
+          "metanyelvi",
+          "esztétikai"
+        ],
+        "answer": 0,
+        "explain": "Nem információt kér valójában, hanem a kapcsolatot nyitja meg, tartja fenn – ez a fatikus (kapcsolatteremtő) funkció."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Nevezd meg a kommunikáció tényezőit a következő helyzetben!\n\n*Anna SMS-t ír a nagymamájának: „Mama, szombaton délben ott leszünk ebédre! Puszi”*",
+        "hints": [
+          "Hat tényezőt keress: ki küldi, ki kapja, mi az üzenet, milyen nyelven, milyen közegen, miről szól.",
+          "A csatorna itt nem élőszó – gondolj arra, milyen eszközön jut el az üzenet."
+        ],
+        "solution": "- **Adó:** Anna; **vevő:** a nagymama.\n- **Üzenet:** a szombati érkezés bejelentése.\n- **Kód:** magyar nyelv, bizalmas, családi stílusban (*Mama, Puszi*), írott formában.\n- **Csatorna:** mobiltelefon, SMS (írott, digitális).\n- **Valóság:** a szombati közös ebéd.\n- **Elsődleges funkció:** tájékoztató; a *Puszi* elköszönés kapcsolatfenntartó, érzelemkifejező szerepű."
+      },
+      {
+        "level": "alap",
+        "prompt": "Döntsd el, tény vagy vélemény!\n\na) A Himnusz zenéjét Erkel Ferenc szerezte.\nb) Erkel zenéje méltóságteljesebb, mint bármely más himnuszé.\nc) A magyar labdarúgó-válogatott a legszórakoztatóbb csapat.\nd) A könyvtár szombaton 9 és 13 óra között tart nyitva.",
+        "hints": [
+          "Kérdezd meg: ellenőrizhető-e adatokkal, forrással?",
+          "Az összehasonlító-értékelő kifejezések (*méltóságteljesebb, legszórakoztatóbb*) véleményt jeleznek."
+        ],
+        "solution": "a) **tény** (ellenőrizhető zenetörténeti adat); b) **vélemény** (értékelés, összehasonlítás – lehet vitatni); c) **vélemény** (*legszórakoztatóbb* – ízlés kérdése); d) **tény** (ellenőrizhető nyitvatartás)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Elemezd a beszédaktusokat és az együttműködési elvet!\n\n*Apa: „Megírtad a leckédet?”*\n*Lili: „Ma nagyon szép idő van, nem?”*\n*Apa: „Értem. Akkor a telefon marad nálam, amíg kész nem leszel.”*\n\na) Melyik maximát sérti Lili válasza, és mit üzen ezzel rejtetten?\nb) Milyen beszédaktus az apa második megszólalása?",
+        "hints": [
+          "Lili nem válaszol a kérdésre – melyik maxima szól arról, hogy a válasz a tárgyhoz tartozzon?",
+          "Az apa kijelentő módban beszél, de mit tesz ezzel valójában? (döntést közöl, feltételt szab)"
+        ],
+        "solution": "a) Lili a **relevancia** maximáját sérti: témát vált. Az apa éppen ebből következtet arra, hogy a lecke **nincs kész** – a maxima megszegése rejtett jelentést hordoz (társalgási következtetés).\nb) Formailag kijelentés, valójában **utasítás/döntés** és egyben feltételes ígéret (*amíg kész nem leszel*): közvetett módon cselekvésre szólítja fel Lilit. A beszélők viszonya alá-fölérendelt, ezért az apa nem kér, hanem rendelkezik."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Egy reklámplakát szövege (kitalált): *„Te is megérdemled! Fresh&Go energiaital – mert a győztesek nem állnak meg. Csak most: kettőt fizetsz, hármat kapsz!”*\n\nNevezz meg három nyelvi eszközt, amellyel a reklám hatni akar, és mutasd be, hogyan jelenik meg benne az AIDA-modell!",
+        "hints": [
+          "Figyeld a megszólítást (*te*), a felszólító/felkiáltó mondatokat, az időbeli nyomást.",
+          "AIDA: figyelem – érdeklődés – vágy – cselekvés. Melyik mondat melyik lépést szolgálja?"
+        ],
+        "solution": "**Nyelvi eszközök:** közvetlen, tegező **megszólítás** (*Te is*) – bizalmasságot teremt; **hízelgés/azonosulás** (*megérdemled, a győztesek*) – a vevő önképére hat; **időbeli nyomás** (*Csak most*) és **akció** – sürget, mérlegelés nélküli döntésre késztet; felkiáltó mondatok.\n\n**AIDA:** figyelemfelkeltés – a felkiáltó, személyes első mondat; érdeklődés – a terméknév és a „győztes” képzete; vágy – az az ígéret, hogy a termék sikeressé tesz; cselekvés – a korlátozott idejű ajánlat. A *győztesek* érv **manipulatív**: érzelmi azonosulásra épít, nem a termék tényleges tulajdonságaira."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat (I. feladatlap, első kérdés mintájára). Képzeld el, hogy egy folyóiratban egy szakértővel készült **interjút** olvastál a magyar névadási szokásokról.\n\na) Húzd alá a helyes elemet: A kommunikáció iránya szerint a szöveg **dialogikus / monologikus**. A szöveg elsődleges funkciója **felhívó / tájékoztató / kapcsolatteremtő**. (2 pont)\nb) Adj meg az interjú **három műfaji jellegzetességét**, és mindegyikhez írj egy lehetséges, az ilyen szövegekre jellemző példát (pl. egy kitalált kérdést vagy szövegrészt)! (3 pont)",
+        "hints": [
+          "Interjúban kérdező és válaszoló váltakozik – ez dönti el az irányt.",
+          "Ismeretterjesztő témájú interjúban mi a szöveg fő célja: tudást átadni, vásárlásra késztetni vagy kapcsolatot ápolni?",
+          "Műfaji jegyek: párbeszéd, megnevezett szakértő/közszereplő, aktuális téma, személyes élmények, szóbeliséget idéző nyelv."
+        ],
+        "solution": "a) **dialogikus** (kérdező és interjúalany váltakozik); **tájékoztató** (a névadási szokásokról ad ismereteket).\n\nb) Lehetséges műfaji jellegzetességek (bármely három, példával):\n- **párbeszédes, kérdés–felelet szerkezet** – pl. *„Mi alapján dönt a névbizottság?”* kérdést a szakértő válasza követi;\n- **megnevezett, hiteles interjúalany** (szakértő), akit a bevezetés bemutat – pl. *„Beszélgetőtársunk nyelvész, a névtan kutatója.”*;\n- **aktuális téma vagy alkalom** – pl. a legújabb névstatisztika megjelenése;\n- **személyes hang, élmények** – pl. a szakértő elmondja, hogyan választottak nevet a saját gyermekének;\n- **a szóbeliség nyomai** – pl. megszólítás, közbevetés, *hát, nos* típusú szavak.\n\nÉrtékelés: műfaji jegyenként 1 pont, ha a jegy és a hozzá illő példa is szerepel."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szövegalkotáshoz kapcsolódó feladat (a II. feladatlap 2024. októberi műértelmező feladatának mintájára). Írj 6–8 mondatos elemző bekezdést egy általad választott irodalmi jelenetről (novella, dráma), amelyben a szereplők **nem nyelvi kommunikációja** (gesztus, tekintet, hallgatás, távolság) fontosabb, mint amit kimondanak! Térj ki arra is, mit árul el a szereplők viszonyáról a **megszólítás, udvariassági forma**!",
+        "hints": [
+          "Válassz olyan jelenetet, ahol a szereplő mást mond, mint amit a teste, hallgatása elárul (pl. Örkény, Mikszáth, Kosztolányi novellái, Ibsen- vagy Csehov-drámák).",
+          "Építsd fel: állítás (tételmondat) → konkrét szöveghely → a jel funkciója (megerősít, cáfol, helyettesít) → mit árul el a viszonyról.",
+          "Használd a szakszavakat: nem nyelvi jel, mimika, gesztus, térköz, közvetett beszédaktus, magázás/tegezés."
+        ],
+        "solution": "Mintamegoldás (saját, általános jelenetre építve): *„A jelenetben a kimondott szavak udvariasak, a valódi üzenetet azonban a nem nyelvi jelek hordozzák. A vendég végig magázza a házigazdát, sőt túlzottan is kimért megszólítást használ, ami nem tiszteletet, hanem távolságtartást jelez. Amikor a házigazda a régi barátságukra hivatkozik, a vendég nem felel, csak az ablak felé fordul – a hallgatás és az elforduló testtartás itt elutasító válasz, amely helyettesíti a kimondott nemet. A házigazda közelebb lép hozzá, a vendég azonban hátrébb húzódik: a térköz változása a kapcsolat megromlását teszi láthatóvá. A búcsúzáskor a kézfogás elmarad. A szereplők viszonyáról tehát többet tudunk meg a gesztusokból és a hallgatásból, mint a párbeszédből.”*\n\nÉrtékelési szempontok: a nem nyelvi jelek **megnevezése szakszóval**; **szöveghelyhez kötés**; a jel **funkciójának** megmagyarázása (helyettesít, cáfol, megerősít); az udvariassági forma és a viszony összefüggésének bemutatása; logikus, tételmondattal induló bekezdés."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A kommunikáció hat tényezője (Jakobson)",
+      "back": "adó, vevő, üzenet, kód, csatorna, valóság (kontextus)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A hat kommunikációs funkció",
+      "back": "tájékoztató (valóság), kifejező (adó), felhívó (vevő), kapcsolatteremtő (csatorna), metanyelvi (kód), esztétikai/poétikai (üzenet)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Kód és csatorna – a különbség",
+      "back": "Kód: a közös jelrendszer (pl. magyar nyelv). Csatorna: a fizikai közeg (hanghullám, papír, képernyő)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Közvetett beszédaktus",
+      "back": "A forma és a szándék eltér: „Be tudnád csukni az ablakot?” – formailag kérdés, valójában kérés."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Az együttműködési elv négy maximája (Grice)",
+      "back": "mennyiség, minőség (igazmondás), relevancia (viszony), mód (világosság)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hall négy távolsági zónája",
+      "back": "intim (kb. 45 cm-ig), személyes (kb. 45–120 cm), társasági (kb. 1,2–3,7 m), nyilvános (kb. 3,7 m fölött)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nem nyelvi jelek – sorolj fel hatot!",
+      "back": "gesztus, mimika, tekintet, testtartás/fejtartás, térközszabályozás, külső megjelenés, érintés, csend"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tény vagy vélemény?",
+      "back": "Tény: ellenőrizhető állítás. Vélemény: értékelés, állásfoglalás (jelzői: értékelő melléknév, „szerintem”, „nyilván”)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Tájékoztató és véleményközlő médiaműfajok",
+      "back": "Tájékoztató: hír, tudósítás, riport, interjú, közlemény. Véleményközlő: vezércikk, kommentár, jegyzet, glossza, kritika, nyílt levél."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Interjú vs. riport",
+      "back": "Interjú: kérdés–felelet párbeszéd egy megnevezett interjúalannyal. Riport: a riporter helyszíni tapasztalatai, több megszólaló, leírás."
+    },
+    {
+      "kind": "fogalom",
+      "front": "AIDA-modell (reklám)",
+      "back": "figyelemfelkeltés (attention) – érdeklődés (interest) – vágykeltés (desire) – cselekvésre ösztönzés (action)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Manipuláció",
+      "back": "Rejtett befolyásolás: a beszélő elleplezi valódi szándékát, és érzelmekre, nyomásra, féligazságra épít érvek helyett."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Den Store Danske (lex.dk): Roman Jakobsons kommunikationsmodel",
+      "url": "https://lex.dk/Roman_Jakobsons_kommunikationsmodel"
+    },
+    {
+      "title": "University of Edinburgh, Pragmatics: Implicature – Grice's Cooperative Principle and maxims",
+      "url": "https://pragmatics.ppls.ed.ac.uk/~hannah/plc/implicature-3grice.html"
+    },
+    {
+      "title": "Psychology Wiki: Proxemics (Hall távolsági zónái)",
+      "url": "https://psychology.fandom.com/wiki/Proxemics"
+    },
+    {
+      "title": "Speech act (Wikipedia-tükör): Austin és Searle beszédaktus-elmélete",
+      "url": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Speech_Act"
+    },
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Előadásvázlatok a Stilisztika c. tantárgyból (publicisztikai műfajok, reklám, hirdetés)",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/stilisztika_eloadasvazlatok_web.pdf"
+    },
+    {
+      "title": "IONOS Digital Guide: The AIDA model",
+      "url": "https://www.ionos.com/digitalguide/online-marketing/web-analytics/the-aida-model-the-formula-for-effective-advertising.md"
+    },
+    {
+      "title": "Wikipedia: Proxemics (Hall zónái lábban és méterben)",
+      "url": "https://en.wikipedia.org/wiki/Proxemics"
+    },
+    {
+      "title": "Wikipedia: AIDA (marketing)",
+      "url": "https://en.wikipedia.org/wiki/AIDA_(marketing)"
+    }
+  ],
+  "unverified": [
+    "Az AIDA-modell keletkezési idejét (19. század vége) nem sikerült megbízhatóan igazolni, ezért a lecke évszámot nem közöl (a betűszó első ismert előfordulása a forrás szerint 1921-es)."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna és valóság.",
+    "Mindegyikhez tartozik egy funkció; egy szövegben több is lehet, de egy az elsődleges.",
+    "A nem nyelvi jelek (gesztus, mimika, tekintet, távolság) kiegészítik vagy módosítják a szavakat.",
+    "A tény ellenőrizhető, a vélemény értékelés: ez választja el a hírt a kommentártól.",
+    "Az érettségin a szöveg funkcióját, műfaját és a beszédhelyzetet kell felismerned."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Az első szövegértési kérdés",
+      "text": "Az I. feladatlap gyakran a szöveg egészére kérdez rá: mi az **elsődleges funkciója**, mi a **műfaja** (interjú, riport, esszé), dialogikus vagy monologikus. Ha műfaji jegyet kérnek, a szövegből vett példát is írj mellé – az külön pontot ér."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Tényező → funkció",
+      "text": "- valóság → tájékoztató\n- adó → kifejező\n- vevő → felhívó\n- csatorna → kapcsolatteremtő\n- kód → metanyelvi\n- üzenet → esztétikai"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tény vagy vélemény? Egy kérdés dönt",
+      "text": "Kérdezd meg: **ellenőrizhető-e** az állítás? Ha igen, tény (akkor is, ha hamis). Ha értékelő szó (*kiváló, botrányos, szerintem, nyilván*) van benne, az vélemény – bármilyen magabiztos."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Egy mondatból ítélsz",
+      "text": "Egy felkiáltó mondat miatt nem lesz „kifejező” egy ismeretterjesztő interjú. Az **elsődleges** funkciót a szöveg egésze, a műfaj és a cél dönti el."
+    }
+  ]
+}

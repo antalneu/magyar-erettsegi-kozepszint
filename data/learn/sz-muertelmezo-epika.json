@@ -1,0 +1,152 @@
+{
+  "id": "sz-muertelmezo-epika",
+  "goals": [
+    "Felépíted a műértelmező dolgozatot a sablon szerint: bevezetés tézissel, szempontonkénti tárgyalás, befejezés általános érvényű jelentéssel.",
+    "Jellemzed az elbeszélőt (személy, nézőpont, hang) úgy, hogy nem mosod össze a szerzővel.",
+    "Kimutatod a szereplők indirekt jellemzését tettekből, beszédből, gesztusból és hallgatásból, szöveghellyel igazolva.",
+    "Elemzed egy drámarészlet replikáit és szerzői utasításait, és megnevezed a jelenet konfliktusát.",
+    "Átalakítasz egy tartalommondó mondatot értelmező bekezdéskezdéssé (állítás → idézet → magyarázat)."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "A lecke szerint mit ér a javító szemében a puszta tartalommondás?",
+      "options": [
+        "Az első szempontot mindig teljesíti.",
+        "Minden szempontnál fél pontot ér.",
+        "A szerkezeti pontokat biztosan hozza.",
+        "Egyik szempontot sem teljesíti."
+      ],
+      "answer": 3,
+      "explain": "A javító teljes, szöveghellyel igazolt értelmezést keres. A lecke kimondja: a puszta tartalommondás egyik szempontot sem teljesíti.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Milyen szöveg lehet a II. feladatlap A) feladatának bázisszövege ebben a leckében?",
+      "options": [
+        "csak egy kötelező olvasmányból vett regényfejezet",
+        "novella, regényrészlet, drámarészlet vagy ballada",
+        "kizárólag 20. századi magyar novella, más nem",
+        "csak lírai vers, prózai szöveget nem adnak"
+      ],
+      "answer": 1,
+      "explain": "A lecke szerint az A) feladat bázisszövege novella, regényrészlet, drámarészlet vagy ballada is lehet.",
+      "basis": "oneMinute[0]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Az elbeszélő csak a látható és hallható tényeket közli, a szereplők gondolatait nem. Milyen nézőpont ez?",
+      "options": [
+        "mindentudó nézőpont",
+        "külső nézőpont",
+        "visszatekintő nézőpont",
+        "ellenpontozó nézőpont"
+      ],
+      "answer": 1,
+      "explain": "A külső nézőpont csak a látható-hallható tényeket közli. A mindentudó elbeszélő a szereplők gondolataiba is belelát.",
+      "basis": "concepts[1]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mit nevez a lecke lassításnak az időkezelésben?",
+      "options": [
+        "egy pillanat részletes kibontását",
+        "a múlt eseményeinek visszatekintő elmondását",
+        "hosszú idő néhány mondatba sűrítését",
+        "egy hosszabb időszak teljes kihagyását"
+      ],
+      "answer": 0,
+      "explain": "A lassítás egy pillanat részletes kibontása. A visszatekintés, az idősűrítés és a kihagyás más időkezelési eljárás.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A dolgozatsablon szerint mi kerül a bevezetés végére?",
+      "options": [
+        "a saját vélemény",
+        "a fordulópont elemzése",
+        "a tézis",
+        "a cselekmény részletes összefoglalója"
+      ],
+      "answer": 2,
+      "explain": "A bevezetés a központi probléma felvetésével indul, majd megnevezi a művet, és a tézissel zárul. A vélemény a befejezésbe kerül.",
+      "basis": "writing.template[0]"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Drámarészletben egy gesztus ellentmond a szereplő replikájának. Mit jelez ez a lecke szerint?",
+      "options": [
+        "Szövegbeli hiba, ezért figyelmen kívül hagyod.",
+        "Csak a rendezőre tartozik, nem kell elemezni.",
+        "Azt, hogy a jelenetben nincs konfliktus.",
+        "Gyakran éppen ott van a jelenet kulcsa."
+      ],
+      "answer": 3,
+      "explain": "A szerzői utasítás a nem nyelvi kommunikáció forrása. Ha egy gesztus ellentmond a replikának, gyakran ott van a jelenet kulcsa.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A Mikszáth-példában miben különbözik a javított mondat a tartalommondástól?",
+      "options": [
+        "Állítást tesz, idéz, és értelmezi a jelenetet.",
+        "Részletesebben meséli el az egész novella történetét.",
+        "A szerző életrajzi adataival kezdődik.",
+        "Több szereplőt nevez meg, mint az eredeti."
+      ],
+      "answer": 0,
+      "explain": "A javított mondat állítást tesz (az eskü a fordulópont), idéz, és értelmezi a lassítás hatását. Ettől lesz értelmezés.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "A kitalált drámarészletben mit jelez a lány kitérő replikája az időjárásról?",
+      "options": [
+        "Hogy őszintén érdekli az idő, és nem a levél.",
+        "Hogy a levél még meg sem érkezett az egyetemről hozzájuk.",
+        "Hogy rossz hírt hozott, vagy fél az apa reakciójától.",
+        "Hogy örül, és meglepetést tartogat az apjának."
+      ],
+      "answer": 2,
+      "explain": "A kidolgozott példa szerint a kimondatlanság jelzi, hogy a lány rossz hírt hozott, vagy fél az apa reakciójától.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "„A mű azt tanítja, hogy hazudni rossz.” Mi a gond ezzel a befejezéssel?",
+      "options": [
+        "Túl sok idézetet tartalmaz a dolgozat végén.",
+        "Kívülről hozott tanulság, nem megfigyelésből jön.",
+        "A befejezésben tilos bármilyen véleményt írni.",
+        "Nem nevezi meg újra a mű szerzőjét és pontos címét."
+      ],
+      "answer": 1,
+      "explain": "Az általános érvényű üzenetet a megfigyelésekből kell levezetni, árnyaltan. A befejezésben a saját vélemény is helyet kap.",
+      "basis": "mistakes[4]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mit érdemes kimutatni a szerkezet vizsgálatakor az összefoglalás szerint?",
+      "options": [
+        "a szereplők pontos életkorát és foglalkozását",
+        "a mű kiadásának évét és helyét",
+        "a mondatok és bekezdések pontos számát",
+        "a fordulópontot és a szerkezeti megoldást"
+      ],
+      "answer": 3,
+      "explain": "Az összefoglalás szerint a fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér.",
+      "basis": "summary[4]"
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "id": "ir-berzsenyi-kolcsey",
+  "title": "Berzsenyi Dániel és Kölcsey Ferenc",
+  "topic": "ir-t3",
+  "overview": {
+    "goal": "Megismered a magyar irodalom két nagy alakját a **klasszicizmus és a romantika határán**: Berzsenyi Dániel (1776–1836) ódáit és elégiáit, valamint Kölcsey Ferenc (1790–1838) nemzeti és gondolati líráját, köztük a *Himnusz*t. Megérted, hogyan alakul át a felvilágosodás klasszicista hagyománya a reformkor nemzeti romantikájává, és mit jelent a két költő vitája (Kölcsey 1817-es Berzsenyi-kritikája). A lecke végére egy-egy versüket el tudod helyezni a pályán, meg tudod nevezni műfaját, verselését, korstílusát.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a vers–műfaj–verselés–korstílus párosítás (pl. a 2026. októberi feladatsorban egy Berzsenyi-vers műfaját, verselési rendszerét és korstílusát kellett kiválasztani), a memoriter-kiegészítés és -felismerés (*Himnusz*, *Huszt*, *A közelítő tél*), a szerzőhöz tartozó információk párosítása (2026. május: Berzsenyi), valamint szövegértési feladat a *Himnusz* történetéről (2024. október).\n- **Írásbeli II.:** témakifejtő esszében a nemzet sorsa, a történelem, a múlt és jelen, az elmúlás, a létösszegzés témájában jó példa.\n- **Szóbeli:** a 3. témakörből (választható 19–20. századi szerzők) 2 tétel jön; gyakorlótétel lehet a Berzsenyi–Radnóti (antik hagyomány) összevetés vagy a nemzeti lírai hagyomány (Kölcsey – Vörösmarty).",
+    "prereq": [
+      "ir-csokonai",
+      "ir-poetika",
+      "ir-antik-biblia"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "klasszicizmus",
+      "def": "Az antik (görög–római) művészetet mintának tekintő stílusirányzat: harmónia, mérték, szabályosság, antik műfajok (óda, elégia, epigramma, episztola) és időmértékes verselés. Berzsenyi költészetének alapja, Kölcsey pályakezdésének is."
+    },
+    {
+      "term": "romantika",
+      "def": "A 19. század első felének korstílusa: az érzelem, az egyéniség, a nemzeti múlt és a népiség felértékelése, a szabályok lazítása. Kölcsey pályáján az 1810-es évek végétől erősödik ([[ir-romantika]])."
+    },
+    {
+      "term": "óda",
+      "def": "Emelkedett hangú, ünnepélyes lírai műfaj, amely magasztos tárgyat (hazát, istenséget, eszményt, nagy embert) dicsőít vagy szólít meg. Berzsenyi hazafias ódái (*A magyarokhoz*) a műfaj csúcsai a magyar irodalomban."
+    },
+    {
+      "term": "elégia",
+      "def": "Mérsékelt hangú, szomorkás, emlékező lírai műfaj; a veszteség, az elmúlás, a múlt és jelen ellentéte a tárgya. Példa: Berzsenyi *A közelítő tél*."
+    },
+    {
+      "term": "epigramma",
+      "def": "Rövid, tömör, gyakran csattanóval záruló vers; az antik hagyományban disztichonban (hexameter + pentameter) írták. Példa: Kölcsey *Huszt* (1831)."
+    },
+    {
+      "term": "időmértékes verselés",
+      "def": "A szótagok hosszúságának (rövid és hosszú szótagok) szabályos váltakozására épülő verselés; antik eredetű. Jellegzetes formái: hexameter, pentameter (disztichon), alkaioszi, szapphói, aszklepiadészi strófa."
+    },
+    {
+      "term": "himnusz (műfaj)",
+      "def": "Istenhez (istenséghez) szóló, ünnepélyes dicsőítő vagy könyörgő ének. Kölcsey *Hymnus*a (1823) imádság formájú: Isten áldását és szánalmát kéri a magyarságra – közben a nemzet történelmét tekinti át."
+    },
+    {
+      "term": "nemzethalál-motívum",
+      "def": "A reformkor irodalmának visszatérő félelme, hogy a magyarság elpusztul, beolvad. Kölcsey *Zrínyi dala* (1830) és *Zrínyi második éneke* (1838) fogalmazza meg legsötétebben; Vörösmarty *Szózat*a is ismeri ([[ir-vorosmarty]])."
+    },
+    {
+      "term": "recenzió (kritika)",
+      "def": "Egy mű vagy kötet értékelő bírálata. Kölcsey 1817-ben a *Tudományos Gyűjtemény*ben szigorú recenziót írt Berzsenyi verseiről (és Csokonairól is), amely Berzsenyit mélyen megsértette."
+    },
+    {
+      "term": "Horatius-i életeszmény (arany középszer)",
+      "def": "Az antik költő, Horatius nyomán: a mértékletes, nyugodt, a sors adta keretek között boldog élet eszménye. Berzsenyi több versében (pl. *Osztályrészem*) megjelenik."
+    },
+    {
+      "term": "parainesis",
+      "def": "Görög eredetű szó: intelem, erkölcsi tanítás. Kölcsey *Parainesis Kölcsey Kálmánhoz* (megj. 1837) című művében unokaöccsének ad útmutatást a hazáért és az emberiségért végzett munkáról, az erényről."
+    }
+  ],
+  "method": "**Így dolgozz egy Berzsenyi- vagy Kölcsey-verssel:**\n\n1. **Helyezd el a korban.** Berzsenyi a felvilágosodás és a klasszicizmus kései, nagy költője (fő versei kb. 1800–1817 között születtek). Kölcsey pályája a klasszicizmusból indul, és a reformkor nemzeti romantikájába fordul (a *Himnusz* 1823, a *Huszt* 1831).\n2. **Határozd meg a műfajt.** Óda (emelkedett, dicsőítő vagy intő), elégia (elmúlás, veszteség), epigramma (rövid, csattanós), himnusz (ima), episztola (levél formájú vers).\n3. **Nézd meg a verselést.** Berzsenyinél szinte mindig **időmértékes**, antik strófák. Kölcseynél vegyes: a *Huszt* disztichon, a *Himnusz* ütemhangsúlyos (a magyar népies-történeti hagyományhoz közelít).\n4. **Keresd a múlt–jelen ellentétet.** Mindkét költő kedvelt szerkezete: a dicső múlt és a hanyatló jelen szembeállítása (*A magyarokhoz*, *Himnusz*). Figyeld, mi a következtetés: erkölcsi intés, ima, cselekvésre szólítás (*Huszt*) vagy reménytelenség (*Zrínyi második éneke*).\n5. **Figyeld a beszélő szerepét.** Berzsenyi ódáiban a nemzet erkölcsi tanítója (római erkölcsbíró hangja); elégiáiban a mulandóságot átélő magányos ember. Kölcseynél a közösségért imádkozó, intő, majd politikusként cselekvő hazafi.\n6. **Kapcsold a korhoz.** Napóleoni háborúk (Berzsenyi hazafias ódái), reformkor, nyelvújítás, országgyűlés (Kölcsey). Lásd: [[ir-romantika]].\n7. **Fogalmazz tézist,** és támaszd alá 2–3 szöveghellyel.\n\n**Szóbeli tételnél:** korszak (klasszicizmus–romantika határa) → életrajzi keret → 2 mű részletesen → memoriter → kitekintés (pl. Vörösmarty *Szózat*a: [[ir-vorosmarty]]; Csokonai: [[ir-csokonai]]). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szövegek; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- Kölcsey: *Himnusz* – teljes vers (az egyik legfontosabb memoriter).\n- Kölcsey: *Huszt* – teljes vers.\n- Berzsenyi: *A közelítő tél* – legalább az első versszak; vagy *A magyarokhoz* („Romlásnak indult…”) első versszaka.\n\n> Hervad már ligetünk, s díszei hullanak,\n> Tarlott bokrai közt sárga levél zörög.\n> Nincs rózsás labyrinth, s balzsamos illatok\n> Közt nem lengedez a Zephyr.\n— Berzsenyi Dániel: A közelítő tél (1804 után)\n\n> Régi kor árnya felé visszamerengni mit ér?\n> Messze jövendővel komolyan vess öszve jelenkort;\n> Hass, alkoss, gyarapíts: s a haza fényre derűl!\n— Kölcsey Ferenc: Huszt (1831)",
+  "examples": [
+    {
+      "title": "1. Műfaj, verselés, korstílus: A közelítő tél",
+      "task": "Olvasd el *A közelítő tél* első versszakát (lásd a memoriter-részletet)! Határozd meg a vers műfaját, verselési rendszerét és korstílusát, és mutasd meg, hogyan kapcsolódik a táj a lírai én helyzetéhez!",
+      "solution": "**Műfaj:** elégia – az elmúlás, a veszteség szomorú, emlékező hangja.\n\n**Verselés:** időmértékes (antik mintájú strófa: három hosszabb sor után egy rövidebb zárósor).\n\n**Korstílus:** klasszicizmus – antik elemek (*Zephyr*, a nyugati szél istene; *labyrinth*), mértéktartó, harmonikus forma.\n\n**Táj és lírai én:** az őszi táj (hervadó liget, hulló díszek, zörgő sárga levél) a tagadások sorával (*nincs*, *nem lengedez*) a hiányt rajzolja meg. A természet változása az emberi élet elmúlásának képe: a vers a fiatalság elvesztéséről, az idő múlásáról szól. A tájleírás tehát nem öncélú, hanem a lírai én lelkiállapotának kivetítése."
+    },
+    {
+      "title": "2. A Himnusz szerkezete és gondolatmenete",
+      "task": "Mutasd be Kölcsey *Himnusz*ának (Cseke, 1823. január 22.) szerkezetét! Milyen idősíkok és milyen gondolati ív jellemzik?",
+      "solution": "**Műfaj és beszédhelyzet:** himnusz, imádság: a beszélő a közösség nevében Istenhez fordul. Alcíme: *A magyar nép zivataros századaiból* – a költő úgy szól, mintha a régi, viharos századok egyik énekese volna (szerepvers).\n\n**Szerkezet:** nyolc versszak, **keretes**: az első versszak áldást kér, az utolsó szánalmat – a keret ima, a kérés hangsúlya azonban a vers végére elkomorul.\n\n**Idősíkok:** a 2–3. versszak a dicső múltat és Isten ajándékait idézi (honfoglalás, termékeny föld, győzelmek); a 4–7. versszak a csapásokat sorolja (tatár, török, belviszály, bujdosás) – ezeket a költő a nép bűneiért kapott büntetésként értelmezi.\n\n**Gondolati ív:** áldáskérés → hála a múlt ajándékaiért → bűn és bűnhődés → szánalomért esedezés. A vers nem diadalének, hanem a nemzet sorsáért aggódó, elégikus hangú ima.\n\n**Utóélet:** először 1829-ben jelent meg (Kisfaludy Károly *Aurora* című évkönyvében); Erkel Ferenc zenéjével (1844) vált nemzeti énekké."
+    },
+    {
+      "title": "3. A magyarokhoz és a Huszt: múlt és jelen",
+      "task": "Hasonlítsd össze, hogyan használja a múlt–jelen ellentétet Berzsenyi *A magyarokhoz* („Romlásnak indult…”) és Kölcsey *Huszt* című verse! Mi a két vers következtetése?",
+      "solution": "**Berzsenyi: *A magyarokhoz*** (végleges formája 1810) – hazafias óda. A dicső, erős régi magyarság és a romlásnak indult, erkölcsileg hanyatló jelen szembeállítása. A romlás oka belső: a fényűzés, az idegen szokások, az erkölcsi erő elvesztése. A beszélő római erkölcsbíróként ostorozza nemzetét; a vers végén általánosító gondolat áll a sors forgandóságáról. Hangja indulatos, intő.\n\n**Kölcsey: *Huszt*** (1831) – epigramma disztichonban. A beszélő a huszti vár romjainál a múltba merengene, de egy rémalak (szellem) figyelmezteti: a múlt siratása nem ér semmit, a jelent a jövőhöz kell mérni, és cselekedni kell (*Hass, alkoss, gyarapíts*).\n\n**Összevetés:** mindkét vers a múlt nagyságából indul ki, de Berzsenyi a jelen romlását ostorozza, Kölcsey pedig elfordul a múlttól, és cselekvésre szólít. A *Huszt* a reformkor programversévé vált: a nemzet sorsa a jelen munkáján múlik."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A *Himnusz*t 1844-re datálni.",
+      "fix": "Kölcsey 1823. január 22-én fejezte be Csekén; először 1829-ben jelent meg (*Aurora*). **1844** Erkel Ferenc megzenésítésének éve (pályázat)."
+    },
+    {
+      "mistake": "A *Himnusz*t és a *Szózat*ot összekeverni.",
+      "fix": "A *Himnusz* Kölcsey imája (1823, Erkel zenéje); a *Szózat* Vörösmarty műve, amely a nemzethez szól ([[ir-vorosmarty]]). Az egyik Istenhez, a másik a magyarokhoz beszél."
+    },
+    {
+      "mistake": "Berzsenyit romantikus költőnek nevezni.",
+      "fix": "Berzsenyi a **klasszicizmus** költője (antik műfajok, időmértékes verselés, Horatius-i eszmény); romantikus vonásai (szenvedélyes képek, magány) csak árnyalják ezt. Akadémiai székfoglalója (*Poetai harmonistica*, 1833) is a klasszicista harmóniát védi."
+    },
+    {
+      "mistake": "Azt gondolni, hogy Kölcsey és Berzsenyi barátok voltak.",
+      "fix": "Kölcsey **1817-es** recenziója (*Tudományos Gyűjtemény*) mélyen megsértette Berzsenyit; Berzsenyi válasza (*Észrevételek Kölcsey recenziójára*) csak 1825-ben jelent meg. Kölcsey Berzsenyi halála után, 1836-ban emlékbeszédet tartott róla az Akadémián."
+    },
+    {
+      "mistake": "A *Huszt*ot hosszabb elbeszélő versnek tartani.",
+      "fix": "A *Huszt* rövid **epigramma** (disztichonokban), csattanója a cselekvésre szólító zárósor."
+    }
+  ],
+  "summary": [
+    "Berzsenyi Dániel (1776–1836) a magyar klasszicizmus legnagyobb költője; ódái és elégiái időmértékes, antik formákban szólnak.",
+    "Berzsenyi verseit Kis János és Kazinczy Ferenc segítségével adták ki (*Versei*, 1813); Kölcsey 1817-es szigorú recenziója után alig írt verset.",
+    "*A magyarokhoz* hazafias óda a dicső múlt és a romló jelen ellentétéről; *A közelítő tél* az elmúlás elégiája.",
+    "Kölcsey Ferenc (1790–1838) pályája a klasszicizmusból a romantika felé vezet; költő, kritikus és politikus.",
+    "A *Himnusz* (Cseke, 1823. január 22.; megjelent 1829) imádság formájú, keretes szerkezetű vers a nemzet múltjáról, bűnéről és bűnhődéséről; Erkel zenéjével (1844) nemzeti énekké vált.",
+    "A *Huszt* (1831) epigramma, a reformkor cselekvésre szólító programja; a *Vanitatum vanitas* (1823) a világ hiábavalóságát hirdető ironikus gondolati vers.",
+    "Kölcsey 1832–1835 között az országgyűlés követe volt; a *Zrínyi dala* (1830) és a *Zrínyi második éneke* (1838) a nemzethalál víziója.",
+    "Mindkét költő a felvilágosodás örökségét alakítja tovább a reformkor nemzeti kérdései felé; közvetlen folytatójuk Vörösmarty."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mikor fejezte be Kölcsey a *Himnusz*t?",
+        "options": [
+          "1817. július",
+          "1829. december",
+          "1844. június 15.",
+          "1823. január 22."
+        ],
+        "answer": 3,
+        "explain": "Csekén, 1823. január 22-én fejezte be (ezért január 22. a magyar kultúra napja). 1829-ben jelent meg, 1844-ben zenésítette meg Erkel."
+      },
+      {
+        "q": "Mi Berzsenyi *A közelítő tél* című versének műfaja?",
+        "options": [
+          "elégia",
+          "epigramma",
+          "óda",
+          "himnusz"
+        ],
+        "answer": 0,
+        "explain": "Az elmúlás, a veszteség szomorú, emlékező hangja és az őszi táj képei az elégia műfajába sorolják."
+      },
+      {
+        "q": "Melyik verselési rendszer jellemző Berzsenyi költészetére?",
+        "options": [
+          "szabadvers",
+          "időmértékes",
+          "ütemhangsúlyos",
+          "szimultán (kevert)"
+        ],
+        "answer": 1,
+        "explain": "Berzsenyi szinte kizárólag antik, időmértékes strófákban írt (pl. alkaioszi, aszklepiadészi formák)."
+      },
+      {
+        "q": "Hol jelent meg Kölcsey kritikája Berzsenyi verseiről?",
+        "options": [
+          "*Tudományos Gyűjtemény*, 1817",
+          "*Élet és Literatúra*, 1826",
+          "*Aurora* évkönyv, 1829",
+          "*Diétai Magyar Múzsa*, 1796"
+        ],
+        "answer": 0,
+        "explain": "A recenzió 1817-ben a *Tudományos Gyűjtemény*ben jelent meg; Berzsenyi csak 1825-ben felelt rá ugyanott."
+      },
+      {
+        "q": "Mi a *Huszt* műfaja és verselése?",
+        "options": [
+          "óda, alkaioszi strófa",
+          "elégia, szapphói strófa",
+          "epigramma, disztichon",
+          "dal, felező nyolcas"
+        ],
+        "answer": 2,
+        "explain": "A *Huszt* rövid epigramma disztichonokban (hexameter + pentameter párok), cselekvésre szólító csattanóval."
+      },
+      {
+        "q": "Melyik mű NEM Kölcseyé?",
+        "options": [
+          "*Vanitatum vanitas*",
+          "*Osztályrészem*",
+          "*Zrínyi második éneke*",
+          "*Parainesis Kölcsey Kálmánhoz*"
+        ],
+        "answer": 1,
+        "explain": "Az *Osztályrészem* Berzsenyi verse a Horatius-i, megelégedett életről."
+      },
+      {
+        "q": "Ki küldte el Berzsenyi verseit Kazinczynak, és ezzel elindította pályáját?",
+        "options": [
+          "Kölcsey Ferenc",
+          "Csokonai Vitéz Mihály",
+          "Kisfaludy Károly",
+          "Kis János"
+        ],
+        "answer": 3,
+        "explain": "Kis János soproni barátja 1803-ban három verset küldött Kazinczynak (köztük *A magyarokhoz*), 1808-ban pedig egy nagyobb kéziratot is továbbított."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a szerzőjükkel és a műfajukkal!\n\nMűvek: *A magyarokhoz* („Romlásnak indult…”), *A közelítő tél*, *Himnusz*, *Huszt*, *Vanitatum vanitas*.\n\nSzerzők: Berzsenyi Dániel, Kölcsey Ferenc.\n\nMűfajok: óda, elégia, himnusz (ima), epigramma, gondolati vers.",
+        "hints": [
+          "Két mű Berzsenyié, három Kölcseyé.",
+          "A legrövidebb, csattanós vers az epigramma."
+        ],
+        "solution": "- *A magyarokhoz* – Berzsenyi – óda\n- *A közelítő tél* – Berzsenyi – elégia\n- *Himnusz* – Kölcsey – himnusz (ima)\n- *Huszt* – Kölcsey – epigramma\n- *Vanitatum vanitas* – Kölcsey – gondolati (filozófiai) vers"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe az eseményeket: a) Kölcsey Berzsenyi-recenziója; b) a *Himnusz* befejezése; c) Berzsenyi *Versei* első kiadása; d) a *Huszt* megírása; e) Erkel megzenésíti a *Himnusz*t.",
+        "hints": [
+          "Egy esemény 1813-as, egy 1817-es.",
+          "A *Himnusz* és megzenésítése között több mint húsz év telt el."
+        ],
+        "solution": "c) 1813 (Berzsenyi: *Versei*) → a) 1817 (Kölcsey recenziója) → b) 1823. január 22. (*Himnusz*) → d) 1831 (*Huszt*) → e) 1844 (Erkel zenéje)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban Kölcsey és Berzsenyi vitáját! Miért fontos ez a magyar irodalom történetében?",
+        "hints": [
+          "Ki írt kritikát kiről, mikor és hol? Mit kifogásolt?",
+          "Mi lett a következménye Berzsenyi pályájára nézve? Hogyan rendeződött a viszony?"
+        ],
+        "solution": "**Mintamegoldás:** Kölcsey 1817-ben a *Tudományos Gyűjtemény*ben szigorú recenziót írt Berzsenyi verseiről (és ugyanebben az időszakban Csokonairól is). Kifogásolta többek között a képek, metaforák keveredését, és saját, az eredetiséget és az egységes hatást előtérbe állító ízlése szerint mérte a verseket. Berzsenyit a bírálat mélyen megsértette, személyes támadásnak érezte, és Kazinczyt is hibáztatta érte. Antirecenziója akkor nem jelent meg; válasza (*Észrevételek Kölcsey recenziójára*) csak 1825-ben látott napvilágot. A kritika után Berzsenyi alig írt verset, inkább elméleti, esztétikai munkákkal foglalkozott. A vita két ízlés ütközése: Berzsenyi klasszicista harmóniaeszménye és Kölcsey romantika felé forduló, kritikai szemlélete között. Kölcsey Berzsenyi halála után, 1836-ban emlékbeszédben tisztelgett előtte az Akadémián."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Értelmezd a *Huszt* zárlatát (lásd a memoriter-részletet)! Mit jelent a „Hass, alkoss, gyarapíts” felszólítás a reformkor összefüggésében? (5–7 mondat)",
+        "hints": [
+          "Ki mondja ezeket a szavakat a versben, és kinek?",
+          "Mire szólít fel a három ige, és mit utasít el a beszélő (a múltba merengést)?"
+        ],
+        "solution": "**Mintamegoldás:** A vers zárlatában a romok között megjelenő rémalak szól a múltba merengő honfihoz. Elutasítja a régi dicsőség tétlen siratását: a múlt árnyához visszafordulni nem ér semmit. Helyette azt kéri, hogy a jelent a messze jövőhöz mérje. A „Hass, alkoss, gyarapíts” fokozó igesor a cselekvő, építő munka programja: hatni a közösségre, alkotni és növelni a nemzet javát. A záró tagmondat (*s a haza fényre derűl*) ennek ígért eredménye. A reformkorban ez a gondolat Széchenyi korának szellemével rokon: a nemzet felemelkedése a jelen munkáján múlik, nem a múlt dicsőítésén."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat:** *Múlt és jelen ellentéte Kölcsey Ferenc nemzeti lírájában* (*Himnusz*, *Huszt*). Készíts kb. 10 pontos vázlatot, jelöld a memoritert is!",
+        "hints": [
+          "Kezdd a korszakkal (reformkor, klasszicizmus–romantika határa) és Kölcsey pályájával.",
+          "A *Himnusz*nál: keret, múlt ajándékai – csapások, bűn és bűnhődés.",
+          "Zárd összevetéssel: ima és intés (Himnusz) – cselekvésre szólítás (Huszt); kitekintés: Vörösmarty *Szózat*."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Kölcsey (1790–1838) költő, kritikus, politikus; pályája a klasszicizmusból a romantika felé vezet.\n2. Életrajzi keret: Sződemeter, korai árvaság, himlő miatt elvesztett szem; Debrecen, Kazinczy hatása; Cseke; 1832–1835 országgyűlési követ.\n3. A múlt–jelen ellentét mint a reformkor nemzeti lírájának alapszerkezete.\n4. *Himnusz* (1823. január 22.): alcím, szerepvers; imádság, keretes szerkezet (áldás – szánalom).\n5. A múlt ajándékai (honfoglalás, termékeny föld, győzelmek) – a csapások (tatár, török, belviszály, bujdosás); bűn és bűnhődés gondolata.\n6. Verselés, hangnem: ütemhangsúlyos forma, elégikus-himnikus hang.\n7. **Memoriter:** a *Himnusz* (első versszak vagy a teljes vers) és/vagy a *Huszt*.\n8. *Huszt* (1831): epigramma, disztichon; a romoknál megjelenő szellem elutasítja a múltba merengést; „Hass, alkoss, gyarapíts”.\n9. Összevetés: a *Himnusz* Isten kegyelmét kéri, a *Huszt* emberi cselekvést követel; a két vers a reformkori gondolkodás két pólusa.\n10. Kitekintés: *Zrínyi második éneke* (1838) a nemzethalál víziója; Vörösmarty *Szózat*a ([[ir-vorosmarty]]).\n\n*Értékelés:* szövegismeret, fogalmak (himnusz, epigramma, disztichon, keretes szerkezet), logikus felépítés. Lásd: [[sz-szobeli]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmező vázlat:** Írj kb. 8 pontos vázlatot egy dolgozathoz Berzsenyi *A közelítő tél* című verséről! Szempont: *az elmúlás élménye és a természet képei*.",
+        "hints": [
+          "Figyeld a tagadások és hiányok sorát az első versszakban.",
+          "Milyen antik (mitológiai) elemek jelennek meg, és mi a szerepük?",
+          "Hogyan jut el a vers a tájtól az emberi élet (fiatalság, idő) elmúlásáig?"
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Tézis: *A közelítő tél* a mulandóság elégiája: az őszi táj képei a fiatalság és az élet elmúlásának élményét fejezik ki.\n2. Műfaj, forma: elégia, időmértékes, antik mintájú strófák; klasszicista kifejezésmód.\n3. Az első versszak: hervadó liget, hulló díszek, sárga levél; a tagadások (*nincs*, *nem lengedez*) a hiány képét rajzolják.\n4. Antik és rokokó elemek: *Zephyr*, *labyrinth*, rózsák, balzsamos illatok – a már elveszett szépség világa.\n5. A tájkép átalakulása: a természet kiürülése, elnémulása mint a lírai én lelkiállapotának tükre.\n6. Gondolati fordulat: a természet változásától az emberi élet és az idő múlásának tudatáig (a fiatalság elvesztése).\n7. Hangnem: elégikus, mérsékelt, harmonikus forma a fájdalmas tartalommal szemben – a klasszicista mérték.\n8. Összegzés és kitekintés: az ősz-motívum Csokonai *A Reményhez* ([[ir-csokonai]]) és Petőfi *Szeptember végén* ([[ir-petofi]]) című versében. Lásd: [[sz-muertelmezo-lira]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Berzsenyi és Kölcsey a **felvilágosodás és a reformkor határán** alkotott. Az 1800-as évek elején a magyar irodalmat Kazinczy Ferenc szervezte; a **nyelvújítás** vitái és a klasszicista ízlés uralkodtak ([[ir-csokonai]]). A napóleoni háborúk idején (1805–1807) születtek Berzsenyi hazafias ódái. Az **1820-as évektől** a romantika és a nemzeti gondolat erősödik: Kisfaludy Károly *Aurora* című évkönyve (ebben jelent meg a *Himnusz* 1829-ben), a Magyar Tudós Társaság (Akadémia), amelynek Berzsenyi és Kölcsey is tagja lett 1830-ban. Az **1832–1836-os pozsonyi országgyűlésen** a reformok (jobbágykérdés, magyar nyelv) kerültek előtérbe – Kölcsey a reformellenzék egyik szónoka volt.\n\nA korszak irodalmi kérdései: lehet-e a klasszicista mértékkel kifejezni a nemzet sorsát; hogyan viszonyul az eredetiség az utánzáshoz; mi a költő feladata a nemzeti közösségben. A folytatás: Vörösmarty, Petőfi, a romantika ([[ir-romantika]], [[ir-vorosmarty]]).",
+    "career": "**Berzsenyi Dániel**\n\n- **1776. május 7.:** születik Egyházashetyén.\n- **1788-tól** a soproni evangélikus líceumban tanul (megszakításokkal, nem fejezi be); itt barátkozik össze Kis Jánossal.\n- **1795:** rövid ideig önkéntes katona Keszthelyen.\n- Feleségül veszi Dukai Takács Zsuzsannát; Sömjénben gazdálkodnak, **1804-ben** Niklára költöznek, ahol élete végéig él.\n- **1803:** Kis János három versét (köztük *A magyarokhoz*) elküldi Kazinczynak; **1808-ban** Berzsenyi nagyobb verskézirata is Kazinczyhoz kerül – megkezdődik levelezésük.\n- **1813:** megjelenik egyetlen verseskötete (*Versei*).\n- **1817. július:** Kölcsey szigorú recenziója a *Tudományos Gyűjtemény*ben; Berzsenyi megsértődik, ezután alig ír verset.\n- **1825:** megjelenik válasza, az *Észrevételek Kölcsey recenziójára*.\n- **1830:** a Magyar Tudós Társaság (Akadémia) egyik első vidéki rendes tagja; székfoglalója a *Poetai harmonistica* (1833).\n- **1836. február 24.:** meghal Niklán.\n\n**Kölcsey Ferenc**\n\n- **1790. augusztus 8.:** születik Sződemeteren. Hatévesen apját, tizenkét évesen anyját is elveszíti; gyermekkorában himlő miatt fél szemére megvakul.\n- Debrecenben tanul; tizenöt évesen megismerkedik Kazinczyval, akinek nyelvújító törekvéseit követi. **1809–1810** körül Pesten joggyakorlaton van.\n- **1817:** szigorú kritikák Csokonairól és Berzsenyiről. Ugyanebben az évben a *Rákóczi, hajh* című óda már a klasszicizmustól való eltávolodást jelzi.\n- Csekén gazdálkodik; **1823. január 22.:** befejezi a *Hymnus*t; ugyanebben az évben írja a *Vanitatum vanitas*t.\n- **1826–1829:** Szemere Pállal szerkeszti az *Élet és Literatúra* folyóiratot; **1826:** *Mohács*, *Nemzeti hagyományok* (értekezések).\n- **1830:** *Zrínyi dala*; november 17-én az Akadémia tagja lesz. **1831:** *Huszt*.\n- **1832–1835:** Szatmár vármegye követe a pozsonyi országgyűlésen, a reformellenzék szónoka; **1835-ben** a megye visszahívja (új követutasítás), visszavonul Csekére.\n- **1836:** emlékbeszéd Berzsenyiről az Akadémián. **1837:** megjelenik a *Parainesis Kölcsey Kálmánhoz*.\n- **1838:** *Zrínyi második éneke*; védőként szerepel Wesselényi Miklós perében. **Augusztus 24.:** meghal Szatmárcsekén.",
+    "interpretation": "**Berzsenyi – fő szempontok:**\n\n- **Hazafias ódák:** *A magyarokhoz* („Romlásnak indult…”, végleges formája 1810): a dicső múlt és az erkölcsileg romló jelen ellentéte; a romlás belső oka (fényűzés, idegenmajmolás, erkölcsi hanyatlás). A beszélő a nemzet erkölcsi tanítója.\n- **Horatius-i életeszmény:** *Osztályrészem* – a sors adta szerény, nyugodt élet vállalása, a megelégedés mint erény.\n- **Elégiák:** *A közelítő tél* – az ősz képei az elmúlás és a fiatalság elvesztésének élményét fejezik ki; *Levéltöredék barátnémhoz* – a magány és a lemondás hangja.\n- **Istenkép:** *Fohászkodás* – a felvilágosodás deista, a világ rendjében megnyilvánuló Istene; a vers a hit nyugalmát fogalmazza meg.\n- **Forma:** időmértékes antik strófák (alkaioszi, aszklepiadészi, szapphói), tömör, erőteljes, szenvedélyes képek; a klasszicista mérték és a romantikus indulat feszültsége.\n\n**Kölcsey – fő szempontok:**\n\n- **Nemzeti líra:** *Himnusz* (1823) – ima a nemzetért; keretes szerkezet; dicső múlt – csapások; a bűn és bűnhődés gondolata. *Huszt* (1831) – a múltba merengés elutasítása, a cselekvés programja. *Zrínyi dala* (1830), *Zrínyi második éneke* (1838) – a nemzethalál víziója.\n- **Gondolati líra:** *Vanitatum vanitas* (1823) – a bibliai Prédikátor könyvének gondolata (minden hiábavalóság) ironikus, kiábrándult formában; a pesszimizmus Kölcsey egész pályáján jelen van.\n- **Próza, kritika, politika:** a *Nemzeti hagyományok* (1826) a népköltészetben látja a nemzeti irodalom alapját; a *Parainesis* (megj. 1837) a haza és az emberiség szolgálatának erkölcsi intelme; országgyűlési beszédei a reformok ügyét szolgálják.\n- **Pályaív:** a klasszicista kezdetektől (Kazinczy köre) a romantika és a nemzeti gondolat felé; az eredetiség hangsúlyozása az utánzással szemben.",
+    "motifs": [
+      "dicső múlt – romló jelen",
+      "ősz, hervadás, elmúlás (A közelítő tél)",
+      "sors, forgandóság",
+      "rom, vár (Huszt)",
+      "imádság, Isten áldása és szánalma",
+      "bűn és bűnhődés",
+      "nemzethalál",
+      "cselekvés, munka a hazáért",
+      "hiábavalóság (vanitas)",
+      "Horatius-i megelégedés, magány"
+    ],
+    "connections": "- **Csokonai** és a felvilágosodás öröksége: a klasszicizmus és a szentimentalizmus hagyománya ([[ir-csokonai]]).\n- **Vörösmarty *Szózat*a** (1836) a *Himnusz* párverse: a két mű együtt a magyar nemzeti líra alapszövege ([[ir-vorosmarty]]).\n- A múlt–jelen ellentét, a nemzet sorsa később **Petőfi** ([[ir-petofi]]) és **Ady** (*A magyar Ugaron*, [[ir-ady]]) költészetében is központi.\n- Berzsenyi antik formái és Horatius-kultusza a 20. században **Radnóti** eklogáiban és **Babits** klasszicizmusában élnek tovább ([[ir-lira-20]], [[ir-babits]]).\n- Témakifejtő esszéhez: a történelem mint irodalmi téma, létösszegző versek, az ősz-motívum (Berzsenyi – Petőfi – Ady). Lásd [[sz-temakifejto-motivum]], [[sz-temakifejto-eletmu]].",
+    "authors": [
+      "berzsenyi-daniel",
+      "kolcsey-ferenc",
+      "kazinczy-ferenc"
+    ],
+    "works": [
+      "berzsenyi-daniel--a-magyarokhoz",
+      "berzsenyi-daniel--a-kozelito-tel",
+      "berzsenyi-daniel--osztalyreszem",
+      "berzsenyi-daniel--fohaszkodas",
+      "kolcsey-ferenc--himnusz",
+      "kolcsey-ferenc--huszt",
+      "kolcsey-ferenc--vanitatum-vanitas",
+      "kolcsey-ferenc--zrinyi-masodik-eneke",
+      "kolcsey-ferenc--parainesis"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Berzsenyi Dániel születése és halála",
+      "back": "1776. május 7., Egyházashetye – 1836. február 24., Nikla"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kölcsey Ferenc születése és halála",
+      "back": "1790. augusztus 8., Sződemeter – 1838. augusztus 24., Szatmárcseke"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Himnusz* – keletkezés, megjelenés, zene",
+      "back": "Cseke, 1823. január 22.; megjelent 1829 (*Aurora*); Erkel Ferenc zenéje 1844"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Himnusz* – alcím",
+      "back": "„A magyar nép zivataros századaiból” – szerepvers, a régi századok énekese szól"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Huszt* – műfaj, év, fő gondolat",
+      "back": "Epigramma disztichonban, 1831; a múltba merengés helyett cselekvés: „Hass, alkoss, gyarapíts”"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A magyarokhoz* (Berzsenyi) – műfaj, téma",
+      "back": "Hazafias óda; a dicső múlt és az erkölcsileg romló jelen ellentéte; végleges formája 1810"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A közelítő tél* – műfaj, verselés, korstílus",
+      "back": "Elégia; időmértékes; klasszicizmus – az ősz képei az elmúlás élményét fejezik ki"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kölcsey Berzsenyi-recenziója",
+      "back": "1817, *Tudományos Gyűjtemény*; Berzsenyi válasza: *Észrevételek Kölcsey recenziójára* (1825)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Epigramma",
+      "back": "Rövid, tömör, csattanós vers; antik formája a disztichon (hexameter + pentameter)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Elégia",
+      "back": "Mérsékelt, szomorkás, emlékező lírai műfaj; az elmúlás, veszteség, múlt–jelen ellentéte"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nemzethalál-motívum",
+      "back": "A nemzet pusztulásától való félelem; Kölcsey: *Zrínyi dala* (1830), *Zrínyi második éneke* (1838)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Parainesis Kölcsey Kálmánhoz*",
+      "back": "Intelem unokaöccséhez a haza és az emberiség szolgálatáról, az erényről; megjelent 1837"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dániel Berzsenyi – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/D%C3%A1niel_Berzsenyi"
+    },
+    {
+      "title": "Berzsenyi Dániel – MTA 200 akadémikus-portré (SZE)",
+      "url": "https://ovarikar.sze.hu/images/2025/20250909_MTA200/akademikusok/berzsenyi_daniel.pdf"
+    },
+    {
+      "title": "Czigány Lóránt: A History of Hungarian Literature – Berzsenyi (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/17.html"
+    },
+    {
+      "title": "Czigány Lóránt: A History of Hungarian Literature – Kölcsey (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/16.html"
+    },
+    {
+      "title": "Fűzfa Balázs (szerk.): A közelítő tél (Savaria University Press, 2012) (MEK)",
+      "url": "https://mek.oszk.hu/17900/17911/17911.pdf"
+    },
+    {
+      "title": "Ferenc Kölcsey – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_K%C3%B6lcsey"
+    },
+    {
+      "title": "Magyar Kultúra Intézet: On this day in 1823, Ferenc Kölcsey wrote his poem, the national anthem",
+      "url": "https://mki.gov.hu/en/hirek-en/evfortulok-en/on-this-day-in-1823-ferenc-kolcsey-wrote-his-poem-the-national-anthem"
+    },
+    {
+      "title": "Himnusz – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Himnusz"
+    },
+    {
+      "title": "Szöveggyűjtemény – A 19. század magyar irodalma (II. Rákóczi Ferenc Kárpátaljai Magyar Egyetem)",
+      "url": "https://kme.org.ua/wp-content/uploads/2024/09/szoveggyujtemeny_a-19.-sz.-magyar-irodalma.pdf"
+    },
+    {
+      "title": "Kölcsey Ferenc: Parainesis Kölcsey Kálmánhoz (MEK)",
+      "url": "https://www.mek.oszk.hu/06000/06028/index.phtml"
+    },
+    {
+      "title": "Britannica: Hungarian literature – The period of the Enlightenment",
+      "url": "https://www.britannica.com/art/Hungarian-literature/The-period-of-the-Enlightenment"
+    }
+  ],
+  "unverified": [
+    "Berzsenyi házasságkötésének éve nem szerepel; a forrás csak a feleség nevét (Dukai Takács Zsuzsanna) és az 1804-es niklai költözést erősítette meg.",
+    "*A magyarokhoz* alkaioszi strófaszerkezetét, az *Osztályrészem*, a *Levéltöredék barátnémhoz* és a *Fohászkodás* tartalmi értelmezését saját szövegismeretből írtam, keltezésüket nem adtam meg.",
+    "A *Himnusz* nyolc versszakos, keretes szerkezetének leírása és a versszakok tartalmi összefoglalása saját szövegismeretből készült (a forrás nem közölte a szöveget).",
+    "Kölcsey visszahívásának oka (új követutasítás) tankönyvi adat; a MEK-forrás csak a visszahívás tényét (1835, Szatmár megye) erősítette meg.",
+    "A *Parainesis* keletkezési éve (gyakran 1834) nem ellenőrzött; a lecke csak a megjelenés évét (1837) közli."
+  ],
+  "minutes": 46,
+  "oneMinute": [
+    "Berzsenyi Dániel (1776–1836) a magyar klasszicizmus legnagyobb költője: ódái és elégiái időmértékes, antik formákban szólnak.",
+    "*A magyarokhoz* a dicső múlt és a romló jelen ellentétéről szól, *A közelítő tél* az elmúlás elégiája.",
+    "Kölcsey Ferenc (1790–1838) pályája a klasszicizmusból a romantika felé vezet; költő, kritikus és politikus volt.",
+    "A *Himnusz* (1823) ima a nemzetért; a *Huszt* (1831) epigramma, amely a múltba merengés helyett cselekvésre szólít.",
+    "Kölcsey 1817-es szigorú kritikája után Berzsenyi alig írt verset."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** vers–műfaj–verselés–korstílus párosítás (2026 októberében egy Berzsenyi-versnél), memoriter-kiegészítés (*Himnusz*, *Huszt*, *A közelítő tél*).\n- **Írásbeli II.:** nemzet sorsa, múlt és jelen, elmúlás témájú esszé.\n- **Szóbeli:** pl. Berzsenyi és az antik hagyomány, Kölcsey és a nemzeti líra."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- Berzsenyi: 1776–1836; *Versei* 1813\n- Kölcsey: 1790–1838; 1817: Berzsenyi-recenzió\n- *Himnusz*: befejezve Csekén, 1823. január 22.; megjelent 1829; Erkel zenéje 1844\n- *Huszt*: 1831, epigramma, disztichon"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: Huszt (zárás)",
+      "text": "> Régi kor árnya felé visszamerengni mit ér?\n> Messze jövendővel komolyan vess öszve jelenkort;\n> Hass, alkoss, gyarapíts: s a haza fényre derűl!\n— Kölcsey Ferenc: Huszt (1831)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: a Himnusz éve",
+      "text": "A *Himnusz* nem 1844-es: Kölcsey **1823. január 22-én** fejezte be. 1844 Erkel Ferenc megzenésítésének éve."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "A közelítő tél",
+      "author": "Berzsenyi Dániel",
+      "authorDied": 1836,
+      "text": "Hervad már ligetünk, s díszei hullanak,\nTarlott bokrai közt sárga levél zörög.\nNincs rózsás labyrinth, s balzsamos illatok\nKözt nem lengedez a Zephyr.\n\nNincs már symphonia, s zöld lugasok között\nNem búg gerlice, és a füzes ernyein\nA csermely violás völgye nem illatoz,\nS tükrét durva csalét fedi.\n\nA hegy boltozatin néma homály borong.\nBíbor thyrsusain nem mosolyog gerezd.\nItt nemrég az öröm víg dala harsogott:\nS most minden szomorú s kiholt.\n\nOh, a szárnyas idő hirtelen elrepül,\nS minden míve tünő szárnya körül lebeg!\nMinden csak jelenés; minden az ég alatt,\nMint a kis nefelejcs, enyész.\n\nLassanként koszorúm bimbaja elvirít,\nItt hágy szép tavaszom: még alig ízleli\nNektárját ajakam, még alig illetem\nEgy-két zsenge virágait.\n\nItt hágy, s vissza se tér majd gyönyörű korom.\nNem hozhatja fel azt több kikelet soha!\nSem béhunyt szememet fel nem igézheti\nLollim barna szemöldöke!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Berzsenyi Dániel összes versei (MEK 00614), eredeti helyesírással"
+    },
+    {
+      "title": "Himnusz",
+      "author": "Kölcsey Ferenc",
+      "authorDied": 1838,
+      "text": "A magyar nép zivataros századaiból\n\nIsten, áldd meg a magyart\nJó kedvvel, bőséggel,\nNyújts feléje védő kart,\nHa küzd ellenséggel;\nBal sors akit régen tép,\nHozz rá víg esztendőt,\nMegbünhödte már e nép\nA multat s jövendőt!\n\nŐseinket felhozád\nKárpát szent bércére,\nÁltalad nyert szép hazát\nBendegúznak vére.\nS merre zúgnak habjai\nTiszának, Dunának,\nÁrpád hős magzatjai\nFelvirágozának.\n\nÉrtünk Kunság mezein\nÉrt kalászt lengettél,\nTokaj szőlővesszein\nNektárt csepegtettél.\nZászlónk gyakran plántálád\nVad török sáncára,\nS nyögte Mátyás bús hadát\nBécsnek büszke vára.\n\nHajh, de bűneink miatt\nGyúlt harag kebledben,\nS elsújtád villámidat\nDörgő fellegedben,\nMost rabló mongol nyilát\nZúgattad felettünk,\nMajd töröktől rabigát\nVállainkra vettünk.\n\nHányszor zengett ajkain\nOzman vad népének\nVert hadunk csonthalmain\nGyőzedelmi ének!\nHányszor támadt tenfiad\nSzép hazám kebledre,\nS lettél magzatod miatt\nMagzatod hamvvedre!\n\nBújt az üldözött s felé\nKard nyúl barlangjában,\nSzerte nézett s nem lelé\nHonját a hazában,\nBércre hág és völgybe száll,\nBú s kétség mellette,\nVérözön lábainál,\nS lángtenger fölette.\n\nVár állott, most kőhalom,\nKedv s öröm röpkedtek,\nHalálhörgés, siralom\nZajlik már helyettek.\nS ah, szabadság nem virúl\nA holtnak véréből,\nKínzó rabság könnye hull\nÁrvánk hő szeméből!\n\nSzánd meg isten a magyart\nKit vészek hányának,\nNyújts feléje védő kart\nTengerén kínjának.\nBal sors akit régen tép,\nHozz rá víg esztendőt,\nMegbünhödte már e nép\nA multat s jövendőt!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Kölcsey Ferenc összes versei (MEK 06367), eredeti helyesírással"
+    },
+    {
+      "title": "Huszt",
+      "author": "Kölcsey Ferenc",
+      "authorDied": 1838,
+      "text": "Bús düledékeiden, Husztnak romvára, megállék;\nCsend vala, felleg alól szállt fel az éjjeli hold.\nSzél kele most, mint sír szele kél; s a csarnok elontott\nOszlopi közt lebegő rémalak inte felém.\nÉs mond: Honfi, mit ér epedő kebel e romok ormán?\nRégi kor árnya felé visszamerengni mit ér?\nMessze jövendővel komolyan vess öszve jelenkort;\nHass, alkoss, gyarapíts: s a haza fényre derűl!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Kölcsey Ferenc összes versei (MEK 06367), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Berzsenyi Dániel: A közelítő tél",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Berzsenyi Dániel* A közelítő tél *című versét! Mutassa be, hogyan kapcsolódik össze az őszi táj képe és az elmúlás gondolata, és fogalmazza meg véleményét a zárlatról!*\n\nAz ősz sokak számára a szomorúság évszaka, mert a természet elmúlása a saját mulandóságunkra emlékeztet. Berzsenyi Dániel *A közelítő tél* című ódája ezt a tapasztalatot fogalmazza meg a klasszicizmus fegyelmezett formájában. Tézisem az, hogy a vers az őszi táj leírásából indulva jut el az ifjúság elmúlásának személyes fájdalmáig, és a természet körforgásával szemben az emberi élet visszafordíthatatlanságát hangsúlyozza.\n\nAz első három versszak a táj leírása. A vers nyitósora („Hervad már ligetünk, s díszei hullanak”) azonnal megteremti az elmúlás hangulatát. A leírás tagadásokra épül: „Nincs rózsás labyrinth”, „Nincs már symphonia”, „Nem búg gerlice”. A beszélő tehát azt sorolja fel, ami már nincs, vagyis a jelen őszt a múlt nyarához méri. Az antik képek (Zephyr, thyrsus) a klasszicista ízlés jelei. A harmadik versszak zárlata összegzi a változást: „Itt nemrég az öröm víg dala harsogott: / S most minden szomorú s kiholt.”\n\nA negyedik versszak a vers gondolati fordulópontja. A tájleírásból általános igazság lesz: „Oh, a szárnyas idő hirtelen elrepül”. A „szárnyas idő” megszemélyesítés az idő gyors, megállíthatatlan múlását fejezi ki. A „Minden csak jelenés” kijelentés és a „Mint a kis nefelejcs, enyész” hasonlat azt mondja ki, hogy minden mulandó, ami az ég alatt létezik.\n\nAz ötödik és hatodik versszakban a gondolat személyessé válik. A lírai én saját ifjúságáról beszél: „Itt hágy szép tavaszom”, még alig ízlelte az élet örömeit. A tavasz itt már nem évszak, hanem az ifjúság metaforája. A zárlat kimondja a különbséget: a természet tavasza visszatér, az emberi ifjúság azonban „Nem hozhatja fel azt több kikelet soha!” Az utolsó kép, „Lollim barna szemöldöke”, a szerelmet idézi fel, amely már nem tudja felébreszteni a halott szemet.\n\nA vers klasszicista jellegét a szókincs és a képek is erősítik. Az antik mitológiából vett elemek, mint a Zephyr szellő vagy a thyrsus, a görög-római műveltséget idézik fel, és a tájat egy eszményi, antik világgá emelik. A „rózsás labyrinth” és a „symphonia” szavak a kert és a zene harmóniáját jelzik, amely az őszi pusztulással eltűnt. Ugyanakkor a vers nem csupán hideg, műveltségi költészet: a hangulat egyre személyesebbé és fájdalmasabbá válik. A tájleírás képei érzékiek, hallani a „sárga levél zörög” hangját, látni a „néma homály”-t. A vers időmértékes versformája a klasszikus ódák emelkedettségét adja, a tartalom azonban már a romantika felé mutat, hiszen az egyéni érzés, a személyes veszteség kerül a középpontba. Berzsenyi így a klasszicizmus és a romantika határán áll.\n\nA vers időmértékes, antik versformában íródott, amely fegyelmezett, emelkedett hangot ad az érzéseknek. Véleményem szerint a zárlat azért hatásos, mert a fájdalom a forma fegyelme ellenére is áttör: a felkiáltás és a szerelem képe személyes vallomássá teszi a verset. Berzsenyi azt mutatja meg, hogy az emberi élet egyszeri, és ezért minden pillanatát becsülni kell. A vers gondolata ma is megszólít bennünket, hiszen mindannyian megtapasztaljuk az idő múlását. Berzsenyi tanulsága az, hogy az ifjúság és a szépség nem tér vissza, ezért értékét akkor kell felismernünk, amikor még a miénk. Számomra a vers legmegrendítőbb része a zárlat, mert a fegyelmezett, klasszikus forma mögül itt tör elő leginkább a személyes fájdalom. A „Lollim barna szemöldöke” név a szerelem személyes emlékét idézi fel."
+    },
+    {
+      "title": "A haza sorsa Berzsenyi Dániel és Kölcsey Ferenc költészetében",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan jelenik meg a haza sorsa iránti aggodalom és a cselekvés igénye Berzsenyi Dániel és Kölcsey Ferenc költészetében! Elemzését legalább három versre alapozza!*\n\nA 19. század elején a magyar költők számára a haza sorsa központi kérdés volt. A nemzet megmaradásáért érzett aggodalom és a cselekvés igénye a reformkor előtti és a reformkori líra egyik fő témája lett. Tézisem az, hogy Berzsenyi Dániel és Kölcsey Ferenc versei a nemzet erkölcsi hanyatlásán érzett fájdalomból indulnak ki, de míg Berzsenyi a múlt erényeit állítja példának, Kölcsey kései verse már a jövőért való tevékeny munkára szólít. Ezt *A magyarokhoz* (I.), a *Himnusz* (1823) és a *Huszt* (1831) alapján mutatom be.\n\nBerzsenyi *A magyarokhoz* című ódája a napóleoni háborúk idején született, végleges formája 1810-ből való. A vers a dicső múlt és a romló jelen ellentétére épül. A régi magyarok erősek, erkölcsösek és bátrak voltak, a jelen nemzedéke azonban elpuhult, erkölcse megromlott. A költő a nemzet pusztulásának okát nem a külső ellenségben, hanem a belső erkölcsi hanyatlásban látja. Az óda emelkedett, szónoki hangja és antik formája a klasszicizmus jellemzője. A vers figyelmeztetés: ha a nemzet nem tér vissza az erényekhez, elpusztul.\n\nKölcsey *Himnusz*a imádság a nemzetért. A vers Istenhez fordul, és a magyar történelmet idézi fel: a honfoglalástól és a dicső időktől a csapásokig, a tatárjárásig és a török hódoltságig. A lírai én a nemzet bűneit is beismeri, és ezekben látja a szenvedések okát. A vers keretes szerkezetű: az első és az utolsó versszak a kegyelemért könyörög. A *Himnusz* a nemzet sorsát a bűn és a bűnhődés összefüggésében látja, és a feloldást Isten irgalmától várja.\n\nA *Huszt* rövid epigramma, de a legvilágosabb programot fogalmazza meg. A lírai én éjszaka a huszti vár romjainál áll, ahol egy „rémalak”, a múlt szelleme szól hozzá. A szellem azonban nem a múlt dicsőségére hív, hanem éppen arra figyelmeztet, hogy hiábavaló a régi kor árnyai felé „visszamerengni”. A zárósor programmá válik: „Hass, alkoss, gyarapíts: s a haza fényre derűl!” A disztichon tömör formája a felszólítás erejét fokozza.\n\nA három vers formája a hangnem különbségeit is kifejezi. *A magyarokhoz* antik ódaformája ünnepélyes, szigorú és vádló, a szónoki kérdések és felkiáltások a nemzethez szólnak. A *Himnusz* imádság, amelynek ünnepélyes, ütemes sorai a közösségi éneklésre is alkalmasak, később Erkel Ferenc zenéjével valóban nemzeti himnusszá vált. A *Huszt* epigrammája négy disztichonból áll, a tömör, csattanós forma a gondolat élességét szolgálja. A versek közös vonása, hogy a múltat mindig a jelen nézőpontjából értékelik. Berzsenyi és a *Himnusz* a múltban a jelen bajainak okát és az erkölcsi mércét keresi, a *Huszt* viszont már kifejezetten tiltakozik a múltba merengés ellen. Kölcsey ezzel a reformkor gyakorlati, cselekvő programját előlegezi meg, amelyet Széchenyi és a reformnemzedék valósított meg.\n\nA három vers összevetéséből kiderül, hogy a haza sorsáról való gondolkodás a múlt felé fordulástól a jövő építése felé halad. Berzsenyi a múlt erényeit kéri számon, a *Himnusz* Isten kegyelmében bízik, a *Huszt* pedig az emberi cselekvésben. Véleményem szerint ez az ív a reformkor szellemét mutatja meg: a nemzet jövője nem a múlt siratásán, hanem a jelen munkáján múlik. A három vers együtt olvasva a nemzeti önvizsgálat folyamatát mutatja be a vádtól és az imádságtól a cselekvő programig. Véleményem szerint ez a fejlődés ma is tanulságos, hiszen a közösség jövőjét nem a múlt siratása, hanem a közös munka és felelősségvállalás alakítja."
+    }
+  ]
+}

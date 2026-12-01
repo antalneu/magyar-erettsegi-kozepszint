@@ -1,0 +1,446 @@
+{
+  "id": "ir-drama-magyar",
+  "title": "Magyar dráma: Katona József, Madách Imre, Örkény István és a 20. századi magyar dráma",
+  "topic": "ir-t7",
+  "overview": {
+    "goal": "Megismered a magyar drámatörténet érettségin kötelező csúcsait: Katona József Bánk bánját (nemzeti tragédia), Madách Imre Az ember tragédiáját (drámai költemény, emberiségdráma), Örkény István Tóték című groteszk drámáját, valamint egy további 20. századi magyar drámát (Sütő András: Egy lócsiszár virágvasárnapja). Mindegyiket el tudod helyezni a saját kora színházában, meg tudod fogalmazni a konfliktusát, és egy részletét értelmezni tudod.",
+    "examUse": "Írásbeli I. (irodalmi feladatlap): szerző–műfaj–mű párosítás (2024 októberében a dominóban Örkény István, az egypercesek és az emberiségdráma, drámai költemény szerepelt), korszakhoz kötött ismeretek (2026 májusában Madách mint a 19. század második felének szerzője). Írásbeli II.: drámarészlet is lehet a műértelmező szövegalkotás bázisszövege; témakifejtő esszében drámai hősök döntései (2026 októberében magányos hősök epikában, drámában). Szóbeli: a 7. témakörből a tételsorban kötelezően 1 magyar drámatétel van.",
+    "prereq": [
+      "ir-drama-vilag",
+      "ir-romantika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "nemzeti dráma",
+      "def": "Olyan dráma, amely egy nemzet sorskérdéseit (idegen uralom, hatalom és nép viszonya, közösségi felelősség) történelmi témán keresztül fogalmazza meg. A magyar irodalomban a Bánk bán a nemzeti dráma mintája."
+    },
+    {
+      "term": "drámai költemény (emberiségköltemény)",
+      "def": "Drámai formájú, de elsősorban olvasásra szánt, filozófiai kérdéseket felvető mű, amely az emberiség egészének sorsát, a történelem értelmét vizsgálja. Madách Az ember tragédiája mellett Goethe Faustja a műfaj legismertebb példája."
+    },
+    {
+      "term": "keretszínek és történeti színek",
+      "def": "Az ember tragédiája szerkezete: az 1–3. és a 15. szín a bibliai keret (menny, paradicsom, paradicsomon kívül), a 4–14. szín Ádám álma, amelyben az emberiség történetének korszakait járja be Lucifer kíséretében."
+    },
+    {
+      "term": "tragikus vétség",
+      "def": "A hős olyan tette vagy tévedése, amely bukásához vezet. Bánk vétsége, hogy a királynét megöli, mielőtt tisztán látná a helyzetet – közben elhanyagolta családját is, Melinda pedig elpusztul."
+    },
+    {
+      "term": "groteszk",
+      "def": "Olyan ábrázolásmód, amely összeférhetetlen elemeket (komikus és tragikus, mulatságos és félelmetes, hétköznapi és abszurd) kapcsol össze; a nevetés megakad, a néző egyszerre nevet és borzad. Örkény Tóték című drámájának fő minősége."
+    },
+    {
+      "term": "abszurd elemek",
+      "def": "Az értelmetlen, logikátlan helyzetek színpadi megjelenítése. Örkény drámáiban a hétköznapi helyzet fokozatosan képtelenné torzul (pl. a dobozolás, a görnyedés a Tótékban), de a logika belülről mindig követhető."
+    },
+    {
+      "term": "szerepjáték, alkalmazkodás",
+      "def": "Az Örkény-dráma egyik központi kérdése: meddig alkalmazkodik az ember egy erősebbhez, és mikor veszíti el közben önmagát. Tót Lajos saját házában válik szolgává."
+    },
+    {
+      "term": "drámai jambus (rímtelen jambikus sor)",
+      "def": "A 19. századi verses dráma jellemző versformája: rímtelen, jambikus lejtésű sorok. A Bánk bán és Az ember tragédiája is jambikus verselésű; Katona sorai gyakran szabálytalanok, tömörek, nehezen érthetők."
+    },
+    {
+      "term": "parabola (példázat)",
+      "def": "Olyan mű, amelynek története általánosabb, elvont jelentést hordoz. Sütő András történelmi drámái parabolák: a régmúlt történetén keresztül a saját kora (a romániai magyar kisebbség) kérdéseiről beszélnek."
+    },
+    {
+      "term": "színházi cenzúra",
+      "def": "A hatalom előzetes engedélyezési joga az előadásokra. A Bánk bán előadását 1819-ben nem engedélyezték, csak a nyomtatását; Madách művét a 20. század diktatúrái is hosszabb időre levették a műsorról."
+    }
+  ],
+  "method": "**Így dolgozz egy magyar drámával a vizsgán**\n\n1. **Kor és színház.** Mondd meg, mikor és milyen színházi helyzetben született a mű: a Bánk bán idején még nincs állandó pesti magyar kőszínház (a Pesti Magyar Színház, a későbbi Nemzeti Színház 1837-ben nyílik); Madách művét a szerző halála után, 1883-ban mutatja be a Nemzeti Színház; Örkény és Sütő a 20. század második felének, a diktatúra korlátozta színházi életében ír.\n2. **Műfaj megnevezése és indoklása.** Bánk bán: tragédia, nemzeti dráma. Az ember tragédiája: drámai költemény, emberiségdráma. Tóték: groteszk tragikomédia. Egy lócsiszár virágvasárnapja: történelmi parabola.\n3. **Szereplők viszonyrendszere.** Rajzold fel: hatalom – alattvalók – közvetítők. (Bánk bán: Gertrudis és Ottó – Bánk, Petur, Tiborc – Biberach; Tragédia: Ádám – Éva – Lucifer – az Úr; Tóték: őrnagy – Tót Lajos és családja – Gyuri, a postás.)\n4. **A konfliktus egy mondatban.** *X értéke ütközik Y értékével.* Pl. Bánk bánban a hűség (a királyhoz) ütközik a nép és a család iránti felelősséggel; a Tragédiában a kételkedő értelem (Lucifer) a remény és a küzdés értékével; Tótékban az alkalmazkodás az emberi méltósággal.\n5. **Szerkezet.** Bánk bán: előversengés + öt szakasz (felvonás). Tragédia: 15 szín, keret + álomszínek. Tóték: két rész, fokozódó megaláztatás, robbanásszerű zárás.\n6. **Részlet értelmezése.** Kérdezd meg: ki beszél, kihez, mit akar elérni, mit tud ő és mit a néző; milyen nyelvi eszközök (felkiáltás, kérdés, ismétlés, ellentét, kép) jelzik az érzelmi állapotot.\n7. **A mű kérdése ma.** Zárj etikai vagy társadalmi kérdéssel: hatalom és erkölcs, a történelem értelme, a megalázott ember lázadása, igazság és törvény.\n\n**Szóbeli tipp:** egy magyar drámatétel kb. 7–8 perc: 1 perc kor és színháztörténeti háttér, 4–5 perc konfliktus és egy kulcsjelenet, 1–2 perc a mű mai érvényessége. Kapcsold a világirodalmi előzményekhez: [[ir-drama-vilag]].",
+  "examples": [
+    {
+      "title": "Konfliktus megfogalmazása – Bánk bán",
+      "task": "Fogalmazd meg 4–6 mondatban Katona József *Bánk bán* című drámájának alapkonfliktusát! Térj ki arra, miért nevezhető a mű egyszerre magánéleti és közéleti tragédiának!",
+      "solution": "A dráma két szálon fut. **Közéleti szál:** II. Endre király hadban van, helyette a meráni származású Gertrudis királyné kormányoz, akinek idegen udvara elnyomja és kifosztja az országot; Petur bán és a békétlenek összeesküvést szőnek, Tiborc, a paraszt a nép nyomorát panaszolja el Bánknak. **Magánéleti szál:** Gertrudis öccse, Ottó Bánk feleségét, Melindát üldözi szerelmével, és Biberach segítségével (altató- és izgatószerrel) meg is gyalázza.\n\nBánk, az ország nádora, a király iránti hűség és a nép, a haza, valamint a családja iránti felelősség között őrlődik. A két szál a királyné és Bánk összecsapásában ér össze: Bánk megöli Gertrudist. Tragédiája, hogy tettével sem a hazát nem menti meg, sem a családját: Melinda megtébolyodik és elpusztul, ő maga erkölcsileg összeomlik. A közéleti és a magánéleti szál tehát nem válik szét – ez teszi a művet nemzeti drámává és személyes tragédiává egyszerre."
+    },
+    {
+      "title": "Szerkezet – Az ember tragédiája",
+      "task": "Mutasd be röviden Az ember tragédiája szerkezetét! Miért fontos, hogy a történeti színek álomként jelennek meg?",
+      "solution": "A mű 15 színből áll. Az 1–3. szín (menny, paradicsom, paradicsomon kívül) és a 15. szín a **bibliai keret**: a teremtés, Lucifer lázadása, a bűnbeesés, majd a kiűzetés utáni helyzet. A 4–14. szín **Ádám álma**: Lucifer megmutatja neki az emberiség jövőjét, Ádám pedig különböző történelmi alakokban (fáraó, Miltiádész, Tankréd, Kepler, Danton stb.) mindig egy nagy eszme nevében küzd, majd csalódik. Az eszmék sorra kiürülnek, a történelem a falanszteren és az űrön át a jégkorszakba, az eszkimó-színbe süllyed.\n\nAz álomforma azért kulcsfontosságú, mert **a jövő nem végleges**: Ádám felébred, és szabadon dönthet. A 15. színben öngyilkosságra készül, hogy megakadályozza a jövőt, de Éva bejelenti, hogy anya lesz. Az Úr végső szava a küzdés és a bizalom parancsa:\n\n> Mondottam, ember: küzdj és bízva bízzál!\n— Madách Imre: Az ember tragédiája (1861)"
+    },
+    {
+      "title": "A groteszk működése – Tóték",
+      "task": "Magyarázd meg egy példán keresztül, miért groteszk Örkény István *Tóték* című drámájának világa!",
+      "solution": "A groteszk összeférhetetlen elemeket kapcsol össze. A Tóték alaphelyzete hétköznapi: a mátrai faluban élő Tót Lajos tűzoltóparancsnok családja vendégül látja fiuk, Gyula frontbeli parancsnokát, az őrnagyot, hogy ezzel megkönnyítsék a fiú sorsát. A háború miatt idegileg megviselt, álmatlan őrnagy kívánságai azonban egyre képtelenebbek: a család éjszakákon át dobozokat hajtogat, Tót Lajosnak görnyedten kell járnia.\n\nA helyzet egyszerre **komikus** (a nézők nevetnek az egyre abszurdabb alkalmazkodáson) és **tragikus**, mert a néző tudja, amit a család nem: Gyula már halott, a halálhírt hozó levelet Gyuri, a postás nem kézbesítette. Tóték tehát egy már értelmetlen áldozatot hoznak. A nevetés így megakad, és kérdéssé válik: meddig mehet el az ember az alkalmazkodásban, és mi marad közben az emberi méltóságából? A végén Tót robbanásszerűen lázad fel – a megalázott ember erőszakos kitörése is groteszk."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bánkot hibátlan nemzeti hősnek, Gertrudist puszta gonosznak állítod be.",
+      "fix": "Bánk tragikus hős: tétovázik, elhanyagolja családját, és indulatból öl. Gertrudis valóban felelős az udvar romlottságáért, de Ottó tettében közvetlenül nem vétkes. A mű ereje épp a felelősség összetettsége."
+    },
+    {
+      "mistake": "Az ember tragédiáját pesszimista műnek nevezed, mert a történeti színek csalódással végződnek.",
+      "fix": "A történeti színek álmok, a 15. szín zárlata (Éva anyasága, az Úr szava: „küzdj és bízva bízzál!”) a küzdés értelmét állítja. A mű kérdése nyitott: a remény nem a sikerben, hanem a küzdésben van."
+    },
+    {
+      "mistake": "Lucifert egyszerűen „ördögnek”, gonosz kísértőnek tekinted.",
+      "fix": "Madách Lucifere a tagadás, a kétely, a hideg értelem szelleme; ő a fejlődés ösztönzője is, Ádám vitapartnere. Szerepe összetettebb a népi ördögfiguránál."
+    },
+    {
+      "mistake": "Örkény Tóték című művét csak vígjátéknak tartod.",
+      "fix": "A Tóték groteszk tragikomédia: a nevetés mögött a háború, a megalázás és a fiú halála áll. Mindig nevezd meg a komikus és a tragikus réteg összefonódását."
+    },
+    {
+      "mistake": "Örkényt vagy Sütőt szó szerint idézed emlékezetből.",
+      "fix": "Az ő műveik nem közkincsek, ezért írásban és szóban is inkább saját szavaiddal foglald össze a jeleneteket; ha mégis idézel, legfeljebb egy rövid, pontosan megjelölt sort."
+    },
+    {
+      "mistake": "A Bánk bán bemutatását a keletkezés évére (1815/1819) teszed.",
+      "fix": "A cenzúra 1819-ben csak a kinyomtatást engedélyezte; az első előadás 1833-ban Kassán volt, Katona halála után. Pesten 1839-ben játszották először, a Nemzeti Színház 1848. március 15-én is előadta."
+    }
+  ],
+  "summary": [
+    "Katona József a Bánk bánt az Erdélyi Múzeum drámapályázatára írta (1814–1815), 1819-ben átdolgozta; a cenzúra csak a nyomtatást engedélyezte, az ősbemutató 1833-ban Kassán volt.",
+    "A Bánk bán magánéleti (Melinda megbecstelenítése) és közéleti (idegen udvar, népnyomor) szála a királyné megölésében ér össze; Bánk tragédiája, hogy tettével semmit sem old meg.",
+    "Madách Imre Az ember tragédiáját 1859–1860-ban írta; Arany János véleményezte, a Kisfaludy Társaság adta ki; a Nemzeti Színház 1883-ban mutatta be Paulay Ede rendezésében.",
+    "A Tragédia 15 színből áll: a bibliai keretben Ádám álmában járja be a történelmet, eszméi sorra kiürülnek, de az ébredés után a küzdés parancsa érvényes.",
+    "Örkény István a groteszk mestere: a Tóték (kisregény 1964, dráma 1967) a megalázó alkalmazkodás és a lázadás tragikomédiája a háború idején.",
+    "A 20. századi magyar dráma gyakran parabola: Sütő András Egy lócsiszár virágvasárnapja (1974) egy történelmi igazságkereső sorsán át beszél hatalomról és jogról.",
+    "Drámaelemzéskor mindig: kor és színház → műfaj → szereplők viszonyrendszere → konfliktus → szerkezet → részlet → a mű mai kérdése."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Milyen pályázatra írta Katona József a Bánk bán első változatát?",
+        "options": [
+          "a Kisfaludy Társaság drámapályázatára",
+          "a Nemzeti Színház megnyitási pályázatára",
+          "a Magyar Tudományos Akadémia pályázatára",
+          "az Erdélyi Múzeum drámapályázatára"
+        ],
+        "answer": 3,
+        "explain": "Az Erdélyi Múzeum folyóirat (a kolozsvári színház ügyét is támogató kör) drámapályázatára készült; a bírálók nem is említették. Katona 1819-ben dolgozta át."
+      },
+      {
+        "q": "Hol és mikor volt a Bánk bán ősbemutatója?",
+        "options": [
+          "Kassán, 1833-ban",
+          "Pesten, 1819-ben",
+          "Kolozsvárott, 1815-ben",
+          "Budán, 1848. március 15-én"
+        ],
+        "answer": 0,
+        "explain": "Az ősbemutató 1833. február 15-én volt Kassán, három évvel Katona halála után. 1848. március 15-én a pesti Nemzeti Színház játszotta."
+      },
+      {
+        "q": "Ki a Bánk bánban a nép nyomorát megszólaltató paraszt?",
+        "options": [
+          "Petur",
+          "Biberach",
+          "Tiborc",
+          "Mikhál"
+        ],
+        "answer": 2,
+        "explain": "Tiborc panasza a jobbágyság kifosztottságát tárja Bánk elé, és döntően hat Bánk elhatározására. Biberach kalandor lovag, Petur a békétlenek vezére, Mikhál Melinda bátyja."
+      },
+      {
+        "q": "Melyik állítás igaz Az ember tragédiájára?",
+        "options": [
+          "Madách életében, 1862-ben mutatták be.",
+          "15 színből áll, a 4–14. szín Ádám álma.",
+          "Öt felvonásos, prózában írt tragédia.",
+          "Az eszkimó-szín a mű legelső története."
+        ],
+        "answer": 1,
+        "explain": "A mű 15 színes drámai költemény; a 4–14. szín Ádám álma. Az ősbemutató 1883-ban volt, Madách 1864-ben halt meg."
+      },
+      {
+        "q": "Melyik történelmi alakban jelenik meg Ádám a francia forradalom színében?",
+        "options": [
+          "Kepler",
+          "Tankréd",
+          "Miltiádész",
+          "Danton"
+        ],
+        "answer": 3,
+        "explain": "A párizsi színben (Kepler álmában) Ádám Danton; Prágában Kepler, Athénban Miltiádész, Konstantinápolyban Tankréd."
+      },
+      {
+        "q": "Mit nevezünk groteszknek Örkény műveiben?",
+        "options": [
+          "tragikus és komikus elemek összekapcsolása",
+          "a fennkölt, emelkedett, ünnepélyes hangnem",
+          "a hármas egység szigorú betartása",
+          "a verses dráma rímes, kötött formája"
+        ],
+        "answer": 0,
+        "explain": "A groteszk összeférhetetlen minőségeket kapcsol össze; a néző egyszerre nevet és borzad. A Tóték dobozolás-jelenetei ennek iskolapéldái."
+      },
+      {
+        "q": "Miért értelmetlen Tóték önfeláldozó alkalmazkodása?",
+        "options": [
+          "Az őrnagy valójában nem Gyula parancsnoka.",
+          "A háború a látogatás idején már véget ért.",
+          "Gyula már halott, de a hírt visszatartották.",
+          "Gyula időközben megszökött a frontról."
+        ],
+        "answer": 2,
+        "explain": "A néző tudja, a család nem: a fiú már elesett, a halálhírt hozó levelet Gyuri, a postás nem kézbesítette. Ez a drámai irónia teszi a komikus jeleneteket is megrendítővé."
+      },
+      {
+        "q": "Melyik mű NEM dráma az alábbiak közül?",
+        "options": [
+          "Sütő András: Egy lócsiszár virágvasárnapja",
+          "Örkény István: Egyperces novellák",
+          "Madách Imre: Az ember tragédiája",
+          "Örkény István: Tóték (1967-es változat)"
+        ],
+        "answer": 1,
+        "explain": "Az Egyperces novellák (1968) rövidprózai gyűjtemény; a 2024. októberi dominóban is az egypercesek kapcsolódtak Örkényhez."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szereplőket a művekkel! *Melinda; Lucifer; Tót Lajos; Biberach; Éva; az őrnagy; Gertrudis; Kepler.*\n\nMűvek: Bánk bán – Az ember tragédiája – Tóték",
+        "hints": [
+          "Kepler történelmi személy, Ádám egyik szerepe.",
+          "A tűzoltóparancsnok és vendége egy 20. századi groteszk dráma szereplői."
+        ],
+        "solution": "- Bánk bán: Melinda, Biberach, Gertrudis\n- Az ember tragédiája: Lucifer, Éva, Kepler (Ádám szerepe a prágai színekben)\n- Tóték: Tót Lajos, az őrnagy"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe a következő eseményeket, és írd mellé az évszámot! *a) Az ember tragédiája ősbemutatója; b) a Bánk bán ősbemutatója Kassán; c) Madách befejezi a Tragédia kéziratát; d) Katona átdolgozza a Bánk bánt; e) Örkény Tóték című drámájának elkészülte.*",
+        "hints": [
+          "Két esemény a 19. század első felében, kettő a második felében, egy a 20. században.",
+          "Madách 1859 februárjától 1860 márciusáig írta művét."
+        ],
+        "solution": "d) 1819 – b) 1833 – c) 1860 – a) 1883 – e) 1967"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bekezdést arról, hogyan jelenik meg a hatalom és a nép viszonya a *Bánk bán*ban! Használd fel Tiborc alakját és a következő, Tiborc panaszából vett két sort:\n\n> Ó, istenem! tekéntenél csak egyszer\n> házamba – élve látnád a panaszt\n— Katona József: Bánk bán (1819-es szöveg, III. szakasz – Tiborc)",
+        "hints": [
+          "Kihez szól Tiborc, és mit kér tőle? Milyen a viszonya Bánkhoz?",
+          "Figyeld a megszólítást és a felkiáltást: kinek szól valójában a panasz?",
+          "Kösd össze a népnyomort az idegen udvar (Gertrudis, Ottó, a merániak) dőzsölésével."
+        ],
+        "solution": "Mintamegoldás: A Bánk bánban a hatalom (Gertrudis és meráni udvara) és a nép (a magyar jobbágyság) között áthidalhatatlan szakadék van. Ennek legerősebb megszólaltatója Tiborc, a paraszt, aki Bánkhoz, a nádorhoz fordul segítségért. Panaszában a család éhezése, az adók és a katonák pusztítása jelenik meg. Az idézett sorokban Tiborc Istenhez fohászkodik: a felkiáltás és a feltételes mód („tekéntenél csak egyszer”) azt fejezi ki, hogy a földi hatalom nem lát, nem hall – ezért fordul a legfőbb bíróhoz. A „házamba” szó a magánélet szintjére hozza a közéleti bajt: a nyomor kézzelfogható, „élve” látható. Tiborc panasza döntően hat Bánkra, aki ráébred, hogy nádorként felelős a népért. A dráma így azt mutatja meg, hogy a hatalom erkölcsi felelőssége elválaszthatatlan a nép sorsától."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban, hogyan változik Ádám és Lucifer viszonya Az ember tragédiájában a történeti színek során! Mi Lucifer célja, és miért nem éri el?",
+        "hints": [
+          "Lucifer célja, hogy Ádám kétségbeessen és lemondjon a küzdésről.",
+          "Ádám minden színben egy eszme lelkes híve, majd kiábrándul – de a következő színben új eszmét keres.",
+          "A 15. szín zárlata dönti el a vitát."
+        ],
+        "solution": "Mintamegoldás: Lucifer a tagadás és a kétely szelleme; azért mutatja meg Ádámnak az emberiség jövőjét, hogy bebizonyítsa: minden emberi törekvés értelmetlen. Ádám minden történeti színben egy nagy eszméért lelkesedik – a hatalomért Egyiptomban, a közösség szolgálatáért Athénban, a hitért Konstantinápolyban, a szabadságért Párizsban –, majd csalódik. Lucifer gúnyos kommentárjai rendre leleplezik az eszmék torzulását. A csalódások mégsem bénítják meg Ádámot: a következő színben mindig új eszmét választ, vagyis a küzdés vágya erősebb a kiábrándulásnál. A falanszter és az eszkimó-szín után Ádám már mélyen kétségbeesett, és felébredve meg akar halni, hogy megakadályozza a jövőt. Éva anyasága és az Úr biztatása azonban újra értelmet ad a küzdésnek. Lucifer így elveszti a játszmát: célja a lemondatás volt, Ádám viszont a küzdést választja."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé (500–800 szó), a 2026. októberi feladattípus mintájára saját változatban:** Mutasd be két magyar dráma (pl. Katona József: *Bánk bán*; Örkény István: *Tóték*; Madách Imre: *Az ember tragédiája*) egy-egy hősének döntését, amelyet magára maradva kell meghoznia! Milyen helyzet kényszeríti őket döntésre, mi motiválja őket, és milyen következményekkel jár döntésük mások életére? Fogalmazd meg a saját véleményedet is!",
+        "hints": [
+          "Szerkezet: bevezetés (a magány és a döntés mint drámai helyzet) – 1. hős – 2. hős – összevetés – vélemény – zárás.",
+          "Bánk: a hűség és a felelősség között, végül indulatból öl; következmény: Melinda halála, saját összeomlása. Tót Lajos: a megalázó alkalmazkodás, majd a robbanás. Ádám: az öngyilkosság gondolata, majd a küzdés vállalása.",
+          "Az összevetésben keresd: tudatos vagy indulatból fakadó döntés? Megoldja-e a döntés a helyzetet?"
+        ],
+        "solution": "**Vázlat és kulcsgondolatok:**\n\n1. **Bevezetés:** a drámai hős a döntés pillanatában marad igazán egyedül; ekkor derül ki, milyen értékek szerint él.\n2. **Bánk:** helyzet – a király távol, az ország kifosztva, felesége megbecstelenítve; nádorként senkire sem háríthatja a felelősséget. Motiváció: a nép (Tiborc) és a család védelme, a becsület. Döntés: Gertrudis megölése, amelyet indulat, nem megfontolás vezérel. Következmény: Melinda megtébolyodik és meghal, Bánk összeomlik; a döntés nem old meg semmit.\n3. **Tót Lajos (vagy Ádám):** helyzet – a fiú érdekében alá kell vetnie magát az őrnagy kényének; a család „közös” áldozata valójában az ő megaláztatása. Motiváció: a fia iránti szeretet, majd a megtört méltóság. Döntés: a hosszú alkalmazkodás után a végső erőszakos kitörés. Következmény: groteszk tragédia – az áldozat értelmetlen volt, a lázadás pedig maga is embertelen. (Ádámnál: a 15. színben az öngyilkosság helyett a küzdés vállalása – a döntés itt reményt teremt.)\n4. **Összevetés:** mindkét hős túl sokáig halogatja a döntést, majd indulatból cselekszik; a döntés ára mások élete. Ádám ellenpélda: az ő döntése tudatos és a jövőre nyitott.\n5. **Vélemény:** a felelős döntés feltétele a tisztánlátás és a mérlegelés; a megalázott ember lázadása érthető, de a drámák figyelmeztetnek a túl későn, indulatból hozott döntések pusztító következményeire.\n6. **Zárás:** visszacsatolás a bevezetéshez – a drámák hősei azért maradnak érvényesek, mert ma is ismerjük a helyzetet, amikor egyedül kell vállalnunk egy döntést.\n\n**Pontozási szempontok (saját összefoglalás):** a feladat minden elemének (helyzet, motiváció, következmény, vélemény) kifejtése; a művek pontos ismerete; világos szerkezet és arányos bekezdések; igényes, helyes nyelvhasználat."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**A reformkor előtti magyar színház (1810-es évek).** A magyar nyelvű színjátszás ekkor még vándortársulatokra és ideiglenes helyszínekre szorult; az állandó pesti magyar kőszínház, a Pesti Magyar Színház (1840-től Nemzeti Színház) csak 1837-ben nyílt meg. Az Erdélyi Múzeum folyóirat 1814-ben eredeti magyar drámára írt ki pályázatot – erre készült a Bánk bán. A darabot a cenzúra színpadon nem engedte, csak könyvként: Katona saját költségén adatta ki, a könyv 1820 novemberében hagyta el a nyomdát (a címlapon 1821 áll). Első előadása 1833-ban Kassán volt; Pesten 1839-ben játszották, 1848. március 15-én pedig a Nemzeti Színház előadása a forradalom ünnepévé vált.\n\n**A 19. század második fele.** A szabadságharc bukása és az önkényuralom után a nemzet sorsa és az emberi küzdés értelme került a gondolkodás középpontjába. Madách Imre 1859–1860-ban írta Az ember tragédiáját, amely Arany János tanácsai után a Kisfaludy Társaság kiadásában jelent meg (a könyv 1862 januárjában hagyta el a nyomdát, címlapján 1861 áll). A színpadi bemutatóra Madách halála után, 1883. szeptember 21-én került sor a Nemzeti Színházban, Paulay Ede rendezésében (Ádám: Nagy Imre, Éva: Jászai Mari).\n\n**A 20. század második fele.** A szocialista kultúrpolitika engedélyezte, tűrte vagy tiltotta a műveket; a színház a burkolt, áttételes beszéd terepe lett. Örkény István 1956 után évekig nem publikálhatott; a groteszk és az abszurd eszközeivel írt a háborúról, a hatalomról és a kiszolgáltatottságról. Az erdélyi Sütő András történelmi parabolái a romániai magyarság helyzetére is utaltak.",
+    "career": "**Katona József (1791–1830)** Kecskeméten született és ott is halt meg; jogot végzett, fiatalon a pesti magyar színjátszás körében fordított és írt darabokat, később szülővárosa főügyésze lett. Fő műve, a Bánk bán életében visszhangtalan maradt.\n\n**Madách Imre (1823–1864)** nógrádi (Alsósztregova) nemesi családból származott. A szabadságharc után menekülteket bújtatott, ezért 1852–1853-ban fogságba került. Házassága Fráter Erzsébettel felbomlott. 1861-ben országgyűlési képviselő lett. A Tragédia mellett drámákat (Mózes, A civilizátor) és verseket írt.\n\n**Örkény István (1912–1979)** gyógyszerész és vegyészmérnök végzettségű író; a második világháborúban munkaszolgálatosként a Donhoz vitték, szovjet hadifogságból 1946-ban tért haza. 1956 után hallgatásra ítélték, a hatvanas években tért vissza: Tóték (kisregény 1964, dráma 1967), Macskajáték, Egyperces novellák (1968). 1973-ban Kossuth-díjat kapott.\n\n**Sütő András (1927–2006)** az erdélyi Pusztakamaráson született, Budapesten halt meg. Prózaíróként (Anyám könnyű álmot ígér, 1970) és drámaíróként (Egy lócsiszár virágvasárnapja, 1974; Csillag a máglyán, 1975; Káin és Ábel, 1977) is a romániai magyar irodalom meghatározó alakja. Lásd még: [[ir-hataron-tul]].",
+    "interpretation": "**Katona József: Bánk bán (írás 1814–1815, átdolgozás 1819).** Felépítése: *Előversengés* (előjáték) és öt *szakasz* (felvonás); rímtelen, jambikus verselés. A 13. századi történet II. Endre korában játszódik: a király hadjáraton van, Gertrudis királyné idegen udvara uralkodik. Ottó, a királyné öccse Melindát, Bánk feleségét üldözi; a békétlenek Petur vezetésével lázadásra készülnek; Biberach, a kalandor lovag mindenkit kijátszik. Tiborc panasza és Melinda megbecstelenítése után Bánk szembeszáll a királynéval, aki tőrt ránt – Bánk megöli. A király visszatérésekor Bánk vállalja tettét; Melinda halála után már összetört ember.\n\n**Értelmezési kulcsok:**\n\n- hűség és lázadás\n- a hatalom erkölcsi felelőssége\n- a nemzet és az idegen udvar ellentéte\n- magánélet és közélet egybefonódása\n- a tragikus hős tévedése\n\n**Madách Imre: Az ember tragédiája (1859–1860).** Drámai költemény 15 színben. Az 1. színben az Úr megteremti a világot, Lucifer lázad, és részt kap: a tudás és a halhatatlanság fáját. A 2–3. szín a bűnbeesés és a kiűzetés. A 4–14. színben Ádám Lucifer vezetésével álmában bejárja a történelmet: Egyiptom (fáraó), Athén (Miltiádész), Róma, Konstantinápoly (Tankréd), Prága (Kepler), Párizs (Danton), ismét Prága, London, a falanszter, az űr, végül az eszkimó-szín. Minden színben egy eszme kerül a középpontba, és mindegyik eltorzul; Éva (különböző alakokban) a szeretet, az ösztön, a szépség megtestesítője. A 15. színben Ádám az öngyilkosság gondolatával küzd, de Éva anyasága és az Úr szava a küzdés értelmét erősíti meg. Ádám utolsó kérdése a vég tudásáról szól:\n\n> Csak az a vég, csak azt tudnám feledni!\n— Madách Imre: Az ember tragédiája (1861)\n\n**Értelmezési kulcsok:**\n\n- a történelem értelme\n- egyén és tömeg\n- eszme és megvalósulás\n- tudás és hit\n- a nő szerepe\n- nyitott, kérdő zárlat\n\n**Örkény István: Tóték (kisregény 1964, dráma 1967).** A második világháború idején egy mátrai faluban Tót Lajos tűzoltóparancsnok családja vendégül látja fiuk frontbeli parancsnokát, az őrnagyot. A háborútól megtört, álmatlan őrnagy kényszeres szokásai egyre megalázóbb alkalmazkodásra kényszerítik a családot (dobozhajtogatás, görnyedés). A néző tudja, hogy Gyula már halott – az értesítést a postás visszatartja. A megalázott Tót végül erőszakkal lázad fel.\n\n**Értelmezési kulcsok:**\n\n- groteszk\n- alkalmazkodás és önfeladás\n- a háború torzító hatása\n- hatalom a hétköznapokban\n- a kisember lázadása\n\n**Egy 20. századi magyar dráma: Sütő András: Egy lócsiszár virágvasárnapja (1974).** Heinrich von Kleist Kohlhaas Mihály című elbeszélésének drámai feldolgozása: a lócsiszár a hatalmaskodó földesúr okozta sérelmére törvényes úton keres igazságot, és amikor minden út bezárul előtte, önbíráskodásba fordul. Parabola az igazság és a hatalom viszonyáról, a jog nélkül maradt ember erkölcsi dilemmájáról. (Más tanárok más 20. századi drámát választhatnak, pl. Németh László, Illyés Gyula vagy Spiró György egy darabját – a tételsorban mindig az iskola választása a döntő.)",
+    "motifs": [
+      "hűség és lázadás",
+      "idegen udvar és elnyomott nép",
+      "a nő mint áldozat (Melinda) és mint életerő (Éva)",
+      "álom és ébredés",
+      "eszme és torzulás",
+      "kétely és hit (Lucifer – az Úr)",
+      "alkalmazkodás és megaláztatás",
+      "a groteszk vendég",
+      "igazságkeresés és önbíráskodás"
+    ],
+    "connections": "A Bánk bán Shakespeare tragédiáinak hatását mutatja (szabad szerkezet, összetett jellemek, verses forma); Erkel Ferenc operája (1861) révén is a nemzeti kultúra része lett. Az ember tragédiáját gyakran Goethe Faustjával és Milton Elveszett paradicsomával vetik össze; a bibliai keret a [[ir-antik-biblia]] lecke anyagához kapcsolódik. Örkény groteszkje rokon a 20. századi abszurd drámával, prózáját a [[ir-masodik-felszazad]] lecke tárgyalja; az egypercesek az írásbeli I. feladatlapon is előfordultak. Sütő András és az erdélyi irodalom: [[ir-hataron-tul]]. A drámaelemzés világirodalmi alapjai: [[ir-drama-vilag]]. A műértelmező szövegalkotás drámarészletre is épülhet: [[sz-muertelmezo-epika]].",
+    "authors": [
+      "katona-jozsef",
+      "madach-imre",
+      "orkeny-istvan",
+      "suto-andras"
+    ],
+    "works": [
+      "katona-jozsef--bank-ban",
+      "madach-imre--az-ember-tragediaja",
+      "madach-imre--mozes",
+      "orkeny-istvan--totek",
+      "orkeny-istvan--egyperces-novellak",
+      "suto-andras--egy-locsiszar-viragvasarnapja"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Bánk bán – keletkezés és ősbemutató",
+      "back": "Erdélyi Múzeum pályázata (1814–1815), átdolgozás 1819, ősbemutató Kassán 1833. február 15-én; Pesten 1839, 1848. március 15-én a Nemzeti Színházban."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Bánk bán – szerkezet és verselés",
+      "back": "Előversengés + öt szakasz (felvonás); rímtelen, jambikus sorok."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Bánk bán – a két cselekményszál",
+      "back": "Magánéleti: Ottó és Melinda (Biberach segítségével); közéleti: Gertrudis idegen udvara, Petur és a békétlenek, Tiborc panasza. Összeérnek: Bánk megöli a királynét."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Az ember tragédiája – keletkezés, kiadás, bemutató",
+      "back": "Írás: 1859. február – 1860. március; Arany János véleményezte, a Kisfaludy Társaság adta ki; ősbemutató: Nemzeti Színház, 1883. szeptember 21., rendező: Paulay Ede."
+    },
+    {
+      "kind": "fogalom",
+      "front": "drámai költemény",
+      "back": "Drámai formájú, elsősorban olvasásra szánt filozófiai mű az emberiség sorsáról (Madách: Az ember tragédiája; Goethe: Faust)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "A Tragédia színei (vázlat)",
+      "back": "1–3. és 15.: bibliai keret; 4–14.: Ádám álma – Egyiptom, Athén, Róma, Konstantinápoly, Prága, Párizs, Prága, London, falanszter, űr, eszkimó-szín."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Az Úr utolsó mondata a Tragédiában",
+      "back": "„Mondottam, ember: küzdj és bízva bízzál!”"
+    },
+    {
+      "kind": "fogalom",
+      "front": "groteszk",
+      "back": "Összeférhetetlen elemek (komikus–tragikus, hétköznapi–képtelen) összekapcsolása; a néző egyszerre nevet és borzad (Örkény: Tóték)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Örkény István: Tóték",
+      "back": "Kisregény 1964, dráma 1967. Tót Lajos tűzoltóparancsnok családja és az őrnagy; dobozolás; a fiú, Gyula már halott; a végén Tót fellázad."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Sütő András: Egy lócsiszár virágvasárnapja",
+      "back": "1974; Kleist Kohlhaas Mihály című elbeszélése nyomán. Parabola az igazságkeresésről, a hatalomról és az önbíráskodásról."
+    },
+    {
+      "kind": "korszak",
+      "front": "Mikor nyílt meg az állandó pesti magyar kőszínház?",
+      "back": "1837-ben Pesti Magyar Színház néven; 1840-től Nemzeti Színház."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Katona József – MEK (irodalomtörténeti összefoglaló)",
+      "url": "https://mek.oszk.hu/01100/01149/html/katona.htm"
+    },
+    {
+      "title": "Katona József: Bánk bán – MEK (szövegkiadás)",
+      "url": "https://mek.oszk.hu/19800/19875/19875.htm"
+    },
+    {
+      "title": "Bánk – Magyar Életrajzi Lexikon (MEK)",
+      "url": "https://mek.oszk.hu/00300/00355/html/ABC00523/00910.htm"
+    },
+    {
+      "title": "A Bánk bán kassai ősbemutatója – felvidek.ma",
+      "url": "https://felvidek.ma/?p=204097"
+    },
+    {
+      "title": "A cenzorok és a Bánk bán – Tudományos Ismeretterjesztő Társulat",
+      "url": "https://tte.hu/a-cenzorok-es-a-bank-ban"
+    },
+    {
+      "title": "Madách Imre munkái (Magyar Remekírók, 1904) – MEK",
+      "url": "https://www.mek.oszk.hu/07900/07997/07997.pdf"
+    },
+    {
+      "title": "Palágyi Menyhért: Madách Imre élete és költészete – MEK",
+      "url": "https://www.mek.oszk.hu/10200/10229/pdf/10229.pdf"
+    },
+    {
+      "title": "Imre Madách – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Imre_Mad%C3%A1ch"
+    },
+    {
+      "title": "The Tragedy of Man – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Tragedy_of_Man"
+    },
+    {
+      "title": "Az ember tragédiája előadásai a Nemzeti Színházban – nemzetiszinhaz.hu",
+      "url": "https://nemzetiszinhaz.hu/en/news/2023/05/geza-balogh-productions-of-the-tragedy-of-man-at-the-national-theatre-during-and-after-dictatorships"
+    },
+    {
+      "title": "István Örkény – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_%C3%96rk%C3%A9ny"
+    },
+    {
+      "title": "P. Müller Péter: Örkény István drámái – MEK",
+      "url": "https://www.mek.oszk.hu/07200/07211/07211.pdf"
+    },
+    {
+      "title": "The Toth Family (1969, film) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Toth_Family"
+    },
+    {
+      "title": "Sütő András – Magyar Művészeti Akadémia, Azopus pályakép",
+      "url": "https://azopus.hu/en/creator/AL0000408/career"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – József Katona (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/22.html"
+    },
+    {
+      "title": "Az ember tragédiája – a mű keletkezése (MEK, Madách-portál)",
+      "url": "https://mek.oszk.hu/01900/01925/html/menu_en/worken/mu_keletkezeseEN.html"
+    },
+    {
+      "title": "National Theatre (Budapest) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Theatre_(Budapest)"
+    }
+  ],
+  "unverified": [
+    "A Bánk bán cselekményéből Melinda halálának helyszíne (Tisza-part) és a Tóték befejezése (Tót lázadása) tankönyvi tudás; Czigány irodalomtörténete csak azt erősíti meg, hogy Melindát Ottó bérgyilkosai ölik meg, és a visszatérő király nem bünteti meg Bánkot.",
+    "Sütő András: Egy lócsiszár virágvasárnapja – az 1974-es évszámot az Azopus (MMA) pályakép igazolja, Kohlhaas története Kleist novellájából ismert; a cselekmény-összefoglaló (önbíráskodás) részletei nem forrásból ellenőrzöttek."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Katona József *Bánk bán*jában a magánéleti és a közéleti szál a királyné megölésében ér össze.",
+    "Bánk tragédiája, hogy tettével sem a hazát, sem a családját nem menti meg.",
+    "Madách *Az ember tragédiája* 15 színes drámai költemény: Ádám álmában bejárja a történelmet, a végén mégis a küzdés parancsa érvényes.",
+    "Örkény *Tóték* című groteszk drámája a megalázó alkalmazkodásról és annak határairól szól a háború idején.",
+    "Sütő András *Egy lócsiszár virágvasárnapja* (1974) történelmi parabola az igazságról és a hatalomról."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–műfaj–mű párosítás (pl. Örkény – egyperces novellák; Madách – drámai költemény), korszakhoz kötés.\n- **Írásbeli II.:** drámarészlet is lehet a műértelmezés bázisszövege; esszében drámai hősök döntései.\n- **Szóbeli:** a tételsorban 1 magyar drámatétel van."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsévszámok",
+      "text": "- *Bánk bán*: pályázatra 1814–1815, átdolgozás 1819, ősbemutató Kassán 1833\n- *Az ember tragédiája*: írás 1859–1860, ősbemutató a Nemzeti Színházban 1883 (Paulay Ede)\n- *Tóték*: kisregény 1964, dráma 1967"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: az Úr utolsó szava",
+      "text": "> Mondottam, ember: küzdj és bízva bízzál!\n— Madách Imre: Az ember tragédiája (1861)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: „pesszimista mű”",
+      "text": "*Az ember tragédiája* nem pesszimista: a történeti színek csak álmok, a 15. szín zárlata (Éva anyasága, az Úr biztatása) a küzdés értelmét állítja."
+    }
+  ]
+}

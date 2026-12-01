@@ -1,0 +1,151 @@
+# Adatformátum – Magyar érettségi tanulóoldal (középszint)
+
+Projekt gyökér: `/home/claude/erettsegi`. Minden adat UTF-8 JSON a `data/` alatt. Minden szöveg MAGYARUL.
+A build (`scripts/build.mjs`) ezekből állítja össze az oldalt, a validátor (`scripts/validate.mjs`) ellenőrzi őket.
+
+Források (csak olvasd, ne módosítsd):
+- `src/pdf/magy_nyelv_es_irod_2024_e.pdf` és szöveges változata `src/text/magy_nyelv_es_irod_2024_e.txt` – hatályos részletes vizsgakövetelmény + vizsgaleírás (2024-től).
+- `src/pdf/k_magyir_<ÉÉ><hó>_fl.pdf` – feladatlap, `..._ut.pdf` – javítási-értékelési útmutató; időszakok: 24maj, 24okt, 25maj, 25okt, 26maj, 26okt. Szöveges változatok: `src/text/*.txt`.
+
+## Szövegformázás (minden hosszabb szöveges mezőben)
+Egyszerűsített markdown:
+- bekezdések üres sorral elválasztva; `- ` felsorolás; `1. ` számozott lista;
+- `**félkövér**`, `*dőlt*`;
+- `> ` kezdetű sor = idézet. Az idézet utáni sor `— Szerző: Mű (évszám)` formában jelölje a forrást. Csak közkincs vagy rövid (max. 2–4 sor) idézet!
+- hivatkozás: `[[lecke-id]]` vagy `[[lecke-id|megjelenő szöveg]]` leckére; `[[a:szerzo-id]]` szerzőre; `[[w:mu-id]]` műre.
+NE használj HTML-t.
+
+## Azonosítók
+kisbetűs, ékezet nélküli kebab-case. Lecke: `ir-...` (irodalom), `ny-...` (nyelv), `sz-...` (szövegértés/szövegalkotás). Szerző: pl. `arany-janos`. Mű: `<szerzo-id>--<mu-rovid>`, pl. `arany-janos--toldi`.
+
+## 1. `data/curriculum.json` (követelmény-ügynök)
+```json
+{
+  "areas": [{"id":"irodalom","title":"Irodalom"},{"id":"nyelv","title":"Nyelvtan és nyelvi ismeretek"},{"id":"szoveg","title":"Szövegértés és szövegalkotás"}],
+  "topics": [{"id":"ir-t1","area":"irodalom","title":"Életművek a magyar irodalomból – kötelező szerzők","reqRef":"2.1 / 1. témakör","lessons":["ir-petofi", "..."]}],
+  "lessons": [{"id":"ir-petofi","topic":"ir-t1","title":"Petőfi Sándor","owner":"lit-19","order":12,"prereq":["ir-romantika"],"reqItems":["IR-1-petofi","IR-1-alt"],"summary":"egy mondat a lecke tartalmáról"}],
+  "requirements": [{"id":"NY-1-1","area":"nyelv","topicRef":"1. témakör: Kommunikáció","text":"a követelménypont rövid, saját szavas összefoglalása","pdfPage":5,"lessons":["ny-kommunikacio"]}],
+  "oral": {
+    "nyelv": [{"n":1,"topicRef":"Kommunikáció","title":"tételcím"}],
+    "irodalom": [{"n":1,"topicRef":"Életművek…","title":"tételcím"}]
+  },
+  "notes": ["döntések, értelmezések"]
+}
+```
+`owner` értékei: `lit-regi`, `lit-19`, `lit-20`, `lit-hatar`, `nyelv`, `szoveg`.
+
+## 2. Leckék: `data/lessons/<lecke-id>.json` (tartalmi ügynökök)
+```json
+{
+  "id": "ir-petofi",
+  "title": "Petőfi Sándor",
+  "topic": "ir-t1",
+  "overview": {"goal": "…", "examUse": "hol és hogyan jön elő az érettségin (írásbeli I/II, szóbeli)", "prereq": ["lecke-id"]},
+  "concepts": [{"term": "…", "def": "…"}],
+  "method": "markdown: lépésről lépésre, hogyan dolgozz ezzel a tudással",
+  "examples": [{"title": "…", "task": "markdown", "solution": "markdown"}],
+  "mistakes": [{"mistake": "…", "fix": "…"}],
+  "summary": ["egy-egy kulcsmondat"],
+  "check": {
+    "quick": [{"q": "…", "options": ["…","…","…","…"], "answer": 0, "explain": "…"}],
+    "tasks": [{"level": "alap|kozepes|erettsegi", "prompt": "markdown", "hints": ["1. tipp","2. tipp"], "solution": "markdown"}]
+  },
+  "literature": {
+    "context": "markdown – korszak, kontextus",
+    "career": "markdown – szerzői pálya (szerzői leckéknél)",
+    "interpretation": "markdown – értelmezési szempontok",
+    "motifs": ["…"],
+    "connections": "markdown – hatás, kapcsolódás más művekhez",
+    "authors": ["szerzo-id"],
+    "works": ["mu-id"]
+  },
+  "writing": {
+    "type": "csak szövegalkotási leckékben: feladattípus neve",
+    "template": ["szerkezeti sablon 1. része", "…"],
+    "rubricId": "data/rubrics.json megfelelő id-je",
+    "outline": "markdown – vázlatpélda"
+  },
+  "samples": [{"title": "Mintarészlet: bevezetés", "text": "rövid, SAJÁT mintaszöveg"}],
+  "cards": [{"kind": "fogalom|szerzo-mu|korszak", "front": "…", "back": "…"}],
+  "sources": [{"title": "…", "url": "https://…"}],
+  "unverified": ["állítás, amit nem sikerült forrással megerősíteni"]
+}
+```
+Kötelező: id, title, topic, overview, concepts (≥4), method, examples (≥2), mistakes (≥3), summary (≥4), check.quick (≥5), check.tasks (≥1 alap, ≥1 kozepes, ≥1 erettsegi; mindegyikhez ≥2 tipp), cards (≥6), sources (≥2).
+`literature` csak irodalmi leckékben, `writing` és `samples` csak szövegalkotási leckékben.
+FONTOS: a `check.tasks` sorrendjét a lecke elkészülte után ne rendezd át (a mentett haladás kulcsa `lecke-id:index`); új feladatot csak a végére tegyél.
+
+## 3. Szerzők és művek (irodalmi ügynökök, ügynökönként külön fájl)
+`data/authors/<owner>.json`:
+```json
+[{"id":"petofi-sandor","name":"Petőfi Sándor","born":"1823","died":"1849","lessons":["ir-petofi"],"summary":"markdown, 3–6 mondat","publicDomain":true}]
+```
+`data/works/<owner>.json`:
+```json
+[{"id":"petofi-sandor--janos-vitez","author":"petofi-sandor","title":"János vitéz","published":"1845","genre":"elbeszélő költemény","theme":"…","structure":"…","keys":["értelmezési kulcs", "…"],"lessons":["ir-petofi"],"source":"https://…"}]
+```
+A szerző–mű adatokat (évszám, műfaj) hiteles forrásból ellenőrizd. Ha nem biztos: hagyd ki vagy írd az `unverified` listába.
+
+## 4. `data/rubrics.json` (szövegalkotás-ügynök)
+```json
+[{"id":"muertelmezo","title":"Műértelmező szöveg","totalPoints":40,"criteria":[{"id":"tartalom-1","area":"Tartalom","label":"…","points":"0–8","lesson":"sz-…"}]}]
+```
+A pontozási szempontok és részpontok a javítási-értékelési útmutatókból származzanak, saját megfogalmazásban.
+
+## 5. `data/strategy.json` (szövegalkotás-ügynök) – vizsgastratégia
+```json
+{"sections":[{"id":"idobeosztas","title":"…","body":"markdown"}]}
+```
+
+## 6. `data/diagnosis.json` (szövegalkotás-ügynök) – „Hol akadtál el?”
+```json
+{"start":"q1","nodes":{"q1":{"q":"kérdés","options":[{"label":"…","next":"q2"},{"label":"…","lessons":["lecke-id"],"advice":"…"}]}}}
+```
+
+## 7. Hivatalos feladatok: `data/official/official.json` (hivatalos-feladat ügynök)
+```json
+{
+  "sets":[{"id":"24maj","label":"2024. május","date":"2024-05-06","fl":"pdf/k_magyir_24maj_fl.pdf","ut":"pdf/k_magyir_24maj_ut.pdf"}],
+  "tasks":[{
+    "id":"24maj-I-sz-03","set":"24maj","part":"I-szovegertes|I-irodalmi|II",
+    "num":"3.","title":"rövid saját cím","points":3,
+    "topic":"topic-id","lessons":["lecke-id"],
+    "images":[{"src":"img/off/24maj-I-sz-03-1.webp","w":1600,"h":900}],
+    "flPage":5,"utPage":4,
+    "searchText":"a feladat gépelt szövege – csak kereséshez, nem jelenik meg",
+    "solution":{"summary":"markdown, saját megfogalmazás","parts":[{"label":"a)","points":1,"text":"…"}]}
+  }]
+}
+```
+Képek: `assets/img/off/` alá, a build `img/off/...` útvonalon szolgálja ki.
+
+## 8. Szóbeli tételvázlatok: `data/oral.json` (szóbeli-ügynök)
+A tételcímeket a `curriculum.json` `oral` része adja (MINTATÉTELSOR – nem egy iskola hivatalos tételsora).
+```json
+{"nyelv":[{"n":1,"title":"…","topicRef":"…","task":"egy lehetséges tétellapi feladat (saját)","outline":["vázlatpont", "…"],"authors":[],"works":[],"mustCover":["kötelezően érintendő szempont"],"timing":[{"min":"0–1","what":"bevezetés"}],"questions":["tipikus kérdés"],"lessons":["lecke-id"]}],
+ "irodalom":[ /* ugyanígy; authors/works: szerző- és mű-id-k */ ]}
+```
+A felelet teljes ideje kb. 15 perc (a két tétel együtt) – az időbeosztást a vizsgaleírás alapján add meg.
+
+## 9. Közkincs teljes szöveg (opcionális lecke-mező)
+`"fullTexts": [{"title":"…","author":"…","authorDied":1937,"translator":"(ha van)","translatorDied":null,"text":"sorok \n-nel","source":"https://mek.oszk.hu/…","sourceTitle":"MEK – …"}]`
+Csak közkincs (a szerző és a fordító is ≤1955-ben halt meg), forrásból szó szerint átvett szöveg. A 4. lépésben, lenyitható dobozban jelenik meg.
+
+## 10. Átdolgozás (2026. nov.) – új, opcionális lecke- és témakörmezők
+Lecke:
+```json
+"minutes": 25,
+"oneMinute": ["3–5 rövid, egyszerű mondat: a lecke lényege egy percben"],
+"callouts": [{"kind": "erettsegi|jegyezd|memoriter|hiba|tipp", "step": 0, "title": "rövid cím", "text": "markdown, 1–4 mondat vagy rövid lista"}]
+```
+- `minutes`: becsült idő a teljes leckére (olvasás + önellenőrzés), egész szám 10–90.
+- `oneMinute`: 3–5 elem, mindegyik max. kb. 25 szó; csak a lecke meglévő, ellenőrzött tartalmából.
+- `callouts`: 2–4 elem. `step` = melyik lépésben jelenjen meg (0 Áttekintés … 6 Önellenőrzés). Fajták:
+  - `erettsegi` – „Érettségin ez kell”: konkrétan pontot érő tudás (pl. milyen feladattípusban, mit kell tudni);
+  - `jegyezd` – „Jegyezd meg”: kulcsadat, évszám, definíció (csak ellenőrzött adat);
+  - `memoriter` – közkincs szövegrészlet (max. 4 sor), `> ` sorokkal és `— Szerző: Mű (év)` forrássorral; csak már ellenőrzött idézet (pl. ami a leckében már szerepel);
+  - `hiba` – „Gyakori hiba” (a mistakes közül a legfontosabb, tömörítve);
+  - `tipp` – „Tipp”: tanulási vagy vizsgatipp.
+A „Minta” és „Kapcsolódik” dobozokat az alkalmazás a meglévő `samples`, illetve `literature.connections` mezőből rajzolja.
+Témakör (curriculum.json topics[]): `"intro": "3–5 mondat: mit tanulsz, miért fontos az érettségin, melyik feladattípusban jön elő"`.
+Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["lecke-id"]}]` időrendben (évszám nélkül; az időrendet a szerzők ellenőrzött születési évei adják).

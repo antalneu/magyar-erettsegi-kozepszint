@@ -1,0 +1,429 @@
+{
+ "id": "ir-proza-20",
+ "title": "A 20. század első felének prózája: Móricz Zsigmond, Krúdy Gyula, Márai Sándor",
+ "topic": "ir-t3",
+ "overview": {
+  "goal": "Megismered a 20. század első felének három nagy prózaíróját és három eltérő látásmódját: Móricz Zsigmond kíméletlen, lélektanilag hiteles realizmusát (parasztság, dzsentri, történelem), Krúdy Gyula álomszerű, emlékező, lírai prózáját (Szindbád) és Márai Sándor polgári értékrendre épülő, elemző-vallomásos epikáját. Megtanulod, hogyan elemezz egy-egy novellát vagy regényrészletet elbeszélői nézőpont, időkezelés és szerkezet szerint.",
+  "examUse": "- **Írásbeli I.:** szerző–mű–műfaj párosítás (2025. október: Móricz – *Tragédia* – novella); szereplők megnevezése (2024. október és 2026. május: *Úri muri* – Szakhmáry Zoltán, Rhédey Eszter, Rozika, Lekenczey Muki).\n- **Írásbeli II.:** műértelmezés (2024. október: Márai *A válasz* – a kimondatlanság szerepe); motívumos esszé (2025. október: utazás – Krúdy Szindbád-novellái, *A hídon*, *Szindbád útja a halálnál*; 2026. október: magány – Móricz *Barbárok*); a történelem ábrázolása (2025. május: Móricz *Erdély* mint példázat).\n- **Szóbeli:** választható szerzőként portré vagy metszet (pl. a dzsentri ábrázolása Mikszáthtól Móriczig; az emlékezés prózája).",
+  "prereq": [
+   "ir-nyugat",
+   "ir-realizmus"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "realizmus (20. századi)",
+   "def": "A valóság hiteles, a társadalmi és lélektani okokat feltáró ábrázolása. Móricz realizmusa keményebb a 19. századinál: nem idealizál, gyakran naturalisztikus részletekkel (nyomor, ösztönök, erőszak) mutatja meg a parasztság és a dzsentri életét. Lásd: [[ir-realizmus]]."
+  },
+  {
+   "term": "dzsentri",
+   "def": "Az elszegényedő, de úri életmódjához ragaszkodó középbirtokos nemesség. Móricz kíméletlenül ábrázolja: tétlenség, mulatozás, korrupció, erkölcsi csőd (*Úri muri*, 1928; *Rokonok*, 1932) – szemben Herczeg rokonszenvező ([[ir-herczeg]]) és Mikszáth ironikus ([[ir-mikszath]]) képével."
+  },
+  {
+   "term": "balladisztikus novella",
+   "def": "A balladához hasonlóan tömör, drámai, kihagyásos szerkezetű elbeszélés, sok párbeszéddel és tragikus végkifejlettel; a lényeg gyakran kimondatlan marad. Iskolapéldája Móricz *Barbárok* című novellája."
+  },
+  {
+   "term": "kihagyás (ellipszis)",
+   "def": "Az elbeszélés fontos eseményeket elhallgat, az olvasónak kell kikövetkeztetnie őket. A balladisztikus novellák és Márai *A válasz* című novellájának egyik fő eszköze."
+  },
+  {
+   "term": "lírai (impresszionista) próza",
+   "def": "Olyan elbeszélő próza, amelyben a hangulat, a képek, a mondatok zeneisége fontosabb a cselekménynél. Krúdy hosszú, hasonlatokkal, jelzőkkel telített mondatai az emlékek hangulatát idézik fel."
+  },
+  {
+   "term": "emlékezés, belső idő",
+   "def": "A külső, órával mérhető idő helyett a szereplő tudatában zajló idő: a jelen egy érzéki benyomása (íz, illat, hely) felidézi a múltat, és az elbeszélés asszociációk mentén halad. Krúdy Szindbád-történeteinek alapja: Szindbád utazásai többnyire időben visszafelé, az emlékezésben történnek."
+  },
+  {
+   "term": "alteregó (másik én)",
+   "def": "Olyan visszatérő szereplő, akiben az író önmaga egy változatát formálja meg. Krúdynál Szindbád és Rezeda Kázmér (*A vörös postakocsi*, 1913), Kosztolányinál Esti Kornél."
+  },
+  {
+   "term": "polgár, polgári értékrend",
+   "def": "Márai fő témája: a munka, a műveltség, a mérték, a fegyelem, a kötelesség és a forma tisztelete – egy (a 20. század viharaiban) eltűnőben lévő életforma. Önéletrajzi regénye, az *Egy polgár vallomásai* (1934–1935) ennek a világnak a megörökítése."
+  },
+  {
+   "term": "önéletrajzi regény",
+   "def": "Az író saját életének eseményeit szépirodalmi eszközökkel feldolgozó, megformált mű (nem egyszerű életrajz). Példa: Márai *Egy polgár vallomásai*; Móricz *Légy jó mindhalálig* (1920) is sok önéletrajzi elemet tartalmaz."
+  },
+  {
+   "term": "emigráció, emigráns irodalom",
+   "def": "Az író politikai okból elhagyja hazáját, és külföldön folytatja pályáját. Márai 1948-ban a kommunista hatalomátvétel elől emigrált (Svájc, Olaszország, majd az Egyesült Államok); naplóit és kései regényeit az emigrációban írta. Itthon évtizedekig nem jelenhetett meg."
+  },
+  {
+   "term": "monologikus (beszélgető) regény",
+   "def": "Olyan regény, amelynek cselekménye kevés, súlypontja egy hosszú beszélgetés vagy monológ, amelyben a múlt feltárul. Márai *A gyertyák csonkig égnek* (1942) című regényében két idős férfi egyetlen éjszakai beszélgetése adja a mű gerincét."
+  }
+ ],
+ "method": "**Így elemezz egy 20. század eleji prózai művet:**\n\n1. **Azonosítsd a szerzői látásmódot.**\n   - **Móricz:** kemény realizmus; paraszti vagy dzsentri világ; lélektani hitelesség; drámai, tömör jelenetek; tájszavak, élőbeszéd.\n   - **Krúdy:** álomszerű hangulat, emlékezés, utazás, nők, evés-ivás, kisvárosi kocsmák és fogadók; hosszú, lírai mondatok; a cselekmény laza.\n   - **Márai:** polgári világ, elemző-értekező elbeszélő, belső monológ, lélektani feszültség, kimondatlan konfliktusok, fegyelmezett, választékos nyelv.\n2. **Határozd meg az elbeszélőt és a nézőpontot.** Ki beszél (1. vagy 3. személy)? Mindentudó, vagy egy szereplő korlátozott nézőpontja? (Márai *A válasz*: a pap szemével látjuk az özvegyet; az özvegy elbeszélése a múltat tárja fel.)\n3. **Vizsgáld az időkezelést.** Lineáris, időrendi elbeszélés (Móricz *Hét krajcár*), kihagyásos szerkezet (Móricz *Barbárok*), vagy emlékezésben, asszociációkban szétáradó idő (Krúdy)?\n4. **Keresd a központi motívumot.** Pl. a hét krajcár, a szíj és a nyáj (*Barbárok*), a hajó és az utazás (Szindbád), a cédulára írt egyetlen szó (*A válasz*), a csonkig égő gyertyák.\n5. **Figyeld a párbeszédeket és a hallgatást.** Móricz szűkszavú, balladai párbeszédei és Márai „kimondatlanságai” egyaránt többet sejtetnek, mint amit kimondanak.\n6. **Kösd a korhoz.** A Nyugat-nemzedék prózája ([[ir-nyugat]]); a két világháború közötti társadalom; Márainál a polgári világ pusztulása és az emigráció.\n7. **Fogalmazz tézist**, pl. „A *Barbárok* nemcsak a pusztai ember erkölcsi sötétségét ábrázolja, hanem azt is kérdezi, ki a barbár: a gyilkos vagy az őt megérteni képtelen civilizáció?”\n\n**Esszében:** a három szerző egymás mellé állítva jól mutatja a 20. századi próza sokszínűségét – utazás (Krúdy), magány (Móricz, Márai), kommunikáció és hallgatás (Márai). Lásd: [[sz-muertelmezo-epika]], [[sz-temakifejto-motivum]].",
+ "examples": [
+  {
+   "title": "1. Móricz Zsigmond: Hét krajcár – a nyomor és a nevetés",
+   "task": "Foglald össze a *Hét krajcár* történetét, és magyarázd meg, mi teszi tragikussá a novella derűsnek induló hangját!",
+   "solution": "**A történet:** egy szegény asszony és kisfia (az elbeszélő) szappanra való hét krajcárt keres a házban. A keresgélés játékká válik: fiókokból, szekrényből, régi ruhákból kerül elő egy-egy krajcár, anya és fia nevetve örülnek minden pénzdarabnak. A hiányzó utolsó krajcárt egy betérő koldus adja nekik. Az anya ezen olyan jóízűen nevet, hogy a nevetés köhögésbe, majd vérköpésbe fordul – a tüdőbeteg asszonyt a nevetés öli meg.\n\n**A tragikum forrása:** a novella végig a nevetésről és a szeretetről szól, a nyomor mégis mindent átsző; a **kontraszt** (játékos derű – halálos betegség) teszi megrendítővé. A koldus jelenete a helyzet abszurditását mutatja: még a koldus is „gazdagabb” náluk. Az elbeszélő a gyermek nézőpontjából emlékezik, így az anya alakja egyszerre szeretetteljes és tragikus.\n\n**Pályakép:** a novella **1908-ban a Nyugatban** jelent meg, és ezzel lett Móricz egy csapásra ismert; kötetben 1909-ben adták ki."
+  },
+  {
+   "title": "2. Krúdy Gyula: Szindbád – utazás az időben",
+   "task": "Mutasd be, mitől különleges a Szindbád-történetek idő- és térkezelése! Miért lehet Szindbád utazásait „belső utazásnak” nevezni?",
+   "solution": "Szindbád, a mesebeli hajós nevét viselő hős, Krúdy alteregója, aki újra meg újra útra kel: régi szerelmeit, ifjúsága városait, fogadóit keresi fel. Az utazás azonban nem a térben a fontos, hanem az **időben**: a jelen egy-egy benyomása (egy hely, egy íz, egy hang) indítja el az **emlékezést**, és az elbeszélés észrevétlenül a múltba csúszik. Jelenéről alig tudunk valamit, múltjáról annál többet.\n\n- **Idő:** a külső idő helyett a **belső, emlékező idő** uralkodik; az álom és az emlék fellazítja az időrendet.\n- **Cselekmény:** szinte nincs; az ok-okozati összefüggések háttérbe szorulnak, helyükre a **hangulat** és az elbeszélés módja lép.\n- **Motívumok:** a nő, az evés-ivás, a kisváros – az élet teljességének jelképei; a hajó és az utazás – a soha be nem teljesülő vágyakozásé.\n- **Felismerés:** a múlt nem élhető újra; hatalmas a távolság emlék és valóság között – ezért a Szindbád-történetek alaphangja melankolikus.\n\n**Adatok:** *Szindbád ifjúsága* (1911), *Szindbád utazásai* (1912), *Szindbád: a feltámadás* (1916). Márai *Szindbád hazamegy* (1940) című regénye Krúdy előtti tisztelgés. A 2025. októberi motívumos esszé (utazás) éppen a *A hídon* és a *Szindbád útja a halálnál* című Szindbád-novellákat ajánlotta példaként."
+  },
+  {
+   "title": "3. Márai Sándor: A válasz – a kimondatlanság drámája",
+   "task": "Értelmezd röviden Márai *A válasz* (a *Mágia* című kötetben, 1941) című novelláját! Mi a szerepe a kimondatlanságnak?",
+   "solution": "**Helyzet:** Z. úr temetése után a fiatal, szegény sorból jött pap feszengve ül a gazdag, előkelő házban. Az özvegyet hidegnek, büszkének látja, mert nem mutatja a fájdalmát. Távozóban az özvegy félrehívja, és egy gyűrött cédulát mutat neki, amelyen egyetlen szó áll: „A választ!” – haldokló férje írta, amikor már nem tudott beszélni.\n\n**Az özvegy elbeszélése:** szerelmi, de szótlan, szemérmes házasságban éltek. A házasság harmadik évében a férj egy reggel váratlanul belépett a szobájába, és az asszony a tükörből látta, hogy kérdezni akar valamit, valami nagyon fontosat – ő azonban rosszkedvében elhárította a kezét. A férj soha többé nem kérdezett, de – mint a cédula mutatja – huszonkét évig nem felejtette el.\n\n**A kimondatlanság szerepe:** a novella cselekményét az alakítja, ami **nem hangzott el**: a férj kérdése és az asszony válasza. A nem nyelvi jelek (tekintet, mozdulat, a tükör) többet mondanak a szavaknál, de félre is vezetnek. A zárókérdés – „Nem volt válasz az egész életem?” – azt a polgári élethelyzetet mutatja meg, amelyben a forma, a fegyelem és a szemérem elnémítja az érzelmeket. A pap is „öregebbnek” érzi magát: a hit és a szerep sem ad választ arra, hogy két ember mennyire ismerheti egymást.\n\n**Kapcsolódás:** 2024 októberében ez volt a műértelmező feladat – a vizsgázóknak a három szereplő nyelvi és nem nyelvi kommunikációját kellett elemezniük."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Móricz dzsentriábrázolását Herczegéhez hasonlóan derűsnek tekinteni.",
+   "fix": "Móricz **kíméletlen, leleplező**: az *Úri muri* és a *Rokonok* a dzsentri világ erkölcsi és anyagi csődjét, a tehetség elpazarlását ábrázolja. Herczeg (*A Gyurkovics-lányok*) rokonszenvező, humoros."
+  },
+  {
+   "mistake": "Krúdy műveiben a cselekményt keresni és azt mondani, hogy „nem történik semmi”.",
+   "fix": "Krúdynál a **hangulat, az emlékezés és a nyelv** a lényeg; elemzésnél az időkezelést, a motívumokat (utazás, nő, evés-ivás, kisváros) és a mondatok lírai jellegét vizsgáld."
+  },
+  {
+   "mistake": "Márait a Nyugat első nemzedékéhez sorolni.",
+   "fix": "Márai (szül. 1900) a **második nemzedék** prózaírója; Móricz és Krúdy az első nemzedékhez tartoznak."
+  },
+  {
+   "mistake": "Márai műveiből hosszan idézni.",
+   "fix": "Márai 1989-ben halt meg, művei nem közkincsek – esszében legfeljebb egy-két rövid, pontosan megjelölt mondatot idézz, a többit saját szavaiddal foglald össze."
+  },
+  {
+   "mistake": "A *Barbárok* gyilkosait egyszerűen „gonosznak” bélyegezni, a novella kérdésfeltevését figyelmen kívül hagyva.",
+   "fix": "A novella a pusztai életforma, a civilizációtól elzárt világ erkölcsét ábrázolja; a „barbár” minősítés a mű végén hangzik el, és azt is kérdezi, mit jelent embernek, illetve barbárnak lenni."
+  },
+  {
+   "mistake": "A *Hét krajcár*t vidám anekdotának olvasni.",
+   "fix": "A derű és a nevetés csak kontrasztként szolgál: a novella a nyomor tragédiája, a vége halálos vérköhögés."
+  }
+ ],
+ "summary": [
+  "Móricz Zsigmond (Tiszacsécse, 1879 – Budapest, 1942) a 20. századi magyar realista próza legnagyobb alakja; a *Hét krajcár* (Nyugat, 1908) tette ismertté, 1929-től 1933 elejéig a *Nyugat* egyik szerkesztője volt.",
+  "Móricz fő témái: a parasztság nyomora és lelki világa (*Hét krajcár*, *Tragédia*, *Barbárok*), a dzsentri erkölcsi csődje (*Úri muri*, 1928; *Rokonok*, 1932), a gyermeki lélek (*Légy jó mindhalálig*, 1920) és a történelem (*Erdély*-trilógia, első része: *Tündérkert*, 1922).",
+  "A *Barbárok* (kötetben 1932) balladisztikus novella: tömör, kihagyásos szerkezet, drámai párbeszédek, a pusztai ember erkölcsi világa.",
+  "Krúdy Gyula (Nyíregyháza, 1878 – Óbuda, 1933) az emlékező, álomszerű, lírai próza mestere; alteregói Szindbád (*Szindbád ifjúsága*, 1911; *Szindbád utazásai*, 1912) és Rezeda Kázmér (*A vörös postakocsi*, 1913).",
+  "Krúdy novelláiban a cselekmény helyett a belső idő, az emlékezés és a hangulat dominál; Szindbád utazásai időben visszafelé, a múltba vezetnek.",
+  "Márai Sándor (Kassa, 1900 – San Diego, 1989) a polgári életforma írója: *Egy polgár vallomásai* (1934–1935), *A gyertyák csonkig égnek* (1942), *Füves könyv* (1943), *A válasz* (a *Mágia* kötetben, 1941).",
+  "Márai 1948-ban emigrált, évtizedekig nem jelenhetett meg itthon; művei az 1990-es évektől világszerte újra felfedezett, sikeres könyvek lettek.",
+  "A három szerző három látásmód: Móricz a kemény valóság, Krúdy az emlékezés és álom, Márai a polgári tudat elemzése és a kimondatlanság írója."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Melyik művével lett Móricz Zsigmond ismert 1908-ban a *Nyugat*ban?",
+    "options": [
+     "Úri muri",
+     "Légy jó mindhalálig",
+     "Hét krajcár",
+     "Rokonok"
+    ],
+    "answer": 2,
+    "explain": "A *Hét krajcár* 1908-ban jelent meg a *Nyugat*ban (kötetben 1909); a többi mű későbbi."
+   },
+   {
+    "q": "Melyik szereplő az *Úri muri* főhőse?",
+    "options": [
+     "Szakhmáry Zoltán",
+     "Nyilas Misi",
+     "Rezeda Kázmér",
+     "Kopjáss István"
+    ],
+    "answer": 0,
+    "explain": "Szakhmáry Zoltán a dzsentri világból kitörni akaró, de abban elbukó hős. Nyilas Misi a *Légy jó mindhalálig*, Kopjáss István a *Rokonok* főszereplője, Rezeda Kázmér Krúdy alteregója."
+   },
+   {
+    "q": "Mi jellemző leginkább Krúdy Szindbád-történeteinek idő-kezelésére?",
+    "options": [
+     "szigorú időrend, napra pontos dátumok",
+     "emlékezés, a múlt felidézése, belső idő",
+     "egyetlen nap eseményei, óráról órára",
+     "a jövőben játszódó, utópikus világ"
+    ],
+    "answer": 1,
+    "explain": "Szindbád utazásai többnyire időben visszafelé, az emlékezésben történnek; az álom és az emlék fellazítja az időrendet."
+   },
+   {
+    "q": "Melyik mű NEM Márai Sándoré?",
+    "options": [
+     "A gyertyák csonkig égnek",
+     "Egy polgár vallomásai",
+     "Füves könyv",
+     "A vörös postakocsi"
+    ],
+    "answer": 3,
+    "explain": "*A vörös postakocsi* (1913) Krúdy Gyula regénye."
+   },
+   {
+    "q": "Mi áll a cédulán Márai *A válasz* című novellájában?",
+    "options": [
+     "„Bocsáss meg!”",
+     "„Szeretlek.”",
+     "„A választ!”",
+     "„Isten veled!”"
+    ],
+    "answer": 2,
+    "explain": "A haldokló férj egyetlen szót írt fel – a novella egy soha ki nem mondott kérdésről és válaszról szól."
+   },
+   {
+    "q": "Milyen novellatípusba sorolható Móricz *Barbárok* című elbeszélése?",
+    "options": [
+     "balladisztikus novella",
+     "anekdotikus elbeszélés",
+     "egyperces novella",
+     "keretes levélnovella"
+    ],
+    "answer": 0,
+    "explain": "Tömör, kihagyásos, drámai párbeszédekre épülő, tragikus – a ballada jegyeit viseli."
+   },
+   {
+    "q": "Hol és mikor halt meg Márai Sándor?",
+    "options": [
+     "Kassán, 1944-ben",
+     "San Diegóban, 1989-ben",
+     "Nápolyban, 1967-ben",
+     "Budapesten, 1948-ban"
+    ],
+    "answer": 1,
+    "explain": "Márai 1948-ban emigrált; élete végén az Egyesült Államokban, San Diegóban élt, ott vetett véget életének 1989-ben."
+   },
+   {
+    "q": "Melyik Nyugat-nemzedékhez tartozik Krúdy Gyula?",
+    "options": [
+     "a harmadikhoz",
+     "a másodikhoz",
+     "az elsőhöz",
+     "egyikhez sem, a Napkelet köréhez"
+    ],
+    "answer": 2,
+    "explain": "Krúdy – Móriczcal együtt – az első nemzedék prózaírója; Márai a második nemzedékhez tartozik."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Párosítsd a szerzőket, műveket és alteregókat/főhősöket! Szerzők: Móricz Zsigmond, Krúdy Gyula, Márai Sándor. Művek: *A vörös postakocsi*, *Úri muri*, *A gyertyák csonkig égnek*. Szereplők: Rezeda Kázmér, Szakhmáry Zoltán, az idős tábornok és barátja, Konrád.",
+    "hints": [
+     "A dzsentri világ kritikusa a realista író.",
+     "Az alteregót kedvelő író a lírai próza mestere."
+    ],
+    "solution": "Móricz Zsigmond – *Úri muri* – Szakhmáry Zoltán; Krúdy Gyula – *A vörös postakocsi* – Rezeda Kázmér; Márai Sándor – *A gyertyák csonkig égnek* – az idős tábornok és barátja, Konrád."
+   },
+   {
+    "level": "alap",
+    "prompt": "Igaz vagy hamis? Javítsd a hamis állításokat!\na) Móricz Zsigmond 1929-től a *Nyugat* egyik szerkesztője lett.\nb) Krúdy Gyula Kassán született.\nc) Márai Sándor 1948-ban emigrált.\nd) A *Hét krajcár* a dzsentri mulatozásáról szól.\ne) Az *Egy polgár vallomásai* önéletrajzi regény.",
+    "hints": [
+     "Két állítás hamis.",
+     "Melyik szerző született Kassán, és melyik Nyíregyházán?"
+    ],
+    "solution": "a) igaz; b) **hamis** – Krúdy Nyíregyházán született, Kassán Márai; c) igaz; d) **hamis** – a *Hét krajcár* egy szegény anya és fia története, a nyomor tragédiája; e) igaz."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Hasonlítsd össze 6–8 mondatban a dzsentri ábrázolását Herczeg Ferenc *A Gyurkovics-lányok* és Móricz Zsigmond *Úri muri* című regényében!",
+    "hints": [
+     "Milyen a két elbeszélő hangneme: humoros vagy tragikus?",
+     "Hogyan végződnek a történetek?",
+     "Mit gondol a két író a dzsentri életformáról?"
+    ],
+    "solution": "Mindkét regény a vidéki magyar dzsentri világát ábrázolja, de ellentétes szemlélettel. Herczeg *A Gyurkovics-lányok* (1893) című regénye derűs, anekdotikus: a lányok férjhez adásának mulatságos történetei a dzsentri életforma kedves, rokonszenves oldalát mutatják. A hibák (könnyelműség, rangkórság) nevetségesek, de nem végzetesek, a történetek boldogan végződnek. Móricz *Úri muri* (1928) című regénye ezzel szemben tragikus: Szakhmáry Zoltán tettrekész, a gazdálkodást megújítani akaró ember, akit a tétlen, mulatozó úri környezet és saját indulatai felőrölnek. A „muri”, a mulatozás itt nem vidám, hanem önpusztító. Móricz a dzsentri életforma tarthatatlanságát, a tehetség elpazarlását mutatja meg. Herczeg tehát a század végi olvasó szórakoztatására, Móricz a két világháború közötti társadalom kritikájaként írt. Kettejük között Mikszáth ironikus ábrázolása áll ([[ir-mikszath]])."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj 6–8 mondatot arról, hogyan jelenik meg a magány Móricz *Barbárok* és Márai *A válasz* című novellájában!",
+    "hints": [
+     "Milyen környezetben élnek a szereplők (puszta – polgári ház)?",
+     "Miért nem tudnak kommunikálni egymással?",
+     "Mi a különbség a két magány-típus között?"
+    ],
+    "solution": "Mindkét novella szereplői magányosak, de egészen más okból. A *Barbárok* pásztorai a civilizációtól elzárt pusztán élnek; a magány itt életforma, amely a kommunikációt néhány szűkszavú mondatra szűkíti. A megölt juhász felesége is magányosan, kitartóan keresi férjét és fiát; a gyilkosok pedig olyan erkölcsi világban élnek, amelyet a vizsgálóbíró nem ért, és amely nem érti őt. Márai *A válasz* című novellájában a magány a polgári házasságon belül van: a férj és feleség évtizedekig él egymás mellett, mégsem tudnak egymásról „semmit”. Itt nem a műveletlenség, hanem a szemérem, a fegyelem és a forma némítja el az érzelmeket. A *Barbárok*ban a szótlanság a természetközeli, ösztönös létből, *A válasz*ban a túlfinomult, önfegyelmező polgári létből fakad. Mindkét mű azt mutatja meg, hogy a ki nem mondott szavak sorsokat határoznak meg. (A 2026. októberi esszéfeladat is a magányos hősöket kérte – ott a *Barbárok* volt az egyik ajánlott mű.)"
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "**Motívumos esszé-vázlat (a 2025. októberi feladat mintájára):** Mutasd be az utazás motívumának jelentését legalább három különböző szerző művében! Az egyik mű Krúdy Gyula valamelyik Szindbád-története legyen!",
+    "hints": [
+     "Az utazás lehet térbeli, időbeli, lelki-szellemi.",
+     "Krúdy mellé válassz egy lírai (pl. Ady *Új vizeken járok*, Juhász *Tiszai csönd*) és egy prózai (pl. Kosztolányi *Esti Kornél* utolsó novellája) példát.",
+     "A befejezésben foglald össze, mitől kap az utazás más-más jelentést."
+    ],
+    "solution": "**Mintavázlat:**\n\n1. **Bevezetés – tézis:** az utazás az irodalom egyik ősi motívuma (Odüsszeusz), amely térbeli mozgás mellett az élet, a megismerés és az emlékezés jelképe is.\n2. **Ady Endre: Új vizeken járok:** az utazás a költői újítás, a hagyománnyal való szakítás jelképe – előre, az ismeretlen felé ([[ir-ady]]).\n3. **Krúdy Gyula: Szindbád-történetek (pl. *A hídon*, *Szindbád útja a halálnál*):** az utazás időben visszafelé történik, az emlékezésben; a múlt felkeresése, a soha vissza nem térő ifjúság, szerelmek nyomában; a felismerés: a múlt nem élhető újra – melankólia.\n4. **Juhász Gyula: Tiszai csönd:** az utazás vége, a kikötés – megnyugvás és lemondás ([[ir-nyugat]]).\n5. **Kosztolányi Dezső: Esti Kornél, az utolsó (villamosutas) novella:** egy hétköznapi villamosút az élet útjának jelképe; az utazás maga a lényeg, nem a végállomás ([[ir-kosztolanyi]]).\n6. **Összevetés:** előre (Ady) – vissza (Krúdy) – megérkezés (Juhász) – az út mint élet (Kosztolányi).\n7. **Befejezés:** az utazás motívuma minden korban az ember helyét keresi a világban és az időben.\n\n*Értékelési szempontok saját szavakkal:* legalább három különböző szerző releváns műve, a motívum jelentésének kifejtése műveként, összevetés, szövegismeretre épülő példák. Lásd: [[sz-temakifejto-motivum]]."
+   }
+  ]
+ },
+ "literature": {
+  "context": "A 20. század első felében a magyar próza a *Nyugat* körül újult meg ([[ir-nyugat]]). Az **első nemzedék** prózaírói (Móricz, Krúdy, Kaffka Margit, Karinthy) a 19. századi anekdotikus-romantikus hagyományt (Jókai, Mikszáth) meghaladva új utakat kerestek: Móricz a kíméletlen, lélektanilag hiteles realizmus, Krúdy az emlékezésre és hangulatra épülő lírai próza felé. A **második nemzedékhez** tartozó Márai a polgári értékrendet és a modern lélektani-elemző prózát képviselte.\n\nA háttérben a nagy történelmi változások állnak: az első világháború, a Monarchia összeomlása, Trianon, a két világháború közötti társadalom ellentmondásai (paraszti nyomor, dzsentri válság), majd a második világháború és a kommunista hatalomátvétel, amely Márait emigrációba kényszerítette. Lásd még: [[ir-realizmus]], [[ir-vilag-modern]].",
+  "career": "**Móricz Zsigmond (1879–1942)**\n- **1879:** születik Tiszacsécsén, szegény paraszti-iparos családban. Debreceni, sárospataki és kisújszállási diákévek.\n- **1903–1909:** az *Az Újság* munkatársa. **1905:** házasság Holics Eugéniával.\n- **1908:** *Hét krajcár* a *Nyugat*ban – áttörés (kötet: 1909). **1911:** *Sárarany*, *Az Isten háta mögött*.\n- **1916–17:** *Szegény emberek* (háborús novellák). **1920:** *Légy jó mindhalálig*. **1922:** *Tündérkert* (az *Erdély*-trilógia első része).\n- **1925:** felesége öngyilkos lesz; **1926:** házasság Simonyi Máriával. **1928:** *Úri muri*. **1929 végétől 1933 elejéig:** a *Nyugat* szerkesztője (Babitscsal). **1932:** *Rokonok*, *Barbárok* (kötet).\n- **1939:** a *Kelet Népe* szerkesztője (a népi írók fóruma); Leányfalun él. **1941:** *Árvácska*.\n- **1942:** meghal Budapesten.\n\n**Krúdy Gyula (1878–1933)**\n- **1878. október 21.:** születik Nyíregyházán. Már kamaszként publikál; Debrecenben és Nagyváradon újságíró, 1896-tól Budapesten él.\n- **1911:** *Szindbád ifjúsága*; **1912:** *Szindbád utazásai*; **1913:** *A vörös postakocsi* (Rezeda Kázmér); **1916:** *Szindbád: a feltámadás*; **1918:** *Napraforgó*; **1922:** *Hét bagoly*; **1930:** *Boldogult úrfikoromban*.\n- Az első világháború után népszerűsége csökken, anyagi gondok, betegség; **1930:** Baumgarten-díj; Óbudára költözik.\n- **1933. május 12.:** meghal Óbudán.\n\n**Márai Sándor (1900–1989)**\n- **1900. április 11.:** születik Kassán (eredeti családneve Grosschmid). Tanulmányok Kassán, Eperjesen, Budapesten.\n- **1919–1923:** Németországban (Lipcse, Frankfurt, Berlin) újságírást és filozófiát tanul; **1923–1928:** Párizsban él. Hazatérve újságíró Budapesten.\n- **1930:** *A zendülők*; **1934–1935:** *Egy polgár vallomásai*; **1939:** *Eszter hagyatéka*; **1940:** *Szindbád hazamegy* (Krúdyról); **1941:** *Kassai őrjárat*, *Az igazi*, *Mágia* (benne: *A válasz*); **1942:** *A gyertyák csonkig égnek*; **1943:** *Füves könyv*; **1945:** *Napló 1943–1944*.\n- **1948:** emigrál – Svájc, 1950-től Olaszország, 1952-től az Egyesült Államok (1957-től amerikai állampolgár). Naplóit és regényeit (pl. *San Gennaro vére*, 1965) az emigrációban írja.\n- **1989. február 21.:** San Diegóban önkezével vet véget életének. Művei az 1990-es évektől sorra jelennek meg itthon és külföldön (*A gyertyák csonkig égnek* angolul 2001-ben, nagy sikerrel).",
+  "interpretation": "**Fő értelmezési szempontok:**\n\n- **Móricz:** a paraszti világ ábrázolása idealizálás nélkül (nyomor, ösztönök, erőszak, de szeretet és méltóság is); a lélektani hitelesség; a dzsentri életforma kritikája; a tehetséges, de környezete által felőrölt hős (Szakhmáry, Kopjáss); a gyermeki igazságérzet (*Légy jó mindhalálig*); a történelmi példázat (*Erdély*: a széthúzás és a nemzeti egység kérdése Bethlen Gábor korában). Novelláiban a tömörség, a balladai kihagyás és a drámai párbeszéd uralkodik.\n- **Krúdy:** az idő és az emlékezés írója; a múlt (a „boldog békeidők” kisvárosa, fogadói, ételei, asszonyai) felidézése és elvesztésének melankóliája; álom és valóság összemosódása; lírai, zenei, hosszú mondatok; ironikus-melankolikus hang. Alteregói (Szindbád, Rezeda Kázmér) az író saját vágyait, emlékeit hordozzák.\n- **Márai:** a polgári értékrend (műveltség, munka, mérték, forma) és annak válsága; a vallomásos, önelemző beszédmód; a lélektani feszültség, a ki nem mondott konfliktusok (barátság, hűség, árulás – *A gyertyák csonkig égnek*; házasság és kommunikáció – *A válasz*); a naplóíró és az emigráns író erkölcsi tartása.",
+  "motifs": [
+   "nyomor, krajcár, kenyér",
+   "puszta, nyáj, pásztor",
+   "mulatozás, muri (dzsentri)",
+   "utazás, hajó, fogadó (Szindbád)",
+   "emlék, álom, idő",
+   "evés-ivás, kisváros",
+   "polgári ház, forma, fegyelem",
+   "hallgatás, kimondatlan kérdés",
+   "gyertya, éjszakai beszélgetés"
+  ],
+  "connections": "- **Mikszáth és Herczeg:** a dzsentri ábrázolásának korábbi, ironikus, illetve rokonszenvező változata ([[ir-mikszath]], [[ir-herczeg]]).\n- **Kosztolányi Dezső:** az *Édes Anna* lélektani realizmusa Móriczéval, az Esti Kornél-alteregó Krúdy Szindbádjával rokon ([[ir-kosztolanyi]]).\n- **Karinthy, Juhász, Tóth Árpád:** a Nyugat első nemzedéke ([[ir-nyugat]]).\n- **Márai és Krúdy:** a *Szindbád hazamegy* (1940) Márai regényes tisztelgése Krúdy előtt.\n- **Móricz és Herczeg:** történelmi példázat – *Erdély* és *Az élet kapuja*, a 2025. májusi esszéfeladat ajánlott művei között ([[ir-herczeg]]).\n- **Esszé, műértelmezés:** [[sz-muertelmezo-epika]], [[sz-temakifejto-motivum]].",
+  "authors": [
+   "moricz-zsigmond",
+   "krudy-gyula",
+   "marai-sandor"
+  ],
+  "works": [
+   "moricz-zsigmond--het-krajcar",
+   "moricz-zsigmond--barbarok",
+   "moricz-zsigmond--uri-muri",
+   "krudy-gyula--szindbad",
+   "krudy-gyula--a-voros-postakocsi",
+   "marai-sandor--egy-polgar-vallomasai",
+   "marai-sandor--a-gyertyak-csonkig-egnek",
+   "marai-sandor--a-valasz"
+  ]
+ },
+ "cards": [
+  {
+   "kind": "szerzo-mu",
+   "front": "Móricz Zsigmond születése, halála",
+   "back": "Tiszacsécse, 1879 – Budapest, 1942"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Hét krajcár* – megjelenés",
+   "back": "1908, *Nyugat* (kötetben 1909) – Móricz áttörése"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Úri muri* – év, főhős",
+   "back": "1928; Szakhmáry Zoltán (további szereplők: Rhédey Eszter, Rozika, Lekenczey Muki)"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Barbárok* – műfaj, kötet",
+   "back": "balladisztikus novella; kötetben 1932"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Móricz *Erdély*-trilógiája",
+   "back": "*Tündérkert* (1922), *A nagy fejedelem*, *A nap árnyéka*; történelmi példázat Erdély fejedelemség-kori történetéről"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Krúdy Gyula születése, halála",
+   "back": "Nyíregyháza, 1878 – Óbuda, 1933"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Krúdy alteregói és műveik",
+   "back": "Szindbád (*Szindbád ifjúsága*, 1911; *Szindbád utazásai*, 1912); Rezeda Kázmér (*A vörös postakocsi*, 1913)"
+  },
+  {
+   "kind": "fogalom",
+   "front": "lírai (impresszionista) próza",
+   "back": "A hangulat, a képek és a mondatok zeneisége fontosabb a cselekménynél (Krúdy)."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Márai Sándor születése, halála",
+   "back": "Kassa, 1900 – San Diego, 1989 (1948-tól emigrációban)"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Márai fő művei",
+   "back": "*Egy polgár vallomásai* (1934–1935), *A gyertyák csonkig égnek* (1942), *Füves könyv* (1943), *Mágia* (1941, benne *A válasz*)"
+  },
+  {
+   "kind": "fogalom",
+   "front": "balladisztikus novella",
+   "back": "Tömör, kihagyásos, drámai párbeszédekre épülő, tragikus elbeszélés (Móricz: *Barbárok*)."
+  },
+  {
+   "kind": "korszak",
+   "front": "Móricz, Krúdy, Márai helye a Nyugatban",
+   "back": "Móricz és Krúdy: első nemzedék; Márai: második nemzedék. Móricz 1929–1933 között a lap szerkesztője."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Zsigmond Móricz – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Zsigmond_M%C3%B3ricz"
+  },
+  {
+   "title": "Albert Tezla: Hungarian Authors – Móricz Zsigmond (MEK)",
+   "url": "https://mek.oszk.hu/00000/00017/html/f16.htm"
+  },
+  {
+   "title": "Gyula Krúdy – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Gyula_Kr%C3%BAdy"
+  },
+  {
+   "title": "Albert Tezla: Hungarian Authors – Krúdy Gyula (MEK)",
+   "url": "https://mek.oszk.hu/00000/00017/html/f13.htm"
+  },
+  {
+   "title": "Sándor Márai – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_M%C3%A1rai"
+  },
+  {
+   "title": "Albert Tezla: Hungarian Authors – Márai Sándor (MEK)",
+   "url": "https://mek.oszk.hu/00000/00017/html/f14.htm"
+  },
+  {
+   "title": "Z. Fejesné Varga: Barbár vádlottak – Móricz Zsigmond Barbárok c. novellája nyomán (Debreceni Jogi Műhely, 2016)",
+   "url": "https://ojs.lib.unideb.hu/DJM/article/view/6672"
+  },
+  {
+   "title": "Journal Nyugat Launched Hundred Years Ago – kultura.hu",
+   "url": "https://kultura.hu/journal-nyugat-launched/"
+  },
+  {
+   "title": "Embers (A gyertyák csonkig égnek) – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Embers_(novel)"
+  }
+ ],
+ "unverified": [
+  "A *Barbárok* szereplőneveinek egy része (Veres juhász) és a rézveretes szíj mint bizonyíték nem szerepelt a megnyitott forrásokban, ezért ezeket a lecke nem említi; csak a megerősített elemek (Bodri juhász, kisfia és kutyái meggyilkolása a nyájért, háromrészes szerkezet, a „barbár” ítélet) szerepelnek.",
+  "Az *Úri muri* befejezésének részletei (Szakhmáry öngyilkossága) és a *Hét krajcár* zárlata saját olvasói ismereten alapulnak, webes forrással nem ellenőriztük.",
+  "Az *Erdély*-trilógia második és harmadik részének (*A nagy fejedelem*, *A nap árnyéka*) megjelenési évét nem sikerült forrásból megerősíteni.",
+  "A *Légy jó mindhalálig* önéletrajzi elemei általános irodalomtörténeti ismeret, a megnyitott forrásokban nem szerepelt (Móricz debreceni, sárospataki és kisújszállási diákéveit az angol Wikipédia megerősíti).",
+  "*A gyertyák csonkig égnek* szereplőinek neve (Henrik tábornok, Konrád) saját ismeret; az angol Wikipédia csak azt erősíti meg, hogy az idős tábornokot negyvenegy év után keresi fel régi barátja, és az éjszaka egy vacsora-beszélgetéssel telik.",
+  "Nyilas Misi (*Légy jó mindhalálig*) és Kopjáss István (*Rokonok*) neve a gyors kérdésben közismert adat, de a megnyitott forrásokban nem szerepelt."
+ ],
+ "minutes": 45,
+ "oneMinute": [
+  "A 20. század első felének prózája a *Nyugat* körül újult meg; három nagy alakja Móricz, Krúdy és Márai.",
+  "Móricz Zsigmond kemény, lélektanilag hiteles realista: parasztság (*Hét krajcár*, *Barbárok*), dzsentri (*Úri muri*), történelem (*Erdély*).",
+  "Krúdy Gyula az emlékező, álomszerű, lírai próza mestere; alteregója Szindbád, akinek utazásai a múltba vezetnek.",
+  "Márai Sándor a polgári életforma és a kimondatlanság írója (*Egy polgár vallomásai*, *A válasz*); 1948-ban emigrált.",
+  "Elemzéskor az elbeszélőt, az időkezelést és a központi motívumot vizsgáld."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Érettségin ez kell",
+   "text": "- **Írásbeli I.:** szerző–mű–műfaj párosítás, az *Úri muri* szereplői (Szakhmáry Zoltán, Rhédey Eszter, Rozika).\n- **Írásbeli II.:** novellaértelmezés (*A válasz*, *Barbárok*), motívumos esszé (utazás: Szindbád; magány: *Barbárok*)."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Három szerző, három látásmód",
+   "text": "- **Móricz** (1879–1942): kemény realizmus – *Hét krajcár* (Nyugat, 1908), *Úri muri* (1928), *Barbárok* (1932)\n- **Krúdy** (1878–1933): emlékezés, álom – *Szindbád ifjúsága* (1911), *A vörös postakocsi* (1913)\n- **Márai** (1900–1989): polgári tudat – *Egy polgár vallomásai*, *A gyertyák csonkig égnek* (1942)"
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Három kérdés minden novellához",
+   "text": "Ki beszél, és kinek a szemével látunk? Hogyan halad az idő (időrend, kihagyás, emlékezés)? Mi a központi motívum (krajcár, szíj, cédula, hajó)?"
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Gyakori hiba: nemzedékek",
+   "text": "Márai (szül. 1900) a Nyugat **második** nemzedékéhez tartozik; Móricz és Krúdy az **első** nemzedék prózaírói."
+  }
+ ]
+}

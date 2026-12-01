@@ -1,0 +1,449 @@
+{
+  "id": "ir-csokonai",
+  "title": "Csokonai Vitéz Mihály és a felvilágosodás",
+  "topic": "ir-t2",
+  "overview": {
+    "goal": "Megismered a magyar felvilágosodás irodalmát (kb. 1772–1825) és Csokonai Vitéz Mihály (1773–1805) pályáját. Megérted, mit jelent nála a **stílusszintézis**: hogyan keveredik a rokokó, a szentimentalizmus, a klasszicizmus és a népiesség egy-egy versen belül. A lecke végére egy Csokonai-versben fel tudod ismerni a korstílus jegyeit, el tudod helyezni a pályán, és szóbeli tételben be tudod mutatni a Lilla-szerelmet vagy a gondolati lírát.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakori a memoriterfelismerés (a 2025. októberi feladatsorban a *Tartózkodó kérelem* sorainak helyes sorrendjét kellett megadni), a korstílusok jegyeinek azonosítása (barokk, klasszicizmus, szentimentalizmus, rokokó), és a szerző–mű–műfaj párosítás.\n- **Írásbeli II.:** egy Csokonai-dal vagy -óda műértelmezésre is kijöhet; a témakifejtő esszében a szerelmi líra, a magány, a remény vagy a természet témájában jó példa.\n- **Szóbeli:** a 2. irodalmi témakörből (régi magyar irodalom) 1 tétel jön; Csokonai választható szerző, gyakran a Balassi–Csokonai szerelmi líra összevetésében.",
+    "prereq": [
+      "ir-regi-magyar",
+      "ir-vilag-kozepkor-felvilagosodas",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "felvilágosodás",
+      "def": "A 18. századi európai szellemi mozgalom, amely az értelem (ész), a tapasztalat és a tudomány alapján akarta megérteni és jobbá tenni a világot. Bírálja az előítéleteket, a vallási türelmetlenséget és a születési előjogokat. Magyarországon kezdetét hagyományosan 1772-re teszik (Bessenyei György fellépése), és kb. 1825-ig tart."
+    },
+    {
+      "term": "klasszicizmus",
+      "def": "A felvilágosodás egyik stílusirányzata: az antik (görög–római) művészetet tekinti mintának. Jellemzője a harmónia, a mérték, a szabályosság, az időmértékes verselés és az antik műfajok (óda, epigramma, elégia) használata. Csokonainál a gondolati versekben és az ódákban jelenik meg."
+    },
+    {
+      "term": "szentimentalizmus",
+      "def": "Az érzelmeket, az érzékenységet, a magányt és a természet iránti rajongást előtérbe állító irányzat. Hősei a világgal szemben álló, érzékeny lelkek; kedvelt helyszíne a magányos, vadregényes táj. Példa: Goethe *Az ifjú Werther szenvedései* (1774), Kármán József *Fanni hagyományai* (1794); Csokonainál *A tihanyi Ekhóhoz*."
+    },
+    {
+      "term": "rokokó",
+      "def": "A késő barokkból kinőtt, könnyed, játékos, díszítő stílus. Kedveli a kicsinyítést (kicsinyítő képzők), a virágokat, a kertet, a pásztoridillt, a gáláns szerelmet és a zenei, dallamos verselést. Csokonai Lilla-dalaiban (pl. *A Reményhez* 2. versszakában) erős."
+    },
+    {
+      "term": "stílusszintézis",
+      "def": "Több korstílus jegyeinek egyidejű, tudatos ötvözése egy életművön vagy egy versen belül. Csokonai a magyar irodalom legjellemzőbb példája: nála rokokó, szentimentalizmus, klasszicizmus és népiesség keveredik."
+    },
+    {
+      "term": "anakreóni dal",
+      "def": "Az antik Anakreón nevéhez kötött (később utánzott) könnyed dalfajta: a bor, a szerelem, a vidám pillanat élvezete a témája. Csokonai írt anakreóni dalokat, és a műfaj hangja Lilla-verseiben is felbukkan."
+    },
+    {
+      "term": "komikus eposz",
+      "def": "Az eposz kellékeit (invokáció, seregszemle, csodás elemek, hősi harc) jelentéktelen, hétköznapi tárgyra alkalmazó parodisztikus mű. Csokonai *Dorottya* (megjelent 1804) című művében a farsangi bál és a férjhez menni vágyó vénkisasszonyok „háborúja” az eposzi tárgy."
+    },
+    {
+      "term": "filozófiai (gondolati) költemény",
+      "def": "Elvont kérdésekről (társadalom, boldogság, halhatatlanság, természet és civilizáció) szóló vers. Csokonainál: *Az estve* (a magántulajdon és a természeti állapot Rousseau-i gondolata), *Konstancinápoly* (vallási türelmetlenség bírálata), *Halotti versek* (a lélek halhatatlansága)."
+    },
+    {
+      "term": "Lilla-ciklus (Lilla-versek)",
+      "def": "A Vajda Juliánna iránti szerelemhez kötődő versek, amelyeket Csokonai halála után, 1805-ben adtak ki Nagyváradon *Lilla. Érzékeny dalok III könyvben* címmel. A kötet a boldog szerelemtől a csalódásig és a lemondásig vezet."
+    },
+    {
+      "term": "nyelvújítás",
+      "def": "A 18–19. század fordulóján kibontakozó mozgalom a magyar nyelv szókincsének bővítésére, hogy alkalmas legyen a tudomány és az irodalom minden feladatára. Vezéralakja **Kazinczy Ferenc**; az újítókat neológusoknak, a hagyományőrzőket ortológusoknak nevezték."
+    }
+  ],
+  "method": "### Korstílusjegyek Csokonainál\n\n- *rokokó:* kicsinyítés, kert, virág, madár, könnyed dallam, játékosság;\n- *szentimentalizmus:* fájdalom, magány, sírás, vadregényes táj, menekülés a társadalomból;\n- *klasszicizmus:* antik nevek és formák, megszólított elvont fogalom (Remény, Magánosság), mérték, gondolati általánosítás;\n- *népiesség:* népdalszerű forma, tájszavak, humor, hétköznapi tárgyak.\n\n### Így dolgozz egy Csokonai-verssel (írásban és szóban)\n\n1. **Helyezd el a korban.** Csokonai a magyar felvilágosodás költője (a pálya kb. 1790–1805). A felvilágosodás eszméit (értelem, természet, társadalombírálat) és több stílusirányzatát egyszerre képviseli.\n2. **Nevezd meg a témakört:** szerelem (Lilla), magány és természet, gondolati-filozófiai kérdések, közéleti-hazafias versek, népies-humoros versek.\n3. **Keresd a korstílusjegyeket – soronként!** Csokonainál egy versen belül is váltakozhat a stílus (lásd fent a jegyeket).\n4. **Figyeld a szerkezetet és az idősíkokat.** A Lilla-versekben gyakori a múlt boldogsága – jelen fájdalma ellentét (pl. *A Reményhez*). A gondolati versekben gyakori a leírás → elmélkedés felépítés (pl. *Az estve*: esti táj → társadalombírálat).\n5. **Nézd meg a formát.** Csokonai a magyar verselés nagy mestere: időmértékes és ütemhangsúlyos verseket is írt; a dalokban rövid sorok, rímek, zeneiség.\n6. **Kapcsold az eszmékhez.** Rousseau hatása (természet kontra civilizáció), a vallási türelem, a boldogság keresése, a sors és a remény.\n7. **Fogalmazz tézist** egy mondatban, és támaszd alá 2–3 szöveghellyel.\n\n**Szóbeli tételnél:** felvilágosodás és stílusirányzatok (3–4 mondat) → életrajzi keret → 2 mű részletesen → memoriter → összegzés, kitekintés (pl. Balassi szerelmi lírája: [[ir-regi-magyar]]; Berzsenyi és Kölcsey: [[ir-berzsenyi-kolcsey]]). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Tartózkodó kérelem* – teljes vers.\n- *A Reményhez* – legalább az első versszak.\n\n> A hatalmas szerelemnek\n> Megemésztő tüze bánt.\n> Te lehetsz írja sebemnek,\n> Gyönyörű kis tulipánt!\n— Csokonai Vitéz Mihály: Tartózkodó kérelem\n\n> Főldiekkel játszó\n> Égi tűnemény,\n> Istenségnek látszó\n> Csalfa, vak Remény!\n— Csokonai Vitéz Mihály: A Reményhez (1803)\n\n*(A „Főldiekkel” írásmód a MEK-kiadás régies helyesírását követi; a szöveggyűjteményekben gyakran „Földiekkel” áll.)*",
+  "examples": [
+    {
+      "title": "1. Stílusszintézis A Reményhez című versben",
+      "task": "*A Reményhez* négy versszakból áll. Röviden: az 1. versszak megszólítja a „csalfa, vak” Reményt; a 2. a múlt boldogságát idézi (virágos kert, patakok, Lilla szíve); a 3. a jelen pusztulását (elhervadt rózsák, kiszáradt források, téli bánat); a 4. búcsút vesz a Reménytől, az álmoktól és Lillától. Mutasd meg, melyik korstílus jegyei jelennek meg a versben!",
+      "solution": "- **Klasszicizmus:** egy elvont fogalmat (a Reményt) szólít meg, mint az antik ódák egy istenséget; a gondolat általánosít („Kit teremt magának / A boldogtalan”). A szerkezet arányos, szimmetrikus.\n- **Rokokó:** a 2. versszak virágos kertje, a játékos, díszítő képek, a rövid sorok zeneisége, a könnyed dallam.\n- **Szentimentalizmus:** a 3–4. versszak fájdalma, a kiábrándulás, a természet „elhervadása” mint lelkiállapot, a búcsú és a halál sejtetése.\n\n**Szerkezet:** keret (megszólítás – búcsú) + ellentét (múlt boldogsága – jelen fájdalma). A vers tehát *egy szövegen belül* mutatja meg a stílusszintézist: a rokokó kép a múlthoz, a szentimentális hang a jelenhez kötődik."
+    },
+    {
+      "title": "2. Gondolati líra: Az estve",
+      "task": "*Az estve* című vers két nagy részre bontható. Mutasd be a két rész kapcsolatát, és nevezd meg, melyik felvilágosodás kori gondolkodó hatása érződik rajta!",
+      "solution": "**1. rész – leírás:** az esti táj idilli, harmonikus képe; a természet mindenkinek ingyen kínálja szépségeit.\n\n**2. rész – elmélkedés, társadalombírálat:** a természet egyenlőségével szemben az emberi társadalom igazságtalan: a magántulajdon, a kapzsiság és az előjogok tették az embert boldogtalanná. A beszélő a „természeti állapot” elvesztését siratja.\n\n**Hatás:** **Jean-Jacques Rousseau** gondolata, hogy az ember a természet állapotában szabad és egyenlő volt, a civilizáció (a tulajdon) rontotta meg.\n\n**Tanulság az érettségire:** a leíró rész (idill, rokokó-szentimentális képek) nem öncélú: a második rész gondolati következtetésének alapja. Ez a *leírás → elmélkedés* szerkezet a felvilágosodás gondolati lírájának jellemző felépítése."
+    },
+    {
+      "title": "3. A Dorottya mint komikus eposz",
+      "task": "Mutasd ki a *Dorottya* (1804) komikus eposz jellegét! Gyűjts legalább három eposzi kelléket, és magyarázd meg, mitől lesz komikus a mű!",
+      "solution": "**Eposzi kellékek:** invokáció és témamegjelölés, seregszemle (a bálba érkező hölgyek és urak felvonultatása), csodás elemek (mitológiai alakok beavatkozása), nagy „csata” (a farsangi bál összecsapása), a mű részekre (könyvekre) tagolása.\n\n**A komikum forrása:** a fennkölt eposzi forma és a jelentéktelen tárgy ellentéte. A „hősi harc” tétje az, hogy a farsang végén a vénkisasszony Dorottya és társai férjet szerezzenek. A nagy formának ez a kicsinyes tárgy a paródiája.\n\n**Felvilágosodás:** a mű kigúnyolja a nemesi társaság divatmajmolását, a felszínességet; a nevetés társadalombíráló.\n\n*Kapcsolódás:* Petőfi *A helység kalapácsa* is komikus eposz ([[ir-petofi]])."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Csokonait egyetlen stílusirányzathoz kötni (pl. „rokokó költő”).",
+      "fix": "Csokonai a **stílusszintézis** költője: rokokó, szentimentalizmus, klasszicizmus és népiesség keveredik nála – sokszor egy versen belül is. Mindig a konkrét versszak, kép alapján döntsd el, melyik jegy érvényesül."
+    },
+    {
+      "mistake": "A Lilla-versek megjelenését Csokonai életére tenni.",
+      "fix": "A *Lilla. Érzékeny dalok III könyvben* kötet csak a költő **halála után, 1805-ben** jelent meg Nagyváradon (ugyanekkor az *Ódák két könyvben* is)."
+    },
+    {
+      "mistake": "Lillát kitalált múzsának tekinteni.",
+      "fix": "Lilla valós személy: **Vajda Juliánna**, egy komáromi kereskedő lánya. Csokonai 1797 nyarán ismerte meg; kapcsolatuk kb. kilenc hónapig tartott, majd a lányt máshoz adták férjhez."
+    },
+    {
+      "mistake": "A szentimentalizmust és a romantikát összekeverni.",
+      "fix": "A **szentimentalizmus** a felvilágosodás korának érzelmes irányzata (18. század második fele); a **romantika** a 19. század első felének önálló korstílusa ([[ir-romantika]]). Csokonai a felvilágosodás költője, nem romantikus."
+    },
+    {
+      "mistake": "A felvilágosodást csak „francia” jelenségnek tekinteni.",
+      "fix": "A magyar felvilágosodásnak több iránya volt: a francia mintát követők (Bessenyei György és a testőrírók), a klasszicista, antik formákat követő költők és a népies-hagyományőrző írók. Csokonai mindegyikkel érintkezik."
+    }
+  ],
+  "summary": [
+    "A magyar felvilágosodás kezdetét hagyományosan 1772-re, Bessenyei György fellépésére teszik; a korszak kb. 1825-ig tart.",
+    "A korszak fő törekvései: a magyar nyelv és irodalom megújítása (nyelvújítás, Kazinczy Ferenc), az értelem és a tudomány tisztelete, a társadalmi igazságtalanság bírálata.",
+    "Csokonai Vitéz Mihály (1773–1805) Debrecenben született és halt meg; a Debreceni Kollégiumból 1795-ben bizonyítvány nélkül eltávolították.",
+    "Csokonai a stílusszintézis költője: verseiben rokokó, szentimentalizmus, klasszicizmus és népiesség ötvöződik.",
+    "A Lilla-szerelem (Vajda Juliánna, 1797) ihlette verseket a *Lilla. Érzékeny dalok III könyvben* (1805) gyűjtötte össze; *A Reményhez* a csalódás és a lemondás verse.",
+    "Gondolati verseiben (*Az estve*, *Konstancinápoly*, *Halotti versek*) a felvilágosodás eszméi szólalnak meg: Rousseau hatása, a vallási türelmetlenség bírálata, a lélek halhatatlanságának kérdése.",
+    "A *Dorottya* (1804) komikus eposz, amely az eposzi kellékekkel egy farsangi bált parodizál.",
+    "Csokonai pályája a magány, a szegénység és a meg nem értettség felé vezetett; *A tihanyi Ekhóhoz* a szentimentális magány-líra kiemelkedő darabja."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik évet tekintik hagyományosan a magyar felvilágosodás kezdetének?",
+        "options": [
+          "1711",
+          "1795",
+          "1772",
+          "1825"
+        ],
+        "answer": 2,
+        "explain": "1772-ben jelent meg Bessenyei György *Ágis tragédiája*; ezt az évet tekintik a magyar felvilágosodás irodalmi kezdetének."
+      },
+      {
+        "q": "Ki volt Csokonai Lillája?",
+        "options": [
+          "Vajda Juliánna",
+          "Szendrey Júlia",
+          "Losonczy Anna",
+          "Dukai Takách Judit"
+        ],
+        "answer": 0,
+        "explain": "Lilla Vajda Juliánna, egy komáromi kereskedő lánya. Losonczy Anna Balassi Júliája, Szendrey Júlia Petőfi felesége."
+      },
+      {
+        "q": "Mi a *Dorottya* műfaja?",
+        "options": [
+          "elbeszélő költemény",
+          "verses vígjáték",
+          "hősi eposz",
+          "komikus eposz"
+        ],
+        "answer": 3,
+        "explain": "A *Dorottya* az eposzi kellékeket egy jelentéktelen tárgyra (farsangi bál, férjhez menni vágyó hölgyek) alkalmazza: komikus eposz."
+      },
+      {
+        "q": "Melyik korstílus jellemzője a kicsinyítés, a virágos kert, a játékos, dallamos könnyedség?",
+        "options": [
+          "klasszicizmus",
+          "rokokó",
+          "szentimentalizmus",
+          "barokk"
+        ],
+        "answer": 1,
+        "explain": "Ezek a rokokó jegyei. A klasszicizmus a harmóniát és az antik mintát, a szentimentalizmus a fájdalmat és a magányt, a barokk a monumentalitást és a hatáskeltést kedveli."
+      },
+      {
+        "q": "Melyik gondolkodó hatása érződik *Az estve* társadalombírálatán?",
+        "options": [
+          "Voltaire",
+          "Kant",
+          "Descartes",
+          "Rousseau"
+        ],
+        "answer": 3,
+        "explain": "Rousseau szerint az ember a természeti állapotban szabad és egyenlő volt; a magántulajdon és a civilizáció tette boldogtalanná – ez *Az estve* második részének gondolata."
+      },
+      {
+        "q": "Mikor jelent meg a *Lilla. Érzékeny dalok III könyvben*?",
+        "options": [
+          "1805-ben, Nagyváradon, halála után",
+          "1797-ben, Komáromban, a szakítás előtt",
+          "1799-ben, Csurgón, diákjai segítségével",
+          "1802-ben, Debrecenben, a tűzvész előtt"
+        ],
+        "answer": 0,
+        "explain": "A kötet Csokonai halála (1805. január 28.) után, 1805-ben jelent meg Nagyváradon."
+      },
+      {
+        "q": "Melyik vers a szentimentális magány-líra jellemző példája?",
+        "options": [
+          "*Szerelemdal a csikóbőrös kulacshoz*",
+          "*Konstancinápoly*",
+          "*A tihanyi Ekhóhoz*",
+          "*Dorottya*"
+        ],
+        "answer": 2,
+        "explain": "*A tihanyi Ekhóhoz* beszélője elhagyatott, magányos lélek, aki a természethez (a tihanyi visszhanghoz) fordul fájdalmával – tipikus szentimentális helyzet. A *Szerelemdal…* humoros-népies bordal."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a korstílust a jellemző jegyével!\n\nKorstílusok: klasszicizmus, szentimentalizmus, rokokó, népiesség.\n\nJegyek: a) magány, fájdalom, menekülés a vadregényes természetbe; b) antik minták, harmónia, időmértékes verselés; c) kicsinyítés, virágok, játékos, dallamos könnyedség; d) népdalszerű forma, humor, hétköznapi tárgyak.",
+        "hints": [
+          "Gondolj Csokonai egy-egy versére: *A tihanyi Ekhóhoz*, *A Reményhez* 2. versszaka, *Szerelemdal a csikóbőrös kulacshoz*.",
+          "Az antik minta mindig a klasszicizmusra utal."
+        ],
+        "solution": "- klasszicizmus – b)\n- szentimentalizmus – a)\n- rokokó – c)\n- népiesség – d)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe Csokonai életének eseményeit: a) a *Diétai Magyar Múzsa* kiadása Pozsonyban; b) eltávolítás a Debreceni Kollégiumból; c) megismerkedés Lillával Komáromban; d) a *Dorottya* megjelenése; e) a Lilla-kötet megjelenése.",
+        "hints": [
+          "Két esemény 1795–1796-os, egy 1797-es.",
+          "A Lilla-kötet posztumusz, vagyis a halála után jelent meg."
+        ],
+        "solution": "b) 1795 (eltávolítás a kollégiumból) → a) 1796 ősze (*Diétai Magyar Múzsa*, Pozsony) → c) 1797 nyara (Lilla, Komárom) → d) 1804 (*Dorottya*) → e) 1805 (*Lilla. Érzékeny dalok III könyvben*, Nagyvárad)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban *A Reményhez* szerkezetét és idősíkjait!",
+        "hints": [
+          "Melyik versszak szól a múltról, melyik a jelenről?",
+          "Figyeld a keretet: mit tesz a beszélő az 1. és a 4. versszakban a Reménnyel?"
+        ],
+        "solution": "**Mintamegoldás:** *A Reményhez* négy, egyenként tizenhat soros versszakból áll. Az első versszak megszólítja és jellemzi a Reményt: „csalfa, vak” isteni tünemény, akit a boldogtalanok teremtenek maguknak. A második versszak a múltba tekint: a Remény egykor virágos kertet, patakokat és Lilla szívét ígérte és adta meg. A harmadik versszak a jelen pusztulását mutatja: a rózsák elhervadtak, a források kiszáradtak, az öröm téli bánattá vált. A negyedik versszak búcsú: a beszélő elköszön a Reménytől, az álmoktól és Lillától, a teste már a föld felé húz. A vers így keretes (megszólítás – búcsú), belül a múlt és jelen ellentétére épül. A múlt képei rokokósak, a jelen hangja szentimentális, a megszólítás klasszicista – ez a stílusszintézis."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze *Az estve* és a *Dorottya* felvilágosodás kori társadalombírálatát! (6–8 mondat)",
+        "hints": [
+          "Melyik mű komoly, gondolati, és melyik nevettet?",
+          "Mit bírál az egyik (tulajdon, egyenlőtlenség) és mit a másik (divat, felszínesség)?"
+        ],
+        "solution": "**Mintamegoldás:** Mindkét mű a felvilágosodás szellemében bírálja kora társadalmát, de más hangnemben. *Az estve* gondolati költemény: az esti táj idilljéből jut el a társadalom igazságtalanságának kimondásáig. Rousseau nyomán a magántulajdont és az egyenlőtlenséget teszi felelőssé az ember boldogtalanságáért. Hangja komoly, elégikus és felháborodott. A *Dorottya* komikus eposz: a nemesi társaság farsangi mulatságát mutatja be az eposz fennkölt kellékeivel. A nevetés célpontja a divatmajmolás, a hiúság, a felszínesség. Az egyik tehát érvel és vádol, a másik parodizál – de mindkettő az értelem és a természetesség nevében szól."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat:** *Szerelem és csalódás Csokonai Vitéz Mihály Lilla-verseiben* (*Tartózkodó kérelem*, *A Reményhez*). Készíts kb. 10 pontos vázlatot, jelöld a memoritert is!",
+        "hints": [
+          "Kezdd a felvilágosodással és a stílusirányzatokkal; említsd a Lilla-szerelem életrajzi hátterét (1797, Komárom).",
+          "A *Tartózkodó kérelem* a szerelem kezdetének, *A Reményhez* a csalódásnak a verse.",
+          "Zárd kitekintéssel: Balassi Júlia-versei vagy Petőfi hitvesi lírája."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: a magyar felvilágosodás (1772–1825), stílusirányzatai: klasszicizmus, szentimentalizmus, rokokó.\n2. Csokonai (1773–1805) mint a stílusszintézis költője.\n3. Életrajzi háttér: Komárom, 1797 nyara – Vajda Juliánna (Lilla); kb. kilenc hónapos kapcsolat, majd a lányt máshoz adják.\n4. A Lilla-kötet: *Lilla. Érzékeny dalok III könyvben* (Nagyvárad, 1805, posztumusz) – a szerelem története a reménytől a lemondásig.\n5. *Tartózkodó kérelem*: a szerelmes beszélő udvarló, gáláns kérése; virágmetafora (tulipánt), rokokó játékosság, rövid, dallamos sorok.\n6. **Memoriter:** a *Tartózkodó kérelem* (teljes vers) vagy *A Reményhez* első versszaka.\n7. *A Reményhez*: négy versszak, keret (megszólítás – búcsú), múlt (virágos kert, Lilla) – jelen (hervadás, tél) ellentét.\n8. Stílusszintézis a versben: klasszicista megszólítás, rokokó képek, szentimentális fájdalom.\n9. Összevetés: a kezdeti remény és játékosság → csalódás, lemondás, halálsejtelem.\n10. Kitekintés: Balassi Júlia-versei ([[ir-regi-magyar]]) vagy Petőfi hitvesi lírája ([[ir-petofi]]).\n\n*Értékelés:* szövegismeret (konkrét képek), fogalomhasználat (rokokó, szentimentalizmus, stílusszintézis), logikus felépítés. Lásd: [[sz-szobeli]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmező vázlat:** Írj kb. 8 pontos vázlatot egy dolgozathoz *A tihanyi Ekhóhoz* című versről! Szempont: *a magány és a természet kapcsolata*.",
+        "hints": [
+          "Ki a beszélő, kihez szól, és miért? (a visszhang mint egyetlen „társ”)",
+          "Gyűjtsd össze, kik fordultak el tőle (barátok, Lilla), és hová vágyik (barlang, remetelak).",
+          "Melyik korstílus jellemzője a társadalomból a természetbe menekülés?"
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Tézis: *A tihanyi Ekhóhoz* a szentimentális magány-líra jellemző darabja: a társadalomtól elhagyott ember a természetben keres menedéket és megértést.\n2. A beszédhelyzet: a magányos beszélő a tihanyi visszhanghoz fordul, és azt kéri, ismételje el panaszát – a természet az egyetlen hallgatója.\n3. A tájkép: holdfényes sziklák, kövek, a tó és a dombok – vadregényes, éjszakai táj, amely a lelkiállapotot tükrözi.\n4. A magány okai: a barátok elfordultak, mások kerülik; Lilla is „a szokásnak meghódolt” (társadalombírálat).\n5. A menekülés vágya: barlang, remeteség a vadonban, ahol szabadon élhet és meghalhat.\n6. Korstílus: szentimentalizmus (érzékeny lélek a világgal szemben, Rousseau-i természetkultusz).\n7. Forma: rövid, rímes, dallamos sorok – a fájdalom zeneisége.\n8. Összegzés és kitekintés: a magány motívuma később Berzsenyinél ([[ir-berzsenyi-kolcsey]]) és a romantikában ([[ir-romantika]]) is központi. Lásd: [[sz-muertelmezo-lira]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "A **felvilágosodás** a 18. századi Európa szellemi mozgalma (Voltaire, Rousseau, Diderot – lásd [[ir-vilag-kozepkor-felvilagosodas]]). Magyarországon a korszakot hagyományosan **1772**-től számítják: ekkor jelent meg **Bessenyei György** *Ágis tragédiája* és első művei; Bessenyei a bécsi magyar testőrség tisztje volt, körülötte szerveződtek a francia mintát követő *testőrírók*. A korszak kb. **1825**-ig tart.\n\n**Fő irányok:**\n\n- *francia orientációjú* írók (Bessenyei és köre): a felvilágosodás eszméinek terjesztése;\n- *klasszicista* költők: antik formák, időmértékes verselés;\n- *népies-hagyományőrző* írók (pl. Gvadányi József, Dugonics András).\n\n**Kazinczy Ferenc** (1759–1831) a korszak irodalmi életének szervezője és a **nyelvújítás** vezéralakja. A **Martinovics-féle mozgalom** leverése után 1794-ben letartóztatták, 1801-ig raboskodott. 1811-ben jelent meg *Tövisek és virágok* című epigrammagyűjteménye. Batsányi János (*A franciaországi változásokra*, 1789) a forradalom lelkesítő hangját hozta. Prózában Kármán József *Fanni hagyományai* (1794) a szentimentalizmus fontos műve.\n\n**Stílusirányzatok:** klasszicizmus, szentimentalizmus, rokokó – a késő barokk hagyományai mellett. Csokonai ezeket egyszerre használja. A korszak folytatói: Berzsenyi és Kölcsey ([[ir-berzsenyi-kolcsey]]).",
+    "career": "- **1773. november 17.:** születik Debrecenben.\n- **1788-tól** a Debreceni Református Kollégium felső tagozatán tanul; tehetsége korán feltűnik, **1794** tavaszán nyilvános tanítóvá (a poétaosztály tanítójává) választják.\n- **1794. december:** fegyelmi eljárás indul ellene; **1795 nyarán** bizonyítvány nélkül eltávolítják a kollégiumból.\n- **1795–1796:** Sárospatakon jogot tanul (rendszertelenül).\n- **1796. november 1.:** Pozsonyban, az országgyűlés idején megindítja a *Diétai Magyar Múzsa* című verses lapot (11 szám jelent meg).\n- **1797 nyara:** Komáromban megismeri **Vajda Juliánnát (Lillát)**; a kapcsolat kb. kilenc hónapig tart, a lányt máshoz adják férjhez. A Lilla-élmény verseinek fő ihletője.\n- **1799:** helyettes tanár Csurgón; diákjaival előadják vígjátékait (*Cultura*, *Karnyóné*).\n- **1802. június 11.:** a debreceni tűzvészben leég a háza.\n- **1804:** megjelenik a *Dorottya*; Nagyváradon Rhédey Lajosné temetésére megírja a *Halotti verseket* (április 15.).\n- **1805. január 28.:** Debrecenben hal meg tüdőgyulladásban (Nagyváradon betegedett meg), 31 évesen.\n- **1805:** halála után megjelenik Nagyváradon a *Lilla. Érzékeny dalok III könyvben* és az *Ódák két könyvben*.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Stílusszintézis:** rokokó (játékos kert- és virágképek), szentimentalizmus (fájdalom, magány, természet), klasszicizmus (antik formák, megszólított elvont fogalmak), népiesség (népdalszerű és humoros versek). Az irányzatok gyakran egy versen belül váltják egymást.\n- **Szerelmi líra:** a Lilla-kötet a szerelem története – a gáláns udvarlástól (*Tartózkodó kérelem*) a csalódásig és a lemondásig (*A Reményhez*). A virág- és kertmetaforák a boldogság, a hervadás és a tél a veszteség képei.\n- **Gondolati líra:** a felvilágosodás eszméi. *Az estve*: Rousseau hatása, a természet egyenlősége és a társadalom igazságtalansága. *Konstancinápoly*: a vallási türelmetlenség és a babona bírálata. *Halotti versek*: a halál és a lélek halhatatlanságának filozófiai kérdése.\n- **Magány és természet:** *A tihanyi Ekhóhoz* és *A Magánossághoz*: az elhagyott, meg nem értett ember a természetben keres menedéket.\n- **Humor és népiesség:** *Dorottya* (komikus eposz), *Szerelemdal a csikóbőrös kulacshoz* (humoros bordal), vígjátékai (*Karnyóné*).\n- **Forma:** a magyar verselés egyik legnagyobb mestere; időmértékes és ütemhangsúlyos formákat is használt, dalaiban rendkívüli a zeneiség.",
+    "motifs": [
+      "remény és csalódás",
+      "Lilla, szerelem",
+      "kert, virág, rózsa, tulipán",
+      "hervadás, tél",
+      "magány, visszhang",
+      "természet és civilizáció",
+      "este, holdfény",
+      "bor, kulacs (humor)",
+      "halál és halhatatlanság",
+      "farsang, bál (Dorottya)"
+    ],
+    "connections": "- **Balassi Bálint** Júlia-versei és Csokonai Lilla-versei: a magyar szerelmi líra két régi csúcsa, a szóbeli tételekben gyakori összevetés ([[ir-regi-magyar]]).\n- **Petőfi** *A helység kalapácsa* Csokonai *Dorottyá*jának komikus eposzi hagyományát folytatja ([[ir-petofi]]).\n- **Berzsenyi** és **Kölcsey** a felvilágosodás és a klasszicizmus örökösei; Kölcsey 1817-ben szigorú kritikát írt Csokonairól is ([[ir-berzsenyi-kolcsey]]).\n- Világirodalmi háttér: Rousseau, Goethe *Werther*e (szentimentalizmus), Voltaire ([[ir-vilag-kozepkor-felvilagosodas]]).\n- Témakifejtő esszéhez: szerelmi líra (Balassi – Csokonai – Petőfi – Ady), magány (Csokonai – Berzsenyi – Vörösmarty). Lásd [[sz-temakifejto-motivum]].",
+    "authors": [
+      "csokonai-vitez-mihaly",
+      "kazinczy-ferenc"
+    ],
+    "works": [
+      "csokonai-vitez-mihaly--a-remenyhez",
+      "csokonai-vitez-mihaly--tartozkodo-kerelem",
+      "csokonai-vitez-mihaly--az-estve",
+      "csokonai-vitez-mihaly--a-tihanyi-ekhohoz",
+      "csokonai-vitez-mihaly--dorottya",
+      "csokonai-vitez-mihaly--konstancinapoly",
+      "csokonai-vitez-mihaly--szerelemdal-a-csikoboros-kulacshoz",
+      "kazinczy-ferenc--tovisek-es-viragok"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Csokonai Vitéz Mihály születése és halála",
+      "back": "1773. november 17., Debrecen – 1805. január 28., Debrecen"
+    },
+    {
+      "kind": "korszak",
+      "front": "A magyar felvilágosodás kezdete és vége",
+      "back": "1772 (Bessenyei György: *Ágis tragédiája*) – kb. 1825"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Stílusszintézis",
+      "back": "Több korstílus (Csokonainál: rokokó, szentimentalizmus, klasszicizmus, népiesség) ötvözése egy életművön vagy versen belül"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Rokokó",
+      "back": "Könnyed, játékos, díszítő stílus: kicsinyítés, kert, virág, gáláns szerelem, dallamosság"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szentimentalizmus",
+      "back": "Érzelmes irányzat: fájdalom, magány, természetrajongás; pl. Goethe: *Werther* (1774), Csokonai: *A tihanyi Ekhóhoz*"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Lilla",
+      "back": "Vajda Juliánna, komáromi kereskedőlány; Csokonai 1797 nyarán ismerte meg"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Lilla. Érzékeny dalok III könyvben*",
+      "back": "Nagyvárad, 1805 – posztumusz kötet a Lilla-szerelem verseivel"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Dorottya* – műfaj, megjelenés",
+      "back": "Komikus eposz, 1804 (Nagyvárad); egy farsangi bál „hősi” paródiája"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az estve* – fő gondolat",
+      "back": "Esti tájleírás → társadalombírálat: a magántulajdon tette boldogtalanná az embert (Rousseau hatása)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Diétai Magyar Múzsa*",
+      "back": "Csokonai verses lapja, Pozsony, 1796. november 1-jétől (11 szám)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kazinczy Ferenc szerepe",
+      "back": "A nyelvújítás vezéralakja; 1794–1801 között a Martinovics-per miatt raboskodott; *Tövisek és virágok* (1811)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Csokonai Vitéz Mihály – Wikipédia (magyar)",
+      "url": "https://hu.wikipedia.org/wiki/Csokonai_Vitéz_Mihály"
+    },
+    {
+      "title": "Czigány Lóránt: A History of Hungarian Literature – Csokonai (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/14.html"
+    },
+    {
+      "title": "Csokonai Vitéz Mihály összes versei – tartalom (MEK)",
+      "url": "https://mek.oszk.hu/00600/00636/html/index.htm"
+    },
+    {
+      "title": "Csokonai összes versei – 1803 (A reményhez, A tihanyi ekhóhoz) (MEK)",
+      "url": "https://mek.oszk.hu/00600/00636/html/vs180302.htm"
+    },
+    {
+      "title": "Csokonai összes versei – 1803 (Tartózkodó kérelem) (MEK)",
+      "url": "https://mek.oszk.hu/00600/00636/html/vs180301.htm"
+    },
+    {
+      "title": "Csokonai összes versei – betűrendes jegyzék A–D és E–Z (MEK)",
+      "url": "https://mek.oszk.hu/00600/00636/html/vers_a-d.htm"
+    },
+    {
+      "title": "Britannica: Hungarian literature – The period of the Enlightenment",
+      "url": "https://www.britannica.com/art/Hungarian-literature/The-period-of-the-Enlightenment"
+    },
+    {
+      "title": "Ferenc Kazinczy – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_Kazinczy"
+    },
+    {
+      "title": "Csokonai Vitéz Mihály: Tartózkodó kérelem (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/Tart%C3%B3zkod%C3%B3_k%C3%A9relem"
+    },
+    {
+      "title": "Csokonai Vitéz Mihály: A Reményhez (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/A_Rem%C3%A9nyhez_(Csokonai)"
+    },
+    {
+      "title": "Csokonai Vitéz Mihály minden munkája – Versek (MEK)",
+      "url": "https://mek.oszk.hu/06300/06302/html/csokonai1.htm"
+    }
+  ],
+  "unverified": [
+    "A versek keltezése a MEK *Csokonai összes versei* kiadásának évszakaszai szerint szerepel (*A Reményhez*, *A tihanyi Ekhóhoz*, *Tartózkodó kérelem*: 1803; *Az estve*: 1792/1794 változat; *Konstancinápoly*: 1790/1794 változat); az első változatok pontos keletkezési ideje eltérhet.",
+    "A *testőrírók* elnevezés és a felvilágosodás három irányának hármas felosztása tankönyvi hagyomány; a Britannica a csoportokat leírja, de így nem nevezi meg őket.",
+    "*Az estve*, a *Konstancinápoly* és a *Dorottya* tartalmi összefoglalása saját szövegismeretből készült, a teljes szöveget nem olvastam újra."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "A magyar felvilágosodás kezdetét 1772-re, Bessenyei György fellépésére teszik; a korszak kb. 1825-ig tart.",
+    "Csokonai Vitéz Mihály (1773–1805) a stílusszintézis költője: verseiben rokokó, szentimentalizmus, klasszicizmus és népiesség keveredik.",
+    "A Lilla-versek (Vajda Juliánna) a szerelem történetét mutatják a játékos udvarlástól a csalódásig (*A Reményhez*).",
+    "Gondolati verseiben (*Az estve*, *Konstancinápoly*) a felvilágosodás eszméi szólalnak meg.",
+    "A *Dorottya* komikus eposz: az eposzi kellékekkel egy farsangi bált parodizál."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** memoriterfelismerés (2025 októberében a *Tartózkodó kérelem* sorait kellett sorba rakni), korstílusjegyek azonosítása, szerző–mű–műfaj párosítás.\n- **Szóbeli:** gyakran a Balassi–Csokonai szerelmi líra összevetése."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- 1773, Debrecen – 1805, Debrecen\n- 1797: Lilla = **Vajda Juliánna**\n- 1804: *Dorottya* (komikus eposz)\n- 1805: *Lilla. Érzékeny dalok III könyvben* – a költő halála után"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: A Reményhez",
+      "text": "> Főldiekkel játszó\n> Égi tűnemény,\n> Istenségnek látszó\n> Csalfa, vak Remény!\n— Csokonai Vitéz Mihály: A Reményhez (1803)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: egy irányzat",
+      "text": "Csokonai nem „rokokó költő”, hanem a **stílusszintézis** költője: rokokó, szentimentalizmus, klasszicizmus és népiesség keveredik nála – sokszor egy versen belül is."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "A Reményhez",
+      "author": "Csokonai Vitéz Mihály",
+      "authorDied": 1805,
+      "text": "Főldiekkel játszó\nÉgi tűnemény,\nIstenségnek látszó\nCsalfa, vak Remény!\nKit teremt magának\nA boldogtalan,\nS mint védangyalának,\nBókol úntalan.\nSíma száddal mit kecsegtetsz?\nMért nevetsz felém?\nKétes kedvet mért csepegtetsz\nMég most is belém?\nCsak maradj magadnak!\nBiztatóm valál;\nHittem szép szavadnak:\nMégis megcsalál.\n\nKertem nárcisokkal\nVégig űltetéd;\nCsörgő patakokkal\nFáim éltetéd;\nRám ezer virággal\nSzórtad a tavaszt\nS égi boldogsággal\nFűszerezted azt.\nGondolatim minden reggel,\nMint a fürge méh,\nRepkedtek a friss meleggel\nRózsáim felé.\nEgy híjját esmértem\nÖrömimnek még:\nLilla szívét kértem;\nS megadá az ég.\n\nJaj, de friss rózsáim\nElhervadtanak;\nForrásim, zőld fáim\nKiszáradtanak;\nTavaszom, vígságom\nTéli búra vált;\nRégi jó világom\nMéltatlanra szállt.\nÓh! csak Lillát hagytad volna\nCsak magát nekem:\nMost panaszra nem hajolna\nGyászos énekem.\nKarja közt a búkat\nElfelejteném,\nS a gyöngykoszorúkat\nNem irígyleném.\n\nHagyj el, óh Reménység!\nHagyj el engemet;\nMert ez a keménység\nÚgyis eltemet.\nÉrzem: e kétségbe\nVolt erőm elhágy,\nFáradt lelkem égbe,\nTestem főldbe vágy.\nNékem már a rét hímetlen,\nA mező kisűlt,\nA zengő liget kietlen,\nA nap éjre dűlt.\nBájoló lágy trillák!\nTarka képzetek!\nKedv! Remények! Lillák!\nIsten véletek!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Csokonai Vitéz Mihály összes versei (MEK 00636), eredeti helyesírással"
+    },
+    {
+      "title": "A tihanyi Ekhóhoz",
+      "author": "Csokonai Vitéz Mihály",
+      "authorDied": 1805,
+      "text": "Óh, Tihannak rijjadó leánya!\nSzállj ki szent hegyed közűl.\nÍm, kit a sors eddig annyit hánya,\nPartod ellenébe űl.\nItt a halvány holdnak fényén\nJajgat és sír elpusztúlt reményén\nEgy magános árva szív.\nEgy magános árva szív.\n\nMíg azok, kik bút, bajt nem szenvednek\nA boldogság karjain,\nVígadoznak a kies Fürednek\nKútfején és partjain;\nAddig én itt sírva sírok.\nÉs te, Nimfa! amit én nem bírok,\nVerd ki zengő bérceden.\nVerd ki zengő bérceden.\n\nZordon erők, durva bércek, szírtok!\nHarsogjátok jajjaim!\nTik talám több érezéssel bírtok,\nMintsem embertársaim,\nKik keblekből számkivetnek\nÉs magok közt csúfra emlegetnek\nEgy szegény boldogtalant.\nEgy szegény boldogtalant.\n\nAkik hajdan jó barátim voltak\nMég felkőltek ellenem,\nŰldözőim pártjához hajoltak:\nÓh! miket kell érzenem,\nAmidőn már ők is végre\nÚgy rohannak rám, mint ellenségre,\nBár hozzájok hív valék.\nBár hozzájok hív valék.\n\nNincsen, aki lelkem vígasztalja,\nOly barátim nincsenek;\nVállat rándít, aki sorsom hallja;\nMár elhagytak mindenek.\nNincsen szív az emberekbe:\nHadd öntsem ki hát vaskebletekbe\nSzívem bús panasszait.\nSzívem bús panasszait.\n\nLilla is, ki bennem a reménynek\nMég egy élesztője volt,\nJaj, Lillám is a tiran törvénynek\nS a szokásnak meghódolt.\nHogy vagy most te, áldott lélek?\nÉn ugyan már elhagyatva élek\nA tenger kínok között.\nA tenger kínok között.\n\nÓh, van-é még egy erémi szállás,\nRégi barlang, szent fedél,\nMelyben egy bőlcs csendes nyugtot, hálást\nE setét hegyekben lél?\nHol csak egy kő lenne párna,\nHol sem ember, sem madár nem járna,\nMely megháborítana.\nMely megháborítana.\n\nAbban, gondolom, hogy semmi jussal\nEllenkezni nem fogok,\nHogyha én egy megvetett virtussal\nItt egy kőben helyt fogok,\nS e szigetnek egy szögében,\nMint egy Russzó Ermenonvillében,\nEmber és polgár leszek.\nEmber és polgár leszek.\n\nItt tanúlom rejtek érdememmel\nÉbresztgetni lelkemet.\nA természet majd az értrelemmel\nBőlcsebbé tesz engemet.\nTávol itt, egy más világban,\nEgy nem esmért szent magánosságban\nKönnyezem le napjaim.\nKönnyezem le napjaim.\n\nItt halok meg. E setét erdőben\nA szomszéd pór eltemet.\nMajd talám a boldogabb időben\nFellelik sírhelyemet:\nS amely fának sátorában\nÁll egyűgyű sírhalmom magában,\nSzent lesz tisztelt hamvamért.\nSzent lesz tisztelt hamvamért.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Csokonai Vitéz Mihály összes versei (MEK 00636), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Csokonai Vitéz Mihály: A Reményhez",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Csokonai Vitéz Mihály* A Reményhez *című versét! Mutassa be a megszólított Remény alakját, a vers szerkezetét és hangulati változásait, és fogalmazza meg véleményét a zárlatról!*\n\nA remény segít túlélni a nehéz időket, de csalódást is okozhat, ha nem teljesül. Csokonai Vitéz Mihály *A Reményhez* című verse a Lilla-szerelem kudarca után született, és a reménnyel való leszámolás verse. Tézisem az, hogy a költemény a Remény megszólításával a boldogság felidézésétől a teljes kiábrándulásig vezet, és a természet képeivel érzékelteti a lírai én belső változását.\n\nA vers első versszaka a Remény megszólítása. A Remény „Égi tűnemény”, „Istenségnek látszó / Csalfa, vak Remény”. A jelzők ellentmondásosak: a remény isteninek tűnik, de valójában csalóka és vak. A beszélő számonkéri: „Síma száddal mit kecsegtetsz?” A versszak zárlata kimondja a csalódást: „Hittem szép szavadnak: / Mégis megcsalál.” A megszólítás tehát már az elején vádló hangú, a vers a csalódás utáni helyzetből szól.\n\nA második versszak a múlt boldogságát idézi fel. A Remény a lírai én kertjét „nárcisokkal” ültette be, a fákat „Csörgő patakokkal” éltette, és „Rám ezer virággal / Szórtad a tavaszt”. A kert és a tavasz képei a rokokó költészet kedvelt motívumai, és a boldog, könnyed életet jelképezik. A boldogság csúcsa a szerelem: „Lilla szívét kértem; / S megadá az ég.” A rövid, dallamos sorok és a játékos rímek a felhőtlen örömet érzékeltetik.\n\nA harmadik versszakban fordulat következik: „Jaj, de friss rózsáim / Elhervadtanak”. A kert elpusztul, a források kiszáradnak, a tavasz „Téli búra vált”. A természet képei most a veszteséget fejezik ki. A lírai én azt kéri, bárcsak Lillát meghagyta volna neki a sors, mert akkor elviselné a többi csapást. A szerelem elvesztése tehát az egész világ elvesztése.\n\nA vers formai felépítése különösen gondos. A négy versszak mindegyike tizenhat sorból áll, és két különböző hosszúságú sorfajta váltakozik: rövid, hat- és ötszótagos sorok, valamint hosszabb, nyolcszótagos sorok. A vers dallamos, szinte énekelhető. A rímek keresztrímek, és a rövid sorok játékos, könnyed hangulatot teremtenek. A forma tehát a rokokó ízlését követi, a tartalom azonban a szentimentalizmus fájdalmas érzésvilágát fejezi ki. A szerkezet is tudatos: az első és a negyedik versszak a jelenben szól a Reményhez, a második és a harmadik a múlt boldogságát és annak elvesztését állítja szembe. Ez a tükörszerű elrendezés a keretes szerkezetre emlékeztet, és kiemeli a vers középpontjában álló ellentétet, a boldogság és a veszteség szembenállását.\n\nA negyedik versszak a búcsú. A beszélő elküldi a Reményt („Hagyj el, óh Reménység!”), mert érzi, hogy ereje elhagyja, és „Fáradt lelkem égbe, / Testem főldbe vágy”. A természet ekkor már teljesen kihalt: „A nap éjre dűlt.” A zárlat felkiáltásai („Kedv! Remények! Lillák! / Isten véletek!”) a lezárt múlt felé szólnak. Véleményem szerint a zárlat azért megrendítő, mert a vers könnyed, dallamos formája megmarad, a tartalma azonban a halálvágyig jut. Ez a feszültség a forma szépsége és a tartalom fájdalma között teszi a verset Csokonai egyik legszemélyesebb költeményévé. A vers azt is megmutatja, hogy Csokonai a személyes fájdalmat nem nyers panaszként, hanem gondosan megformált műalkotásként fejezte ki. Ez a fegyelem teszi a csalódás élményét általános érvényűvé, így a mai olvasó is magára ismerhet a reményeiben csalatkozott lírai énben. Számomra a vers legszebb része a zárlat felkiáltássora, mert néhány szóban sűríti össze mindazt, amit a lírai én elveszített."
+    },
+    {
+      "title": "Stílusirányzatok találkozása Csokonai Vitéz Mihály lírájában",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan keverednek a különböző stílusirányzatok Csokonai Vitéz Mihály költészetében! Elemzését legalább három műre alapozza!*\n\nCsokonai Vitéz Mihály a magyar felvilágosodás legsokoldalúbb költője volt. Életművében a korszak szinte minden stílusirányzata megtalálható: a rokokó, a szentimentalizmus, a klasszicizmus és a népiesség. Tézisem az, hogy Csokonai a stílusokat nem egymás mellé rakja, hanem egy-egy versen belül is ötvözi, és ezt a stílusszintézist saját élethelyzete, a szerelmi csalódás és a magány élménye teszi személyessé. Ezt *A Reményhez*, *A tihanyi Ekhóhoz* és a *Dorottya* alapján mutatom be.\n\n*A Reményhez* a Lilla-szerelem kudarcáról szól. A vers formája és képi világa a rokokóból ered: rövid, dallamos sorok, kert, virágok, „friss rózsáim”, „Bájoló lágy trillák”. A rokokó játékossága azonban szentimentális tartalommal telik meg: a lírai én a reménnyel való leszámolás után már csak a halált várja („Testem főldbe vágy”). A vers tehát rokokó formában szentimentális érzést fejez ki, és ez a kettősség adja különleges hatását.\n\n*A tihanyi Ekhóhoz* a szentimentalizmus jellegzetes darabja. A lírai én a Balaton partján, a tihanyi visszhangot szólítja meg, és neki panaszolja el sorsát: a magányt, a csalódást, a megértés hiányát. A természet itt nem díszlet, hanem társ, aki egyedül hallgatja meg a szenvedő embert. A vers a magányos, érzékeny lélek érzéseit állítja középpontba, ami a szentimentalizmus legfontosabb vonása. A természet és a lélek összhangja a romantika felé is mutat.\n\nA *Dorottya* (1804) egészen más hangot üt meg: komikus eposz, amely egy farsangi bált ír le a hősi eposz kellékeivel. Az eposzi kellékek (invokáció, seregszemle, csodás elemek) egy hétköznapi, nevetséges eseményre vonatkoznak, és ez az ellentét adja a humort. A műben a klasszicizmus formai fegyelme a felvilágosodás társadalombíráló szemléletével és a népi élet képeivel keveredik. Csokonai itt a nemesi társaság hiúságát és a régi szokások merevségét gúnyolja.\n\nA stílusszintézis Csokonai életrajzával is összefügg. A debreceni kollégiumból eltávolított, állás és biztos megélhetés nélkül maradt költő sokat vándorolt, és a különböző társadalmi közegek különböző hangokat kínáltak neki. A pozsonyi országgyűlés idején a nemesi közönségnek írt, Komáromban Lilla szerelme ihlette, a Dunántúlon a természet és a magány lett társa. A népköltészet ismerete a népies hangot, a felvilágosodás eszméi a gondolati líra igényét adták meg. Csokonai olvasta a kor európai irodalmát, és a nyugati mintákat a magyar nyelv lehetőségeihez igazította. Különösen fontos, hogy nyelvében is ötvözte a választékos, irodalmi szókincset a népies, hétköznapi kifejezésekkel. Ez a nyelvi gazdagság teszi lehetővé, hogy ugyanaz a költő a rokokó finomságát és a komikus eposz harsány humorát egyaránt hitelesen szólaltassa meg.\n\nA három mű összevetéséből kiderül, hogy Csokonai stílusszintézise a téma és a hangulat szerint változik. A szerelmi lírában a rokokó és a szentimentalizmus, a természetversekben a szentimentalizmus, a komikus eposzban a klasszicizmus és a népiesség kerül előtérbe. Véleményem szerint ez a sokszínűség teszi Csokonait a korszak legmodernebb költőjévé: nem egy irányzat szabályait követte, hanem azt a hangot kereste, amely a legjobban kifejezte, amit mondani akart. Csokonai életműve ezért a magyar felvilágosodás irodalmának összefoglalása és egyben túllépése is: az ő verseiben készül elő az a személyes, érzelemgazdag líra, amely a romantikában teljesedik ki. Véleményem szerint ezért érdemes Csokonait ma is olvasni: verseiben egy keresgélő, kísérletező, minden hangot kipróbáló költő szól hozzánk. A stílusok sokfélesége nála nem következetlenség, hanem gazdagság."
+    }
+  ]
+}

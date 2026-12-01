@@ -1,0 +1,152 @@
+{
+ "id": "ir-ady",
+ "goals": [
+  "Párosítod Ady fő köteteit és kulcsverseit a témakörökkel (ars poetica, magyarság, szerelem, Isten, háború).",
+  "Megkülönbözteted a Léda- és a Csinszka-verseket a szerelemfelfogás és a kötetek alapján.",
+  "Megnevezed egy Ady-vers központi szimbólumát, és legalább két jelentésrétegét kifejted.",
+  "Elmondod szóban egy Ady-tétel vázlatát: életrajzi keret, témakör, két vers részletesen, memoriter.",
+  "Összekapcsolod Adyt Petőfivel, Babitscsal és József Attilával egy témakifejtő esszében."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi teremtett a lecke szerint közvetlen kapcsolatot Ady és a francia modernség között?",
+   "options": [
+    "a debreceni jogi tanulmányai",
+    "a zilahi kollégiumi évei",
+    "többszöri párizsi útjai",
+    "a nagyváradi Holnap antológia"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint Ady 1904-től többször járt Párizsban, és ez kötötte közvetlenül a francia szimbolizmushoz.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mit vetett Ady szemére a konzervatív kritika?",
+   "options": [
+    "érthetetlennek és hazafiatlannak tartotta",
+    "túl népiesnek, régiesnek és unalmasnak tartotta",
+    "háborúpártinak és hazugnak tartotta",
+    "túl vallásosnak és szelídnek tartotta"
+   ],
+   "answer": 0,
+   "explain": "Ady körül éles viták folytak: a konzervatív kritika verseit érthetetlennek, őt magát hazafiatlannak tartotta.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik állítás mutatja jól, mitől szimbólum az ugar?",
+   "options": [
+    "csak egy elhagyott, parlagon hagyott dűlő neve",
+    "a Hortobágy másik, régies neve",
+    "Léda egyik beceneve",
+    "egyszerre föld, ország és lélek"
+   ],
+   "answer": 3,
+   "explain": "A szimbólum fogalmi része nincs kimondva, ezért több jelentést hordoz: az ugar föld, elmaradott ország és műveletlen lélek is.",
+   "basis": "concepts[1]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit tegyél a módszer szerint, miután megtaláltad a vers központi szimbólumát?",
+   "options": [
+    "keress hozzá egy érdekes életrajzi pletykát a költőről",
+    "írd le a szó szerinti és 2–3 átvitt jelentését",
+    "cseréld le egy egyszerű hasonlatra",
+    "jegyezd fel csak az előfordulás helyét"
+   ],
+   "answer": 1,
+   "explain": "A módszer 2. lépése: a központi szimbólum szó szerinti jelentése után 2–3 átvitt jelentést is meg kell nevezni.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi a helyes sorrend egy Ady-tétel szóbeli felépítésénél?",
+   "options": [
+    "memoriter → életrajz → 2 vers → témakör",
+    "életrajz → témakör → 2 vers → memoriter",
+    "2 vers → memoriter → témakör → életrajz",
+    "témakör → memoriter → életrajz → 2 vers"
+   ],
+   "answer": 1,
+   "explain": "A lecke a szóbelihez négy lépést ajánl: rövid életrajzi keret, a témakör helye a pályán, két vers részletesen, végül memoriter és összegzés.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Az 1. példa tippje szerint mi segít eldönteni, hogy egy vers Léda- vagy Csinszka-vers?",
+   "options": [
+    "a vers hossza: rövid dal vagy hosszabb, ciklusos költemény",
+    "a cím: van-e benne női név vagy nincs",
+    "a rím: páros vagy keresztrímes a vers",
+    "a kötet: korai vagy kései kötetben jelent meg"
+   ],
+   "answer": 3,
+   "explain": "A tipp szerint figyelj a kötetre: a Léda-versek a korai, a Csinszka-versek a kései kötetekben vannak.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Milyen ellentétre épül A magyar Ugaron a 2. kidolgozott példa szerint?",
+   "options": [
+    "gazdag lehetőségű föld – műveletlenség",
+    "a szerelmes férfi és a fölényes, gőgös asszony",
+    "gyermekkori hit – felnőttkori kétely",
+    "háborús pusztulás – békés otthon"
+   ],
+   "answer": 0,
+   "explain": "A föld termékeny lenne, de senki sem műveli; ez a tehetség és a megújulás elfojtására utal.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Egy diák így ír: „az ugar Magyarország, és kész.” Mi a javítás?",
+   "options": [
+    "írd hozzá részletesen a Léda-viszony történetét",
+    "cseréld az ugart a héja szimbólumára",
+    "nevezz meg legalább két jelentésréteget",
+    "add meg a vers pontos keletkezési évét"
+   ],
+   "answer": 2,
+   "explain": "A szimbólum lényege a többértelműség, ezért legalább két réteget (táj – ország – lélek) kell megnevezni.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért hiba Ady istenes verseit hagyományos vallásos áhítatként tárgyalni?",
+   "options": [
+    "mert Ady sosem írt Istenről verset",
+    "mert ezek valójában mind Lédához írt szerelmes versek",
+    "mert ezek mind a háború alatt születtek",
+    "mert istenélménye kereső, ellentmondásos"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint Ady Isten-képe változó: hol gyermekkori emlék, hol a halál, hol a remény jelképe.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mely költőket ajánlja a lecke Ady mellé az éjszaka-motívum témakifejtő esszéjéhez?",
+   "options": [
+    "Petőfi Sándor és Vajda János",
+    "Babits és József Attila",
+    "Baudelaire és Verlaine",
+    "Petőfi és Baudelaire"
+   ],
+   "answer": 1,
+   "explain": "A kapcsolódások szerint az éjszaka-motívumhoz Ady, Babits Esti kérdése és József Attila hozható össze.",
+   "basis": "literature.connections"
+  }
+ ]
+}

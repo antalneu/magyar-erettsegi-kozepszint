@@ -1,0 +1,166 @@
+{
+ "id": "ir-drama-vilag",
+ "goals": [
+  "Elhelyezed az Antigonét, a Hamletet, a Tartuffe-öt, a Babaházat és a Cseresznyéskertet a saját kora színházában.",
+  "Megfogalmazod egy dráma alapkonfliktusát „X értéke ütközik Y értékével” formában.",
+  "Felismered és példával magyarázod a drámai fogalmakat (katarzis, kar, deus ex machina, jellemkomédia, analitikus szerkezet, szubtextus).",
+  "Értelmezel egy drámarészletet: hol tart a cselekmény, mit tud a néző és mit a szereplő.",
+  "Elmondod szóban egy világirodalmi drámatétel vázlatát a kor, a konfliktus, egy részlet és a mai kérdés mentén."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik jellemző illik az antik görög színházra?",
+   "options": [
+    "nők is játszottak, változtatható díszlettel",
+    "prózai, polgári darabokat adtak elő",
+    "csak férfiak játszottak, maszkban, karral",
+    "a földszinten állva nézték, Temze-parton"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a görög színházban csak férfiak játszottak, maszkban, legfeljebb három színész és a kar.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mi volt a klasszicista vígjáték célja Molière korában?",
+   "options": [
+    "a vallásos áhítat felkeltése a nézőben",
+    "a nézők megrendítése egy hős halálával",
+    "a polgári hétköznapok lélektani rajza",
+    "a nevetésen keresztül erkölcsi javítás"
+   ],
+   "answer": 3,
+   "explain": "A francia klasszicizmusban a vígjáték célja a nevetésen keresztül való erkölcsi javítás volt.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik példa illik a deus ex machina fogalmára?",
+   "options": [
+    "Hamlet monológja a létről és a halálról",
+    "a király tisztje a Tartuffe végén",
+    "a kar éneke az emberről",
+    "Nóra régi, titkos kölcsöne"
+   ],
+   "answer": 1,
+   "explain": "A deus ex machina kívülről érkező, váratlan megoldás; a lecke példája a király tisztje a Tartuffe végén.",
+   "basis": "concepts[7]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Honnan fakad a komikum egy jellemkomédiában?",
+   "options": [
+    "egy eltúlzott emberi tulajdonságból",
+    "véletlen félreértések hosszú sorozatából",
+    "a szereplők verekedéséből",
+    "egy isten váratlan megjelenéséből"
+   ],
+   "answer": 0,
+   "explain": "A jellemkomédia középpontjában egy eltúlzott tulajdonság megszállottja áll; a komikum a jellemből fakad, nem a véletlen helyzetekből.",
+   "basis": "concepts[9]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit vizsgálsz a módszer szerint, ha azt kérdezed: mit tud ekkor a néző és mit a szereplő?",
+   "options": [
+    "a katarzist",
+    "a szerzői utasítást",
+    "a drámai iróniát",
+    "a monológot"
+   ],
+   "answer": 2,
+   "explain": "A módszer 6. lépése a néző és a szereplő tudásának különbségét drámai iróniának nevezi.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi Iszméné szerepe az Antigonéban?",
+   "options": [
+    "óvatos, engedelmes alkat, Antigoné ellenpontja",
+    "Kreón felesége, aki a darab végén öngyilkos lesz",
+    "a jós, aki figyelmezteti Kreónt a bajra",
+    "Antigoné jegyese, aki kegyelmet kér neki"
+   ],
+   "answer": 0,
+   "explain": "Iszméné Antigoné húga, óvatos és engedelmes; a módszer a közvetítő alakok közé sorolja, az értelmezés Antigoné ellenpontjának nevezi.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi teszi Kreón álláspontját is érthetővé az 1. példa szerint?",
+   "options": [
+    "szereti Polüneikészt, de fél tőle, hogy feltámad",
+    "az istenek kifejezett parancsára tiltja meg a temetést",
+    "a háború után a város rendjét akarja megszilárdítani",
+    "Antigoné jegyese akar lenni, ezért féltékeny"
+   ],
+   "answer": 2,
+   "explain": "Kreón az állam rendje nevében tiltja meg a hazaáruló temetését: a háború után a város rendjét akarja megszilárdítani.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért analitikus dráma a Babaház a 3. példa szerint?",
+   "options": [
+    "mert a cselekmény sok év eseményeit mutatja sorban",
+    "mert egy múltbeli tett feltárása robbantja ki a válságot",
+    "mert a kar végig magyarázza a nézőknek a szereplők tetteit",
+    "mert a végén egy isten váratlanul megoldja a bajt"
+   ],
+   "answer": 1,
+   "explain": "Nóra évekkel korábbi titkos kölcsöne és a hamis aláírás fokozatosan derül ki, és ez robbantja ki a jelen konfliktusát.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Miért pontatlan a Tartuffe-öt egyszerűen „vallásellenes” darabnak nevezni?",
+   "options": [
+    "mert valójában tragédia, nem vígjáték",
+    "mert Molière sosem írt vallásról semmit",
+    "mert a darabot sosem tiltották be",
+    "mert a képmutatást gúnyolja, nem a hitet"
+   ],
+   "answer": 3,
+   "explain": "Molière a vallásosságot álarcként használó csalót és a vakon hívő Orgont teszi nevetségessé, nem a hitet magát.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Egy diák „unalmasnak” minősíti Csehov drámáit, mert kevés bennük az esemény. Mi a javítás?",
+   "options": [
+    "Csehov drámái valójában tele vannak csatákkal és párbajokkal",
+    "Csehov drámáit sosem mutatták be, csak olvasásra szánta",
+    "Csehov tudatosan ír kevés eseményt, a feszültség a kimondatlanban van",
+    "Csehov a kevés eseményt később egy kar énekeivel pótolta"
+   ],
+   "answer": 2,
+   "explain": "A kevés külső esemény tudatos dramaturgiai döntés: a feszültség a kimondatlanban, a hangulatban, a szubtextusban rejlik.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik két hős döntését ajánlja a lecke párhuzamnak egy témakifejtő esszéhez?",
+   "options": [
+    "Antigonéét és Nóráét",
+    "Hamletét és Harpagonét",
+    "Kreónét és Lopahinét",
+    "Orgonét és Hedvigét"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint Antigoné és Nóra döntése jó párhuzam: magányos hős, lelkiismeret és közösségi elvárás.",
+   "basis": "literature.connections"
+  }
+ ]
+}

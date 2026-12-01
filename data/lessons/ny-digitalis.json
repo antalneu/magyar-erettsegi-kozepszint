@@ -1,0 +1,369 @@
+{
+  "id": "ny-digitalis",
+  "title": "Digitális kommunikáció: új szóbeliség, internetes szövegek, forráskritika",
+  "topic": "ny-t8",
+  "overview": {
+    "goal": "Megismered a digitális kommunikáció jellemzőit és szövegtípusait (e-mail, chat, poszt, komment, blog, vlog, wiki, honlap), az internetes nyelvhasználat sajátosságait (az „új szóbeliség”, rövidítések, emotikonok, emojik), az információs társadalom hatását a nyelvhasználatra, valamint a hagyományos és a digitális, a folyamatos és a nem folyamatos szövegek különbségeit.\n\nGyakorlati készségként megtanulod **szemléltetni egy előadást** (bemutatás, prezentáció), **megítélni az internetes források megbízhatóságát**, összevetni különböző forrásokat, és **pontosan, etikusan hivatkozni**. A kommunikációs alapfogalmak a [[ny-kommunikacio]], a szövegtípusok a [[ny-szoveg]], az előadás felépítése a [[ny-retorika]] leckében találhatók.",
+    "examUse": "**Szóbeli:** a nyelvi tételsorban a 8. témakörből **pontosan 1 tétel** szerepel – a melléklet gyakran egy chatbeszélgetés, közösségimédia-bejegyzés, honlaprészlet vagy prezentációs dia, amelyet a digitális szöveg jellemzői szerint kell elemezni.\n\n**Írásbeli, I. feladatlap:** a szövegértési részben visszatér a **forrásmegjelölés** értelmezése: hogyan függ össze a folyóirat címe a szöveggel (2024. október); a szöveg megjelenési helyének azonosítása blogbejegyzés, könyvrészlet és folyóiratcikk közül (2025. október); a bázisszöveg internetes forrását és nyomtatott megjelenését is feltüntették (2024. május – a szöveg maga is a digitális hordozók és az olvasás kapcsolatát érintette).\n\nA forráskritikai tudás tehát közvetlenül pontot ér.\n\n**II. feladatlap:** a pontos hivatkozás és a vendégszöveg jelölése (idézés) a szövegalkotás alapkövetelménye.",
+    "prereq": [
+      "ny-kommunikacio",
+      "ny-szoveg"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "digitális kommunikáció",
+      "def": "Számítógépes hálózatokon, okoseszközökön keresztül zajló kommunikáció. Jellemzői: **gyorsaság, azonnaliság**; **szinkron** (valós idejű: chat, videóhívás) és **aszinkron** (késleltetett: e-mail, fórum, komment) formák; **interaktivitás** (a befogadó válaszol, megoszt, kommentel – maga is szerzővé válik); **multimodalitás** (szöveg, kép, hang, videó, emoji együtt); **hipertextualitás** (linkek); **nyilvánosság és tartósság** (a közzétett tartalom könnyen terjed, és nehezen törölhető); **a tömeg- és a személyes kommunikáció határának elmosódása** (egy poszt egyszerre szólhat barátoknak és ismeretlenek tömegeinek)."
+    },
+    {
+      "term": "digitális szövegtípusok",
+      "def": "**E-mail** (elektronikus levél; magán- és hivatalos változat), **chat, azonnali üzenet** (gyors, párbeszédes, írott beszélgetés), **SMS**, **poszt** (közösségimédia-bejegyzés), **komment** (hozzászólás), **fórum**, **blog** (rendszeresen frissülő, jellemzően személyes hangú, időrendben fordítottan rendezett bejegyzések), **vlog** (videóblog), **podcast**, **wiki** (közösen szerkesztett tudástár), **honlap, weboldal**, **mém** (gyorsan terjedő, átalakított kép–szöveg kombináció). Mindegyiknek megvannak a **műfaji normái**: más a hangnem egy kommentben, mint egy tanárnak írt e-mailben."
+    },
+    {
+      "term": "az új „szóbeliség”, írott beszéltnyelviség",
+      "def": "A chat, az SMS és a közösségi oldalak üzenetei **írásban** készülnek, de **a beszélt nyelv sajátosságait** mutatják: spontaneitás, gyorsaság, rövid, hiányos mondatok, lazább szerkesztés, közvetlen hangnem, párbeszédesség. A magyar szakirodalom több fogalommal írja le ezt: Balázs Géza *új beszéltnyelviségről* és *másodlagos írásbeliségről*, Bódi Zoltán *írott beszélt nyelvről* beszél. Walter J. Ong a rádió, televízió, telefon korának nyelvhasználatát a **másodlagos szóbeliség** fogalmával írta le (legismertebb kifejtése: *Orality and Literacy*, 1982). A lényeg: **az írás és a beszéd határa elmosódik**."
+    },
+    {
+      "term": "a netnyelv (internetes nyelvhasználat) jellemzői",
+      "def": "**Rövidítések, összevonások:** *sztem, nemtom, h* (hogy), *pls, thx*; szám–betű kombinációk: *fél8kor, 7re*. **Kiejtés szerinti írás:** *nemtom, szijjasztok*. **Kisbetűs írás** vagy **csupa nagybetű** (kiabálás, erős érzelem). **Betűismétlés** a nyomatékért: *Neeeem*. **Írásjel-halmozás:** *!!!, ???*. **Emotikonok és emojik** az érzelmi tartalom, a hangnem jelzésére (a beszéd nem nyelvi jeleit pótolják). **Angol elemek, kódkeverés:** *like-olja, posztol, no comment*. **Szleng, élőnyelvi töltelékszavak.** **Ékezetek elhagyása.** Ezek a jelenségek a **helyzethez illő** laza, baráti üzenetben elfogadhatók, de a hivatalos szövegben **stílustörésnek** számítanak – a tudatos nyelvhasználó képes **váltani**."
+    },
+    {
+      "term": "emotikon és emoji",
+      "def": "Az **emotikon** írásjelekből összerakott „arc” (*:-) ;-) :(*) – az első ilyen javaslatot Scott Fahlman, a Carnegie Mellon Egyetem informatikusa tette **1982. szeptember 19-én** az egyetem online hirdetőtábláján, hogy a tréfás üzeneteket jelölni lehessen. Az **emoji** kész képi jel (arc, tárgy, szimbólum); az első készletet Kurita Sigetaka japán tervező alkotta meg **1999-ben**. Funkciójuk: a **hangnem, az érzelem, az irónia** jelzése, a félreértés csökkentése – vagyis a szóbeli kommunikáció **nem nyelvi jeleinek (mimika, hanglejtés) pótlása** írásban."
+    },
+    {
+      "term": "hipertext és multimodalitás",
+      "def": "A **hipertext** linkekkel (hivatkozásokkal) összekapcsolt szövegegységek hálózata: nincs kötött olvasási sorrend, az olvasó maga választja ki az útvonalát. Következménye: **nem lineáris, „ugráló” olvasás**, a figyelem szétaprózódása, de gyors információkeresés. A **multimodalitás** több jelrendszer együttes használata egy közlésben: szöveg + kép + hang + videó + grafika. A digitális szövegek jelentése gyakran csak az elemek **együttes** értelmezéséből áll össze (pl. egy mém képe és felirata)."
+    },
+    {
+      "term": "hagyományos és digitális, folyamatos és nem folyamatos szövegek",
+      "def": "**Hagyományos (nyomtatott)** szöveg: lineáris, lezárt, rögzített, szerkesztett, általában ellenőrzött (könyv, újság). **Digitális** szöveg: változtatható, frissíthető, hipertextes, multimodális, interaktív, gyakran szerkesztői ellenőrzés nélküli. **Folyamatos** szöveg: mondatokból, bekezdésekből álló, sorban olvasandó (cikk, levél, elbeszélés). **Nem folyamatos** szöveg: táblázat, grafikon, diagram, térkép, menetrend, űrlap, infografika, weboldal menüje – a befogadó **szelektíven, keresve** olvassa. A digitális felületek különösen gyakran **kevert** (folyamatos + nem folyamatos) szövegek. Ld. még [[ny-szoveg]]."
+    },
+    {
+      "term": "az előadás szemléltetése: bemutatás, prezentáció",
+      "def": "A **szemléltetés** a megértést és a figyelem megtartását segíti. Formái: **bemutatás** (tárgy, kísérlet, kép, térkép, hang- vagy videófelvétel); **prezentáció** (diasor). A jó prezentáció **támogatja, nem helyettesíti** az előadót: diánként **egy fő gondolat**, **kulcsszavak** teljes mondatok helyett, jól olvasható betűméret és erős kontraszt, egységes, visszafogott dizájn, **beszédes képek, ábrák** (forrásmegjelöléssel), mértékletes animáció. Az előadó **ne olvassa fel** a diákat, hanem a hallgatóságra nézzen, és a diát kiegészítő, magyarázó beszéddel kísérje."
+    },
+    {
+      "term": "internetes adatkeresés és forráskritika",
+      "def": "A keresés lépései: **pontos kulcsszavak** (szinonimák, idézőjeles kifejezés), több forrás megnézése, a találatok szűrése. A **megbízhatóság szempontjai**: **Ki a szerző?** (szakértő, intézmény, névtelen?) **Ki a kiadó, mi a honlap célja?** (tájékoztatás, eladás, meggyőzés, propaganda?) **Mikor készült, frissült?** **Vannak-e forrásai, hivatkozásai?** **Ellenőrizhetők-e az állítások** más, független forrásokban? **Tény vagy vélemény?** (ld. [[ny-kommunikacio]]) **Milyen a nyelve?** (érzelmileg túlfűtött, kattintásvadász cím, sok hiba – gyanús). Az **információk összevetése**: ha a források ellentmondanak, a megbízhatóbbat fogadjuk el, illetve jelezzük az eltérést."
+    },
+    {
+      "term": "pontos és etikus hivatkozás, plágium",
+      "def": "**Hivatkozás:** mindig jelöljük, honnan vettük az idézetet, adatot, gondolatot, képet. Internetes forrásnál megadjuk: **szerző** (ha van), **cím**, **a honlap/kiadvány neve**, **megjelenés dátuma**, **pontos URL** és a **megtekintés (letöltés) dátuma** – mert az oldal tartalma változhat. Szó szerinti idézetet idézőjellel, tartalmi összefoglalást saját szavainkkal, forrásmegjelöléssel közlünk. A **plágium** más szellemi termékének saját munkaként való feltüntetése – etikai vétség, iskolai és tudományos környezetben súlyos következménye lehet. A képek, videók felhasználásánál is figyelni kell a **szerzői jogra**."
+    },
+    {
+      "term": "hagyományos és új médiumok, társadalmi hatás",
+      "def": "**Hagyományos elektronikus média:** rádió, televízió – egyirányú, intézményes, szerkesztett. **Új médiumok:** honlap, blog, vlog, közösségi platformok, videómegosztók, podcastok – bárki tartalom-előállító lehet, a közönség válaszol, megoszt. **Pozitív hatások:** gyors információhoz jutás, kapcsolattartás, közösségszervezés, önkifejezés, tanulási lehetőségek. **Kockázatok:** **álhírek** és dezinformáció gyors terjedése, az algoritmusok által válogatott hírfolyam, amely egyoldalú képet adhat, a magánszféra sérülése, internetes zaklatás, függőség, a figyelem szétaprózódása, a felszínes olvasás. A **netikett** az internetes udvariasság írott és íratlan szabályai (pl. ne írj csupa nagybetűvel, ne oszd meg más adatait engedély nélkül, tartsd tiszteletben a másik véleményét)."
+    },
+    {
+      "term": "az e-mail mint (fél)hivatalos műfaj",
+      "def": "A hivatalos e-mail a levél hagyományait követi, digitális formában: **beszédes tárgysor**, **megszólítás** (*Tisztelt Tanárnő!*), **rövid, tagolt szövegtörzs** (cél → részletek → kérés), **elköszönés** (*Köszönettel:* / *Üdvözlettel:*) és **aláírás** (név, osztály, elérhetőség). Kerülendő: üres tárgysor, megszólítás nélküli kezdés, emojik, netnyelvi rövidítések, csupa kisbetű, ékezet nélküli írás. A címzés is üzen: a komolytalan e-mail-cím hivatalos levélben stílustörés."
+    }
+  ],
+  "method": "**A) Digitális szöveg elemzése (szóbeli melléklet)**\n\n1. **Műfaj, platform:** chat, poszt, komment, e-mail, blog, honlap? Szinkron vagy aszinkron?\n2. **Kommunikációs helyzet:** ki ír kinek, nyilvános vagy zárt a csatorna, mi a cél? (ld. [[ny-kommunikacio]])\n3. **Nyelvi jellemzők** a szövegből vett példákkal: rövidítések, kiejtés szerinti írás, emotikon/emoji, betű- és írásjel-ismétlés, angol elemek, szleng, hiányos mondatok.\n4. **Nem nyelvi, multimodális elemek:** kép, videó, link, hashtag, formázás – mit tesznek hozzá a jelentéshez?\n5. **Értékelés:** illik-e a nyelvhasználat a helyzethez? Mit fogalmazna át egy hivatalosabb változatban?\n\n**B) Forráskritika – ellenőrzőlista egy internetes szöveghez**\n\n1. **Szerző és kiadó** (név, szakértelem, intézmény, impresszum).\n2. **Cél** (tájékoztat, eladni akar, meggyőz, szórakoztat?).\n3. **Időszerűség** (dátum, frissítés).\n4. **Bizonyítékok** (források, adatok, hivatkozások megadva?).\n5. **Összevetés** legalább két független forrással.\n6. **Nyelv és megjelenés** (tárgyszerű vagy szenzációhajhász?).\n7. **Döntés:** felhasználható, fenntartással használható, vagy elvetendő.\n\n**C) Forrásmegjelölés értelmezése (I. feladatlap)**\n\n1. Olvasd el a szöveg végi **forrásadatokat**: szerző, cím, folyóirat/honlap neve, évfolyam, szám, oldalszám, URL.\n2. Kérdezd meg: **milyen típusú kiadvány** (folyóirat, napilap, blog, könyv, intézményi honlap)? Ebből következik a műfaj és a stílusréteg is (ld. [[ny-stilus]]).\n3. Ha a feladat a cím és a tartalom kapcsolatát kérdezi: a **folyóirat profilja** (pl. történelmi, kulturális, ismeretterjesztő) hogyan illik a cikk témájához?\n4. Válaszolj **egész mondatban**, nyelvileg igényesen.\n\n**D) Prezentáció készítése**\n\n1. Előbb a **beszéd vázlata** (tétel, fő gondolatok – [[ny-retorika]]), csak utána a diák.\n2. Diánként egy gondolat, kulcsszavak, kép/ábra.\n3. Forrásmegjelölés a képek és adatok mellett vagy az utolsó dián.\n4. Próbáld el hangosan, időre – a diákat ne olvasd fel.",
+  "examples": [
+    {
+      "title": "Egy chatbeszélgetés nyelvi elemzése",
+      "task": "Elemezd a (saját) csoportos üzenetváltást a digitális kommunikáció szempontjából!\n\n*Anna: sziasztok!! holnap 7re jöttök?? 😊*\n*Bence: nemtom, sztem késni fogok :(*\n*Csilla: Én ott leszek!!! Neeem fogok kimaradni xD*\n*Bence: ok, akkor majd írok h mikor indulok*",
+      "solution": "- **Műfaj, helyzet:** csoportos chat – **szinkron** jellegű, zárt, baráti kör, közvetlen hangnem; a cél a találkozó egyeztetése.\n- **Új szóbeliség (írott beszéltnyelviség):** rövid, spontán, párbeszédes megszólalások, hiányos mondatok (*holnap 7re jöttök??*).\n- **Rövidítések, összevonások:** *7re, sztem* (szerintem), *h* (hogy), *ok*; **kiejtés szerinti írás:** *nemtom*.\n- **Kisbetűs írás** (Anna, Bence) – a gyorsaság jele.\n- **Írásjel-halmozás** (*!!, ??, !!!*) és **betűismétlés** (*Neeem*) – a nyomaték, a lelkesedés kifejezése, a beszéd hangsúlyát, hanglejtését pótolja.\n- **Emoji és emotikon** (😊, *:(*, *xD*) – az érzelmeket, a hangnemet jelzik (öröm, sajnálkozás, nevetés), a mimikát helyettesítik.\n- **Értékelés:** a baráti, informális helyzetben ez a nyelvhasználat **helyénvaló**; egy tanárnak írt üzenetben azonban stílustörés lenne."
+    },
+    {
+      "title": "Két internetes forrás megbízhatóságának összevetése",
+      "task": "Egy kiselőadáshoz a következő két (kitalált) forrást találtad a nyelvjárásokról. Melyiket használnád, és miért?\n\n**A)** Egy egyetemi nyelvészeti tanszék honlapján megjelent tanulmány; szerzője nyelvész, a cikk 2022-es, a végén irodalomjegyzék található.\n\n**B)** Egy névtelen blogbejegyzés *„SOKKOLÓ! Ezért beszél mindenki rosszul vidéken!”* címmel; dátum és forrás nincs, a szöveg mellett reklámok és felugró ablakok.",
+      "solution": "Az **A)** forrást érdemes használni:\n- **szerző:** megnevezett szakértő (nyelvész), **kiadó:** egyetemi tanszék – hiteles intézmény;\n- **időszerű** (2022), **forrásokat ad** meg (irodalomjegyzék) – ellenőrizhető.\n\nA **B)** forrás **megbízhatatlan**:\n- **névtelen**, nincs dátum és forrás;\n- **kattintásvadász, szenzációhajhász cím** (csupa nagybetű, *SOKKOLÓ!*);\n- **előítéletes, téves állítás** (a nyelvjárás nem „rossz beszéd” – ld. [[ny-nyelv-tarsadalom]]);\n- a reklámok arra utalnak, hogy a fő cél a **kattintásszerzés**, nem a tájékoztatás.\n\nTanulság: a forrás felhasználásakor is meg kell adni a **pontos hivatkozást**: szerző, cím, honlap, dátum, URL, megtekintés dátuma."
+    },
+    {
+      "title": "Chatüzenet átírása hivatalos e-mailbe",
+      "task": "Egy diák ezt az üzenetet küldte az osztályfőnökének: *„jóóó napot! holnap nem tok menni orvoshoz megyek, a hf-et majd átküldöm 😅 thx”*. Írd át helyes, hivatalos hangvételű e-maillé, és nevezd meg, mit változtattál!",
+      "solution": "**Tárgy:** Hiányzás – 2026. november 16.\n\n*Tisztelt Tanárnő!*\n\n*Tájékoztatom, hogy holnap, november 16-án orvosi vizsgálat miatt nem tudok iskolába menni. Az igazolást a következő napon leadom. A házi feladatot ma este e-mailben elküldöm.*\n\n*Megértését köszönöm.*\n\n*Üdvözlettel:*\n*Kiss Péter, 11. B*\n\n**Változtatások:** beszédes **tárgysor**; **hivatalos megszólítás** (*Tisztelt Tanárnő!*); **teljes, helyesen írt mondatok** a kisbetűs, hiányos szöveg helyett; a **netnyelvi rövidítések** (*tok, hf, thx*) és a **betűismétlés** (*jóóó*) feloldása; **emoji elhagyása**; pontos információ (dátum, ok, teendők); **udvarias elköszönés és aláírás** (név, osztály)."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A netnyelvet „rossz magyarnak”, a nyelv romlásának tekinti, vagy éppen mindenhol elfogadhatónak tartja.",
+      "fix": "A netnyelv a digitális, informális helyzet **sajátos változata**: baráti chatben helyénvaló, hivatalos szövegben stílustörés. A kulcs a **helyzethez illő váltás**."
+    },
+    {
+      "mistake": "Egy információt egyetlen internetes forrás alapján tényként fogad el.",
+      "fix": "Nézd meg a szerzőt, a kiadót, a dátumot, a forrásokat, és **vesd össze legalább két független forrással**. Különítsd el a tényt a véleménytől."
+    },
+    {
+      "mistake": "Hivatkozásként csak annyit ír: „internet” vagy „Google”.",
+      "fix": "A Google kereső, nem forrás. Add meg a szerzőt, a címet, a honlap nevét, a dátumot, a pontos URL-t és a megtekintés napját."
+    },
+    {
+      "mistake": "A prezentáció diáira teljes bekezdéseket ír, és felolvassa őket.",
+      "fix": "Diánként egy gondolat, kulcsszavak, képek; az előadó szabadon beszél, a dia csak támogatja. A hallgatóságra nézz, ne a vászonra."
+    },
+    {
+      "mistake": "Összekeveri a folyamatos és a nem folyamatos szöveget, illetve a digitálist a nem folyamatossal.",
+      "fix": "Folyamatos/nem folyamatos: **szerkezet** szerinti felosztás (bekezdések vagy táblázat, grafikon). Hagyományos/digitális: **hordozó, megjelenés** szerinti felosztás. Egy digitális cikk is lehet folyamatos, egy nyomtatott menetrend is nem folyamatos."
+    }
+  ],
+  "summary": [
+    "A digitális kommunikáció gyors, interaktív, multimodális és hipertextes; vannak szinkron (chat) és aszinkron (e-mail, komment) formái, és elmossa a személyes és a tömegkommunikáció határát.",
+    "Digitális szövegtípusok: e-mail, chat, SMS, poszt, komment, fórum, blog, vlog, podcast, wiki, honlap, mém – mindegyiknek saját műfaji normái vannak.",
+    "Az új „szóbeliség” (írott beszéltnyelviség): írásban, de a beszélt nyelv spontaneitásával, rövid, hiányos mondatokkal, párbeszédesen kommunikálunk.",
+    "A netnyelv jellemzői: rövidítések, kiejtés szerinti írás, kisbetűs írás, betű- és írásjel-ismétlés, emotikonok és emojik, angol elemek, szleng.",
+    "Az emotikon (Scott Fahlman, 1982) és az emoji (Kurita Sigetaka, 1999) a beszéd nem nyelvi jeleit – a mimikát, a hanglejtést – pótolja írásban.",
+    "A szöveg lehet hagyományos vagy digitális (hordozó szerint), illetve folyamatos vagy nem folyamatos (szerkezet szerint); a digitális felületek gyakran kevert szövegek.",
+    "A jó prezentáció támogatja az előadót: diánként egy gondolat, kulcsszavak, képek, forrásmegjelölés; a diákat nem olvassuk fel.",
+    "A forráskritika szempontjai: szerző, kiadó, cél, dátum, bizonyítékok, összevetés más forrásokkal; a hivatkozásban az URL mellett a megtekintés dátuma is szerepel, a plágium etikai vétség."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik aszinkron digitális kommunikációs forma?",
+        "options": [
+          "videóhívás",
+          "e-mail",
+          "élő chat",
+          "telefonbeszélgetés"
+        ],
+        "answer": 1,
+        "explain": "Az e-mailre a címzett később, a saját idejében válaszol – aszinkron. A videóhívás és az élő chat valós idejű (szinkron)."
+      },
+      {
+        "q": "Mit jelent az „írott beszéltnyelviség”?",
+        "options": [
+          "Beszélt szöveg lejegyzése hangfelvételből.",
+          "A regények párbeszédeinek írásmódja.",
+          "Írásos csevegés a beszélt nyelv jellemzőivel.",
+          "A hivatalos levelek tömör, kötött nyelve."
+        ],
+        "answer": 2,
+        "explain": "A chat, az SMS, a közösségi üzenetek írott formájúak, de a beszélt nyelvre jellemző módon működnek: spontánok, rövidek, párbeszédesek."
+      },
+      {
+        "q": "Mi az emotikonok elsődleges funkciója?",
+        "options": [
+          "A szöveg rövidítése, gyorsabb gépelés.",
+          "A helyesírási hibák elfedése.",
+          "A hivatalos hangnem erősítése.",
+          "A hangnem jelzése, a mimika pótlása."
+        ],
+        "answer": 3,
+        "explain": "Írásban nem látjuk az arcot, nem halljuk a hangot; az emotikon, emoji ezt a hiányt pótolja."
+      },
+      {
+        "q": "Melyik nem folyamatos szöveg?",
+        "options": [
+          "egy vonatmenetrend",
+          "egy blogbejegyzés",
+          "egy novella",
+          "egy olvasói levél"
+        ],
+        "answer": 0,
+        "explain": "A menetrend táblázatos, szelektíven olvasott szöveg – nem folyamatos. A többi bekezdésekből álló, folyamatos szöveg."
+      },
+      {
+        "q": "Melyik a legkevésbé megbízható forrás?",
+        "options": [
+          "egy múzeum hivatalos honlapja",
+          "egy egyetemi tanszék tanulmánya",
+          "egy névtelen, dátum nélküli bejegyzés",
+          "egy szakfolyóirat szerzővel jelölt cikke"
+        ],
+        "answer": 2,
+        "explain": "Névtelenség, dátum és forrás hiánya – mind a megbízhatatlanság jelei. A múzeum, a tanszék és a szakfolyóirat ellenőrizhető, felelős kiadó."
+      },
+      {
+        "q": "Mit kell megadni egy internetes forrás hivatkozásánál a hagyományos adatokon túl?",
+        "options": [
+          "a pontos URL-t és a megtekintés dátumát",
+          "a kereső nevét és a keresett kulcsszót",
+          "a honlap nyelvét és a látogatók számát",
+          "a saját nevünket és a letöltés helyét"
+        ],
+        "answer": 0,
+        "explain": "Az URL mutatja a pontos helyet, a megtekintés dátuma pedig azért kell, mert az online tartalom változhat. A kereső (pl. Google) nem forrás."
+      },
+      {
+        "q": "Melyik a jó prezentációs gyakorlat?",
+        "options": [
+          "Minden diára teljes bekezdés kerüljön.",
+          "Az előadó szóról szóra felolvassa a diákat.",
+          "Minél több animáció és színes betűtípus.",
+          "Diánként egy gondolat, kulcsszavakkal."
+        ],
+        "answer": 3,
+        "explain": "A prezentáció támogatja, nem helyettesíti az előadót: áttekinthető, tömör, egységes diák."
+      },
+      {
+        "q": "Mi a netikett?",
+        "options": [
+          "egy népszerű közösségi oldal neve",
+          "az online udvariasság szabályai",
+          "a netnyelvi rövidítések szótára",
+          "egy internetes hivatkozási szabvány"
+        ],
+        "answer": 1,
+        "explain": "A netikett (net + etikett) az online viselkedés illemszabályai, pl. ne írj csupa nagybetűvel, tiszteld mások adatait és véleményét."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Írd le a netnyelvi alakok köznyelvi megfelelőjét, és nevezd meg, milyen jelenség (rövidítés, kiejtés szerinti írás, betűismétlés, angol elem)!\n\na) *sztem* b) *nemtom* c) *Igeeen* d) *thx* e) *h* f) *fél8kor*",
+        "hints": [
+          "Az a) és az e) szóelemek elhagyásával rövidít.",
+          "A *nemtom* úgy írja le a szót, ahogy gyors beszédben hangzik.",
+          "A *thx* az angol *thanks* rövidítése."
+        ],
+        "solution": "a) *szerintem* – **rövidítés**.\nb) *nem tudom* – **kiejtés szerinti írás, összevonás**.\nc) *igen* – **betűismétlés** (nyomaték, lelkesedés).\nd) *köszönöm* – **angol elem + rövidítés** (*thanks*).\ne) *hogy* – **rövidítés**.\nf) *fél nyolckor* – **szám–betű kombináció, összevonás**."
+      },
+      {
+        "level": "alap",
+        "prompt": "Sorold be a szövegeket! Döntsd el mindegyikről, hogy **hagyományos vagy digitális**, illetve **folyamatos vagy nem folyamatos**!\n\na) nyomtatott regény b) egy hírportál cikke c) egy webáruház terméktáblázata d) papíralapú buszmenetrend e) egy blogbejegyzés f) infografika egy közösségi oldalon",
+        "hints": [
+          "Két külön szempont: a hordozó (papír vagy képernyő) és a szerkezet (bekezdések vagy táblázat/grafikon).",
+          "Egy digitális szöveg is lehet folyamatos."
+        ],
+        "solution": "a) hagyományos, folyamatos\nb) digitális, folyamatos (gyakran képekkel, linkekkel – kevert elemekkel)\nc) digitális, nem folyamatos\nd) hagyományos, nem folyamatos\ne) digitális, folyamatos\nf) digitális, nem folyamatos (multimodális: kép + rövid szöveg + adatok)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Egy kiselőadáshoz ezt a (kitalált) adatot találtad egy közösségi oldalon: *„A fiatalok 90%-a már egyáltalán nem olvas könyvet!!! Oszd meg, hogy mindenki lássa!”* Írd le 5–6 pontban, hogyan ellenőriznéd az állítást, mielőtt felhasználod!",
+        "hints": [
+          "Ki írta, honnan van az adat? Van-e megadott kutatás?",
+          "Gyanús jelek: túlzó szám, felkiáltójelek, megosztásra buzdítás.",
+          "Keresd az eredeti forrást, és vesd össze más, független forrásokkal."
+        ],
+        "solution": "1. **Szerző, forrás:** ki tette közzé? Megnevez-e kutatást, intézményt? (Itt nincs forrás → gyanús.)\n2. **Az eredeti adat felkutatása:** keress rá a kutatásra (intézet neve, év, módszer, hány embert kérdeztek, kiket tekintettek „fiatalnak”).\n3. **Összevetés** legalább két független, megbízható forrással (pl. statisztikai hivatal, egyetemi kutatás, hiteles sajtóorgánum).\n4. **Nyelvi jelek:** a túlzó, általánosító megfogalmazás (*egyáltalán nem*), a felkiáltójel-halmozás és a **megosztásra buzdítás** az álhírek és a kattintásvadász tartalmak tipikus jegye.\n5. **Tény vagy vélemény?** Az állítás tényként jelenik meg, de bizonyíték nélkül.\n6. **Döntés:** ha nem találod a hiteles forrást, **ne használd** – vagy legfeljebb példaként arra, hogyan terjednek az ellenőrizetlen állítások. Ha találsz megbízható adatot, azt pontos hivatkozással idézd."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Tervezz meg egy 5 diából álló prezentációt a **„Hogyan változtatta meg az okostelefon a kommunikációnkat?”** című, ötperces kiselőadáshoz! Diánként adj címet, 2–4 kulcsszót és a képi elem ötletét, majd írj két szabályt az előadásmódra!",
+        "hints": [
+          "1. dia: cím + figyelemfelkeltés; utolsó dia: összegzés/források.",
+          "A tartalmi diák lehetnek: előnyök, nyelvi változások, kockázatok.",
+          "Előadásmód: ne olvasd fel a diát, szemkontaktus, tempó."
+        ],
+        "solution": "Egy lehetséges terv:\n\n1. **Cím dia** – *Okostelefon és kommunikáció* | kulcsszavak: mindig online? | kép: kezek telefonnal egy asztal körül (forrás megjelölve).\n2. **Gyorsabb, mindig elérhető** – azonnali üzenet, csoportok, videóhívás | kép: egyszerű idővonal (levél → SMS → chat).\n3. **Változó nyelvhasználat** – rövidítések, emoji, írott beszéltnyelviség | kép: egy rövid (saját) chatrészlet kiemelésekkel.\n4. **Kockázatok** – álhír, figyelemvesztés, magánszféra | kép: ikonok (figyelmeztető háromszög, lakat).\n5. **Összegzés és források** – tudatos használat, helyzethez illő nyelv | a felhasznált források listája (szerző, cím, URL, megtekintés dátuma).\n\n**Előadásmód:** (1) a diákat **nem olvasom fel**, szabadon, kulcsszavas vázlatból beszélek; (2) **szemkontaktust** tartok a közönséggel, és a dia váltása előtt rövid szünetet tartok."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tétel – kidolgozandó vázlat: **„Az új szóbeliség jelenségei a digitális kommunikációban.”**\n\nMelléklet (saját): egy közösségi oldali komment-szál:\n*„omg ez a vid nagyon ütős... akarom mondani nagyon jó lett 😂😂”* – *„ugyiii!!! en is 5x neztem meg”* – *„Kedves Mindenki! Kérem, a kommentekben maradjunk a témánál. Köszönöm. – A csatorna szerkesztője”*\n\nKészíts 6–8 pontos vázlatot a melléklet elemzésével!",
+        "hints": [
+          "Kezdd a fogalommal: írott forma, beszélt nyelvi működés; említsd a magyar és a nemzetközi szakirodalom terminusait.",
+          "A melléklet első két kommentjében keresd a netnyelvi jegyeket (rövidítés, angol elem, ékezethiány, betű- és írásjel-ismétlés, emoji, szám).",
+          "A harmadik komment ellenpélda: mutasd meg a stílusváltást, és kösd a helyzethez illő nyelvhasználathoz, a netikettehez."
+        ],
+        "solution": "Mintavázlat:\n\n1. **Bevezetés, fogalom:** az új „szóbeliség” (írott beszéltnyelviség) – írásban, de a beszélt nyelv spontaneitásával zajló kommunikáció; a magyar szakirodalomban Balázs Géza (*új beszéltnyelviség*), Bódi Zoltán (*írott beszélt nyelv*) írta le; W. J. Ong *másodlagos szóbeliség* fogalma a rádió–tévé korára vonatkozik.\n2. **Okok:** gyorsaság, azonnaliság, párbeszédes platformok (chat, komment), kis billentyűzet, a közvetlenség igénye.\n3. **Jelenségek a melléklet alapján:** angol elemek, rövidítések (*omg, vid*); **ékezethiány, kisbetűs írás** (*ugyiii, en, neztem*); **betűismétlés** (*ugyiii*) és **írásjel-halmozás** (*!!!*); **szám a szóban** (*5x*); **emoji** (😂😂) az érzelem jelzésére; szleng, spontán **önjavítás** (*akarom mondani…*) – ez kifejezetten a beszéd jellemzője.\n4. **Nem nyelvi jelek pótlása:** az emoji, a betűismétlés, az írásjelek a mimikát, a hangerőt, a hanglejtést helyettesítik.\n5. **Ellenpélda – stílusváltás:** a szerkesztő kommentje **hivatalos, udvarias** (megszólítás, teljes mondatok, helyes helyesírás, aláírás) – a nyilvános, moderátori szerephez igazodik; egyben a **netikett** érvényesítése.\n6. **Értékelés:** a netnyelv nem „romlás”, hanem helyzethez kötött változat; a gond a **helyzetnek nem megfelelő** használat (pl. hivatalos e-mailben). A tudatos nyelvhasználó **vált** a változatok között.\n7. **Társadalmi kitekintés:** az új médiumok (közösségi platformok, vlog) gyorsítják a nyelvi változásokat, terjesztik az angol elemeket; kockázat a felszínesség, a durvaság, az álhírek terjedése.\n8. **Befejezés:** az írás és a beszéd határa elmosódik; a digitális korban a nyelvi tudatosság fontosabb, mint valaha.\n\nÉrtékelés: a melléklet konkrét példáinak megnevezése és a fogalmak pontos használata a tartalmi pontok alapja."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Szinkron és aszinkron kommunikáció",
+      "back": "Szinkron: valós idejű (chat, videóhívás). Aszinkron: késleltetett válasz (e-mail, komment, fórum)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Új szóbeliség / írott beszéltnyelviség",
+      "back": "Írásban, de a beszélt nyelv sajátosságaival zajló kommunikáció (chat, SMS): spontán, rövid, hiányos, párbeszédes."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Másodlagos szóbeliség",
+      "back": "Walter J. Ong fogalma (legismertebb kifejtése: Orality and Literacy, 1982): a technikai eszközökre (rádió, tévé, telefon) épülő, az írásbeliséget feltételező új szóbeliség."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A netnyelv jellemzői",
+      "back": "Rövidítés (sztem), kiejtés szerinti írás (nemtom), kisbetűs írás, betűismétlés (Neeem), írásjel-halmozás, emoji, angol elemek, szleng."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Emotikon és emoji",
+      "back": "Emotikon: írásjelekből álló arc – Scott Fahlman, 1982. Emoji: kész képi jel – Kurita Sigetaka, 1999. A mimikát, hangnemet pótolják."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hipertext",
+      "back": "Linkekkel összekapcsolt szövegegységek hálózata; nem lineáris, az olvasó választja ki az útvonalát."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Multimodalitás",
+      "back": "Több jelrendszer (szöveg, kép, hang, videó, grafika) együttes használata egy közlésben."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Folyamatos és nem folyamatos szöveg",
+      "back": "Folyamatos: bekezdésekből áll, sorban olvassuk. Nem folyamatos: táblázat, grafikon, menetrend, űrlap – keresve olvassuk."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Forráskritika szempontjai",
+      "back": "Szerző, kiadó, cél, dátum, bizonyítékok, összevetés független forrásokkal, tény vagy vélemény, a nyelv tárgyszerűsége."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Internetes hivatkozás elemei",
+      "back": "Szerző, cím, honlap/kiadvány neve, megjelenés dátuma, pontos URL, megtekintés dátuma."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Plágium",
+      "back": "Más szellemi termékének saját munkaként való feltüntetése forrásmegjelölés nélkül – etikai vétség."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Netikett",
+      "back": "Az internetes udvariasság szabályai: ne kiabálj (csupa nagybetű), tiszteld mások adatait és véleményét, maradj a témánál."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simon Viktória: Modern kódkeveredés: az internetes nyelvhasználat hatásai fiatalok írásbeli fogalmazásaiban. Anyanyelv-pedagógia, 2014/1 – netnyelvi jelenségek, Balázs Géza és Bódi Zoltán terminusai",
+      "url": "https://ojs.elte.hu/anyanyelv-pedagogia/article/download/11588/9648/28713"
+    },
+    {
+      "title": "CORDIS (Európai Bizottság): Trending Science – The emoticon officially turned 40 (Scott Fahlman, 1982; Kurita Sigetaka, 1999)",
+      "url": "https://cordis.europa.eu/article/id/442174-trending-science-the-emoticon-officially-turned-40/it"
+    },
+    {
+      "title": "Secondary orality (Wikipedia) – Walter J. Ong fogalma",
+      "url": "https://en.wikipedia.org/wiki/Secondary_orality"
+    }
+  ],
+  "unverified": [
+    "A prezentációkészítési és forráskritikai szempontok általános oktatási gyakorlatot tükröznek; konkrét szabványt (pl. hivatkozási szabványt) a lecke nem nevez meg."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A digitális kommunikáció gyors, interaktív, multimodális és hipertextes; lehet szinkron (chat) vagy aszinkron (e-mail).",
+    "Az új „szóbeliség”: írásban, de a beszélt nyelv spontaneitásával, rövid, hiányos mondatokkal kommunikálunk.",
+    "A netnyelv baráti chatben helyénvaló, hivatalos szövegben stílustörés – a helyzethez illő váltás a kulcs.",
+    "Internetes forrásnál nézd meg a szerzőt, a kiadót, a célt, a dátumot, és vesd össze más forrással.",
+    "A hivatkozásban az URL mellett a megtekintés dátuma is kell; a jó dián egy gondolat és kulcsszavak állnak."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Olvasd el a forrásadatokat",
+      "text": "Az I. feladatlapon visszatérő kérdés a szöveg végi forrásmegjelölés: milyen kiadványban jelent meg (blog, könyv, folyóirat), és hogyan illik a folyóirat profilja a témához. **Egész mondatban** válaszolj. Szóbelin a 8. témakörből pontosan 1 tétel van."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Emotikon és emoji",
+      "text": "- **emotikon** (írásjelekből: *:-)*): Scott Fahlman, 1982;\n- **emoji** (kész képi jel): Kurita Sigetaka, 1999.\nMindkettő a mimikát, a hanglejtést pótolja írásban."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Forráskritika hat kérdésben",
+      "text": "Ki írta? Ki adta ki, mi a célja? Mikor készült? Vannak-e benne bizonyítékok, hivatkozások? Mit mond egy független forrás? Tárgyszerű vagy szenzációhajhász a hangja?"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "A Google nem forrás",
+      "text": "Hivatkozásként ne „internetet” vagy „Google-t” írj, hanem: szerző, cím, a honlap neve, dátum, **pontos URL** és a **megtekintés napja**."
+    }
+  ]
+}

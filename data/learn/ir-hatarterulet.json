@@ -1,0 +1,152 @@
+{
+ "id": "ir-hatarterulet",
+ "goals": [
+  "Elemzel egy népballadát: történet, balladai homály, a három műnem jegyei, hármasság és gondolatritmus.",
+  "Megkülönbözteted a népballadát a műballadától, és helyesen hivatkozol a gyűjtött változatra.",
+  "Összehasonlítasz egy irodalmi művet az adaptációjával négy kérdés mentén: mi maradt, mi változott, miért, mit tud jobban.",
+  "Megnevezed és Rejtő Jenő példáján bemutatod a szórakoztató irodalom hatáskeltő eszközeit.",
+  "Felépítesz egy regionális irodalmi tételt a táj, a közösség, a folklór és a helyi intézmények bemutatásával."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi volt a Vadrózsa-per?",
+   "options": [
+    "bírósági per a gyűjtemény szerzői jogairól",
+    "pályázat a legszebb székely balladára",
+    "vita két ballada állítólagos hamisításáról",
+    "vita Kriza és Gyulai Pál barátságáról"
+   ],
+   "answer": 2,
+   "explain": "A Vadrózsák megjelenése után Grozescu Julian a Kőmíves Kelemen és a Molnár Anna balladát hamisítványnak nevezte; ebből lett a vita.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi a gondolatritmus?",
+   "options": [
+    "a sorok szótagszáma pontosan egyezik minden versszakban",
+    "a sorok tartalmilag és szerkezetileg párhuzamba állnak",
+    "a versszakok végén mindig ugyanaz a refrén tér vissza",
+    "a sorok a szótagok hosszúságát váltogatják szabályosan"
+   ],
+   "answer": 1,
+   "explain": "A gondolatritmusban az egymást követő sorok tartalmilag és szerkezetileg ismétlik, párhuzamba állítják vagy fokozzák egymást.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Miért mondja a lecke, hogy az adaptáció mindig értelmezés is?",
+   "options": [
+    "mert mindig szó szerint követi a művet",
+    "mert csak a szerző készíthet adaptációt",
+    "mert mindig rövidebb a műnél, mint egy kivonat",
+    "mert kihagy, hozzátesz és átrendez"
+   ],
+   "answer": 3,
+   "explain": "Az adaptáció egy mű átültetése más médiumba, és közben kihagy, hozzátesz, átrendez – ezért értelmezés.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mit keress a változtatások okaként, ha művet és adaptációt hasonlítasz össze?",
+   "options": [
+    "a rendező és a szerző személyes barátságát",
+    "a mozijegyek és a könyvek eladási árát",
+    "a médium lehetőségeit, a kort, a közönséget",
+    "a díszlet és a jelmezek pontos költségét"
+   ],
+   "answer": 2,
+   "explain": "A módszer B) 4. lépése szerint a változás oka a médium lehetőségei (kép, zene, idő, színészi játék), a korszak és a közönség.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Milyen értékek ütköznek a Kőmíves Kelemenné témájában a példa szerint?",
+   "options": [
+    "a közösségnek tett eskü és a családi szeretet",
+    "a szerelem és a gazdagság utáni mohó vágy, irigység",
+    "a hit és a tudományos kíváncsiság",
+    "a hazaszeretet és az idegen udvar"
+   ],
+   "answer": 0,
+   "explain": "Az 1. példa szerint az építőáldozat hiedelme mellett a közösségnek tett eskü és a családi szeretet ütközése a téma.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért könnyedebb a Vuk rajzfilm hangneme a 2. példa szerint?",
+   "options": [
+    "mert Fekete István így kérte a stúdiótól",
+    "mert a regény is csupa vicces jelenet",
+    "mert a filmet felnőtteknek szánták esti műsorra",
+    "mert a célközönség a kisebb gyerekek"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint a rajzfilmben a humor nagyobb szerepet kap, mert a célközönség a kisebb gyerekek.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3c",
+   "q": "Hogyan működik az értékvilág Rejtő regényeiben a 3. példa szerint?",
+   "options": [
+    "a gazdag, előkelő hősök mindig a jók oldalán állnak",
+    "a züllöttnek látszó hősök valójában becsületesek",
+    "a jó és a rossz végig összemosódik, nincs győztes",
+    "a rendőrök a gonoszak, a bűnözők mindig győznek"
+   ],
+   "answer": 1,
+   "explain": "A külsőre lecsúszott hősök, mint Piszkos Fred és Fülig Jimmy, becsületesek és szolidárisak; a jó és a rossz végül világosan elválik.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Hogyan hivatkozz helyesen egy népballada szövegére?",
+   "options": [
+    "„a szerző eredeti kézirata szerint…”",
+    "„a gyűjtött változat szerint…”",
+    "„a költő utolsó javítása szerint…”",
+    "„az író saját kiadása szerint…”"
+   ],
+   "answer": 1,
+   "explain": "A népballada szájhagyományban élt, sok változatban; a tankönyvi szöveg egy gyűjtött változat, ezért így érdemes hivatkozni rá.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért hiba lenézően, értéktelenként bemutatni a szórakoztató irodalmat?",
+   "options": [
+    "mert a követelmény szerint ez a legfontosabb irodalom",
+    "mert a szórakoztató művek mind népköltészeti eredetűek",
+    "mert a szórakoztató irodalom sosem kerül tételbe",
+    "mert hatáskeltő eszközei tudatos írói eszközök"
+   ],
+   "answer": 3,
+   "explain": "A követelmény a hatáskeltő eszközök (értékvilág, kalandosság, csattanó, szójáték) elemzését kéri; ezek tudatos írói eszközök.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Kinek a balladái használják tudatosan a népballada eszközeit a kapcsolódások szerint?",
+   "options": [
+    "Arany Jánoséi",
+    "Rejtő Jenőéi",
+    "Fekete Istvánéi",
+    "Kriza Jánoséi"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint Arany János műballadái tudatosan használják a népballada eszközeit; Kriza gyűjtő volt, nem balladaszerző.",
+   "basis": "literature.connections"
+  }
+ ]
+}

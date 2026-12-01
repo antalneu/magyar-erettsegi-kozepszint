@@ -1,0 +1,411 @@
+[
+ {
+  "id": "muertelmezo",
+  "title": "Önértékelő lap – Műértelmező szövegalkotás: egy mű értelmezése (II. feladatlap, A feladat)",
+  "totalPoints": 40,
+  "note": "A hivatalos javítási-értékelési útmutató a tartalmi minőséget (30 pont), a szövegszerkezetet (5 pont) és a nyelvi igényességet (5 pont) teljesítménytartományokkal (sávokkal) értékeli, nem tételes részpontokkal. Az egyes szempontok mellett álló pontszám ezért TÁJÉKOZTATÓ bontás az önellenőrzéshez: azt mutatja, nagyjából mekkora súlya van az adott elvárásnak a sávon belül. A helyesírás (legfeljebb −8) és az íráskép (legfeljebb −2) levonás, a teljes írásbeli dolgozatra vonatkozik.",
+  "bands": {
+   "Tartalmi minőség (30 pont)": [
+    "30–25 pont: a feladat minden szempontjára érdemben válaszolsz; kifejtett, indokolt állítások; meggyőző fogalomhasználat és példák; megalapozott értékítélet.",
+    "24–19 pont: a szempontoknak csak részben felelsz meg; néhány állítás kifejtetlen; a tájékozottság részben meggyőző, előfordulhat tárgyi tévedés.",
+    "18–13 pont: jellemzően hiányos megfelelés; kevés kifejtett állítás, helyenként megalapozatlan következtetés; szűk fogalomkészlet.",
+    "12–7 pont: alig reflektálsz a szempontokra; felületes, megalapozatlan közlések; alapvető félreértések.",
+    "6–0 pont: nem reflektálsz a szempontokra; tartalmatlan közlések, téves fogalomhasználat, alig azonosítható álláspont."
+   ],
+   "Szövegszerkezet (5 pont)": [
+    "5–4 pont: tudatos gondolatmenet, arányos bevezetés–tárgyalás–befejezés, bekezdések, elvárt terjedelem.",
+    "3–2 pont: részben rendezett gondolatmenet; aránytalan, erőltetett vagy hiányzó szerkezeti egységek.",
+    "1–0 pont: azonosíthatatlan gondolatmenet, kirívó tagolási hibák, az elvártnál jóval rövidebb szöveg."
+   ],
+   "Nyelvi igényesség (5 pont)": [
+    "5–4 pont: illő értekező regiszter, választékos, világos mondatok, gazdag és pontos szókincs, legfeljebb 1–2 kisebb nyelvhelyességi hiba.",
+    "3–2 pont: választékosságra törekszel, de a regiszter ingadozik; mondatszerkesztési, szóhasználati pontatlanságok.",
+    "1–0 pont: pongyola, igénytelen nyelvhasználat; a megértést zavaró hibák, széteső mondatok, szegényes szókincs."
+   ]
+  },
+  "source": "Vizsgaleírás (C rész) 25. o.; javítási-értékelési útmutatók 2024–2026 (általános értékelési szempontok, melléklet) – saját megfogalmazásban",
+  "criteria": [
+   {
+    "id": "m-tart-szempontok",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "A feladatkiírás MINDEN szempontjára érdemben válaszolsz",
+    "points": "≈0–8",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "Kigyűjtötted a feladat 2–4 utasítását (pl. „mutassa be…”, „térjen ki…”, „jellemezze…”), és mindegyikre van legalább egy kifejtett bekezdés; az olvasó a dolgozatban felismeri, hol válaszolsz az egyes szempontokra. A legfelső sáv feltétele, hogy egyik se maradjon ki."
+   },
+   {
+    "id": "m-tart-szovegertes",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "A bázisszöveg pontos megértése",
+    "points": "≈0–5",
+    "lesson": "sz-muertelmezo-lira",
+    "check": "Helyesen azonosítod a beszédhelyzetet (ki beszél, kihez, milyen helyzetben) vagy a cselekményt, a szereplők viszonyait és a fordulópontot; nincs félreolvasás (pl. az elbeszélő és a szerző összemosása, rossz időviszonyok)."
+   },
+   {
+    "id": "m-tart-bizonyitas",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Állítás + szöveghely + magyarázat",
+    "points": "≈0–5",
+    "lesson": "sz-muertelmezo-epika",
+    "check": "Minden lényeges állításodat a szövegből vett rövid idézettel vagy pontos utalással igazolod, és megmagyarázod, mit bizonyít a példa. Nincs puszta tartalommondás és nincs bizonyíték nélküli kijelentés."
+   },
+   {
+    "id": "m-tart-fogalmak",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Poétikai fogalmak pontosan, funkcióval",
+    "points": "≈0–5",
+    "lesson": "ir-poetika",
+    "check": "A szóképeket, alakzatokat, verselést, elbeszélői nézőpontot, szerkezeti megoldásokat pontos szakszóval nevezed meg, ÉS megmondod, milyen jelentést vagy hatást teremtenek. Eszközlista funkció nélkül nem ér sokat."
+   },
+   {
+    "id": "m-tart-problema",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Problémaközpontú, következtetésekig jutó értelmezés",
+    "points": "≈0–4",
+    "lesson": "sz-muertelmezo-lira",
+    "check": "A dolgozatnak van vezérgondolata (tézise), amelyet a bevezetésben megfogalmazol, a tárgyalásban bizonyítasz, a befejezésben összegzel; a megfigyelésekből általánosabb következtetésre jutsz (mit mond a mű az emberről, a világról)."
+   },
+   {
+    "id": "m-tart-tajekozottsag",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Releváns tájékozottság, tárgyi tévedés nélkül",
+    "points": "≈0–2",
+    "lesson": "ir-poetika",
+    "check": "Műfajt, korszakot, a szerző pályáját vagy rokon műveket csak ott említesz, ahol ez segíti az értelmezést; amit leírsz, az pontos. A szerző ismerete nem elvárás – bizonytalan adatot inkább hagyj ki."
+   },
+   {
+    "id": "m-tart-velemeny",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Indokolt saját értékítélet",
+    "points": "≈0–1",
+    "lesson": "ny-retorika",
+    "check": "Legalább egy helyen megfogalmazod saját, indokolt olvasói véleményedet (pl. a mű mai érvényességéről). A tiéd eltérhet az általános megítéléstől – ezt az értékelés megengedi, ha megindokolod."
+   },
+   {
+    "id": "m-szerk-felepites",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Arányos felépítés: bevezetés – tárgyalás – befejezés",
+    "points": "≈0–3",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "A bevezetés a problémát/témát vezeti fel (nem életrajzot mesél), a tárgyalás a dolgozat legalább kétharmada, a befejezés összegez és lezár – nem marad félbe."
+   },
+   {
+    "id": "m-szerk-bekezdes",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Bekezdések és logikus átvezetések",
+    "points": "≈0–1",
+    "lesson": "ny-szoveg",
+    "check": "Minden bekezdés egy gondolati egység (egy szempont vagy egy mű), az első mondata megmondja, miről szól; a bekezdések között kötőszók, visszautalások teremtenek kapcsolatot; nincs egymondatos álbekezdés."
+   },
+   {
+    "id": "m-szerk-terjedelem",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Terjedelem: 500–800 szó",
+    "points": "≈0–1",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "Megszámoltad (soronkénti átlag × sorok száma): 500 és 800 szó között vagy. Az útmutatók szerint az elvárt terjedelemtől (500–800 szó) való eltérés – a rövidebb és a jelentősen hosszabb szöveg is – pontveszteséggel jár. ELTÉRÉS: a 2024. májusi útmutató a legalsó szerkezeti sávba az 500 szónál rövidebb dolgozatot sorolja; a 2024. októberi és az azt követő útmutatók (2025–2026) ±50 szó tűrést adnak, és a 450 szónál rövidebb dolgozatot sorolják a legalsó sávba."
+   },
+   {
+    "id": "m-nyelv-regiszter",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Értekező, választékos stílus",
+    "points": "≈0–2",
+    "lesson": "ny-stilus",
+    "check": "Tárgyszerű, igényes köznyelvi-értekező hangnem: nincs szleng, töltelékszó („hát”, „ugye”, „szuper”), túlzó érzelmeskedés; a személyes vélemény is mérlegelő formában szól („véleményem szerint…, mert…”)."
+   },
+   {
+    "id": "m-nyelv-mondat",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Világos mondatszerkesztés, pontos és változatos szókincs",
+    "points": "≈0–2",
+    "lesson": "ny-mondattan",
+    "check": "A mondatok áttekinthetők (nem fél oldal hosszúak, nem csonkák); nem ismétled ugyanazt a szót (pl. „a költő”, „a vers”) – szinonimákat, névmásokat használsz; a szakszavakat pontos jelentésükben használod."
+   },
+   {
+    "id": "m-nyelv-helyesseg",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Nyelvhelyesség",
+    "points": "≈0–1",
+    "lesson": "ny-nyelv-tarsadalom",
+    "check": "Legfeljebb 1–2 kisebb nyelvhelyességi hiba: helyes vonzatok és ragok (-ba/-be ↔ -ban/-ben), egyeztetés, igekötők, nincs suksükölés, nincs idegenszerű szerkezet."
+   },
+   {
+    "id": "m-lev-helyesiras",
+    "area": "Levonás – helyesírás (legfeljebb −8)",
+    "label": "Helyesírás és központozás",
+    "points": "0 … −8",
+    "lesson": "ny-helyesiras",
+    "check": "Átnézted a dolgozatot külön helyesírási körben (egybe- és különírás, hosszú-rövid hangok, j–ly, tulajdonnevek és belőlük képzett melléknevek, vesszők); bizonytalan szónál a teremben lévő helyesírási szótárt használtad. A hibapontok a teljes írásbeli dolgozatban összeadódnak, és sávosan váltják át levonássá (0–2 hibapont még 0 levonás)."
+   },
+   {
+    "id": "m-lev-idezes",
+    "area": "Levonás – helyesírás (legfeljebb −8)",
+    "label": "Pontos, jelölt idézés",
+    "points": "0 … −8 része",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "A szó szerinti idézet idézőjelben áll és betűhív; csak így nem hiba a költő régies helyesírása a dolgozatodban. A jelöletlen vagy átfogalmazott idézetben a mai szabályzat szerint kell írnod."
+   },
+   {
+    "id": "m-lev-iraskep",
+    "area": "Levonás – íráskép (legfeljebb −2)",
+    "label": "Rendezett, olvasható íráskép",
+    "points": "0 … −2",
+    "lesson": "ny-helyesiras",
+    "check": "Olvasható betűk, egyértelmű ékezetek (a hosszú és rövid magánhangzó megkülönböztetve), szabályos javítás: a rossz szót egy vonallal áthúzod, a jót utána leírod; a piszkozat elkülönül a tisztázattól."
+   }
+  ]
+ },
+ {
+  "id": "temakifejto",
+  "title": "Önértékelő lap – Műértelmező szövegalkotás: témakifejtő dolgozat/esszé (II. feladatlap, B feladat)",
+  "totalPoints": 40,
+  "note": "A hivatalos javítási-értékelési útmutató a tartalmi minőséget (30 pont), a szövegszerkezetet (5 pont) és a nyelvi igényességet (5 pont) teljesítménytartományokkal (sávokkal) értékeli, nem tételes részpontokkal. Az egyes szempontok mellett álló pontszám ezért TÁJÉKOZTATÓ bontás az önellenőrzéshez: azt mutatja, nagyjából mekkora súlya van az adott elvárásnak a sávon belül. A helyesírás (legfeljebb −8) és az íráskép (legfeljebb −2) levonás, a teljes írásbeli dolgozatra vonatkozik.",
+  "bands": {
+   "Tartalmi minőség (30 pont)": [
+    "30–25 pont: a feladat minden szempontjára érdemben válaszolsz; kifejtett, indokolt állítások; meggyőző fogalomhasználat és példák; megalapozott értékítélet.",
+    "24–19 pont: a szempontoknak csak részben felelsz meg; néhány állítás kifejtetlen; a tájékozottság részben meggyőző, előfordulhat tárgyi tévedés.",
+    "18–13 pont: jellemzően hiányos megfelelés; kevés kifejtett állítás, helyenként megalapozatlan következtetés; szűk fogalomkészlet.",
+    "12–7 pont: alig reflektálsz a szempontokra; felületes, megalapozatlan közlések; alapvető félreértések.",
+    "6–0 pont: nem reflektálsz a szempontokra; tartalmatlan közlések, téves fogalomhasználat, alig azonosítható álláspont."
+   ],
+   "Szövegszerkezet (5 pont)": [
+    "5–4 pont: tudatos gondolatmenet, arányos bevezetés–tárgyalás–befejezés, bekezdések, elvárt terjedelem.",
+    "3–2 pont: részben rendezett gondolatmenet; aránytalan, erőltetett vagy hiányzó szerkezeti egységek.",
+    "1–0 pont: azonosíthatatlan gondolatmenet, kirívó tagolási hibák, az elvártnál jóval rövidebb szöveg."
+   ],
+   "Nyelvi igényesség (5 pont)": [
+    "5–4 pont: illő értekező regiszter, választékos, világos mondatok, gazdag és pontos szókincs, legfeljebb 1–2 kisebb nyelvhelyességi hiba.",
+    "3–2 pont: választékosságra törekszel, de a regiszter ingadozik; mondatszerkesztési, szóhasználati pontatlanságok.",
+    "1–0 pont: pongyola, igénytelen nyelvhasználat; a megértést zavaró hibák, széteső mondatok, szegényes szókincs."
+   ]
+  },
+  "source": "Vizsgaleírás (C rész) 25. o.; javítási-értékelési útmutatók 2024–2026 (általános értékelési szempontok, melléklet) – saját megfogalmazásban",
+  "criteria": [
+   {
+    "id": "t-tart-szempontok",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "A feladatkiírás MINDEN elemét teljesíted",
+    "points": "≈0–8",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "Teljesíted a formai előírásokat (hány mű, hány különböző szerző, milyen műnem vagy korszak) és az összes tartalmi kérést (pl. jelentések, hangulat, poétikai eszközök, élethelyzet, saját vélemény, mai párhuzam). A kért műszám alatt maradni súlyos tartalmi hiány."
+   },
+   {
+    "id": "t-tart-tema",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "A téma, motívum vagy verstípus értelmezése",
+    "points": "≈0–3",
+    "lesson": "sz-temakifejto-motivum",
+    "check": "A bevezetésben meghatározod, mit értesz a témán (pl. mi a toposz, mi a létösszegző vers lényege), és jelzed, milyen szempont szerint haladsz; nem általános közhellyel indítasz."
+   },
+   {
+    "id": "t-tart-muvek",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Illő és pontosan megnevezett művek",
+    "points": "≈0–4",
+    "lesson": "sz-temakifejto-motivum",
+    "check": "Olyan műveket választottál, amelyekben a téma valóban központi; a szerző és a cím pontos (a szöveggyűjteményben ellenőrizhető); a választás változatos (különböző korok, beszédmódok)."
+   },
+   {
+    "id": "t-tart-ertelmezes",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Művenként érdemi értelmezés, nem tartalommondás",
+    "points": "≈0–6",
+    "lesson": "sz-temakifejto-eletmu",
+    "check": "Minden műnél megmutatod, MIT jelent ott a téma, és ezt konkrét szöveghellyel (rövid idézet, kép, jelenet) igazolod; a cselekményt csak annyira mondod el, amennyi az értelmezéshez kell."
+   },
+   {
+    "id": "t-tart-osszevetes",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Összevetés: hasonlóság, különbség, változás",
+    "points": "≈0–4",
+    "lesson": "sz-temakifejto-motivum",
+    "check": "A műveket nem egymás mellé teszed, hanem összekapcsolod: átvezető mondatokkal és egy összegző bekezdéssel megmutatod a közös vonásokat és az eltéréseket (pl. korszak, beszédhelyzet, hangnem szerint)."
+   },
+   {
+    "id": "t-tart-poetika",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Poétikai eszközök és beszédmód, ha a feladat kéri",
+    "points": "≈0–2",
+    "lesson": "ir-poetika",
+    "check": "Ha a feladat kitér a nyelvi-poétikai eszközökre vagy a lírai beszédmódra, ezt művenként legalább egy pontosan megnevezett, funkcióval értelmezett példával teljesíted."
+   },
+   {
+    "id": "t-tart-pontossag",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Tárgyi pontosság",
+    "points": "≈0–2",
+    "lesson": "sz-temakifejto-eletmu",
+    "check": "Szerzők, címek, korszakok, szereplők és események helyesek; életrajzi adatot csak akkor írsz, ha biztos vagy benne és szükséges. Ha a feladat életművet kér, a korszakok sorrendje és jellege helyes."
+   },
+   {
+    "id": "t-tart-velemeny",
+    "area": "Tartalmi minőség (30 pont)",
+    "label": "Önálló, indokolt vélemény",
+    "points": "≈0–1",
+    "lesson": "ny-retorika",
+    "check": "Ha a feladat véleményt kér (pl. miért visszatérő a téma, léteznek-e ma ilyen hősök), azt külön, érvekkel és példával alátámasztva fogalmazod meg, nem egy mondatban a végén."
+   },
+   {
+    "id": "t-szerk-felepites",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Arányos felépítés: bevezetés – tárgyalás – befejezés",
+    "points": "≈0–3",
+    "lesson": "sz-temakifejto-eletmu",
+    "check": "A bevezetés a problémát/témát vezeti fel (nem életrajzot mesél), a tárgyalás a dolgozat legalább kétharmada, a befejezés összegez és lezár – nem marad félbe."
+   },
+   {
+    "id": "t-szerk-bekezdes",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Bekezdések és logikus átvezetések",
+    "points": "≈0–1",
+    "lesson": "ny-szoveg",
+    "check": "Minden bekezdés egy gondolati egység (egy szempont vagy egy mű), az első mondata megmondja, miről szól; a bekezdések között kötőszók, visszautalások teremtenek kapcsolatot; nincs egymondatos álbekezdés."
+   },
+   {
+    "id": "t-szerk-terjedelem",
+    "area": "Szövegszerkezet (5 pont)",
+    "label": "Terjedelem: 500–800 szó",
+    "points": "≈0–1",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "Megszámoltad (soronkénti átlag × sorok száma): 500 és 800 szó között vagy. Az útmutatók szerint az elvárt terjedelemtől (500–800 szó) való eltérés – a rövidebb és a jelentősen hosszabb szöveg is – pontveszteséggel jár. ELTÉRÉS: a 2024. májusi útmutató a legalsó szerkezeti sávba az 500 szónál rövidebb dolgozatot sorolja; a 2024. októberi és az azt követő útmutatók (2025–2026) ±50 szó tűrést adnak, és a 450 szónál rövidebb dolgozatot sorolják a legalsó sávba."
+   },
+   {
+    "id": "t-nyelv-regiszter",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Értekező, választékos stílus",
+    "points": "≈0–2",
+    "lesson": "ny-stilus",
+    "check": "Tárgyszerű, igényes köznyelvi-értekező hangnem: nincs szleng, töltelékszó („hát”, „ugye”, „szuper”), túlzó érzelmeskedés; a személyes vélemény is mérlegelő formában szól („véleményem szerint…, mert…”)."
+   },
+   {
+    "id": "t-nyelv-mondat",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Világos mondatszerkesztés, pontos és változatos szókincs",
+    "points": "≈0–2",
+    "lesson": "ny-mondattan",
+    "check": "A mondatok áttekinthetők (nem fél oldal hosszúak, nem csonkák); nem ismétled ugyanazt a szót (pl. „a költő”, „a vers”) – szinonimákat, névmásokat használsz; a szakszavakat pontos jelentésükben használod."
+   },
+   {
+    "id": "t-nyelv-helyesseg",
+    "area": "Nyelvi igényesség (5 pont)",
+    "label": "Nyelvhelyesség",
+    "points": "≈0–1",
+    "lesson": "ny-nyelv-tarsadalom",
+    "check": "Legfeljebb 1–2 kisebb nyelvhelyességi hiba: helyes vonzatok és ragok (-ba/-be ↔ -ban/-ben), egyeztetés, igekötők, nincs suksükölés, nincs idegenszerű szerkezet."
+   },
+   {
+    "id": "t-lev-helyesiras",
+    "area": "Levonás – helyesírás (legfeljebb −8)",
+    "label": "Helyesírás és központozás",
+    "points": "0 … −8",
+    "lesson": "ny-helyesiras",
+    "check": "Átnézted a dolgozatot külön helyesírási körben (egybe- és különírás, hosszú-rövid hangok, j–ly, tulajdonnevek és belőlük képzett melléknevek, vesszők); bizonytalan szónál a teremben lévő helyesírási szótárt használtad. A hibapontok a teljes írásbeli dolgozatban összeadódnak, és sávosan váltják át levonássá (0–2 hibapont még 0 levonás)."
+   },
+   {
+    "id": "t-lev-idezes",
+    "area": "Levonás – helyesírás (legfeljebb −8)",
+    "label": "Pontos, jelölt idézés",
+    "points": "0 … −8 része",
+    "lesson": "sz-szovegalkotas-alapjai",
+    "check": "A szó szerinti idézet idézőjelben áll és betűhív; csak így nem hiba a költő régies helyesírása a dolgozatodban. A jelöletlen vagy átfogalmazott idézetben a mai szabályzat szerint kell írnod."
+   },
+   {
+    "id": "t-lev-iraskep",
+    "area": "Levonás – íráskép (legfeljebb −2)",
+    "label": "Rendezett, olvasható íráskép",
+    "points": "0 … −2",
+    "lesson": "ny-helyesiras",
+    "check": "Olvasható betűk, egyértelmű ékezetek (a hosszú és rövid magánhangzó megkülönböztetve), szabályos javítás: a rossz szót egy vonallal áthúzod, a jót utána leírod; a piszkozat elkülönül a tisztázattól."
+   }
+  ]
+ },
+ {
+  "id": "szobeli",
+  "title": "Önértékelő lap – Szóbeli felelet (egy irodalmi és egy magyar nyelvi tétel)",
+  "totalPoints": 50,
+  "note": "A vizsgaleírás (28. o.) a szóbelin az irodalmi felelet tartalmára 25, a magyar nyelvi felelet tartalmára 15, a két felelet nyelvi minőségére együtt 10 pontot ad, a felsorolt kritériumok mérlegelésével – tételes részpontok nélkül. Az itteni pontszámok tájékoztató bontások a próbafeleletek önértékeléséhez.",
+  "source": "Vizsgaleírás (C rész) 22. és 28. o. – saját megfogalmazásban",
+  "criteria": [
+   {
+    "id": "o-ir-feladat",
+    "area": "Irodalom – tartalmi minőség (25 pont)",
+    "label": "A tétellap feladatára és kiemelt szempontjára felelsz",
+    "points": "≈0–6",
+    "lesson": "sz-szobeli",
+    "check": "Az első percben kimondod a feladatot és a szempontot, és végig ahhoz tartod magad; a tétellapon megjelölt műveket mind érinted."
+   },
+   {
+    "id": "o-ir-tudas",
+    "area": "Irodalom – tartalmi minőség (25 pont)",
+    "label": "Tárgyi tudás és tájékozottság",
+    "points": "≈0–6",
+    "lesson": "sz-szobeli",
+    "check": "Pontos szerző-, cím-, korszak- és műfajmegnevezés; a szerzői pálya vagy a korszak csak a szempont szolgálatában jelenik meg."
+   },
+   {
+    "id": "o-ir-szoveg",
+    "area": "Irodalom – tartalmi minőség (25 pont)",
+    "label": "Szövegismeret, szövegértés",
+    "points": "≈0–7",
+    "lesson": "sz-muertelmezo-lira",
+    "check": "A szöveggyűjteményből konkrét helyeket mutatsz meg (felolvasol 1–3 sort, utalsz jelenetre), és ezeket értelmezed; a memoritert szöveghűen, kifejezően mondod el, ha szükséges."
+   },
+   {
+    "id": "o-ir-gondolat",
+    "area": "Irodalom – tartalmi minőség (25 pont)",
+    "label": "Gondolatgazdagság, önálló vélemény, kifejtettség",
+    "points": "≈0–6",
+    "lesson": "sz-temakifejto-motivum",
+    "check": "Kapcsolatot teremtesz más művekkel, korokkal; saját, indokolt véleményt mondasz; a felelet nem marad vázlatpontok felsorolása."
+   },
+   {
+    "id": "o-ny-feladat",
+    "area": "Magyar nyelv – tartalmi minőség (15 pont)",
+    "label": "A melléklet (szöveg, ábra, dokumentum) elemzése",
+    "points": "≈0–6",
+    "lesson": "sz-szobeli",
+    "check": "A tétellap mellékletét ténylegesen használod: példákat keresel benne a jelenségre, és azokon magyarázod a szabályt."
+   },
+   {
+    "id": "o-ny-fogalom",
+    "area": "Magyar nyelv – tartalmi minőség (15 pont)",
+    "label": "Pontos fogalmak, összefüggések, példák",
+    "points": "≈0–6",
+    "lesson": "ny-szoveg",
+    "check": "A nyelvi fogalmakat definiálod és rendszerbe helyezed, saját példát is hozol; nem keversz össze rokon fogalmakat."
+   },
+   {
+    "id": "o-ny-velemeny",
+    "area": "Magyar nyelv – tartalmi minőség (15 pont)",
+    "label": "Feladatmegoldás és önálló reflexió",
+    "points": "≈0–3",
+    "lesson": "ny-kommunikacio",
+    "check": "A feladat konkrét kérdésére válaszolsz (pl. mi a szöveg kommunikációs célja), és röviden saját tapasztalatot, véleményt is kapcsolsz hozzá."
+   },
+   {
+    "id": "o-nyelvi-rend",
+    "area": "Nyelvi minőség – a két feleletre együtt (10 pont)",
+    "label": "Rendszerezés, lényegkiemelés, logikus gondolatmenet",
+    "points": "≈0–4",
+    "lesson": "ny-retorika",
+    "check": "Mindkét feleletnek hallható szerkezete van (bevezetés – kifejtés – összegzés), előre jelzed a pontokat, és az összegzésben kiemeled a lényeget."
+   },
+   {
+    "id": "o-nyelvi-szoveg",
+    "area": "Nyelvi minőség – a két feleletre együtt (10 pont)",
+    "label": "Világos, tagolt szöveg- és mondatszerkesztés, megfelelő szókincs",
+    "points": "≈0–3",
+    "lesson": "ny-stilus",
+    "check": "Teljes mondatokban, igényes köznyelven beszélsz, szakszavakat pontosan használsz, kerülöd a töltelékszavakat („ööö”, „szóval”, „ilyen”)."
+   },
+   {
+    "id": "o-nyelvi-eloadas",
+    "area": "Nyelvi minőség – a két feleletre együtt (10 pont)",
+    "label": "Érthető előadásmód",
+    "points": "≈0–3",
+    "lesson": "ny-retorika",
+    "check": "Megfelelő tempó, hangerő, tiszta artikuláció, szünetek a szerkezeti egységek között; szemkontaktus a bizottsággal; a jegyzetedet csak támpontnak használod, nem olvasod fel."
+   }
+  ]
+ }
+]

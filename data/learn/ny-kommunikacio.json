@@ -1,0 +1,166 @@
+{
+ "id": "ny-kommunikacio",
+ "goals": [
+  "Megnevezed egy beszédhelyzet hat tényezőjét és a résztvevők viszonyát egy konkrét jeleneten.",
+  "Párosítod a tényezőket a funkciókkal, és egy szöveg egésze alapján kiválasztod az elsődleges funkciót.",
+  "Elemzed a nem nyelvi jeleket, és megmondod, erősítik vagy módosítják-e a szóbeli üzenetet.",
+  "Elkülöníted a tényt a véleménytől az ellenőrizhetőség alapján.",
+  "Felismered az interjút, a riportot és a véleményközlő műfajokat, és a jellegzetességet a szövegből vett példával igazolod."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik tényezőhöz tartozik a felhívó funkció?",
+   "options": [
+    "az adóhoz",
+    "a vevőhöz",
+    "a csatornához",
+    "az üzenethez"
+   ],
+   "answer": 1,
+   "explain": "A lecke párosítása szerint a vevő → felhívó, hiszen a vevőt akarja cselekvésre bírni.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mire figyelj, ha az I. feladatlap egy műfaji jegyet kér a szövegről?",
+   "options": [
+    "Elég megnevezni a műfajt, példa nem kell",
+    "A szerző nevét is meg kell adnod mellé",
+    "Írj mellé a szövegből vett példát is",
+    "A szöveg funkcióját írd le helyette inkább"
+   ],
+   "answer": 2,
+   "explain": "Az érettségi tipp szerint műfaji jegy esetén a szövegből vett példa külön pontot ér.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik közlés elsődlegesen metanyelvi?",
+   "options": [
+    "A „cirka” szó jelentése: körülbelül.",
+    "Halló, ott vagy még? Nagyon recseg.",
+    "A könyvtár hétfőn zárva tart egész nap.",
+    "Iratkozz fel a hírlevelünkre még ma!"
+   ],
+   "answer": 0,
+   "explain": "A metanyelvi funkció a kódra, a nyelvre vonatkozik, itt egy szó jelentését magyarázza a közlés.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Miért közvetett beszédaktus a *Hideg van itt.*, ha valaki kérésnek szánja?",
+   "options": [
+    "Mert nem nyelvi jelek is kísérik",
+    "Mert megszegi a minőség maximáját",
+    "Mert a csatorna zajos, ezért torzul",
+    "Mert kijelentés, de kérésnek szánt"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint közvetett beszédaktusban a forma és a szándék eltér: a kijelentés valójában kérés lehet.",
+   "basis": "concepts[6]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "*A kiváló rendező tavaly forgatta a filmet.* Mi ebben a vélemény?",
+   "options": [
+    "a tavaly szó",
+    "a kiváló szó",
+    "a forgatás ténye",
+    "a film említése"
+   ],
+   "answer": 1,
+   "explain": "A forgatás ténye ellenőrizhető, a kiváló viszont értékelő melléknév, tehát vélemény.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Egy szövegben a szerző helyszíni tapasztalatait írja le, többeket megszólaltat. Melyik műfaj ez?",
+   "options": [
+    "interjú",
+    "esszé",
+    "riport",
+    "kommentár"
+   ],
+   "answer": 2,
+   "explain": "A módszer szerint a helyszíni tapasztalatok és a több megszólaló a riport jegye.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mit jelez a jelenetben a tanárnő összefont karja az *Értem.* mellett?",
+   "options": [
+    "Rosszallást: módosítja a szót",
+    "Egyetértést: megerősíti a szót",
+    "Bűntudatot, mert kerüli a tekintetet",
+    "Semmit, mert csak a szó számít"
+   ],
+   "answer": 0,
+   "explain": "A példa szerint a zárt testtartás a semleges szóval együtt rosszallást jelez: a nem nyelvi jel módosítja az üzenetet.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért nem tisztán tájékoztató a könyvtáras sajtószöveg?",
+   "options": [
+    "Mert számadatot is közöl",
+    "Mert egy olvasót is idéz",
+    "Mert múlt időben fogalmaz",
+    "Mert a lap is véleményt mond"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint a negyedik mondatban a lap saját véleménye jelenik meg, a tiszta hír viszont csak tényeket közöl.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik a csatorna és a kód helyes szétválasztása?",
+   "options": [
+    "Kód: telefonvonal; csatorna: magyar nyelv",
+    "Kód: képernyő; csatorna: jelnyelv",
+    "Csatorna: papír; kód: magyar nyelv",
+    "Csatorna: Morse-ábécé; kód: hanghullám"
+   ],
+   "answer": 2,
+   "explain": "A csatorna a fizikai közeg (pl. papír), a kód a jelrendszer (pl. magyar nyelv).",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért tényállítás egy számadat akkor is, ha hamis?",
+   "options": [
+    "Mert elvileg ellenőrizhető",
+    "Mert magabiztosan hangzik",
+    "Mert nincs benne szerintem",
+    "Mert hivatalos forrásból van"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a döntő kérdés az ellenőrizhetőség: a számadat lehet hamis, de elvileg ellenőrizhető.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mi történik, ha valaki tudatosan megszegi egy társalgási maximát, például ironikusan túloz?",
+   "options": [
+    "A hallgató rejtett jelentést keres mögötte",
+    "A beszélgetés emiatt azonnal megszakad",
+    "A közlés ettől metanyelvi funkciójú lesz",
+    "A közlés ettől ellenőrizhető tény lesz"
+   ],
+   "answer": 0,
+   "explain": "Az összefoglalás szerint a maximák tudatos megszegése rejtett jelentést hoz létre.",
+   "basis": "summary[4]"
+  }
+ ]
+}

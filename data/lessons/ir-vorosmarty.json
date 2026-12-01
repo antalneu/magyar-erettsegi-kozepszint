@@ -1,0 +1,453 @@
+{
+  "id": "ir-vorosmarty",
+  "title": "Vörösmarty Mihály",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Vörösmarty Mihály pályáját a nemzeti eposztól (*Zalán futása*) és a filozofikus mesedrámától (*Csongor és Tünde*) a *Szózat*on és a reformkori gondolati költészeten (*Gondolatok a könyvtárban*, *Az emberek*) át a bukás utáni látomásos lírájáig (*Előszó*, *A vén cigány*). Megtanulod a kulcsművek szerkezetét, fő kérdéseit és az életmű ívét.",
+    "examUse": "- **Írásbeli I.:** szerző–cím–műfaj–év feladatok (pl. a 2024. októberi feladatsorban *A vén cigány* – rapszódia; a 2026. októberiben a *Szózat* műnemi besorolása), idézetfelismerés (*Szózat*, *Gondolatok a könyvtárban*).\n- **Írásbeli II.:** témakifejtő esszében a nemzet sorsa, a történelem, a költői hivatás vagy a pesszimizmus–remény témájához kiváló; műértelmezésre is kerülhet Vörösmarty-vers.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. *A nemzet sorsa és az emberiség jövője*: *Szózat*, *Gondolatok a könyvtárban*, *Előszó*), a *Szózat* memoriterrel.",
+    "prereq": [
+      "ir-romantika",
+      "ir-berzsenyi-kolcsey",
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "nemzeti eposz",
+      "def": "A nemzet eredetét, hősi múltját nagy terjedelemben, eposzi kellékekkel (invokáció, csodás elemek, seregszemle) bemutató mű. Vörösmarty *Zalán futása* (1825) a honfoglalást dolgozza fel, időmértékes hexameterben."
+    },
+    {
+      "term": "drámai költemény (mesedráma)",
+      "def": "Lírai és filozofikus elemekben gazdag dráma, amely nem elsősorban színpadra, hanem olvasásra is készül. A *Csongor és Tünde* (1830) mesei keretben a boldogság kereséséről szól."
+    },
+    {
+      "term": "óda",
+      "def": "Emelkedett hangú, magasztos tárgyú lírai műfaj. A *Szózat* (1836) a nemzethez szóló, felszólító ódai költemény (szónoki beszéd jellegű hazafias vers)."
+    },
+    {
+      "term": "gondolati (filozofikus) líra",
+      "def": "Az emberi lét, a történelem, a haladás kérdéseit elmélkedő formában vizsgáló költészet. Vörösmarty fő gondolati versei: *Gondolatok a könyvtárban* (1844), *Az emberek* (1846)."
+    },
+    {
+      "term": "rapszódia",
+      "def": "Szenvedélyes, csapongó, végletes érzelmeket kifejező lírai műfaj, hirtelen hangulatváltásokkal. Vörösmarty kései főműve, *A vén cigány* a magyar rapszódia legismertebb példája."
+    },
+    {
+      "term": "látomás (vízió)",
+      "def": "Képzeletbeli, sokszor kozmikus méretű képsor, amely a történelmi eseményeket mitikus-jelképes szintre emeli. Az *Előszó* a szabadságharcot és bukását ilyen látomásként jeleníti meg."
+    },
+    {
+      "term": "keretes szerkezet",
+      "def": "A vers eleje és vége (szinte) azonos vagy egymásnak megfelelő; ez nyomatékot ad és lezárja a gondolatmenetet. Példa: a *Szózat* első és utolsó versszaka."
+    },
+    {
+      "term": "rímtelen jambikus vers",
+      "def": "Jambusokból álló, rím nélküli sorok; drámai, elmélkedő szövegekben gyakori. Vörösmarty gondolati verseiben és az *Előszó*ban is ilyen versformát használ."
+    },
+    {
+      "term": "reformkor",
+      "def": "Kb. 1825–1848: a polgári átalakulásért, a nemzeti nyelvért és kultúráért folyó küzdelem korszaka. Vörösmarty ennek vezető költője (Akadémia, *Athenaeum*, Nemzeti Színház)."
+    }
+  ],
+  "method": "**Így dolgozz egy Vörösmarty-művel:**\n\n1. **Helyezd el a pályán.** Három szakasz: *korai, romantikus-nemzeti korszak* (1820-as évek – 1830-as évek eleje: *Zalán futása*, *Csongor és Tünde*), *a reformkori közéleti és gondolati költészet* (1836–1848: *Szózat*, *Gondolatok a könyvtárban*, *Az emberek*), *a bukás utáni kései líra* (1849–1855: *Előszó*, *A vén cigány*).\n2. **Keresd a nagy kérdést.** Vörösmartynál szinte mindig egy közösségi, történelmi vagy emberiségkérdés áll a középpontban: van-e jövője a nemzetnek? Halad-e a világ? Van-e értelme a költő munkájának?\n3. **Kövesd az idősíkokat.** Múlt – jelen – jövő szembeállítása: a *Szózat*ban a dicső múlt és a kétféle jövő, az *Előszó*ban a reményteli múlt, a pusztító vihar és a „tél” jelene.\n4. **Figyeld a hangnem változását.** Lelkesítő (óda) → kétségbeesett (gondolati vers) → látomásos, kozmikus (Előszó) → szenvedélyes-csapongó, de reménnyel záruló (rapszódia).\n5. **Keress fordulópontot:** hol változik a vers? (pl. a *Gondolatok a könyvtárban* a kétségbeesés után a cselekvés vállalásával zárul).\n6. **Forma:** időmértékes hexameter (*Zalán futása*), jambikus strófák (*Szózat*), rímtelen jambusok (gondolati versek, *Előszó*), refrénes strófák (*A vén cigány*).\n7. **Fogalmazz tézist**, és mutasd meg, hogyan kapcsolódik a vers a korhoz (reformkor, 1848–49, önkényuralom).\n\n**Szóbeli tételnél:** pályakép röviden → a reformkor és a nemzeti sorskérdés → 2 mű részletesen → memoriter (*Szózat*) → összegzés, kitekintés (Kölcsey, Petőfi, Ady). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Szózat* – teljes vers (a legfontosabb Vörösmarty-memoriter).\n- *Gondolatok a könyvtárban* – a nyitó kérdés és a környező sorok.\n- *Előszó* – az első néhány sor.\n- *A vén cigány* – első versszak.\n\n> Hazádnak rendületlenűl\n> Légy híve, oh magyar;\n> Bölcsőd az s majdan sírod is,\n> Mely ápol s eltakar.\n— Vörösmarty Mihály: Szózat (1836)",
+  "examples": [
+    {
+      "title": "1. A Szózat szerkezete",
+      "task": "Bontsd szerkezeti egységekre a *Szózat*ot, és nevezd meg az egyes részek idősíkját és szerepét!",
+      "solution": "1. **Felszólítás (keret):** az első két versszak a hűségre szólít fel – a haza a bölcső és a sír helye, nincs más hely a világon.\n2. **Múlt:** a honfoglalás, Árpád, Hunyadi hősi korszaka, a szabadságért vívott harcok – ez a hűség alapja.\n3. **Jelen:** a nemzet sok szenvedés után is él; a kérdés, hogy megérdemli-e a jobb sorsot.\n4. **Jövő – két lehetőség:** vagy eljön a „jobb kor”, vagy „A nagyszerű halál” következik, amelyet a népek gyásza kísér.\n5. **Felszólítás (keret):** az utolsó két versszak visszatér a kezdő parancshoz: a 13. versszak fordított szórenddel ismétli meg az első felszólítását („Légy híve rendületlenűl / Hazádnak…”, a második felében módosítva), a 14., záró versszak pedig szó szerint megismétli a másodikat.\n\n**Értelmezés:** a keretes szerkezet a haza iránti feltétlen hűséget nyomatékosítja. A *Szózat* Kölcsey *Himnusz*ával rokon (a múlt és a sors kérdése), de nem Istenhez, hanem a **nemzethez** szól, és a jövőt a nemzet saját cselekvésétől teszi függővé ([[ir-berzsenyi-kolcsey]])."
+    },
+    {
+      "title": "2. Gondolati líra: Gondolatok a könyvtárban",
+      "task": "Mi a vers kiinduló kérdése, milyen érvek szólnak a pesszimista válasz mellett, és hogyan zárul a vers?",
+      "solution": "**Kiinduló kérdés:** „Ment-e / A könyvek által a világ elébb?” – vagyis van-e értelme a kultúrának, a tudásnak, ha a világban továbbra is nyomor és igazságtalanság uralkodik.\n\n**Pesszimista érvek:** a könyvek papírja a szegények rongyaiból készül; a könyvek bölcsessége mellett is folytatódik a háború, az elnyomás, a gazdagok önzése; az emberiség történelme újra meg újra a pusztulásba torkollik.\n\n**Fordulat és zárás:** a kétségbeesés után a lírai én mégis a cselekvést választja: a nemzetért és az emberiségért végzett munka kötelesség akkor is, ha az eredmény bizonytalan. A vers tehát a reformkori **cselekvő hazafiság** programjával zárul.\n\n*Forma:* rímtelen jambikus sorok, retorikus kérdések, felkiáltások – elmélkedő, szónoki hang (1844)."
+    },
+    {
+      "title": "3. Pályakép két kulcsszóval: remény és kétség",
+      "task": "Állítsd sorrendbe és jellemezd egy-egy szóval a következő műveket: *A vén cigány*, *Szózat*, *Előszó*, *Az emberek*, *Zalán futása*.",
+      "solution": "1. *Zalán futása* (1825) – **dicső múlt** (nemzeti eposz)\n2. *Szózat* (1836) – **hűség, remény és aggodalom**\n3. *Az emberek* (1846) – **pesszimizmus** (az emberi természet romlottsága)\n4. *Előszó* (a bukás után) – **pusztulás** (a szabadságharc kozmikus látomása, a „tél”)\n5. *A vén cigány* (1854–1855) – **kétségbeesésből születő remény** (rapszódia, „Lesz még egyszer ünnep a világon”)\n\nAz ív: a múlt dicsőítésétől a jelen kétségein át a romok közül felvillanó remény felé."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A *Szózat*ot Kölcsey művének tulajdonítani vagy a *Himnusz*szal összekeverni.",
+      "fix": "A *Himnusz* Kölcsey Ferenc műve (1823), Istenhez szóló imádság. A *Szózat* Vörösmartyé (1836), a nemzethez szóló felszólítás; zenéjét Egressy Béni szerezte."
+    },
+    {
+      "mistake": "A *Csongor és Tündé*t egyszerű tündérmesének tartani.",
+      "fix": "Mesei keretben filozofikus mű: a három vándor (Kalmár, Fejedelem, Tudós) a pénz, a hatalom és a tudás útját képviseli, az Éj monológja a lét kozmikus kérdéseit veti fel; a boldogság végül a szerelemben, a földi világban található meg."
+    },
+    {
+      "mistake": "*A vén cigány*t búsongó bordalnak olvasni.",
+      "fix": "A cigány-zenész és a mulatozás csak keret: a rapszódia a világ szenvedéseit, a történelem tragédiáit idézi fel bibliai és mitológiai képekkel, és a jövőbe vetett reménnyel zárul."
+    },
+    {
+      "mistake": "Az *Előszó*t egy könyv bevezetőjének hinni.",
+      "fix": "A cím ironikus-tragikus: a vers egy meg nem valósult jövő, egy elmaradt „mű” előszava. Valójában a szabadságharc és a bukás látomásos összegzése."
+    },
+    {
+      "mistake": "Vörösmartyt csak a reformkor lelkes hazafias költőjének látni.",
+      "fix": "Pályáján a lelkesedés mellett mély kétség, pesszimizmus is van (*Gondolatok a könyvtárban*, *Az emberek*); a kései versekben a tragédia és a remény küzd egymással."
+    }
+  ],
+  "summary": [
+    "Vörösmarty Mihály (1800–1855) a magyar romantika és a reformkor vezető költője, a nemzeti sorskérdések nagy lírikusa.",
+    "A *Zalán futása* (1825) honfoglalási nemzeti eposz hexameterben; ezzel vált a korszak elismert költőjévé.",
+    "A *Csongor és Tünde* (1830, megjelent 1831) filozofikus mesedráma a boldogság kereséséről; forrása Gergei Albert *Árgirus*-históriája.",
+    "A *Szózat* (1836) a nemzethez szóló keretes szerkezetű felszólítás a hűségre; Egressy Béni zenéjével (bemutató 1843) második nemzeti énekünk lett.",
+    "Reformkori gondolati verseiben (*Gondolatok a könyvtárban*, 1844; *Az emberek*, 1846) a haladás és az emberi természet kérdéseit vizsgálja, a kétségek ellenére a cselekvést vállalva.",
+    "1830-tól az Akadémia tagja, 1837-től az *Athenaeum* egyik szerkesztője, 1848-ban országgyűlési képviselő; a bukás után bujdosott.",
+    "Kései költészete látomásos: az *Előszó* a szabadságharc kozmikus tragédiája, *A vén cigány* rapszódia, amely a reménnyel zárul.",
+    "Vörösmarty a romantikus költőszerep kétségeit is kimondta, ezzel Ady és Babits gondolati költészetének előzménye."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mikor született és halt meg Vörösmarty Mihály?",
+        "options": [
+          "1800–1855",
+          "1790–1838",
+          "1817–1882",
+          "1823–1849"
+        ],
+        "answer": 0,
+        "explain": "1800. december 1-jén született Pusztanyéken (ma Kápolnásnyék), és 1855. november 19-én halt meg Pesten."
+      },
+      {
+        "q": "Milyen műfajú a *Zalán futása*?",
+        "options": [
+          "elbeszélő költemény",
+          "drámai költemény",
+          "nemzeti eposz",
+          "komikus eposz"
+        ],
+        "answer": 2,
+        "explain": "A *Zalán futása* (1825) a honfoglalást feldolgozó, időmértékes hexameterben írt nemzeti eposz."
+      },
+      {
+        "q": "Kik a három vándor a *Csongor és Tündé*ben?",
+        "options": [
+          "Csongor, Balga, Dimitri",
+          "Kurrah, Berreh, Duzzog",
+          "Tünde, Ilma, Mirígy",
+          "Kalmár, Fejedelem, Tudós"
+        ],
+        "answer": 3,
+        "explain": "A Kalmár (pénz), a Fejedelem (hatalom) és a Tudós (tudás) a boldogság három hamis útját képviselik. Kurrah, Berreh és Duzzog az ördögfiak, Balga Csongor szolgája, Ilma Tünde szolgálója."
+      },
+      {
+        "q": "Ki szerezte a *Szózat* zenéjét?",
+        "options": [
+          "Erkel Ferenc",
+          "Egressy Béni",
+          "Liszt Ferenc",
+          "Kodály Zoltán"
+        ],
+        "answer": 1,
+        "explain": "Egressy Béni zenéjét 1843-ban mutatták be. Erkel Ferenc a *Himnusz* zeneszerzője."
+      },
+      {
+        "q": "Melyik verssel kezdődik a kérdés: „Ment-e / A könyvek által a világ elébb?”",
+        "options": [
+          "Gondolatok a könyvtárban",
+          "Az emberek",
+          "Előszó",
+          "A vén cigány"
+        ],
+        "answer": 0,
+        "explain": "A *Gondolatok a könyvtárban* (1844) a kultúra és a haladás értelmét vizsgáló gondolati vers."
+      },
+      {
+        "q": "Mi *A vén cigány* műfaja?",
+        "options": [
+          "óda",
+          "elégia",
+          "epigramma",
+          "rapszódia"
+        ],
+        "answer": 3,
+        "explain": "Szenvedélyes, csapongó hangulatváltásai miatt rapszódia; a 2024. októberi érettségi táblázatos feladatában is így szerepelt."
+      },
+      {
+        "q": "Melyik állítás igaz az *Előszó*ra?",
+        "options": [
+          "Vörösmarty első verseskötetének bevezető költeménye.",
+          "A bukás kozmikus látomása, amelyben „tél” uralkodik.",
+          "A reformkori lelkesedés és a haladás diadalhimnusza.",
+          "Komikus eposz a falusi élet apró-cseprő bajairól."
+        ],
+        "answer": 1,
+        "explain": "Az *Előszó* a bukás után született: a reményteli múltat a pusztító vihar követi, a jelen a tél, a csend és a halál képe."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a műfajukkal! *Zalán futása*, *Csongor és Tünde*, *Szózat*, *Gondolatok a könyvtárban*, *A vén cigány*. Műfajok: drámai költemény, rapszódia, nemzeti eposz, gondolati vers, óda (hazafias felszólítás).",
+        "hints": [
+          "A drámai költemény párbeszédes, felvonásokra tagolt.",
+          "A rapszódia a kései korszakból való."
+        ],
+        "solution": "- *Zalán futása* – nemzeti eposz\n- *Csongor és Tünde* – drámai költemény\n- *Szózat* – óda (hazafias felszólítás)\n- *Gondolatok a könyvtárban* – gondolati vers\n- *A vén cigány* – rapszódia"
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? a) Vörösmarty 1830-tól a Magyar Tudós Társaság (Akadémia) tagja. b) A *Szózat* zenéjét Erkel Ferenc szerezte. c) Vörösmarty 1848-ban országgyűlési képviselő lett. d) A *Csongor és Tünde* forrása Ilosvai Selymes Péter műve. e) Vörösmarty segítette Petőfi első kötetének kiadását.",
+        "hints": [
+          "Erkel a *Himnusz* zeneszerzője.",
+          "Ilosvai a *Toldi* forrása."
+        ],
+        "solution": "a) igaz; b) hamis – Egressy Béni; c) igaz; d) hamis – Gergei Albert *Árgirus*-históriája; e) igaz – Vörösmarty közbenjárására adta ki a Nemzeti Kör Petőfi verseit 1844-ben."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban a *Csongor és Tünde* fő kérdését és a három vándor szerepét!",
+        "hints": [
+          "Mit keres Csongor, és hol találja meg?",
+          "A hármas útnál mit kínálnak a vándorok?",
+          "Gondolj az Éj monológjára is."
+        ],
+        "solution": "**Mintamegoldás:** A *Csongor és Tünde* (1830) mesei keretben a boldogság kereséséről szól. Csongor Tündét, a tündérlányt keresi, akit Mirígy, a gonosz boszorkány ármánykodása miatt elveszít. A hármas útnál három vándorral találkozik: a Kalmár a pénz, a Fejedelem a hatalom, a Tudós a tudás útján indul el, mindhárman csalódottan, kiábrándultan térnek vissza – ezek a boldogság hamis útjai. Csongor mellett Balga és Ilma komikus párja a földhözragadt, hétköznapi szerelmet képviseli. Az Éj monológja a világ keletkezéséről és pusztulásáról szóló kozmikus látomás, amely minden emberi törekvést viszonylagossá tesz. A mű végén Tünde a földi világba jön, a szerelmesek egymásra találnak: a boldogság nem a pénzben, hatalomban vagy tudásban, hanem a szerelemben, itt és most található meg."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze a *Szózat* és az *Előszó* nemzetképét és jövőképét!",
+        "hints": [
+          "A *Szózat* két lehetséges jövőt mutat, és cselekvésre szólít.",
+          "Az *Előszó* a bukás után született: milyen a jelen?"
+        ],
+        "solution": "A *Szózat* (1836) a reformkor reménykedő, de aggódó verse: a dicső múlt alapján a nemzet kétféle jövő előtt áll – a „jobb kor” vagy a „nagyszerű halál” –, és a döntés a nemzet hűségén, cselekvésén múlik. Az *Előszó* a szabadságharc bukása után azt mutatja meg, hogy a remény után valóban bekövetkezett a pusztulás: a nagy alkotás (a nemzet felemelkedése) helyett a vihar mindent elsöpört, a jelen a tél, a csend és a halál ideje. Az egyik felszólító, a másik látomásos-tragikus. A *Szózat* jövője nyitott, az *Előszó* jövője legfeljebb bizonytalan, nagyon távoli remény. A két vers együtt Vörösmarty pályájának ívét mutatja."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat:** *Vörösmarty Mihály: a nemzet sorsa és az emberiség jövője* (*Szózat*, *Gondolatok a könyvtárban*, *Előszó*). Készíts kb. 10–12 pontos vázlatot, jelöld a memoritert is!",
+        "hints": [
+          "Haladj időrendben: reformkori remény → kétely → bukás.",
+          "Mindhárom versnél nevezd meg az idősíkokat és a fordulópontot.",
+          "A végén fogalmazd meg, mi Vörösmarty válasza a „van-e értelme?” kérdésre."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Bevezetés: Vörösmarty (1800–1855) a reformkor vezető költője, a nemzeti és emberiségkérdések lírikusa.\n2. Kor: reformkor, Akadémia, *Athenaeum*, majd 1848–49 és az önkényuralom.\n3. *Szózat* (1836): felszólítás a hűségre; keretes szerkezet; múlt – jelen – kétféle jövő.\n4. **Memoriter:** a *Szózat* első versszakai.\n5. A *Szózat* és a *Himnusz* összevetése röviden ([[ir-berzsenyi-kolcsey]]).\n6. *Gondolatok a könyvtárban* (1844): a kultúra és a haladás kérdése; a könyvek „rongy”-eredete, a pesszimista érvek.\n7. Fordulat: a kétségek ellenére a cselekvés, a nemzetért végzett munka vállalása.\n8. *Előszó*: a múlt (alkotó remény) – a vihar (szabadságharc, pusztulás) – a jelen (tél, csend, halál).\n9. Látomás és kozmikus képek; a cím jelentése.\n10. Összegzés: a remény – kétely – tragédia íve; a nemzet sorsa nála mindig az emberiség sorsával összefügg.\n11. Kitekintés: *A vén cigány* reményteli zárlata; Petőfi forradalmi látomásai ([[ir-petofi]]), Ady magyarság-versei ([[ir-ady]]).\n\nLásd még: [[sz-szobeli]]."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat:** *A történelem mint irodalmi téma Vörösmarty költészetében* – mutasd be legalább három mű alapján, hogyan változik Vörösmarty történelemszemlélete!",
+        "hints": [
+          "Kezdd a *Zalán futásá*val: a múlt mint dicsőség.",
+          "*Az emberek*: a történelem mint ismétlődő pusztulás.",
+          "*Előszó*, *A vén cigány*: kozmikus látomás és remény."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. Tézis: Vörösmarty történelemképe a nemzeti múlt dicsőítésétől a világtörténelem tragikus látomásáig, majd a reményig ível.\n2. *Zalán futása* (1825): a honfoglalás dicső múltja a jelen tétlenségével szemben; eposzi forma.\n3. *Szózat* (1836): a múlt mint erkölcsi kötelezettség; a jövő a nemzet kezében.\n4. *Az emberek* (1846): a történelem körforgás, az emberi természet romlottsága miatt a haladás illúzió – pesszimizmus.\n5. *Előszó*: a szabadságharc mint kozmikus vihar, a jelen pusztulás.\n6. *A vén cigány* (1854–1855): a világtörténelem szenvedései bibliai-mitológiai képekben (Káin és Ábel, Noé bárkája, Prométheusz), majd a béke és megújulás reménye.\n7. Összevetés és a változás oka: a reformkor reménye → a bukás tapasztalata → a remény mégis.\n8. Kitekintés: a 2025. májusi érettségi témakifejtő feladata is a történelemről mint irodalmi témáról szólt – Vörösmarty mellett Kölcsey, Ady, Babits is felhasználható.\n9. Zárás.\n\nLásd: [[sz-temakifejto-motivum]], [[sz-temakifejto-eletmu]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Vörösmarty a **reformkor** (kb. 1825–1848) költője: ekkor alakult meg a Magyar Tudós Társaság (Akadémia), nyílt meg a pesti magyar színház (1837), erősödött a magyar nyelv és kultúra ügye. A korszak költészetének fő kérdése a **nemzet megmaradása és felemelkedése**. Elődei Kölcsey és Berzsenyi ([[ir-berzsenyi-kolcsey]]); fiatalabb kortársai közül Petőfit ő segítette a pályán ([[ir-petofi]]).\n\nStílusa a **romantika**: nagy ellentétek, látomások, kozmikus képek, mitikus múlt, a költő mint a nemzet szószólója ([[ir-romantika]]). Az 1849-es bukás és az önkényuralom évei kései költészetét tragikussá, látomásossá tették.",
+    "career": "- **1800. december 1.:** születik Pusztanyéken (ma Kápolnásnyék), elszegényedett kisnemesi családban.\n- Tanulmányok: Székesfehérváron a cisztercieknél, majd Pesten a piaristáknál; a **Perczel családnál** nevelősködik, beleszeret **Perczel Etelkába** – a reménytelen szerelem korai lírájának egyik forrása.\n- **1825:** *Zalán futása* – a nemzeti eposzzal országos hírnév.\n- **1830:** a Magyar Tudós Társaság (Akadémia) egyik első tagja; *Csongor és Tünde* (megjelent 1831). Drámák: *Vérnász*, *A bujdosók* (1833), *Marót bán* (1838).\n- **1836:** *Szózat*. **1837:** Bajza Józseffel és Toldy Ferenccel az *Athenaeum* folyóirat szerkesztője.\n- **1843:** feleségül veszi Csajághy Laurát; ugyanebben az évben mutatják be a *Szózat*ot Egressy Béni zenéjével.\n- **1844:** *Gondolatok a könyvtárban*; közbenjárására jelenik meg Petőfi első kötete. **1846:** *Az emberek*.\n- **1848:** országgyűlési képviselő. A bukás után sógorával, Bajzával bujdosik, csak később térhet haza.\n- **Az 1850-es évek:** elhallgatás, betegség; *Előszó* (keletkezése vitatott), *A vén cigány* (1854–1855), Shakespeare *Lear király*ának fordítása (1854).\n- **1855. november 19.:** meghal Pesten.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Nemzeti múlt és jelen:** a korai eposzokban a dicső múlt a tétlen jelen tükre (*Zalán futása*: az eposz a „régi dicsőség” hollétét firtató kérdéssel indul).\n- **A boldogság keresése:** a *Csongor és Tünde* a földi boldogság lehetőségét a szerelemben látja; a pénz, a hatalom, a tudás útja kiábrándít.\n- **Hűség és cselekvés:** a *Szózat* felszólítása szerint a nemzet sorsa a nemzet hűségén múlik; a vers a reformkori közösségi felelősség kifejezése.\n- **Kétely és pesszimizmus:** a *Gondolatok a könyvtárban* és *Az emberek* kérdése: halad-e a világ? Vörösmarty kimondja a kétségeket, de (a *Gondolatok*ban) mégis a munka, a cselekvés mellett dönt.\n- **Szerelmi líra:** a Perczel Etelkához fűződő reménytelen szerelem és a feleséghez, Csajághy Laurához írt kései versek (*A merengőhöz*, *Ábránd*) – a szerelem mint átszellemült, mindent odaadó érzés.\n- **Látomás és tragédia:** az *Előszó* kozmikus képei (vihar, tél) a szabadságharc pusztulását mitikus szintre emelik; *A vén cigány* a világ szenvedéseit idézi, de a jövő „ünnepének” reményével zárul.\n- **Forma:** hexameter (eposz), jambikus strófák, rímtelen jambusok, refrénes rapszódia; ünnepélyes, retorikus nyelv, nagy ívű mondatok.",
+    "motifs": [
+      "haza: bölcső és sír",
+      "dicső múlt – kétséges jövő",
+      "könyv, tudás, haladás",
+      "vihar, tél, csend (Előszó)",
+      "éj, kozmikus pusztulás",
+      "hármas út (Csongor és Tünde)",
+      "hegedű, cigányzene (A vén cigány)",
+      "bibliai és mitológiai képek (Káin és Ábel, Noé, Prométheusz)",
+      "ünnep, megújulás",
+      "nagyszerű halál – népek gyásza"
+    ],
+    "connections": "- **Kölcsey *Himnusz*a** (1823) és a *Szózat* (1836) a két nemzeti ének; műfaji és címzett-különbségük érettségi kérdés lehet ([[ir-berzsenyi-kolcsey]]).\n- **Petőfi** pályakezdését támogatta; a romantikus költőszerep közös, de Petőfi forradalmi optimizmusával szemben Vörösmarty kétkedőbb ([[ir-petofi]]).\n- **Arany** népies elbeszélő költeményei a Vörösmarty-féle romantikus eposz után új utat nyitottak ([[ir-arany]]).\n- A *Csongor és Tünde* rokon Madách *Az ember tragédiájá*val (filozofikus drámai költemény) – lásd [[ir-drama-magyar]].\n- **Ady** magyarság-versei és **Babits** gondolati költészete Vörösmarty kétségekkel teli hazafias és emberiségköltészetét folytatják ([[ir-ady]], [[ir-babits]]).\n- Témakifejtő esszéhez: történelem, nemzet, éjszaka/tél motívum ([[sz-temakifejto-motivum]]).",
+    "authors": [
+      "vorosmarty-mihaly"
+    ],
+    "works": [
+      "vorosmarty-mihaly--zalan-futasa",
+      "vorosmarty-mihaly--csongor-es-tunde",
+      "vorosmarty-mihaly--szozat",
+      "vorosmarty-mihaly--gondolatok-a-konyvtarban",
+      "vorosmarty-mihaly--az-emberek",
+      "vorosmarty-mihaly--eloszo",
+      "vorosmarty-mihaly--a-ven-cigany"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Vörösmarty születése és halála",
+      "back": "1800. december 1., Pusztanyék (Kápolnásnyék) – 1855. november 19., Pest"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Zalán futása* – év, műfaj, versforma",
+      "back": "1825; nemzeti eposz; hexameter"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Csongor és Tünde* – év, műfaj, forrás",
+      "back": "1830 (megj. 1831); drámai költemény (mesedráma); Gergei Albert *Árgirus*-históriája"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Szózat* – év, zeneszerző",
+      "back": "1836; Egressy Béni zenéjével bemutatva 1843-ban"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Gondolatok a könyvtárban* – év, kérdés",
+      "back": "1844; „Ment-e / A könyvek által a világ elébb?”"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az emberek* – év, hangnem",
+      "back": "1846; pesszimista gondolati vers az emberi természet romlottságáról"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Előszó* – téma, keletkezés",
+      "back": "A szabadságharc és bukás látomása (tél, csend, halál); hagyományosan 1850–51-re datálják, újabb vélemény szerint később keletkezett"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*A vén cigány* – műfaj, év",
+      "back": "Rapszódia; 1854–1855 (az érettségi útmutató 1855-öt fogad el)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Vörösmarty közéleti szerepei",
+      "back": "Akadémiai tag (1830), az *Athenaeum* szerkesztője (1837), országgyűlési képviselő (1848)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Rapszódia",
+      "back": "Szenvedélyes, csapongó, hirtelen hangulatváltásokkal teli lírai műfaj"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Vörösmarty felesége",
+      "back": "Csajághy Laura (házasság 1843); hozzá szól pl. *A merengőhöz*"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mihály Vörösmarty – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_V%C3%B6r%C3%B6smarty"
+    },
+    {
+      "title": "A magyar irodalom arcképcsarnoka: Vörösmarty Mihály (MEK)",
+      "url": "https://mek.oszk.hu/01100/01149/html/vorosmar.htm"
+    },
+    {
+      "title": "Szózat – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Sz%C3%B3zat"
+    },
+    {
+      "title": "Vörösmarty: Előszó – keletkezéstörténeti jegyzet (Fazekas Gimnázium)",
+      "url": "https://magyar.fazekas.hu/wp-content/uploads/2024/09/Vorosmarty_Eloszo.pdf"
+    },
+    {
+      "title": "Vörösmarty Mihály – Encyclopædia Universalis (1830–1848)",
+      "url": "https://www.universalis.fr/encyclopedie/mihaly-vorosmarty/2-au-service-de-la-nation-1830-1848/"
+    },
+    {
+      "title": "Hungarian literature: The 19th century – Britannica",
+      "url": "https://www.britannica.com/art/Hungarian-literature/The-19th-century"
+    },
+    {
+      "title": "Csongor és Tünde – Wikipedia-tükör (IPFS)",
+      "url": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Csongor_es_Tunde.html"
+    },
+    {
+      "title": "Vörösmarty Mihály: Szózat (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/Sz%C3%B3zat_(V%C3%B6r%C3%B6smarty_Mih%C3%A1ly)"
+    },
+    {
+      "title": "Vörösmarty Mihály: Gondolatok a könyvtárban (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/Gondolatok_a_k%C3%B6nyvt%C3%A1rban"
+    },
+    {
+      "title": "Vörösmarty Mihály: A vén cigány (Wikiforrás)",
+      "url": "https://hu.wikisource.org/wiki/A_v%C3%A9n_cig%C3%A1ny"
+    },
+    {
+      "title": "Vörösmarty Mihály: Csongor és Tünde – szereplők (MEK)",
+      "url": "https://mek.oszk.hu/01100/01122/html/cst01.htm"
+    }
+  ],
+  "unverified": [
+    "*A vén cigány* keletkezési éve forrásonként eltér: az angol Wikipedia 1854-et, a 2024. októberi érettségi útmutató 1855-öt ad meg; a leckében „1854–1855” szerepel.",
+    "Az *Előszó* keletkezése vitatott: hagyományosan 1850–51 tele, Milbacher Róbert szerint 1853–54 (a Fazekas-féle jegyzet alapján).",
+    "A *Csongor és Tünde* forrása (Gergei Albert *Árgirus*-históriája) és a *Zalán futása* hexameteres formája saját ismeret (a MEK irodalomtörténete a hexameter korabeli divatjánál említi a *Zalán futásá*t, de a formát nem mondja ki). A szereplők nevét a MEK szövegkiadása megerősítette.",
+    "*A merengőhöz* és az *Ábránd* a leckében évszám nélkül, Csajághy Laurához kötve szerepel (saját ismeret)."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Vörösmarty Mihály (1800–1855) a magyar romantika és a reformkor vezető költője, a nemzeti sorskérdések lírikusa.",
+    "A *Zalán futása* (1825) nemzeti eposz, a *Csongor és Tünde* filozofikus mesedráma a boldogság kereséséről.",
+    "A *Szózat* (1836) a nemzethez szól; Egressy Béni zenéjével második nemzeti énekünk lett.",
+    "Gondolati verseiben (*Gondolatok a könyvtárban*, *Az emberek*) a haladás értelmét kérdezi, mégis a cselekvést vállalja.",
+    "Kései, látomásos költészetének csúcsa az *Előszó* és *A vén cigány*."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–műfaj feladatok (2024. október: *A vén cigány* – rapszódia; 2026. október: a *Szózat* műnemi besorolása), idézetfelismerés.\n- **Szóbeli:** életmű-tétel a nemzet sorsáról, a *Szózat* memoriterrel."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Ne keverd: Himnusz és Szózat",
+      "text": "- *Himnusz*: Kölcsey Ferenc, 1823 – Istenhez szóló imádság.\n- *Szózat*: Vörösmarty Mihály, 1836 – a nemzethez szóló felszólítás; zenéje Egressy Béni műve (bemutató 1843)."
+    },
+    {
+      "kind": "memoriter",
+      "step": 2,
+      "title": "Memoriter: Szózat",
+      "text": "> Hazádnak rendületlenűl\n> Légy híve, oh magyar;\n> Bölcsőd az s majdan sírod is,\n> Mely ápol s eltakar.\n— Vörösmarty Mihály: Szózat (1836)"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: keresd a fordulópontot",
+      "text": "Vörösmarty gondolati verseiben szinte mindig van fordulat: a *Gondolatok a könyvtárban* a kétségbeesés után a cselekvés vállalásával zárul, *A vén cigány* a szenvedések után a reménnyel. Elemzésben ezt nevezd meg."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Szózat",
+      "author": "Vörösmarty Mihály",
+      "authorDied": 1855,
+      "text": "Hazádnak rendületlenűl\nLégy híve, oh magyar;\nBölcsőd az s majdan sírod is,\nMely ápol s eltakar.\n\nA nagy világon e kivűl\nNincsen számodra hely;\nÁldjon vagy verjen sors keze;\nItt élned, halnod kell.\n\nEz a föld, melyen annyiszor\nApáid vére folyt;\nEz, melyhez minden szent nevet\nEgy ezredév csatolt.\n\nItt küzdtenek honért a hős\nÁrpádnak hadai;\nItt törtek össze rabigát\nHunyadnak karjai.\n\nSzabadság! itten hordozák\nVéres zászlóidat,\nS elhulltanak legjobbjaink\nA hosszu harc alatt.\n\nÉs annyi balszerencse közt,\nOly sok viszály után,\nMegfogyva bár, de törve nem,\nÉl nemzet e hazán.\n\nS népek hazája, nagy világ!\nHozzád bátran kiált:\n„Egy ezredévi szenvedés\nKér éltet vagy halált!”\n\nAz nem lehet hogy annyi szív\nHiában onta vért,\nS keservben annyi hű kebel\nSzakadt meg a honért.\n\nAz nem lehet, hogy ész, erő,\nÉs oly szent akarat\nHiába sorvadozzanak\nEgy átoksúly alatt.\n\nMég jőni kell, még jőni fog\nEgy jobb kor, mely után\nBuzgó imádság epedez\nSzázezrek ajakán.\n\nVagy jőni fog, ha jőni kell,\nA nagyszerű halál,\nHol a temetkezés fölött\nEgy ország vérben áll.\n\nS a sírt, hol nemzet sűlyed el,\nNépek veszik körűl,\nS az ember millióinak\nSzemében gyászköny űl.\n\nLégy híve rendületlenűl\nHazádnak, oh magyar:\nEz éltetőd, s ha elbukál,\nHantjával ez takar.\n\nA nagy világon e kivűl\nNincsen számodra hely;\nÁldjon vagy verjen sors keze:\nItt élned, halnod kell.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Vörösmarty Mihály összes versei (MEK 01122), eredeti helyesírással"
+    },
+    {
+      "title": "A vén cigány",
+      "author": "Vörösmarty Mihály",
+      "authorDied": 1855,
+      "text": "Húzd rá cigány, megittad az árát,\nNe lógasd a lábadat hiába;\nMit ér a gond kenyéren és vizen,\nTölts hozzá bort a rideg kupába.\nMindig igy volt e világi élet,\nEgyszer fázott, másszor lánggal égett;\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot,\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nVéred forrjon mint az örvény árja,\nRendüljön meg a velő agyadban,\nSzemed égjen mint az üstökös láng,\nHúrod zengjen vésznél szilajabban,\nÉs keményen mint a jég verése,\nOdalett az emberek vetése.\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot,\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nTanulj dalt a zengő zivatartól,\nMint nyög, ordít, jajgat, sír és bömböl,\nFákat tép ki és hajókat tördel,\nÉletet fojt, vadat és embert öl;\nHáború van most a nagy világban,\nIsten sírja reszket a szent honban.\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot,\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nKié volt ez elfojtott sohajtás,\nMi üvölt, sír e vad rohanatban,\nKi dörömböl az ég boltozatján,\nMi zokog mint malom a pokolban,\nHulló angyal, tört szív, őrült lélek,\nVert hadak vagy vakmerő remények?\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot,\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nMintha ujra hallanók a pusztán\nA lázadt ember vad keserveit,\nGyilkos testvér botja zuhanását,\nS az első árvák sirbeszédeit,\nA keselynek szárnya csattogását,\nPrometheusz halhatatlan kínját.\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot:\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nA vak csillag, ez a nyomoru föld\nHadd forogjon keserű levében,\nS annyi bűn, szenny s ábrándok dühétől\nTisztuljon meg a vihar hevében,\nÉs hadd jöjjön el Noé bárkája,\nMely egy uj világot zár magába.\nHúzd, ki tudja meddig húzhatod,\nMikor lesz a nyűtt vonóbul bot:\nSziv és pohár tele búval, borral,\nHúzd rá cigány, ne gondolj a gonddal.\n\nHúzd, de mégse, - hagyj békét a húrnak,\nLesz még egyszer ünnep a világon,\nMajd ha elfárad a vész haragja,\nS a viszály elvérzik a csatákon,\nAkkor húzd meg ujra lelkesedve,\nIsteneknek teljék benne kedve.\nAkkor vedd fel ujra a vonót,\nÉs derüljön zordon homlokod,\nSzűd teljék meg az öröm borával,\nHúzd, s ne gondolj a világ gondjával.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Vörösmarty Mihály összes versei (MEK 01122), eredeti helyesírással"
+    },
+    {
+      "title": "Gondolatok a könyvtárban",
+      "author": "Vörösmarty Mihály",
+      "authorDied": 1855,
+      "text": "Hová lépsz most, gondold meg, oh tudós,\nAz emberiségnek elhányt rongyain\nKomor betűkkel, mint a téli éj,\nLeírva áll a rettentő tanulság:\n„Hogy míg nyomorra milliók születnek,\nNéhány ezernek jutna üdv a földön,\nHa istenésszel, angyal érzelemmel\nHasználni tudnák éltök napjait.”\nMiért e lom? hogy mint juh a gyepen\nLegeljünk rajta? s léha tudománytól\nZabáltan elhenyéljük a napot?\nAz isten napját! nemzet életét!\nMiért e lom? szagáról ismerem meg\nAz állatember minden bűneit.\nErény van írva e lapon; de egykor\nZsivány ruhája volt. S amott?\nAz ártatlanság boldog napjai\nEgy eltépett szűz gyönge öltönyén,\nVagy egy dühös bujának pongyoláján.\nÉs itt a törvény - véres lázadók\nHamis birák és zsarnokok mezéből\nFehérre mosdott könyvnek lapjain.\nEmitt a gépek s számok titkai!\nDe akik a ruhát elszaggaták\nHogy majd belőle csínos könyv legyen,\nSzámon kivül maradtak: Ixion\nBőszült vihartól űzött kerekén\nÖrvény nyomorban, vég nélkül kerengők.\nAz őrült ágyán bölcs fej álmodik;\nA csillagászat egy vak koldus asszony\nCondráin méri a világokat:\nVilág és vakság egy hitvány lapon!\nKönyv lett a rabnép s gyávák köntöséből\nS most a szabadság és a hősi kor\nBeszéli benne nagy történetét.\nHűség, barátság aljas hitszegők\nGunyáiból készült lapon regél.\nIrtózatos hazudság mindenütt!\nAz írt betűket a sápadt levél\nHalotti képe kárhoztatja el.\nOrszágok rongya! könyvtár a neved,\nDe hát hol a könyv mely célhoz vezet?\nHol a nagyobb rész boldogsága? - Ment-e\nA könyvek által a világ elébb?\nMent, hogy minél dicsőbbek népei,\nSalakjok annál borzasztóbb legyen,\nS a rongyos ember bőszült kebele\nDögvészt sohajtson a hír nemzetére.\nDe hát ledöntsük, amit ezredek\nÉsz napvilága mellett dolgozának?\nA bölcsek és a költők műveit,\nS mit a tapasztalás arany\nBányáiból kifejtett az idő?\nHány fényes lélek tépte el magát,\nVirrasztott a sziv égő romja mellett,\nHogy tévedt, sujtott embertársinak\nIrányt adjon s erőt, vigasztalást.\nAz el nem ismert érdem hősei,\nKiket - midőn már elhunytak s midőn\nIngyen tehette - csúfos háladattal\nKezdett imádni a galád világ,\nNépboldogító eszmék vértanúi\nŐk mind e többi rongykereskedővel,\nEz únt fejek - s e megkorhadt szivekkel,\nRosz szenvedélyek oktatóival\nŐk mind együtt - a jók a rosz miatt -\nEgy máglya üszkén elhamvadjanak?\nOh nem, nem! amit mondtam, fájdalom volt,\nHogy annyi elszánt lelkek fáradalma,\nOly fényes elmék a sár fiait\nA sűlyedéstől meg nem mentheték!\nHogy még alig bír a föld egy zugot,\nEgy kis virányt a puszta homokon\nHol legkelendőbb név az emberé,\nHol a teremtés ősi jogai\nE névhez „ember!” advák örökűl -\nKivéve aki feketén született,\nMert azt baromnak tartják e dicsők\nS az isten képét szíjjal ostorozzák.\nÉs mégis - mégis fáradozni kell.\nEgy újabb szellem kezd felküzdeni,\nEgy új irány tör át a lelkeken:\nA nyers fajokba tisztább érzeményt\nS gyümölcsözőbb eszméket oltani,\nHogy végre egymást szívben átkarolják,\nS uralkodjék igazság, szeretet.\nHogy a legalsó pór is kunyhajában\nMondhassa bizton: nem vagyok magam!\nTestvérim vannak, számos milliók;\nÉn védem őket, ők megvédnek engem.\nNem félek tőled, sors, bármit akarsz.\nEz az, miért csüggedni nem szabad.\nRakjuk le, hangyaszorgalommal, amit\nAgyunk az ihlett órákban teremt.\nS ha összehordtunk minden kis követ,\nÉpítsük egy újabb kor Bábelét,\nMíg oly magas lesz, mint a csillagok.\nS ha majd benéztünk a menny ajtaján,\nKihallhatók az angyalok zenéjét,\nÉs földi vérünk minden csepjei\nMagas gyönyörnek lángjától hevültek,\nMenjünk szét mint a régi nemzetek,\nÉs kezdjünk újra tűrni és tanulni.\nEz hát a sors és nincs vég semmiben?\nNincs és nem is lesz, míg a föld ki nem hal\nS meg nem kövűlnek élő fiai.\nMi dolgunk a világon? küzdeni,\nÉs tápot adni lelki vágyainknak.\nEmber vagyunk, a föld s az ég fia.\nLelkünk a szárny, mely ég felé viszen,\nS mi ahelyett, hogy törnénk fölfelé,\nUnatkozzunk s hitvány madár gyanánt\nPosvány iszapját szopva éldegéljünk?\nMi dolgunk a világon? küzdeni\nErőnk szerint a legnemesbekért.\nElőttünk egy nemzetnek sorsa áll.\nHa azt kivíttuk a mély sülyedésből\nS a szellemharcok tiszta sugaránál\nOlyan magasra tettük, mint lehet,\nMondhatjuk, térvén őseink porához:\nKöszönjük élet! áldomásidat,\nEz jó mulatság, férfi munka volt!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Vörösmarty Mihály összes versei (MEK 01122), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Vörösmarty Mihály: Szózat",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Vörösmarty Mihály* Szózat *című versét! Mutassa be a vers szerkezetét, a múlt, a jelen és a jövő képeit, és fogalmazza meg véleményét arról, miért vált második nemzeti énekünkké!*\n\nEgy közösség akkor marad meg, ha tagjai vállalják egymást a nehéz időkben is. Vörösmarty Mihály 1836-ban írt *Szózat* című verse ezt a hűséget kéri a nemzet minden tagjától. Tézisem az, hogy a Szózat a múlt áldozataira hivatkozva a jelen kötelességét fogalmazza meg, és a jövő két lehetőségének bemutatásával döntés elé állítja az olvasót.\n\nA vers keretes szerkezetű. Az első két versszak felszólítással indul: „Hazádnak rendületlenűl / Légy híve, oh magyar.” A felszólító mód és a megszólítás szónoki beszédhelyzetet teremt, a beszélő a nemzet egészéhez fordul. A második versszak ezt meg is indokolja: a haza bölcső és sír egyszerre, vagyis az ember élete elejétől végéig hozzá kötődik. A zárlat ugyanezt a két versszakot ismétli, kis változtatással, így a keret megerősíti a vers üzenetét.\n\nA keretes részek között a vers végigvezet a nemzet történelmén. A múltat bemutató versszakok a dicső múltat idézik fel: Árpád honfoglalását és Hunyadi harcait, valamint a szabadságért hozott áldozatokat. A múlt itt erkölcsi kötelezettség: azért kell hűnek lenni a hazához, mert elődeink vérrel szerezték és védték meg. A vers ezután a jelenhez fordul, amelyet a küzdelem és a remény határoz meg. Felsorolja, hogy a nemzet „annyi balszerencse közt” is fennmaradt, és joggal kérhet életet.\n\nA vers gondolati csúcspontja a kétféle jövő. Az egyik lehetőség a remény: „Még jőni kell, még jőni fog / Egy jobb kor”. A másik a „nagyszerű halál”, amelyben az egész nemzet elpusztul, és a népek gyászolják. A két jövőkép közül a vers nem dönt egyértelműen, hanem az olvasóra bízza a választást. Ez a feszültség adja a vers drámai erejét: a jövő a nemzet cselekvésén múlik.\n\nA Szózat nyelvi eszközei is a szónoki hatást erősítik. A vers sok felszólító és felkiáltó mondatot tartalmaz, és gyakran ismétel: a „Hazádnak rendületlenűl” kezdetű versszak a keretben kétszer is elhangzik, a jövőről szóló részben pedig a „még jőni” szerkezet kétszer követi egymást. Az ismétlés és a párhuzam a szónoklat ősi eszköze, amely a hallgatót meggyőzni és cselekvésre bírni akarja. A vers megszemélyesíti a hazát is: bölcső és sír, amely ápol és eltakar. A népek, a világ is szereplővé válik, hiszen a „nagyszerű halál” esetén a népek gyászolnák a magyart. Ez a tágítás azt mutatja, hogy a nemzet sorsa az emberiség sorsának része. A vers jambikus sorai és ünnepélyes hangja himnikus jelleget adnak a költeménynek, ezért is alkalmas arra, hogy énekként a közösség hangjává váljon.\n\nA zárlat visszatér a felszólításhoz: „Itt élned, halnod kell.” Az ismétlés most már a végiggondolt történelem és a kétféle jövő után szól, ezért nem egyszerű parancs, hanem tudatos döntés. Véleményem szerint ez a magyarázata annak, hogy a Szózat második nemzeti énekünk lett. Míg Kölcsey Himnusza Istenhez szóló imádság, a Szózat az emberhez szól, és a felelősséget a nemzet tagjaira helyezi. Ma is érvényes üzenete, hogy a közösségért mindenki felelős, és a jövő attól függ, mit teszünk a jelenben. A vers üzenete különösen akkor érthető meg, ha a kor helyzetére gondolunk: a reformkorban a nemzet jövője valóban bizonytalan volt, és a költő a közösség összetartására szólított fel. A Szózat ezért nem csupán ünnepi vers, hanem a felelős közösségi gondolkodás ma is érvényes példája."
+    },
+    {
+      "title": "A nemzet sorsa Vörösmarty Mihály lírájában",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan változik a nemzet és az emberiség sorsáról alkotott kép Vörösmarty Mihály költészetében! Elemzését legalább három, különböző pályaszakaszból származó műre alapozza!*\n\nVörösmarty Mihály a reformkor legjelentősebb költője volt, akinek életművét végigkísérte a nemzet és az emberiség sorsa iránti aggodalom. Tézisem az, hogy Vörösmarty költészetében ez a kérdés pályája során egyre tragikusabbá válik: a *Szózat* (1836) még a cselekvésre buzdít, a *Gondolatok a könyvtárban* (1844) már a kultúra értelmében is kételkedik, *A vén cigány* (1854–1855) pedig a szabadságharc bukása után látomásos kétségbeesésből jut el egy halvány reményig.\n\nA *Szózat* a reformkor bizakodó légkörében született. A vers felszólítással kezdődik és zárul („Hazádnak rendületlenűl / Légy híve, oh magyar”), és a múlt dicsőségére hivatkozva a jelen kötelességét fogalmazza meg. A vers kétféle jövőt rajzol: a „jobb kor” reményét és a „nagyszerű halál” lehetőségét. A tragikus jövőkép tehát már itt is jelen van, de a hangsúly a cselekvésen, a hűségen van: a nemzet sorsa a nemzet kezében van.\n\nA *Gondolatok a könyvtárban* nyolc évvel később már az egész emberiség sorsát vizsgálja. A lírai én a könyvtárban állva felteszi a kérdést, hogy a könyvek, a tudomány és a kultúra tettek-e jobbá bármit. A vers sötét képekkel mutatja meg, hogy a könyvek rongyokból készült papírján az emberi szenvedés nyomai látszanak, a haladás pedig nem szüntette meg a nyomort és az igazságtalanságot. A rímtelen, jambikus sorok elmélkedő, vitatkozó hangot adnak. A vers végül mégis eljut a cselekvés igenléséhez: a zárósor („Ez jó mulatság, férfi munka volt!”) a küzdelem vállalását jelenti, még ha a végső eredmény bizonytalan is.\n\n*A vén cigány* a szabadságharc bukása és az önkényuralom évei után született, Vörösmarty utolsó nagy verse. A költő a cigányzenészt szólítja meg, és arra biztatja, hogy húzza a nótát, amíg csak lehet. A vers látomásos képekben idézi fel a világ zűrzavarát: vihar, háború és bibliai képek jelennek meg (a „Gyilkos testvér”, vagyis Káin, és Noé bárkája). A refrénszerűen ismétlődő felszólítás („Húzd rá cigány, megittad az árát”) a kétségbeesés és a mámor kifejezése. A zárlatban azonban megfordul a hang: a beszélő egy jövőbeli ünnepet ígér, amikor a világ megtisztul és béke lesz.\n\nA három vers formája is jól mutatja a gondolkodás változását. A Szózat szabályos, zárt versszakokból áll, keretes szerkezete a rend és a bizonyosság érzését kelti. A *Gondolatok a könyvtárban* rímtelen, szabadabban áramló sorai a gondolkodás folyamatát, a kételkedést és a vitát érzékeltetik: a beszélő kérdez, ellenvet, majd válaszol önmagának. *A vén cigány* rapszódia, amelyben a hangulat gyorsan változik, a képek egymásba zuhannak, és a felszólítások ritmusa szinte a zene lüktetését idézi. A forma tehát a reformkori bizakodás rendjétől a bukás utáni zűrzavarig halad. Közös vonás ugyanakkor, hogy Vörösmarty mindhárom versben megszólít valakit: a nemzetet, a tudóst, illetve a cigányzenészt. A megszólítás azt jelzi, hogy a költő a legsötétebb pillanatokban sem mond le a párbeszédről és a közösségről.\n\nA három mű összevetéséből kiderül, hogy Vörösmarty a nemzet sorsáról egyre tágabb, egyetemesebb távlatban gondolkodik, és egyre több kétellyel. A remény azonban egyik versből sem tűnik el teljesen, csak egyre nehezebben születik meg. Véleményem szerint éppen ez teszi Vörösmarty lírájának hangját hitelessé: nem hamis bizakodást hirdet, hanem a kétségek ellenére is kitart a cselekvés és a remény mellett. Vörösmarty költészete így a magyar líra egyik legmegrázóbb példája arra, hogyan lehet a történelmi tragédiák között is megőrizni az emberi méltóságot és a jövőbe vetett hitet."
+    }
+  ]
+}

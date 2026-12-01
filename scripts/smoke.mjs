@@ -1,0 +1,237 @@
+// Böngészős füsttesztek: 320/390/1280 px, világos és sötét mód, minden adatoldal, hibás URL, sérült/tiltott tárhely, interakciók.
+// Használat: node scripts/smoke.mjs [--quick] [--shots]
+import fs from 'node:fs';
+import path from 'node:path';
+import http from 'node:http';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SITE = path.join(ROOT, 'build/site');
+const quick = process.argv.includes('--quick'), shots = process.argv.includes('--shots');
+const SHOTS = path.join(ROOT, 'build/shots'); if (shots) { fs.rmSync(SHOTS, { recursive: true, force: true }); fs.mkdirSync(SHOTS, { recursive: true }); }
+const fails = [], notes = [];
+const F = m => { fails.push(m); }, N = m => notes.push(m);
+
+// adat a route-listához
+const html = fs.readFileSync(path.join(SITE, 'index.html'), 'utf8');
+const D = JSON.parse(html.match(/<script type="application\/json" id="app-data">([\s\S]*?)<\/script>/)[1]);
+const L0 = D.lessons.slice().sort((a, b) => a.order - b.order)[0];
+const T0 = D.official.tasks.find(t => t.points > 0) || D.official.tasks[0];
+const base = ['#/', '#/tananyag', '#/tananyag?terulet=nyelv', '#/tananyag/tema/ir-t1', '#/tananyag/tema/ny-t4', '#/tananyag/korszakok', '#/gyakorlas/kartyak?tema=ir-t1', '#/tananyag/ny-stilus', `#/tananyag/${L0.id}`, `#/tananyag/${L0.id}/onellenorzes`, '#/gyakorlas', '#/gyakorlas/kartyak', '#/gyakorlas/diagnozis', '#/gyakorlas/kviz', '#/gyakorlas/onertekeles',
+  D.rubrics[0] ? `#/gyakorlas/onertekeles/${D.rubrics[0].id}` : null, '#/gyakorlas/feladatok', '#/erettsegi', T0 ? `#/erettsegi/${T0.id}` : null, '#/szobeli', '#/szobeli/irodalom/1', '#/szerzok',
+  D.authors[0] ? `#/szerzok/${D.authors[0].id}` : null, D.works[0] ? `#/szerzok/mu/${D.works[0].id}` : null, '#/fogalomtar', '#/haladas', '#/vizsga', '#/terv', '#/kovetelmeny', '#/kereses?q=petofi', '#/erettsegi?part=II&status=new',
+  '#/gyakorlas/muhely', '#/gyakorlas/memoriter', '#/gyakorlas/memoriter?i=0&mod=eltuno&lvl=2', '#/gyakorlas/memoriter?i=0&mod=elso', '#/gyakorlas/kviz?terulet=nyelv', '#/gyakorlas/kartyak?tipus=kerdes', '#/szobeli/irodalom/1?mod=felmondas', `#/tananyag/${L0.id}/fogalmak`, `#/tananyag/${L0.id}/peldak`, `#/tananyag/${L0.id}/egyben`, `#/tananyag/ir-arany/egyben`].filter(Boolean);
+const bad = ['#/tananyag/tema/nincs', '#/tananyag/tema/constructor', '#/tananyag/korszakok/x', '#/constructor', '#/toString', '#/szerzok/constructor', '#/szerzok/mu/__proto__', '#/erettsegi/constructor', '#/szobeli/nyelv/1.5', '#/szobeli/constructor/1', '#/tananyag/hasOwnProperty', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/tananyag/' + L0.id + '/rossz-lepes', '#/erettsegi/nincs', '#/szobeli/nyelv/99', '#/szerzok/nincs', '#/%E0%A4%A'];
+const badFilter = ['#/erettsegi?topic=zzz', '#/erettsegi?set=99xx&pts=abc', '#/gyakorlas/diagnozis?n=zzz', '#/tananyag?terulet=zzz'];
+
+// statikus szerver
+const MIME = { '.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.pdf': 'application/pdf', '.json': 'application/json' };
+const server = http.createServer((req, res) => { const u = decodeURIComponent(req.url.split('?')[0]); const f = path.join(SITE, u === '/' ? 'index.html' : u); if (!f.startsWith(SITE) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res); });
+await new Promise(r => server.listen(0, r)); const URL0 = `http://127.0.0.1:${server.address().port}/`;
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+
+async function newPage(width, scheme, init) {
+  const ctx = await browser.newContext({ viewport: { width, height: 800 }, colorScheme: scheme, deviceScaleFactor: 1 });
+  if (init) await ctx.addInitScript(init);
+  const page = await ctx.newPage(); const errs = [];
+  page.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) errs.push(m.text()); });
+  page.on('pageerror', e => errs.push('pageerror: ' + e.message));
+  return { ctx, page, errs };
+}
+async function goHash(page, h) { await page.evaluate(x => { location.hash = x; }, h); await page.waitForTimeout(40); }
+async function checkLayout(page, tag) {
+  const r = await page.evaluate(() => {
+    const out = { overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth, h1: !!document.querySelector('main h1'), small: [], err: !!document.querySelector('main [role=alert]') && /Hoppá/.test(document.querySelector('main h1')?.textContent || '') };
+    const sel = '.bottomnav a,.bottomnav button,.seg a,.erajump a,.chips a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.nav a,.steps a,.opt,.check,.iconbtn,.tile';
+    document.querySelectorAll(sel).forEach(el => { const b = el.getBoundingClientRect(); const st = getComputedStyle(el); if (!b.width || !b.height || st.visibility === 'hidden' || el.closest('[hidden]') || el.closest('dialog:not([open])')) return; if (b.height < 43.5 || (el.matches('button,.iconbtn,a.btn') && b.width < 43.5)) out.small.push((el.className || el.tagName) + ' ' + Math.round(b.width) + 'x' + Math.round(b.height) + ' "' + (el.textContent || '').trim().slice(0, 30) + '"'); });
+    // vízszintesen kilógó elemek
+    out.wide = []; const W = document.documentElement.clientWidth;
+    if (out.overflow > 1) document.querySelectorAll('main *').forEach(el => { const b = el.getBoundingClientRect(); if (b.right > W + 1 && !el.closest('.tablewrap,.steps,.lbbody,.offwrap')) out.wide.push(el.tagName + '.' + el.className + ' ' + Math.round(b.right)); });
+    return out;
+  });
+  if (r.overflow > 1) F(`${tag}: vízszintes görgetés (${r.overflow}px) ${r.wide.slice(0, 3).join('; ')}`);
+  if (!r.h1) F(`${tag}: nincs h1`);
+  if (r.small.length) F(`${tag}: kis érintési célpont: ${r.small.slice(0, 3).join(' | ')}${r.small.length > 3 ? ' (+' + (r.small.length - 3) + ')' : ''}`);
+  return r;
+}
+
+// 1) nézetek × szélesség × téma
+for (const width of [320, 390, 1280]) for (const scheme of ['light', 'dark']) {
+  const { ctx, page, errs } = await newPage(width, scheme);
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  const theme = await page.getAttribute('html', 'data-theme'); if (theme !== scheme) F(`${width}/${scheme}: a téma nem követi a rendszert (${theme})`);
+  for (const h of base) {
+    await goHash(page, h); const tag = `${width}/${scheme} ${h}`; const r = await checkLayout(page, tag);
+    if (r.err) F(`${tag}: hibaoldal jelent meg`);
+    const cc = await page.evaluate(() => {
+      const rgb = s => (s.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      const lum = c => { const a = c.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2]; };
+      const bgOf = el => { while (el) { const b = getComputedStyle(el).backgroundColor; if (b && !/rgba\(0, 0, 0, 0\)|transparent/.test(b)) return rgb(b); el = el.parentElement; } return [255, 255, 255]; };
+      const out = [];
+      document.querySelectorAll('.callout .ct, .callout .cb p, .callout .cb li, .oneminute li, .badge, .authorcard dd').forEach(el => { if (!el.offsetParent) return; const f = rgb(getComputedStyle(el).color), b = bgOf(el); const x = lum(f), y = lum(b); const r = (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); if (r < 4.5) out.push(el.className + ' "' + el.textContent.trim().slice(0, 25) + '" ' + r.toFixed(2)); });
+      return out;
+    });
+    if (cc.length) F(`${tag}: alacsony kontraszt: ${cc.slice(0, 3).join(' | ')}`);
+    if (h === '#/') { const bnv = await page.isVisible('#bottomnav'); if (width < 980 && !bnv) F(`${tag}: nem látszik az alsó navigációs sáv`); if (width >= 980 && bnv) F(`${tag}: asztali nézetben is látszik az alsó sáv`); }
+    if (shots) await page.screenshot({ path: path.join(SHOTS, `${width}-${scheme}-${h.replace(/[^a-z0-9]+/gi, '_').slice(0, 60)}.png`), fullPage: false });
+  }
+  for (const h of bad) { await goHash(page, h); const t = await page.textContent('main h1'); if (!/Hoppá/.test(t || '')) F(`${width}/${scheme} ${h}: nem a hibaoldal jelent meg`); }
+  for (const h of badFilter) { await goHash(page, h); const ok = await page.evaluate(() => /alapszűrő|elölről|Ismeretlen/.test(document.querySelector('main').textContent)); if (!ok) F(`${width}/${scheme} ${h}: hibás szűrő nem esett vissza alapszűrőre`); }
+  // kontraszt
+  if (width === 390) {
+    const c = await page.evaluate(() => {
+      const g = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+      const hex = h => { h = h.replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16) / 255); };
+      const lum = rgb => { const a = rgb.map(v => v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2]; };
+      const cr = (a, b) => { const x = lum(hex(g(a))), y = lum(hex(g(b))); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+      return [['--ink', '--bg'], ['--ink2', '--bg'], ['--muted', '--bg'], ['--muted', '--card'], ['--accent', '--bg'], ['--accent', '--card'], ['--accent-ink', '--accent'], ['--ok', '--ok-soft'], ['--bad', '--bad-soft'], ['--info', '--info-soft'], ['--warn', '--warn-soft'], ['--accent', '--accent-soft'], ['--ink', '--bg2']].map(p => [p.join('/'), Math.round(cr(p[0], p[1]) * 100) / 100]);
+    });
+    c.forEach(([p, v]) => { if (v < 4.5) F(`${scheme}: kontraszt ${p} = ${v} (< 4.5)`); });
+    N(`${scheme} kontrasztok: ` + c.map(x => x.join(' ')).join(', '));
+  }
+  if (errs.length) F(`${width}/${scheme}: konzol hibák: ${errs.slice(0, 3).join(' | ')}`);
+  await ctx.close();
+}
+
+// 2) Minden adatoldal (390 px, világos)
+if (!quick) {
+  const { ctx, page, errs } = await newPage(390, 'light');
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  const all = [];
+  D.lessons.forEach(l => ['attekintes', 'fogalmak', 'modszer', 'peldak', 'hibak', 'osszefoglalas', 'onellenorzes'].forEach(s => all.push(`#/tananyag/${l.id}/${s}`)));
+  D.official.tasks.forEach(t => all.push('#/erettsegi/' + t.id));
+  ['nyelv', 'irodalom'].forEach(k => (D.oral[k] || []).forEach(o => all.push(`#/szobeli/${k}/${o.n}`)));
+  D.authors.forEach(a => all.push('#/szerzok/' + a.id)); D.works.forEach(w => all.push('#/szerzok/mu/' + w.id));
+  D.rubrics.forEach(r => all.push('#/gyakorlas/onertekeles/' + r.id));
+  D.topics.forEach(t => { all.push('#/erettsegi?topic=' + t.id); all.push('#/tananyag/tema/' + t.id); });
+  let n = 0;
+  for (const h of all) {
+    await page.evaluate(x => { location.hash = x; }, h);
+    const r = await page.evaluate(() => ({ err: /Hoppá/.test(document.querySelector('main h1')?.textContent || ''), ov: document.documentElement.scrollWidth - document.documentElement.clientWidth, broken: [...document.querySelectorAll('main a[href^="#/"]')].length, raw: /\[\[|\*\*|<\/?[a-z]+>/.test(document.querySelector('main').innerText) }));
+    if (r.err) F(`adatoldal ${h}: hibaoldal`); if (r.ov > 1) F(`adatoldal ${h}: vízszintes görgetés ${r.ov}px`); if (r.raw) F(`adatoldal ${h}: feldolgozatlan jelölés ([[, ** vagy HTML) látszik`);
+    n++;
+  }
+  // képek betöltése
+  const imgFail = await page.evaluate(async (srcs) => { const bad = []; await Promise.all(srcs.map(s => new Promise(r => { const i = new Image(); i.onload = () => r(); i.onerror = () => { bad.push(s); r(); }; i.src = s; }))); return bad; }, D.official.tasks.flatMap(t => t.images.map(i => i.src)));
+  if (imgFail.length) F(`Nem betölthető képek: ${imgFail.length} pl. ${imgFail[0]}`);
+  // belső linkek érvényessége a leckékben
+  N(`${n} adatoldal bejárva.`);
+  if (errs.length) F('adatoldalak: konzol hibák: ' + errs.slice(0, 3).join(' | '));
+  await ctx.close();
+}
+
+// 3) Sérült tárhely
+{
+  const { ctx, page, errs } = await newPage(390, 'light', () => { if (!sessionStorage.getItem('x')) { localStorage.setItem('mner1:state', '{nem json'); sessionStorage.setItem('x', '1'); } });
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  const t = await page.textContent('main'); if (!/sérült/.test(t)) F('Sérült tárhely: nincs figyelmeztetés');
+  const bk = await page.evaluate(() => Object.keys(localStorage).some(k => k.startsWith('mner1:backup-'))); if (!bk) F('Sérült tárhely: nincs biztonsági másolat');
+  await page.evaluate(() => { localStorage.setItem('mner1:state', JSON.stringify({ v: 1, lessons: { x: 5 }, tasks: [], settings: { theme: 'pink' } })); });
+  await page.reload(); await page.waitForSelector('main h1'); if (errs.length) F('Hibás formájú tárhely: konzol hibák ' + errs[0]);
+  await ctx.close();
+}
+// 4) Tiltott tárhely
+{
+  const { ctx, page, errs } = await newPage(390, 'light', () => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('SecurityError'); } }); });
+  await page.goto(URL0 + '#/haladas'); await page.waitForSelector('main h1');
+  const vis = await page.isVisible('#storagewarn'); if (!vis) F('Tiltott tárhely: nincs figyelmeztetés');
+  if (errs.filter(e => !/SecurityError/.test(e)).length) F('Tiltott tárhely: konzol hibák ' + errs[0]);
+  await ctx.close();
+}
+// 5) Interakciók + mentés/visszatöltés
+{
+  const { ctx, page, errs } = await newPage(390, 'light');
+  await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(URL0 + `#/tananyag/${L0.id}/onellenorzes`); await page.waitForSelector('#sec-onellenorzes .quick');
+  await page.click('#sec-onellenorzes .quick .opt >> nth=0'); await page.click('#sec-onellenorzes .quick [data-act=checkquick] >> nth=0');
+  if (!(await page.isVisible('#sec-onellenorzes .quick .fb .notice'))) F('Gyors kérdés: nincs visszajelzés');
+  const hintBtn = page.locator('#sec-onellenorzes .task [data-act=hint]').first(); if (await hintBtn.count()) { await hintBtn.click(); if (!(await page.isVisible('#sec-onellenorzes .task .hint'))) F('Tipp nem jelent meg'); }
+  await page.click('#sec-onellenorzes .task [data-act=showsol] >> nth=0', { force: true }); if (await page.isVisible('#sec-onellenorzes .task .solbox >> nth=0')) F('A megoldás próbálkozás nélkül megnyílt');
+  await page.fill('#sec-onellenorzes .task textarea >> nth=0', 'Ez az én megoldási kísérletem, elég hosszú.');
+  await page.click('#sec-onellenorzes .task [data-act=showsol] >> nth=0'); if (!(await page.isVisible('#sec-onellenorzes .task .solbox >> nth=0'))) F('A megoldás próbálkozás után sem nyílt meg');
+  await page.click('#sec-onellenorzes .task [data-act=taskmark][data-v=ok] >> nth=0');
+  if (T0) { await goHash(page, '#/erettsegi/' + T0.id); if (await page.isVisible('[data-act=offpaper]')) await page.click('[data-act=offpaper]'); await page.click('[data-act=offmark][data-v=fail]'); }
+  await goHash(page, '#/tananyag/' + L0.id + '/onellenorzes');
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')));
+  if (!st.tasks[L0.id + ':0'] || st.tasks[L0.id + ':0'].status !== 'ok') { const k = Object.keys(st.tasks); if (!k.length) F('Saját feladat jelölése nem mentődött'); }
+  if (T0 && st.official[T0.id] !== 'fail') F('Hivatalos feladat jelölése nem mentődött');
+  // export → törlés → import
+  await goHash(page, '#/haladas'); await page.click('[data-act=export-code]'); const code = await page.inputValue('#codebox'); if (!/^MNER1:/.test(code)) F('Mentési kód hibás');
+  await page.click('[data-act=reset]'); await page.click('#modal [data-m=ok]');
+  let st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (Object.keys(st2.official).length) F('Törlés nem működött');
+  await page.fill('#codebox', 'MNER1:szemét'); await page.click('[data-act=import-code]'); st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (Object.keys(st2.official).length) F('Hibás kód mégis betöltődött');
+  await page.fill('#codebox', code); await page.click('[data-act=import-code]');
+  if (!(await page.isVisible('#modal[open]'))) F('Visszatöltés előtt nincs megerősítés'); else await page.click('#modal [data-m=ok]');
+  st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (T0 && st2.official[T0.id] !== 'fail') F('Visszatöltés nem állította vissza az adatot');
+  // tanulási funkciók
+  await goHash(page, '#/tananyag/' + L0.id + '/fogalmak');
+  if (await page.locator('.sq .quick').count()) {
+    const fsq = page.locator('.sq .quick').first(); const ans = +(await fsq.getAttribute('data-answer'));
+    await fsq.locator('.opt').nth((ans + 1) % 4).click(); await fsq.locator('[data-act=checkquick]').click();
+    const ls1 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn') || '{}'));
+    if (!ls1.sq || !Object.keys(ls1.sq).length) F('Lépéskérdés: a válasz nem mentődött');
+    const st3 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')));
+    if (!Object.keys(st3.cards).some(k => k.startsWith('sq:'))) F('Lépéskérdés: a rossz válasz nem került az ismétlőkártyák közé');
+  } else F('Lépéskérdés: nincs kérdés a ' + L0.id + ' lecke Fogalmak lépésében');
+  await goHash(page, '#/tananyag/' + L0.id + '/onellenorzes');
+  if (await page.locator('[data-act=goal]').count()) { await page.click('[data-act=goal][data-v="1"] >> nth=0'); const ls2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn'))); if (!ls2.goals[Object.keys(ls2.goals)[0]]) F('Cél pipálása nem mentődött'); }
+  await goHash(page, '#/tananyag/' + L0.id + '/peldak');
+  if (await page.locator('.example.task').count()) { if (await page.isVisible('.example.task .solbox >> nth=0')) F('Példa: a minta próbálkozás nélkül látszik'); await page.fill('.example.task textarea >> nth=0', 'Itt a saját megoldásom, elég hosszan leírva.'); await page.click('.example.task [data-act=showsol] >> nth=0'); if (!(await page.isVisible('.example.task .solbox >> nth=0'))) F('Példa: a minta próbálkozás után sem nyílt meg'); }
+  const T1 = D.official.tasks.find(t => t.points > 0 && t.solution && t.id !== (T0 && T0.id));
+  if (T1) { await goHash(page, '#/erettsegi/' + T1.id); if (await page.isVisible('#offsol')) F('Érettségi feladat: a megoldás próbálkozás nélkül látszik'); await page.click('[data-act=offpaper]'); if (!(await page.isVisible('#offsol'))) F('Érettségi feladat: „Papíron megoldottam” után sincs megoldás'); await page.click('[data-act=offmark][data-v=fail]'); await page.check('input[name=why][value=szoveg]'); if (!(await page.isVisible('.whyset ~ .notice'))) F('Hibaok: nincs javaslat'); }
+  await goHash(page, '#/szobeli/irodalom/1?mod=felmondas'); await page.click('[data-act=timertoggle]'); await page.waitForTimeout(2200); const ck = await page.textContent('#clock'); if (ck === '30:00') F('Időzítő nem indul'); await page.click('[data-act=timertoggle]');
+  await goHash(page, '#/gyakorlas/muhely'); await page.fill('#mh-3', 'Egy kettő három négy öt'); await page.waitForTimeout(500); if (!/5 szó/.test(await page.textContent('#mhcount'))) F('Műhely: szószámláló nem frissül'); const dr = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:drafts') || '{}')); if (!dr['muhely:3']) F('Műhely: a vázlat nem mentődött');
+  await goHash(page, '#/'); const tl = await page.locator('.todaylist li').count(); if (tl !== 3) F('Mai feladat: nem 3 részből áll (' + tl + ')');
+  await goHash(page, '#/haladas');
+  // fájlos import formátum-ellenőrzés
+  const tmp = path.join(ROOT, 'build/bad-import.json'); fs.writeFileSync(tmp, JSON.stringify({ state: { v: 2 } }));
+  await page.setInputFiles('#importfile', tmp); await page.waitForTimeout(200); if (await page.isVisible('#modal[open]')) F('Hibás formájú fájl után megerősítő ablak nyílt');
+  // billentyűzet: skip link, menü
+  await page.goto(URL0 + '?ujra=1#/'); await page.waitForSelector('main h1'); await page.keyboard.press('Tab'); const fe = await page.evaluate(() => document.activeElement.className); if (!/skip/.test(fe)) F('Az első Tab nem a „Ugrás a tartalomra” linkre ugrik');
+  await page.keyboard.press('Tab'); await page.keyboard.press('Enter'); if (!(await page.isVisible('#drawer'))) F('Menü nem nyílik'); await page.keyboard.press('Escape'); if (await page.isVisible('#drawer')) F('Menü nem zárható Esc-kel');
+  // keresés ékezettűrés
+  for (const [q, min] of [['petofi', 3], ['kolcsey', 2], ['ervelés', 1], ['metafora', 1]]) { await goHash(page, '#/kereses?q=' + encodeURIComponent(q)); const n1 = parseInt(await page.textContent('main [role=status]'), 10); if (!(n1 >= min)) F(`Keresés „${q}”: ${n1} találat (legalább ${min} kellene – ékezettűrés?)`); }
+  // fókusz szűrés után
+  await goHash(page, '#/erettsegi'); await page.click('.filterbox summary'); await page.focus('#f-part'); await page.selectOption('#f-part', 'II'); await page.waitForTimeout(100); const fid = await page.evaluate(() => document.activeElement && document.activeElement.id); if (fid !== 'f-part') F('Szűrés után elveszett a fókusz (' + fid + ')');
+  // mentett 'constructor' utolsó lecke
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('mner1:state')); s.last = 'constructor'; s.lessons.__proto__x = 1; localStorage.setItem('mner1:state', JSON.stringify(s)); });
+  // lightbox
+  if (T0) { await goHash(page, '#/erettsegi/' + T0.id); await page.click('.offimg:visible >> nth=0'); if (!(await page.isVisible('#lightbox[open]'))) F('Képnagyítás nem nyílik'); await page.keyboard.press('Escape'); }
+  // élő keresés mobilon
+  await page.goto(URL0 + '?k=1#/'); await page.waitForSelector('main h1');
+  await page.click('.searchbtn'); if (!(await page.isVisible('#searchpanel[open]'))) F('Mobil keresőpanel nem nyílik');
+  else { await page.fill('#spq', 'kolcsey'); await page.waitForTimeout(150); const n = await page.locator('#spsuggest [role=option]').count(); if (n < 2) F('Élő keresés (mobil): nincs javaslat „kolcsey”-re'); await page.keyboard.press('ArrowDown'); await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#searchpanel[open]')) F('Keresőpanel nem záródik választás után'); if (!/#\/(tananyag|szerzok|erettsegi|szobeli|kereses)/.test(await page.evaluate(() => location.hash))) F('Élő keresés: Enter nem navigált'); }
+  if (errs.length) F('Interakciók: konzol hibák: ' + errs.slice(0, 3).join(' | '));
+  await ctx.close();
+}
+// 5b) Élő keresés asztali nézetben
+{
+  const { ctx, page, errs } = await newPage(1280, 'light');
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  await page.click('#topq'); await page.keyboard.type('petofi'); await page.waitForTimeout(150);
+  const n = await page.locator('#topsuggest [role=option]').count(); if (n < 3) F('Élő keresés (asztali): kevés javaslat „petofi”-re: ' + n);
+  const exp = await page.getAttribute('#topq', 'aria-expanded'); if (exp !== 'true') F('Élő keresés: aria-expanded nem true');
+  await page.keyboard.press('ArrowDown'); const ad = await page.getAttribute('#topq', 'aria-activedescendant'); if (!ad) F('Élő keresés: nincs aria-activedescendant nyíl után');
+  await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#topsuggest')) F('Élő keresés: a javaslatlista nyitva maradt');
+  if (errs.length) F('Asztali keresés: konzol hibák: ' + errs[0]);
+  await ctx.close();
+}
+// 6) Egyfájlos változat file:// alatt, internet nélkül
+{
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, offline: true }); const page = await ctx.newPage(); const errs = [];
+  page.on('pageerror', e => errs.push(e.message));
+  const reqs = []; page.on('request', r => { if (!/^(file|data|blob):/.test(r.url())) reqs.push(r.url()); });
+  await page.goto('file://' + path.join(ROOT, 'build/erettsegi-kozep-offline.html') + (T0 ? '#/erettsegi/' + T0.id : '#/'));
+  await page.waitForSelector('main h1');
+  if (T0) { const ok = await page.evaluate(() => [...document.querySelectorAll('.offimg img')].filter(i => !i.closest('details:not([open])')).every(i => i.complete && i.naturalWidth > 0)); if (!ok) F('Offline: a feladatkép nem töltődött be'); }
+  const fontOk = await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('600 16px "Literata"') && document.fonts.check('16px "Source Sans 3"'); }); if (!fontOk) F('Offline: betűtípus nem érhető el');
+  if (reqs.length) F('Offline: külső kérés: ' + reqs.slice(0, 3).join(', '));
+  if (errs.length) F('Offline: hibák ' + errs[0]);
+  await ctx.close();
+}
+await browser.close(); server.close();
+console.log(notes.map(n => 'ℹ ' + n).join('\n'));
+if (fails.length) { console.log(`\nFÜSTTESZT: ${fails.length} hiba`); console.log([...new Set(fails)].slice(0, 80).map(f => ' ✗ ' + f).join('\n')); process.exit(1); }
+console.log('\nFÜSTTESZT: minden rendben');

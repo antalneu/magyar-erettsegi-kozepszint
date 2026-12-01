@@ -1,0 +1,423 @@
+{
+  "id": "ir-hatarterulet",
+  "title": "Az irodalom határterületei és a regionális irodalom",
+  "topic": "ir-t8",
+  "overview": {
+    "goal": "Áttekinted, mi van a „szépirodalom” határán: a népköltészet (különösen a népballada), az irodalmi művek filmes, zenés, képregényes feldolgozásai, a gyermek- és ifjúsági irodalom, a szórakoztató irodalom és népszerű műfajai, valamint a regionális irodalom. Begyakorolod, hogyan elemezz egy népballadát, és hogyan hasonlíts össze egy művet az adaptációjával.",
+    "examUse": "Szóbeli: a 8. témakör (határterületek VAGY regionális irodalom) a tételsorban pontosan 1 tételt kap; a 2026-os kormányhivatali tételsorban ez Agatha Christie detektívregénye volt; az iskolád tételsorában lehet adaptáció, ifjúsági regény, szórakoztató műfaj vagy egy település irodalmi hagyománya is. Írásbeli I.: szövegértési és irodalmi kérdésekben előfordulnak adaptációra, filmes feldolgozásra vonatkozó kérdések (pl. 2026 májusában a szöveg egy író regényeinek filmadaptációiról is szólt); a balladai műfaj ismerete a II. feladatban is hasznos (2025 októberében Arany-ballada volt a műértelmező feladat).",
+    "prereq": [
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "népköltészet (folklór)",
+      "def": "A közösségben szájhagyomány útján élő, nemzedékről nemzedékre öröklődő költészet: népdal, népballada, népmese, monda, mondóka, közmondás. Jellemzője a változatosság (egy szövegnek sok változata van) és a szerző névtelensége."
+    },
+    {
+      "term": "népballada",
+      "def": "Rövid, verses, epikus-lírai-drámai elemeket egyaránt tartalmazó népköltészeti műfaj, amely tragikus (ritkábban szerencsés) kimenetelű történetet mond el sűrítve, szaggatottan, sok párbeszéddel."
+    },
+    {
+      "term": "balladai homály",
+      "def": "A ballada kihagyásos, szaggatott előadásmódja: az események között ugrások vannak, az okokat és összefüggéseket az olvasónak kell kitalálnia."
+    },
+    {
+      "term": "hármasság (triász)",
+      "def": "A népköltészetben gyakori szerkesztési elv: egy helyzet, kérdés vagy cselekvés háromszor ismétlődik (gyakran fokozással); a népballadákban és népmesékben is jellemző."
+    },
+    {
+      "term": "gondolatritmus",
+      "def": "Az egymást követő sorok vagy mondatok tartalmilag és szerkezetileg megismétlik, párhuzamba állítják vagy fokozzák egymást; a népköltészet jellegzetes stíluseszköze."
+    },
+    {
+      "term": "adaptáció",
+      "def": "Egy mű átültetése más médiumba vagy műfajba (regényből film, balladából rockopera, regényből képregény, versből dal, digitális feldolgozás). Az adaptáció mindig értelmezés is: kihagy, hozzátesz, átrendez."
+    },
+    {
+      "term": "gyermek- és ifjúsági irodalom",
+      "def": "Gyermek- és kamaszolvasóknak szánt (vagy általuk birtokba vett) irodalom; gyakori hőse a fiatal, gyakori témája a felnövés, a kaland, a barátság, a természet."
+    },
+    {
+      "term": "szórakoztató (populáris) irodalom",
+      "def": "Elsősorban szórakoztatásra szánt, széles közönséghez szóló irodalom. Hatáskeltő eszközei: világos értékvilág (jó és rossz), kalandosság, fordulatos cselekmény, feszültség, csattanó, humor, szójáték."
+    },
+    {
+      "term": "zsáner, népszerű műfaj",
+      "def": "Állandó szabályokkal, ismétlődő elemekkel dolgozó műfaj, pl. detektívregény, kalandregény, sci-fi, képregény, humoros irodalom, dalszöveg, sanzon, vicc, reklámvers, slam poetry."
+    },
+    {
+      "term": "slam poetry",
+      "def": "Közönség előtt, élőben előadott, általában ritmikus, rímes, erősen személyes vagy közéleti szöveg, amelynél az előadás (hangsúly, tempó, gesztus) a mű része; gyakran versenyformában zajlik."
+    },
+    {
+      "term": "kultusz",
+      "def": "Egy szerző, mű vagy szereplő körül kialakuló rajongás, amely túlmegy az olvasáson: idézetek, rituálék, emléktárgyak, rajongói közösségek, feldolgozások (pl. a Rejtő-regények máig idézett mondatai)."
+    },
+    {
+      "term": "regionális irodalom",
+      "def": "Egy tájhoz, régióhoz, településhez kötődő irodalmi hagyomány: az ott élt vagy onnan író szerzők, az ott gyűjtött folklór, a nemzetiségi és etnikai kisebbségek irodalma, a táj és társadalmi problémái az irodalmi művekben."
+    }
+  ],
+  "method": "**A) Így elemezz egy népballadát (szóbeli tételhez)**\n\n1. **Műfaj és eredet:** népköltészeti alkotás, szájhagyományban élt, sok változatban; mondd meg, honnan gyűjtötték (pl. a székely népballadák Kriza János *Vadrózsák* című gyűjteményében jelentek meg, 1863).\n2. **A történet sűrítve:** 3–4 mondatban, a fordulópontokra koncentrálva.\n3. **Szerkezet:** jelenetekre bontás; hol vannak a kihagyások (balladai homály)? Hol a tragikus fordulat?\n4. **Három műnem jelenléte:** epikus (történet), lírai (érzelmi telítettség, verses forma), drámai (párbeszédek, jelenetezés, konfliktus).\n5. **Stíluseszközök:** ismétlés, hármasság, gondolatritmus, párbeszéd, szimbolikus tárgyak és helyszínek.\n6. **Téma és kérdés:** milyen emberi helyzetet mutat meg (áldozat, hűség, bűn és bűnhődés, kiszolgáltatottság)? Mi a mű mai érvényessége?\n7. **Kapcsolódás:** műballadák (Arany János, [[ir-arany]]), európai és szomszéd népi párhuzamok, modern feldolgozások (adaptáció).\n\n**B) Így hasonlíts össze egy irodalmi művet az adaptációjával**\n\n1. Nevezd meg mindkét alkotást (szerző/alkotó, év, médium, műfaj).\n2. Mi maradt meg: történetváz, szereplők, kulcsjelenetek, üzenet?\n3. Mi változott: kihagyások, új szereplők vagy jelenetek, hangnem, befejezés, célközönség?\n4. **Miért** változott? A médium lehetőségei (kép, zene, idő, színészi játék), a korszak, a közönség.\n5. Értékeld: mit tud jobban az egyik, mint a másik? (Ne csak „a könyv jobb” – indokolj!)\n\n**C) Ha a tételed regionális irodalom:** jelöld ki a régiót/települést → gyűjts 2–3 hozzá kötődő szerzőt és művet → mutasd meg, hogyan jelenik meg benne a táj, a helyi közösség, a társadalmi probléma → említsd a helyi folklórt, emlékhelyeket, intézményeket (múzeum, emlékház, folyóirat).",
+  "examples": [
+    {
+      "title": "Népballada elemzése – Kőmíves Kelemenné",
+      "task": "Mutasd be röviden a Kőmíves Kelemenné című népballadát: történet, a balladai előadásmód két jellemzője, a mű témája!",
+      "solution": "**Történet:** Tizenkét kőműves építi Déva várát, de amit nappal felraknak, az éjjel leomlik. Megegyeznek, hogy annak a feleségét áldozzák fel, aki elsőként érkezik hozzájuk – őt beépítik a falba. Kelemen felesége érkezik elsőként; befalazzák, és a vár ezután megáll. Kelemen hazatér, a fia keresni kezdi az anyját, és a tragédia a család teljes pusztulásához vezet.\n\n**Balladai előadásmód:**\n1. **Szaggatottság, kihagyás:** a jelenetek között ugrások vannak; az asszony útját, a megérkezést, a kivégzést csak sűrítve, néhány képben látjuk.\n2. **Párbeszédesség és ismétlés:** a döntő pillanatok párbeszédben, drámai jelenetként zajlanak; a népballadákra jellemző hármasság és gondolatritmus erősíti a feszültséget.\n\n**Téma:** az **építőáldozat** ősi hiedelme – a nagy mű csak emberáldozat árán jöhet létre –, valamint a közösségnek tett eskü és a családi szeretet ütközése. A Magyar Néprajzi Lexikon szerint valószínűleg a legrégebbinek tartható magyar balladák egyike; párhuzamai a balkáni és más népek folklórjában is megvannak."
+    },
+    {
+      "title": "Regény és adaptáció – Fekete István: Vuk",
+      "task": "Hasonlítsd össze Fekete István *Vuk* (1965) című regényét és Dargay Attila azonos című rajzfilmjét (1981) az adaptáció szempontjai szerint! Írj 5–7 mondatot!",
+      "solution": "**Alapadatok:** a regény 1965-ben jelent meg, a rajzfilmet Dargay Attila rendezte a Pannónia Filmstúdióban, 1981-ben mutatták be.\n\n**Ami megmaradt:** a kisróka története – a család elvesztése, a nagybácsi, Karak nevelése, a vadásszal folytatott küzdelem és Vuk felnövése – és az alapértékek (a természet törvényei, ügyesség, bátorság).\n\n**Ami változott (általános szempontok):** a rajzfilm rövidebb, ezért sűrít és kihagy; a karakterek vizuálisan, gesztusokkal és hanggal jellemzettek; a hangnem könnyedebb, a humor nagyobb szerepet kap, mert a célközönség a kisebb gyerekek.\n\n**Miért?** A film másfél óra alatt, képpel és zenével mesél, a regény viszont hosszan leírhatja az erdőt, az állatok érzékelését, az évszakokat – ezt a rajzfilm a látvánnyal pótolja.\n\n**Értékelés:** a két mű nem versenytársa, hanem kiegészítője egymásnak; a rajzfilm sok gyereket vezetett el Fekete István könyveihez."
+    },
+    {
+      "title": "Szórakoztató irodalom hatáskeltő eszközei – Rejtő Jenő",
+      "task": "Rejtő Jenő (P. Howard) *Piszkos Fred, a kapitány* (1940) című regénye alapján nevezd meg a szórakoztató irodalom négy hatáskeltő eszközét, és írd le, hogyan működnek Rejtőnél!",
+      "solution": "1. **Kalandosság:** egzotikus helyszínek, tengerészek, csempészek, idegenlégiósok; fordulatos, gyors tempójú cselekmény.\n2. **Értékvilág:** a külsőre züllött, „lecsúszott” hősök (pl. Piszkos Fred és társa, Fülig Jimmy) valójában becsületesek és szolidárisak – a jó és a rossz végül világosan elválik.\n3. **Csattanó és fordulat:** a rejtély megoldása, a váratlan leleplezés a fejezetek és a regény végén.\n4. **Humor és szójáték:** abszurd helyzetek, szokatlan hasonlatok, groteszk párbeszédek; Rejtő mondatait máig idézik, ami a **kultuszt** is táplálja.\n\n**Kontextus:** Rejtő a P. Howard álnevet a legsikeresebb, az idegenlégiót parodizáló regényeinél használta; 1939-től zsidó származása miatt saját nevén nem publikálhatott. 1943-ban munkaszolgálatosként halt meg a keleti fronton. Műveinek egy részét Korcsmáros Pál képregényekké dolgozta fel, ezek is klasszikusnak számítanak – a szórakoztató irodalom és az adaptáció itt találkozik."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A népballadát egy konkrét szerző művének mondod, vagy „az eredeti szövegről” beszélsz.",
+      "fix": "A népballada szájhagyományban élt, sok változata van; a tankönyvi szöveg egy gyűjtött változat (pl. Kriza János Vadrózsák című gyűjteményéből). Mondd így: „a gyűjtött változat szerint…”."
+    },
+    {
+      "mistake": "Összekevered a népballadát a műballadával.",
+      "fix": "A népballada névtelen, közösségi alkotás; a műballada ismert szerző (pl. Arany János) műve, amely a népballada formáját, előadásmódját követi. Az összevetés jó szempont, de a kettő nem ugyanaz."
+    },
+    {
+      "mistake": "Az adaptációt csak hűség szerint értékeled („a film nem olyan, mint a könyv, ezért rossz”).",
+      "fix": "Az adaptáció önálló értelmezés. Azt vizsgáld, mit, miért és hogyan változtatott, és mit tud a másik médium, amit az eredeti nem."
+    },
+    {
+      "mistake": "A szórakoztató irodalmat lenézően, értéktelenként mutatod be.",
+      "fix": "A követelmény a hatáskeltő eszközök (értékvilág, kalandosság, csattanó, szójáték) elemzését kéri. Ezek tudatos írói eszközök; mutasd meg, hogyan működnek."
+    },
+    {
+      "mistake": "A regionális tételben csak felsorolod a településhez kötődő írókat.",
+      "fix": "Mutasd meg, hogyan jelenik meg a táj, a közösség, a társadalmi probléma a művekben, és mi a régió folklórja, intézményei (múzeum, emlékház, folyóirat)."
+    },
+    {
+      "mistake": "A népballada tárgyalásánál csak a tartalmat mondod el.",
+      "fix": "Térj ki a balladai előadásmódra (kihagyás, homály, párbeszéd, ismétlés, hármasság, gondolatritmus) és arra, hogy a műfajban mindhárom műnem jegyei megvannak."
+    }
+  ],
+  "summary": [
+    "A 8. témakör választható: az irodalom határterületei VAGY egy régió irodalma; a szóbeli tételsorban 1 tétel tartozik ide.",
+    "A népköltészet szájhagyományban élő, változatokban létező, névtelen közösségi költészet (népdal, népballada, népmese, monda).",
+    "A népballada tragikus történetet mond el sűrítve, szaggatottan, párbeszédekkel; jellemzője a balladai homály, az ismétlés, a hármasság és a gondolatritmus.",
+    "A székely népballadák legismertebb gyűjteménye Kriza János Vadrózsák című kötete (1863); a Kőmíves Kelemenné az építőáldozat ősi motívumát dolgozza fel.",
+    "Az adaptáció egy mű átültetése más médiumba (film, rockopera, képregény, dal, digitális közlés) – mindig egyben értelmezés is.",
+    "A gyermek- és ifjúsági irodalom fontos szerzői pl. Móra Ferenc (Kincskereső kisködmön, 1918) és Fekete István (Tüskevár, 1957; Vuk, 1965).",
+    "A szórakoztató irodalom hatáskeltő eszközei: világos értékvilág, kalandosság, csattanó, humor és szójáték – Rejtő Jenő (P. Howard) regényei jó példák.",
+    "A regionális irodalom egy táj vagy település szerzőit, folklórját, nemzetiségi irodalmát és a táj társadalmi problémáinak irodalmi megjelenítését vizsgálja (pl. Szeged: Móra Ferenc, Juhász Gyula)."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik NEM jellemző a népballadára?",
+        "options": [
+          "szaggatott, kihagyásos előadásmód",
+          "sok párbeszéd, drámai jelenetezés",
+          "tragikus kimenetelű történet",
+          "ismert szerző, egyetlen szöveg"
+        ],
+        "answer": 3,
+        "explain": "A népballada névtelen, szájhagyományban élő alkotás, sok változatban; az ismert szerző és a rögzített szöveg a műballadára jellemző."
+      },
+      {
+        "q": "Ki gyűjtötte a Vadrózsák (1863) című székely népköltési gyűjteményt?",
+        "options": [
+          "Kriza János",
+          "Arany János",
+          "Kodály Zoltán",
+          "Móra Ferenc"
+        ],
+        "answer": 0,
+        "explain": "Kriza János az 1840-es években kezdett gyűjteni; a Vadrózsák 1863-ban jelent meg, Gyulai Pál ösztönzésére."
+      },
+      {
+        "q": "Melyik ősi hiedelmet dolgozza fel a Kőmíves Kelemenné?",
+        "options": [
+          "a vízözön történetét",
+          "a halottlátó jóslatát",
+          "az építőáldozatot",
+          "a kincskereső ködmönt"
+        ],
+        "answer": 2,
+        "explain": "A vár csak akkor áll meg, ha valakit (itt a főmester feleségét) beépítenek a falba – ez az építőáldozat motívuma."
+      },
+      {
+        "q": "Ki rendezte a Vuk című rajzfilmet (1981)?",
+        "options": [
+          "Jankovics Marcell",
+          "Dargay Attila",
+          "Várkonyi Zoltán",
+          "Fekete István"
+        ],
+        "answer": 1,
+        "explain": "A Vukot Dargay Attila rendezte a Pannónia Filmstúdióban, Fekete István 1965-ös regénye alapján."
+      },
+      {
+        "q": "Melyik álnevet használta Rejtő Jenő legsikeresebb, az idegenlégiót parodizáló regényeinél?",
+        "options": [
+          "Fülig Jimmy",
+          "Piszkos Fred",
+          "Gérard de Nerval",
+          "P. Howard"
+        ],
+        "answer": 3,
+        "explain": "A P. Howard álnevet használta; Piszkos Fred és Fülig Jimmy regényeinek szereplői."
+      },
+      {
+        "q": "Melyik az ifjúsági regény az alábbiak közül?",
+        "options": [
+          "Az ember tragédiája",
+          "Bánk bán",
+          "Kincskereső kisködmön",
+          "Vonalkód"
+        ],
+        "answer": 2,
+        "explain": "Móra Ferenc Kincskereső kisködmön (1918) című műve klasszikus ifjúsági regény; a többi dráma, illetve kortárs felnőtt próza."
+      },
+      {
+        "q": "Mit vizsgál a regionális irodalom?",
+        "options": [
+          "egy táj vagy település irodalmi hagyományát",
+          "csak a határon túli magyar irodalmat",
+          "egy kiválasztott szerző teljes életművét",
+          "a 19. századi tájleíró költészetet"
+        ],
+        "answer": 0,
+        "explain": "A regionális irodalom egy tájhoz vagy településhez kötődő szerzőket, folklórt, nemzetiségi irodalmat és a táj problémáinak irodalmi megjelenítését vizsgálja."
+      },
+      {
+        "q": "Melyik a szórakoztató irodalom hatáskeltő eszköze a követelmény felsorolása szerint?",
+        "options": [
+          "időmértékes verselés",
+          "kalandosság és csattanó",
+          "szabadvers, rím nélkül",
+          "ószövetségi allegóriák"
+        ],
+        "answer": 1,
+        "explain": "A követelmény az értékvilágot, a kalandosságot, a csattanót és a szójátékot említi."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Sorold be a műveket a megfelelő határterületi kategóriába (népköltészet / gyermek- és ifjúsági irodalom / szórakoztató irodalom / adaptáció): *Kőmíves Kelemenné; Tüskevár (regény, 1957); Piszkos Fred, a kapitány; Vuk (rajzfilm, 1981); Molnár Anna; Kincskereső kisködmön.*",
+        "hints": [
+          "Két mű névtelen népköltészeti alkotás.",
+          "Az egyik mű egy regény más médiumba átültetett változata."
+        ],
+        "solution": "- **Népköltészet:** Kőmíves Kelemenné, Molnár Anna (népballadák)\n- **Gyermek- és ifjúsági irodalom:** Tüskevár (Fekete István, 1957), Kincskereső kisködmön (Móra Ferenc, 1918)\n- **Szórakoztató irodalom:** Piszkos Fred, a kapitány (Rejtő Jenő / P. Howard, 1940)\n- **Adaptáció:** Vuk (Dargay Attila rajzfilmje Fekete István regényéből, 1981)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Nevezd meg, melyik műnem jegyei hogyan jelennek meg a népballadában! Mindegyikhez írj egy-egy rövid magyarázatot.",
+        "hints": [
+          "Három műnem van: epika, líra, dráma.",
+          "Gondolj a történetre, a verses formára és az érzelmekre, valamint a párbeszédekre."
+        ],
+        "solution": "- **Epika:** a ballada történetet mond el (szereplők, cselekmény, fordulópont, végkifejlet).\n- **Líra:** verses forma, ritmus, ismétlések, erős érzelmi telítettség (gyász, félelem, szánalom).\n- **Dráma:** a döntő pillanatok párbeszédben, jelenetekként zajlanak; konfliktus és tragikus végkifejlet."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Válassz egy irodalmi művet, amelynek ismered a filmes, színpadi, zenés vagy képregényes feldolgozását (pl. Vuk – rajzfilm; Kőmíves Kelemenné – Szörényi Levente és Bródy János rockoperája; Rejtő-regény – Korcsmáros Pál képregénye)! Írj 8–10 mondatos összevetést a lecke B) módszere szerint.",
+        "hints": [
+          "Először az alapadatok: ki, mikor, milyen médiumban.",
+          "Megmaradt – változott – miért változott – értékelés.",
+          "Legalább egy konkrét változtatást nevezz meg (új szereplő, kihagyott jelenet, más befejezés, más hangnem)."
+        ],
+        "solution": "**Minta – Kőmíves Kelemenné (népballada) és a rockopera:**\n\n1. A népballada névtelen népköltészeti alkotás, amelyet Erdélyben és Moldvában jegyeztek fel; a rockopera Szörényi Levente és Bródy János feldolgozása (Ivánka Csaba színpadi átdolgozása nyomán).\n2. **Megmaradt:** a vár leomlása, az áldozatról szóló megegyezés, Kelemen feleségének feláldozása, a tragikus végkifejlet.\n3. **Változott:** a feldolgozásban új szereplő jelenik meg (Boldizsár kőműves), és Kelemen aktívabb szerepet kap – a népballada tömör jeleneteiből egész estés, karakterekkel kidolgozott történet lesz.\n4. **Miért?** A színpad és a zene hosszabb időt, több szereplőt, egyéni lélektani motivációt kíván; a rockopera a közösség és az egyén felelősségének kérdését is kiemelheti.\n5. **Értékelés:** a ballada ereje a sűrítésben és a homályban van, a rockoperáé a zenei-színpadi kifejezésben és a szereplők lélektani kibontásában; a feldolgozás új közönséghez juttatta el a régi történetet.\n\n(Az értékelésnél a konkrét változtatás megnevezése és az indoklás a döntő.)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Készíts vázlatot egy regionális irodalmi tételhez Szegedről (vagy a saját lakóhelyedről)! Legalább két szerzőt, egy-egy művet, a táj/közösség megjelenítését és egy helyi irodalmi intézményt vagy emlékhelyet nevezz meg.",
+        "hints": [
+          "Móra Ferenc Kiskunfélegyházán született, Szegeden volt múzeum- és könyvtárigazgató; a múzeum ma az ő nevét viseli.",
+          "Juhász Gyula is szegedi költő – lásd a Nyugat-leckét.",
+          "A saját lakóhelyednél nézd meg a helyi múzeum, könyvtár, emléktáblák anyagát."
+        ],
+        "solution": "**Vázlat – Szeged irodalmi hagyománya**\n\n1. **Bevezetés:** a regionális irodalom fogalma; Szeged mint az Alföld kulturális központja.\n2. **Móra Ferenc** (1879, Kiskunfélegyháza – 1934, Szeged): 1904-től a szegedi könyvtár és múzeum munkatársa, 1917-től haláláig igazgatója; a múzeum ma a Móra Ferenc Múzeum. Művei: *Kincskereső kisködmön* (1918) – alföldi gyerekkor; *Ének a búzamezőkről* (1927) – az alföldi parasztság sorsa az első világháború után. A táj és a parasztság élete, munkája központi téma.\n3. **Juhász Gyula:** szegedi költő, a Nyugat első nemzedékéhez tartozott ([[ir-nyugat]]); verseiben a város és a Tisza-táj, a vidéki elszigeteltség élménye jelenik meg.\n4. **Folklór és intézmények:** a múzeum néprajzi gyűjteménye, emlékhelyek, helyi irodalmi folyóirat (nézz utána, mi működik ma).\n5. **Zárás:** mit ad hozzá a helyi kötődés a művek megértéséhez (táj, nyelv, közösség, társadalmi problémák)."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tétel (saját minta):** *A népköltészet: a népballada világa (Kőmíves Kelemenné, Molnár Anna).* Készíts 7–8 perces feleletvázlatot, amelyben bemutatod a népballada műfaji jellemzőit, a két ballada történetét és témáját, előadásmódjukat, és kitérsz arra, mi a különbség a népballada és a műballada között!",
+        "hints": [
+          "Kezdd a népköltészet és a népballada fogalmával, a gyűjtés történetével (Kriza: Vadrózsák, 1863).",
+          "Kőmíves Kelemenné: építőáldozat, eskü és családi szeretet; Molnár Anna: csábítás, csel, menekülés – és egy ritka, nem tragikus kimenetel a hősnő számára.",
+          "Népballada – műballada: névtelenség és változatok kontra ismert szerző (Arany János) és tudatos szerkesztés."
+        ],
+        "solution": "**Feleletvázlat**\n\n1. **Bevezetés (1 perc):** a népköltészet közösségi, szájhagyományban élő, változatokban létező költészet. A népballada rövid, verses, tragikus történetet elmondó műfaj, amelyben a három műnem jegyei keverednek. A székely balladák legismertebb gyűjteménye Kriza János *Vadrózsák* című kötete (1863), amely körül vita is kirobbant (Vadrózsa-per), mert egy kritikus a Kőmíves Kelemen és a Molnár Anna balladát hamisítványnak nevezte.\n2. **Kőmíves Kelemenné (2–2,5 perc):** Déva várának építése, a falak leomlása, a megegyezés, hogy az elsőként érkező feleséget áldozzák fel; Kelemen feleségének halála, a család pusztulása. Téma: az építőáldozat ősi hiedelme, a közösségnek tett eskü és a családi szeretet ütközése. A Magyar Néprajzi Lexikon szerint valószínűleg a legrégebbinek tartható magyar balladák egyike, elsősorban Erdélyben és Moldvában jegyezték fel; párhuzamai a balkáni és más népek folklórjában is élnek.\n3. **Molnár Anna (2 perc):** egy idegen férfi elcsábítja, otthonából elviszi az asszonyt; egy fa alatt az asszony rájön, hogy a férfi korábbi áldozatai is ott pusztultak. Csellel legyőzi támadóját, és hazatér családjához. Téma: kiszolgáltatottság és bátor önmentés, bűn és megtorlás. Kiemelés: a hősnő nem áldozat marad, hanem cselekvő.\n4. **Előadásmód (1–1,5 perc):** szaggatottság és balladai homály, párbeszédes jelenetek, ismétlés, hármasság, gondolatritmus; a tragikus fordulat sűrített ábrázolása.\n5. **Népballada és műballada (1 perc):** a műballada ismert szerző tudatos alkotása, amely a népballada eszközeit használja (Arany János balladái, lásd [[ir-arany]]); a népballada névtelen és változatokban él. Adaptáció: a Kőmíves Kelemen történetéből rockopera is készült (Szörényi–Bródy).\n6. **Zárás (0,5 perc):** a népballadák az emberi döntés, hűség és áldozat kérdéseit ma is érvényesen mutatják meg.\n\n**Mire figyel a bizottság (saját összefoglalás):** pontos műfaji fogalmak, a két ballada biztos ismerete, a balladai eszközök példákkal való bemutatása, rendezett, arányos felelet, önálló gondolat."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Mi tartozik ide?** A követelmény 8. témaköre **választható**: vagy az irodalom határterületeit, vagy egy régió irodalmát kell feldolgozni. A határterületek: a népköltészet; az irodalom megjelenése filmen, televízióban, rádióban, dalszövegben, digitális közlésben (adaptáció); a gyermek- és ifjúsági irodalom; a szórakoztató irodalom hatáskeltő eszközei; néhány tipikus népszerű műfaj (útirajz, detektívregény, kalandregény, képregény, sci-fi, humoros irodalom, dalszöveg, sanzon, vicc, reklámvers, sms-vers); mítosz, mese és kultusz, film- és könyvsikerek, divatjelenségek. A regionális irodalom: egy táj, település irodalmi hagyománya, a nemzetiségi és etnikai kisebbségek irodalma, a folklór, a tájhoz kötődő szerzők és a tájak társadalmi problémáinak megjelenítése.\n\n**A népköltészet gyűjtése.** A 19. század romantikája fedezte fel a népköltészetet mint a nemzeti kultúra forrását (lásd [[ir-romantika]]). Kriza János az 1840-es években kezdte gyűjteni a székely népköltészetet; *Vadrózsák* című gyűjteménye 1863-ban jelent meg Gyulai Pál ösztönzésére, Mikó Imre anyagi támogatásával. Megjelenése után Grozescu Julian a Kőmíves Kelemen és a Molnár Anna balladát hamisítványnak nevezte – ebből lett a **Vadrózsa-per** nevű vita.\n\n**Gyermek- és ifjúsági irodalom.** A 20. század magyar ifjúsági klasszikusai közé tartozik Móra Ferenc (*Kincskereső kisködmön*, 1918; *Dióbél királyfi*, 1922) és Fekete István (*Kele*, 1955; *Lutra*, 1955; *Bogáncs*, 1957; *Tüskevár*, 1957; *Téli berek*, 1959; *Vuk*, 1965). A határ elmosódik: sok ifjúsági regényt felnőttek is olvasnak, és a kortárs irodalomban is születnek mindkét korosztálynak szóló művek (pl. Varró Dániel verses meseregénye, [[ir-kortars]]).\n\n**Szórakoztató irodalom.** Rejtő Jenő (1905–1943) kaland- és detektívregényei, azok paródiái és humoros művei a műfaj magyar csúcsai; P. Howard álnéven írt idegenlégiós regényei a legsikeresebbek. Műveinek kultusza máig él, Korcsmáros Pál képregény-adaptációi is klasszikusok.\n\n**Adaptáció.** A 20–21. században az irodalmi művek nagy része a mozi, a televízió, a rádió, a színház, a zene és ma a digitális platformok közvetítésével jut el a közönséghez. Példák: Fekete István *Tüskevár*ából 1967-ben tévésorozat, a *Bogáncs*ból 1967-ben film, a *Vuk*ból 1981-ben Dargay Attila rajzfilmje készült; a Kőműves Kelemen-történetből Sarkadi Imre novellát és drámát írt, később Szörényi Levente és Bródy János rockoperát.",
+    "interpretation": "**1. Népköltészet – a népballada**\n\nA népballada a közösség emlékezetében élő, verses, tragikus történet. Előadásmódja kihagyásos (**balladai homály**), a fordulópontokat drámai jelenetekként, párbeszédben mutatja meg; jellemző eszközei az ismétlés, a **hármasság** és a **gondolatritmus**. Egyszerre epikus, lírai és drámai.\n\n- **Kőmíves Kelemenné** (helyesírással: Kőműves Kelemenné): Déva várát addig nem lehet felépíteni, amíg valakit fel nem áldoznak; a főmester feleségét éri ez a sors. A Magyar Néprajzi Lexikon szerint régi stílusú ballada, valószínűleg a legrégebbinek tartható magyar balladák egyike; elsősorban Erdélyben és Moldvában jegyezték fel. Vannak változatai, amelyekben az asszony túléli a befalazást. Az **építőáldozat** motívuma a balkáni és sok más nép folklórjában is él.\n- **Molnár Anna:** a 15–17. századhoz kötött, ún. széphistóriás balladák csoportjába sorolják. Egy katona elcsábítja és elviszi a férjes asszonyt; Anna felismeri a veszélyt, csellel megmenekül, és hazatér. A hősnő aktív, bátor alak – ritka példa a népballadák világában arra, hogy az áldozatnak szánt szereplő maga dönt a sorsáról.\n\n**2. Adaptáció**\n\nAz adaptáció kérdése: mi marad meg és mi változik, amikor egy mű más médiumba kerül? A rajzfilm, a film, a rockopera vagy a képregény a kép, a zene, a színészi játék eszközeivel dolgozik, más időkeretben és gyakran más közönségnek. A jó elemzés a változtatások okait keresi, és nem csak a „hűséget” méri.\n\n**3. Gyermek- és ifjúsági irodalom**\n\n- **Móra Ferenc: Kincskereső kisködmön (1918)** – egy alföldi kisfiú gyerekkori történetei, amelyeket egy ködmön (báránybőr kabátka) fűz össze; a szegénység, a család, a jóság és a felnőtté válás témái mesés-legendás elemekkel keverednek.\n- **Fekete István: Tüskevár (1957)** – két városi fiú nyári vakációja a Balaton vidékén; a természet megismerése és a felnövés regénye. Folytatása a *Téli berek* (1959).\n- **Fekete István: Vuk (1965)** – egy kisróka felnövésének története; az állatregény a természet törvényeit, az ösztönt és a tanulást, a túlélést mutatja be.\n\n**4. Szórakoztató irodalom és népszerű műfajok**\n\nRejtő Jenő regényei a kalandregény és a detektívregény szabályait használják és parodizálják: fordulatos cselekmény, egzotikus helyszín, rejtély és csattanó, mögöttük pedig egyértelmű értékvilág (a lecsúszott, de becsületes hősök győznek). A humor forrása az abszurd helyzet, a meglepő hasonlat és a nyelvi lelemény. Más népszerű műfajok jellemzőit hasonló módon, a műfaji szabályok felől érdemes vizsgálni (pl. a detektívregény: bűntény – nyomozás – leleplezés; a sci-fi: tudományos-technikai feltevés és annak következményei; a slam poetry: élő előadás, ritmus, közvetlen megszólítás).\n\n**5. Regionális irodalom**\n\nEgy régió irodalmában a táj, a közösség és a társadalmi problémák összefonódnak. Szeged példáján: Móra Ferenc a szegedi múzeum igazgatójaként régész és néprajzi gyűjtő is volt, regényei az alföldi parasztság életét mutatják be (*Ének a búzamezőkről*, 1927); Juhász Gyula lírájában a város és a vidéki elszigeteltség élménye jelenik meg ([[ir-nyugat]]). A székely népballadák a Székelyföld folklórjának, a határon túli magyar irodalom pedig az egyes régiók (Erdély, Felvidék, Délvidék, Kárpátalja) sajátos hagyományának példái ([[ir-hataron-tul]]).",
+    "motifs": [
+      "építőáldozat",
+      "eskü és családi szeretet",
+      "csábítás és csel",
+      "balladai homály",
+      "hármasság, gondolatritmus",
+      "ködmön mint összekötő tárgy",
+      "kisróka, természet törvényei",
+      "lecsúszott, de becsületes hős",
+      "táj és közösség"
+    ],
+    "connections": "- **Népballada – műballada:** Arany János balladái a népballada eszközeit tudatosan használják ([[ir-arany]]); a műfaji alapfogalmakhoz: [[ir-poetika]].\n- **Romantika és népiesség:** a népköltészet felfedezése, Petőfi népdalai ([[ir-romantika]], [[ir-petofi]]).\n- **Regionális irodalom és határon túli irodalom:** Erdély, Felvidék, Délvidék, Kárpátalja irodalma ([[ir-hataron-tul]]); Szeged és a Nyugat költői ([[ir-nyugat]]).\n- **Kortárs és digitális irodalom:** verses meseregény, slam poetry, online közlés ([[ir-kortars]], [[ny-digitalis]]).\n- **Szövegértés:** az írásbeli I. részben adaptációról, médiumokról szóló ismeretterjesztő szövegek is előfordulnak ([[sz-szovegertes]]); a tömegkommunikációhoz: [[ny-kommunikacio]].",
+    "authors": [
+      "mora-ferenc",
+      "fekete-istvan",
+      "rejto-jeno",
+      "kriza-janos"
+    ],
+    "works": [
+      "mora-ferenc--kincskereso-kiskodmon",
+      "mora-ferenc--enek-a-buzamezokrol",
+      "fekete-istvan--tuskevar",
+      "fekete-istvan--vuk",
+      "rejto-jeno--piszkos-fred-a-kapitany",
+      "kriza-janos--vadrozsak"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "népballada",
+      "back": "Rövid, verses, névtelen népköltészeti műfaj; tragikus történet sűrítve, szaggatottan, párbeszédekkel; epikus, lírai és drámai jegyek."
+    },
+    {
+      "kind": "fogalom",
+      "front": "balladai homály",
+      "back": "Kihagyásos, szaggatott előadásmód: az összefüggéseket az olvasónak kell kikövetkeztetnie."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Vadrózsák – ki gyűjtötte, mikor jelent meg?",
+      "back": "Kriza János székely népköltési gyűjteménye, 1863 (Gyulai Pál ösztönzésére)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Kőmíves Kelemenné – fő motívuma?",
+      "back": "Az építőáldozat: Déva vára csak a főmester feleségének feláldozása után áll meg."
+    },
+    {
+      "kind": "fogalom",
+      "front": "adaptáció",
+      "back": "Egy mű átültetése más médiumba vagy műfajba (film, rockopera, képregény, dal); mindig értelmezés is."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Vuk – regény és rajzfilm adatai",
+      "back": "Fekete István regénye (1965); rajzfilm: Dargay Attila, Pannónia Filmstúdió, 1981."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Rejtő Jenő álneve és egy regénye",
+      "back": "P. Howard; Piszkos Fred, a kapitány (1940)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A szórakoztató irodalom hatáskeltő eszközei (követelmény)",
+      "back": "Értékvilág, kalandosság, csattanó, szójáték."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Móra Ferenc – két műve és szegedi szerepe",
+      "back": "Kincskereső kisködmön (1918), Ének a búzamezőkről (1927); 1917-től haláláig a szegedi könyvtár és múzeum igazgatója."
+    },
+    {
+      "kind": "fogalom",
+      "front": "regionális irodalom",
+      "back": "Egy táj, régió, település irodalmi hagyománya: szerzők, folklór, nemzetiségi irodalom, a táj problémáinak irodalmi megjelenítése."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Fekete István – ifjúsági regényei",
+      "back": "Kele (1955), Lutra (1955), Bogáncs (1957), Tüskevár (1957), Téli berek (1959), Vuk (1965)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kríza János – Magyar Néprajzi Lexikon (MEK)",
+      "url": "https://mek.oszk.hu/02100/02115/html/5-1100.html"
+    },
+    {
+      "title": "Kőműves Kelemenné – Magyar Néprajzi Lexikon (MEK)",
+      "url": "https://mek.oszk.hu/02100/02115/html/3-825.html"
+    },
+    {
+      "title": "Kőműves Kelemen – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K%C5%91m%C5%B1ves_Kelemen"
+    },
+    {
+      "title": "Ballads of Romance and of the Turkish Period – MEK (Molnár Anna besorolása)",
+      "url": "https://vmek.oszk.hu/02700/02790/html/141.html"
+    },
+    {
+      "title": "The Little Fox (Vuk, 1981) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Little_Fox"
+    },
+    {
+      "title": "István Fekete – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_Fekete"
+    },
+    {
+      "title": "Ferenc Móra – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_M%C3%B3ra"
+    },
+    {
+      "title": "Jenő Rejtő – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jen%C5%91_Rejt%C5%91"
+    },
+    {
+      "title": "Dirty Fred – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dirty_Fred"
+    }
+  ],
+  "unverified": [
+    "A Molnár Anna-ballada cselekményének részleteit (az elcsábítás, a fa alatti felismerés, a csel és a hazatérés) a megnyitott források nem írták le (csak a műfaji besorolást); a lecke ezeket általános, tankönyvi ismeret alapján foglalja össze, ellenőrizd a szöveggyűjteményben.",
+    "A Kőmíves Kelemenné-rockopera pontos bemutatási évét nem erősítettem meg (a forrás csak azt írja, hogy Ivánka Csaba 1982-es átdolgozását Szörényi és Bródy később vette át), ezért évszám nélkül szerepel.",
+    "A Kincskereső kisködmön tartalmi összefoglalása (alföldi kisfiú, a ködmön mint összekötő elem) általános ismeret; a megnyitott forrás csak a címet és az évet közölte.",
+    "Juhász Gyula szegedi kötődését a lecke általános irodalomtörténeti tudásként említi, a részletes adatokat a Nyugat-lecke tartalmazza."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A 8. témakör választható: az irodalom határterületei vagy egy régió irodalma; a szóbelin 1 tétel tartozik ide.",
+    "A népballada tragikus történetet mond el szaggatottan, párbeszédekkel; jellemzője a balladai homály, a hármasság és a gondolatritmus.",
+    "Az adaptáció egy mű átültetése más médiumba (film, rockopera, képregény), és mindig értelmezés is.",
+    "Ide tartozik a gyermek- és ifjúsági irodalom (Móra Ferenc, Fekete István) és a szórakoztató irodalom (Rejtő Jenő).",
+    "A regionális irodalom egy táj vagy település szerzőit, folklórját és társadalmi problémáit vizsgálja."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Szóbeli:** a 8. témakörből 1 tétel van (a 2026-os kormányhivatali tételsorban detektívregény; az iskoládé lehet adaptáció, ifjúsági regény, szórakoztató műfaj vagy egy település irodalma).\n- **Írásbeli I.:** adaptációról, filmes feldolgozásról szóló kérdések.\n- **Írásbeli II.:** a balladai műfaj ismerete a műértelmezésben is hasznos."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Jegyezd meg: a népballada",
+      "text": "- névtelen, szájhagyományban élt, sok változatban\n- epikus, lírai és drámai jegyek egyszerre\n- balladai homály, párbeszéd, ismétlés, hármasság, gondolatritmus\n- legismertebb székely gyűjtemény: Kriza János: *Vadrózsák* (1863)"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Tipp: adaptáció négy kérdésben",
+      "text": "1. Mi maradt meg?\n2. Mi változott?\n3. Miért változott (médium, kor, közönség)?\n4. Mit tud jobban az egyik, mint a másik?"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: „a könyv jobb”",
+      "text": "Az adaptációt ne csak hűség szerint értékeld: az adaptáció önálló értelmezés. Azt vizsgáld, mit, miért és hogyan változtatott, és mit tud a másik médium."
+    }
+  ]
+}

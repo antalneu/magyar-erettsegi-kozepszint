@@ -1,0 +1,166 @@
+{
+ "id": "ir-antik-biblia",
+ "goals": [
+  "Azonosítod egy antik vagy bibliai szereplő művét, szerzőjét és műfaját (pl. Pénelopé → Odüsszeia → Homérosz → eposz).",
+  "Felsorolod az eposzi kellékeket, és megkülönbözteted őket más műfajok jegyeitől (csattanó, refrén).",
+  "Besorolod a bibliai történeteket az Ó- vagy az Újszövetségbe, és megnevezed a műfajukat (zsoltár, példázat, prófétai könyv).",
+  "Megnevezed a fő hőstípusokat és toposzokat (út, hazatérés, alászállás, vanitas, carpe diem).",
+  "Megmutatod egy motívumos esszében, hogyan változik egy antik vagy bibliai előkép jelentése a magyar irodalomban."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik láncolat felel meg az Írásbeli I. jellemző azonosító feladatának?",
+   "options": [
+    "Pénelopé → Aeneis → Vergilius → eposz",
+    "Pénelopé → Odüsszeia → Homérosz → eposz",
+    "Pénelopé → Iliász → Homérosz → óda",
+    "Pénelopé → Odüsszeia → Horatius → dráma"
+   ],
+   "answer": 1,
+   "explain": "Pénelopé az Odüsszeia szereplője, amely Homérosz eposza; a lecke ezt hozza mintának.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mikor alkotott Vergilius, Horatius és Ovidius?",
+   "options": [
+    "a homéroszi eposzok keletkezésének idején, Görögországban",
+    "Augustus uralkodása, a római aranykor idején",
+    "a reformáció és a bibliafordítások idején",
+    "a görög dráma virágkorában, Athénban"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a római irodalom virágkora Augustus uralkodása, az aranykor: ekkor alkotott a három költő.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mitől lesz egy bibliai történet példázat (parabola)?",
+   "options": [
+    "Istenhez szóló ének, imádság, a későbbi himnusz előképe",
+    "látomás a világ végéről, sok rejtett jelképpel",
+    "Jézus életének teljes, részletes elbeszélése",
+    "rövid tanító történet, elvont erkölcsi jelentéssel"
+   ],
+   "answer": 3,
+   "explain": "A példázat tanító célú rövid történet, amelynek elvont, erkölcsi jelentése van, mint a tékozló fiúé.",
+   "basis": "concepts[7]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik párosítás helyes a lecke hőstípusai szerint?",
+   "options": [
+    "Aeneas – a küldetést teljesítő hős",
+    "Jónás – a megtérő, hazatérő bűnös",
+    "Akhilleusz – a leleményes vándor",
+    "Jób – a testvérgyilkos, bűnös ember"
+   ],
+   "answer": 0,
+   "explain": "Aeneas a kötelességtudó, küldetést teljesítő hős. Jónás a menekülő próféta, Akhilleusz a haragvó hős, Jób a szenvedő igaz.",
+   "basis": "concepts[8]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mi a módszer szerint egy motívumos esszé legértékesebb része?",
+   "options": [
+    "a forrásbeli történet minél teljesebb elmondása",
+    "a szerzők életrajzi adatainak pontos felsorolása",
+    "annak értelmezése, hogyan változik a motívum",
+    "a motívum összes előfordulásának puszta listája"
+   ],
+   "answer": 2,
+   "explain": "A 6. lépés szerint ugyanaz a motívum mást jelent a forrásban és a későbbi műben, és ez a változás az esszé legértékesebb része.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Miben más a lecke szerint a bibliai alakok próbatétele, mint az antik hősöké?",
+   "options": [
+    "mindig csatában, fegyverrel zajlik",
+    "az istenek versengéséből fakad",
+    "csak a hazatérés végén következik",
+    "inkább belső, erkölcsi próbatétel"
+   ],
+   "answer": 3,
+   "explain": "Az antik hős dicsőségre, hazatérésre törekszik, Jób, Jónás vagy a tékozló fiú próbatétele inkább belső, erkölcsi.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi igazolja az 1. példa szerint, hogy az Odüsszeia in medias res kezdődik?",
+   "options": [
+    "Trója ostromának legelső napjával indul az elbeszélés",
+    "a történet vége felé indul, a hős már évek óta távol",
+    "Odüsszeusz ithakai indulásával kezdődik a történet",
+    "az íjpróbával és a kérők megbüntetésével kezdődik"
+   ],
+   "answer": 1,
+   "explain": "A mű közel a történet végéhez kezdődik: Odüsszeusz évek óta távol van, otthon a kérők Pénelopé kezére pályáznak.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Hogyan állítja szembe a 2. példa Odüsszeusz és a tékozló fiú hazatérését?",
+   "options": [
+    "hősi küzdelem, illetve bűnbánat és kegyelem",
+    "mindkettő hősi küzdelem a kérőkkel és az ellenséggel",
+    "mindkettő bűnbánat és isteni büntetés",
+    "csel és csalás, illetve bosszú és harag"
+   ],
+   "answer": 0,
+   "explain": "A példa szerint Odüsszeusz hazatérése hősi küzdelem, a tékozló fiúé bűnbánat és kegyelem: két hazatérés-modell.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Egy diák szerint a carpe diem azt jelenti: „ragadd meg a napot és dolgozz”. Mi a javítás?",
+   "options": [
+    "tervezz előre, mert jön a holnap",
+    "dolgozz keményen napkeltétől estig",
+    "élj a mának, mert az idő mulandó",
+    "kerüld az élvezeteket és a mértéket"
+   ],
+   "answer": 2,
+   "explain": "Horatiusnál a carpe diem azt jelenti: élvezd a jelent, mert az idő mulandó és a jövő bizonytalan.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Melyik elem került tévesen egy diák eposzi kellék-listájába?",
+   "options": [
+    "refrén",
+    "invokáció",
+    "enumeráció",
+    "eposzi hasonlat"
+   ],
+   "answer": 0,
+   "explain": "A refrén a dalra, balladára jellemző, nem eposzi kellék; a másik három szerepel a kellékek között.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik antik szerző pásztori költészetét veszik mintául Radnóti eclogái?",
+   "options": [
+    "Horatius",
+    "Catullus",
+    "Vergilius",
+    "Szophoklész"
+   ],
+   "answer": 2,
+   "explain": "A kapcsolódások szerint Radnóti eclogái Vergilius pásztori költészetét követik.",
+   "basis": "literature.connections"
+  }
+ ]
+}

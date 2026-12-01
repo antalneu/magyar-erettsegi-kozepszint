@@ -1,0 +1,180 @@
+{
+ "id": "ir-vilag-modern",
+ "goals": [
+  "Megnevezed a szimbolizmus és az impresszionizmus világlátását és eszközeit (szimbólum, szinesztézia, zeneiség).",
+  "Besorolsz jellemzőket a szimbolizmushoz, a futurizmushoz, a dadához és a szürrealizmushoz.",
+  "Minden korstílusjegyhez hozzárendelsz egy konkrét művet (pl. szinesztézia – Rimbaud: Magánhangzók).",
+  "Megmagyarázod az elidegenedés, az abszurd és az antiutópia fogalmát egy-egy 20. századi mű kapcsán.",
+  "Idézéskor megnevezed a fordítót, és megkülönbözteted a szimbólumot a metaforától és az allegóriától."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mit gondol a szimbolizmus a világ lényegéről?",
+   "options": [
+    "Pontosan leírható, okszerűen ábrázolható",
+    "Csak megsejthető, jelképekkel utalunk rá",
+    "A gépek és a sebesség fejezik ki",
+    "Csak az álom és a tudattalan tárja fel"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a szimbolizmusban a világ lényege csak megsejthető, a költő szimbólumokkal utal rá.",
+   "basis": "oneMinute[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Miért ítélték el Baudelaire-t A romlás virágai miatt?",
+   "options": [
+    "Hazaárulás vádjával",
+    "Adócsalás miatt elítélve",
+    "A közerkölcs megsértéséért",
+    "Egy párbajban okozott seb miatt"
+   ],
+   "answer": 2,
+   "explain": "A történeti háttér szerint a költőt és kiadóját a közerkölcs megsértése miatt ítélték el, hat verset ki kellett hagyni.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik kép szinesztézia?",
+   "options": [
+    "fehérlő illatok",
+    "a részeg hajó",
+    "sötét erdő",
+    "a Nagy Testvér"
+   ],
+   "answer": 0,
+   "explain": "A szinesztézia különböző érzékterületeket kapcsol össze: a fehérlő illatok a látást és a szaglást.",
+   "basis": "concepts[3]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mire felelt a dadaizmus a nyelv és a logika szétzúzásával?",
+   "options": [
+    "A gépek dicsőítésére",
+    "A háború értelmetlenségére",
+    "A romantika érzelmességére",
+    "A szürrealisták kiáltványára"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a dada a háború értelmetlenségére a nyelv és a logika szétzúzásával felelt.",
+   "basis": "concepts[7]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik páros illik össze a tipp szerint?",
+   "options": [
+    "zeneiség – Rimbaud: Magánhangzók",
+    "szinesztézia – Apollinaire: Égöv",
+    "központozás nélküli vers – Verlaine",
+    "zeneiség – Verlaine: Őszi chanson"
+   ],
+   "answer": 3,
+   "explain": "A tipp szerint a zeneiség Verlaine Őszi chansonjához, a szinesztézia Rimbaud Magánhangzókjához, a központozás nélküli vers Apollinaire Égövéhez köthető.",
+   "basis": "callouts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi Baudelaire kötetének fő ellentéte az értelmezés szerint?",
+   "options": [
+    "spleen és ideál",
+    "gép és természet",
+    "álom és ébrenlét",
+    "múlt és jövő"
+   ],
+   "answer": 0,
+   "explain": "Az értelmezés szerint A romlás virágai fő ellentéte a spleen (lehangoltság) és az ideál (a szépség utáni vágy).",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 2,
+   "id": "s2c",
+   "q": "Miben különbözik a szimbolizmus a realizmustól a módszer szerint?",
+   "options": [
+    "A szimbolizmus okszerűen ábrázol, a realizmus utal",
+    "A realizmus ábrázol, a szimbolizmus csak utal",
+    "Mindkettő a pillanatnyi benyomást rögzíti",
+    "A realizmus kiáltványokban tagadja a hagyományt"
+   ],
+   "answer": 1,
+   "explain": "A módszer szerint a realizmus okszerűen ábrázolja a valóságot, a szimbolizmus csak utal rá.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Melyik irányzatra jellemző a feladat szerint az automatikus írás és az álom szabad áramlása?",
+   "options": [
+    "szimbolizmus",
+    "futurizmus",
+    "impresszionizmus",
+    "szürrealizmus"
+   ],
+   "answer": 3,
+   "explain": "A kidolgozott példa szerint az álom, a tudattalan és az automatikus írás a szürrealizmus jegye.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért szimbolista is (nem csak impresszionista) az Őszi chanson a példa szerint?",
+   "options": [
+    "Mert kiáltványban hirdeti a múlt elvetését",
+    "Mert képversként rajzot formáz",
+    "Mert az ősz és a hegedűszó a lélek jelképe",
+    "Mert egy város zaját rögzíti hűen"
+   ],
+   "answer": 2,
+   "explain": "A példa szerint az ősz és a hegedűszó a lélek állapotának jelképe, amelyet a vers nem nevez meg, csak sejtet.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Mi különbözteti meg a szimbólumot az allegóriától?",
+   "options": [
+    "A szimbólum jelentése nyitott, többértelmű",
+    "A szimbólum mindig egyetlen szóból áll",
+    "Az allegória csak prózában fordul elő",
+    "A szimbólum két dolog egyszerű azonosítása"
+   ],
+   "answer": 0,
+   "explain": "Az allegória egyértelműen megfejthető, a szimbólum jelentése nyitott, nem fordítható le egyetlen fogalomra.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Hogyan idézz Kafka vagy Camus magyar fordításából?",
+   "options": [
+    "Hosszan, mert a fordítás közkincs",
+    "Fordító nélkül, a szerző nevével",
+    "Egy-két sort, a fordító nevével",
+    "Csak az eredeti nyelven idézhetsz"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint ezek fordítói nagyrészt nem közkincsek: inkább foglald össze, és ha idézel, egy-két sort a fordító nevével.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik magyar alkotó a lecke szerint az avantgárd képviselője?",
+   "options": [
+    "Örkény István",
+    "Vörösmarty Mihály",
+    "Kölcsey Ferenc",
+    "Kassák Lajos"
+   ],
+   "answer": 3,
+   "explain": "A kapcsolatok szerint az avantgárd magyar képviselője Kassák Lajos.",
+   "basis": "literature.connections"
+  }
+ ]
+}

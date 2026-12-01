@@ -1,0 +1,180 @@
+{
+ "id": "ny-nyelvtortenet",
+ "goals": [
+  "Elmondod, hová tartozik a magyar az uráli nyelvcsaládon belül, és mivel bizonyítható a nyelvrokonság.",
+  "Sorrendbe teszed a nyelvtörténeti korszakokat a korszakhatárokkal együtt.",
+  "Megkülönbözteted a szórványt, a glosszát és a szövegemléket, és párosítod velük a három fő nyelvemléket.",
+  "Besorolsz szavakat a szókészlet rétegeibe (ősi örökség, belső keletkezésű, jövevényszó, nemzetközi műveltségszó, idegen szó).",
+  "Megnevezed egy nyelvújítás kori szó alkotási módját, és bemutatod a neológus–ortológus vitát."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi bizonyítja a nyelvrokonságot a lecke szerint?",
+   "options": [
+    "Néhány hasonló hangzású közös szó",
+    "A közös írásrendszer és ábécé",
+    "Hangmegfelelések, nyelvtani egyezések",
+    "A földrajzi közelség a népek között"
+   ],
+   "answer": 2,
+   "explain": "A rokonságot a szabályos hangmegfelelések és a nyelvtani egyezések bizonyítják, nem a hasonló hangzás.",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Melyik a nyelvemlékek helyes párosítása?",
+   "options": [
+    "Tihanyi alapítólevél – első magyar vers",
+    "Halotti beszéd – első összefüggő szöveg",
+    "Ómagyar Mária-siralom – csak szórványok",
+    "Halotti beszéd – latin nyelvű oklevél"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a Halotti beszéd és könyörgés az első összefüggő magyar szöveg; a Tihanyi szórványokat, a Mária-siralom az első verset adja.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi a glossza?",
+   "options": [
+    "Lapszéli vagy sorközi magyar magyarázó szó",
+    "Latin szövegben elszórt magyar helynév",
+    "Összefüggő magyar nyelvű prédikáció",
+    "Első nyomtatott magyar nyelvű könyv"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a glossza lapszélre vagy a sorok közé írt magyar magyarázó szó, jegyzet.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik a jövevényszó jellemzője?",
+   "options": [
+    "Ma is idegenszerű, idegen írással",
+    "Sok nyelvben megvan, latin-görög eredetű",
+    "A magyarban keletkezett hangutánzással",
+    "Régen jött, és már nem érezzük idegennek"
+   ],
+   "answer": 3,
+   "explain": "A jövevényszó régen került a nyelvbe, idomult a magyar hangrendszerhez, ezért ma nem érezzük idegennek.",
+   "basis": "concepts[8]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik korszakhatár köthető a nyelvújítás korához?",
+   "options": [
+    "895/896",
+    "1526",
+    "1772",
+    "1920"
+   ],
+   "answer": 2,
+   "explain": "A tipp szerint az 1772-es határpont jelzi a nyelvújítás korát, ettől számítjuk az újmagyar kort.",
+   "basis": "callouts[2]"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi a teendő az írásbelin egy ismeretlen idegen szóval a módszer szerint?",
+   "options": [
+    "Kikövetkezteted a szövegkörnyezetből",
+    "Kihagyod, mert nem lehet kitalálni",
+    "Megnevezed, melyik nyelvből jött át",
+    "Leírod a kiejtését fonetikusan"
+   ],
+   "answer": 0,
+   "explain": "A módszer szerint a jelentést a szövegkörnyezetből kell kikövetkeztetni, és rokon értelmű magyar szóval megfogalmazni.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Miért szórvány a *feheruuaru rea meneh hodu utu rea*?",
+   "options": [
+    "Mert lapszéli magyarázó jegyzet",
+    "Mert latin oklevélben elszórt szavak",
+    "Mert az első magyar vers része",
+    "Mert összefüggő magyar prózai szöveg"
+   ],
+   "answer": 1,
+   "explain": "A Tihanyi alapítólevél latin oklevél, a magyar szavak csak elszórtan szerepelnek benne – ezért szórvány.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mi a különbség a *vizsga* és a *cím* keletkezése között?",
+   "options": [
+    "A vizsga összetétel, a cím szóképzés",
+    "A vizsga felújított régi szó, a cím összevonás",
+    "Mindkettő nyelvjárási szó átvétele",
+    "A vizsga elvonás, a cím csonkítás"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint elvonásnál egy vélt képzőt hagyunk el (vizsgál), csonkításnál önkényesen levágjuk a szó végét (címer).",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Valaki a *show* szót jövevényszónak mondja. Mi a javítás?",
+   "options": [
+    "Idegen szó, mert ma is idegenszerű",
+    "Ősi örökség, mert alapszókincs",
+    "Belső keletkezésű, mert hangutánzó",
+    "Nemzetközi műveltségszó, mert görög"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a show idegen szó: ma is idegenszerű, idegen írású, míg a jövevényszót már nem érezzük idegennek.",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért téves, hogy a nyelvújítás minden új szava megmaradt?",
+   "options": [
+    "Mert csak régi szavakat újítottak fel",
+    "Mert sok torz alkotása elhalt",
+    "Mert a nyelvújítók csak latinul írtak",
+    "Mert a Felelet minden új szót elvetett"
+   ],
+   "answer": 1,
+   "explain": "Sok sikertelen, torz szó is keletkezett (ezeket gúnyolta a Mondolat), és ezek nem maradtak meg.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik része változik a nyelvnek a leglassabban?",
+   "options": [
+    "a szókészlet",
+    "a szavak jelentése",
+    "a nyelvtani rendszer",
+    "az idegen szavak köre"
+   ],
+   "answer": 2,
+   "explain": "Az összefoglalás szerint leggyorsabban a szókészlet, leglassabban a nyelvtani rendszer változik.",
+   "basis": "summary[0]"
+  },
+  {
+   "step": 5,
+   "id": "s5b",
+   "q": "Kik álltak szemben a neológusokkal a nyelvújítási vitában?",
+   "options": [
+    "a nyelvjárások hívei",
+    "a Mondolat bírálói",
+    "a kódexmásolók",
+    "az ortológusok"
+   ],
+   "answer": 3,
+   "explain": "Az összefoglalás szerint a vita a neológusok és az ortológusok között zajlott; utóbbiak a hagyományos nyelvhasználatot védték.",
+   "basis": "summary[6]"
+  }
+ ]
+}

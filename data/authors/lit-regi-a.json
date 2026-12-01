@@ -1,0 +1,176 @@
+[
+ {
+  "id": "janus-pannonius",
+  "name": "Janus Pannonius",
+  "born": "1434",
+  "died": "1472",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "A magyarországi humanizmus legnagyobb költője, **latin nyelven** írt. Vitéz János unokaöccse; Itáliában, Ferrarában Guarino da Verona iskolájában tanult, majd Padovában egyházjogot végzett. Hazatérése (1458) után Mátyás király kancelláriáján dolgozott, pécsi püspök és alkancellár lett. Fiatalkorában csattanós **epigrammákat**, érett korában **elégiákat** írt (*Egy dunántúli mandulafáról*, 1466). A Mátyás elleni összeesküvés kudarca után menekülés közben halt meg Medvevárban.",
+  "publicDomain": true
+ },
+ {
+  "id": "balassi-balint",
+  "name": "Balassi Bálint",
+  "born": "1554",
+  "died": "1594",
+  "lessons": [
+   "ir-regi-magyar",
+   "ir-poetika"
+  ],
+  "summary": "A magyar nyelvű reneszánsz líra megteremtője. Zólyomban született protestáns főúri családban, nevelője Bornemisza Péter volt; végvári tisztként szolgált Egerben és Érsekújvárott. Három nagy témája az **istenes**, a **szerelmes** (Júlia-ciklus Losonczy Annához, 1588–89; Célia-versek) és a **vitézi** költészet (*Egy katonaének*). Nevéhez fűződik a **Balassi-strófa** (aab ccb ddb). 1594-ben Esztergom ostrománál halálosan megsebesült. Szerelmes versei életében kéziratban maradtak, 1879-ben adták ki őket.",
+  "publicDomain": true
+ },
+ {
+  "id": "zrinyi-miklos",
+  "name": "Zrínyi Miklós",
+  "born": "1620",
+  "died": "1664",
+  "lessons": [
+   "ir-regi-magyar",
+   "ir-poetika"
+  ],
+  "summary": "A magyar barokk költője, hadvezér és politikai gondolkodó. Csáktornyán született; neveltetését Pázmány Péter felügyelte. Fő műve a 15 énekes **Szigeti veszedelem** (az *Adriai tengernek Syrenaia* kötetben, Bécs, 1651), amely dédapja szigetvári hősi halálát dolgozza fel. Prózai műveiben (*Vitéz hadnagy*, *Az török áfium ellen való orvosság*) a török kiűzésének és a nemzeti összefogásnak a programját hirdette. 1664-ben vadászaton egy sebzett vadkan ölte meg.",
+  "publicDomain": true
+ },
+ {
+  "id": "mikes-kelemen",
+  "name": "Mikes Kelemen",
+  "born": "1690",
+  "died": "1761",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "Erdélyi (zágoni) származású író, II. Rákóczi Ferenc belső kamarása, aki a szabadságharc után követte a fejedelmet az emigrációba; 1720-tól haláláig Rodostóban élt. Fő műve a **Törökországi levelek**: 207 fiktív levél (1717–1758) egy kitalált nagynénihez, amelyben a bujdosók mindennapjai, a honvágy, a humor és az erkölcsi elmélkedés keveredik. Francia műveket is fordított. 1761-ben pestisben halt meg; levelei 1794-ben jelentek meg.",
+  "publicDomain": true
+ },
+ {
+  "id": "sylvester-janos",
+  "name": "Sylvester János",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "Reformáció kori humanista tudós. Magyar nyelvtant írt (Sárvár, 1539), és lefordította az Újszövetséget: az *Új testamentum* 1541-ben jelent meg Újszigeten (Sárvár mellett). A kötetben disztichonokban írt verse is olvasható, amely bizonyította, hogy a magyar nyelv alkalmas az antik időmértékes versformákra.",
+  "publicDomain": true
+ },
+ {
+  "id": "karoli-gaspar",
+  "name": "Károli Gáspár",
+  "born": "1529 k.",
+  "died": "1591",
+  "lessons": [
+   "ir-regi-magyar",
+   "ir-antik-biblia"
+  ],
+  "summary": "A teljes Biblia első magyar protestáns fordítója. Fordítása Mantskovit Bálint nyomdájában, **Vizsolyban jelent meg 1590-ben** (Vizsolyi Biblia). Kisebb javításokkal évszázadokon át a magyar protestantizmus alapszövege maradt, és nagy hatással volt a magyar irodalmi nyelvre.",
+  "publicDomain": true
+ },
+ {
+  "id": "heltai-gaspar",
+  "name": "Heltai Gáspár",
+  "born": "1490 k.",
+  "died": "1574",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "Erdélyi szász származású reformátor és író Kolozsvárott. Fő műve a *Száz fabula* (Kolozsvár, 1566): Aiszóposz állatmeséinek átdolgozása, amelyben a tanulságokat a korabeli magyar társadalomra vonatkoztatja. Írt egy *Krónikát* is a magyarok történetéről (1575, halála után jelent meg).",
+  "publicDomain": true
+ },
+ {
+  "id": "bornemisza-peter",
+  "name": "Bornemisza Péter",
+  "born": "1535",
+  "died": "1584",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "Protestáns prédikátor és író, Balassi Bálint nevelője. Bécsi diákként írta a *Magyar Elektrát* (1558), Szophoklész tragédiájának szabad átdolgozását – az egyik első magyar nyelvű drámát. Később prédikációs köteteket (1573–1579) és *Ördögi kísértetek* (1578) című művét adta ki.",
+  "publicDomain": true
+ },
+ {
+  "id": "tinodi-lantos-sebestyen",
+  "name": "Tinódi Lantos Sebestyén",
+  "born": "1505 k.",
+  "died": "1556",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "A 16. század legismertebb lantos énekmondója, a **históriás ének** mestere. Végvárakat és udvarházakat járva énekelte meg a török elleni harcok egykorú eseményeit (pl. Szeged, Temesvár, Eger 1552-es ostromát). Énekeit a *Cronica* (Kolozsvár, 1554) című kötetben adta ki; 1553-ban I. Ferdinánd nemességet adományozott neki.",
+  "publicDomain": true
+ },
+ {
+  "id": "pazmany-peter",
+  "name": "Pázmány Péter",
+  "born": "1570",
+  "died": "1637",
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "summary": "A magyar barokk próza legnagyobb alakja, jezsuita szerzetes, 1616-tól esztergomi érsek, az ellenreformáció vezéralakja. Fő műve az *Isteni igazságra vezérlő kalauz* (Pozsony, 1613), hosszú, gondosan szerkesztett barokk körmondatokkal. Lefordította Kempis Tamás *Krisztus követésé*t (1624); 1635-ben megalapította a nagyszombati egyetemet.",
+  "publicDomain": true
+ },
+ {
+  "id": "homerosz",
+  "name": "Homérosz",
+  "born": "Kr. e. 8. sz. (hagyomány szerint)",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "A hagyomány szerint az *Iliász* és az *Odüsszeia* szerzője, az európai irodalom első nagy alakja. Személyéről semmi biztosat nem tudunk; a két eposz keletkezését a kutatók többsége a Kr. e. 8. század végére teszi. Mindkét mű 24 énekes, hexameterben írt eposz; az eposzi kellékek és számos hőstípus, motívum innen ered.",
+  "publicDomain": true
+ },
+ {
+  "id": "szapho",
+  "name": "Szapphó",
+  "born": "Kr. e. 630 k.",
+  "died": "Kr. e. 570 k.",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "Görög lírikus költőnő Leszbosz szigetéről (Mütiléné). Főként szerelemről, vágyról, családról írt; műveiből kb. 650 sor maradt fenn, többnyire töredékesen. Egyetlen biztosan teljes verse az *Aphroditéhez* írt óda. Az ókori hagyomány neki tulajdonította a róla elnevezett **szapphói strófát**, amelyet Catullus vett át a latin költészetbe.",
+  "publicDomain": true
+ },
+ {
+  "id": "vergilius",
+  "name": "Publius Vergilius Maro",
+  "born": "Kr. e. 70",
+  "died": "Kr. e. 19",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "A római aranykor legnagyobb epikus költője, Mantua közelében született. Művei: *Eclogák* (10 pásztori költemény hexameterben, Theokritosz nyomán), *Georgica* (4 könyves tanköltemény a földművelésről), és a 12 énekes **Aeneis**, Róma nemzeti eposza Aeneas Trójából Itáliába vezető útjáról. Az *Aeneis* befejezetlen maradt; Augustus a költő kívánsága ellenére megakadályozta, hogy elégessék.",
+  "publicDomain": true
+ },
+ {
+  "id": "horatius",
+  "name": "Quintus Horatius Flaccus",
+  "born": "Kr. e. 65",
+  "died": "Kr. e. 8",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "Római költő Augustus korából, pártfogója Maecenas volt. Művei: *Ódák* (4 könyv), *Epódoszok*, *Szatírák*, *Episztolák* (köztük az *Ars poetica*). Életbölcseletének jelszavai a **carpe diem** (élj a mának) és az **arany középút**. Az *Exegi monumentum aere perennius* („ércnél maradóbb emlékművet emeltem”) kezdetű ódája a költői halhatatlanság toposzának forrása.",
+  "publicDomain": true
+ },
+ {
+  "id": "ovidius",
+  "name": "Publius Ovidius Naso",
+  "born": "Kr. e. 43",
+  "died": "Kr. u. 17/18",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "Római költő, Sulmóban született. Fő műve az **Átváltozások** (*Metamorphoses*, 15 könyv, hexameter), amely kb. 250 mítoszt fűz egybe a világ teremtésétől Julius Caesar istenüléséig. Kr. u. 8-ban Augustus a Fekete-tenger melletti Tomiba száműzte; ott írta a *Tristia* (Panaszos levelek) elégiáit. Korábbi műve a *Szerelem művészete* (*Ars amatoria*).",
+  "publicDomain": true
+ },
+ {
+  "id": "catullus",
+  "name": "Gaius Valerius Catullus",
+  "lessons": [
+   "ir-antik-biblia"
+  ],
+  "summary": "Római költő a Kr. e. 1. században, a személyes hangú szerelmi líra mestere. Kb. 25 verse szól Lesbiához, a szeretett asszonyhoz. Leghíresebb, kétsoros epigrammája az *Odi et amo* („Gyűlölök és szeretek”), amely a szerelem ellentmondásos érzéseit sűríti egy disztichonba. A szapphói strófát is ő honosította meg a latin költészetben.",
+  "publicDomain": true
+ }
+]

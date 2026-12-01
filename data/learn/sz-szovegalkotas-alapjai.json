@@ -1,0 +1,152 @@
+{
+  "id": "sz-szovegalkotas-alapjai",
+  "goals": [
+    "Szempontokra bontod a feladatkiírást, megszámozod a felszólításokat, és mindegyikhez legalább egy bekezdést tervezel.",
+    "Megfogalmazol egy tézist a bevezetés végére, és állítás–példa–magyarázat (ÁPM) szerkezetű tárgyalási bekezdéseket írsz.",
+    "Elmagyarázod a II. feladatlap pontozását (tartalom 30, szerkezet 5, nyelvi igényesség 5 pont, külön levonások) és a sávos értékelés logikáját.",
+    "Megbecsülöd a dolgozatod szószámát, és az 500–800 szavas terjedelmen belül arányosan osztod fel a részeket.",
+    "Tartalommondó mondatot értelmező állítássá alakítasz, és értekező regiszterben fogalmazol."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mi a javító első lépése a II. feladatlap dolgozatának értékelésekor?",
+      "options": [
+        "Megszámolja a helyesírási hibákat, és levonja őket.",
+        "Kiválasztja a szerkezet sávját a bekezdések alapján.",
+        "Megnézi, hogy a dolgozat a feladat témájáról szól-e.",
+        "Összeveti a dolgozatot a lehetséges tartalmi elemekkel."
+      ],
+      "answer": 2,
+      "explain": "A javító először azt nézi, a feladat témájáról szól-e a dolgozat. Csak ezután választ sávot a tartalomra, a szerkezetre és a nyelvre.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mit kell tenned a II. feladatlap két feladatával?",
+      "options": [
+        "Egyet választasz, és a választást jelölöd.",
+        "Mindkettőt megírod, és a jobbikat értékelik.",
+        "Mindkettőből a felét írod meg egy dolgozatban.",
+        "A javító dönti el, melyiket kell megírnod."
+      ],
+      "answer": 0,
+      "explain": "A II. feladatlapon két feladatból egyet választasz, és a választást jelölöd (a módszer szerint aláhúzással).",
+      "basis": "oneMinute[0]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Hol fogalmazod meg a tézist, és mi lesz vele a dolgozat további részében?",
+      "options": [
+        "Csak a befejezésben mondod ki először, egyfajta meglepetésként.",
+        "Minden bekezdés elején egy új tézist fogalmazol meg.",
+        "A címbe írod, a dolgozat szövegében nem szerepel.",
+        "A bevezetés végén; a tárgyalás igazolja, a zárás visszatér."
+      ],
+      "answer": 3,
+      "explain": "A tézist a bevezetés végén fogalmazod meg, a tárgyalás bizonyítja, a befejezés visszatér rá. Ettől lesz a dolgozat problémaközpontú.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mikor nem hiba a dolgozatban a költő eltérő (régies) helyesírása?",
+      "options": [
+        "bármikor, ha a vers régen keletkezett",
+        "csak a szó szerinti, jelölt idézetben",
+        "ha a saját mondatodba építed, idézőjel nélkül",
+        "ha a javító valószínűleg ismeri a verset"
+      ],
+      "answer": 1,
+      "explain": "A lecke szerint csak a szó szerinti, jelölt idézetben nem hiba a költő eltérő helyesírása. Az idézet betűhív és idézőjeles.",
+      "basis": "concepts[8]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Hogyan becsülöd meg írás közben a szószámot a módszer szerint?",
+      "options": [
+        "egy sor átlagos szószáma × a sorok száma",
+        "a bekezdések száma × tíz szó",
+        "az oldalak száma × ezer szó",
+        "a mondatok száma × a vesszők átlagos száma"
+      ],
+      "answer": 0,
+      "explain": "Félidőben számold meg a szavakat így: egy sor átlagos szószáma szorozva a sorok számával. Így tarthatod az 500–800 szót.",
+      "basis": "method 4."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Miért javasolja a lecke az 550–750 szavas célt?",
+      "options": [
+        "Mert ennél rövidebb dolgozatot egyáltalán nem javítanak.",
+        "Mert a helyesírási levonás csak e határ fölött számít.",
+        "Mert így egyik útmutató szerint sem veszítesz pontot.",
+        "Mert a tárgyalásnak legalább 550 szóból kell állnia."
+      ],
+      "answer": 2,
+      "explain": "Az útmutatók a terjedelem határán nem egyformán szigorúak. Ha 550 és 750 szó között maradsz, egyik szerint sem veszítesz pontot.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A gyakorló feladatban miért nem elég egyszer leírni a lírai én és a táj viszonyát?",
+      "options": [
+        "Mert a tájat mindig pontosan négy külön bekezdésben kell bemutatni.",
+        "Mert a „változik” ige miatt a fordulópontot is meg kell mutatni.",
+        "Mert a zárlatról szóló vélemény helyett is a tájról kell írni.",
+        "Mert a képek és a hangzás szerepét ebben nem kell vizsgálni."
+      ],
+      "answer": 1,
+      "explain": "A kiírás a viszony változását kéri, ezért a kezdeti és a megváltozott viszonyt, vagyis a fordulópontot is be kell mutatni.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "A szószám-példa arányos felosztásában a dolgozat mekkora részét adja a tárgyalás?",
+      "options": [
+        "kb. a tizedrészét",
+        "kb. a negyedrészét",
+        "kb. a felét",
+        "kb. háromnegyedét"
+      ],
+      "answer": 3,
+      "explain": "A 650 szavas felosztásban a tárgyalás kb. 480 szó, vagyis a dolgozat kb. háromnegyede. Ezt várja az arányos tagolás.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Kifutsz az időből. Mikor kezdd el a befejezést a lecke időterve szerint?",
+      "options": [
+        "csak ha minden tárgyalási pont teljesen kész",
+        "a 150. percben, az utolsó pillanatban",
+        "a 120. percben, akkor is, ha egy pont rövidebb lesz",
+        "sehogy, mert a befejezés nyugodtan elhagyható a dolgozatból"
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint a 120. percben kezdd a befejezést, akkor is, ha egy tárgyalási pont rövidebb lesz. A befejezés nem maradhat el.",
+      "basis": "mistakes[3]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mi igaz a saját véleményre az összefoglalás szerint?",
+      "options": [
+        "Eltérhet, ha helytálló és a szövegre épül.",
+        "Csak az általánosan elfogadott értelmezés ér pontot.",
+        "A dolgozatban egyáltalán nem szabad véleményt írni.",
+        "A vélemény csak a szóbelin számít, az írásbelin nem."
+      ],
+      "answer": 0,
+      "explain": "Nincs egyetlen helyes megoldás: minden helytálló, a szövegre épülő értelmezés elfogadható, és a véleményed eltérhet az általánostól.",
+      "basis": "summary[6]"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "ir-vilag-kozepkor-felvilagosodas",
+ "goals": [
+  "Megnevezed a középkor, a reneszánsz, a barokk és a felvilágosodás világképét és jellemző kifejezésmódját.",
+  "Kiszűröd egy korstílus-feladatban a hamis állítást, és megmondod, melyik szomszédos korszakhoz tartozik.",
+  "Felismered a tercinát és a szonettet, és felírod a tercina rímképletét.",
+  "Párosítod a korszakjelző műveket (Dante, Petrarca, Boccaccio, Cervantes, Voltaire, Goethe) a műfajukkal és korszakukkal.",
+  "Elemzed egy Boccaccio-novella műfaji jegyeit (egy esemény, fordulat, csattanó)."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik világkép jellemző a reneszánszra?",
+   "options": [
+    "Isten-központú, a túlvilágra figyel",
+    "Ember-központú, az evilági életet becsüli",
+    "A mulandóság tudata, feszült ellentétek",
+    "Az értelem és a társadalombírálat kultusza"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a reneszánsz antropocentrikus: az embert állítja középpontba, és becsüli az evilági életet.",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Miért mondja a lecke, hogy Dante a középkor és a reneszánsz határán áll?",
+   "options": [
+    "Mert latinul írt, antik formákban",
+    "Mert elvetette a túlvilág ábrázolását",
+    "Mert keretes novellákat írt",
+    "Mert középkori világkép, de népnyelv"
+   ],
+   "answer": 3,
+   "explain": "Az értelmezés szerint Dante világképe középkori, de népnyelven és egyéni hangon ír, ami már a reneszánsz felé mutat.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi a láncrím lényege a tercinában?",
+   "options": [
+    "Minden sor ugyanarra a hangra rímel",
+    "Az első és a negyedik sor rímel egymásra",
+    "A középső sor rímét viszi tovább a következő",
+    "A versszakok végén refrén ismétlődik"
+   ],
+   "answer": 2,
+   "explain": "A tercina aba bcb cdc… rímű: a középső sor rímét a következő versszak első és harmadik sora veszi fel.",
+   "basis": "concepts[2]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Kit tartanak a humanizmus „atyjának”?",
+   "options": [
+    "Petrarcát",
+    "Voltaire-t",
+    "Dantét",
+    "Cervantest"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a humanizmus atyjának Petrarcát tartják.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Egy ismeretlen részletben körmondatos, díszes prózát találsz. Melyik korstílusra utal ez a módszer szerint?",
+   "options": [
+    "középkor",
+    "reneszánsz",
+    "barokk",
+    "klasszicizmus"
+   ],
+   "answer": 2,
+   "explain": "A módszer szerint a körmondatos, díszes próza a barokk jegye; az antik formák a klasszicizmusra utalnak.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Milyen ember áll a barokk emberképének középpontjában a módszer szerint?",
+   "options": [
+    "A gondolkodó, kételkedő polgár",
+    "A sokoldalú, önmagát alakító egyéniség",
+    "A bűnös, üdvözülni vágyó ember",
+    "A kiszolgáltatott, mulandó ember"
+   ],
+   "answer": 3,
+   "explain": "A módszer szerint a barokk ember kiszolgáltatott, akit a mulandóságra figyelmeztetnek.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Kit jelképez Vergilius az Isteni színjátékban?",
+   "options": [
+    "Az emberi észt",
+    "A hitet és a kegyelmet",
+    "A bűnben tévelygő életet",
+    "A Szerencse forgandóságát"
+   ],
+   "answer": 0,
+   "explain": "A kidolgozott példa szerint Vergilius az emberi ész és a műveltség jelképe, Beatrice a hité és a kegyelemé.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mi hordozza a fordulatot Federigo novellájában?",
+   "options": [
+    "Egy elveszett levél",
+    "Egy tárgy: a sólyom",
+    "Egy váratlan örökség",
+    "Egy titkos párbaj"
+   ],
+   "answer": 1,
+   "explain": "A példa szerint a középpontban egy tárgy, a sólyom áll, és ez hordozza a novella fordulatát.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik állítás javítja helyesen a Don Quijotéról szóló tévhitet?",
+   "options": [
+    "Komoly lovagregény a középkorból",
+    "Szentimentális levélregény",
+    "A lovagregények paródiája",
+    "Keretes novellagyűjtemény"
+   ],
+   "answer": 2,
+   "explain": "A gyakori hibák szerint a Don Quijote a lovagregények paródiája, az első modern regények egyike.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért túlzás a felvilágosodást csak „hideg észként” jellemezni?",
+   "options": [
+    "Mert a barokkal azonos korstílus",
+    "Mert elutasította a tudományt teljesen",
+    "Mert Isten-központú volt a világképe",
+    "Mert van érzelmes irányzata is"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint a felvilágosodásban az értelem és az érzelmek kultusza egymás mellett él; az utóbbi a szentimentalizmus.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik magyar mű mutatja Goethe Wertherének hatását a lecke kapcsolatai szerint?",
+   "options": [
+    "Zrínyi: Szigeti veszedelem",
+    "Kármán: Fanni hagyományai",
+    "Balassi Júlia-versei",
+    "Pázmány Péter prédikációi"
+   ],
+   "answer": 1,
+   "explain": "A kapcsolatok szerint a Werther a magyar szentimentalizmusra hatott: példája Kármán József Fanni hagyományai.",
+   "basis": "literature.connections"
+  },
+  {
+   "step": 5,
+   "id": "s5b",
+   "q": "Mi a Dekameron keretének történelmi háttere az összefoglalás szerint?",
+   "options": [
+    "az 1348-as pestis",
+    "a török hódítás kora",
+    "a francia forradalom",
+    "a keresztes háborúk"
+   ],
+   "answer": 0,
+   "explain": "Az összefoglalás szerint a keret az 1348-as firenzei pestis; a fiatalok előle menekülnek vidékre.",
+   "basis": "summary[4]"
+  }
+ ]
+}

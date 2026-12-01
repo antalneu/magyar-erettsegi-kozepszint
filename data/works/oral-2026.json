@@ -1,0 +1,239 @@
+[
+ {
+  "id": "herczeg-ferenc--fekete-szuret-a-badacsonyon",
+  "author": "herczeg-ferenc",
+  "title": "Fekete szüret a Badacsonyon",
+  "published": "1929 (Budapesti Hírlap, október 13.)",
+  "genre": "tárca (publicisztika)",
+  "theme": "Herczeg Ferenc felszólalása a Badacsony bazaltbányászata és a hegy pusztítása ellen: a táj szépsége és öröksége szemben az üzleti haszonnal.",
+  "structure": "Publicisztikai írás: a táj bemutatása, a pusztítás leírása, majd érvelés és figyelmeztetés; a metaforikus cím az egész szöveg értelmezési kulcsa.",
+  "keys": [
+   "tárca: közérdekű téma, irodalmi igényű, személyes hangú publicisztika",
+   "metaforikus cím: a szüret (termés, öröm) és a „fekete” (gyász, pusztulás) ütközése",
+   "tájvédelem, nemzeti örökség",
+   "hangnemváltások: áhítatos tájleírás, tárgyilagos tényközlés, irónia, tanító zárás"
+  ],
+  "lessons": [
+   "ir-herczeg"
+  ],
+  "source": "https://www.nkp.hu/tankonyv/irodalom_11_nat2020/lecke_05_047"
+ },
+ {
+  "id": "jokai-mor--a-tengerszem-tundere",
+  "author": "jokai-mor",
+  "title": "A tengerszem tündére",
+  "published": "–",
+  "genre": "elbeszélés (mesés-mondai elemekkel átszőtt romantikus elbeszélés)",
+  "theme": "A székelyföldi Szent Anna-tóhoz kötődő történet: a tó tündérvilága és a kápolna körüli emberi, keresztény közösség ütközése; a tó mélyére került harang visszaszerzése, szerelem és bátorság.",
+  "structure": "Mesei-mondai felépítés: a harmónia megbomlása (a harang elvesztése) → próbatételek (a legények kísérletei) → a legkisebb legény sikere → a rend helyreállása.",
+  "keys": [
+   "műfaji keveredés: mese, monda, legenda, romantikus elbeszélés",
+   "a harang mint a közösség és a hit jelképe",
+   "természetfeletti és emberi világ konfliktusa",
+   "példázatos jelleg: a szerelem és a bátorság ereje"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://retromuzsika.hu/jokai-mor-a-tengerszem-tundere-roviden/",
+  "unverified": [
+   "Az első megjelenés éve és helye (nem sikerült forrásból igazolni)."
+  ]
+ },
+ {
+  "id": "petofi-sandor--a-helyseg-kalapacsa",
+  "author": "petofi-sandor",
+  "title": "A helység kalapácsa",
+  "published": "1844 (keletkezés)",
+  "genre": "komikus eposz (eposzparódia)",
+  "theme": "Egy falusi szerelmi vetélkedés és verekedés (a kocsmárosné, a kántor és a falu kovácsa, a „helység kalapácsa” körül) eposzi méretekre nagyítva; a fennkölt eposzi kellékek és a jelentéktelen tárgy ellentéte komikus hatást kelt.",
+  "structure": "Négy ének; az eposzi kellékek (invokáció, seregszemle, csodás elemek, hősi harc) parodisztikus alkalmazása; az elbeszélő gyakori, ironikus kiszólásai.",
+  "keys": [
+   "eposzparódia: emelkedett forma – alantas tárgy",
+   "az elbeszélő szerepe: kiszólások, túlzás, irónia",
+   "stílus: halmozás, terjengős hasonlatok, a „magasztos” nyelv kifigurázása",
+   "a romantikus-szentimentális divat paródiája is"
+  ],
+  "lessons": [
+   "ir-petofi",
+   "ir-poetika"
+  ],
+  "source": "https://www.mek.oszk.hu/02200/02268/fulszoveg.html"
+ },
+ {
+  "id": "kolcsey-ferenc--zrinyi-dala",
+  "author": "kolcsey-ferenc",
+  "title": "Zrínyi dala",
+  "published": "1830",
+  "genre": "szerepvers (nemzeti, gondolati líra)",
+  "theme": "A 17. századi költő-hadvezér, Zrínyi Miklós szerepében megszólaló vers: a hősi múlt és a hanyatló jelen szembesítése, a nemzet pusztulásának víziója.",
+  "structure": "Szerepvers: a történelmi alak hangján szól; a múlt értékeinek és a jelen állapotának ütköztetése.",
+  "keys": [
+   "szerepvers – a beszélő Zrínyi",
+   "idő- és értékszembesítés: dicső múlt – romló jelen",
+   "nemzethalál-vízió (vö. Zrínyi második éneke, 1838)",
+   "reformkori nemzeti líra"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ]
+ },
+ {
+  "id": "tamasi-aron--kanyak-a-templomban",
+  "author": "tamasi-aron",
+  "title": "Kányák a templomban",
+  "published": "–",
+  "genre": "elbeszélés",
+  "theme": "A 2026-os tételsor szerint a legénnyé avatás, a felnőtté válás témáját dolgozza fel; Tamási székely prózájának nyelvi világában.",
+  "structure": "–",
+  "keys": [
+   "felnőtté válás",
+   "székely nyelv, humor, mesei realizmus",
+   "közösség és beavatás"
+  ],
+  "lessons": [
+   "ir-hataron-tul"
+  ],
+  "source": "https://nda.sztaki.hu/kereso/index.php?a=get&id=13972",
+  "unverified": [
+   "Az első megjelenés éve, a mű pontos műfaja és tartalma (a szöveget nem sikerült forrásból ellenőrizni; egy válogatásban azonos című szakaszcím is szerepel az 1930–1935 közötti novellák előtt)."
+  ]
+ },
+ {
+  "id": "tamasi-aron--a-legenyfa-kiviragzik",
+  "author": "tamasi-aron",
+  "title": "A legényfa kivirágzik",
+  "published": "–",
+  "genre": "novella",
+  "theme": "A tizenhat éves Kicsi Móka első legényes „vizitje” a fonóba (guzsalyasba), ahol Pannát akarja felkeresni: csúfolódás, vetélkedés és tréfás bosszú – a kamaszfiúból legény lesz.",
+  "structure": "Harmadik személyű elbeszélés; otthoni készülődés → a guzsalyas → az eperfán leselkedés → a vetélytárs megtréfálása → hajnali öröm; a cím metaforája (a „legényfa” kivirágzása) a felnőtté válást jelöli.",
+  "keys": [
+   "beavatástörténet: az első udvarlás",
+   "székely falusi közösség, guzsalyas",
+   "humor, szóharc, tréfa",
+   "metaforikus cím"
+  ],
+  "lessons": [
+   "ir-hataron-tul"
+  ],
+  "source": "https://www.literart.org.ro/files/Tamasi-novellak.pdf",
+  "unverified": [
+   "Az első megjelenés éve (a válogatás az 1922–1929 közötti novellák között közli, külön keltezés nélkül)."
+  ]
+ },
+ {
+  "id": "anton-csehov--a-csinovnyik-halala",
+  "author": "anton-csehov",
+  "title": "A csinovnyik halála",
+  "published": "1883 (Oszkolki, július)",
+  "genre": "novella (humoreszk)",
+  "theme": "Cservjakov kishivatalnok a színházban véletlenül az előtte ülő Brizzsalov tábornok fejére tüsszent; aznap és másnap újra meg újra bocsánatot kér, a tábornok egyre ingerültebb – Cservjakov megrendülten hazamegy, lefekszik és meghal.",
+  "structure": "Rövid, jelenetekre bontott humoreszk; a jelentéktelen ok és a tragikus következmény aránytalansága; csattanószerű, tárgyilagos zárlat.",
+  "keys": [
+   "kisember, csinovnyik",
+   "alázat és rangkórság, a hierarchia belsővé válása",
+   "groteszk: komikus és tragikus egysége",
+   "tömörség, csattanó"
+  ],
+  "lessons": [
+   "ir-realizmus",
+   "ir-drama-vilag"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Death_of_a_Government_Clerk"
+ },
+ {
+  "id": "agatha-christie--gyilkossag-az-orient-expresszen",
+  "author": "agatha-christie",
+  "title": "Gyilkosság az Orient expresszen",
+  "published": "1934",
+  "genre": "detektívregény (bűnügyi regény)",
+  "theme": "A hóakadály miatt elakadt Orient expresszen meggyilkolnak egy utast; Hercule Poirot a zárt térben, az utasok kihallgatásával és logikai következtetéssel oldja meg az ügyet.",
+  "structure": "Zárt helyszín, korlátozott számú gyanúsított; nyomozás – kihallgatások – a megoldás feltárása a végén; Poirot két lehetséges megoldást kínál.",
+  "keys": [
+   "zárt szoba / zárt helyszín típus",
+   "a nyomozó alakja: Hercule Poirot",
+   "fair play: az olvasó is megkapja a nyomokat",
+   "igazság és jog, erkölcsi dilemma a zárlatban"
+  ],
+  "lessons": [
+   "ir-hatarterulet"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
+ },
+ {
+  "id": "agatha-christie--halal-a-niluson",
+  "author": "agatha-christie",
+  "title": "Halál a Níluson",
+  "published": "1937",
+  "genre": "detektívregény (bűnügyi regény)",
+  "theme": "Egy nílusi hajóúton meggyilkolnak egy gazdag fiatalasszonyt; Hercule Poirot a hajó zárt közösségében keresi a tettest a szerelmi háromszög és a pénz indítékai között.",
+  "structure": "Hosszabb expozíció (a szereplők és a feszültségek bemutatása), majd gyilkosság, nyomozás, több félrevezető szál és a meglepő megoldás.",
+  "keys": [
+   "zárt közösség, egzotikus helyszín",
+   "félrevezetés (hamis nyomok, alibi)",
+   "szerelem és pénz mint indíték",
+   "Hercule Poirot módszere: lélektan és logika"
+  ],
+  "lessons": [
+   "ir-hatarterulet"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Agatha_Christie"
+ },
+ {
+  "id": "jozsef-attila--karoval-jottel",
+  "author": "jozsef-attila",
+  "title": "Karóval jöttél…",
+  "published": "1937",
+  "genre": "lírai költemény – önmegszólító számvetés",
+  "theme": "Önvád és könyörtelen önvizsgálat: a lírai én önmagát szólítja meg, és számot vet elrontott életével.",
+  "structure": "Önmegszólító (E/2) beszédhelyzet; rövid strófák, kemény, egyszerű kijelentések.",
+  "keys": [
+   "utolsó versek (1937)",
+   "önmegszólítás, önvád",
+   "létösszegzés",
+   "hiány és magány"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vrsk1937.htm"
+ },
+ {
+  "id": "jozsef-attila--talan-eltunok-hirtelen",
+  "author": "jozsef-attila",
+  "title": "Talán eltűnök hirtelen…",
+  "published": "1937",
+  "genre": "lírai költemény – létösszegző vers",
+  "theme": "A közeli eltűnés, a halál előérzete; a lírai én visszatekint arra, amit tett és amit nem kapott meg.",
+  "structure": "Rövid, tömör vers; természeti hasonlat (az erdei vad eltűnése) nyit, majd személyes számvetés következik.",
+  "keys": [
+   "halálközelség",
+   "számvetés",
+   "természeti kép",
+   "egyszerű, letisztult nyelv"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vrsk1937.htm"
+ },
+ {
+  "id": "jozsef-attila--ime-hat-megleltem-hazamat",
+  "author": "jozsef-attila",
+  "title": "Íme, hát megleltem hazámat…",
+  "published": "1937",
+  "genre": "lírai költemény – létösszegző vers",
+  "theme": "A haza és az otthon keresésének végpontja: a halálban való „hazatalálás”; életösszegzés, a közösség és az egyén viszonyának mérlege.",
+  "structure": "Hosszabb, rímes strófák; az első versszak a sírfelirat képével nyit, majd a személyes élet és a társadalmi tapasztalat összegzése következik.",
+  "keys": [
+   "a pályán sokszor utolsó versként emlegetett mű",
+   "haza – sír – név motívumai",
+   "bűn, magány, kiszolgáltatottság",
+   "búcsú"
+  ],
+  "lessons": [
+   "ir-jozsef-attila"
+  ],
+  "source": "https://mek.oszk.hu/00700/00707/html/vrsk1937.htm"
+ }
+]

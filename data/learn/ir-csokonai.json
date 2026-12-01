@@ -1,0 +1,152 @@
+{
+ "id": "ir-csokonai",
+ "goals": [
+  "Felismered egy Csokonai-versben a rokokó, a szentimentalizmus, a klasszicizmus és a népiesség jegyeit, versszakonként.",
+  "Megmagyarázod a stílusszintézis fogalmát A Reményhez példáján.",
+  "Elhelyezed Csokonait a magyar felvilágosodásban (1772–1825), és megnevezed a korszak fő törekvéseit.",
+  "Megindokolod, mitől komikus eposz egy mű, és mit jelent a leírás → elmélkedés szerkezet a gondolati lírában.",
+  "Elmondod szóban a Lilla-szerelem történetét, és összeveted Balassi szerelmi lírájával, memoriterrel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Ki volt a magyar felvilágosodás irodalmi életének szervezője és a nyelvújítás vezéralakja?",
+   "options": [
+    "Kazinczy Ferenc",
+    "Bessenyei György",
+    "Batsányi János",
+    "Kármán József"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint Kazinczy Ferenc (1759–1831) a korszak irodalmi életének szervezője és a nyelvújítás vezéralakja.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mit jelent a stílusszintézis Csokonainál?",
+   "options": [
+    "egyetlen korstílus tiszta, szabályos és következetes követése",
+    "a stílusok szigorú váltása pályaszakaszonként",
+    "antik versek szó szerinti magyar fordítása",
+    "több korstílus ötvözése, akár egy versen belül"
+   ],
+   "answer": 3,
+   "explain": "A stílusszintézis több korstílus egyidejű, tudatos ötvözése; Csokonainál ez gyakran egy versen belül is megtörténik.",
+   "basis": "concepts[4]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mitől lesz egy mű komikus eposz?",
+   "options": [
+    "az eposzi kellékeket teljesen és tudatosan elhagyja a szerző",
+    "az eposzi kellékeket jelentéktelen tárgyra alkalmazza",
+    "egy valódi, véres csatát mond el hősi hangon",
+    "a szereplők mind istenek és mitológiai hősök"
+   ],
+   "answer": 1,
+   "explain": "A komikus eposz az eposz kellékeit hétköznapi, jelentéktelen tárgyra alkalmazza; a fennkölt forma így parodisztikussá válik.",
+   "basis": "concepts[6]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Milyen felépítés gyakori a módszer szerint Csokonai gondolati verseiben?",
+   "options": [
+    "elmélkedés → csattanó",
+    "leírás → elmélkedés",
+    "párbeszéd → refrén",
+    "seregszemle → csata"
+   ],
+   "answer": 1,
+   "explain": "A módszer 4. lépése szerint a gondolati versekben gyakori a leírás → elmélkedés felépítés, pl. az esti tájtól a társadalombírálatig.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "A lecke korstílus-listája szerint melyik korstílus jegye, ha a vers istenségként szólít meg egy elvont fogalmat (pl. a Reményt)?",
+   "options": [
+    "rokokó",
+    "népiesség",
+    "realizmus",
+    "klasszicizmus"
+   ],
+   "answer": 3,
+   "explain": "A lecke listája szerint a megszólított elvont fogalom (pl. Remény, Magánosság) a klasszicizmus jegye; a kérdés a megszólítás formájára vonatkozik, nem a vers témájára.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Melyik korstílus kapcsolódik A Reményhez múltat idéző, virágos kertet festő 2. versszakához?",
+   "options": [
+    "rokokó",
+    "népiesség",
+    "klasszicizmus",
+    "barokk"
+   ],
+   "answer": 0,
+   "explain": "A példa szerint a 2. versszak virágos kertje, játékos képei és könnyed dallama rokokó; a szentimentális hang a jelenhez kötődik.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Milyen szerkezetű A Reményhez az 1. példa szerint?",
+   "options": [
+    "leírás, majd társadalombírálat",
+    "seregszemle, majd nagy csata",
+    "keret és múlt–jelen ellentét",
+    "kérdés-felelet párbeszéd"
+   ],
+   "answer": 2,
+   "explain": "A vers keretes (megszólítás – búcsú), és a múlt boldogsága áll szemben a jelen fájdalmával.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Mi a különbség a szentimentalizmus és a romantika között?",
+   "options": [
+    "a romantika a felvilágosodás kori irányzat",
+    "a kettő ugyanannak az egy irányzatnak két különböző neve",
+    "a szentimentalizmus a 20. század irányzata",
+    "a szentimentalizmus a felvilágosodás kori irányzat"
+   ],
+   "answer": 3,
+   "explain": "A szentimentalizmus a 18. század második felének érzelmes irányzata, a romantika a 19. század első felének korstílusa.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Egy diák „rokokó költőnek” nevezi Csokonait. Mi a helyes javítás?",
+   "options": [
+    "nevezd inkább romantikus költőnek, mert érzelmes",
+    "a konkrét versszak alapján dönts a stílusról",
+    "nevezd inkább barokk költőnek",
+    "írd, hogy csak klasszicista volt"
+   ],
+   "answer": 1,
+   "explain": "Csokonai a stílusszintézis költője: mindig a konkrét versszak, kép alapján kell eldönteni, melyik jegy érvényesül.",
+   "basis": "mistakes[0]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik összevetés gyakori a szóbeli tételekben Csokonai szerelmi lírájánál?",
+   "options": [
+    "Balassi Júlia-versei és a Lilla-versek",
+    "Kölcsey Himnusza és Csokonai Dorottyája",
+    "Berzsenyi ódái és a Karnyóné",
+    "Kazinczy epigrammái és az Ódák"
+   ],
+   "answer": 0,
+   "explain": "A kapcsolódások szerint Balassi Júlia-versei és Csokonai Lilla-versei a magyar szerelmi líra két régi csúcsa, gyakori tételpár.",
+   "basis": "literature.connections"
+  }
+ ]
+}

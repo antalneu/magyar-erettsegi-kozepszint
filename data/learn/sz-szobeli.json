@@ -1,0 +1,152 @@
+{
+  "id": "sz-szobeli",
+  "goals": [
+    "Elmondod, hogyan oszlik meg a szóbeli 50 pontja (irodalom, nyelv, nyelvi minőség), és ebből megtervezed a felkészülési idő beosztását.",
+    "Értelmezed a tétellapot: kiemeled a feladat igéit, a kiemelt szempontot és a mellékletet.",
+    "Kulcsszavas vázlatot készítesz egy irodalmi és egy nyelvi tételhez a nyitás – kontextus vagy fogalmak – kifejtés – kapcsolódás – összegzés szerkezetben.",
+    "A nyelvi feleletben minden fogalomhoz példát mutatsz a mellékletből, és csak utána hozol saját példát.",
+    "Elmondod szóban a feleletet szabadon, hallható szerkezettel, pontos szakszavakkal és töltelékszavak nélkül."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Miért fontos, hogy mindkét felelet nyelvi minősége jó legyen?",
+      "options": [
+        "Mert mindkét feleletre külön 10-10 pont jár.",
+        "Mert a 10 pont a kettőre együtt jár, a gyengébb lehúzza.",
+        "Mert csak az irodalmi felelet nyelvi minőségét értékelik.",
+        "Mert a nyelvi minőség pontja az írásbelibe számít bele."
+      ],
+      "answer": 1,
+      "explain": "A nyelvi minőség 10 pontja a két feleletre együtt jár, ezért a gyengébbik felelet az egészet lehúzhatja.",
+      "basis": "callouts[0]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mire épül a lecke szerint az irodalmi és mire a nyelvi felelet?",
+      "options": [
+        "Irodalom: teljes életrajz; nyelv: fogalmak felmondása.",
+        "Irodalom: a melléklet; nyelv: a szerző teljes életműve.",
+        "Mindkettő: a tételcím szó szerinti felmondása.",
+        "Irodalom: kiemelt szempont; nyelv: melléklet."
+      ],
+      "answer": 3,
+      "explain": "Az irodalmi felelet a kiemelt szempontra épül, a nyelvi felelet súlypontja a melléklet elemzése.",
+      "basis": "oneMinute[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mit jelent, hogy az irodalmi felelet a kiemelt szemponthoz igazodik?",
+      "options": [
+        "Nem a szerzőről mindent, hanem a szempontot fejted ki.",
+        "A szerző teljes életrajzát mondod el pontos időrendben.",
+        "Csak a mellékletet olvasod fel, értelmezés nélkül.",
+        "A tételsor összes tételéből mondasz valamit röviden."
+      ],
+      "answer": 0,
+      "explain": "A kiemelt szempont az irodalmi feladat fókusza. A felelet ehhez igazodik, nem a szerzőről szól „mindenről”.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Milyen a jó vázlat a szóbeli felkészülési idejében?",
+      "options": [
+        "folyó szöveg, amelyet szó szerint felolvasol",
+        "egyetlen hosszú bekezdés, pontok nélkül",
+        "kulcsszavas, számozott, oldalszámokkal",
+        "csak a tételcím, semmilyen más jegyzet"
+      ],
+      "answer": 2,
+      "explain": "A jó vázlat kulcsszavas, számozott, és tartalmazza a felolvasandó helyek oldalszámát. A feleletet nem felolvasod, hanem elmondod.",
+      "basis": "concepts[8]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "Mi a nyitómondat feladata a módszer szerint?",
+      "options": [
+        "Elmondja a szerző születési évét és pontos helyét.",
+        "Felolvas egy hosszabb részletet a műből.",
+        "Bocsánatot kér a felkészülés hiányaiért.",
+        "Kimondja a feladatot, előrejelzi a felépítést."
+      ],
+      "answer": 3,
+      "explain": "A nyitásban kimondod a feladatot és a szempontot, és előrejelzed a felépítést (Először…, majd…, végül…).",
+      "basis": "callouts[2], method 4."
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mit tegyél a felkészülési idő legelején a javasolt beosztás szerint?",
+      "options": [
+        "Rögtön kezdd el írni az irodalmi felelet folyó szövegét.",
+        "Mindkét tétellapot elolvasod, aláhúzod a feladat igéit.",
+        "Csak az egyik tétellapot nézd meg, a másikat majd később.",
+        "Keress memoritert, a feladatot felelés közben olvasd el."
+      ],
+      "answer": 1,
+      "explain": "Az első 2–3 percben mindkét tétellapot elolvasod, aláhúzod a feladat igéit és a kiemelt szempontot, és megnézed a mellékletet.",
+      "basis": "method 2."
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "A pékséges párbeszéd elemzésében milyen funkciójú a köszönés és a jókívánság?",
+      "options": [
+        "metanyelvi",
+        "esztétikai",
+        "kapcsolatteremtő",
+        "tájékoztató"
+      ],
+      "answer": 2,
+      "explain": "A kidolgozott példa szerint a köszönés és a jókívánság kapcsolatteremtő. A „friss-e?” kérdésre adott válasz tájékoztató.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Melyik a gyenge feleletrészlet javításának egyik eszköze?",
+      "options": [
+        "rövidebb, tagolt mondatok",
+        "több töltelékszó a gördülékenységért",
+        "a költő nevének gyakori ismétlése",
+        "indoklás nélküli, rövid értékelés"
+      ],
+      "answer": 0,
+      "explain": "A javítás eszközei: rövidebb, tagolt mondatok, pontos szakszavak és indokolt vélemény. A töltelékszó és az indoklás nélküli értékelés éppen a hiba.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Felelés közben elakadsz. Mit tanácsol a lecke?",
+      "options": [
+        "Hallgass, amíg eszedbe nem jut magától a folytatás.",
+        "Kezdd újra az egész feleletet az elejéről.",
+        "Töltsd ki a csendet töltelékszavakkal.",
+        "Foglald össze az utolsó gondolatot, lépj tovább."
+      ],
+      "answer": 3,
+      "explain": "Elakadáskor összegezd egy mondatban az utolsó gondolatot, és lépj a következő vázlatpontra. A bizottság segítő kérdést is feltehet.",
+      "basis": "mistakes[5]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Mivel támaszd alá az irodalmi felelet állításait az összefoglalás szerint?",
+      "options": [
+        "a tételsor más tételeinek címeivel",
+        "szöveghellyel, felolvasással, memoriterrel",
+        "a vizsgabizottság tagjainak véleményével",
+        "a szerző életrajzi adatainak hosszú sorával"
+      ],
+      "answer": 1,
+      "explain": "Az irodalmi felelet a kiemelt szempontra épül, szöveghelyekkel, felolvasással vagy memoriterrel alátámasztva.",
+      "basis": "summary[3]"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "ir-poetika",
+ "goals": [
+  "Besorolod a műveket a három műnembe, és meghatározod a műfajukat terjedelem, forma, hangnem és tárgy alapján.",
+  "Megkülönbözteted az időmértékes, az ütemhangsúlyos és a szimultán verselést, valamint a szabadverset.",
+  "Bejelölöd egy időmértékes sor szótagjainak hosszúságát, verslábakra bontod, és megnevezed a sorfajtát.",
+  "Felírod egy versszak rímképletét, és felismered belőle a strófaszerkezetet (pl. tercina, Balassi-strófa, Zrínyi-strófa).",
+  "Megmutatod egy műértelmezésben, mit tesz hozzá a választott forma a jelentéshez, szöveghellyel alátámasztva."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi alapján határozod meg egy mű műfaját a lecke szerint?",
+   "options": [
+    "A szerző életkora és származása alapján",
+    "A terjedelem, a forma, a hangnem és a tárgy alapján",
+    "Kizárólag a megjelenés évszáma alapján",
+    "Csak a sorvégi rímek száma és fajtája alapján"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a műfajt a terjedelem, a forma, a hangnem és a tárgy együtt határozza meg (pl. óda, elégia, dal, eposz).",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Honnan ered a magyar ütemhangsúlyos verselés?",
+   "options": [
+    "Az ókori görög-latin költészetből",
+    "A 20. századi modern költészetből",
+    "A francia szimbolista költőktől",
+    "Az ősi, népköltészeti hagyományból"
+   ],
+   "answer": 3,
+   "explain": "Az ütemhangsúlyos verselés ősi, népköltészeti eredetű; az időmértékes verselés az antik hagyományból jött, és a 18. század végétől terjedt el.",
+   "basis": "literature.context"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért helyettesítheti a spondeus a daktilust a hexameterben?",
+   "options": [
+    "Mert mindkettő 4 mora értékű",
+    "Mert mindkettő emelkedő láb",
+    "Mert mindkettő három szótagú",
+    "Mert mindkettő rövid szótaggal indul"
+   ],
+   "answer": 0,
+   "explain": "Az azonos mora-értékű lábak helyettesíthetik egymást: a spondeus (– –) és a daktilus (– ∪ ∪) is 4 mora.",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Milyen rímfajta a lecke példájában a hajnal – angyal szópár?",
+   "options": [
+    "Tiszta rím",
+    "Ragrím",
+    "Asszonánc",
+    "Belső rím"
+   ],
+   "answer": 2,
+   "explain": "Asszonáncban (magánhangzó-rímben) csak a magánhangzók egyeznek; a lecke éppen a hajnal – angyal párt hozza példának.",
+   "basis": "concepts[9]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mikor nevezünk egy visszatérő képet toposznak, nem csak motívumnak?",
+   "options": [
+    "Ha a versben csak egyszer fordul elő",
+    "Ha a vers címében is szerepel",
+    "Ha mindig sorvégen, rímhelyzetben áll",
+    "Ha az egész hagyományban ismétlődik"
+   ],
+   "answer": 3,
+   "explain": "A kép akkor motívum, ha a műben visszatér és jelentést kap; ha az egész hagyományban ismétlődik (út, hajó, kert), toposz.",
+   "basis": "literature.interpretation"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Van történet, de lírai sűrítéssel és párbeszédes, drámai jelenetekkel. Melyik műfaj ez a kérdéssor szerint?",
+   "options": [
+    "Novella",
+    "Ballada",
+    "Eposz",
+    "Óda"
+   ],
+   "answer": 1,
+   "explain": "A műfaj-meghatározó kérdéssor negyedik lépése szerint a vegyes jegyek (történet, lírai sűrítés, drámai jelenetek) a balladára utalnak.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "A kidolgozott példa szerint miből derül ki, hogy a Szigeti veszedelem eposz?",
+   "options": [
+    "Abból, hogy felező tizenkettesben íródott",
+    "Abból, hogy a versszakok bokorrímesek",
+    "Abból, hogy van benne tárgymegjelölés, ami eposzi kellék",
+    "Abból, hogy Viola is szerepel benne"
+   ],
+   "answer": 2,
+   "explain": "A nyitóversszak a propozíciót (tárgymegjelölést) készíti elő, ez eposzi kellék. A felező tizenkettes és a bokorrím csak a versformát írja le.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Mit erősít az antik szapphói forma Berzsenyi Osztályrészem című versében?",
+   "options": [
+    "A vers sztoikus, klasszikus nyugalmát",
+    "A forradalmi, lázadó lelkesedést",
+    "A népies, dalszerű, könnyed derűt",
+    "A groteszk, abszurd, nevettető hatást"
+   ],
+   "answer": 0,
+   "explain": "A kidolgozott példa szerint az antik forma a vers sztoikus nyugalmát erősíti; a révbe érés képe a viharok utáni lemondó békét fejezi ki.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Miért hiba minden rímtelen verset szabadversnek nevezni?",
+   "options": [
+    "Mert a szabadversben mindig van rím",
+    "Mert rímtelen vers egyáltalán nem létezik",
+    "Mert a szabadvers mindig 14 soros",
+    "Mert az antik kötött formák is rímtelenek"
+   ],
+   "answer": 3,
+   "explain": "A hexameter, a disztichon és a szapphói strófa is rímtelen, mégis kötött forma; szabadvers az, amelyben nincs kötött szótagszám és ritmusrend.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Melyik műfaji besorolás helyes?",
+   "options": [
+    "Toldi – elbeszélő költemény",
+    "Szigeti veszedelem – elbeszélő költemény",
+    "János vitéz – eposz",
+    "Toldi – eposz"
+   ],
+   "answer": 0,
+   "explain": "A Toldi és a János vitéz eposzi kellékek és isteni gépezet nélküli elbeszélő költemény; a Szigeti veszedelem eposz.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Miből áll a szapphói strófa?",
+   "options": [
+    "Egy hexameterből és egy pentameterből",
+    "Négy felező tizenkettesből, bokorrímmel",
+    "Három tizenegyesből és egy adoniszi sorból",
+    "Tizennégy sorból, 4 + 4 + 3 + 3 tagolással"
+   ],
+   "answer": 2,
+   "explain": "A szapphói strófa három szapphói tizenegyes és egy rövid adoniszi sor. Az első a disztichon, a második a Zrínyi-strófa, a negyedik a szonett.",
+   "basis": "summary[5]"
+  }
+ ]
+}

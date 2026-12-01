@@ -1,0 +1,152 @@
+{
+  "id": "ir-petofi",
+  "goals": [
+    "Elhelyezel egy Petőfi-verset a pálya három szakaszának (népies, válság, forradalmi korszak) egyikében, és megnevezed a témakörét.",
+    "Párosítod a kulcsműveket a műfajukkal és a keletkezési évükkel (pl. János vitéz, A helység kalapácsa, Az apostol).",
+    "Megindokolod, miért több Petőfinél a népiesség puszta stílusnál, és miért demokratikus program.",
+    "Elemzed egy tájvers vagy hitvesi vers ellentéteit és idősíkjait 2–3 szöveghellyel alátámasztva.",
+    "Elmondod szóban egy életmű-tétel vázát: életrajzi keret, két vers részletesen, memoriter, kitekintés."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Mit jelent Petőfinél a népiesség a lecke szerint?",
+      "options": [
+        "A népdalok szó szerinti gyűjtését és kiadását, változtatás nélkül",
+        "Egzotikus díszítőelemet a romantikus versekben",
+        "Demokratikus programot: a nép nyelve, szemlélete kerül középre",
+        "A nemesi életforma idealizált, derűs ábrázolását a versekben"
+      ],
+      "answer": 2,
+      "explain": "A lecke szerint a népiesség Petőfinél demokratikus program: a nép nyelve, formái és szemlélete kerül az irodalom középpontjába, nem egzotikum.",
+      "basis": "oneMinute[1]"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Ki járt közben 1844-ben, hogy a Nemzeti Kör kiadja Petőfi verseit?",
+      "options": [
+        "Vörösmartynak",
+        "Arany Jánosnak",
+        "Jókai Mórnak",
+        "Bem Józsefnek"
+      ],
+      "answer": 0,
+      "explain": "Petőfi 1844-ben gyalog ment Pestre, és Vörösmarty közbenjárására jelent meg a Versek 1842–1844. Arany Jánossal csak 1847-ben barátkozott össze.",
+      "basis": "literature.career"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Melyik állítás illik Petőfi tájköltészetére?",
+      "options": [
+        "A táj csak díszlet, a vers lényege a cselekmény",
+        "A tájat tudományos pontossággal, érzelem nélkül írja le",
+        "Kedvelt tája a Kárpátok vadregényes hegyvidéke",
+        "A táj a lírai én érzelmeit és értékrendjét fejezi ki"
+      ],
+      "answer": 3,
+      "explain": "A tájköltészet a tájat nem díszletként, hanem a lírai én érzelmeinek kifejezőjeként mutatja; Petőfinél az Alföld a szabadság tájszimbóluma.",
+      "basis": "concepts[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Mi volt a Tízek Társaságának célja?",
+      "options": [
+        "A népdalok és népmesék rendszeres gyűjtése falvakban",
+        "Az írói függetlenség és a kiadókkal szembeni érdekvédelem",
+        "Egy forradalmi nemzetőrség megszervezése Pesten",
+        "A Nemzeti Színház műsorának teljes megreformálása"
+      ],
+      "answer": 1,
+      "explain": "Az 1846-ban Petőfi szervezte fiatal írócsoport az írói függetlenséget és a kiadókkal szembeni érdekvédelmet tűzte ki célul.",
+      "basis": "concepts[9]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint melyik szerkezetet érdemes keresni egy Petőfi-versben?",
+      "options": [
+        "Szembeállítást, például rabság – szabadság",
+        "Szonettformát, a végén csattanóval",
+        "Hosszú, latin nyelvű idézeteket a versszakok elején",
+        "Szabadverset, ritmus és rím nélkül"
+      ],
+      "answer": 0,
+      "explain": "A lecke szerint Petőfi kedvelt szerkezete a szembeállítás: hegyvidék – Alföld, jelen – jövő, rabság – szabadság.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mi jellemzi a Nemzeti dal szerkezetét az értelmezési szempontok szerint?",
+      "options": [
+        "Párbeszéd két szereplő között, drámai jelenetként",
+        "Panorámaszerű tájkép, fokozatos közelítéssel a tanyákig",
+        "Szónoki szerkezet: felszólítás, kérdés, eskü-refrén",
+        "Töredékes, epigrammatikus versszakok sorozata"
+      ],
+      "answer": 2,
+      "explain": "A lecke a Nemzeti dal szónoki szerkezetét emeli ki: felszólítás, kérdés és eskü-refrén. A panorámás tájkép Az Alföld sajátja.",
+      "basis": "literature.interpretation"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Mit jelez a „még – már” szópár a Szeptember végén első versszakában?",
+      "options": [
+        "A múlt és a jelen éles szembeállítását",
+        "Az átmenetet a jelenből a közelgő jövőbe",
+        "A két szerelmes közötti nagy távolságot",
+        "A refrén visszatérését minden versszakban"
+      ],
+      "answer": 1,
+      "explain": "A kidolgozott példa szerint a jelen (nyíló virágok) és a közelgő jövő (tél, hó) között a „még – már” szópár jelzi az átmenetet.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Hogyan változik a tájszemlélet Az Alföld (1844) és A Tisza (1847) között?",
+      "options": [
+        "Az Alföld elutasításából a hegyvidék dicsérete lesz",
+        "A jelképes tájból pontos, tárgyszerű, érzelemmentes leírás lesz",
+        "A szülőföld képéből idegen, külföldi táj lesz",
+        "Az idilli szabadságképből fenyegető, jelképes erő lesz"
+      ],
+      "answer": 3,
+      "explain": "Az Alföldben a táj a szabadság és szülőföld idillje, A Tiszában az áradó folyó a nép kitörő erejének jelképe – ez a pálya változását is mutatja.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Melyik párosítás helyes a nőalakok és a versek között?",
+      "options": [
+        "Csapó Etelke – a hitvesi versek",
+        "Szendrey Júlia – Cipruslombok Etelke sírjáról",
+        "Mednyánszky Berta – Szerelem gyöngyei",
+        "Mednyánszky Berta – Szeptember végén"
+      ],
+      "answer": 2,
+      "explain": "Mednyánszky Berta reménytelen szerelme a Szerelem gyöngyei időszaka; Etelke halála a Cipruslombokat ihlette, Szendrey Júliához a hitvesi versek szólnak.",
+      "basis": "mistakes[2]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Milyen kapcsolatot mutat a lecke Ady Endre és Petőfi között?",
+      "options": [
+        "Ady segítette Petőfi pályakezdését a pesti lapoknál",
+        "Ady a forradalmár Petőfit tekintette elődjének",
+        "Ady a Tízek Társaságának egyik tagja volt",
+        "Ady a Toldi után levelezni kezdett Petőfivel"
+      ],
+      "answer": 1,
+      "explain": "A kapcsolódások szerint Ady a forradalmár Petőfit tekintette elődjének, szerelmi lírája viszont éles ellentétben áll Petőfi hitvesi idilljével.",
+      "basis": "literature.connections"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "start": "q1",
+  "nodes": {
+    "q1": {
+      "q": "Melyik vizsgarésznél vagy témakörnél akadtál el?",
+      "options": [
+        {
+          "label": "Irodalom: korszakok, szerzők, művek",
+          "next": "ir"
+        },
+        {
+          "label": "Nyelvtan és nyelvi ismeretek",
+          "next": "ny"
+        },
+        {
+          "label": "Szövegértés (I. feladatlap)",
+          "next": "sze"
+        },
+        {
+          "label": "Szövegalkotás (II. feladatlap, 500–800 szó)",
+          "next": "sza"
+        },
+        {
+          "label": "Szóbeli vizsga",
+          "next": "szo"
+        }
+      ]
+    },
+    "ir": {
+      "q": "Mi okozza a gondot az irodalomban?",
+      "options": [
+        {
+          "label": "Összekeverem a korszakokat és a stílusirányzatokat",
+          "next": "ir-kor"
+        },
+        {
+          "label": "Nem tudom megkülönböztetni a műnemeket, műfajokat, versformákat",
+          "lessons": [
+            "ir-poetika"
+          ],
+          "advice": "Készíts egy háromoszlopos táblázatot (líra – epika – dráma), és minden műfajhoz írj egy példát a kötelező szerzőktől. Verstanból először csak azt döntsd el: ütemhangsúlyos, időmértékes vagy szabadvers – a többi erre épül."
+        },
+        {
+          "label": "Nem tudom, mit kell tudni egy-egy kötelező szerzőről",
+          "next": "ir-szerzo"
+        },
+        {
+          "label": "A drámákat nem értem (szerkezet, konfliktus)",
+          "lessons": [
+            "ir-drama-vilag",
+            "ir-drama-magyar"
+          ],
+          "advice": "Minden drámánál fogalmazd meg egy mondatban: „X értéke ütközik Y értékével.” Aztán rajzold fel a szereplők viszonyrendszerét, és jelöld be az expozíciót, a tetőpontot és a megoldást."
+        },
+        {
+          "label": "A kortárs, a határon túli vagy a határterületi tételhez nem tudok szerzőt választani",
+          "lessons": [
+            "ir-kortars",
+            "ir-hataron-tul",
+            "ir-hatarterulet"
+          ],
+          "advice": "Ezekből a témakörökből egy-egy tétel van. Válassz egy szerzőt (vagy egy népballada-párt), tőle legalább két művet, és mindegyikhez készíts 3 kulcsmondatot: világlátás, kifejezésmód, felvetett kérdés. A kortárs műnél ellenőrizd az évszámot: a vizsga előtti 30 éven belül legyen."
+        },
+        {
+          "label": "A világirodalmi műveket nem tudom elhelyezni",
+          "lessons": [
+            "ir-antik-biblia",
+            "ir-vilag-modern",
+            "ir-realizmus"
+          ],
+          "advice": "Középszinten az antikvitás és a Biblia alapvető, mellette a romantika, a realizmus, a modernség és a 20. század közül kell választanod. Kössd minden világirodalmi művet egy magyar párhuzamhoz (pl. Homérosz – Zrínyi, Balzac – Mikszáth), így könnyebb megjegyezni."
+        }
+      ]
+    },
+    "ir-kor": {
+      "q": "Melyik időszaknál bizonytalan a sorrend?",
+      "options": [
+        {
+          "label": "Antikvitástól a felvilágosodásig (görögök, Biblia, középkor, reneszánsz, barokk)",
+          "lessons": [
+            "ir-antik-biblia",
+            "ir-vilag-kozepkor-felvilagosodas",
+            "ir-regi-magyar"
+          ],
+          "advice": "Rajzolj idővonalat, és minden korszakhoz rögzíts egy magyar szerzőt: reneszánsz – Janus Pannonius, Balassi; barokk – Zrínyi; felvilágosodás – Csokonai. A korszakot ne az évszázaddal, hanem a világképpel jellemezd (pl. reneszánsz: az ember a középpontban)."
+        },
+        {
+          "label": "A 18–19. század (felvilágosodás, romantika, realizmus)",
+          "lessons": [
+            "ir-csokonai",
+            "ir-romantika",
+            "ir-realizmus"
+          ],
+          "advice": "Jegyezd meg a fordulópontokat: felvilágosodás és nyelvújítás – reformkor és romantika (Vörösmarty, Petőfi) – 1849 után Arany és a realizmus felé forduló próza (Jókai, Mikszáth). Minden szerzőnél kérdezd meg: mit gondol a nemzetről, a költő szerepéről?"
+        },
+        {
+          "label": "A 20. század (Nyugat, avantgárd, két világháború között, második felszázad)",
+          "lessons": [
+            "ir-nyugat",
+            "ir-lira-20",
+            "ir-masodik-felszazad"
+          ],
+          "advice": "Négy blokkban tanuld: 1908 – a Nyugat indulása (Ady, Babits, Kosztolányi); a két világháború között (József Attila, Szabó Lőrinc, Illyés, Radnóti); 1945 után (Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda); kortárs. Minden blokkhoz egy-egy jellegzetes vers címét tudd."
+        }
+      ]
+    },
+    "ir-szerzo": {
+      "q": "Melyik szerzőcsoportnál akadsz el?",
+      "options": [
+        {
+          "label": "Reformkor és 19. század: Vörösmarty, Petőfi, Arany",
+          "lessons": [
+            "ir-vorosmarty",
+            "ir-petofi",
+            "ir-arany"
+          ],
+          "advice": "Szerzőnként 4–5 művet készíts elő pályaszakaszokra osztva (pl. Arany: 1849 előtt – Toldi; 1850-es évek – balladák; öregkor – Őszikék). Minden műhöz egy kulcsmotívumot és egy memoritert jegyezz fel."
+        },
+        {
+          "label": "Berzsenyi és Kölcsey (portrék), illetve Herczeg Ferenc (kötelező szerző)",
+          "lessons": [
+            "ir-berzsenyi-kolcsey",
+            "ir-herczeg"
+          ],
+          "advice": "Berzsenyinél és Kölcseynél (3. témakör, portrék) nem kell a teljes pálya: 2–3 művet tudj alaposan, a kor és a hagyomány összefüggésében (pl. Berzsenyi és az antik hagyomány, Kölcsey Himnusza és a nemzeti sorskérdések). Herczeg Ferenc viszont a kötelező szerzők közé tartozik: néhány művét az életműben és a korban elhelyezve kell tudnod értelmezni. Minden műhöz egy kulcsmotívumot és egy értelmezési szempontot jegyezz fel."
+        },
+        {
+          "label": "19. századi próza: Jókai, Mikszáth",
+          "lessons": [
+            "ir-jokai",
+            "ir-mikszath"
+          ],
+          "advice": "Jókainál a romantikus regény jegyeit (eszményített hős, fordulatos cselekmény), Mikszáthnál az anekdotikus elbeszélésmódot és a dzsentrikritikát gyűjtsd ki, mindkettőnél egy konkrét regényből vett példával."
+        },
+        {
+          "label": "A Nyugat nagyjai: Ady, Babits, Kosztolányi",
+          "lessons": [
+            "ir-ady",
+            "ir-babits",
+            "ir-kosztolanyi"
+          ],
+          "advice": "Mindhármuknál a pályát a fő kötetekhez kösd, és tudd megindokolni, miben különböznek (Ady: szimbolista, prófétai hang; Babits: intellektuális, erkölcsi felelősség; Kosztolányi: nyelvi játék, halál és lét kérdései)."
+        },
+        {
+          "label": "József Attila és a 20. század közepe",
+          "lessons": [
+            "ir-jozsef-attila",
+            "ir-lira-20",
+            "ir-proza-20"
+          ],
+          "advice": "József Attilánál a pályaszakaszokat (korai versek, a szegénység és a közösség lírája, a késői, önvizsgáló versek) egy-egy verssel illusztráld; a többi 20. századi szerzőnél válassz 2–3 művet, és mindegyikhez mondj egy értelmezési kulcsot."
+        }
+      ]
+    },
+    "ny": {
+      "q": "Mi okoz gondot a nyelvtanban?",
+      "options": [
+        {
+          "label": "Szóelemzés, szófajok, mondatrészek",
+          "next": "ny-rendszer"
+        },
+        {
+          "label": "Helyesírás (és a −8 pontos levonás miatt aggódom)",
+          "lessons": [
+            "ny-helyesiras",
+            "ny-hangtan"
+          ],
+          "advice": "Gyűjtsd ki az utolsó három fogalmazásod hibáit, és csoportosítsd őket (egybe- és különírás, hosszú-rövid, j-ly, hasonulás, központozás). Minden csoporthoz tanulj meg egy szabályt egy mintapéldával; a vizsgán a helyesírási szótárat használd a bizonytalan szavaknál."
+        },
+        {
+          "label": "Stíluseszközök, szóképek, alakzatok felismerése",
+          "lessons": [
+            "ny-stiluseszkozok",
+            "ny-stilus"
+          ],
+          "advice": "Előbb döntsd el, szókép-e (jelentésátvitel: metafora, metonímia, szinesztézia) vagy alakzat (a szöveg elrendezése: ismétlés, felsorolás, ellentét). Utána mindig írd le a hatását is – az irodalmi feladatlapon ezt is kérdezik."
+        },
+        {
+          "label": "Kommunikáció, szöveg, retorika",
+          "lessons": [
+            "ny-kommunikacio",
+            "ny-szoveg",
+            "ny-retorika"
+          ],
+          "advice": "A kommunikációs modellt (adó, vevő, üzenet, csatorna, kód, beszédhelyzet) gyakorold hétköznapi példákon, a szövegnél a kohéziót (névmások, kötőszók, ismétlés) keresd meg egy tetszőleges újságcikkben. Retorikánál tanuld meg a beszéd felépítését és az érvtípusokat."
+        },
+        {
+          "label": "Nyelvtörténet, nyelvváltozatok, digitális kommunikáció",
+          "lessons": [
+            "ny-nyelvtortenet",
+            "ny-nyelv-tarsadalom",
+            "ny-digitalis"
+          ],
+          "advice": "Nyelvtörténetből a nyelvrokonságot, a korszakokat és 3–4 nyelvemléket tudd évszámmal (pl. Halotti beszéd), a nyelvújításnál a szóalkotási módokat példával. A nyelvváltozatoknál a tájnyelv, a csoportnyelvek és a köznyelv különbségét mutasd be konkrét szavakkal."
+        }
+      ]
+    },
+    "ny-rendszer": {
+      "q": "Pontosan mi nem megy?",
+      "options": [
+        {
+          "label": "Nem tudom, milyen szófajú egy szó",
+          "lessons": [
+            "ny-alaktan-szofajok"
+          ],
+          "advice": "Kérdezz rá a szóra a mondatban (ki? mi? – főnév; milyen? – melléknév; mit csinál? – ige), és figyeld a toldalékait: a jelek és ragok sokat elárulnak. Ha két szófaj is lehet (pl. „este”), mindig a mondatbeli szerep dönt."
+        },
+        {
+          "label": "Nem tudom szétszedni a szót szótőre, képzőre, jelre, ragra",
+          "lessons": [
+            "ny-alaktan-szofajok",
+            "ny-hangtan"
+          ],
+          "advice": "Mindig a szó végéről haladj visszafelé: előbb a rag (mondatbeli viszony), aztán a jel (pl. többes szám, múlt idő), végül a képző (új szó). A sorrend a szóban: tő + képző + jel + rag."
+        },
+        {
+          "label": "Összekeverem a mondatrészeket (alany, állítmány, tárgy, határozó)",
+          "lessons": [
+            "ny-mondattan"
+          ],
+          "advice": "Először az állítmányt keresd meg, aztán kérdezz rá az alanyra (ki? mi?), majd a többire. Rajzold fel az ágrajzot: a kérdések sorrendje megmutatja az alárendelő viszonyokat."
+        },
+        {
+          "label": "Az összetett mondatokat nem tudom elemezni",
+          "lessons": [
+            "ny-mondattan",
+            "ny-szoveg"
+          ],
+          "advice": "Számold meg az állítmányokat – ennyi tagmondat van. Keresd meg a kötőszókat: az alárendelőknél (hogy, ami, mert, ha) kérdezz rá a mellékmondatra a főmondatból; a mellérendelőknél (és, de, tehát) a két tagmondat viszonyát nevezd meg."
+        }
+      ]
+    },
+    "sze": {
+      "q": "Mi a gond a szövegértési feladatsorral?",
+      "options": [
+        {
+          "label": "Kifutok az időből (90 perc az egész I. feladatlap)",
+          "lessons": [
+            "sz-szovegertes"
+          ],
+          "advice": "A feladatlap kb. 60 perc szövegértést és 30 perc irodalmi feladatot javasol – tarts magad hozzá. Előbb fusd át a kérdéseket, csak utána olvasd el a szöveget, és közben jelöld, melyik bekezdés melyik kérdéshez kell. Ami 2 perc alatt nem megy, azt hagyd ki, és térj vissza rá."
+        },
+        {
+          "label": "A válaszaim nem pontosak, a szöveg helyett a saját véleményemet írom",
+          "lessons": [
+            "sz-szovegertes"
+          ],
+          "advice": "Minden válasznál keresd meg a szövegben azt a mondatot, amelyre a válasz épül, és húzd alá. Ha a kérdés „saját szavaival” kér választ, akkor is a szöveg tartalmát add vissza, ne a véleményedet."
+        },
+        {
+          "label": "A nyelvi kérdéseknél akadok el (szófaj, stíluseszköz, helyesírás a szövegből)",
+          "lessons": [
+            "ny-alaktan-szofajok",
+            "ny-stiluseszkozok",
+            "ny-helyesiras"
+          ],
+          "advice": "A szövegértési feladatsor nyelvi kérdései a nyelvtan alapfogalmait kérdezik egy konkrét szövegen. Ismételd át a szófajokat, a stíluseszközöket és a helyesírás alapelveit, és minden fogalomhoz tudj egy példát."
+        },
+        {
+          "label": "Az irodalmi feladatlap (20 pont) kérdéseit nem értem",
+          "lessons": [
+            "ir-poetika",
+            "sz-muertelmezo-lira"
+          ],
+          "advice": "Az irodalmi feladatlap gyakran műnemet, műfajt, verstani jellemzőt, motívumot vagy szerző–mű párosítást kérdez. Tanuld meg a poétikai alapfogalmakat, és minden kötelező szerzőtől tudj 3–4 művet műfajjal együtt."
+        }
+      ]
+    },
+    "sza": {
+      "q": "A szövegalkotás melyik részénél akadsz el?",
+      "options": [
+        {
+          "label": "Nem tudom, melyik feladatot válasszam (műértelmező vagy témakifejtő)",
+          "lessons": [
+            "sz-szovegalkotas-alapjai"
+          ],
+          "advice": "Olvasd el mindkét feladatot, és 5 perc alatt írj mindkettőhöz 3 vázlatpontot. Amelyiknél könnyebben jönnek a gondolatok és a szövegpéldák, azt válaszd. A választást jelöld, és az elvetett vázlatot húzd át."
+        },
+        {
+          "label": "Nem tudom, mit írjak a bevezetésbe",
+          "lessons": [
+            "sz-szovegalkotas-alapjai",
+            "sz-muertelmezo-lira"
+          ],
+          "advice": "A bevezetés 3–5 mondat: egy tágabb gondolat vagy kontextus (téma, korszak, műfaj) → a mű vagy téma megnevezése → a fő kérdés, amelyre a dolgozat válaszol. Ne kezdd életrajzzal, és ne ígérj olyat, amit később nem fejtesz ki."
+        },
+        {
+          "label": "Nem tudom, hogyan értelmezzek egy verset",
+          "lessons": [
+            "sz-muertelmezo-lira",
+            "ir-poetika"
+          ],
+          "advice": "Haladj a feladat szempontjai szerint, ne strófáról strófára mesélj. Minden állításodhoz idézz a versből, és mondd meg, mit jelent az idézett rész (kép, motívum, hangnem). A verstani elemzést kösd a jelentéshez."
+        },
+        {
+          "label": "Novellánál, drámarészletnél csak a tartalmat mondom el",
+          "lessons": [
+            "sz-muertelmezo-epika"
+          ],
+          "advice": "Tartalomismertetés helyett értelmezz: elbeszélő és nézőpont, szereplők jellemzése tetteik alapján, idő- és térkezelés, a fordulópont jelentése. Egy mondatnál hosszabban csak akkor foglald össze a cselekményt, ha az az értelmezés része."
+        },
+        {
+          "label": "A témakifejtő esszében nem tudok több művet összekapcsolni",
+          "lessons": [
+            "sz-temakifejto-motivum",
+            "sz-temakifejto-eletmu"
+          ],
+          "advice": "Készíts egy táblázatot: sorok a művek, oszlopok a feladat szempontjai. Így látszik, mi a közös és mi a különbség. Minden bekezdés egy szempontot tárgyaljon több műben, ne műről műre haladj összevetés nélkül."
+        },
+        {
+          "label": "Kifutok az időből a II. feladatnál (150 perc)",
+          "lessons": [
+            "sz-szovegalkotas-alapjai"
+          ],
+          "advice": "Javasolt beosztás: kb. 15 perc értelmezés és vázlat, 100–110 perc írás, 15–20 perc ellenőrzés (helyesírás, terjedelem 500–800 szó). Vázlat nélkül ne kezdj írni – a szerkezet hibáit később nincs idő javítani."
+        }
+      ]
+    },
+    "szo": {
+      "q": "Mi nehéz a szóbelin?",
+      "options": [
+        {
+          "label": "Leblokkolok, nem tudom elkezdeni",
+          "lessons": [
+            "sz-szobeli"
+          ],
+          "advice": "Tanulj meg minden tételhez egy kétmondatos, biztos kezdést (a tétel témájának megnevezése és a felelet felépítése). Gyakorold hangosan, időre, valaki előtt; a felkészülési időben írj címszavas vázlatot, ne folyó szöveget."
+        },
+        {
+          "label": "Nem tudom beosztani a kb. 15 percet a két tétel között",
+          "lessons": [
+            "sz-szobeli"
+          ],
+          "advice": "A két tétel együtt kb. 15 perc, vagyis tételenként kb. 7 perc. Gyakorold stopperrel: 1 perc bevezetés, 4–5 perc kifejtés példákkal, 1 perc összegzés. Ha a vizsgáztató kérdez, az segítség, nem büntetés."
+        },
+        {
+          "label": "A nyelvi tétel (pl. nyelvtörténet, kommunikáció) kifejtése nem megy",
+          "lessons": [
+            "sz-szobeli",
+            "ny-kommunikacio",
+            "ny-nyelvtortenet"
+          ],
+          "advice": "A nyelvi tétel egy szöveget vagy dokumentumot ad – abból indulj ki. Előbb mondd el az alapfogalmakat, aztán mutasd meg őket a kapott szövegen. A példa többet ér, mint a definíció ismétlése."
+        },
+        {
+          "label": "Az irodalmi tételnél nem tudom, hogyan kössem össze az életrajzot és a műveket",
+          "lessons": [
+            "sz-szobeli",
+            "sz-temakifejto-eletmu"
+          ],
+          "advice": "Az életrajzból csak azt mondd el, ami a tétel szempontjához kell (pl. egy pályaszakasz, egy fordulat). A felelet magja a művek értelmezése; minden műnél idézz vagy mutass meg egy részletet a szöveggyűjteményből."
+        }
+      ]
+    }
+  }
+}

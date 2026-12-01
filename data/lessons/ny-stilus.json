@@ -1,0 +1,391 @@
+{
+  "id": "ny-stilus",
+  "title": "Stílus és jelentés: szójelentés, stílusárnyalatok, stílusrétegek",
+  "topic": "ny-t7",
+  "overview": {
+    "goal": "Megtanulod, hogyan épül fel a szavak jelentése, és hogyan különböztesd meg a többjelentésű szót, az azonos alakú szót (homonimát), a rokon értelmű szót (szinonimát), a hasonló alakú szópárt és az ellentétes jelentésű szavakat. Megérted az állandó és az alkalmi stílusérték különbségét, felismered a stílusárnyalatokat (választékos, bizalmas, népies, archaikus, gúnyos, patetikus…), és egy szövegről meg tudod állapítani, melyik stílusrétegbe tartozik – a szövegből vett jellemzőkkel indokolva.",
+    "examUse": "**Írásbeli, I. feladatlap:** szinte minden évben van **stílusréteg-kérdés** a szövegértési rész elején:\n\n- ismeretterjesztő szöveg → **tudományos** stílusréteg, és meg kellett nevezni két jellemzőjét a szöveg alapján (2024. május);\n- választás a (szép)irodalmi – hivatalos – publicisztikai (2024. október), illetve a közéleti – hivatalos – tudományos (2025. október) lehetőség közül;\n- interjú → **publicisztikai** stílusréteg (2026. május).\n\nA **jelentéstani tudás** is rendszeresen pontot ér:\n\n- **két rokon értelmű szó** megadása egy szövegbeli szó helyett (a *vagy* = *körülbelül, mintegy*, 2024. október);\n- aláhúzott kifejezések **átfogalmazása hasonló értelmű szavakkal** (2026. október);\n- **szólások jelentésének** megadása (2025. október);\n- fogalmak **meghatározása a szövegkörnyezet alapján** (2025. október, 2026. május);\n- idegen szó jelentésének kiválasztása a szövegkörnyezetből (2024. október).\n\nGyakori a kérés, hogy a válasz **nyelvileg-stilisztikailag igényes**, egész mondatos legyen.\n\n**II. feladatlap:** a nyelvi igényesség (5 pont) a stílus helyzethez illő voltát is értékeli.\n\n**Szóbeli:** stílusrétegek, stílusárnyalatok, a szójelentés típusai önálló tételek lehetnek; a stíluseszközöket (szóképek, alakzatok) a [[ny-stiluseszkozok]] lecke tárgyalja.",
+    "prereq": [
+      "ny-szoveg"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "stílus",
+      "def": "A nyelvi lehetőségek közüli **választás** módja és eredménye: ugyanazt a tartalmat többféleképpen mondhatjuk el (*meghalt – elhunyt – elpatkolt – örök álomra szenderült*), és a választás a beszédhelyzettől, a céltól, a címzettől függ. A **jó stílus** a helyzethez illő (adekvát), a helyzetnek nem megfelelő stílus (pl. szleng egy kérvényben) **stílustörés**. A stílus mindhárom nagy nyelvhasználati területen vizsgálható: mindennapi, szakmai és szépirodalmi nyelvhasználatban."
+    },
+    {
+      "term": "állandó stílusérték",
+      "def": "A szóhoz **hagyományosan, a nyelvi rendszerben** tapadó stílusminőség, amely szövegkörnyezet nélkül is érezhető. Ilyen a régies (*vala, monda, kegyelmed*), a tájnyelvi (*pityóka* = burgonya), a választékos (*hölgy, elhunyt*), a bizalmas (*kaja, srác*), a szleng, a szakszó, az idegen szó. Az értelmező szótárak **minősítéssel** jelzik (pl. *vál*, *biz*, *rég*, *táj*, *nép*, *gúny*, *pejor*, *tréf*)."
+    },
+    {
+      "term": "alkalmi stílusérték",
+      "def": "Az a stílusminőség, amelyet egy (önmagában semleges) nyelvi elem **csak az adott szövegkörnyezetben** kap. A *csicsereg* a madárra semleges, de *A kislány egész délután csicsergett.* mondatban kedveskedő, *A főnök csicsergő hangon közölte a leépítést.* mondatban gúnyos. A szépirodalom és a publicisztika különösen él az alkalmi stílusértékkel."
+    },
+    {
+      "term": "stílushatás",
+      "def": "Az a többlet (hangulat, érzelem, gondolati mellékzönge), amelyet a stiláris választás az olvasóban/hallgatóban kelt: erősítés, nyomatékosítás, túlzás, enyhítés, szemléletesség, komikum, ünnepélyesség. A stílushatás elemzésekor mindig azt mondd meg, **mit ér el** a nyelvi elem a szövegben."
+    },
+    {
+      "term": "stílusárnyalatok",
+      "def": "A szöveg vagy szöveghely hangulati minősége:\n- **neutrális (semleges):** érzelmileg színtelen, tárgyszerű (*ház, megy*);\n- **választékos (emelkedett):** igényes, ünnepélyesebb (*lakhely, távozik, hölgy*);\n- **bizalmas:** közvetlen, laza, főleg magánéleti (*szia, kaja, haver*);\n- **familiáris:** családias, meghitt, gyakran kicsinyítő-becéző formákkal (*anyu, Pistike, cicuska*);\n- **népies:** a népnyelvet, népköltészetet idéző (*rózsám, galambom, mondja kend*);\n- **archaikus (régies):** régi nyelvállapotot idéző (*vala, monda, kegyelmed*);\n- **gúnyos (ironikus, szatirikus):** lekicsinylő, kifigurázó (*nagy okos*, ironikus dicséret);\n- **patetikus:** fennkölt, ünnepélyes, erős érzelmi töltésű (*hazánk szent földje, örök dicsőség*)."
+    },
+    {
+      "term": "a szójelentés szerkezete",
+      "def": "A szó **hangalak** és **jelentés** kapcsolata. A jelentés **jelentéselemekből** (jelentésmozzanatokból) épül fel: pl. *kanca* = ló + nőstény + kifejlett. A jelentésnek van **fogalmi** magja és lehet **hangulati, stiláris** többlete (*ló – paci – gebe* fogalmilag rokon, hangulatilag eltér). A szavak jelentése lehet **elsődleges (alapjelentés)** és **származékos/átvitt** (*a szék lába*)."
+    },
+    {
+      "term": "egyjelentésű és többjelentésű szó",
+      "def": "**Egyjelentésű** szó: egy hangalakhoz egy jelentés tartozik – jellemzően szakszavak, terminusok (*oxigén, szinekdoché*). **Többjelentésű** szó (poliszémia): egy hangalakhoz **több, egymással összefüggő** jelentés tartozik, amelyek közös eredetűek, többnyire az alapjelentésből **átvitellel** (hasonlóság vagy érintkezés alapján) jöttek létre: *fej* (testrész – a szög feje – az osztály feje – egy fej káposzta). A szótár egy címszó alatt, számozott jelentésekként közli őket."
+    },
+    {
+      "term": "azonos alakú szó (homonima)",
+      "def": "Ugyanaz a hangalak, de **egymással össze nem függő** jelentések: *vár* (ige: várakozik) – *vár* (főnév: erődítmény); *ég* (ige) – *ég* (főnév: égbolt); *sír* (ige) – *sír* (főnév). Gyakran **más szófajúak**, és toldalékolva elválnak (*várok* – *várak*). Az értelmező szótár **külön címszóként**, kis indexszámmal jelöli (vár¹, vár²). Próba: **van-e értelmes összefüggés** a jelentések között? Ha igen → többjelentésű; ha nincs → homonima. Homonimákra épül sok szójáték, és a homonímia félreértést is okozhat."
+    },
+    {
+      "term": "rokon értelmű szó (szinonima)",
+      "def": "Eltérő hangalakú szavak **azonos vagy hasonló** jelentéssel: *ház – lakás – otthon – hajlék – kéró*. A teljes jelentésazonosság ritka; a szinonimák többnyire **árnyalatban, stílusértékben, használati körben** különböznek (*meghal – elhuny – elpusztul*). Szinonimával kerülhető el a szóismétlés, és a szinonimák a szöveg **jelentésbeli kapcsolóelemei** is ([[ny-szoveg]]). Érettségin: *„Milyen két rokon értelmű szóval helyettesíthető…?”* – a csere után a mondat **jelentése ne változzon**. Segédeszköz: a **Magyar szinonimaszótár**."
+    },
+    {
+      "term": "hasonló alakú szópár (paronima) és ellentétes jelentés",
+      "def": "**Hasonló alakú szópárok:** hangalakjuk közel áll egymáshoz, jelentésük eltér, ezért gyakran összetévesztjük őket: *fáradság* (erőfeszítés: *nem kímélte a fáradságot*) – *fáradtság* (kimerültség); *egyelőre* (= most még) – *egyenlőre* (egyenlő méretűre); *helység* (település) – *helyiség* (szoba, terem). **Ellentétes jelentésű szavak** (antonimák): *meleg – hideg* (fokozatos ellentét, van közte átmenet), *él – hal*, *nyitva – zárva* (kizáró ellentét), *ad – kap, eladó – vevő* (egymást feltételező, viszonyító ellentét)."
+    },
+    {
+      "term": "egy- és kétnyelvű szótárak",
+      "def": "**Egynyelvű szótár:** a szavak jelentését, használatát ugyanazon a nyelven adja meg. Legfontosabb a **Magyar értelmező kéziszótár** (1. kiadás 1972, 2. átdolgozott kiadás 2003, Akadémiai Kiadó): számozott jelentések, stílusminősítések, példamondatok; homonimáknál indexszám. A **szinonimaszótár** rokon értelmű szavakat gyűjt; a **helyesírási szótár** az írásmódot. **Kétnyelvű szótár** (pl. angol–magyar): a szó idegen nyelvű megfelelőit adja – ügyelni kell arra, hogy a többjelentésű szónak a szövegkörnyezethez illő jelentését válasszuk."
+    },
+    {
+      "term": "stílusrétegek",
+      "def": "A nyelvhasználati színterekhez kötődő stílusváltozatok:\n- **társalgási:** spontán, közvetlen, bizalmas szóhasználat, hiányos mondatok, töltelékszók, nem nyelvi jelek; főleg szóbeli;\n- **tudományos és szakmai** (ide tartozik az **ismeretterjesztő** is): pontos, tárgyszerű, egyértelmű, szakszavak, definíciók, kijelentő mondatok, ok–okozati viszonyok, névszói (nominális) jelleg, hivatkozások, ábrák; az ismeretterjesztő a laikus olvasóhoz igazodik, érthetőbb, figyelemfelkeltőbb;\n- **közéleti és hivatalos:** a közéletben (szónoki beszéd, felszólalás) és hivatalokban; a hivatalos stílus személytelen, tárgyilagos, kötött formájú (tárgy, hivatkozás, § jel), állandósult fordulatok (*tisztelettel kérem*), műfajai kérvény, határozat, jegyzőkönyv, szerződés;\n- **publicisztikai:** a sajtó és a média stílusa; tájékoztat és véleményt formál, figyelemfelkeltő címek, aktuális szókincs, képszerűség, érzelmi töltés, tipográfia és képi világ; műfajai hír, interjú, riport, kommentár, glossza, kritika;\n- **szépirodalmi:** esztétikai célú, a legváltozatosabb, minden más réteg elemeit felhasználhatja, sok szókép és alakzat, többértelműség."
+    }
+  ],
+  "method": "**A) Stílusréteg meghatározása (I. feladatlap, 1. feladat)**\n\n1. Nézd meg a **forrást és a műfajt**: folyóirat, ismeretterjesztő magazin, blog, interjú, tankönyv, hivatali irat? (Ezt a szöveg végi forrásmegjelölés is elárulja.)\n2. Kérdezd meg: **mi a fő cél?** Ismeretközlés tárgyszerűen → tudományos (ismeretterjesztő); aktuális téma bemutatása, olvasó megnyerése → publicisztikai; ügyintézés, jogi kötelezés → hivatalos; esztétikai hatás → szépirodalmi; spontán beszélgetés → társalgási.\n3. Gyűjts **szövegbeli bizonyítékot**: szakszavak és meghatározások (tudományos); figyelemfelkeltő cím, interjúkérdések, aktuális évforduló (publicisztikai); személytelen, kötött fordulatok (hivatalos).\n4. Ha **jellemzőt** kérnek, ne általánosságot írj, hanem a szövegre igaz tulajdonságot: pl. *pontos, tárgyszerű fogalmazás; szakszavak (pl. „paradigmaváltás”); ok–okozati összefüggések; kijelentő mondatok túlsúlya*.\n5. Vigyázz az **ismeretterjesztő interjúval**: ha a műfaj interjú egy lapban, a réteg általában **publicisztikai**, még ha a téma tudományos is (2026. május).\n\n**B) Rokon értelmű szó, átfogalmazás**\n\n1. Értelmezd a szót **a szövegkörnyezetben**: többjelentésű szónál melyik jelentés aktív? (*„vagy háromszáz himnusza”* – itt a *vagy* nem választó kötőszó, hanem **hozzávetőlegességet** jelent.)\n2. Keress olyan szót, amely **ugyanabban a mondatban** behelyettesíthető (*körülbelül, mintegy, nagyjából*).\n3. **Próbáld ki:** olvasd fel a mondatot a cserével – nem változhat a jelentés, a szófaj és a stílus se nagyon.\n4. Szólásnál, átvitt kifejezésnél (*dobra ver, ludas valamiben*) a **képes jelentést** add meg köznyelvi, egyértelmű megfogalmazással (*nyilvánosságra hoz; vétkes, bűnös*).\n\n**C) Többjelentésű szó vagy homonima?**\n\n1. Írd fel a jelentéseket.\n2. Keress **közös jelentéselemet**, átvitelt (hasonlóság, érintkezés). Van → **többjelentésű**.\n3. Nincs összefüggés, gyakran más a szófaj, eltérően toldalékolódik → **homonima**.\n\n**D) Stílusérték és stílusárnyalat elemzése**\n\n1. Szótár nélkül is érzed a minőséget? → **állandó** stílusérték. Csak a mondatban kap színezetet? → **alkalmi**.\n2. Nevezd meg az **árnyalatot** (bizalmas, választékos, népies, gúnyos…).\n3. Mondd meg a **hatást**: mit fejez ki a beszélő viszonyáról, hangulatáról, mit ér el (komikum, ünnepélyesség, közvetlenség)?",
+  "examples": [
+    {
+      "title": "Stílusréteg meghatározása és indoklása",
+      "task": "Melyik stílusrétegbe sorolható a (saját) szövegrészlet? Nevezz meg két jellemzőt a szöveg alapján!\n\n*„A vulkáni működés során a földköpenyből feláramló olvadt kőzet, a magma a felszínre jutva lávaként ömlik ki. A kitörés jellegét elsősorban a magma szilíciumtartalma határozza meg: a szilíciumban gazdag, ezért sűrűn folyó magma robbanásos kitöréseket okoz.”*",
+      "solution": "**Tudományos (ismeretterjesztő)** stílusréteg.\n\nJellemzők a szövegből:\n- **szakszavak, terminusok** és meghatározás: *magma, láva, földköpeny, szilíciumtartalom*; *a magma a felszínre jutva lávaként ömlik ki* – fogalommagyarázat;\n- **ok–okozati összefüggések**: *szilíciumban gazdag, ezért sűrűn folyó → robbanásos kitörés*;\n- **tárgyszerű, érzelemmentes**, kijelentő mondatok; névszói (nominális) jelleg (*a kitörés jellege, a vulkáni működés során*).\n\nAz érettségin két jellemző kell, mindig **a szövegből vett példával** alátámasztva."
+    },
+    {
+      "title": "Többjelentésű szó, homonima, szinonima, paronima",
+      "task": "Nevezd meg a jelenséget!\n\na) *Kinyitotta a könyvet, és **lapozott**.* / *A **lap** ma rövid cikket közölt a választásról.* / *A tűzhely **lapja** forró.*\nb) *Este **ég** a lámpa.* / *Felhők borítják az **eget**.*\nc) *Nem sajnálta a **fáradságot**.* / *Majd összeesett a **fáradtságtól**.*\nd) *A tanár **nehéz** kérdést tett fel.* / *A tanár **bonyolult** kérdést tett fel.*",
+      "solution": "a) **Többjelentésű szó**: a *lap* jelentései (papírlap – újság – sík felület) összefüggnek: mindegyikben benne van a ‘vékony, sík’ jelentéselem, az újság jelentés érintkezés alapján (papírból készül) alakult ki.\nb) **Homonima**: az *ég* ige (‘lángol, világít’) és az *ég* főnév (‘égbolt’) között nincs jelentésbeli összefüggés, más a szófaj, másként toldalékolódik (*ég – égnek*, *eget*).\nc) **Hasonló alakú szópár (paronima)**: *fáradság* = erőfeszítés, *fáradtság* = kimerültség – a *t* hang megkülönbözteti a jelentést.\nd) **Rokon értelmű szavak**: a *nehéz* és a *bonyolult* ebben a mondatban felcserélhető, bár a *bonyolult* inkább az összetettséget, a *nehéz* az erőfeszítést hangsúlyozza."
+    },
+    {
+      "title": "Stílusárnyalat és stílusérték",
+      "task": "Nevezd meg a kiemelt elemek stílusárnyalatát, és döntsd el, állandó vagy alkalmi stílusértékről van-e szó!\n\na) *Mondja kend, merre van a malom?*\nb) *Drága Nagyikám, nagyon hiányzol!*\nc) *Na, ez aztán **remek** ötlet volt – most mehetünk gyalog haza.*\nd) *Tisztelt Hölgyeim és Uraim! Ünnepeljük együtt hősi halottainkat, akik életüket áldozták hazánkért!*\ne) *Monda pedig a király, és szóla vala a szolgáinak.*",
+      "solution": "a) **népies** – a *kend* megszólítás népnyelvi, régies: **állandó** stílusérték (a szótár is minősíti).\nb) **familiáris/bizalmas** – becéző, kicsinyítő képzős forma (*Nagyikám*): **állandó** stílusérték, érzelmi közelséget fejez ki.\nc) **gúnyos (ironikus)** – a *remek* önmagában semleges-pozitív, itt az ellenkezőjét jelenti: **alkalmi** stílusérték, a szövegkörnyezet adja.\nd) **patetikus, választékos** – ünnepélyes megszólítás, *hősi, áldozták, hazánkért*: emelkedett szóhasználat, a beszédhelyzethez (megemlékezés) illő.\ne) **archaikus** – *monda, szóla vala*: régi igealakok, **állandó** stílusérték; bibliai-krónikás hangulatot kelt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A homonimát és a többjelentésű szót összekeveri: minden azonos hangalakot „homonimának” nevez.",
+      "fix": "Próba: **van-e összefüggés** a jelentések között? A *fej* (testrész – a szög feje) összefügg → többjelentésű. A *vár* (ige – főnév) nem függ össze → homonima. Homonimánál gyakran más a szófaj is."
+    },
+    {
+      "mistake": "Szinonimakérésnél olyan szót ad, amely önmagában rokon értelmű, de az adott mondatba nem illik (pl. a hozzávetőlegességet kifejező *vagy* helyett *avagy, illetve*).",
+      "fix": "Mindig a **szövegkörnyezetben** élő jelentéshez keress szinonimát, és **próbáld ki a cserét** a mondatban. A *„vagy háromszáz”* = *körülbelül/mintegy háromszáz*."
+    },
+    {
+      "mistake": "Az interjút automatikusan a társalgási stílusrétegbe sorolja, mert párbeszéd.",
+      "fix": "A sajtóban megjelent interjú **publicisztikai** műfaj és stílusréteg; a társalgási stílus a spontán, magánéleti beszélgetés stílusa. Az ismeretterjesztő témájú interjú is publicisztikai."
+    },
+    {
+      "mistake": "A stílusréteg jellemzőinél általános, a szövegre nem illeszkedő tulajdonságokat sorol, vagy csak egy szót ír („szakszavak”) példa nélkül.",
+      "fix": "A feladat **„a szöveg alapján”** kéri a jellemzőket: írd mellé a szövegbeli példát (*szakszó: paradigmaváltás*; *ok–okozati viszony: …mert…*). Így biztosan megkapod a pontot."
+    },
+    {
+      "mistake": "A stílusárnyalatokat keveri a stílusrétegekkel (pl. „a szöveg stílusrétege bizalmas”).",
+      "fix": "**Stílusréteg** = nyelvhasználati színterhez kötött változat (társalgási, tudományos, hivatalos, publicisztikai, szépirodalmi). **Stílusárnyalat** = hangulati minőség (neutrális, választékos, bizalmas, népies, archaikus, gúnyos, patetikus, familiáris). Egy publicisztikai szöveg lehet gúnyos árnyalatú."
+    },
+    {
+      "mistake": "Hasonló alakú szavakat felcserél a saját szövegében (*egyenlőre* az *egyelőre* helyett, *helység* a *helyiség* helyett).",
+      "fix": "Tanuld meg párban: **egyelőre** = most még; **egyenlőre** = egyenlő méretűre. **helység** = település; **helyiség** = szoba, terem. **fáradság** = erőfeszítés; **fáradtság** = kimerültség. Kétség esetén nézd meg a helyesírási szótárban – az érettségin rendelkezésre áll."
+    }
+  ],
+  "summary": [
+    "A stílus a nyelvi lehetőségek közüli, helyzethez igazodó választás; a helyzethez nem illő választás stílustörés.",
+    "Az állandó stílusérték a szóhoz a nyelvi rendszerben tapad (régies, tájnyelvi, bizalmas, választékos szavak), az alkalmi stílusértéket csak a szövegkörnyezet adja.",
+    "A stílusárnyalatok: neutrális, választékos, bizalmas, familiáris, népies, archaikus, gúnyos, patetikus; mindegyiknek más a stílushatása.",
+    "A többjelentésű szó jelentései összefüggnek (átvitel), a homonima jelentései nem; a szinonimák hasonló jelentésű, eltérő hangalakú szavak.",
+    "A hasonló alakú szópárok (fáradság – fáradtság, egyelőre – egyenlőre, helység – helyiség) jelentése eltér, gyakran összetévesztjük őket.",
+    "Az egynyelvű értelmező szótár számozott jelentésekkel, stílusminősítésekkel és indexszámmal jelzi a többjelentésű szavakat és a homonimákat.",
+    "A fő stílusrétegek: társalgási, tudományos és szakmai (ismeretterjesztő), közéleti és hivatalos, publicisztikai, szépirodalmi.",
+    "Stílusréteg meghatározásakor a forrás, a műfaj és a cél dönt, és a jellemzőket mindig a szövegből vett példával kell igazolni."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik szópár homonima?",
+        "options": [
+          "nyúl (állat) – nyúl (ige)",
+          "a hegy lába – az ember lába",
+          "ház – lakás – otthon",
+          "fáradság – fáradtság"
+        ],
+        "answer": 0,
+        "explain": "A *nyúl* főnév és a *nyúl* ige jelentése nem függ össze, más a szófajuk – homonimák. A *láb* többjelentésű, a *ház – lakás* szinonima, a *fáradság – fáradtság* paronima."
+      },
+      {
+        "q": "„A világ vagy háromszáz himnusza között…” – Melyik szó helyettesítheti a „vagy” szót?",
+        "options": [
+          "avagy",
+          "illetve",
+          "mintegy",
+          "sőt"
+        ],
+        "answer": 2,
+        "explain": "Itt a *vagy* hozzávetőlegességet fejez ki, ezért *mintegy, körülbelül, nagyjából* illik a helyére; a többi választó vagy fokozó kötőszó."
+      },
+      {
+        "q": "Egy folyóiratban megjelent, egy irodalomtörténésszel készült interjú stílusrétege:",
+        "options": [
+          "társalgási",
+          "hivatalos",
+          "szépirodalmi",
+          "publicisztikai"
+        ],
+        "answer": 3,
+        "explain": "A sajtóban megjelent interjú publicisztikai műfaj; a párbeszédes forma nem teszi társalgási stílusúvá."
+      },
+      {
+        "q": "Melyik mondatban van alkalmi stílusértékű, gúnyos elem?",
+        "options": [
+          "A kutya egész éjjel hangosan ugatott az udvaron.",
+          "Kérem, fáradjon be, az igazgató úr már várja.",
+          "A bizottság tegnap egyhangúlag határozatot hozott.",
+          "Na, ez aztán zseniális húzás volt – lekéstük a buszt."
+        ],
+        "answer": 3,
+        "explain": "A *zseniális* itt ironikusan az ellenkezőjét jelenti – a gúnyos stílusértéket csak a szövegkörnyezet adja."
+      },
+      {
+        "q": "Mi jellemző a hivatalos stílusra?",
+        "options": [
+          "személytelen, kötött formák, állandó fordulatok",
+          "képszerű, többértelmű, hangulatos kifejezések",
+          "bizalmas, becéző szavak, közvetlen hangnem",
+          "töltelékszavak, hiányos és félbehagyott mondatok"
+        ],
+        "answer": 0,
+        "explain": "A hivatalos stílus tárgyszerű, személytelen, kötött szerkezetű (tárgy, hivatkozás, megszólítás), állandósult fordulatokkal."
+      },
+      {
+        "q": "Melyik szó stílusárnyalata archaikus?",
+        "options": [
+          "kaja",
+          "vala",
+          "anyuci",
+          "terminus"
+        ],
+        "answer": 1,
+        "explain": "A *vala* régi igealak – archaikus. A *kaja* bizalmas, az *anyuci* familiáris, a *terminus* szakszó."
+      },
+      {
+        "q": "„Ez a terem egyenlőre zárva van.” – Mi a hiba?",
+        "options": [
+          "nincs hiba, a mondat így helyes",
+          "ragozási hiba: „terme” kellene",
+          "szótévesztés: „egyelőre” kellene",
+          "stílustörés: túl bizalmas szó"
+        ],
+        "answer": 2,
+        "explain": "Az *egyelőre* jelentése ‘most még’, az *egyenlőre* ‘egyenlő méretűre’ – a két hasonló alakú szót gyakran összetévesztik."
+      },
+      {
+        "q": "Melyik a tudományos stílus jellemzője?",
+        "options": [
+          "érzelmi töltésű, figyelemfelkeltő címek",
+          "pontosság, szakszavak, ok–okozati viszonyok",
+          "spontaneitás, közbevágások, töltelékszók",
+          "népies fordulatok, tájszavak, szólások"
+        ],
+        "answer": 1,
+        "explain": "A tudományos stílus tárgyszerű, egyértelmű, terminusokat, definíciókat, ok–okozati összefüggéseket használ."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Írj mindegyik szóhoz két rokon értelmű szót, és jelöld, ha valamelyik stílusértéke eltér a semlegestől!\n\na) beszél\nb) gyerek\nc) eszik\nd) régi",
+        "hints": [
+          "Gondolj választékos és bizalmas változatokra is.",
+          "Ellenőrizd: be tudod-e tenni őket ugyanabba a mondatba?"
+        ],
+        "solution": "Lehetséges megoldások:\na) *mond, szól* (semleges), *társalog* (választékos), *dumál* (bizalmas).\nb) *gyermek* (választékosabb), *kölyök, csemete* (bizalmas/familiáris), *kisgyerek*.\nc) *étkezik* (választékos), *falatozik*, *zabál* (durva, pejoratív), *kajál* (bizalmas).\nd) *ősi, egykori, korábbi*, *antik* (tárgyakra), *ódon* (választékos, épületre)."
+      },
+      {
+        "level": "alap",
+        "prompt": "Többjelentésű szó vagy homonima? Indokold!\n\na) *toll* (madártoll – íróeszköz)\nb) *fűz* (fafajta – cipőt fűz)\nc) *nyelv* (testrész – a magyar nyelv – a harang nyelve)\nd) *dob* (hangszer – eldob)",
+        "hints": [
+          "Keress közös jelentéselemet vagy átvitelt (hasonlóság, érintkezés).",
+          "Nézd meg a szófajt is."
+        ],
+        "solution": "a) **többjelentésű**: az íróeszköz neve onnan ered, hogy régen madártollal írtak (érintkezés).\nb) **homonima**: a fa neve (főnév) és a *fűz* ige (befűz) között nincs összefüggés.\nc) **többjelentésű**: a beszéd szerve → maga a beszéd, nyelv (érintkezés); a harang nyelve formai hasonlóság alapján (hasonlóság).\nd) **homonima**: a hangszer (főnév) és a *dob* ige (hajít) jelentése nem függ össze, és az etimológiai szótár szerint eredetük is különböző; más szófajú szavak."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Fogalmazd át a mondatokat úgy, hogy a kiemelt kifejezést hasonló értelmű szóra vagy kifejezésre cseréled, és a mondat stílusa **semleges** legyen!\n\na) *A felfedezés hírét azonnal **dobra verték** a lapok.*\nb) *A szervező maga is **ludas** volt a kudarcban.*\nc) *A régi kéziratot **kincsként őrzik** a könyvtár páncéltermében.*\nd) *A kritikus **ízekre szedte** az új regényt.*",
+        "hints": [
+          "Ezek szólások, átvitt értelmű kifejezések: a képes jelentést kell köznyelven visszaadni.",
+          "Ügyelj arra, hogy a mondat szerkezete nyelvtanilag rendben maradjon."
+        ],
+        "solution": "a) *A felfedezés hírét azonnal **nyilvánosságra hozták / széles körben közölték** a lapok.*\nb) *A szervező maga is **vétkes / felelős** volt a kudarcban.*\nc) *A régi kéziratot **nagy gonddal / féltve őrzik** a könyvtár páncéltermében.*\nd) *A kritikus **alaposan, részletesen bírálta / szigorúan elemezte** az új regényt.*"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írd át a következő bizalmas üzenetet **hivatalos stílusú** e-maillé (címzett: az iskola igazgatója)!\n\n*„Szia! Bocsi, de jövő héten nem tudok jönni a versenyre, mert beteg lettem. Valaki más mehet helyettem? Köszi!”*",
+        "hints": [
+          "Hivatalos levél: tárgy, megszólítás, előzmény/ok, kérés, elköszönés, név.",
+          "Cseréld le a bizalmas szavakat (*szia, bocsi, köszi*) semleges vagy választékos megfelelőikre; kerüld a rövidítéseket."
+        ],
+        "solution": "Minta:\n\n*Tárgy: Versenyen való részvétel lemondása*\n\n*Tisztelt Igazgató Úr!*\n\n*Sajnálattal értesítem, hogy betegségem miatt a jövő heti tanulmányi versenyen nem tudok részt venni. Orvosi igazolásomat a jövő hét elején leadom. Kérem, amennyiben lehetséges, gondoskodjanak arról, hogy iskolánkat egy másik tanuló képviselhesse.*\n\n*Megértését köszönöm.*\n\n*Tisztelettel:*\n*Kovács Anna, 12. B*\n\nStíluscserék: *Szia* → *Tisztelt Igazgató Úr!*; *bocsi* → *sajnálattal értesítem*; *beteg lettem* → *betegségem miatt*; *köszi* → *Megértését köszönöm.*"
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Érettségi típusú feladat. Olvasd el a (saját) szövegrészletet!\n\n*„Kétszáz éve született, és ma is a legolvasottabb klasszikusaink egyike. Vajon mi a titka annak, hogy regényeit nemzedékek falják? Az évforduló alkalmából a kötet szerkesztőjét kérdeztük. – Gyerekkoromban egy nyári szünetben olvastam el az első regényét, és onnantól nem lehetett leállítani – mondja nevetve.”*\n\na) Melyik stílusrétegbe tartozik a szöveg? (1 pont)\nb) Nevezz meg két jellemzőt, amely ezt a besorolást igazolja, és mindegyikhez írj példát a szövegből! (2 pont)\nc) Milyen stílusértékű a *falják* szó ebben a mondatban? Adj meg helyette egy semleges rokon értelmű kifejezést! (2 pont)",
+        "hints": [
+          "Nézd meg a műfajt: kérdező szerkesztőség, megszólaló szakember, évforduló – ez sajtóműfaj.",
+          "Publicisztikai jellemzők: aktualitás, figyelemfelkeltő kérdés, megszólaltatott személy, élőszerűség, érzelmi színezet.",
+          "A *fal* alapjelentése ‘mohón eszik’; itt könyvekről van szó – ez alkalmi, átvitt használat."
+        ],
+        "solution": "a) **publicisztikai** stílusréteg (interjú/riport jellegű sajtószöveg).\n\nb) Bármely kettő, példával:\n- **aktualitás, alkalomhoz kötöttség**: *„Kétszáz éve született… Az évforduló alkalmából”*;\n- **figyelemfelkeltő, olvasót bevonó kérdés**: *„Vajon mi a titka…?”*;\n- **megszólaltatott személy, párbeszédes elemek, élőszerűség**: *„– Gyerekkoromban… – mondja nevetve.”*;\n- **érzelmi-képes szóhasználat**: *falják, nem lehetett leállítani*.\n\nc) A *falják* itt **alkalmi stílusértékű**, **átvitt, bizalmas-expresszív** használat (a ‘mohón eszik’ jelentés átvitele az olvasásra): azt fejezi ki, hogy az olvasók szenvedélyesen, nagy mennyiségben olvassák a regényeket. Semleges megfelelő: *szívesen, nagy kedvvel olvassák*.\n\nÉrtékelés: a b) részben jellemzőnként 1 pont, ha a jellemző és a hozzá illő szövegbeli példa is szerepel; c) 1 pont a stílusérték megnevezésére, 1 pont a helyes szinonimára."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Szóbeli tételhez kapcsolódó feladat. A tétellapon három rövid (kitalált) szövegrészletet kapsz ugyanarról a témáról – egy iskolai sportnapról.\n\n1. *„Tájékoztatjuk a tisztelt szülőket, hogy a 2027. május 14-én megrendezésre kerülő sportnapon a tanulók részvétele kötelező.”*\n2. *„Tök jó volt a sportnap, a mi osztályunk nyerte a kötélhúzást, amúgy meg napégést kaptam, haha.”*\n3. *„Diadal a kötél végén: a 11. B legyőzhetetlennek bizonyult – így telt a gimnázium idei sportnapja.”*\n\nHatározd meg mindhárom szöveg stílusrétegét és stílusárnyalatát, és mutasd be legalább két-két nyelvi jellemzővel!",
+        "hints": [
+          "Kinek szól, hol jelenik meg, mi a célja? (szülőknek szóló értesítés – barátnak írt üzenet – iskolai újság)",
+          "Keresd a jellegzetes szavakat: *tájékoztatjuk, megrendezésre kerülő* – *tök, amúgy, haha* – figyelemfelkeltő cím, kettőspont.",
+          "A stílusárnyalat a hangulat: semleges-hivatalos, bizalmas, emelkedett-tréfás?"
+        ],
+        "solution": "1. **Hivatalos** stílusréteg, **neutrális-hivatalos** árnyalat. Jellemzők: személytelen, állandósult fordulat (*Tájékoztatjuk…*), megszólítás (*tisztelt szülőket*), pontos dátum, kötelező erejű közlés; névszói szerkezet (*megrendezésre kerülő* – ez egyébként kerülendő, terjengős hivatali fordulat, egyszerűbben: *megrendezett/megrendezendő*).\n\n2. **Társalgási** stílusréteg, **bizalmas** árnyalat. Jellemzők: bizalmas, szlenges szavak (*tök jó, amúgy*), az írott szövegben a nevetést jelző *haha*, laza mondatfűzés, témaváltás; spontán, élőnyelvi jelleg.\n\n3. **Publicisztikai** stílusréteg, **emelkedett-játékos (enyhén patetikus, tréfás)** árnyalat. Jellemzők: figyelemfelkeltő cím szóképpel (*Diadal a kötél végén*), túlzás (*legyőzhetetlennek bizonyult*), kettősponttal tagolt főcím–alcím szerkezet, aktuális esemény bemutatása.\n\nA feleletben érdemes összegezni: ugyanaz a téma a **beszédhelyzettől, a céltól és a címzettől** függően más stílusban jelenik meg – ez a stílus lényege."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "Állandó stílusérték",
+      "back": "A szóhoz a nyelvi rendszerben tapadó stílusminőség (régies, tájnyelvi, bizalmas, választékos); a szótár minősítéssel jelzi."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Alkalmi stílusérték",
+      "back": "A szövegkörnyezetben létrejövő stílusminőség: „Na, ez aztán remek ötlet volt!” – ironikus, gúnyos."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Stílusárnyalatok (8)",
+      "back": "neutrális, választékos, bizalmas, familiáris, népies, archaikus, gúnyos, patetikus"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Többjelentésű szó vs. homonima",
+      "back": "Többjelentésű: összefüggő jelentések (fej: testrész – a szög feje). Homonima: össze nem függő jelentések (vár: ige – főnév)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Szinonima",
+      "back": "Eltérő hangalak, azonos vagy hasonló jelentés; többnyire árnyalatban, stílusértékben különbözik (meghal – elhuny – elpusztul)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Hasonló alakú szópárok",
+      "back": "fáradság (erőfeszítés) – fáradtság (kimerültség); egyelőre (most még) – egyenlőre (egyenlő méretűre); helység (település) – helyiség (terem)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Az ellentét típusai",
+      "back": "fokozati (meleg – hideg), kizáró (él – hal, nyitva – zárva), viszonyító (ad – kap, eladó – vevő)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Magyar értelmező kéziszótár",
+      "back": "Egynyelvű szótár (1. kiadás 1972, 2. átdolgozott kiadás 2003): számozott jelentések, stílusminősítések; homonimák indexszámmal (vár¹, vár²)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Fő stílusrétegek",
+      "back": "társalgási, tudományos és szakmai (ismeretterjesztő), közéleti és hivatalos, publicisztikai, szépirodalmi"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A tudományos stílus jellemzői",
+      "back": "pontosság, tárgyszerűség, szakszavak, definíciók, ok–okozati viszonyok, kijelentő mondatok, nominális jelleg, hivatkozások"
+    },
+    {
+      "kind": "fogalom",
+      "front": "A publicisztikai stílus jellemzői",
+      "back": "tájékoztatás és véleményformálás, aktualitás, figyelemfelkeltő cím, képszerűség, érzelmi töltés, tipográfia és képi világ"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Stílusréteg vs. stílusárnyalat",
+      "back": "Réteg: színterhez kötött változat (pl. hivatalos). Árnyalat: hangulati minőség (pl. gúnyos). Egy publicisztikai szöveg is lehet gúnyos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beregszászi Anikó – Gazdag Vilmos: Előadásvázlatok a Stilisztika c. tantárgyból (II. Rákóczi Ferenc Kárpátaljai Magyar Főiskola, 2020)",
+      "url": "https://kme.org.ua/wp-content/uploads/2023/05/stilisztika_eloadasvazlatok_web.pdf"
+    },
+    {
+      "title": "Magyar értelmező kéziszótár, 2. kiadás – Tájékoztató (stílusminősítések, jelentések számozása, homonimák jelölése)",
+      "url": "https://object.szotar.net/lerte022003_03_Tajekoztato_pdf"
+    },
+    {
+      "title": "Magyar értelmező kéziszótár, 2. kiadás – Impresszum (szerkesztők, kiadások)",
+      "url": "https://object.szotar.net/lerte022003_07_impresszum_pdf"
+    },
+    {
+      "title": "Csernicskó István – Dudics Katalin – Karmacsi Zoltán: Szövegtani alapismeretek (szinonima, hiperonima mint kapcsolóelem)",
+      "url": "https://kme.org.ua/wp-content/uploads/2024/05/csernicsko_dudics_karmacsi_szovegtan_jegyzet.pdf"
+    },
+    {
+      "title": "Wiktionary: dob (magyar) – a két szó külön etimológiája (Zaicz Gábor: Etimológiai szótár, 2006 alapján)",
+      "url": "https://en.wiktionary.org/wiki/dob"
+    },
+    {
+      "title": "Magyar Néprajzi Lexikon: burgonya (kolompér, krumpli, pityóka) – MEK",
+      "url": "https://mek.oszk.hu/02100/02115/html/1-1037.html"
+    }
+  ],
+  "unverified": [
+    "A „toll” íróeszköz-jelentésének eredeztetése (madártollal írtak) általános nyelvtörténeti ismeret, külön forrással nem ellenőriztem."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "A stílus választás: ugyanazt többféleképpen mondhatjuk, és a helyzethez illőt kell választani.",
+    "Az állandó stílusérték a szóhoz tapad, az alkalmit csak a szövegkörnyezet adja.",
+    "A többjelentésű szó jelentései összefüggnek, a homonimáé nem; a szinonimák hasonló jelentésű szavak.",
+    "A fő stílusrétegek: társalgási, tudományos, hivatalos, publicisztikai, szépirodalmi.",
+    "Stílusréteg meghatározásakor a jellemzőket a szövegből vett példával igazold."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Stílusréteg + két jellemző",
+      "text": "Szinte minden évben kérdés a szövegértési részben: melyik stílusrétegbe tartozik a szöveg, és mi két jellemzője. A jellemző mellé mindig írj **szövegbeli példát** (pl. *szakszó: „paradigmaváltás”*) – így biztos a pont."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Többjelentésű vagy homonima?",
+      "text": "- Összefüggnek a jelentések (*fej*: testrész – a szög feje) → **többjelentésű**.\n- Nem függnek össze (*vár*: ige – főnév) → **homonima**, gyakran más szófajú."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Próbáld ki a cserét",
+      "text": "Rokon értelmű szót mindig a szövegkörnyezetben élő jelentéshez keress, és olvasd fel a mondatot a cserével: *„vagy háromszáz”* = *mintegy háromszáz*, nem *avagy*."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Az interjú nem társalgási",
+      "text": "A sajtóban megjelent interjú **publicisztikai** stílusréteg, akkor is, ha párbeszéd, és akkor is, ha a témája tudományos."
+    }
+  ]
+}

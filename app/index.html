@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Felkészítő oldal a magyar nyelv és irodalom középszintű érettségihez: leckék, gyakorlás, hivatalos feladatok, szóbeli tételvázlatok.">
+<title>Magyar érettségi – középszint</title>
+<script>/* téma villanás nélkül */(function(){try{var s=JSON.parse(localStorage.getItem('mner1:state')||'{}');var t=(s.settings||{}).theme||'auto';var d=t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
+<style>/*__FONTS__*/
+/*__CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#main" onclick="event.preventDefault();var m=document.getElementById('main');var h=m.querySelector('h1');(h||m).setAttribute('tabindex','-1');(h||m).focus();">Ugrás a tartalomra</a>
+<header class="topbar">
+  <button class="iconbtn menubtn" id="menubtn" data-act="menu" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="drawer"><span class="emo" aria-hidden="true">☰</span></button>
+  <a class="brand" href="#/"><span class="logo" aria-hidden="true">Mé</span><span>Magyar érettségi · középszint</span></a>
+  <div class="topsearch" role="search"><span class="emo" aria-hidden="true">🔍</span><input type="search" id="topq" role="combobox" aria-expanded="false" aria-controls="topsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Keresés: szerző, mű, fogalom…" autocomplete="off"><div class="topsuggest" id="topsuggest" role="listbox" aria-label="Javaslatok" hidden></div></div>
+  <button class="iconbtn searchbtn" type="button" data-act="opensearch" aria-label="Keresés" aria-haspopup="dialog"><span class="emo" aria-hidden="true">🔍</span></button>
+  <button class="iconbtn" id="themebtn" data-act="theme" aria-label="Téma váltása"></button>
+</header>
+<div class="notice bad" id="storagewarn" role="alert" hidden style="margin:0;border-radius:0">A böngésződ nem engedi menteni a haladást (pl. privát mód). Amit most csinálsz, az oldal bezárásakor elveszik – a Haladás oldalon kódként mentheted.</div>
+<div class="layout">
+  <aside class="sidenav" id="sidenav"></aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div class="drawer" id="drawer" hidden><div class="panel" role="dialog" aria-modal="true" aria-label="Navigáció"></div></div>
+<nav class="bottomnav" id="bottomnav" aria-label="Gyors navigáció"></nav>
+<dialog class="searchpanel" id="searchpanel" aria-label="Keresés"><div class="sp-head"><input type="search" id="spq" role="combobox" aria-expanded="false" aria-controls="spsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Szerző, mű, fogalom…" autocomplete="off"><button class="btn ghost" type="button" data-sp="close">Bezárás</button></div><div class="sp-body"><div id="spsuggest" role="listbox" aria-label="Javaslatok"></div></div></dialog>
+<dialog class="modal" id="modal"></dialog>
+<dialog class="lightbox" id="lightbox" aria-label="Teljes méretű kép"></dialog>
+<div class="toast" id="toast" hidden></div>
+<div class="sr-only" aria-live="polite" id="live"></div>
+<script type="application/json" id="app-data">/*__DATA__*/</script>
+<script>/*__JS__*/</script>
+<!--__EMBED__-->
+</body>
+</html>

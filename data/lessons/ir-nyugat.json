@@ -1,0 +1,444 @@
+{
+  "id": "ir-nyugat",
+  "title": "A Nyugat és a modernség: Juhász Gyula, Tóth Árpád, Karinthy Frigyes",
+  "topic": "ir-t3",
+  "overview": {
+    "goal": "Megérted, mit jelentett a *Nyugat* (1908–1941) a magyar irodalom megújulásában: kik szerkesztették, kik voltak a nemzedékei, milyen stílusirányzatok jelentek meg benne. Megismered a „nagy négyes” (Ady, Babits, Kosztolányi, Móricz) mellett a nemzedék három fontos alkotóját: Juhász Gyulát (táj és szerelem, Anna-versek), Tóth Árpádot (impresszionista, rezignált líra) és Karinthy Frigyest (paródia, humor, gondolkodó próza).",
+    "examUse": "- **Írásbeli I.:** a Nyugat első nemzedékének táblázatos feladata (2025. október: Karinthy – *Így írtok ti* – stílusparódia); stílusirányzat felismerése versrészletből (2025. október és 2026. május: az *Esti sugárkoszorú* mint impresszionista vers); tematikus csoportosítás (2024. október: Juhász *Anna örök* – szerelmi líra); szerzőazonosítás (2026. május: József Attila első kötetéhez Juhász Gyula írt ajánlást).\n- **Írásbeli II.:** műértelmezés (2024. május: Karinthy *Az olasz fagylaltos*); motívumos esszé (2024. október: est/éjszaka – *Tiszai csönd*, *Esti sugárkoszorú*; 2026. május: létösszegzés – Tóth Árpád *Isten oltó-kése*).\n- **Szóbeli:** választható szerzőként portré vagy korszakmetszet (a Nyugat és a magyar modernség).",
+    "prereq": [
+      "ir-ady",
+      "ir-vilag-modern"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "Nyugat (folyóirat)",
+      "def": "1908. január 1-jén indult, 1941-ig megjelent irodalmi folyóirat, a 20. század első felének legfontosabb magyar lapja. Alapítói: Ignotus (főszerkesztő 1929-ig), Osvát Ernő (a lap szellemi irányítója, főkritikusa) és Fenyő Miksa; anyagi támogatója Hatvany Lajos. Egyetlen mércéje az irodalmi érték volt. 1929-től Babits Mihály és Móricz Zsigmond szerkesztette, Móricz 1933-ban kivált, 1939-től Babits egyedül vezette; Babits halálával (1941) megszűnt."
+    },
+    {
+      "term": "A Holnap",
+      "def": "Nagyváradon 1908-ban megjelent költői antológia és az azt kiadó irodalmi társaság; Ady mellett Juhász Gyula is alapító tagja volt. A *Nyugat*tal egy évben induló vidéki modernista kezdeményezés."
+    },
+    {
+      "term": "a Nyugat nemzedékei",
+      "def": "**Első nemzedék:** Ady, Babits, Kosztolányi, Juhász Gyula, Tóth Árpád, Karinthy Frigyes, Móricz Zsigmond, Krúdy Gyula, Kaffka Margit. **Második nemzedék (1920-as évek):** Szabó Lőrinc, Illyés Gyula, József Attila, Németh László, Márai Sándor. **Harmadik nemzedék (1930-as évek):** Radnóti Miklós, Weöres Sándor, Szerb Antal, Vas István."
+    },
+    {
+      "term": "impresszionizmus",
+      "def": "A pillanatnyi benyomás, hangulat, a fény és szín változásainak megragadására törekvő stílusirányzat (a festészetből ered). A versben: kedvelt napszak az alkony, finom átmenetek, a fény–árnyék játéka, a látványból hangulat, majd látomás lesz. Tipikus példa: Tóth Árpád *Esti sugárkoszorú*; Juhász tájképei."
+    },
+    {
+      "term": "szinesztézia",
+      "def": "Különböző érzékterületek összekapcsolása egy képben (pl. hang és szín, illat és fény). Az impresszionista líra kedvelt eszköze: az *Esti sugárkoszorú*ban a fény „illattá s csenddé” szűrődik át."
+    },
+    {
+      "term": "rezignáció",
+      "def": "Lemondó, beletörődő, csendesen fájdalmas lelkiállapot. Tóth Árpád lírájának alaphangja: kedvelt szavai a *bús, fáradt, kopott, furcsa, bágyadt*."
+    },
+    {
+      "term": "létösszegző (számvető) vers",
+      "def": "A beszélő élete végén vagy egy válságos pillanatban mérlegre teszi addigi életét. Tóth Árpád *Isten oltó-kése* létösszegző imádság: a boldogság hiányát csendes beletörődéssel, Istenhez fordulva fogalmazza meg."
+    },
+    {
+      "term": "Anna-versek",
+      "def": "Juhász Gyula szerelmi lírájának ciklusa, amelyet Sárvári Anna nagyváradi színésznő iránti viszonzatlan szerelme ihletett. Az első Anna-vers 1908-ban jelent meg; legismertebb darabjai a *Milyen volt…* (1912) és az *Anna örök* (1926). A szerelem itt emlékké, eszménnyé, a lírai én életének állandó viszonyítási pontjává válik."
+    },
+    {
+      "term": "stílusparódia (irodalmi karikatúra)",
+      "def": "Egy író jellegzetes stílusát, témáit, fordulatait felnagyítva, mulatságosan utánzó mű. Karinthy *Így írtok ti* (1912) című kötete a kortárs és klasszikus magyar írók paródiáit tartalmazza – a jó paródia egyben pontos stíluselemzés is."
+    },
+    {
+      "term": "Baumgarten-díj",
+      "def": "A Baumgarten Ferenc hagyatékából alapított irodalmi díj (kurátora 1927-től Babits volt). Először 1929-ben osztották ki; az első díjazottak egyike Juhász Gyula volt. A két világháború közötti írók egzisztenciájában fontos szerepet játszott."
+    }
+  ],
+  "method": "**Így dolgozz a Nyugat-korszak műveivel:**\n\n1. **Helyezd el a szerzőt a nemzedékben.** Első nemzedék (1908 körül indulók), második (1920-as évek), harmadik (1930-as évek)? Juhász, Tóth Árpád és Karinthy mind az első nemzedék tagjai.\n2. **Azonosítsd a stílusirányzatot.** A Nyugat nem egyetlen irányzat lapja volt – szimbolizmus (Ady), impresszionizmus (Tóth Árpád, Juhász), szecesszió (díszítő, ornamentális képek, korai Babits, Kosztolányi), klasszicizálás (Babits), realizmus (Móricz). Versrészletnél keresd a jegyeket: alkony, átmenetek, fény–árnyék, szinesztézia → impresszionizmus.\n3. **Figyeld a lírai én hangulatát.** Juhásznál a magány, a vidéki elszigeteltség és az emlékké vált szerelem; Tóth Árpádnál a rezignáció és a pillanatnyi szépség; Karinthynál az ironikus, gondolkodó, kételkedő hang.\n4. **Elemezd a formát.** Juhász és Tóth Árpád a **szonett** és a kötött, dallamos forma mesterei; a forma tökéletessége a Nyugat esztétikai igényességének része.\n5. **Prózánál (Karinthy)** keresd a humor funkcióját: a nevetés mögött gyakran komoly kérdés áll (történelem, tudomány és művészet, az ember kiszolgáltatottsága).\n6. **Kösd össze a korral.** A Nyugat a „nyugatos” modernség, a nyugat-európai irodalom (francia szimbolisták, impresszionisták) magyarországi közvetítője volt; vele szemben állt a nemzeti-konzervatív irány ([[ir-herczeg]]).\n7. **Esszében** a Nyugat-szerzők versei kiváló motívumos példák: est/éjszaka (*Tiszai csönd*, *Esti sugárkoszorú*), szerelem (*Anna örök*), létösszegzés (*Isten oltó-kése*). Lásd: [[sz-temakifejto-motivum]].",
+  "examples": [
+    {
+      "title": "1. Impresszionizmus a versben: Esti sugárkoszorú",
+      "task": "Mutasd ki az alábbi Tóth Árpád-részletben az impresszionizmus jegyeit!\n\n> Előttünk már hamvassá vált az út,\n> És árnyak teste zuhant át a parkon,\n> De még finom, halk sugárkoszorút\n> Font hajad sötét lombjába az alkony:\n— Tóth Árpád: Esti sugárkoszorú",
+      "solution": "- **Napszak és átmenet:** az alkony, amikor a nappal éjszakába fordul („hamvassá vált az út”) – az impresszionizmus kedvelt pillanata.\n- **Fény–árnyék játéka:** az árnyak ráborulnak a parkra, de a kedves haján még megcsillan az utolsó fény (sugárkoszorú).\n- **Elmosódó kontúrok:** a tárgyak körvonalai elmosódnak, a látvány hangulattá finomodik; a folytatásban a fény „illattá s csenddé” szűrődik át (**szinesztézia**).\n- **Látványból látomás:** a fénykoszorú szinte dicsfénnyé lényegül át – a kedves alakja megszentelődik.\n- **Zárlat:** a vers a hosszú, finom leírás után egyszerű, közvetlen vallomásba torkollik („mennyire szeretlek!”) – a pillanat varázsa adja meg a vallomás hitelét.\n\nA 2025. októberi feladatlap is ezt a részletet kérte impresszionistaként azonosítani; a 2026. májusi pedig értelmező kérdéseket tett fel hozzá."
+    },
+    {
+      "title": "2. Juhász Gyula: Tiszai csönd – az est és a kikötés",
+      "task": "Hogyan kapcsolódik össze Juhász Gyula *Tiszai csönd* (1910) című versében az este és a hajó motívuma? Értelmezd a zárlatot!",
+      "solution": "A vers esti tájképpel indul: a Tisza-parti csendben a ladikok pihennek, a tájat mozdulatlanság és nyugalom tölti be (a csend fölött a hálóját szövő „nagy, barna pók” képe a lassú, szinte megállt időt jelzi). Az **este** itt a megérkezés, a révbe érés ideje. A **hajó** hagyományosan az utazás, a vágyakozás, a kalandos élet jelképe (vö. Ady *Új vizeken járok*), Juhásznál azonban ki van kötve:\n\n> Ma nem üzennek hívó távolok,\n> Ma kikötöttünk itthon, álmodók!\n— Juhász Gyula: Tiszai csönd (1910)\n\nA zárlat **kettős (ambivalens)**: egyszerre megnyugvás (otthon vagyunk, béke van) és lemondás (nem hívnak többé a „távolok”, a nagy utazások, álmok véget értek). A „ma” ismétlése jelzi, hogy ez pillanatnyi állapot – a vers a vidéki elszigeteltség és a csendes beletörődés lírai kifejezése, amely Juhász egész költészetére jellemző."
+    },
+    {
+      "title": "3. Karinthy: humor és tragikum – Az olasz fagylaltos",
+      "task": "Foglald össze Karinthy *Az olasz fagylaltos* című novellájának szerkezetét, és magyarázd meg, mitől „csattanós” a vége!",
+      "solution": "A novella **két, számmal elválasztott részből** áll, közöttük tizenhárom év telik el.\n\n- **I. rész (1914, egy hónappal a háború előtt):** az elbeszélő a Városligetben sétál barátjával, B.-vel, a tehetséges fiatal zeneszerzővel, aki lelkesen beszél készülő nagy operájáról. Egyszer csak minden ok nélkül elkomorodik – kiderül, hogy abban a pillanatban haladt el mellettük egy olasz fagylaltárus. Az elbeszélő, a korszerű lélektan híveként, gyermekkori emlékkel próbálja magyarázni a rossz előérzetet. B. a háború kitörésekor bevonul.\n- **II. rész (a háború után, Padovában):** az elbeszélő egy kisvendéglőben beszélgetni kezd a pincérrel, aki 1914-ben Pesten volt fagylaltárus, majd olasz katonaként az Isonzónál harcolt. Elmondja, hogy egyetlen emberről tudja biztosan, hogy ő ölte meg: egy magyar tisztről, akit maga temetett el – és akiről később megtudta, hogy híres zenész volt. A nevét is kimondja: B.\n\n**A csattanó** forrása a **kihagyás** (a 13 év eseményeit nem meséli el), a mellékesnek tűnő szereplő (a fagylaltos) központi alakká válása, és a két rész egymásra vetülése: a művész **ösztönös előérzete** igaznak bizonyult, az elbeszélő **tudományos magyarázata** kevés volt. A történelem kiszámíthatatlan, az egyéni sors kiszolgáltatott neki – Karinthy itt a humorista mögött rejlő gondolkodó, tragikus író arcát mutatja."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A Nyugatot egyetlen stílusirányzat (pl. szimbolizmus) lapjának tekinteni.",
+      "fix": "A Nyugat a minőség lapja volt: szimbolizmus, impresszionizmus, szecesszió, klasszicizálás, realizmus egyaránt helyet kapott benne. A közös vonás a modernség és az esztétikai igényesség."
+    },
+    {
+      "mistake": "Azt írni, hogy a Nyugatot Babits alapította.",
+      "fix": "Alapítói: **Ignotus, Osvát Ernő, Fenyő Miksa** (Hatvany Lajos támogatásával), 1908-ban. Babits csak 1929-től volt szerkesztő (Móriczcal), 1939-től egyedüli szerkesztő."
+    },
+    {
+      "mistake": "Karinthyt pusztán „viccesnek” beállítani.",
+      "fix": "Karinthy humora gondolkodó humor: a paródia (*Így írtok ti*) stíluskritika, a *Tanár úr kérem* a gyermeki lélek ábrázolása, *Az olasz fagylaltos* a háború tragikuma, az *Utazás a koponyám körül* saját agyműtétjének regénye."
+    },
+    {
+      "mistake": "Juhász Anna-verseit egyszerű szerelmes verseknek tekinteni.",
+      "fix": "Az Anna-versekben a szerelem viszonzatlan, és idővel **emlékké, eszménnyé** válik; a téma az idő, a múlandóság és az emlékezés is (*Milyen volt…*: már az arc színére sem emlékszik, de az érzés megmaradt; *Anna örök*: az emlék mindent túlél)."
+    },
+    {
+      "mistake": "Az *Esti sugárkoszorú*t szimbolista versnek nevezni.",
+      "fix": "A vers az **impresszionizmus** iskolapéldája: alkony, fény–árnyék, elmosódó kontúrok, szinesztézia, hangulat. Szimbolista (rejtett, többértelmű jelképekre épülő) inkább Ady lírája."
+    },
+    {
+      "mistake": "A Baumgarten-díjat a Nobel-díjhoz hasonló állami kitüntetésnek gondolni.",
+      "fix": "Magánalapítványból adott irodalmi díj volt (kurátor: Babits); először 1929-ben osztották ki, az első díjazottak egyike Juhász Gyula volt."
+    }
+  ],
+  "summary": [
+    "A *Nyugat* 1908. január 1-jén indult (alapítók: Ignotus, Osvát Ernő, Fenyő Miksa; támogató: Hatvany Lajos), és 1941-ig, Babits haláláig jelent meg; egyetlen mércéje az irodalmi érték volt.",
+    "A lapnak három nemzedéke volt: az első (Ady, Babits, Kosztolányi, Juhász, Tóth Árpád, Karinthy, Móricz), a második (Szabó Lőrinc, Illyés, József Attila, Márai) és a harmadik (Radnóti, Weöres, Szerb Antal).",
+    "Juhász Gyula (Szeged, 1883 – Szeged, 1937) a magány, a szegedi-alföldi táj (*Tiszai csönd*, 1910; *A tápai Krisztus*, 1923) és a viszonzatlan szerelem (Anna-versek: *Milyen volt…*, 1912; *Anna örök*, 1926) költője; 1929-ben elsőként kapta meg a Baumgarten-díjat.",
+    "Juhász Gyula írt ajánlást József Attila első kötetéhez, a *Szépség koldusá*hoz (1922).",
+    "Tóth Árpád (Arad, 1886 – 1928) a rezignált, impresszionista líra mestere (*Esti sugárkoszorú*, *Elégia egy rekettyebokorhoz*, *Isten oltó-kése*); kötetei: *Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928).",
+    "Tóth Árpád jelentős műfordító volt (Shelley, Keats, Poe, Wilde; *Örök virágok*, 1923); tüdőbetegségben, 42 évesen halt meg.",
+    "Karinthy Frigyes (Budapest, 1887 – Siófok, 1938) humorista, író, költő: *Így írtok ti* (1912, irodalmi paródiák), *Tanár úr kérem* (1916), *Utazás Faremidóba* (1916), *Capillária* (1921), *Utazás a koponyám körül* (1937).",
+    "Karinthy humora gondolkodó humor: a nevetés mögött komoly kérdések állnak (*Az olasz fagylaltos*: egyén és történelem, ösztön és tudomány)."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mikor indult a *Nyugat*?",
+        "options": [
+          "1906",
+          "1908",
+          "1919",
+          "1929"
+        ],
+        "answer": 1,
+        "explain": "Az első szám 1908. január 1-jén jelent meg. 1906 Ady *Új versek*ének éve, 1929 a Babits–Móricz-féle szerkesztés kezdete."
+      },
+      {
+        "q": "Ki NEM volt a *Nyugat* alapítója?",
+        "options": [
+          "Ignotus",
+          "Osvát Ernő",
+          "Fenyő Miksa",
+          "Babits Mihály"
+        ],
+        "answer": 3,
+        "explain": "Babits az első nemzedék költője volt, szerkesztő csak 1929-től lett."
+      },
+      {
+        "q": "Melyik stílusirányzatba sorolható leginkább az *Esti sugárkoszorú*?",
+        "options": [
+          "naturalizmus",
+          "expresszionizmus",
+          "impresszionizmus",
+          "népiesség"
+        ],
+        "answer": 2,
+        "explain": "Alkony, fény–árnyék, elmosódó kontúrok, szinesztézia, hangulat – az impresszionizmus jegyei."
+      },
+      {
+        "q": "Kinek a szerelme ihlette Juhász Gyula Anna-verseit?",
+        "options": [
+          "Szendrey Júlia",
+          "Csinszka (Boncza Berta)",
+          "Léda (Brüll Adél)",
+          "Sárvári Anna színésznő"
+        ],
+        "answer": 3,
+        "explain": "Sárvári Anna nagyváradi színésznő; az első Anna-vers 1908-ban jelent meg, a legismertebb az *Anna örök* (1926). Szendrey Júlia Petőfi felesége, Léda és Csinszka Ady múzsái."
+      },
+      {
+        "q": "Milyen műfajú Karinthy *Így írtok ti* (1912) című kötetének anyaga?",
+        "options": [
+          "szonettek ciklusa",
+          "levélregény",
+          "stílusparódiák",
+          "történelmi elbeszélések"
+        ],
+        "answer": 2,
+        "explain": "A kötet írók stílusának mulatságos, felnagyító utánzása – a 2025. októberi feladatlapon is „stílusparódia” volt a helyes válasz."
+      },
+      {
+        "q": "Melyik Tóth Árpád-vers létösszegző imádság?",
+        "options": [
+          "Esti sugárkoszorú",
+          "Isten oltó-kése",
+          "Hajnali szerenád",
+          "Lélektől lélekig"
+        ],
+        "answer": 1,
+        "explain": "Az *Isten oltó-kése* a boldogság hiányát rezignált beletörődéssel, Istenhez fordulva összegzi (2026. május, II. rész)."
+      },
+      {
+        "q": "Ki kapta meg elsőként (1929) a Baumgarten-díjat?",
+        "options": [
+          "Juhász Gyula",
+          "József Attila",
+          "Tóth Árpád",
+          "Karinthy Frigyes"
+        ],
+        "answer": 0,
+        "explain": "Juhász Gyula 1929. január 18-án kapta meg elsőként, majd 1930-ban és 1931-ben is díjazták."
+      },
+      {
+        "q": "Melyik regényében írta meg Karinthy saját agydaganat-műtétjének történetét?",
+        "options": [
+          "Utazás Faremidóba",
+          "Capillária",
+          "Utazás a koponyám körül",
+          "Tanár úr kérem"
+        ],
+        "answer": 2,
+        "explain": "Karinthyt 1936-ban Stockholmban, Herbert Olivecrona operálta; a regény 1937-ben jelent meg. A *Faremido* és a *Capillária* szatirikus utazási regények (Swift nyomán)."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Töltsd ki a táblázatot (szerző – mű – műfaj)! Szerzők: Juhász Gyula, Tóth Árpád, Karinthy Frigyes. Művek: *Így írtok ti*, *Tiszai csönd*, *Isten oltó-kése*. Műfajok: létösszegző vers, stílusparódia, tájvers.",
+        "hints": [
+          "A paródiák szerzője a humorista.",
+          "A Tisza a szegedi költő folyója."
+        ],
+        "solution": "Juhász Gyula – *Tiszai csönd* – tájvers (esti hangulatkép); Tóth Árpád – *Isten oltó-kése* – létösszegző vers (imádság); Karinthy Frigyes – *Így írtok ti* – stílusparódia."
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? Javítsd a hamis állításokat!\na) A *Nyugat* 1941-ben, Babits halálával szűnt meg.\nb) Tóth Árpád Szegeden született.\nc) A *Holnap* antológia Nagyváradon jelent meg.\nd) Karinthy *Tanár úr kérem* című kötete 1916-ban jelent meg.\ne) Juhász Gyula József Attila első kötetéhez írt ajánlást.",
+        "hints": [
+          "Egy állítás hamis.",
+          "Gondold végig a három költő születési helyét: Szeged, Arad, Budapest."
+        ],
+        "solution": "a) igaz; b) **hamis** – Tóth Árpád Aradon született (Debrecenben nőtt fel); Szegeden Juhász Gyula született; c) igaz; d) igaz; e) igaz (*Szépség koldusa*, 1922)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze 6–8 mondatban, hogyan jelenik meg az este Juhász Gyula *Tiszai csönd* és Tóth Árpád *Esti sugárkoszorú* című versében!",
+        "hints": [
+          "Mit jelent az este Juhásznál (megérkezés? lemondás?), és mit Tóth Árpádnál (a szerelem pillanata)?",
+          "Melyik versben van tájkép, melyikben egy személy áll a középpontban?",
+          "Figyeld a zárlatokat!"
+        ],
+        "solution": "Mindkét versben az este a csend, a nyugalom és az elmélyülés napszaka, és mindkettőben impresszionista hangulatfestés érvényesül. Juhász versében a **táj** áll a középpontban: a Tisza-parti esti csend, a kikötött ladikok, a hálót szövő pók a megállt idő képei. Az este itt a **megérkezés** ideje, de a zárlat („Ma kikötöttünk itthon, álmodók!”) kettős: megnyugvás és lemondás egyszerre, a távoli álmok feladása. Tóth Árpád versében az este egy **szerelmi pillanat** kerete: az alkonyi fény sugárkoszorút fon a kedves hajára, a látvány átszellemül, a fény „illattá s csenddé” finomodik. Itt az este nem lemondást, hanem a **teljesség** átélését hozza: „jó volt élni, mint ahogy soha”. Zárlata egyszerű, őszinte szerelmi vallomás. Így Juhásznál az este a rezignált beletörődés, Tóth Árpádnál – szokásos rezignációjával szemben – a ritka, boldog pillanat ideje."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Magyarázd meg 5–7 mondatban, miért mondhatjuk, hogy a jó paródia egyben stíluselemzés is! Hozz példát Karinthy *Így írtok ti* című kötetének műfajából!",
+        "hints": [
+          "Mit kell ismernie a parodistának az utánzott íróról?",
+          "Mi a felnagyítás (túlzás) szerepe?",
+          "Miért kell az olvasónak is ismernie az eredetit?"
+        ],
+        "solution": "A paródia egy író jellegzetes stílusát, témáit, kedvelt szavait és mondatfűzését utánozza, de felnagyítva, eltúlozva. Ehhez a parodistának pontosan fel kell ismernie, mi az, ami az adott írót megkülönbözteti a többiektől – vagyis el kell végeznie a stílus elemzését. A túlzás láthatóvá teszi a jellegzetességeket: amit az eredetiben észre sem veszünk, az a paródiában szembeötlő és nevetséges lesz. Karinthy *Így írtok ti* (1912) című kötete a kortárs (pl. a Nyugat-szerzők) és a klasszikus magyar írók paródiáit gyűjti egybe; Karinthy nem gúnyolódik, hanem szeretettel, de kritikusan mutatja meg az írói modorosságokat. A paródia csak akkor működik, ha az olvasó is ismeri az eredetit – ezért egyben az irodalmi műveltség próbája is. A műfaj így a humor és az irodalomkritika határán áll."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmező szöveg vázlata (a 2024. májusi feladat mintájára):** Értelmezd Karinthy Frigyes *Az olasz fagylaltos* című novelláját! Mutasd be, hogyan ábrázolja az elbeszélő az egyén és a történelem kapcsolatát, valamint az ösztönös (művészi) és a tudományos megismerés kettősét! Térj ki a szerkezet és a fő motívumok szerepére!",
+        "hints": [
+          "Vedd sorra a két részt: idő, hely, hangulat, szereplők.",
+          "Ki képviseli az ösztönös, és ki a tudományos megismerést? Kinek lett igaza?",
+          "Gondolj a kihagyás (13 év) és a mellékszereplőből főszereplővé váló fagylaltos szerepére."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** Karinthy, a humorista és gondolkodó; a novella az első világháborús élmény feldolgozása, a humor helyett tragikus csattanóval.\n2. **Szerkezet:** két, számmal elválasztott rész; 13 év kihagyás; az első rész a háború előtti idill (Városliget, tavaszi alkony, lelkesedés), a második a háború utáni „békeidő” (Padova, kisvendéglő).\n3. **Egyén és történelem:** B., a nagy reményű zeneszerző terve (a „fordulópontot” jelentő opera) helyett a történelem írja meg a sorsát; a háború két, egymást nem ismerő embert tesz gyilkossá és áldozattá. A fagylaltos sem gonosz: sajnálja áldozatát, eltemeti, keresztet tesz a sírjára – ő is a történelem eszköze.\n4. **Ösztön és tudomány:** B. megmagyarázhatatlan előérzete (rossz hangulat a fagylaltos láttán) igaznak bizonyul; az elbeszélő korszerű lélektani magyarázata (gyermekkori emlék) téves. A művész intuíciója többet „tud” a jövőről, mint a racionális tudomány.\n5. **Motívumok:** a fagylaltos (a mellékalakból sorsformáló szereplő), a zene (az égi harmónia, amelyet a háború elnémít), a dal („a Ligetben nagyszerű”) – a béke emléke a gyilkos szájában.\n6. **Elbeszélésmód:** első személyű, visszatekintő elbeszélő; a második részben a pincér elbeszélése lassan vezet a felismerésig – az olvasó és az elbeszélő egyszerre döbben rá.\n7. **Befejezés:** a novella a történelem kiszámíthatatlanságáról és az egyén kiszolgáltatottságáról szól; a csattanó nem nevetést, hanem megrendülést kelt.\n\n*Értékelési szempontok saját szavakkal:* a három kért szempont (egyén–történelem, ösztön–tudomány, szerkezet és motívumok) kifejtése szövegre hivatkozva, világos szerkezetben, 500–800 szóban. Lásd: [[sz-muertelmezo-epika]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "A 20. század elején a magyar irodalom látványosan megújult: a nyugat-európai irányzatok (szimbolizmus, impresszionizmus, szecesszió) és gondolkodók (a Nyugat volt az első magyar lap, amely Nietzschéről és Kierkegaard-ról is értekezett) hatására új nyelv és új témák jelentek meg. Ennek központja a **Nyugat** lett (1908–1941): a lap programadó cikke Ignotus *Kelet népe* című írása volt, és egyetlen szempontot ismert, az irodalmi értéket.\n\nUgyanebben az évben Nagyváradon *A Holnap* antológia is megjelent (Ady, Juhász Gyula és mások).\n\n### A nemzedékek\n\nA lap körül kialakult **első nemzedék** (Ady, Babits, Kosztolányi, Juhász, Tóth Árpád, Karinthy, Móricz, Krúdy, Kaffka Margit) a magyar modernség klasszikusa lett; a **második** (Szabó Lőrinc, Illyés, József Attila, Márai, Németh László) és a **harmadik** (Radnóti, Weöres, Szerb Antal, Vas István) nemzedék már a két világháború közötti korszakban indult.\n\n### Szerkesztők\n\n1929-ben Ignotus visszavonult, Osvát Ernő meghalt; a lapot Babits és Móricz vette át, Móricz 1933-ban kivált, Babits 1939-től egyedül szerkesztette. A Nyugattal szemben a nemzeti-konzervatív irány állt ([[ir-herczeg]]). Lásd még: [[ir-vilag-modern]], [[ir-ady]], [[ir-babits]], [[ir-kosztolanyi]].",
+    "career": "**Juhász Gyula (1883–1937)**\n- **1883. április 4.:** születik Szegeden. Piarista gimnázium Szegeden, magyar–latin szak a pesti egyetemen (1903–1906), ahol Babitscsal és Kosztolányival barátkozik.\n- Vidéki tanár: Máramarossziget, Léva, **Nagyvárad** (1908–1911; *A Holnap* alapítója; itt ismeri meg Sárvári Anna színésznőt), Szakolca, Makó (1913–1917).\n- Kötetek: *Juhász Gyula versei* (1907), *Új versek* (1914), *Késő szüret* (1918), *Nefelejcs* (1921), *Testamentom* (1925), *Hárfa* (1929), *Fiatalok, még itt vagyok!* (1935).\n- Súlyos depresszióval küzdött, többször megkísérelte az öngyilkosságot; 1917-től Szegeden élt, újságíróként is dolgozott.\n- **1929:** elsőként kapja meg a Baumgarten-díjat. Írt ajánlást József Attila *Szépség koldusa* (1922) című első kötetéhez.\n- **1937. április 6.:** meghal Szegeden.\n\n**Tóth Árpád (1886–1928)**\n- **1886. április 15.:** születik Aradon; Debrecenben nő fel. Egyetemi tanulmányait nem fejezi be; Debrecenben, majd Budapesten újságíró.\n- Kötetek: *Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928); *Örök virágok* (1923, műfordítások).\n- Fordításai: Shelley (*Óda a nyugati szélhez*), Keats (*Óda egy görög vázához*), Poe (*A holló*), Wilde (*A readingi fegyház balladája*).\n- Pacifista; 1919-ben lelkesen üdvözölte a forradalmat (*Új isten*), később visszatért a rezignáció.\n- Egész életében szegénység és tüdőbetegség gyötörte; **1928. november 7-én**, 42 évesen hal meg Budapesten.\n\n**Karinthy Frigyes (1887–1938)**\n- **1887:** születik Budapesten.\n- **1912:** *Így írtok ti* (irodalmi karikatúrák), *Görbe tükör* (humoreszkek). **1916:** *Tanár úr kérem*, *Utazás Faremidóba*. **1918:** *Krisztus és Barabbás*. **1921:** *Capillária*. **1929:** *Láncszemek* (ebben fogalmazza meg először azt a gondolatot, hogy bármely két ember néhány ismeretségi lépésen keresztül összeköttetésben áll – a „hat lépés” elmélet előzménye). **1930:** *Nem mondhatom el senkinek* (versek).\n- Fordító: az ő magyarítása A. A. Milne *Micimackó*ja.\n- **1936:** agydaganattal Stockholmban Herbert Olivecrona operálja; **1937:** *Utazás a koponyám körül*.\n- **1938. augusztus 29.:** meghal Siófokon.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A Nyugat jelentősége:** a magyar irodalom európai szintre emelése; a modern stílusirányzatok meghonosítása; új témák (városi élet, lélektan, egzisztenciális kérdések); a forma igényessége; a független, minőségelvű irodalmi élet megteremtése.\n- **Juhász Gyula:** a vidéki elszigeteltség, a magány és a melankólia költője; tájlírája (Tisza, Tápé, az Alföld) impresszionista színekkel, gyakran szonettformában; Anna-versei az emlékké nemesedő szerelem és a múlandóság versei; vallásos-népi ihletésű művei (*A tápai Krisztus*).\n- **Tóth Árpád:** a „finom szomorúság”, a rezignáció költője; impresszionista képalkotás, szinesztézia, zenei hangzás, gondosan csiszolt forma (szonett, elégia, óda); a szépség pillanatai (*Esti sugárkoszorú*) és a magány, a kozmikus elszigeteltség élménye (*Lélektől lélekig*); kései létösszegzés (*Isten oltó-kése*).\n- **Karinthy Frigyes:** a humor nála komoly műfaj – a paródia stíluskritika, a szatíra (*Faremido*, *Capillária*) társadalom- és emberkritika; a *Tanár úr kérem* a kamaszlélek ábrázolása; a novellákban (pl. *Az olasz fagylaltos*) a tragikum és az abszurd is megjelenik; az *Utazás a koponyám körül* a betegség és a tudat önmegfigyelésének regénye.",
+    "motifs": [
+      "alkony, este, éjszaka",
+      "fény, sugár, koszorú",
+      "folyó, ladik, kikötés (Tisza)",
+      "magány, elszigeteltség",
+      "az emlékké vált szerelem (Anna)",
+      "Isten, imádság, számvetés",
+      "csillagok, végtelen távolság",
+      "tükör, paródia, nevetés",
+      "háború és az egyéni sors"
+    ],
+    "connections": "- **Ady Endre:** a Nyugat vezéralakja; *A Holnap* antológia társa Juhász mellett ([[ir-ady]]).\n- **Babits Mihály:** egyetemi barát (Juhász, Kosztolányi), 1929-től a Nyugat szerkesztője, a Baumgarten-díj kurátora ([[ir-babits]]).\n- **Kosztolányi Dezső:** az impresszionista líra másik mestere; Karinthy barátja ([[ir-kosztolanyi]]).\n- **József Attila:** Juhász írt ajánlást első kötetéhez (*Szépség koldusa*, 1922) ([[ir-jozsef-attila]]).\n- **Móricz, Krúdy, Márai:** a Nyugat prózaírói ([[ir-proza-20]]); **Szabó Lőrinc, Radnóti:** a későbbi nemzedékek ([[ir-lira-20]]).\n- **Herczeg Ferenc:** a Nyugattal szemben álló nemzeti-konzervatív irány ([[ir-herczeg]]).\n- **Motívumos esszé:** este (Csokonai *Az estve* – Babits *Esti kérdés* – Juhász *Tiszai csönd* – Tóth Árpád *Esti sugárkoszorú*), létösszegzés (Berzsenyi – Arany – Tóth Árpád *Isten oltó-kése* – József Attila) – [[sz-temakifejto-motivum]]. **Műértelmezés:** [[sz-muertelmezo-lira]], [[sz-muertelmezo-epika]].",
+    "authors": [
+      "juhasz-gyula",
+      "toth-arpad",
+      "karinthy-frigyes"
+    ],
+    "works": [
+      "juhasz-gyula--tiszai-csond",
+      "juhasz-gyula--milyen-volt",
+      "juhasz-gyula--anna-orok",
+      "toth-arpad--esti-sugarkoszoru",
+      "toth-arpad--elegia-egy-rekettyebokorhoz",
+      "toth-arpad--isten-olto-kese",
+      "karinthy-frigyes--igy-irtok-ti",
+      "karinthy-frigyes--tanar-ur-kerem",
+      "karinthy-frigyes--az-olasz-fagylaltos"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "korszak",
+      "front": "A *Nyugat* indulása és megszűnése",
+      "back": "1908. január 1. – 1941 (Babits halála)"
+    },
+    {
+      "kind": "korszak",
+      "front": "A *Nyugat* alapítói",
+      "back": "Ignotus, Osvát Ernő, Fenyő Miksa (támogató: Hatvany Lajos)"
+    },
+    {
+      "kind": "korszak",
+      "front": "A *Nyugat* szerkesztői 1929-től",
+      "back": "Babits Mihály és Móricz Zsigmond (Móricz 1933-ig); 1939–1941: Babits egyedül"
+    },
+    {
+      "kind": "korszak",
+      "front": "A *Nyugat* első nemzedéke",
+      "back": "Ady, Babits, Kosztolányi, Juhász Gyula, Tóth Árpád, Karinthy, Móricz, Krúdy, Kaffka Margit"
+    },
+    {
+      "kind": "fogalom",
+      "front": "impresszionizmus a lírában",
+      "back": "Pillanatnyi benyomás és hangulat; alkony, átmenetek, fény–árnyék, elmosódó kontúrok, szinesztézia (pl. *Esti sugárkoszorú*)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Juhász Gyula Anna-versei",
+      "back": "Sárvári Anna színésznő ihlette; *Milyen volt…* (1912), *Anna örök* (1926)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Tiszai csönd* – szerző, év, motívumok",
+      "back": "Juhász Gyula, 1910; este, kikötött ladikok, csend – megérkezés és lemondás"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Tóth Árpád kötetei",
+      "back": "*Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Isten oltó-kése* – szerző, verstípus",
+      "back": "Tóth Árpád; létösszegző imádság, rezignált hangvétel"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Karinthy fő művei",
+      "back": "*Így írtok ti* (1912), *Tanár úr kérem* (1916), *Utazás Faremidóba* (1916), *Capillária* (1921), *Utazás a koponyám körül* (1937)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Az olasz fagylaltos* – szerző, szerkezet",
+      "back": "Karinthy Frigyes; két rész, 13 év kihagyás; a művész előérzete a háborúban beteljesedik"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Baumgarten-díj",
+      "back": "Magánalapítványi irodalmi díj (kurátor: Babits); először 1929-ben, az első díjazottak egyike: Juhász Gyula"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nyugat – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Nyugat"
+    },
+    {
+      "title": "Nyugat 1908–1941 (MEK, a Nyugat CD ismertetője)",
+      "url": "https://www.mek.oszk.hu/00000/00029/fulszoveg.html"
+    },
+    {
+      "title": "Journal Nyugat Launched Hundred Years Ago – kultura.hu",
+      "url": "https://kultura.hu/journal-nyugat-launched/"
+    },
+    {
+      "title": "Juhász Gyula (költő) – Wikipédia",
+      "url": "https://hu.wikipedia.org/wiki/Juhász_Gyula_(költő)"
+    },
+    {
+      "title": "Czigány Lóránt: A Poet of Loneliness: Gyula Juhász (MEK)",
+      "url": "https://www.mek.oszk.hu/02000/02042/html/41.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Sophisticated Weltschmerz: Árpád Tóth (MEK)",
+      "url": "https://www.mek.oszk.hu/02000/02042/html/42.html"
+    },
+    {
+      "title": "Albert Tezla: Hungarian Authors – Juhász Gyula, Karinthy Frigyes (MEK)",
+      "url": "https://mek.oszk.hu/00000/00017/html/f10.htm"
+    },
+    {
+      "title": "Frigyes Karinthy – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Frigyes_Karinthy"
+    },
+    {
+      "title": "A Vándor elindul – Füst Milán, Szabó Lőrinc, Tóth Árpád versei (MEK)",
+      "url": "https://www.mek.oszk.hu/00500/00581/00581.pdf"
+    },
+    {
+      "title": "Árpád Tóth – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/%C3%81rp%C3%A1d_T%C3%B3th"
+    }
+  ],
+  "unverified": [
+    "Tóth Árpád *Esti sugárkoszorú*, *Elégia egy rekettyebokorhoz* és *Isten oltó-kése* című verseinek pontos keletkezési évét nem sikerült forrásból megerősíteni, ezért a leckében nem szerepel évszám (a műadatlapokon csak évtized, óvatos megfogalmazással).",
+    "A szecesszió említése a korai Babitsnál és Kosztolányinál általános irodalomtörténeti ismeret, a megnyitott forrásokban nem szerepelt."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "A *Nyugat* (1908–1941) a magyar irodalom megújulásának központja volt; egyetlen mércéje az irodalmi érték.",
+    "Alapítói Ignotus, Osvát Ernő és Fenyő Miksa; 1929-től Babits és Móricz szerkesztette.",
+    "Három nemzedéke volt; az elsőhöz tartozik Ady, Babits, Kosztolányi, Móricz, Juhász Gyula, Tóth Árpád és Karinthy.",
+    "Juhász a magány, a táj és az Anna-versek költője; Tóth Árpád a rezignált, impresszionista líra mestere (*Esti sugárkoszorú*).",
+    "Karinthy humora gondolkodó humor: *Így írtok ti* (1912), *Tanár úr kérem* (1916), *Az olasz fagylaltos*."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–mű–műfaj táblázat (pl. Karinthy – *Így írtok ti* – stílusparódia), stílusirányzat felismerése versrészletből (*Esti sugárkoszorú* – impresszionizmus).\n- **Írásbeli II.:** motívumos esszé (est: *Tiszai csönd*; létösszegzés: *Isten oltó-kése*), műértelmezés (*Az olasz fagylaltos*)."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "A Nyugat adatai",
+      "text": "- Indulás: **1908. január 1.**, megszűnés: 1941 (Babits halála)\n- Alapítók: Ignotus, Osvát Ernő, Fenyő Miksa; támogató: Hatvany Lajos\n- 1929-től Babits és Móricz, 1939-től Babits egyedül"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Idézet: Esti sugárkoszorú",
+      "text": "> Előttünk már hamvassá vált az út,\n> És árnyak teste zuhant át a parkon,\n> De még finom, halk sugárkoszorút\n> Font hajad sötét lombjába az alkony:\n— Tóth Árpád: Esti sugárkoszorú"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: ki alapította?",
+      "text": "A Nyugatot **nem Babits** alapította: ő csak 1929-től szerkesztette. Az *Esti sugárkoszorú* pedig **impresszionista**, nem szimbolista vers."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Tiszai csönd",
+      "author": "Juhász Gyula",
+      "authorDied": 1937,
+      "text": "Hálót fon az est, a nagy, barna pók,\nNem mozdulnak a tiszai hajók.\n\nEgyiken távol harmonika szól,\nTücsök felel rá csöndben valahol.\n\nAz égi rónán ballag már a hold:\nEzüstösek a tiszai hajók.\n\nTüzeket raknak az égi tanyák,\nHallgatják halkan a harmonikát.\n\nMagam a parton egymagam vagyok,\nTiszai hajók, néma társatok!\n\nMa nem üzennek hívó távolok,\nMa kikötöttünk itthon, álmodók!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Juhász Gyula összes versei (MEK 00709), eredeti helyesírással"
+    },
+    {
+      "title": "Lélektől lélekig",
+      "author": "Tóth Árpád",
+      "authorDied": 1928,
+      "text": "Állok az ablak mellett éjszaka,\nS a mérhetetlen messzeségen át\nSzemembe gyűjtöm össze egy szelíd\nTávol csillag remegő sugarát.\n\nBillió mérföldekről jött e fény,\nJött a jeges, fekete és kopár\nTerek sötétjén lankadatlanul,\nS ki tudja, mennyi ezredéve már.\n\nEgy égi üzenet, mely végre most\nHozzám talált, s szememben célhoz ért,\nS boldogan hal meg, amíg rácsukom\nFáradt pillám koporsófödelét.\n\nTanultam én, hogy általszűrve a\nTudósok finom kristályműszerén,\nBús földünkkel s bús testemmel rokon\nElemekről ád hírt az égi fény.\n\nMagamba zárom, véremmé iszom,\nÉs csöndben és tűnődve figyelem,\nMily ős bút zokog a vérnek a fény,\nFöldnek az ég, elemnek az elem?\n\nTán fáj a csillagoknak a magány,\nA térbe szétszórt milljom árvaság?\nS hogy össze nem találunk már soha\nA jégen, éjen s messziségen át?\n\nÓ, csillag, mit sírsz! Messzebb te se vagy,\nMint egymástól itt a földi szivek!\nA Sziriusz van tőlem távolabb\nVagy egy-egy társam, jaj, ki mondja meg?\n\nÓ, jaj, barátság, és jaj, szerelem!\nÓ, jaj, az út lélektől lélekig!\nKüldözzük a szem csüggedt sugarát,\nS köztünk a roppant, jeges űr lakik!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Tóth Árpád összes versei (MEK 01112), eredeti helyesírással"
+    }
+  ]
+}

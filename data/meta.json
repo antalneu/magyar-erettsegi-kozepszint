@@ -1,0 +1,33 @@
+{
+ "examDate": "2027-05-03",
+ "examLabel": "2027. május 3., 9:00 – írásbeli, magyar nyelv és irodalom",
+ "examSource": "a 2026/2027. tanév rendjéről szóló rendelet, idézi: Pénzcentrum, 2026. augusztus 5.; Eduline, 2026. június 15.",
+ "officialSource": "https://www.oktatas.hu/kozneveles/erettsegi/feladatsorok",
+ "oralInfo": "**A középszintű szóbeli a vizsgaleírás szerint:** kb. 15 perc, 50 pont. Egy magyar nyelvi és egy irodalmi tételt húzol. A pontok: az irodalmi felelet tartalma 25, a magyar nyelvi felelet tartalma 15, a két felelet nyelvi minősége együtt 10 pont. Segédeszközöket (irodalmi szöveggyűjtemény, a tételhez tartozó nyomtatott anyag) a vizsgaszervező biztosít. A tételcímeket legalább 60 nappal a május–júniusi vizsgaidőszak előtt nyilvánosságra kell hozni; a tételekhez tartozó feladatokat nem.",
+ "examFacts": {
+  "rows": [
+   {
+    "part": "I. feladatlap: szövegértési-nyelvi feladatsor + irodalmi feladatlap",
+    "time": "90 perc",
+    "points": "40 + 20 pont",
+    "note": "szöveggyűjtemény nem használható"
+   },
+   {
+    "part": "II. feladatlap: szövegalkotás (műértelmezés vagy témakifejtés, egyet választasz)",
+    "time": "150 perc",
+    "points": "40 pont",
+    "note": "500–800 szó; szöveggyűjtemény használható"
+   },
+   {
+    "part": "Szóbeli: egy nyelvi és egy irodalmi tétel",
+    "time": "kb. 15 perc",
+    "points": "50 pont",
+    "note": "irodalom 25, nyelv 15, nyelvi minőség 10"
+   }
+  ],
+  "total": "Írásbeli: 240 perc, 100 pont. Szóbeli: 50 pont. Összesen: 150 pont.",
+  "extra": "Helyesírásért az írásbelin legfeljebb 8 pont vonható le. Helyesírási szótár mindkét feladatlapnál van a teremben.",
+  "source": "Forrás: a hatályos vizsgaleírás (magyar nyelv és irodalom, középszint)."
+ },
+ "examDateShort": "2027. május 3."
+}

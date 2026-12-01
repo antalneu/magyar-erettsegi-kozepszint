@@ -1,0 +1,166 @@
+{
+ "id": "ny-nyelv-tarsadalom",
+ "goals": [
+  "Elmagyarázod a nyelvi jel két oldalát és önkényességét, és besorolsz jeleket az index, ikon, szimbólum típusba.",
+  "Megnevezed egy szöveg nyelvváltozatát (köznyelv, nyelvjárás, szaknyelv, szleng, argó), és két-három példával indokolod.",
+  "Megindokolod, miért nem hibás a nyelvjárás, és megítéled, illik-e egy változat a beszédhelyzethez.",
+  "Felismered a kétnyelvűség kontaktusjelenségeit (kölcsönszó, tükörfordítás, kódváltás), és megmagyarázod az okukat.",
+  "Bemutatod a nyelvpolitika, a nyelvi tervezés és a mai nyelvművelés feladatait."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi alapján különbözik a nyelvjárás a szaknyelvtől és a szlengtől?",
+   "options": [
+    "A nyelvjárás csak írott, a többi csak beszélt",
+    "A nyelvjárás területhez kötődik, nem társadalmi csoporthoz",
+    "A nyelvjárás az iskolában tanított változat",
+    "A nyelvjárás csak a szókincsében tér el"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a nyelvjárás földrajzi területhez, a szaknyelv, a szleng és az argó társadalmi csoporthoz kötődik.",
+   "basis": "oneMinute[2]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Mikor jó a szóbeli felelet egy nyelvváltozatos melléklettel?",
+   "options": [
+    "Ha a fogalmakat a melléklet példáin mutatod be",
+    "Ha a mellékletet szó szerint felolvasod",
+    "Ha csak a definíciókat mondod el pontosan",
+    "Ha a mellékletet kihagyod, és saját példát hozol"
+   ],
+   "answer": 0,
+   "explain": "Az érettségi tipp szerint a felelet akkor jó, ha a fogalmakat a melléklet példáin mutatod be.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért nevezzük ugyanazt a fogalmat *ló*, *Pferd* és *horse* szóval?",
+   "options": [
+    "Mert a szó hasonlít a jelölt dologra",
+    "Mert a szó természetes tünete a dolognak",
+    "Mert a kapcsolatuk megállapodáson alapul",
+    "Mert mindhárom szó hangutánzó eredetű"
+   ],
+   "answer": 2,
+   "explain": "A nyelvi jel önkényes: a jelölő és a jelölt kapcsolata megállapodáson alapul, ezért nyelvenként más a hangalak.",
+   "basis": "concepts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mi a mai nyelvművelés jellemző szemlélete a lecke szerint?",
+   "options": [
+    "Tiltó, a hibák kijavítására épülő",
+    "Kizárólag az idegen szavak üldözése",
+    "Csak a nyelvjárások visszaszorítása",
+    "Tanácsadó, ismeretterjesztő jellegű"
+   ],
+   "answer": 3,
+   "explain": "A lecke szerint a mai nyelvművelés kevésbé tiltó-javító, inkább tanácsadó és ismeretterjesztő.",
+   "basis": "concepts[11]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mire figyelj, ha egy szleng szót köznyelvi megfelelővel kell átfogalmaznod?",
+   "options": [
+    "Legyen minél régiesebb a választott szó",
+    "Legyen azonos a jelentése és a szófaja is",
+    "Legyen idegen eredetű, hogy pontosabb",
+    "Legyen rövidebb, mint az eredeti szó"
+   ],
+   "answer": 1,
+   "explain": "A módszer szerint az átfogalmazásban köznyelvi megfelelőt adj, amely a jelentést és a szófajt is megtartja.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Mi a kontaktusjelenségek oka a módszer szerint egy kisebbségi helyzetben?",
+   "options": [
+    "A beszélők nem tanultak meg magyarul",
+    "A nyelvjárások elterjedése a régióban",
+    "A többségi nyelv a hivatal nyelve",
+    "A szleng hatása az iskolai nyelvre"
+   ],
+   "answer": 2,
+   "explain": "A módszer C) része szerint az ok az, hogy a többségi nyelv a hivatal és az oktatás nyelve.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Melyik nyelvváltozatba tartozik a *„A horog előkéje vékonyabb legyen, mint a főzsinór”* mondat?",
+   "options": [
+    "argó",
+    "nyelvjárás",
+    "szleng",
+    "hobbinyelv"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint a horgászáshoz kötődő szakszavak (előke, főzsinór) a hobbinyelvre jellemzők.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért index a sötét felhő az égen, amikor esőt jelez?",
+   "options": [
+    "Mert természetes, ok–okozati a kapcsolat",
+    "Mert külsőleg hasonlít az esőre",
+    "Mert közös megállapodáson alapul",
+    "Mert nyelvi jel, jelölővel és jelölttel"
+   ],
+   "answer": 0,
+   "explain": "A kidolgozott példa szerint a felhők az eső közeledtének tünetei, ez természetes, ok–okozati kapcsolat.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik állítás javítja helyesen a szleng és az argó összemosását?",
+   "options": [
+    "A szleng a bűnözők titkosító nyelve, az argó a fiataloké",
+    "Az argó titkosító nyelv volt, a szleng tágabb",
+    "A kettő ugyanaz, csak más korban nevezték így",
+    "Az argó szaknyelv, a szleng pedig nyelvjárás"
+   ],
+   "answer": 1,
+   "explain": "Az argó eredetileg a peremcsoportok titkosító nyelve, a szleng tágabb, főként fiatalok expresszív nyelve; sok argószó átkerült a szlengbe.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Mit jelent a kétnyelvűség a lecke meghatározása szerint?",
+   "options": [
+    "Két nyelv anyanyelvi szintű tudását",
+    "Egy nyelvjárás és a köznyelv ismeretét",
+    "Két nyelv mindennapi, váltakozó használatát",
+    "Egy idegen nyelv tanulását az iskolában"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a kétnyelvűség két nyelv mindennapi, váltakozó használatának képessége, a tudás szintjétől függetlenül.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Miben térnek el főként a csoportnyelvek (pl. szaknyelv, szleng) a köznyelvtől?",
+   "options": [
+    "a szókincsükben",
+    "a hangejtésükben",
+    "a ragozásukban",
+    "a mondatszerkezetükben"
+   ],
+   "answer": 0,
+   "explain": "Az összefoglalás szerint ezek a változatok főként szókincsükben térnek el; nyelvtanuk a köznyelvé.",
+   "basis": "summary[5]"
+  }
+ ]
+}

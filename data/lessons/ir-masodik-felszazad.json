@@ -1,0 +1,420 @@
+{
+  "id": "ir-masodik-felszazad",
+  "title": "A 20. század második fele: Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda",
+  "topic": "ir-t3",
+  "overview": {
+    "goal": "Áttekinted a 20. század második felének öt választható szerzőjét: Pilinszky János szakrális-tragikus lírájának, Weöres Sándor játékos és filozofikus formaművészetének, Nagy László mitikus-népi képvilágának, Örkény István groteszk prózájának és Szabó Magda lélektani regényeinek alapvonásait. Megtanulod, hogyan mutass be egy szerzőt egy-két jellemző mű lényegre törő értelmezésével.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** szerző–mű–szereplő–műfaj azonosítás (2024 májusában pl. Szeredás Emerenc mint *Az ajtó* szereplője, és egy Örkény-féle írói „üzenet” felismerése), verssor és vers összepárosítása (2025 októberében Nagy László *Ki viszi át a Szerelmet* című versének sorait kellett sorba rendezni).\n- **Írásbeli II.:** 2025 májusában a műértelmezés Örkény *Meddig él egy fa?* című novellája volt (ellenpontozó szerkezet, motívumok, elbeszélésmód); motívumos esszében Pilinszky *Négysoros* (este/éjszaka, 2024. október) és Weöres-versek is javasolt művek voltak.\n- **Szóbeli:** választható szerzőként egy-egy életmű-metszet (pl. Pilinszky és a 20. század botránya, Örkény groteszkje, Szabó Magda regényei).\n\nÖrkény drámáiról (pl. *Tóték*) lásd: [[ir-drama-magyar]].",
+    "prereq": [
+      "ir-lira-20"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "Újhold-nemzedék",
+      "def": "Az 1940-es évek második felében induló fiatal írók köre (pl. Pilinszky János, Nemes Nagy Ágnes, Szabó Magda), amely az *Újhold* folyóirat köré csoportosult. A Nyugat hagyományát folytatták, de a háború és a holokauszt utáni világ erkölcsi kérdéseivel szembesültek; 1949 után sokan közülük évekig nem publikálhattak."
+    },
+    {
+      "term": "tárgyias-szakrális líra (Pilinszky)",
+      "def": "Rendkívül tömör, a díszítést kerülő versbeszéd, amelyben a tárgyak, gesztusok (pl. szeg, vér, kenyér, rács) bibliai-szakrális jelentést kapnak. Pilinszky a koncentrációs táborok szenvedését a passió (Krisztus szenvedéstörténete) távlatában szemléli."
+    },
+    {
+      "term": "a láger mint „botrány”",
+      "def": "Pilinszky alapélménye: 1944–45-ben katonaként Németországba került, és látta a táborok foglyait (Harbach, Ravensbrück). Költészetében a tábor a 20. század erkölcsi katasztrófájának, a teremtett világ megsebzésének jelképe."
+    },
+    {
+      "term": "formaművészet, „gyermekvers” és filozófia (Weöres)",
+      "def": "Weöres Sándor költészete a játékos, zenei ritmusú gyermekversektől (*Bóbita*, 1955) a mitológiai-filozofikus nagy kompozíciókig terjed. Mesterien kezeli a legkülönbözőbb versformákat; a ritmus és a hangzás nála önálló jelentéshordozó."
+    },
+    {
+      "term": "szerepvers, álarcos költészet",
+      "def": "Olyan vers, amelyben a költő egy kitalált beszélő bőrébe bújik. Weöres *Psyché* (1972) című műve egy kitalált 19. századi költőnő verseit és életét teremti meg – a magyar irodalom egyik legnagyobb szabású szerepjátéka."
+    },
+    {
+      "term": "mitikus-népi képvilág (Nagy László)",
+      "def": "Nagy László verseiben a népköltészet (bolgár és magyar népdal, ráolvasás, ballada) elemei és a modern, burjánzó, szürrealisztikus képek ötvöződnek. A vers nála szinte ráolvasás vagy ima: a szépség és az emberi méltóság védelme a pusztulással szemben."
+    },
+    {
+      "term": "groteszk",
+      "def": "Az össze nem illő elemek (tragikus és komikus, félelmetes és nevetséges) együttes megjelenése, amely egyszerre nevettet és nyugtalanít. Örkény István prózájának és drámáinak alapvető minősége: a 20. század abszurditásait mutatja meg vele."
+    },
+    {
+      "term": "egyperces novella",
+      "def": "Örkény által teremtett rövidpróza-műfaj (*Egyperces novellák*, 1968): néhány soros vagy egy-két oldalas szöveg, amely a legkevesebb közléssel a legtöbbet akarja mondani; az olvasónak kell kiegészítenie, „megfejtenie”. Gyakran használ hivatalos szövegtípusokat (hirdetés, közlemény, levél) groteszk célra."
+    },
+    {
+      "term": "ellenpontozó szerkezet",
+      "def": "Két ellentétes elem (szereplő, helyzet, motívum) tudatos szembeállítása, amelyből a mű jelentése kirajzolódik. Örkény *Meddig él egy fa?* című novellájában pl. a halálos beteg idegen asszony és a gyermeket váró, életerős fiatal asszony áll szemben egymással."
+    },
+    {
+      "term": "lélektani regény (Szabó Magda)",
+      "def": "Olyan regény, amelynek középpontjában a szereplők belső világa, emlékei, bűntudata áll. Szabó Magda regényei gyakran első személyű vallomások, amelyekben az elbeszélő saját felelősségével néz szembe (*Az ajtó*, 1987)."
+    }
+  ],
+  "method": "**Így dolgozz a 20. század második felének szerzőivel:**\n\n1. **Helyezd el a korban.** 1945 után a háború és a holokauszt feldolgozása, majd 1948–49-től a kommunista diktatúra határozza meg az irodalmat. A „három T” (tiltott, tűrt, támogatott) rendszerében sok szerző évekig nem publikálhatott (Pilinszky, Weöres, Szabó Magda az 1950-es évek elején; Örkény 1956 után). Ezt a kontextust mindig említsd meg!\n2. **Válaszd szét a műnemeket és a látásmódokat:**\n   - **Pilinszky:** tragikus, szakrális, tömör líra – a szenvedés és a kegyelem;\n   - **Weöres:** játékos, zenei, filozofikus – a teljesség keresése, formák sokasága;\n   - **Nagy László:** mitikus-népi, látomásos líra – a szépség és a méltóság védelme;\n   - **Örkény:** groteszk, ironikus próza és dráma – a 20. századi ember abszurd helyzetei;\n   - **Szabó Magda:** lélektani-erkölcsi regény – emlékezés, bűn, felelősség.\n3. **Lírai műnél** keresd a kulcsképet (Pilinszkynél: szeg, rács, vér, kenyér; Nagy Lászlónál: szivárvány, ló, tűz), és nézd meg, hogyan épül rá a vers.\n4. **Rövidprózánál (egyperces, novella)** figyeld a szerkezetet (ellenpont, csattanó), a szövegtípust (hirdetés? közlemény?), az elbeszélő nézőpontját és azt, amit a szöveg *nem* mond ki.\n5. **Regénynél** azonosítsd az elbeszélőt (első személyű vallomás?), az időkezelést (visszatekintés), a fő konfliktust és a címadó motívumot.\n6. **Fogalmazz tézist**, pl. „Örkény *Meddig él egy fa?* című novellája a halál és az élet ellenpontozásával a túlélés reményét fogalmazza meg a háború idején.”\n\n**Ne idézz hosszan!** E szerzők művei nem közkincsek: az esszében is röviden, pontosan idézz, vagy foglald össze saját szavaiddal. Lásd: [[sz-muertelmezo-epika]], [[sz-muertelmezo-lira]].",
+  "examples": [
+    {
+      "title": "1. Örkény: Meddig él egy fa? – ellenpontozó szerkezet",
+      "task": "Mutasd be az ellenpontozás szerepét Örkény *Meddig él egy fa?* (1962) című novellájában! Mit jelent a fa motívuma?",
+      "solution": "**Helyzet:** a második világháború végén, a front közeledtekor egy idegen, divatjamúlt öltözetű, idősödő asszony érkezik egy faiskolás család házához. Csak a fiatal, gyermeket váró feleség van otthon. A látogató fát akar venni; kiderül, hogy halálos beteg.\n\n**Ellenpontok:**\n- **két asszony:** a beteg, magányos, a múlt tárgyaiba kapaszkodó idegen ↔ a kerek mozdulatú, életerős, gyermeket váró fiatal asszony;\n- **halál ↔ születés:** az egyik élete a végéhez közeledik, a másikban új élet fejlődik;\n- **háború, köd, sötétség ↔ a mindennapi munka, a gondoskodás rendje.**\n\n**A fa motívuma:** az idegen nem gyümölcsfát akar, hanem egy domb tetején álló, már nem átültethető fát vásárol meg – úgy, hogy az a helyén maradjon, és gondozzák. A fa a **túlélés, a folytatódás jelképe**: az asszony a saját halála után is élő valamihez akar tartozni. A címbeli kérdés („Meddig él egy fa?”) a mulandóság és a megmaradás kérdése.\n\n**Elbeszélésmód:** az elbeszélő szűkszavú, tárgyilagos, kevés belső nézőpontot ad; a lényeget gesztusok, tárgyak, párbeszédek sejtetik. Ez az örkényi takarékosság az olvasót bevonja a jelentésteremtésbe."
+    },
+    {
+      "title": "2. Pilinszky: Négysoros – a végletes magány",
+      "task": "Hogyan teremt Pilinszky a *Négysoros* című versben négy mondatból egységes jelentést? Milyen motívumok kötik a vers világát a szenvedéstörténethez?",
+      "solution": "A vers – ahogy címe is mondja – mindössze **négy sor**, és mind a négy önálló mondat. Első olvasásra a mondatok **nem kapcsolódnak** össze logikailag; az egységet a hangulat és a motívumok teremtik meg.\n\nA második sor („Plakátmagányban ázó éjjelek”) a **modern nagyvárosi ember magányát** sűríti egyetlen összetett szóba: a falragasz az eső áztatta, elhagyott, nyilvános tér képe. A versben megjelenő **szeg** és **vér** motívumai a **keresztre feszítést**, a nagycsütörtöki–nagypénteki szenvedést idézik meg.\n\n**Értelmezés:** a beszélő egyéni magánya így általános emberi léthelyzetté, sőt szakrális szenvedéssé tágul. Pilinszky jellegzetes eljárása ez: a mindennapi tárgyak (plakát, szeg) a passió jelképeivé lesznek.\n\n**Esszében:** az este/éjszaka motívumhoz (pl. Radnóti *Hetedik ecloga*, József Attila *Külvárosi éj*) – [[sz-temakifejto-motivum]]."
+    },
+    {
+      "title": "3. Szabó Magda: Az ajtó – vallomás és bűntudat",
+      "task": "Mutasd be röviden *Az ajtó* (1987) című regény alapkonfliktusát és címadó motívumát!",
+      "solution": "**Elbeszélő és szereplők:** a regény első személyű elbeszélője egy írónő, aki házvezetőnőt fogad; a házvezetőnő **Szeredás Emerenc**, egy idős, rendkívül erős akaratú, hallgatag, de végtelenül gondoskodó asszony.\n\n**Alapkonfliktus:** az értelmiségi írónő és az egyszerű, de saját szigorú erkölcsi rendje szerint élő Emerenc kapcsolata évtizedeken át alakul: bizalmatlanságból mély, anya–lány jellegű kötődés lesz. Emerenc azonban senkit nem enged be a lakásába: **ajtaja zárva** marad.\n\n**Az ajtó motívuma:** a zárt ajtó Emerenc magánszférájának, titkainak, méltóságának jelképe. Amikor Emerenc súlyosan megbetegszik, a segítségére sietők – az elbeszélő beleegyezésével – behatolnak a lakásba. A megmentésnek szánt tett Emerenc számára a legnagyobb megaláztatás: elveszti azt, ami életét értelmessé tette.\n\n**Értelmezés:** a regény **vallomás és önvád**: az elbeszélő utólag szembesül azzal, hogy jó szándéka árulássá vált. Kérdései erkölcsiek: szabad-e valakit a saját akarata ellenére „megmenteni”? Meddig tart a másik ember tisztelete?"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Az egyperces novellát egyszerű viccnek, anekdotának tekinteni.",
+      "fix": "Az egyperces **groteszk**: a nevetés mögött a 20. századi lét abszurditása, a hatalom, a háború, a bürokrácia kritikája áll. Mindig fogalmazd meg, mit *nem* mond ki a szöveg."
+    },
+    {
+      "mistake": "Pilinszkyt pusztán „vallásos költőnek” nevezni.",
+      "fix": "Pilinszky katolikus hite meghatározó, de költészete **a 20. század botrányával (a lágerekkel)** szembesülő, tragikus líra; a szakrális jelképek a szenvedés és a remény kérdését teszik fel, nem nyugtató válaszokat adnak."
+    },
+    {
+      "mistake": "Weöres Sándort csak gyermekköltőként bemutatni.",
+      "fix": "A gyermekversek (*Bóbita*, 1955) részben kényszerből születtek (az 1950-es évek elején verseit nem közölték), de Weöres filozofikus, mitológiai és formakísérletező nagy költő is (*Psyché*, 1972)."
+    },
+    {
+      "mistake": "Örkény *Tóték* című művét csak drámaként említeni.",
+      "fix": "A *Tóték* előbb **kisregény** (1964), majd **dráma** (1967) lett. A dráma elemzését lásd [[ir-drama-magyar]]."
+    },
+    {
+      "mistake": "Szabó Magda regényeit ifjúsági irodalomra szűkíteni.",
+      "fix": "Az *Abigél* (1970) valóban sokak kedvence, de Szabó Magda fő művei felnőtt lélektani regények (*Freskó*, 1958; *Pilátus*, 1963; *Az ajtó*, 1987). *Az ajtó* nemzetközi sikert is aratott (francia Femina-díj, 2003)."
+    },
+    {
+      "mistake": "Hosszan idézni ezektől a szerzőktől.",
+      "fix": "Műveik nem közkincsek: dolgozatban is legfeljebb rövid, pontos idézetet használj, és inkább saját szavaiddal értelmezz."
+    }
+  ],
+  "summary": [
+    "A 20. század második felének irodalmát a háború és a holokauszt feldolgozása, majd a kommunista diktatúra kulturális politikája (tiltás, tűrés, támogatás) határozta meg.",
+    "Pilinszky János (1921–1981) tömör, szakrális-tragikus lírájának alapélménye a láger; fő kötete a *Harmadnapon* (1959), benne az *Apokrif*.",
+    "Weöres Sándor (1913–1989) a forma és a játék mestere: a *Bóbita* (1955) gyermekverseitől a *Psyché* (1972) szerepjátékáig ível életműve.",
+    "Nagy László (1925–1978) népköltészetből táplálkozó, látomásos lírájának ars poeticája a *Ki viszi át a Szerelmet* (1957); fő műve a *Menyegző* (1964) is.",
+    "Örkény István (1912–1979) a groteszk mestere: *Egyperces novellák* (1968), *Tóték* (kisregény 1964, dráma 1967), *Macskajáték*.",
+    "Szabó Magda (1917–2007) lélektani regényeiben az emlékezés és az erkölcsi felelősség áll a középpontban; legismertebb műve *Az ajtó* (1987), főszereplője Szeredás Emerenc.",
+    "A követelmény szerint a választható szerzők listája egy hasonló jelentőségű szerzővel bővíthető – a szóbeli tételsor összeállításakor ezt a tanár/iskola dönti el."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik regény szereplője Szeredás Emerenc?",
+        "options": [
+          "Abigél",
+          "Az ajtó",
+          "Freskó",
+          "Tóték"
+        ],
+        "answer": 1,
+        "explain": "Szabó Magda *Az ajtó* (1987) című regényének főszereplője, a házvezetőnő."
+      },
+      {
+        "q": "Melyik Pilinszky-kötetben jelent meg az *Apokrif*?",
+        "options": [
+          "Trapéz és korlát",
+          "Kráter",
+          "Harmadnapon",
+          "Szálkák"
+        ],
+        "answer": 2,
+        "explain": "Az *Apokrif* a *Harmadnapon* (1959) kötet darabja; a kötetet a hatalom „pesszimistának” bélyegezte."
+      },
+      {
+        "q": "Ki írta a *Bóbita* című gyermekvers-kötetet?",
+        "options": [
+          "Nagy László",
+          "Pilinszky János",
+          "Szabó Lőrinc",
+          "Weöres Sándor"
+        ],
+        "answer": 3,
+        "explain": "Weöres Sándor *Bóbita* című kötete 1955-ben jelent meg."
+      },
+      {
+        "q": "Melyik vers Nagy László ars poeticája?",
+        "options": [
+          "Ki viszi át a Szerelmet",
+          "Négysoros",
+          "Psyché",
+          "Harbach 1944"
+        ],
+        "answer": 0,
+        "explain": "A *Ki viszi át a Szerelmet* (1957) Nagy László legismertebb verse, költői hitvallása."
+      },
+      {
+        "q": "Mi jellemzi leginkább az egyperces novellát?",
+        "options": [
+          "több száz oldalas, szereplőgazdag cselekmény",
+          "verses forma, kötött, rímes sorok",
+          "végletes tömörség, groteszk látásmód",
+          "gyerekeknek szóló, egyértelmű tanmese"
+        ],
+        "answer": 2,
+        "explain": "Örkény egypercesei a legkevesebb közléssel a legtöbbet akarják mondani; a groteszk a fő hatáseszközük, és az olvasónak kell kiegészítenie a szöveget."
+      },
+      {
+        "q": "Melyik élmény határozta meg Pilinszky költészetét?",
+        "options": [
+          "a párizsi tanulmányút élményei",
+          "a lágerek foglyainak látványa",
+          "a népi írók falujáró mozgalma",
+          "a bolgár népköltészet fordítása"
+        ],
+        "answer": 1,
+        "explain": "Pilinszky 1944-ben Németországba (Harbach) került, és látta a lágerek foglyait; ez költészete alapélménye lett. A bolgár népköltészetet Nagy László fordította."
+      },
+      {
+        "q": "Mit jelent a groteszk?",
+        "options": [
+          "magasztos, ünnepélyes hangvétel",
+          "a természet idilli, harmonikus ábrázolása",
+          "rímtelen, időmértékes verselés",
+          "tragikus és komikus elemek együttese"
+        ],
+        "answer": 3,
+        "explain": "A groteszk egyszerre nevettet és nyugtalanít; Örkény fő látásmódja."
+      },
+      {
+        "q": "Melyik állítás HAMIS Örkény Istvánra?",
+        "options": [
+          "Az *Abigél* című regény szerzője.",
+          "Budapesten született 1912-ben.",
+          "Munkaszolgálatos volt, majd hadifogságba esett.",
+          "A *Tóték* először kisregényként jelent meg."
+        ],
+        "answer": 0,
+        "explain": "Az *Abigél* (1970) Szabó Magda regénye. A többi állítás igaz Örkényre: 1912-ben Budapesten született, 1942-ben munkaszolgálatosként a frontra vitték, szovjet hadifogságba esett, a *Tóték* 1964-ben kisregényként jelent meg."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szerzőket a műveikkel és a műfajokkal!\nSzerzők: Pilinszky János, Weöres Sándor, Nagy László, Örkény István, Szabó Magda\nMűvek: *Az ajtó*, *Egyperces novellák*, *Apokrif*, *Ki viszi át a Szerelmet*, *Psyché*\nMűfajok: regény, rövidpróza-gyűjtemény, lírai költemény, ars poetica, verses szerepjáték (kitalált költőnő versei)",
+        "hints": [
+          "Az egyetlen regény egy debreceni születésű írónőé.",
+          "A szerepjáték egy 19. századi költőnőt teremt meg."
+        ],
+        "solution": "Pilinszky János – *Apokrif* – lírai költemény; Weöres Sándor – *Psyché* – verses szerepjáték; Nagy László – *Ki viszi át a Szerelmet* – ars poetica; Örkény István – *Egyperces novellák* – rövidpróza-gyűjtemény; Szabó Magda – *Az ajtó* – regény."
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? Javítsd ki a hamis állításokat!\na) Szabó Magda Debrecenben született.\nb) Nagy László Bulgáriában tanulva bolgár költészetet fordított.\nc) Pilinszky János *Harmadnapon* című kötete 1946-ban jelent meg.\nd) Weöres Sándor Kossuth-díjat kapott.\ne) Örkény István *Egyperces novellák* című kötete 1968-ban jelent meg.",
+        "hints": [
+          "Pilinszky első kötete a *Trapéz és korlát* volt.",
+          "Két dátumot hasonlíts össze: 1946 és 1959."
+        ],
+        "solution": "a) igaz; b) igaz (1949–1951 között élt Bulgáriában); c) **hamis** – a *Harmadnapon* 1959-ben jelent meg, 1946-ban az első kötet, a *Trapéz és korlát*; d) igaz (1970); e) igaz."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Írj 6–8 mondatos bemutatást Örkény István groteszk látásmódjáról! Térj ki életrajzi hátterére és legalább két művére!",
+        "hints": [
+          "Milyen történelmi tapasztalatai voltak (háború, hadifogság, 1956)?",
+          "Mit jelent, hogy a groteszk egyszerre nevettet és nyugtalanít?",
+          "Említs egy egypercest vagy a *Meddig él egy fa?* novellát és a *Tóték*at."
+        ],
+        "solution": "Örkény István (1912–1979) gyógyszerész- és vegyészmérnöki végzettséget szerzett, a második világháborúban munkaszolgálatosként a keleti frontra került, majd szovjet hadifogságba esett; 1946-ban tért haza (*Lágerek népe*, 1947). 1956 után évekig nem publikálhatott. A 20. század kiszámíthatatlan, kegyetlen történelmét átélve olyan látásmódot alakított ki, amely a tragikumot és a komikumot egyszerre mutatja: ez a **groteszk**. Az *Egyperces novellák* (1968) végletesen tömör szövegei hétköznapi szövegtípusokat (hirdetés, közlemény) töltenek meg abszurd tartalommal, és az olvasóra bízzák a megfejtést. A *Tóték* (kisregény 1964, dráma 1967) a háború idején egy falusi család megaláztatását mutatja be egy hatalmaskodó őrnagy vendégeskedése során – a nevetséges helyzetek mögött a hatalom és a kiszolgáltatottság tragédiája áll. A *Meddig él egy fa?* (1962) szűkszavú elbeszélésmódja szintén az örkényi takarékosság példája. Örkény groteszkje így a 20. századi ember abszurd helyzetének kifejezése."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Hasonlítsd össze 5–7 mondatban Pilinszky János és Weöres Sándor költői világát! Mi a különbség a két költő nyelvhasználatában és világlátásában?",
+        "hints": [
+          "Pilinszky: kevés szó, súlyos, szakrális tárgyak.",
+          "Weöres: zene, ritmus, játék, formák sokasága.",
+          "Mindketten nemzedéktársak, mindkettőjüket elhallgattatták az 50-es évek elején."
+        ],
+        "solution": "Pilinszky János és Weöres Sándor egyaránt a 20. század második felének meghatározó költői, és mindkettőjük pályáját megtörte az 1950-es évek elejének kultúrpolitikája. Pilinszky nyelve rendkívül **takarékos**, tömör: kevés, súlyos tárgy (szeg, rács, vér, kenyér) hordozza a jelentést, versei a lágerek szenvedését és a kegyelem lehetőségét szakrális távlatban szemlélik. Világlátása **tragikus**: a 20. század botrányával néz szembe. Weöres ezzel szemben a nyelv **zenei és játékos** lehetőségeit bontja ki: gyermekversei ritmusukkal hatnak, nagy kompozícióiban mitológiák és filozófiák sokaságát ötvözi, a *Psyché*ben pedig egy kitalált költőnő álarcát ölti fel. Weöres világlátása a **teljesség** keresése, amelyben a szenvedés is része egy nagyobb egésznek. Pilinszky tehát a csend és a szűkítés, Weöres a sokszínűség és a játék költője."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Műértelmező esszé-vázlat (rövidpróza):** Készíts vázlatot egy 500–800 szavas értelmezéshez Örkény István *Meddig él egy fa?* című novellájáról! Szempontok: a szerkezet (ellenpontozás), a motívumok jelentése (fa, köd, retikül, esernyő), az elbeszélésmód.",
+        "hints": [
+          "Gyűjtsd ki a két asszonyt jellemző részleteket két oszlopba!",
+          "Gondold végig: miért nem gyümölcsfát vesz a látogató? Miért kell a fának a helyén maradnia?",
+          "Az elbeszélő mennyit árul el a szereplők gondolataiból?"
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** Örkény a groteszk és a tömörség mestere; a novella (1962) a háború végének egyetlen délutánját mutatja be, kevés szereplővel.\n2. **Helyzet:** a front közeledik, köd és sötétség; egy idegen asszony fát akar venni egy faiskolában, ahol csak a fiatal feleség van otthon.\n3. **Ellenpontozó szerkezet:** idős, beteg, magányos ↔ fiatal, életerős, gyermeket vár; múlt (divatjamúlt ruha, régi tárgyak) ↔ jövő (születendő gyermek); halál ↔ élet.\n4. **Motívumok:**\n   - **retikül és tárgyai:** az elmúlt élet emlékei, amelyeket a látogató magával hord – a magány és a múltba kapaszkodás jele;\n   - **köd:** a bizonytalanság, a háború, a jövő láthatatlansága;\n   - **fa:** a megmaradás, a folytatódás jelképe – a látogató a saját halálán túl élő dolgot vásárol;\n   - **a címbeli kérdés:** mulandóság és megmaradás.\n5. **Elbeszélésmód:** szűkszavú, tárgyilagos elbeszélő; a belső folyamatokat gesztusok, párbeszédek, ismétlődő mozdulatok sejtetik; a lényeg kimondatlan marad.\n6. **Zárlat értelmezése:** a fiatal asszony könnyed munkája az élet folytonosságát mutatja a háború fenyegetése közepette.\n7. **Befejezés:** a novella a halál tudatában is a remény és a gondoskodás erejét fogalmazza meg; az örkényi takarékosság az olvasót teszi társszerzővé.\n\n*Értékelés szempontjai saját szavakkal:* a szerkezet bizonyítása szövegbeli példákkal; legalább három motívum jelentésének kifejtése; az elbeszélői nézőpont és a kihagyásos közlés bemutatása; világos, logikus felépítés. Lásd: [[sz-muertelmezo-epika]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**1945–1948:** rövid demokratikus átmenet; megjelennek az *Újhold* folyóirat fiatal szerzői (Pilinszky, Nemes Nagy Ágnes, Szabó Magda). **1948–49-től** a kommunista diktatúra a szocialista realizmust kéri számon; aki nem felelt meg, nem publikálhatott (pl. Szabó Magda 1949-es Baumgarten-díját még aznap visszavonták; Weöres verseit 1950–56 között nem közölték, műfordításból élt).\n\n**1956** után a megtorlás újabb hallgatásra kényszerített írókat (Örkény).\n\nAz **1960-as évektől** a „puha diktatúra” lazább kultúrpolitikája (tiltott – tűrt – támogatott) több teret engedett: ekkor jelentek meg Pilinszky, Weöres, Nagy László fő kötetei, Örkény egypercesei és drámái, Szabó Magda nagy regényei. Lásd: [[ir-lira-20]], [[ir-hataron-tul]], [[ir-kortars]].",
+    "career": "**Pilinszky János (1921–1981)** – Budapesten született és halt meg. 1944-ben behívták katonának; alakulatával Németországba, Harbachba került, ahol látta a táborok foglyait (Ravensbrück). Kötetek: *Trapéz és korlát* (1946), **Harmadnapon** (1959; benne az *Apokrif*), *Nagyvárosi ikonok*, *Szálkák* (1972), *Végkifejlet* (1974), *Kráter* (1975). Baumgarten-díj (1947), Kossuth-díj (1980). Angolra Ted Hughes fordította.\n\n**Weöres Sándor (1913–1989)** – Szombathelyen született, Budapesten halt meg. Már kamaszként felfigyelt rá Babits; a *Nyugat*ban 1932-től publikált. Pécsett tanult, disszertációja *A vers születése* (1939). Kötetek: *Hideg van* (1934), *A kő és az ember* (1935), *A teremtés dicsérete* (1938), **Bóbita** (1955), *A hallgatás tornya* (1956), *Tűzkút* (1964), **Psyché** (1972). Felesége Károlyi Amy költő. Kossuth-díj (1970). Verseire Kodály és Ligeti is komponált.\n\n**Nagy László (1925–1978)** – Felsőiszkázon született, Budapesten halt meg. Eredetileg grafikusnak készült. 1949–1951-ben Bulgáriában élt, bolgár népköltészetet fordított. Felesége (1952) Szécsi Margit költő. Művei: *Tűnj el fájás* (1949), *Gyöngyszoknya* (1953), *A deres majális* (1957), **Ki viszi át a Szerelmet** (1957), **Menyegző** (1964), *Himnusz minden időben* (1965), *Versben bujdosó* (1973). Kossuth-díj (1966).\n\n**Örkény István (1912–1979)** – Budapesten született és halt meg. Gyógyszerészi (1934), majd vegyészmérnöki (1940) végzettséget szerzett. 1942-ben munkaszolgálatosként a keleti frontra vitték, szovjet hadifogságba esett, 1946-ban tért haza (*Lágerek népe*, 1947). 1956 után publikációs tilalom; 1963-ig vegyészmérnökként dolgozott. Művei: *Tóték* (kisregény 1964, dráma 1967), *Macskajáték*, **Egyperces novellák** (1968), *Pisti a vérzivatarban* (1969), *Rózsakiállítás* (1977). Kossuth-díj (1973).\n\n**Szabó Magda (1917–2007)** – Debrecenben született. Magyar–latin szakos tanár (1940), Hódmezővásárhelyen tanított. Első kötetei versesek (*Bárány*, 1947; *Vissza az emberig*, 1949). 1949-ben Baumgarten-díjat kapott, de aznap visszavonták; évekig nem publikálhatott. Regényei: *Freskó* (1958), *Az őz* (1959), *Pilátus* (1963), *Tündér Lala* (1965), *Katalin utca* (1969), **Abigél** (1970), *Régimódi történet* (1977), **Az ajtó** (1987), *Für Elise* (2002). Kossuth-díj (1978); *Az ajtó* francia fordítása 2003-ban Femina-díjat kapott, angol fordítása 2015-ben a New York Times tíz legjobb könyve közé került.",
+    "interpretation": "**Pilinszky:** a láger mint a teremtés megsebzése; passió-motívumok (szeg, kereszt, vér); a végletes magány és a kegyelem lehetősége. Az *Apokrif* a tékozló fiú hazatérésének bibliai történetét és az apokaliptikus magányt fonja össze. A *Harbach 1944* a foglyok menetét látomásos képekben mutatja meg. A *Négysoros* négy mondatban sűríti az általános emberi magányt.\n\n**Weöres:** a ritmus és a hangzás önálló jelentése; a gyermekvers mint a nyelv játékos ősformája (*Bóbita*); szerepjáték és álarc (*Psyché*); a „teljesség” keresése, keleti filozófiák hatása (*A teljesség felé*). Esti-éjszakai versei (pl. *Buba éneke*, *Az éjszaka csodái*) motívumos esszében is felhasználhatók.\n\n**Nagy László:** a költő mint a szépség és a méltóság védelmezője; a *Ki viszi át a Szerelmet* kérdések láncolata, amely arra keres választ, ki menti át a jövőbe az értékeket – például: „Ki feszül föl a szivárványra?” (a 2025. októberi feladatlap egyik idézett sora). A *Menyegző* (1964) látomásos, nagy kompozíció.\n\n**Örkény:** groteszk; tömörség és kihagyás; hivatalos szövegtípusok kifordítása; a háború, a hatalom, a kiszolgáltatottság; az olvasó mint társszerző. Novelláiban (pl. *Meddig él egy fa?*) gyakori az ellenpontozás.\n\n**Szabó Magda:** első személyű vallomás; emlékezés és bűntudat; nők sorsa a 20. századi Magyarországon; erkölcsi kérdések (szeretet és tisztelet határa, *Az ajtó*); a felnőtté válás (*Abigél* – egy zárt leánynevelő intézet a háború idején).",
+    "motifs": [
+      "láger, szenvedés, passió",
+      "magány",
+      "szeg, kereszt, vér",
+      "játék, ritmus, gyermekség",
+      "szivárvány, szerelem, szépség",
+      "groteszk helyzet, abszurd",
+      "fa, megmaradás",
+      "ajtó, zártság, titok",
+      "emlékezés, bűntudat"
+    ],
+    "connections": "- **Radnóti Miklós** és a háborús líra ([[ir-lira-20]]): Pilinszky lágerversei a holokauszt lírai feldolgozásának folytatói.\n- **József Attila** ([[ir-jozsef-attila]]): Pilinszky *Négysoros*ának tömör, magányt sűrítő közlésmódja rokon vele.\n- **Babits Mihály** ([[ir-babits]]): Weöres pártfogója; a filozofikus-gondolati líra hagyománya.\n- **Népköltészet** ([[ir-hatarterulet]]): Nagy László balladás, ráolvasásszerű versei.\n- **Dráma:** Örkény *Tóték* és *Macskajáték* című drámái – [[ir-drama-magyar]].\n- **Világirodalom:** az abszurd és a groteszk európai hagyománya (Kafka) – [[ir-vilag-modern]].\n- **Motívumos esszé:** este/éjszaka (Pilinszky *Négysoros*, Weöres *Buba éneke*), magány (Örkény novellája) – [[sz-temakifejto-motivum]].",
+    "authors": [
+      "pilinszky-janos",
+      "weores-sandor",
+      "nagy-laszlo",
+      "orkeny-istvan",
+      "szabo-magda"
+    ],
+    "works": [
+      "pilinszky-janos--apokrif",
+      "pilinszky-janos--harbach-1944",
+      "pilinszky-janos--negysoros",
+      "weores-sandor--bobita",
+      "weores-sandor--psyche",
+      "nagy-laszlo--ki-viszi-at-a-szerelmet",
+      "nagy-laszlo--menyegzo",
+      "orkeny-istvan--egyperces-novellak",
+      "orkeny-istvan--meddig-el-egy-fa",
+      "szabo-magda--az-ajto",
+      "szabo-magda--abigel"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Pilinszky fő kötete és benne a főmű",
+      "back": "*Harmadnapon* (1959) – benne az *Apokrif*"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Pilinszky alapélménye",
+      "back": "1944–45: katonaként Németországban (Harbach) látta a lágerek foglyait – a láger mint a 20. század botránya"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Weöres Sándor gyermekvers-kötete",
+      "back": "*Bóbita* (1955)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Psyché* (1972) – mi ez?",
+      "back": "Weöres verses szerepjátéka: egy kitalált 19. századi költőnő versei és élete"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Nagy László ars poeticája",
+      "back": "*Ki viszi át a Szerelmet* (1957) – kérdések láncolata az értékek átmentéséről"
+    },
+    {
+      "kind": "fogalom",
+      "front": "groteszk",
+      "back": "Tragikus és komikus, félelmetes és nevetséges együtt – egyszerre nevettet és nyugtalanít (Örkény)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Egyperces novellák* – év, jellemző",
+      "back": "1968; végletes tömörség, groteszk, hétköznapi szövegtípusok kifordítása, az olvasó „megfejti”"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Tóték* – két változat",
+      "back": "Kisregény (1964), dráma (1967) – Örkény István"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Meddig él egy fa?* – szerkezet",
+      "back": "Örkény novellája (1962): ellenpontozás – haldokló idegen asszony ↔ gyermeket váró fiatal asszony; a fa a megmaradás jelképe"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Szeredás Emerenc",
+      "back": "Szabó Magda *Az ajtó* (1987) című regényének főszereplője, házvezetőnő"
+    },
+    {
+      "kind": "korszak",
+      "front": "„Három T” a Kádár-korban",
+      "back": "Tiltott, tűrt, támogatott – a kultúrpolitika kategóriái, amelyek eldöntötték, mi jelenhet meg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "János Pilinszky – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Pilinszky"
+    },
+    {
+      "title": "Sándor Weöres – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_We%C3%B6res"
+    },
+    {
+      "title": "Weöres Sándor – Magyar irodalom arcképcsarnoka (MEK)",
+      "url": "https://mek.oszk.hu/01100/01149/html/weores.htm"
+    },
+    {
+      "title": "László Nagy (poet) – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Nagy_(poet)"
+    },
+    {
+      "title": "István Örkény – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_%C3%96rk%C3%A9ny"
+    },
+    {
+      "title": "P. Müller Péter: A groteszk dramaturgiája (MEK)",
+      "url": "https://www.mek.oszk.hu/07200/07211/07211.pdf"
+    },
+    {
+      "title": "Magda Szabó – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Magda_Szab%C3%B3"
+    },
+    {
+      "title": "György Aczél – Wikipedia (a „három T”: tiltott, tűrt, támogatott)",
+      "url": "https://en.wikipedia.org/wiki/Gy%C3%B6rgy_Acz%C3%A9l"
+    }
+  ],
+  "unverified": [
+    "Az *Újhold* folyóirat és nemzedékének jellemzése (Pilinszky, Nemes Nagy Ágnes, Szabó Magda) saját ismereten alapul, webes forrással nem ellenőriztem.",
+    "A *Psyché* kitalált költőnőjének részletei (név, életévek) nincsenek a leckében; a „kitalált 19. századi költőnő” megfogalmazás saját ismereten alapul.",
+    "Az *Apokrif*, a *Harbach 1944* és a *Négysoros* keletkezési éve nem szerepel (nem ellenőriztem); a *Négysoros* idézett sora és motívumai a 2024. októberi hivatalos útmutatóból származnak.",
+    "*Az ajtó* és az *Abigél* tartalmi összefoglalója emlékezetből készült (a betegség, az ajtó feltörése, a leánynevelő intézet); közlés előtt ellenőrizendő.",
+    "A *Tóték* cselekményének összefoglalása (őrnagy vendégeskedése egy falusi családnál) saját ismereten alapul.",
+    "A *Macskajáték* évszáma szándékosan nem szerepel (az angol Wikipédia 1966-ot ad, de a kisregény és a dráma éve eltérhet).",
+    "Szabó Magda halálának helye ellentmondásos a forrásban (Kerepes vagy Debrecen), ezért a leckében nem szerepel."
+  ],
+  "minutes": 40,
+  "oneMinute": [
+    "1945 után a háború és a holokauszt feldolgozása, majd a diktatúra kultúrpolitikája (tiltás, tűrés, támogatás) határozta meg az irodalmat.",
+    "Pilinszky János tömör, szakrális-tragikus lírájának alapélménye a láger (*Harmadnapon*, 1959; benne az *Apokrif*).",
+    "Weöres Sándor a forma és a játék mestere (*Bóbita*, 1955; *Psyché*, 1972); Nagy László ars poeticája a *Ki viszi át a Szerelmet* (1957).",
+    "Örkény István a groteszk mestere (*Egyperces novellák*, 1968; *Tóték*).",
+    "Szabó Magda lélektani regényeiben az emlékezés és a felelősség áll középpontban (*Az ajtó*, 1987)."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–mű–szereplő azonosítás (pl. Szeredás Emerenc – *Az ajtó*), verssorok felismerése (*Ki viszi át a Szerelmet*).\n- **Írásbeli II.:** novellaértelmezés (*Meddig él egy fa?* – ellenpontozás), motívumos esszé (*Négysoros* – magány, éjszaka)."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Öt szerző, egy-egy kulcsmű",
+      "text": "- Pilinszky János: *Harmadnapon* (1959)\n- Weöres Sándor: *Bóbita* (1955), *Psyché* (1972)\n- Nagy László: *Ki viszi át a Szerelmet* (1957)\n- Örkény István: *Egyperces novellák* (1968)\n- Szabó Magda: *Az ajtó* (1987)"
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Így fejts meg egy egypercest",
+      "text": "Nézd meg a szövegtípust (hirdetés? közlemény?), a szerkezetet (ellenpont, csattanó), és fogalmazd meg, mit *nem* mond ki a szöveg. Idézni csak röviden szabad: ezek a művek nem közkincsek."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: „ez csak egy vicc”",
+      "text": "Az egyperces nem anekdota: a nevetés mögött a 20. századi lét abszurditása, a hatalom, a háború, a bürokrácia kritikája áll."
+    }
+  ]
+}

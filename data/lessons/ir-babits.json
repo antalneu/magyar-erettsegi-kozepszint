@@ -1,0 +1,435 @@
+{
+  "id": "ir-babits",
+  "title": "Babits Mihály",
+  "topic": "ir-t1",
+  "overview": {
+    "goal": "Megismered Babits Mihály pályáját a gondolati-filozofikus indulástól a háborúellenes verseken át a kései prófétai szerepig; megtanulod 8 kulcsmű értelmezési szempontjait, és különösen azt, hogyan változik Babits ars poeticája (költői hitvallása) az életműben.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** szerző–cím–műfaj–téma párosítás (pl. *A lírikus epilógja* mint ars poetica, *Jónás könyve* mint elbeszélő költemény), igaz–hamis állítások (vigyázz: Jónás története **ószövetségi**!), Dante-fordító szerepe.\n- **Írásbeli II.:** 2024 májusában a témakifejtő feladat éppen Babits ars poeticáinak alakulása volt; műértelmezésre is kaphatsz Babits-verset (2026 októberében pl. az *Alkonyi prológus* volt a feladat). Motívumos esszében az este/éjszaka témához az *Esti kérdés* kötelező darab.\n- **Szóbeli:** kötelező szerzőként életmű-tétel (pl. ars poeticák, háborúellenes líra, *Jónás könyve*), memoriterrel.",
+    "prereq": [
+      "ir-ady",
+      "ir-nyugat"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "poeta doctus (tudós költő)",
+      "def": "Olyan költő, akinek műveit széles filozófiai, irodalmi és klasszika-filológiai műveltség hatja át. Babits a magyar irodalom tipikus poeta doctusa: verseiben antik, bibliai, filozófiai utalások sűrűsödnek, és jelentős fordító, esszéíró is volt."
+    },
+    {
+      "term": "ars poetica",
+      "def": "Költői hitvallás: a költő szerepéről, a költészet feladatáról szóló vers. Babitsnál az ars poetica az egész pályán át változik: *In Horatium* (új, soha nem hallott versek programja) → *A lírikus epilógja* (az énbe zártság kudarca) → *Cigány a siralomházban* (pályaösszegzés) → *Jónás könyve*, *Jónás imája* (prófétai küldetés)."
+    },
+    {
+      "term": "gondolati (filozófiai) líra",
+      "def": "Olyan vers, amelynek középpontjában nem elsősorban érzelem, hanem elvont kérdés áll (lét, idő, megismerés, halál). Babits fő műfaja; tipikus példa az *Esti kérdés*."
+    },
+    {
+      "term": "énbe zártság (szolipszizmus)",
+      "def": "Filozófiai gondolat: az ember csak a saját tudatát ismerheti biztosan, a külvilágot nem. *A lírikus epilógja* ezt a költői helyzetet fogalmazza meg: a lírikus mindent meg akarna énekelni, de mindig csak önmagáig jut (a vers képe szerint „vak dióként” zárva önmagába)."
+    },
+    {
+      "term": "keretversek (prológus – epilógus)",
+      "def": "A kötet elejére és végére helyezett, egymásnak felelő versek. A *Levelek Iris koszorújából* (1909) prológusa az *In Horatium*, epilógusa *A lírikus epilógja*: a nyitóvers vállalását a záróvers kudarcként értékeli."
+    },
+    {
+      "term": "háborúellenes (pacifista) líra",
+      "def": "Az első világháború idején Babits a békevágy és az emberség hangját szólaltatta meg (*Húsvét előtt*, 1916; *Fortissimo*, 1917). A *Fortissimo* miatt istenkáromlás (vallás elleni vétség) vádjával eljárás indult ellene."
+    },
+    {
+      "term": "prófétai költőszerep",
+      "def": "A költő mint egy magasabb erkölcsi rend (Isten) hírnöke, aki akkor is kötelességből szól, ha nem akar. Babits kései pályáján ez a szerep válik meghatározóvá: *Mint különös hírmondó…* (1930), *Jónás könyve* (1937–38), *Jónás imája* (1939)."
+    },
+    {
+      "term": "elbeszélő költemény",
+      "def": "Verses epikai mű, amely történetet mond el, de lírai elemeket is tartalmaz. A *Jónás könyve* négy részből álló elbeszélő költemény, amely a bibliai történet mögé rejtett szellemi önéletrajz (önvallomás)."
+    },
+    {
+      "term": "„írástudók árulása”",
+      "def": "Babits esszéjének címe (Julien Benda francia gondolkodó nyomán): az a helyzet, amikor az értelmiségi a politikai indulatok szolgálatába áll, ahelyett hogy az örök erkölcsi értékeket védené. A *Jónás könyve* híres sora ugyanezt a felelősséget fogalmazza meg: „vétkesek közt cinkos aki néma”."
+    },
+    {
+      "term": "Nyugat-szerkesztő, Baumgarten-kurátor",
+      "def": "Babits a *Nyugat* főmunkatársa, 1929-től főszerkesztője volt, 1927-től a Baumgarten-alapítvány kurátoraként a díjak odaítéléséről is döntött – a két világháború közötti irodalmi élet legtekintélyesebb alakja lett. Lásd: [[ir-nyugat]]."
+    }
+  ],
+  "method": "**Így dolgozz egy Babits-művel:**\n\n1. **Helyezd el a pályaszakaszban.** Babits pályáját érdemes három nagy szakaszra bontani:\n   - **korai, „elefántcsonttornyos” szakasz** (1909–1914): klasszicizáló, filozofikus, formaművész költő, aki elhatárolódik a tömegtől (*In Horatium*, *A lírikus epilógja*, *Esti kérdés*);\n   - **a háború évei** (1914–1918): kilép a magányból, a béke és az emberség szószólója (*Húsvét előtt*, *Fortissimo*);\n   - **kései szakasz** (1920-as évektől): erkölcsi felelősség, értékőrzés, betegség és halálközelség, prófétai szerep (*Cigány a siralomházban*, *Jónás könyve*, *Jónás imája*).\n2. **Keresd meg a gondolati kérdést.** Babits verseinek szinte mindig van egy filozófiai alapkérdése (Mi a költő feladata? Mi a lét értelme? Szabad-e hallgatni?). Fogalmazd meg egy kérdő mondatban.\n3. **Figyeld a beszélő helyzetét és a megszólalás módját.** Egyes szám 1. személy (vallomás), önmegszólítás (2. személy, belső vita), vagy 3. személyű elbeszélés (Jónás könyve)? A beszédmód változása az ars poetica változását is jelzi: a *Jónás könyve* még harmadik személyben mesél, a *Jónás imája* már első személyben vállalja a próféta szerepét.\n4. **Elemezd a formát.** Babits mestere a kötött formáknak (antik versformák, szonett, rímes jambikus sorok); a forma gyakran a jelentést hordozza (pl. az *Esti kérdés* hosszan hömpölygő mondatai az elmélkedés folyamatát mintázzák).\n5. **Keress kulturális utalást.** Antik (Horatius, Hérakleitosz), bibliai (Jónás, Húsvét), Dante – ezek nélkül a vers fele elvész. Lásd: [[ir-antik-biblia]].\n6. **Kösd a korhoz.** Nyugat, első világháború, a 30-as évek diktatúrái és háborús veszélye; a betegség (gégerák, 1938-as műtét).\n7. **Fogalmazz tézist**, pl. „A *Jónás könyve* a prófétai feladat elől menekülő, majd azt vállaló ember története, amely Babits saját költői felelősségvállalásának vallomása.”\n\n**Esszében (ars poetica-tétel):** legalább három különböző pályaszakaszból válassz művet, és mutasd meg a *változást* (ne csak sorold egymás után a verseket!). Lásd: [[sz-temakifejto-eletmu]].",
+  "examples": [
+    {
+      "title": "1. Párverselemzés: In Horatium – A lírikus epilógja",
+      "task": "Miért nevezhetjük az *In Horatium* és *A lírikus epilógja* című verseket párverseknek? Mi a különbség a két ars poetica között?",
+      "solution": "Mindkét vers a *Levelek Iris koszorújából* (1909) kötet része: az **In Horatium** (1904) a kötet **prológusa**, **A lírikus epilógja** (1903) az **epilógusa**. Így keretbe foglalják a kötetet, és mindkettő **ars poetica**.\n\n- Az **In Horatium** derűs, magabiztos program: Horatius mérsékletre intő életbölcsességével szemben a lírai én a folytonos változást és a soha nem elégedést vállalja; új, sosem hallott verseket akar írni. Magát a múzsák papjának tekinti, a „tömeget” kizárja közönségéből.\n- **A lírikus epilógja** ezzel szemben panaszos hangú: a költő a „mindenséget” akarná versbe foglalni, de csak önmagáig jut el – az énbe zártság börtönéből nincs kiút.\n\n> Csak én birok versemnek hőse lenni,\n> első s utolsó mindenik dalomban:\n> a mindenséget vágyom versbe venni,\n> de még tovább magamnál nem jutottam.\n— Babits Mihály: A lírikus epilógja (1903)\n\n**Összegzés:** a nyitóvers vállalását a záróvers kudarcként értékeli – a kötet így maga is egy gondolati ív."
+    },
+    {
+      "title": "2. Gondolati vers: Esti kérdés",
+      "task": "Mutasd be az *Esti kérdés* gondolatmenetét! Hogyan kapcsolódik össze benne az este képe és a létkérdés?",
+      "solution": "A vers (1909; kötetben: *Herceg, hátha megjön a tél is!*, 1911) **egy esti szemlélődéssel indul**: az este lágy fátyolként borul a világra, a táj elcsendesedik, a lírai én elmélkedni kezd. Az este itt a **befelé fordulás, az elmélkedés napszaka**.\n\nA vers második felében a szemlélődés **egyre nagyobb, megválaszolhatatlan kérdésekbe** fordul: mi célja van a természet körforgásának, az emberi életnek, a csillagoknak? A kérdések halmozása a végtelen felé tágítja a verset.\n\n> miért nő a fű, hogyha majd leszárad?\n> miért szárad le, hogyha újra nő?\n— Babits Mihály: Esti kérdés (1909)\n\nA kérdés **paradoxonra** épül: a lét körforgás, de célja nem látható. A vers nem ad választ – ez a modern ember létbizonytalanságának kifejezése. **Motívumos esszében** az este/éjszaka-témához ez az egyik legjobb példa (vö. Ady, József Attila – [[sz-temakifejto-motivum]])."
+    },
+    {
+      "title": "3. A próféta szerepe: Jónás könyve",
+      "task": "Foglald össze a *Jónás könyve* cselekményét 5–6 mondatban, és mondd meg, miért nevezik szellemi önéletrajznak!",
+      "solution": "**Cselekmény:** Az Úr megparancsolja Jónásnak, hogy menjen Ninivébe, és hirdesse a bűnös város pusztulását. Jónás megijed, és hajóra szállva elmenekül; a tengeren vihar támad, a hajósok a tengerbe vetik, és egy nagy hal (cethal) nyeli el. A hal gyomrából megtérve Jónás elmegy Ninivébe, ott azonban kinevetik, gúnyolják. Az Úr végül nem pusztítja el a várost, Jónás ezért haragszik; Isten egy elszáradó tök példáján tanítja meg türelemre és irgalomra.\n\n**Szellemi önéletrajz:** a bibliai (**ószövetségi**) történet mögött Babits saját dilemmája áll: a 30-as évek erőszakos, háborúba sodródó világában kötelessége-e a költőnek megszólalni? A mű 1937–38-ban született, a gégeműtét idején; Babits a feladat elől menekülő, gyarló Jónásban önmagát is ábrázolja – öniróniával. A kulcsgondolat:\n\n> mert vétkesek közt cinkos aki néma.\n— Babits Mihály: Jónás könyve, Harmadik rész (1938)\n\nA mű négy részből álló **elbeszélő költemény**, páros rímű sorokban; a narrátor harmadik személyben mesél, a személyes vallomást a *Jónás imája* (1939) mondja ki első személyben."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A Jónás-történetet az Újszövetséghez sorolni.",
+      "fix": "Jónás próféta könyve az **Ószövetség** része (a 2025. májusi feladatlap is erre a hibára épített egy igaz–hamis állítást)."
+    },
+    {
+      "mistake": "Az ars poeticákat egymás után felsorolni, változás nélkül.",
+      "fix": "A Babits-tétel lényege a **fejlődés**: elefántcsonttorony (*In Horatium*) → kudarc (*A lírikus epilógja*) → közösségi felelősség (háborús versek) → prófétai küldetés (*Jónás könyve*, *Jónás imája*)."
+    },
+    {
+      "mistake": "Az *In Horatium* és *A lírikus epilógja* helyét felcserélni a kötetben.",
+      "fix": "*In Horatium* = nyitóvers (prológus), *A lírikus epilógja* = záróvers (epilógus) a *Levelek Iris koszorújából* (1909) kötetben – a cím is segít: „epilógus” = utószó."
+    },
+    {
+      "mistake": "Babitsot csak „hideg, érthetetlen” formaművésznek beállítani.",
+      "fix": "A korai versek valóban intellektuálisak, de a háborútól kezdve Babits erkölcsi és közösségi kérdésekben is megszólal, a kései versek pedig mélyen személyesek."
+    },
+    {
+      "mistake": "A *Jónás könyve* és a *Jónás imája* összekeverése.",
+      "fix": "*Jónás könyve* (1937–38): négyrészes elbeszélő költemény, 3. személyű elbeszélés. *Jónás imája* (1939): rövid lírai vers, első személyű ima-vallomás, a prófétaszerep teljes vállalása."
+    },
+    {
+      "mistake": "Babits fordítói munkáját kihagyni a pályaképből.",
+      "fix": "Legalább egy mondat: Dante *Isteni színjáték*át ő fordította le (*Pokol* 1913, *Purgatórium* 1920, *Paradicsom* 1923) – ez a feladatlapokon is előfordul."
+    }
+  ],
+  "summary": [
+    "Babits Mihály (Szekszárd, 1883 – Budapest, 1941) a Nyugat első nemzedékének vezető költője, a magyar irodalom poeta doctusa; 1929-től a Nyugat főszerkesztője.",
+    "Első kötete, a *Levelek Iris koszorújából* (1909) keretverseiben két ars poetica áll szemben: az *In Horatium* derűs programja és *A lírikus epilógja* énbe zártságot panaszoló kudarcélménye.",
+    "Az *Esti kérdés* (1909) a gondolati líra csúcsa: az esti szemlélődésből a lét értelmére vonatkozó, megválaszolhatatlan kérdések nőnek ki.",
+    "Az első világháború alatt a béke és emberség szószólója lett (*Húsvét előtt*, 1916; *Fortissimo*, 1917).",
+    "Kései ars poeticáiban (*Cigány a siralomházban*, *Mint különös hírmondó…*, *Csak posta voltál*) az értékőrzés és a közvetítő, majd prófétai szerep kerül előtérbe.",
+    "A *Jónás könyve* (1937–38) ószövetségi történetbe rejtett szellemi önéletrajz: az értelmiség felelőssége a hallgatás és a megszólalás között; a *Jónás imája* (1939) már a prófétaszerep teljes vállalása.",
+    "Prózaíróként a *Halálfiai* (1927) és a *Timár Virgil fia* (1922) szerzője, fordítóként Dante *Isteni színjáték*ának magyar tolmácsolója.",
+    "Kései éveit a gégerák árnyékolta be: az 1938-as műtét után csak beszélgetőfüzeteken keresztül tudott érintkezni környezetével."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Melyik vers a *Levelek Iris koszorújából* (1909) kötet prológusa?",
+        "options": [
+          "In Horatium",
+          "A lírikus epilógja",
+          "Esti kérdés",
+          "Fortissimo"
+        ],
+        "answer": 0,
+        "explain": "Az *In Horatium* (1904) nyitja, *A lírikus epilógja* zárja a kötetet; a kettő egymásnak felelő párvers."
+      },
+      {
+        "q": "Melyik az a gondolat, amelyet *A lírikus epilógja* panaszol el?",
+        "options": [
+          "a háború embertelenségét és értelmetlenségét",
+          "a beteljesületlen szerelem fájdalmát, elmúlását",
+          "a magyar vidék elmaradottságát, sivárságát",
+          "hogy a költő nem tud kilépni saját énjéből"
+        ],
+        "answer": 3,
+        "explain": "A vers az énbe zártság (szolipszizmus) problémája: a lírikus a mindenséget akarná versbe venni, de csak önmagáig jut."
+      },
+      {
+        "q": "Melyik állítás HAMIS a *Jónás könyve* című műre?",
+        "options": [
+          "Négy részre tagolt, verses elbeszélő költemény.",
+          "1937–38-ban, a pálya kései szakaszában született.",
+          "Újszövetségi, evangéliumi történetet dolgoz fel.",
+          "Babits szellemi önéletrajzaként is olvasható."
+        ],
+        "answer": 2,
+        "explain": "Jónás próféta könyve az Ószövetség része – ez gyakori csapda a feladatlapokon."
+      },
+      {
+        "q": "Melyik verse miatt indult Babits ellen vallás elleni vétség miatt eljárás 1917-ben?",
+        "options": [
+          "Húsvét előtt",
+          "Fortissimo",
+          "Esti kérdés",
+          "Cigány a siralomházban"
+        ],
+        "answer": 1,
+        "explain": "A *Fortissimo* a háború közönyében „alvó” Istent szólítja fel, hogy ébredjen fel – ezt istenkáromlásnak tekintették."
+      },
+      {
+        "q": "Melyik művet fordította le Babits teljes egészében magyarra?",
+        "options": [
+          "Homérosz: Odüsszeia",
+          "Goethe: Faust",
+          "Shakespeare: Hamlet",
+          "Dante: Isteni színjáték"
+        ],
+        "answer": 3,
+        "explain": "A *Pokol* 1913-ban, a *Purgatórium* 1920-ban, a *Paradicsom* 1923-ban jelent meg Babits fordításában."
+      },
+      {
+        "q": "Mi Babits szerepe a *Nyugat* történetében?",
+        "options": [
+          "főmunkatárs, majd 1929-től a lap főszerkesztője",
+          "egyedül alapította a lapot 1908-ban, és vezette",
+          "egyetlen alkalommal publikált benne, később nem",
+          "a lap ellenfeleként a Napkelet szerkesztője volt"
+        ],
+        "answer": 0,
+        "explain": "Babits az első nemzedék tagja volt, 1929-től főszerkesztő; halála (1941) után a lap megszűnt."
+      },
+      {
+        "q": "Melyik verssor az *Esti kérdés* paradoxonát fogalmazza meg?",
+        "options": [
+          "„vétkesek közt cinkos aki néma”",
+          "„miért nő a fű, hogyha majd leszárad?”",
+          "„Csak én birok versemnek hőse lenni”",
+          "„Van már kenyerem, borom is van”"
+        ],
+        "answer": 1,
+        "explain": "A fű növése és elszáradása a lét céltalannak látszó körforgását fejezi ki. A „vétkesek közt cinkos…” a *Jónás könyvé*ből, a „Csak én birok…” *A lírikus epilógjá*ból, a „Van már kenyerem…” Kosztolányi *Boldog, szomorú dal*ából való."
+      },
+      {
+        "q": "Mi a *Jónás imája* (1939) újdonsága a *Jónás könyvé*hez képest?",
+        "options": [
+          "prózában, nem kötött versformában íródott",
+          "Jónás itt végleg elutasítja a küldetést",
+          "első személyben vállalja a prófétaszerepet",
+          "szerelmes vers, a hitvesi szerelem dicsérete"
+        ],
+        "answer": 2,
+        "explain": "A *Jónás könyve* még harmadik személyben beszéli el a történetet; a *Jónás imája* a teljes azonosulás, az ima-vallomás."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a műveket a megadott évszámokkal és műfajokkal! Művek: *In Horatium*, *Esti kérdés*, *Húsvét előtt*, *Jónás könyve*. Évszámok: 1904, 1909, 1916, 1937–38. Műfajok: gondolati költemény, ars poetica, elbeszélő költemény, háborúellenes vers.",
+        "hints": [
+          "A legkorábbi a kötet prológusa.",
+          "A háborúellenes vers a világháború közepén született, a Zeneakadémián olvasta fel a költő."
+        ],
+        "solution": "*In Horatium* – 1904 – ars poetica; *Esti kérdés* – 1909 – gondolati költemény; *Húsvét előtt* – 1916 – háborúellenes vers; *Jónás könyve* – 1937–38 – elbeszélő költemény."
+      },
+      {
+        "level": "alap",
+        "prompt": "Igaz vagy hamis? Javítsd ki a hamis állításokat!\na) Babits Szekszárdon született.\nb) A *Halálfiai* Babits verseskötete.\nc) Babits 1929-től a *Nyugat* főszerkesztője volt.\nd) Babits Dante *Isteni színjáték*át fordította le.\ne) Babits 1937-ben, Balatonszárszón halt meg.",
+        "hints": [
+          "Egy regénycím is elrejtőzött a listában.",
+          "Az egyik életrajzi adat egy másik kötelező szerzőé."
+        ],
+        "solution": "a) igaz; b) **hamis** – a *Halálfiai* (1927) regény; c) igaz; d) igaz; e) **hamis** – Babits 1941-ben, Budapesten halt meg (1937-ben Balatonszárszón József Attila halt meg)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mutasd be 6–8 mondatban, hogyan változik a költő szerepe Babits háborús verseiben az *In Horatium* elefántcsonttornyos magatartásához képest!",
+        "hints": [
+          "Kikhez szól az *In Horatium*, és kiket zár ki?",
+          "Kiért, kinek a nevében szól a *Húsvét előtt* és a *Fortissimo*?",
+          "Gondolj a következményekre: vád, eljárás."
+        ],
+        "solution": "Az *In Horatium* (1904) beszélője a választott kevesekhez szól, a „tömeget” kizárja közönségéből; a költészet számára a szépség és az újdonság szolgálata, a magányos, kiválasztott alkotó helyzete. A világháború alatt ez gyökeresen megváltozik. A *Húsvét előtt* (1916) nyilvános fellépés: Babits a Zeneakadémián olvasta fel, és a béke vágyát szólaltatta meg a háborúba fáradt közösség nevében. A *Fortissimo* (1917) még élesebb: a költő a közönyös, „alvó” Istent szólítja fel, hogy ébredjen fel, és vessen véget a pusztulásnak; emiatt vallás elleni vétség vádjával eljárás indult ellene. A költő tehát kilép az elefántcsonttoronyból, és az emberség, a béke szószólója lesz – vállalva a kockázatot is. Ez az erkölcsi felelősség később a *Jónás könyvé*ben teljesedik ki."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Értelmezd a „vétkesek közt cinkos aki néma” sort a *Jónás könyve* és Babits kora (1937–38) összefüggésében! Írj 5–7 mondatot!",
+        "hints": [
+          "Mit jelent a „cinkos” szó? Ki a „néma”?",
+          "Milyen politikai helyzet volt Európában 1938-ban?",
+          "Hogyan viselkedik Jónás a történet elején?"
+        ],
+        "solution": "A sor azt állítja, hogy aki tud a bűnről, de hallgat, maga is bűnrészes (cinkos) lesz. A műben ez Jónás történetéhez kötődik: Jónás először elmenekül a küldetés elől, vagyis „néma” akar maradni, de nem bújhat ki a felelősség alól. Babits a 30-as évek végén írta a művet, amikor Európában a diktatúrák és a háborús készülődés fenyegettek, Magyarországon is erősödött a szélsőséges politika. A sor így az értelmiség – és a költő – felelősségéről szól: a gonosszal szemben nem lehet semleges maradni. Különösen megrendítő, hogy Babits ekkor a gégeműtét miatt fizikailag is elvesztette a hangját: a „néma” szó a saját helyzetére is utal. A gondolat Babits esszéjével, *Az írástudók árulásá*val is rokon."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (10–12 vázlatpontban):** Mutasd be Babits Mihály ars poeticájának alakulását legalább három különböző pályaszakaszból származó mű alapján! Térj ki a lírai beszédmód (ki beszél, kihez, hányadik személyben) változására is!",
+        "hints": [
+          "Válassz egy korai (1909 körüli), egy középső (1920-as, 30-as évek eleje) és egy kései (1937–39) művet.",
+          "Minden vershez: központi kép + költőszerep + beszédmód.",
+          "A befejezésben mondd ki a fejlődés irányát egy mondatban."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** Babits mint poeta doctus; az ars poetica nála az egész pályán át újragondolt kérdés.\n2. **In Horatium** (1904, a *Levelek Iris koszorújából* prológusa): a változás és az újdonság programja, a költő a múzsák papja; a beszélő előbb a beavatottakhoz fordul, majd első személyben összegzi hitvallását.\n3. Kapcsolódó kép: a kötetcímben is szereplő **koszorú** – önmagába visszatérő, mégis mindig más: hagyomány és újítás egysége.\n4. **A lírikus epilógja** (1903, a kötet epilógusa): a program kudarca, énbe zártság, „vak dió”-kép; panaszos, egyes szám első személyű vallomás.\n5. **Átmenet:** a háború kimozdítja a költőt az elefántcsonttoronyból (*Húsvét előtt*, *Fortissimo*).\n6. **Cigány a siralomházban** (1926): visszatekintő pályaösszegzés; a korai öncélú szépségkereséstől a részvét, a panasz kifejezéséig.\n7. **Csak posta voltál** (1932): önmegszólító (2. személyű) vers; a költő közvetítő („posta”, „meder”), aki az értékeket továbbadja, de maga háttérben marad.\n8. **Jónás könyve** (1937–38): a próféta-párhuzam; a küldetést nem választja, hanem kapja; 3. személyű elbeszélés – a teljes azonosulás még nem történik meg.\n9. **Jónás imája** (1939): első személyű ima; a beszélő már vállalja, hogy Isten szavának hírnöke legyen.\n10. **Összevetés:** a szépség szolgálatától (egyéni, esztétikai program) az erkölcsi küldetésig (közösségi, prófétai program); a beszédmód 1. személytől a 2. és 3. személyen át újra az 1. személyig, de már vállalt szerepben.\n11. **Kapcsolódás:** Ady prófétai-lázadó szerepe ([[ir-ady]]), József Attila *Thomas Mann üdvözlése* ([[ir-jozsef-attila]]).\n12. **Befejezés:** Babits pályája a magányos szépségkeresőből a közösségért felelős „írástudóvá” válás története.\n\n*Értékelés szempontjai saját szavakkal:* legyen világos tézis, mindhárom pályaszakasz képviselve, a változást értelmező összevetés, és a beszédmódról is essen szó. Lásd: [[sz-temakifejto-eletmu]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "Babits a **Nyugat első nemzedékének** (Ady, Kosztolányi, Juhász Gyula, Tóth Árpád) tagja; a lap 1908-as indulásától meghatározó szerzője, 1929-től főszerkesztője, 1939-től egyedüli szerkesztője volt. A századelő modern irányzatai közül a **szecesszió**, a **parnasszizmus** (tökéletes, szoborszerű forma) és a **szimbolizmus** hatott rá, de korai lírája elsősorban **intellektuális, klasszicizáló**. Az **első világháború** idején háborúellenes költő lett. A két világháború között – a Horthy-korszakban – a független, humanista értékek őrzőjének szerepét vállalta, Baumgarten-kurátorként (1927-től) a fiatal írók pályáját is befolyásolta. A 30-as évek végének fenyegető politikai légköre (diktatúrák, háborús készülődés) a *Jónás könyve* hátterét adja. Lásd: [[ir-nyugat]], [[ir-vilag-modern]].",
+    "career": "- **1883. november 26.:** születik Szekszárdon, értelmiségi családban.\n- Gimnázium Pécsen (ciszterci) és Szekszárdon (érettségi: 1901); bölcsészkar Budapesten, itt barátkozik Kosztolányival és Juhász Gyulával.\n- **Tanár** Baján, Szegeden, Fogarason, majd Újpesten (1911–1916) és Budapesten. *Játszottam a kezével* (1915) című verse miatt hazafiatlansággal vádolták, és elvesztette tanári állását.\n- **1909:** *Levelek Iris koszorújából* – első kötet (keretversei: *In Horatium*, *A lírikus epilógja*). **1911:** *Herceg, hátha megjön a tél is!* (benne: *Esti kérdés*). **1916:** *Recitativ*.\n- **1913–1923:** Dante *Isteni színjáték*ának fordítása (*Pokol* 1913, *Purgatórium* 1920, *Paradicsom* 1923).\n- **1916:** a *Húsvét előtt* felolvasása a Zeneakadémián; **1917:** *Fortissimo* – eljárás vallás elleni vétség miatt. **1920:** *Nyugtalanság völgye*.\n- **1921:** házasság Tanner Ilonával (írói nevén Török Sophie). **1924:** nyaralót vesz Esztergom-Előhegyen (ma emlékház).\n- **1925:** *Sziget és tenger*; **1927:** a *Halálfiai* regény; a Baumgarten-alapítvány kurátora. **1929:** *Az istenek halnak, az ember él*; a *Nyugat* főszerkesztője. **1933:** *Versenyt az esztendőkkel!*\n- **1934–1935:** *Az európai irodalom története*.\n- **1938:** gégeműtét gégerák miatt – ezután beszélgetőfüzetekben „beszél”. *Jónás könyve* (1938), könyvként a *Jónás imájá*val (1939).\n- **1941. augusztus 4.:** meghal Budapesten.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep alakulása** (az érettségi kedvenc kérdése): esztéta, a szépség magányos szolgája → a háborúban a béke szószólója → értékőrző, közvetítő → próféta.\n- **Gondolati líra:** a lét, a megismerés, az idő kérdései; az *Esti kérdés* megválaszolatlan kérdésekbe torkolló szerkezete; *A lírikus epilógja* ismeretelméleti kételye (megismerhető-e a világ az énen túl?).\n- **Klasszikus műveltség és forma:** antik versformák, mitológiai és bibliai utalások, szigorú, kötött formák; a forma tudatos jelentéshordozó.\n- **Erkölcs és felelősség:** a háborús versektől a *Jónás könyvé*ig a humanista értelmiségi kötelessége, hogy szóljon a barbársággal szemben.\n- **Vallásosság:** Babits katolikus neveltetésű; Istenhez való viszonya a lázadó perlekedéstől (*Fortissimo*) a kései alázatig és küldetésvállalásig (*Jónás imája*) változik.\n- **Betegség és halálközelség:** a kései versekben (*Balázsolás*, *Jónás könyve*) a fizikai szenvedés is jelen van, gyakran önironikus, szelíd hangon.",
+    "motifs": [
+      "este, alkony",
+      "koszorú",
+      "dió, börtön (énbe zártság)",
+      "a próféta, hírnök",
+      "Isten",
+      "béke, háború",
+      "tenger, hal (Jónás)",
+      "ősz, elmúlás",
+      "kert, gazda (értékőrzés)"
+    ],
+    "connections": "- **Ady Endre:** a prófétai-lázadó költőszerep előképe; Babits a Nyugat-nemzedékben Adyhoz képest a tudós, „objektív” költő ([[ir-ady]]).\n- **Kosztolányi Dezső:** egyetemi barát, levelezőtárs; Kosztolányi homo aestheticus-felfogásával szemben Babits inkább az erkölcsi felelősség (homo moralis) költője ([[ir-kosztolanyi]]).\n- **József Attila:** feszült viszonyuk ismert (József Attila *Az istenek halnak, az ember él* című kötetről írt kritikája, a Baumgarten-díj körüli sérelmek); a *Thomas Mann üdvözlése* és a *Jónás könyve* egyaránt a humanizmus védelméről szól ([[ir-jozsef-attila]]).\n- **Dante** és a középkor: [[ir-vilag-kozepkor-felvilagosodas]]; **Horatius**, a **Biblia**: [[ir-antik-biblia]].\n- **Motívumos esszé:** este/éjszaka (Babits: *Esti kérdés* – Kosztolányi: *Hajnali részegség* – József Attila: *Külvárosi éj*), lásd [[sz-temakifejto-motivum]].",
+    "authors": [
+      "babits-mihaly"
+    ],
+    "works": [
+      "babits-mihaly--in-horatium",
+      "babits-mihaly--a-lirikus-epilogja",
+      "babits-mihaly--esti-kerdes",
+      "babits-mihaly--husvet-elott",
+      "babits-mihaly--fortissimo",
+      "babits-mihaly--cigany-a-siralomhazban",
+      "babits-mihaly--jonas-konyve",
+      "babits-mihaly--jonas-imaja"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Babits első kötete és éve",
+      "back": "*Levelek Iris koszorújából* – 1909"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "A *Levelek Iris koszorújából* keretversei",
+      "back": "Prológus: *In Horatium* (1904); epilógus: *A lírikus epilógja* (1903)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Esti kérdés* – év, kötet, műfaj",
+      "back": "1909; *Herceg, hátha megjön a tél is!* (1911); gondolati (filozófiai) költemény"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Babits háborúellenes versei",
+      "back": "*Húsvét előtt* (1916, Zeneakadémia), *Fortissimo* (1917 – vallás elleni vétség miatti eljárás)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Jónás könyve* – keletkezés, műfaj, forrás",
+      "back": "1937–38; négyrészes elbeszélő költemény; ószövetségi történet – szellemi önéletrajz"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "„vétkesek közt cinkos aki néma”",
+      "back": "Babits: *Jónás könyve* – az értelmiség felelőssége"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Jónás imája*",
+      "back": "1939; első személyű ima, a prófétaszerep vállalása – Babits utolsó ars poeticája"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Babits Dante-fordítása",
+      "back": "*Isteni színjáték*: Pokol (1913), Purgatórium (1920), Paradicsom (1923)"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Babits regényei",
+      "back": "*A gólyakalifa* (1916), *Timár Virgil fia* (1922), *Halálfiai* (1927)"
+    },
+    {
+      "kind": "fogalom",
+      "front": "Poeta doctus",
+      "back": "Tudós költő: művei széles filozófiai, irodalmi, klasszikus műveltségre épülnek (Babits)"
+    },
+    {
+      "kind": "korszak",
+      "front": "Babits és a Nyugat",
+      "back": "Első nemzedék; 1929-től főszerkesztő, 1927-től Baumgarten-kurátor; a lap 1941-ben, halálával szűnt meg"
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "*Cigány a siralomházban* (1926)",
+      "back": "Létösszegző ars poetica: visszatekintés a pálya költőszerepeire, a részvét és panasz hangja"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Babits Mihály – Wikipédia (magyar)",
+      "url": "https://hu.wikipedia.org/wiki/Babits_Mihály"
+    },
+    {
+      "title": "Mihály Babits – Wikipedia (angol)",
+      "url": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_Babits"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Babits (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/39.html"
+    }
+  ],
+  "unverified": [
+    "A *Húsvét előtt* kötetbeli helyét (valószínűleg *Nyugtalanság völgye*) nem ellenőriztem, ezért a leckében csak a felolvasás ideje (1916. március) szerepel.",
+    "Az *Az írástudók árulása* című esszé (1928) évszáma és a Benda-hivatkozás saját ismereten alapul.",
+    "József Attila Babits-kritikájának (*Az istenek halnak, az ember él*) említése saját ismereten alapul.",
+    "A kisebb ars poeticák (*A gazda bekeríti házát* 1925, *Mint különös hírmondó…* 1930, *Csak posta voltál* 1932) évszámai a 2024. májusi hivatalos javítási útmutatóból (src/text) származnak, webes forrással nem ellenőriztem."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Babits Mihály (1883–1941) a Nyugat első nemzedékének vezető költője, poeta doctus; 1929-től a *Nyugat* főszerkesztője.",
+    "Pályáján az ars poetica változik: az énbe zárt formaművésztől a háború elleni szószólón át a prófétai szerepig.",
+    "Az *Esti kérdés* (1909) a gondolati líra csúcsa: az esti szemlélődésből a lét értelmére kérdez rá.",
+    "A *Jónás könyve* (1937–38) ószövetségi történetbe rejtett szellemi önéletrajz az értelmiség felelősségéről.",
+    "Dante *Isteni színjáték*ának fordítója és a *Halálfiai* című regény szerzője."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szerző–cím–műfaj–téma párosítás, igaz–hamis állítások (Jónás története **ószövetségi**), Dante-fordítás.\n- **Írásbeli II.:** 2024 májusában a témakifejtő feladat Babits ars poeticáinak alakulása volt, 2026 októberében az *Alkonyi prológus* műértelmezése."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 2,
+      "title": "Jegyezd meg: az ars poetica íve",
+      "text": "*In Horatium* (elefántcsonttorony) → *A lírikus epilógja* (énbe zártság, kudarc) → háborús versek (közösségi felelősség) → *Jónás könyve*, *Jónás imája* (prófétai küldetés). Esszében a **változást** mutasd meg."
+    },
+    {
+      "kind": "memoriter",
+      "step": 2,
+      "title": "Memoriter: A lírikus epilógja",
+      "text": "> Csak én birok versemnek hőse lenni,\n> első s utolsó mindenik dalomban:\n> a mindenséget vágyom versbe venni,\n> de még tovább magamnál nem jutottam.\n— Babits Mihály: A lírikus epilógja (1903)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: Ó- vagy Újszövetség?",
+      "text": "Jónás próféta könyve az **Ószövetség** része. A 2025. májusi feladatlap is erre a hibára épített egy igaz–hamis állítást."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "A lírikus epilógja",
+      "author": "Babits Mihály",
+      "authorDied": 1941,
+      "text": "Csak én birok versemnek hőse lenni,\nelső s utolsó mindenik dalomban:\na mindenséget vágyom versbe venni,\nde még tovább magamnál nem jutottam.\n\nS már azt hiszem: nincs rajtam kívül semmi,\nde hogyha van is, Isten tudja hogy’ van?\nVak dióként dióban zárva lenni\nS törésre várni beh megundorodtam.\n\nBüvös körömből nincsen mód kitörnöm,\nCsak nyílam szökhet rajta át: a vágy -\nde jól tudom, vágyam sejtése csalfa.\n\nÉn maradok: magam számára börtön,\nmert én vagyok az alany és a tárgy,\njaj én vagyok az ómega s az alfa.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Babits Mihály összes versei (MEK 00602), eredeti helyesírással"
+    },
+    {
+      "title": "Esti kérdés",
+      "author": "Babits Mihály",
+      "authorDied": 1941,
+      "text": "Midőn az est, e lágyan takaró\nfekete, síma bársonytakaró,\nmelyet terít egy óriási dajka,\na féltett földet lassan eltakarja\ns oly óvatossan, hogy minden füszál\nlágy leple alatt egyenessen áll\nés nem kap a virágok szirma ráncot\ns a hímes lepke kényes, dupla szárnyán\nnem veszti a szivárványos zománcot\nés úgy pihennek e lepelnek árnyán,\ne könnyü, síma, bársonyos lepelnek,\nhogy nem is érzik e lepelt tehernek:\nolyankor bárhol járj a nagyvilágban,\nvagy otthon ülhetsz barna, bús szobádban,\nvagy kávéházban bámészan vigyázd,\nhogy gyujtják sorban a napfényü gázt;\nvagy fáradtan, domb oldalán, ebeddel\nnézzed a lombon át a lusta holdat;\nvagy országúton, melyet por lepett el,\nálmos kocsisod bóbiskolva hajthat;\nvagy a hajónak ingó padlatán\nszédülj, vagy a vonatnak pamlagán;\nvagy idegen várost bolygván keresztül\nállj meg a sarkokon csodálni restül\na távol utcák hosszú fonalát,\naz utcalángok kettős vonalát;\nvagy épp a vízi városban, a Riván\nhol lángot apróz matt opáltükör,\nmerengj a messze multba visszaríván,\nmelynek emléke édesen gyötör,\nelmúlt korodba, mely miként a bűvös\nlámpának képe van is már, de nincs is,\nmelynek emléke sohse lehet hűvös,\nmelynek emléke teher is, de kincs is:\nott emlékektől terhes fejedet\na márványföldnek elcsüggesztheted:\ncsupa szépség közt és gyönyörben járván\nmégis csak arra fogsz gondolni gyáván:\nez a sok szépség mind mire való?\nmégis arra fogsz gondolni árván:\nminek a selymes víz, a tarka márvány?\nminek az est, e szárnyas takaró?\nmiért a dombok és miért a lombok\ns a tenger, melybe nem vet magvető?\nminek az árok, minek az apályok\ns a felhők, e bús Danaida-lányok\ns a nap, ez égő szizifuszi kő?\nmiért az emlékek, miért a multak?\nmiért a lámpák és miért a holdak?\nmiért a végét nem lelő idő?\nvagy vedd példának a piciny füszálat:\nmiért nő a fü, hogyha majd leszárad?\nmiért szárad le, hogyha újra nő?",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Babits Mihály összes versei (MEK 00602), eredeti helyesírással"
+    },
+    {
+      "title": "Jónás imája",
+      "author": "Babits Mihály",
+      "authorDied": 1941,
+      "text": "Hozzám már hűtlen lettek a szavak,\nvagy én lettem mint túláradt patak\noly tétova céltalan parttalan\ns ugy hordom régi sok hiú szavam\nmint a tévelygő ár az elszakadt\nsövényt jelző karókat gátakat.\nÓh bár adna a Gazda patakom\nsodrának medret, biztos útakon\nvinni tenger felé, bár verseim\ncsücskére Tőle volna szabva rim\nelőre kész, s mely itt áll polcomon,\nszent Bibliája lenne verstanom,\nhogy ki mint Jónás, rest szolgája, hajdan\nbujkálva, később mint Jónás a Halban\nleszálltam a kinoknak eleven\nsüket és forró sötétjébe, nem\nhárom napra, de három hóra, három\névre vagy évszázadra, megtaláljam,\nmielőtt egy mégvakabb és örök\nCethal szájában végkép eltünök,\na régi hangot s, szavaim hibátlan\nhadsorba állván, mint Ő sugja, bátran\nszólhassak s mint rossz gégémből telik\nés ne fáradjak bele estelig\nvagy mig az égi és ninivei hatalmak\nengedik hogy beszéljek s meg ne haljak.",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Babits Mihály összes versei (MEK 00602), eredeti helyesírással"
+    }
+  ],
+  "samples": [
+    {
+      "title": "Babits Mihály: Esti kérdés",
+      "kind": "muertelmezo",
+      "text": "*Saját gyakorló kiírás: Értelmezze Babits Mihály* Esti kérdés *című versét! Mutassa be a vers szerkezetét, az este képének szerepét és a kérdések jelentését, és fogalmazza meg véleményét a vers zárlatáról!*\n\nVannak kérdések, amelyek napközben a teendők mögé bújnak, este azonban előjönnek: mi értelme van mindannak, ami körülvesz bennünket? Babits Mihály *Esti kérdés* című verse 1909-ben jelent meg első kötetében, a *Levelek Iris koszorújából* című gyűjteményben. Tézisem az, hogy a vers az este lassú, gyengéd leírásából egyre tágabb, megválaszolatlan kérdések felé halad, és a lét értelmének kérdését teszi a szépség élményének középpontjába.\n\nA vers első része egyetlen hosszan hömpölygő mondat. Az estét a lírai én „fekete, síma bársonytakaró”-hoz hasonlítja, amelyet „egy óriási dajka” terít a földre. A megszemélyesítés és a hasonlat a gondoskodás és a biztonság érzését kelti: a természet úgy takarja be a világot, hogy „minden füszál” egyenesen álljon, és a lepke szárnya se sérüljön. A hosszú, sorokon átívelő mondat magát az esti lelassulást, a lassan elcsendesedő világot érzékelteti.\n\nA második részben a beszélő megszólítja az olvasót, és felsorolja, hol érheti el őt ez az este: otthon, kávéházban, országúton, hajón, vonaton vagy egy idegen városban. A felsorolás azt mutatja, hogy az esti kérdés mindenkit utolér, bárhol is van. A helyszínek sorában egyre messzebbre jutunk, végül a „vízi városban”, Velence partján, ahol a lírai én a múlt emlékein merengve áll meg.\n\nA harmadik rész a kérdések sora. „ez a sok szépség mind mire való?” A kérdés éppen a szépség közepén merül fel, ami azt jelzi, hogy a gyönyörködés sem ad választ a lét értelmére. A kérdések egyre tágulnak: a dombokra, a tengerre, a felhőkre, a napra, végül magára az időre vonatkoznak. A mitológiai utalások („Danaida-lányok”, „szizifuszi kő”) az értelmetlen, soha véget nem érő munka képeivel erősítik a kételyt.\n\nA vers formája szorosan összefügg a tartalmával. A jambikus lejtésű, tíz-tizenegy szótagos sorokat többnyire páros rímek kötik össze, és ez a szabályos forma nyugodt, méltóságteljes lejtést ad a versnek. A mondatok azonban nem igazodnak a sorokhoz: hosszú, sok mellékmondatból álló mondatok ívelnek át sorokon és rímeken. Ez az áthajlás a gondolkodás folyamatosságát, az elmélkedés lassú áradását érzékelteti. A vers első része szinte egyetlen mondat, és csak a kérdések sorában válnak a mondatok rövidebbé, kopogóbbá. A kérdések anaforikus ismétlése („miért”, „minek”) fokozza a feszültséget, és egyre sürgetőbbé teszi a választ, amely azonban nem érkezik meg. A sok jelző és a választékos szókincs (például a „szivárványos zománc” vagy a „bársonyos lepel”) a szépség gazdagságát mutatja, amelynek értelmére a beszélő rákérdez.\n\nA zárlat egy egyszerű természeti példára szűkíti a kérdést: „miért nő a fü, hogyha majd leszárad? / miért szárad le, hogyha újra nő?” A két sor paradoxont fogalmaz meg: a növekedés és az elmúlás egymást feltételezi, és nem tudjuk, melyik a cél. Véleményem szerint a zárlat azért különösen erős, mert a hatalmas kozmikus kérdések után egy fűszálhoz tér vissza, és így mutatja meg, hogy a legnagyobb rejtély a legkisebb dolgokban is jelen van. A vers nem ad választ, de a kérdezés maga lesz az emberi méltóság jele. Az *Esti kérdés* így a gondolati líra egyik legszebb példája a magyar irodalomban: megmutatja, hogy a filozófiai kérdések nem elvontak, hanem mindannyiunk életében jelen vannak, amikor egy csendes estén magunkra maradunk. A vers tanulsága számomra az, hogy a kérdezés nem gyengeség, hanem annak jele, hogy nem fogadjuk el gondolkodás nélkül a világot, amelyben élünk."
+    },
+    {
+      "title": "A költői szerep változása Babits Mihály pályáján",
+      "kind": "temakifejto",
+      "text": "*Saját gyakorló kiírás: Mutassa be, hogyan változik a költői szerep felfogása Babits Mihály lírájában! Elemzését legalább három, különböző alkotói korszakból származó műre alapozza!*\n\nBabits Mihály költészetének egyik központi kérdése, hogy mi a költő feladata, és hogyan viszonyul a világhoz. Tézisem az, hogy Babits pályáján a költői szerep a zárt, önmagába forduló lírikustól a közösségért felelősséget vállaló prófétáig jut el. Ezt három művön mutatom be: *A lírikus epilógja* (1903), a *Húsvét előtt* (1916) és a *Jónás imája* (1939) alapján.\n\n*A lírikus epilógja* az első kötet záróverse, szonett. A lírai én kijelenti: „Csak én birok versemnek hőse lenni”. Szeretné a mindenséget versbe foglalni, de nem jut túl önmagán. A „Vak dióként dióban zárva lenni” hasonlat és a „Büvös körömből nincsen mód kitörnöm” sor a bezártságot fejezi ki. A zárlatban a beszélő önmagát „börtön”-nek nevezi, mert ő egyszerre „az alany és a tárgy”. Ez a költői szerep a világtól elzárt, önmagával vívódó lírikusé, akit a vágy kifelé hajt, de a megismerés korlátai visszatartanak.\n\nAz első világháború alatt megváltozik ez a magatartás. A *Húsvét előtt* 1916-ban, egy nyilvános felolvasáson hangzott el, és a béke vágyát fogalmazta meg a háború közepén. A vers áradó, ismétlésekkel teli szövege a háborútól megfáradt emberek hangját szólaltatja meg, és a béke eljövetelét sürgeti. A lírai én itt már nem a saját bezártságáról beszél, hanem a közösség szenvedéséről. A költő kilép az elefántcsonttoronyból, és vállalja, hogy kimondja, amit mások nem mernek.\n\nA pálya végén született *Jónás könyve* és a hozzá kapcsolódó *Jónás imája* a prófétai szerep teljes vállalása. A bibliai Jónás menekül a küldetés elől, Babits ezt a történetet saját sorsára vonatkoztatja: a súlyos betegség és a fenyegető történelmi helyzet idején a költőnek meg kell szólalnia. A *Jónás imája* első személyű ima. A lírai én úgy érzi, hogy „hűtlen lettek a szavak”, és azt kéri, hogy a Gazda adjon „medret” patakjának, vagyis célt és formát költészetének. A zárlatban azt kéri, hogy beszélhessen, „mig az égi és ninivei hatalmak / engedik”. A költő tehát már nem önmaga hőse, hanem Isten és a közösség hírnöke.\n\nA költői szerep változását a versek nyelve is tükrözi. *A lírikus epilógja* szonettformája szigorú és zárt, a bonyolult, elvont gondolatmenet és a filozófiai fogalmak („alany és a tárgy”) a műveltség költészetét, a „poeta doctus” magatartását mutatják. A háborús versekben a nyelv közvetlenebb lesz: a felkiáltások, az ismétlések és az áradó mondatok a megszólaló közösség érzelmeit fejezik ki. A *Jónás könyve* és a *Jónás imája* nyelve egyszerre bibliai és hétköznapi, sőt helyenként ironikus, ami a prófétai szerep emberi oldalát is megmutatja. A szerepváltás mögött a történelmi tapasztalat áll: az első világháború, majd a harmincas évek egyre fenyegetőbb politikai légköre. Babits megértette, hogy a művészet nem lehet közömbös a szenvedéssel szemben, és hogy a hallgatás is állásfoglalás.\n\nA három mű összevetéséből kiderül, hogy Babits költői szerepe a magánytól a felelősségvállalásig jutott el. A korai versek bonyolult, zárt formáit egyre inkább a közvetlen, vallomásos hang váltja fel. Véleményem szerint ez a változás teszi Babitsot a magyar líra egyik legfontosabb erkölcsi példájává: megmutatja, hogy a költő nem vonulhat ki a világból, ha az emberek szenvednek körülötte. A *Jónás könyve* híres sora, amely szerint a vétkesek között cinkos, aki néma, ma is érvényes figyelmeztetés minden gondolkodó ember számára."
+    }
+  ]
+}

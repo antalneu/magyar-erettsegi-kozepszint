@@ -1,0 +1,421 @@
+{
+ "id": "ir-vilag-kozepkor-felvilagosodas",
+ "title": "Világirodalmi korszakok a középkortól a felvilágosodásig",
+ "topic": "ir-t9",
+ "overview": {
+  "goal": "Áttekinted, hogyan változott a világlátás és a kifejezésmód Európában a középkortól a felvilágosodásig: a középkor Isten-központú világképétől a reneszánsz ember-középpontú humanizmusán és a barokk feszültségein át a felvilágosodás értelem-központú gondolkodásáig. Megismersz néhány korszakjelző művet (Dante, Petrarca, Boccaccio, Villon, Cervantes, Voltaire, Goethe *Werther*e). A lecke végére egy szövegrészletben fel tudod ismerni a korstílus jegyeit, és meg tudod nevezni a korszakhoz kötődő műfajokat, versformákat.",
+  "examUse": "- **Írásbeli I. (irodalmi feladatlap):** gyakoriak a korstílus-feladatok (pl. a 2025. májusi feladatsorban a barokk jegyei közül kellett kiszűrni a téves állítást; a 2026. októberiben vers–műfaj–verselés–korstílus táblázat volt), valamint a versforma felismerése (a 2025. októberi feladatsorban egy Dante-részlet alapján a tercinát és rímképletét kellett azonosítani).\n- **Írásbeli II.:** a témakifejtő esszében (pl. az út, utazás toposza, a szerelem, a halál) Dante, Petrarca vagy Cervantes jó világirodalmi példa.\n- **Szóbeli:** korokat összekötő tételekben (pl. szerelmi líra Petrarcától Balassiig), és háttérként a Shakespeare- és Molière-tételekhez, a régi magyar irodalomhoz.",
+  "prereq": [
+   "ir-antik-biblia",
+   "ir-poetika"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "középkor (irodalmi értelemben)",
+   "def": "Nagyjából az 5. századtól a 15. századig tartó korszak. Világképe **teocentrikus** (Isten-központú): a földi élet a túlvilági üdvösségre való felkészülés. Az irodalom nyelve főleg a latin; jellemző műfajai a himnusz, a legenda, a prédikáció, később a lovagi irodalom és a népnyelvű költészet."
+  },
+  {
+   "term": "allegória",
+   "def": "Végigvitt, összetett jelkép: a szöveg minden eleme egy második, elvont jelentést is hordoz. A középkor kedvelt kifejezésmódja. Dante *Isteni színjáték*ában a sötét erdő a bűnben tévelygő életet, a vezetők (Vergilius, Beatrice) az észt és a hitet/isteni kegyelmet is jelentik."
+  },
+  {
+   "term": "tercina",
+   "def": "Háromsoros versszakokból álló, láncrímes versforma: **aba bcb cdc…** – a középső sor rímét a következő versszak első és harmadik sora veszi fel. Dante *Isteni színjáték*ának versformája."
+  },
+  {
+   "term": "reneszánsz",
+   "def": "„Újjászületés”: a 14. századi Itáliától induló korszak, amely az antik kultúra újrafelfedezésével az **embert** állítja a középpontba (antropocentrikus világkép). Jellemzője a harmónia, az arányosság, az evilági élet és a szépség becsülete."
+  },
+  {
+   "term": "humanizmus",
+   "def": "A reneszánsz szellemi mozgalma: az antik (görög–római) szerzők tanulmányozása, az emberi méltóság, a műveltség és az egyéniség tisztelete. „Atyjának” Petrarcát tartják."
+  },
+  {
+   "term": "szonett",
+   "def": "14 soros, szigorú szerkezetű lírai versforma. A Petrarca nevéhez kötött típus két négysoros és két háromsoros versszakból áll (4+4+3+3); az első rész gyakran felvet, a második rész lezár, fordulatot hoz. Shakespeare-nél a 3×4+2 soros változat is ismert."
+  },
+  {
+   "term": "novella",
+   "def": "Rövid, egyetlen eseményre (gyakran váratlan fordulatra) épülő prózai elbeszélés, kevés szereplővel. A műfaj európai mintája Boccaccio *Dekameron*ja."
+  },
+  {
+   "term": "keretes szerkezet (kerettörténet)",
+   "def": "Egy külső történet (keret), amelyen belül a szereplők további történeteket mondanak el. A *Dekameron*ban a pestis elől vidékre menekült tíz fiatal mesél egymásnak."
+  },
+  {
+   "term": "barokk",
+   "def": "A 16. század végétől a 18. század elejéig tartó korstílus, az ellenreformáció és az abszolút monarchiák kora. Kedveli a hatáskeltést, a monumentalitást, a túlzást, az ellentéteket, a díszítettséget, a retorikus, körmondatos stílust; gyakori témája a mulandóság (*vanitas*)."
+  },
+  {
+   "term": "felvilágosodás",
+   "def": "18. századi szellemi mozgalom, amely az **értelem** (ész) erejében bízik: bírálja az előítéleteket, a babonát, a zsarnokságot, és a tudomány, a nevelés útján akarja jobbá tenni a világot. Stílusirányzatai: klasszicizmus, szentimentalizmus, rokokó."
+  },
+  {
+   "term": "filozófiai regény (kisregény, conte philosophique)",
+   "def": "Olyan elbeszélés, amely egy filozófiai tétel próbájára vagy cáfolatára szolgál, gyakran szatirikus, kalandos cselekménnyel. Példa: Voltaire *Candide* (1759)."
+  },
+  {
+   "term": "levélregény",
+   "def": "Levelek sorozatából álló regény, amely közvetlenül mutatja meg a szereplő belső világát. Példa: Goethe *Az ifjú Werther szenvedései* (1774); magyar példa: Kármán József *Fanni hagyományai*."
+  }
+ ],
+ "method": "**Így dolgozz egy ismeretlen szövegrészlet korstílusával:**\n\n1. **Nézd meg a világképet.** Mi áll a középpontban? *Isten és a túlvilág* → középkor; *az ember, a szépség, az evilági élet* → reneszánsz; *feszültség ég és föld, élet és mulandóság között, nagy hatású képek* → barokk; *az értelem, a természet, a társadalombírálat vagy az érzelmek kultusza* → felvilágosodás.\n2. **Nézd meg a formát.** Tercina → Dante; szonett → Petrarca és követői (reneszánsz); ballada (a francia, refrénes versforma) → Villon; körmondatos, díszes próza → barokk; antik versformák (óda, epigramma) → klasszicizmus.\n3. **Nézd meg a műfajt.** Himnusz, legenda, látomás → középkor; szonett, novella, reneszánsz dráma → reneszánsz; eposz, prédikáció → barokk (pl. Zrínyi); filozófiai regény, levélregény, vígjáték → felvilágosodás és klasszicizmus.\n4. **Keresd az emberképet.** Középkor: bűnös ember, aki üdvözülni akar. Reneszánsz: sokoldalú, önmagát alakító egyéniség. Barokk: kiszolgáltatott, a mulandóságra figyelmeztetett ember. Felvilágosodás: gondolkodó, kételkedő, érző polgár.\n5. **Kapcsold a magyar irodalomhoz.** Janus Pannonius és Balassi (reneszánsz), Pázmány és Zrínyi (barokk) – [[ir-regi-magyar]]; Csokonai (felvilágosodás) – [[ir-csokonai]]; a drámában Shakespeare és Molière – [[ir-drama-vilag]].\n6. **Ne a szerzőt találgasd, hanem érvelj.** Az írásbelin általában a jegyek felismerését kérik: „melyik állítás *nem* igaz a barokkra?”. Ilyenkor minden állítást vess össze a korszak világképével.\n\n**Mintarészlet – tercina (Babits Mihály fordítása, közkincs):**\n\n> Az emberélet útjának felén\n> egy nagy sötétlő erdőbe jutottam,\n> mivel az igaz útat nem lelém.\n— Dante Alighieri: Isteni színjáték, Pokol, I. ének (Babits Mihály fordítása)\n\n*Megfigyelés:* a „felén – lelém” rím keretezi a versszakot, a középső sor („jutottam”) rímét a következő versszak veszi fel – ez a láncrím.",
+ "examples": [
+  {
+   "title": "1. Korstílus felismerése állításokból",
+   "task": "Melyik állítás NEM illik a barokkra? a) kedveli a monumentalitást, a túlzást; b) gyakori témája a mulandóság; c) világképe az antik mintákat követő, harmonikus humanizmus; d) retorikus, körmondatos stílus jellemzi. Indokold a választásodat!",
+   "solution": "**c)** a hibás állítás. A **humanizmus** és a harmónia a **reneszánsz** jellemzője. A barokk éppen a reneszánsz harmóniájának megbomlásából születik: feszültség, ellentétek, hatáskeltés, túlzás, a mulandóság tudata jellemzi.\n\n*Tanulság:* a korstílus-feladatokban a hamis állítás gyakran egy *szomszédos* korszak jellemzője. Ezért érdemes a korszakokat párban tanulni: reneszánsz ↔ barokk, klasszicizmus ↔ romantika."
+  },
+  {
+   "title": "2. Az Isteni színjáték felépítése",
+   "task": "Írd le Dante *Isteni színjáték*ának szerkezetét! Mi a szerepe a 3-as számnak, és kik vezetik a vándort?",
+   "solution": "**Felépítés:** három rész – *Pokol*, *Purgatórium*, *Paradicsom* – egyenként 33 énekkel, a *Pokol* előtt egy bevezető énekkel: összesen **100 ének**. Versformája a háromsoros **tercina**.\n\n**A 3-as szám:** a Szentháromság jelképe; a mű minden szintjét áthatja (3 rész, 33 ének, háromsoros versszak). A 100 a teljesség száma.\n\n**Cselekmény-keret:** a vándor (maga Dante) 1300 húsvétjának idején, nagycsütörtök éjjelén kezdődő, néhány napos útja a túlvilágon.\n\n**Vezetők:** a Pokolban és a Purgatóriumban **Vergilius**, az antik római költő (az emberi ész, a műveltség jelképe); a Paradicsomban **Beatrice**, Dante ifjúkori szerelme (a hit és a kegyelem jelképe).\n\n**Korstílus:** középkori allegória és Isten-központú világkép – de az egyéni sorsok, a személyes szerelem és a népnyelv (toszkán olasz) használata már a reneszánsz felé mutat."
+  },
+  {
+   "title": "3. Boccaccio novellája: Federigo sólyma",
+   "task": "Foglald össze a *Dekameron* V. napjának 9. novelláját (Federigo és a sólyom)! Mutasd ki rajta a novella műfaji jegyeit!",
+   "solution": "**Tartalom (saját összefoglalás):** Federigo, a firenzei nemesifjú egy előkelő hölgy, Monna Giovanna szerelmét keresi, és udvarlásra elkölti egész vagyonát. Elszegényedve vidékre költözik, csak egy kitűnő sólyma marad. Az özvegy Giovanna beteg kisfia megkívánja a sólymot, ezért anyja meglátogatja Federigót. A szegény ifjú – mivel nincs mivel megvendégelnie a hölgyet – a sólymot süti meg ebédre. Amikor Giovanna előadja kérését, már késő; a fiú hamarosan meghal. Giovanna azonban Federigo nagylelkűségét látva őt választja férjéül.\n\n**Műfaji jegyek:** egyetlen, sűrített eseménysor; kevés szereplő; a középpontban egy tárgy (a sólyom) áll, amely a **fordulatot** hordozza; meglepő, mégis logikus csattanó. A téma reneszánsz: az evilági szerelem, a nemes lélek és a Szerencse (Fortuna) forgandósága."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "A humanizmust a barokkhoz vagy a középkorhoz kötni.",
+   "fix": "A **humanizmus** a **reneszánsz** szellemi mozgalma (Petrarca, Erasmus; nálunk Janus Pannonius). A középkor Isten-központú, a barokk pedig a reneszánsz harmóniájának megbomlását fejezi ki."
+  },
+  {
+   "mistake": "A tercinát összekeverni a szonett háromsoros szakaszaival.",
+   "fix": "A **tercina** végig háromsoros, láncrímes (aba bcb cdc…) versszakokból álló versforma (Dante). A szonett 14 soros zárt forma; a Petrarca-féle típus végén áll két háromsoros strófa, de az nem tercina-lánc."
+  },
+  {
+   "mistake": "A *Dekameron*t regénynek nevezni.",
+   "fix": "A *Dekameron* **novellagyűjtemény**: 100 novella keretes szerkezetben (tíz fiatal tíz napon át mesél)."
+  },
+  {
+   "mistake": "A *Don Quijote*t komoly lovagregénynek tartani.",
+   "fix": "Cervantes műve a **lovagregények paródiája**: a túl sok lovagregényt olvasó nemes kóbor lovagnak képzeli magát. Az első modern regények egyikeként tartják számon."
+  },
+  {
+   "mistake": "A felvilágosodást csak „hideg észként” jellemezni.",
+   "fix": "A felvilágosodásnak érzelmes irányzata is van: a **szentimentalizmus** (Rousseau, Goethe *Werther*e). Az értelem kultusza és az érzelmek kultusza egymás mellett él."
+  }
+ ],
+ "summary": [
+  "A középkor világképe Isten-központú; az irodalom nyelve főleg latin, kedvelt kifejezésmódja az allegória.",
+  "Dante (1265–1321) *Isteni színjáték*a 100 énekben, tercinában beszéli el a túlvilági utat a Pokolból a Paradicsomba; vezetői Vergilius és Beatrice.",
+  "A reneszánsz az antik kultúra újjászületése; világképe ember-központú, szellemi mozgalma a humanizmus.",
+  "Petrarca (1304–1374) *Daloskönyv*e 366 verssel a Laura iránti szerelemről szól; a szonett európai mintája.",
+  "Boccaccio (1313–1375) *Dekameron*ja (1348–1353) 100 novella keretes szerkezetben; a keret az 1348-as firenzei pestis.",
+  "A barokk (16. sz. vége – 18. sz. eleje) a hatáskeltés, a túlzás, az ellentétek és a mulandóság-tudat stílusa.",
+  "A felvilágosodás az értelem korszaka: Voltaire *Candide*ja (1759) a vak optimizmust gúnyolja ki.",
+  "Goethe *Az ifjú Werther szenvedései* (1774) levélregénye a szentimentalizmus és a *Sturm und Drang* kulcsműve."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Hány énekből áll Dante *Isteni színjáték*a?",
+    "options": [
+     "33",
+     "99",
+     "100",
+     "120"
+    ],
+    "answer": 2,
+    "explain": "Három rész, egyenként 33 ének, plusz a *Pokol* bevezető éneke: összesen 100."
+   },
+   {
+    "q": "Melyik a tercina rímképlete?",
+    "options": [
+     "abab cdcd",
+     "aabb ccdd",
+     "aba bcb cdc",
+     "abba abba"
+    ],
+    "answer": 2,
+    "explain": "A tercina láncrímes: a középső sor rímét a következő versszak első és harmadik sora veszi fel."
+   },
+   {
+    "q": "Kinek a szerelméről szól Petrarca *Daloskönyv*e?",
+    "options": [
+     "Laura",
+     "Beatrice",
+     "Júlia",
+     "Lilla"
+    ],
+    "answer": 0,
+    "explain": "Laura Petrarca múzsája; Beatrice Danté, Júlia Balassié, Lilla Csokonaié."
+   },
+   {
+    "q": "Mi a *Dekameron* kerettörténete?",
+    "options": [
+     "Zarándokok mesélnek egymásnak a Canterburybe tartó úton.",
+     "Egy királyné éjszakánként mesél, hogy életben maradjon.",
+     "Egy lovag és fegyverhordozója kalandjait beszéli el.",
+     "Tíz fiatal a pestis elől vidékre menekül, és mesél."
+    ],
+    "answer": 3,
+    "explain": "Hét fiatal nő és három fiatal férfi a firenzei pestis (1348) elől egy vidéki villába húzódik; tíz nap alatt 100 történet hangzik el. A zarándokok Chaucer *Canterbury mesék*jére, a mesélő királyné az *Ezeregyéjszaká*ra, a lovag és fegyverhordozója a *Don Quijote*ra utal."
+   },
+   {
+    "q": "Melyik jegy NEM a barokké?",
+    "options": [
+     "hatáskeltés, monumentalitás",
+     "az antik harmónia és mérték",
+     "a mulandóság (vanitas) gondolata",
+     "retorikus, díszes stílus"
+    ],
+    "answer": 1,
+    "explain": "A harmónia és a mérték a reneszánsz és a klasszicizmus eszménye; a barokk a feszültséget, a túlzást kedveli."
+   },
+   {
+    "q": "Mit gúnyol ki Voltaire *Candide* (1759) című műve?",
+    "options": [
+     "a vak optimizmust, a „legjobb világ” tanát",
+     "a lovagregények túlzó, kalandos világát",
+     "a romantikus, mindent elsöprő szerelmet",
+     "az antik eposzok emelkedett hőseit"
+    ],
+    "answer": 0,
+    "explain": "Pangloss mester minden szerencsétlenség közepette is azt hirdeti, hogy ez a lehető legjobb világ; Voltaire ezt a (Leibniz nevéhez kötött) optimizmust teszi nevetségessé. A lisszaboni földrengés (1755) is formálta a véleményét."
+   },
+   {
+    "q": "Melyik mű levélregény?",
+    "options": [
+     "*Don Quijote*",
+     "*Az ifjú Werther szenvedései*",
+     "*Candide, avagy az optimizmus*",
+     "*Dekameron*"
+    ],
+    "answer": 1,
+    "explain": "Goethe regénye (1774) Werther leveleiből áll, főként barátjához, Wilhelmhez írja őket."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Párosítsd a műveket a korszakkal!\n\nMűvek: *Isteni színjáték*, *Daloskönyv*, *Dekameron*, *Candide*, *Az ifjú Werther szenvedései*.\n\nKorszakok: középkor (a reneszánsz küszöbén), reneszánsz, felvilágosodás.",
+    "hints": [
+     "Két mű a felvilágosodás korából való (18. század).",
+     "Petrarca és Boccaccio a 14. századi itáliai reneszánsz alakjai."
+    ],
+    "solution": "- *Isteni színjáték* – középkor (a reneszánsz küszöbén)\n- *Daloskönyv* – reneszánsz\n- *Dekameron* – reneszánsz\n- *Candide* – felvilágosodás\n- *Az ifjú Werther szenvedései* – felvilágosodás (szentimentalizmus, *Sturm und Drang*)"
+   },
+   {
+    "level": "alap",
+    "prompt": "Egészítsd ki a mondatokat!\n\na) A középkor világképe ……… -központú.\nb) A reneszánsz szellemi mozgalma a ………, amelynek atyjaként Petrarcát tartják.\nc) Dante versformája a ……… .\nd) A *Dekameron* ……… novellát tartalmaz.\ne) A *Don Quijote* a ……… paródiája.",
+    "hints": [
+     "Teocentrikus = …-központú.",
+     "A c) válasz egy háromsoros versszakokból álló forma neve."
+    ],
+    "solution": "a) Isten-központú (teocentrikus); b) humanizmus; c) tercina; d) száz (100); e) lovagregények."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Mutasd be 6–8 mondatban, miben különbözik a középkor és a reneszánsz ember- és világképe! Hozz példát egy-egy műből!",
+    "hints": [
+     "Hova irányul a figyelem: a túlvilágra vagy az evilágra?",
+     "Dante a túlvilági utat írja meg, Boccaccio az evilági szerelmet, szerencsét, ravaszságot."
+    ],
+    "solution": "**Mintamegoldás:** A középkor világképe Isten-központú: a földi élet csak átmenet, a cél a lélek üdvözülése. Az irodalom ezért gyakran tanító, vallásos, allegorikus. Dante *Isteni színjáték*a a túlvilág rendjét mutatja be, ahol mindenki tettei szerint kapja meg a büntetését vagy jutalmát. A reneszánsz az embert állítja a középpontba, és az antik kultúrát tekinti mintának. Az evilági élet, a szépség, a szerelem és az egyéniség önálló értékké válik. Boccaccio *Dekameron*jában a szereplők sorsát a szerencse, a szerelem és a saját eszük alakítja, nem a túlvilági ítélet. Petrarca *Daloskönyv*ében a lírai én a saját belső világát, ellentmondó érzéseit elemzi. Dante tehát a két korszak határán áll: világképe középkori, de egyénisége és népnyelvű költészete a reneszánsz felé mutat."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Hasonlítsd össze Voltaire *Candide*ját és Goethe *Werther*ét: hogyan mutatja a két mű a felvilágosodás két arcát? (6–8 mondat)",
+    "hints": [
+     "Az egyik az értelem, a kritika, a szatíra műve, a másik az érzelemé.",
+     "Gondolj a befejezésekre: „műveljük kertünket” – illetve Werther öngyilkossága."
+    ],
+    "solution": "**Mintamegoldás:** A *Candide* (1759) a felvilágosodás racionális, kritikus oldalát képviseli. Voltaire szatirikus filozófiai regényben cáfolja az optimizmust: a hős szörnyű kalandjai ellentmondanak Pangloss tanának, hogy ez a lehető legjobb világ. A mű végén a gyakorlati cselekvés marad: „művelni kell a kertünket”. A *Werther* (1774) az érzelmek, a szentimentalizmus és a *Sturm und Drang* műve. Levélregényként a hős belső világát tárja fel; Werther reménytelen szerelme Charlotte iránt öngyilkossághoz vezet. Az egyik mű az ész fegyverével bírálja a világot, a másik az érzékeny lélek szenvedését mutatja meg a társadalommal szemben. A kettő együtt mutatja, hogy a felvilágosodás nemcsak az értelem, hanem az érzelmek felfedezésének kora is volt."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "**Témakifejtő esszé-vázlat:** *Az út, utazás mint az emberi élet jelképe* – mutasd be a toposzt legalább két világirodalmi művön (pl. Dante: *Isteni színjáték*, Cervantes: *Don Quijote*, Voltaire: *Candide*), és kapcsolj hozzá egy magyar példát is!",
+    "hints": [
+     "Dante: az „emberélet útjának felén” – a túlvilági út a lélek megtisztulása.",
+     "Cervantes és Voltaire: a kalandos utazás mint a világ megismerése és az illúziók elvesztése.",
+     "Magyar példa: Petőfi *János vitéz*e vagy Babits *Jónás könyve*."
+    ],
+    "solution": "**Mintavázlat:**\n\n1. Tézis: az út az irodalom egyik legrégebbi toposza; a térbeli utazás a lelki fejlődés, a világ megismerésének képe.\n2. Fogalom: toposz (visszatérő irodalmi közhely, motívum), allegória.\n3. Dante *Isteni színjáték*: a vándor „az emberélet útjának felén” sötét erdőbe téved; a Pokoltól a Paradicsomig tartó út a bűnös lélek megtisztulása. Vezetők: Vergilius és Beatrice. Középkori, allegorikus út.\n4. Cervantes *Don Quijote* (1605, 1615): a kóbor lovag útja a képzelet és a valóság összeütközése; az utazás a lovagi illúziók paródiája, és egyben a nemes eszmény védelme.\n5. Voltaire *Candide* (1759): a kalandos világutazás során a hős elveszíti optimista illúzióit; a végén a „kert” a gyakorlati élet jelképe.\n6. Összevetés: a középkori út célja a túlvilág; a reneszánsz és a felvilágosodás kori utak az evilági tapasztalatról, a kiábrándulásról szólnak.\n7. Magyar kitekintés: Petőfi *János vitéz* ([[ir-petofi]]) vagy Babits *Jónás könyve* ([[ir-babits]]).\n8. Zárás: az út toposza azért él tovább, mert minden kor a saját kérdéseire keres benne választ.\n\nLásd: [[sz-temakifejto-motivum]]."
+   }
+  ]
+ },
+ "literature": {
+  "context": "**Középkor (kb. 5–15. század):** a Nyugatrómai Birodalom bukásától a 15. századig. A kultúra hordozója az egyház, a tudás nyelve a latin. Az irodalom fő műfajai a himnusz, a legenda, a prédikáció, a látomás; mellettük kialakul a lovagi irodalom (hősénekek, lovagregények, a trubadúrok udvari szerelmi lírája) és a vándordiákok világi költészete. A késő középkor nagy alakja **François Villon** (szül. kb. 1431, 1463 után nyoma vész): *Kis testamentum* (1456), *Nagy testamentum* (1461–1462) – balladáiban a halál, a szegénység és az élet élvezete feszül egymásnak.\n\n**Reneszánsz (14–16. század):** Itáliából indul. Az antik kultúra újrafelfedezése, a **humanizmus**, az ember-központú világkép. Nagy alakjai a 14. században **Dante** (aki még a középkor és a reneszánsz határán áll), **Petrarca** és **Boccaccio**; később **Shakespeare** ([[ir-drama-vilag]]) és **Cervantes** (*Don Quijote*, 1605, 1615). A magyar reneszánsz: Janus Pannonius, Balassi Bálint ([[ir-regi-magyar]]).\n\n**Barokk (16. sz. vége – 18. sz. eleje):** az ellenreformáció és az abszolutizmus kora. A reneszánsz harmóniája megbomlik: feszültség, mozgalmasság, pompa, túlzás, a mulandóság tudata. Magyar példák: Pázmány Péter prózája, Zrínyi Miklós *Szigeti veszedelem*e ([[ir-regi-magyar]]). A 17. századi francia **klasszicizmus** (Molière, [[ir-drama-vilag]]) a barokkal egy időben a szabályosságot és a mértéket hirdeti.\n\n**Felvilágosodás (18. század):** az értelem, a tudomány, a vallási türelem és a társadalombírálat kora. **Voltaire** (1694–1778) *Candide*ja (1759) a vak optimizmust gúnyolja; **Rousseau** a természeti állapot és az érzelmek felértékelésével hat. Irányzatai: **klasszicizmus**, **szentimentalizmus**, **rokokó**. **Goethe** (1749–1832) ifjúkori levélregénye, *Az ifjú Werther szenvedései* (1774) a szentimentalizmus és a német *Sturm und Drang* (vihar és vágyakozás) kulcsműve. A magyar felvilágosodás: [[ir-csokonai]]; a következő korszak: [[ir-romantika]].",
+  "interpretation": "**Hogyan változik a világlátás és a kifejezésmód?**\n\n- **Középkor:** Isten-központú, hierarchikus világrend; az ember bűnös, a cél az üdvösség. Kifejezésmód: allegória, jelképek, tanító szándék. Dante *Isteni színjáték*a a túlvilág pontos, számszimbolikára (3, 33, 100) épülő rendje.\n- **Reneszánsz:** az ember önmagát alakító egyéniség; az evilági élet, a szerelem, a természet szépsége érték. Kifejezésmód: harmónia, arány, antik minták. Petrarca *Daloskönyv*e a lírai én belső ellentmondásait elemzi (a szonett lett a lélekelemzés formája); Boccaccio *Dekameron*ja az emberi ész, a szerelem és a Szerencse (Fortuna) játékát mutatja.\n- **Barokk:** az ember kiszolgáltatott a mulandóságnak, a világ ellentétek színtere (ég–föld, lélek–test). Kifejezésmód: hatáskeltés, túlzás, ellentét, díszítettség, körmondatos retorika.\n- **Felvilágosodás:** az ember gondolkodó és érző lény; a világ megismerhető és megjavítható. Kifejezésmód: a klasszicizmus mértéke, a szatíra és az irónia (Voltaire), a szentimentalizmus vallomásossága (Goethe *Werther*e).\n- **A korszakok közti átmenetek:** Dante középkori világképpel, de népnyelven és egyéni hangon ír; Cervantes a lovagregény paródiájával a modern regényt alapozza meg; a szentimentalizmus érzelemkultusza a romantika előzménye.",
+  "motifs": [
+   "út, utazás, tévelygés (sötét erdő)",
+   "túlvilág: pokol, purgatórium, paradicsom",
+   "az eszményített nő (Beatrice, Laura)",
+   "szerelem és szenvedés ellentmondása",
+   "Szerencse (Fortuna) forgandósága",
+   "pestis, halál, mulandóság (vanitas)",
+   "lovag és fegyverhordozó (Don Quijote és Sancho Panza)",
+   "kert (Candide: „műveljük kertünket”)",
+   "érzékeny, magányos lélek (Werther)"
+  ],
+  "connections": "- **Dante** és **Babits**: Babits Mihály fordította magyarra az *Isteni színjáték*ot (ez a fordítás ma közkincs) – [[ir-babits]].\n- **Petrarca** szerelmi lírája és **Balassi** Júlia-versei: a reneszánsz szerelmi költészet ([[ir-regi-magyar]]).\n- A reneszánsz és a klasszicizmus drámája: Shakespeare, Molière ([[ir-drama-vilag]]).\n- **Goethe *Werther*e** hatott a magyar szentimentalizmusra: Kármán József *Fanni hagyományai* ([[ir-csokonai]]).\n- A szentimentalizmusból és a *Sturm und Drang*ból nő ki a romantika ([[ir-romantika]]).\n- Versformák, műfajok részletesen: [[ir-poetika]]; antik előzmények: [[ir-antik-biblia]].",
+  "authors": [
+   "dante-alighieri",
+   "francesco-petrarca",
+   "giovanni-boccaccio",
+   "francois-villon",
+   "miguel-de-cervantes",
+   "voltaire",
+   "johann-wolfgang-goethe"
+  ],
+  "works": [
+   "dante-alighieri--isteni-szinjatek",
+   "francesco-petrarca--daloskonyv",
+   "giovanni-boccaccio--dekameron",
+   "francois-villon--nagy-testamentum",
+   "miguel-de-cervantes--don-quijote",
+   "voltaire--candide",
+   "johann-wolfgang-goethe--werther"
+  ]
+ },
+ "cards": [
+  {
+   "kind": "korszak",
+   "front": "Középkor – világkép",
+   "back": "Isten-központú (teocentrikus); latin nyelv; allegória; himnusz, legenda, lovagi irodalom"
+  },
+  {
+   "kind": "korszak",
+   "front": "Reneszánsz – világkép",
+   "back": "Ember-központú; az antik kultúra újjászületése; humanizmus; harmónia"
+  },
+  {
+   "kind": "korszak",
+   "front": "Barokk – jegyek",
+   "back": "Hatáskeltés, monumentalitás, túlzás, ellentétek, körmondatos retorika, mulandóság (vanitas)"
+  },
+  {
+   "kind": "korszak",
+   "front": "Felvilágosodás – irányzatai",
+   "back": "Klasszicizmus, szentimentalizmus, rokokó; az értelem és a kritika kora (18. század)"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Dante: *Isteni színjáték* – szerkezet",
+   "back": "Pokol, Purgatórium, Paradicsom; 1+33+33+33 = 100 ének; tercina; vezetők: Vergilius, Beatrice"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Tercina",
+   "back": "Háromsoros, láncrímes versszakok: aba bcb cdc…"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Petrarca: *Daloskönyv*",
+   "back": "366 vers, Laura iránti szerelem; a szonett európai mintája; Petrarca a humanizmus atyja"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Boccaccio: *Dekameron*",
+   "back": "1348–1353; 100 novella, keretes szerkezet: 10 fiatal, 10 nap, a firenzei pestis elől menekülve"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Cervantes: *Don Quijote*",
+   "back": "I. rész 1605, II. rész 1615; a lovagregények paródiája, az első modern regények egyike"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Voltaire: *Candide*",
+   "back": "1759, filozófiai regény; a „lehetséges világok legjobbika” optimizmus szatírája; „műveljük kertünket”"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Goethe: *Az ifjú Werther szenvedései*",
+   "back": "1774, levélregény; szentimentalizmus, *Sturm und Drang*; „Werther-láz”"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Britannica: The Divine Comedy (Dante Alighieri)",
+   "url": "https://www.britannica.com/biography/Dante-Alighieri/The-Divine-Comedy"
+  },
+  {
+   "title": "World History Encyclopedia: Dante Alighieri",
+   "url": "https://www.worldhistory.org/Dante_Alighieri/.md"
+  },
+  {
+   "title": "Britannica: Italian literature – Petrarch (1304–74)",
+   "url": "https://www.britannica.com/art/Italian-literature/Petrarch-1304-74"
+  },
+  {
+   "title": "World History Encyclopedia: Petrarch",
+   "url": "https://www.worldhistory.org/Petrarch/.md"
+  },
+  {
+   "title": "The Decameron – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/The_Decameron"
+  },
+  {
+   "title": "François Villon – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Villon"
+  },
+  {
+   "title": "Don Quixote – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+   "title": "Candide – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Candide"
+  },
+  {
+   "title": "The Sorrows of Young Werther – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther"
+  },
+  {
+   "title": "Voltaire – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Voltaire"
+  },
+  {
+   "title": "Johann Wolfgang von Goethe – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+  },
+  {
+   "title": "Boccaccio: The Decameron, Day 5, Story 9 (John Payne fordítása) – Standard Ebooks",
+   "url": "https://standardebooks.org/ebooks/giovanni-boccaccio/the-decameron/john-payne/text/day-5-9"
+  }
+ ],
+ "unverified": [
+  "A Dante-idézet szövegét (Babits Mihály fordítása) a 2025. októberi középszintű feladatlapban közölt részlet alapján ellenőriztem, a fordítás kiadását nem.",
+  "A korszakhatárok (középkor kb. 5–15. sz., barokk 16. sz. vége – 18. sz. eleje) tankönyvi közelítések, nem forrásból vett pontos dátumok."
+ ],
+ "minutes": 40,
+ "oneMinute": [
+  "A középkor világképe Isten-központú, kedvelt kifejezésmódja az allegória; nagy műve Dante *Isteni színjáték*a (100 ének, tercina).",
+  "A reneszánsz ember-központú, szellemi mozgalma a humanizmus; Petrarca a szonett, Boccaccio a novella európai mintája.",
+  "A barokk a hatáskeltés, a túlzás, az ellentétek és a mulandóság-tudat stílusa.",
+  "A felvilágosodás az értelem kora: Voltaire *Candide*ja a vak optimizmust gúnyolja, Goethe *Werther*e a szentimentalizmus kulcsműve.",
+  "A feladatlapon a korstílus jegyeit kell felismerni egy szövegrészletben vagy állításokban."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Érettségin ez kell",
+   "text": "- **Korstílus-feladat:** „Melyik állítás *nem* igaz a barokkra?” – a jegyeket a világképhez mérd.\n- **Versforma:** a tercina felismerése és rímképlete (aba bcb cdc…).\n- **Táblázat:** vers – műfaj – verselés – korstílus."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Négy korszak egy-egy sorban",
+   "text": "- **Középkor:** Isten-központú, allegória – Dante\n- **Reneszánsz:** ember-központú, humanizmus – Petrarca, Boccaccio, Cervantes\n- **Barokk:** túlzás, ellentét, vanitas\n- **Felvilágosodás:** értelem és érzelem – Voltaire, Goethe"
+  },
+  {
+   "kind": "memoriter",
+   "step": 2,
+   "title": "Idézet: Dante tercinája",
+   "text": "> Az emberélet útjának felén\n> egy nagy sötétlő erdőbe jutottam,\n> mivel az igaz útat nem lelém.\n— Dante Alighieri: Isteni színjáték, Pokol, I. ének (Babits Mihály fordítása)"
+  },
+  {
+   "kind": "tipp",
+   "step": 3,
+   "title": "Tanuld párban a korszakokat",
+   "text": "A hamis állítás gyakran a *szomszédos* korszak jellemzője. Tanuld párban: reneszánsz ↔ barokk, klasszicizmus ↔ romantika."
+  }
+ ]
+}

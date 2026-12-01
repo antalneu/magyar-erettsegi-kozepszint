@@ -1,0 +1,152 @@
+{
+ "id": "sz-muertelmezo-lira",
+ "goals": [
+  "Tisztázod egy ismeretlen vers beszédhelyzetét a négy kérdéssel: ki beszél, kihez, milyen helyzetben, mikor és hol.",
+  "Megnevezel egy poétikai eszközt, és egy mondatban kifejted a funkcióját az „eszköz + idézet + kapcsolat + jelentés vagy hatás” sablonnal.",
+  "Bemutatod egy motívum változó versbeli olvasatait, ha a feladat ezt kéri.",
+  "Megfogalmazol egy tézist, és arra építve szempontonként tagolt tervet készítesz egy 500–800 szavas dolgozathoz.",
+  "Jellemzed a lírai én beszédmódját (hangnem, mondatfajták, a személyesség foka) szöveghelyekkel."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi visz lejjebb a tartalmi sávban a lecke szerint?",
+   "options": [
+    "ha minden számozott szempontra érdemben kitérsz",
+    "ha a szakszavakat helyesen és funkcióval használod",
+    "ha rosszul nevezel meg egy eszközt, vagy kifejtetlen marad egy állítás",
+    "ha a dolgozat végén indokolt véleményt is megfogalmazol"
+   ],
+   "answer": 2,
+   "explain": "A lecke szerint a tárgyi tévedés (pl. rosszul megnevezett eszköz) és a kifejtetlen állítás lejjebb visz. A többi a felső sáv feltétele.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Milyen szempontból érdemes a vers szerkezetét vizsgálni?",
+   "options": [
+    "a változás felől: fordulópont, idősíkok, zárlat",
+    "a sorok és szótagok pontos megszámlálása alapján",
+    "a költő életének fontos eseményei felől",
+    "a versszakok egyenkénti tartalommondása felől"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a szerkezetet a változás felől kell nézni. A tartalommondás és az életrajzi okoskodás nem hoz pontot.",
+   "basis": "oneMinute[2]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Mi jelzi gyakran a versben a fordulatot?",
+   "options": [
+    "egy megszólítás a vers legelső sorában",
+    "a cím és az alcím megismétlése",
+    "egy felkiáltójel a zárósor végén",
+    "egy kötőszó, például de, ám, mégis"
+   ],
+   "answer": 3,
+   "explain": "A fogalmak szerint a fordulatot gyakran kötőszó jelzi (de, ám, mégis). A változás bemutatása sokat ér a dolgozatban.",
+   "basis": "concepts[7]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Mikor érdemes a lecke szerint zenei eszközöket (ritmus, rím, alliteráció) elemezni?",
+   "options": [
+    "mindig, minden versben, hatás nélkül is",
+    "ha meg tudod mondani a hatásukat",
+    "csak ha a feladat a szerzőt is kéri",
+    "soha, mert ezek nem érnek pontot"
+   ],
+   "answer": 1,
+   "explain": "A zenei eszközöket csak akkor érdemes elemezni, ha meg tudod mondani a hatásukat (pl. lassít, nyugtalanít, összekapcsol).",
+   "basis": "concepts[8]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Mikor jó választás a vers ívét követő felépítés a módszer szerint?",
+   "options": [
+    "ha nem akarsz tézist megfogalmazni",
+    "ha a szempontok teljesen elkülönülnek",
+    "ha a feladat változást vagy olvasatokat kér",
+    "ha állítás nélkül akarsz végigmenni a versen"
+   ],
+   "answer": 2,
+   "explain": "A vers ívét követő felépítés akkor jó, ha a feladat változást, olvasatokat kér, de minden bekezdés itt is állítással indul.",
+   "basis": "method 6."
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Milyen hosszú idézetet ajánl a módszer egy-egy állítás bizonyítására?",
+   "options": [
+    "1–2 szót vagy legfeljebb egy-két sort",
+    "legalább egy teljes versszakot",
+    "az egész verset, a pontosság kedvéért",
+    "semmilyet, mert az idézet nem ér pontot"
+   ],
+   "answer": 0,
+   "explain": "A módszer rövid, idézőjeles szöveghelyet ajánl: 1–2 szót vagy legfeljebb egy-két sort, betűhíven.",
+   "basis": "method 7."
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "A tölgyek alatt bekezdésterve szerint mivé válik a tölgy a vers zárlatában?",
+   "options": [
+    "a városi zaj és nyüzsgés jelképévé",
+    "a tavaszi megújulás jelképévé",
+    "a hazafias küzdelem jelképévé",
+    "a halál és a nyugalom képévé"
+   ],
+   "answer": 3,
+   "explain": "A bekezdésterv szerint a tölgy az otthonosság jelképéből fokozatosan a halál és a nyugalom (fejfa) képévé válik a zárlatban.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "A Juhász Gyula-példa javított mondata szerint mit kapcsol össze a „hangja selyme” szinesztézia?",
+   "options": [
+    "a látást a szaglással",
+    "a hallást a tapintással",
+    "az ízlelést a hallással",
+    "a tapintást a látással"
+   ],
+   "answer": 1,
+   "explain": "A javított mondat szerint a kép a hallást a tapintással kapcsolja össze, így a hang puha, érzéki benyomássá válik.",
+   "basis": "examples[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Bizonytalan vagy egy poétikai eszköz nevében. Mit tanácsol a lecke?",
+   "options": [
+    "Írd körül, ahelyett, hogy rossz szakszót használnál.",
+    "Írd le a legvalószínűbb nevet, a hiba úgysem számít.",
+    "Hagyd ki az egész szempontot a dolgozatodból.",
+    "Sorold fel az összes eszköznevet, hátha jó lesz."
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint jobb körülírni (pl. „a sor ismétlődése…”), mint rossz szakszót használni, mert az tárgyi tévedés.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Mi igaz a javítókulcs „lehetséges tartalmi elemeire”?",
+   "options": [
+    "Kötelező lista, minden egyes elemét le kell írni.",
+    "Csak ezekért az elemekért adnak pontot a javítók.",
+    "Nem kötelező, más igazolt értelmezés is jó.",
+    "A szóbeli vizsga tételcímeinek listája."
+   ],
+   "answer": 2,
+   "explain": "Az összefoglalás szerint ez nem kötelező lista: minden helytálló, szövegre épülő értelmezés pontot ér.",
+   "basis": "summary[7]"
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+[
+ {
+  "id": "jokai-mor--az-arany-ember",
+  "author": "jokai-mor",
+  "title": "Az arany ember",
+  "published": "1872",
+  "genre": "romantikus regény",
+  "theme": "Timár Mihály hajóbiztos egy menekülő török főember elhallgatott kincséből meggazdagodik, feleségül veszi a pasa lányát, Timéát, de a szeretet nélküli házasságban boldogtalan. A Duna egy névtelen szigetén, Teréza mama és Noémi mellett találja meg az igazi szeretetet, és kettős életet kezd; végül a polgári világ halottnak hiszi, ő pedig végleg a szigetre vonul.",
+  "structure": "Lineáris, fordulatos cselekmény (a Szent Borbála útja és elsüllyedése, a kincs, a felemelkedés, a kettős élet, a válság), két szembeállított térrel (Komárom – Senki szigete) és keretes zárlattal: az elbeszélő évtizedekkel később ellátogat a szigetre.",
+  "keys": [
+   "pénz és lelkiismeret",
+   "Midasz-motívum: az „arany ember”",
+   "két világ: polgári siker – idill",
+   "Timár mint megosztott hős",
+   "Timéa – Noémi ellentéte",
+   "démoni gonosz: Krisztyán Tódor"
+  ],
+  "lessons": [
+   "ir-jokai",
+   "ir-romantika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Touch"
+ },
+ {
+  "id": "jokai-mor--a-koszivu-ember-fiai",
+  "author": "jokai-mor",
+  "title": "A kőszívű ember fiai",
+  "published": "1869",
+  "genre": "történelmi regény",
+  "theme": "A kőszívű Baradlay Kazimír halála előtt meghagyja fiainak, hogy a bécsi udvart szolgálják; anyjuk azonban az apai akarat ellenében a haza szolgálatára hívja őket. A három fiú (Ödön, Richárd, Jenő) sorsán keresztül a regény az 1848–49-es forradalom és szabadságharc prózai eposza.",
+  "structure": "Több szálon futó cselekmény (a három testvér útja), amely Pest, Bécs és a harcterek között halad; a szálak a szabadságharc bukása után futnak össze.",
+  "keys": [
+   "haza és család",
+   "anya és fiai: áldozatvállalás",
+   "kőszív – a merev apai akarat",
+   "eszményített hősök",
+   "1848–49 nemzeti emlékezete"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://mek.oszk.hu/00600/00695/html/index.htm"
+ },
+ {
+  "id": "jokai-mor--egy-magyar-nabob",
+  "author": "jokai-mor",
+  "title": "Egy magyar nábob",
+  "published": "1853",
+  "genre": "történelmi-társadalmi regény",
+  "theme": "A reformkor előtti és reformkori magyar nemesség világa: a különc, dúsgazdag öreg Kárpáthy János és a külföldön tékozló, hazáját megvető rokon ellentéte; a régi nemesi életforma és az új, haladó eszmék találkozása. Folytatása a *Kárpáthy Zoltán* (1854).",
+  "structure": "Anekdotikus epizódokból, életképekből építkező regény, éles jellemellentétekkel és romantikus fordulatokkal.",
+  "keys": [
+   "a reformkor nemessége",
+   "régi és új értékrend",
+   "anekdotikus életképek",
+   "folytatás: Kárpáthy Zoltán (1854)"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://en.wikipedia.org/wiki/M%C3%B3r_J%C3%B3kai"
+ },
+ {
+  "id": "jokai-mor--fekete-gyemantok",
+  "author": "jokai-mor",
+  "title": "Fekete gyémántok",
+  "published": "1870",
+  "genre": "társadalmi regény",
+  "theme": "A kiegyezés utáni vállalkozások és spekulációk világa: a szén, a „fekete gyémánt” mint az ipari fejlődés kincse; a tudós, becsületes bányatulajdonos és a pénzvilág harca.",
+  "structure": "Romantikus kalandregény-szerkezet ellentétes erkölcsű szereplőkkel, természettudományos és technikai kitérőkkel.",
+  "keys": [
+   "ipar és haladás",
+   "tisztességes munka – spekuláció",
+   "eszményített hős",
+   "tudomány a regényben"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://en.wikipedia.org/wiki/M%C3%B3r_J%C3%B3kai"
+ },
+ {
+  "id": "jokai-mor--az-uj-foldesur",
+  "author": "jokai-mor",
+  "title": "Az új földesúr",
+  "published": "1863",
+  "genre": "társadalmi regény",
+  "theme": "A szabadságharc utáni önkényuralom korában egy osztrák birtokos magyar földre kerül; a magyar környezet hatására fokozatosan megszelídül és „meghonosodik”. A nemzeti ellenállás és a megbékélés kérdése.",
+  "structure": "Humoros, anekdotikus jelenetek és romantikus szerelmi szál az önkényuralom korának hátterén.",
+  "keys": [
+   "önkényuralom kora",
+   "passzív ellenállás",
+   "asszimiláció, megbékélés",
+   "humor és anekdota"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://en.wikipedia.org/wiki/M%C3%B3r_J%C3%B3kai"
+ },
+ {
+  "id": "jokai-mor--a-jovo-szazad-regenye",
+  "author": "jokai-mor",
+  "title": "A jövő század regénye",
+  "published": "1872–1874",
+  "genre": "utópisztikus regény",
+  "theme": "Jókai a jövőbe tekint: tudományos-technikai találmányok, háborúk és egy békés, igazságos világ víziója. A haladásba vetett hit és a nemzeti sors összekapcsolása.",
+  "structure": "Nagy ívű, kalandos jövőregény politikai és tudományos fejtegetésekkel.",
+  "keys": [
+   "utópia",
+   "tudomány és technika",
+   "haladáshit",
+   "a jövőkép mint társadalombírálat"
+  ],
+  "lessons": [
+   "ir-jokai"
+  ],
+  "source": "https://en.wikipedia.org/wiki/M%C3%B3r_J%C3%B3kai"
+ },
+ {
+  "id": "mikszath-kalman--a-tot-atyafiak",
+  "author": "mikszath-kalman",
+  "title": "A tót atyafiak",
+  "published": "1881",
+  "genre": "novelláskötet",
+  "theme": "A felvidéki szlovák (tót) hegyvidék szegény embereinek sorsa, babonái, szerelmei és tragédiái. Novellái: *Az arany kisasszony*, *Az a fekete folt*, *Lapaj, a híres dudás*, *Jasztrabék pusztulása*.",
+  "structure": "Négy hosszabb elbeszélés; balladisztikus, sűrített előadás, népi hiedelemvilág, tájleírás.",
+  "keys": [
+   "áttörést hozó kötet",
+   "tót (szlovák) népi világ",
+   "balladisztikus novellák",
+   "hiedelem és sors"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://www.gutenberg.org/ebooks/62788"
+ },
+ {
+  "id": "mikszath-kalman--a-jo-palocok",
+  "author": "mikszath-kalman",
+  "title": "A jó palócok",
+  "published": "1882",
+  "genre": "novelláskötet",
+  "theme": "A palóc vidék parasztjainak, mesterembereinek érzelmi világa: szerelem, becsület, babona, tragikus és humoros sorsok. Tizenöt elbeszélés, köztük *A néhai bárány*, *Bede Anna tartozása*, *Az a pogány Filcsik*, *Szegény Gélyi János lovai*.",
+  "structure": "Rövid, egy-egy sorsra összpontosító novellák; anekdotikus és balladisztikus előadás, visszatérő helyszínek és alakok.",
+  "keys": [
+   "palóc népi világ",
+   "rövid, csattanós novellák",
+   "balladai sűrítés",
+   "humor és tragikum"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://www.gutenberg.org/ebooks/62788"
+ },
+ {
+  "id": "mikszath-kalman--az-a-fekete-folt",
+  "author": "mikszath-kalman",
+  "title": "Az a fekete folt",
+  "published": "1881 (A tót atyafiak)",
+  "genre": "novella",
+  "theme": "Olej Tamás bacsa lányát, Anikát a fiatal herceg megkívánja, és a nyájért, esztenáért cserébe akarja megszerezni; a bacsa elutasítja. Anika mégis elmegy az úrral; az öreg felgyújtja az esztenát és eltűnik – helyén csak egy fekete folt marad.",
+  "structure": "Balladisztikus szerkezet: sűrítés, kihagyás, a döntő eseményekre jelekből, utalásokból következtetünk; jelképes zárókép.",
+  "keys": [
+   "kiszolgáltatottság és becsület",
+   "balladai homály",
+   "tűz mint pusztítás és tiltakozás",
+   "a fekete folt jelképe"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://www.gutenberg.org/cache/epub/62788/pg62788-images.html"
+ },
+ {
+  "id": "mikszath-kalman--a-nehai-barany",
+  "author": "mikszath-kalman",
+  "title": "A néhai bárány",
+  "published": "1882 (A jó palócok)",
+  "genre": "novella",
+  "theme": "Áradás után eltűnik Baló Ágnes hozományos ládája és kishúga, Boriska báránykája. A gyanú Sós Pálra terelődik, de nem tudják rábizonyítani – míg az eskü pillanatában le nem csúszik róla az új köpönyeg, amelynek bélése a bárány bőréből készült.",
+  "structure": "Népi elbeszélő (tájnyelvi színezetű) előadása; nyomozásszerű feszültség, váratlan, leleplező csattanó.",
+  "keys": [
+   "népi elbeszélő",
+   "bűn és lelepleződés",
+   "gyermeki ártatlanság",
+   "csattanós szerkezet"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://www.gutenberg.org/cache/epub/62788/pg62788-images.html"
+ },
+ {
+  "id": "mikszath-kalman--bede-anna-tartozasa",
+  "author": "mikszath-kalman",
+  "title": "Bede Anna tartozása",
+  "published": "1882 (A jó palócok)",
+  "genre": "novella",
+  "theme": "Bede Annát orgazdaság miatt fél év börtönre ítélik; a végzésre húga, Erzsi jelentkezik, mert Anna meghalt, a család pedig le akarja róni a tartozást. A bíró kiderítette, hogy az ítélet téves volt, Anna ártatlan – amit a család mindig is tudott.",
+  "structure": "Egyetlen jelenetre sűrített, drámai felépítés; a hivatal és a falusi család világának ütközése, megrendítő csattanó.",
+  "keys": [
+   "tragikus irónia",
+   "hivatal – nép ellentéte",
+   "becsület, „tartozás” kettős értelme",
+   "balladisztikus sűrítés"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://www.gutenberg.org/cache/epub/62788/pg62788-images.html"
+ },
+ {
+  "id": "mikszath-kalman--szent-peter-esernyoje",
+  "author": "mikszath-kalman",
+  "title": "Szent Péter esernyője",
+  "published": "1895",
+  "genre": "regény",
+  "theme": "A glogovai szegény pap, Bélyi János kishúgát egy piros esernyő védi meg a vihartól, és a falu Szent Péter csodájának hiszi. Másik szálon a különc Gregorics Pál az esernyő nyelébe rejti fia, Wibra Gyuri örökségét; Gyuri az esernyő nyomába ered, Glogován beleszeret Veronkába. Az örökség elvész, de a szerelem győz.",
+  "structure": "Öt részre tagolt, két szálon futó regény, amelyet az esernyő köt össze; a glogovai legenda után visszatekintés Besztercebányára, majd Gyuri nyomozása és a szálak összefutása.",
+  "keys": [
+   "hiedelem és valóság",
+   "a véletlen mint gondviselés",
+   "pénz – szerelem",
+   "anekdotikus, kerülgető elbeszélő",
+   "romantika és realizmus határán"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://en.wikipedia.org/wiki/St._Peter%27s_Umbrella_(novel)"
+ },
+ {
+  "id": "mikszath-kalman--beszterce-ostroma",
+  "author": "mikszath-kalman",
+  "title": "Beszterce ostroma",
+  "published": "1896",
+  "genre": "regény",
+  "theme": "Gróf Pongrácz István, a „magyar Don Quijote”, a 19. század végén is középkori főúrként él, saját katonaságot tart, és valódi hadjáratot indít Beszterce városa ellen. A rögeszmés különc alakjában Mikszáth a túlhaladott nemesi világ anakronizmusát mutatja meg.",
+  "structure": "Anekdotikus epizódok füzére; komikus és tragikus elemek keveredése.",
+  "keys": [
+   "különc hős",
+   "„magyar Don Quijote”",
+   "anakronizmus",
+   "humor és tragikum",
+   "Cervantes-párhuzam"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://en.wikipedia.org/wiki/K%C3%A1lm%C3%A1n_Miksz%C3%A1th"
+ },
+ {
+  "id": "mikszath-kalman--a-noszty-fiu-esete-toth-marival",
+  "author": "mikszath-kalman",
+  "title": "A Noszty fiú esete Tóth Marival",
+  "published": "1908",
+  "genre": "regény",
+  "theme": "Az eladósodott dzsentricsalád fia, Noszty Feri egy gazdag polgárlány, Tóth Mari megszerzésével akar a pénzhez jutni; a család és a vármegye is segíti a tervet. Mikszáth ironikusan leplezi le a dzsentri pénzszerző házassági terveit és erkölcsi romlását.",
+  "structure": "Társadalmi regény, anekdotikus jelenetekkel, ironikus elbeszélői kommentárokkal.",
+  "keys": [
+   "dzsentribírálat",
+   "pénz és házasság",
+   "irónia",
+   "realista társadalomrajz"
+  ],
+  "lessons": [
+   "ir-mikszath"
+  ],
+  "source": "https://britannica.com/biography/Kalman-Mikszath"
+ },
+ {
+  "id": "george-gordon-byron--childe-harold",
+  "author": "george-gordon-byron",
+  "title": "Childe Harold zarándokútja",
+  "published": "1812–1818",
+  "genre": "elbeszélő költemény (lírai útirajz)",
+  "theme": "Egy kiábrándult, világfájdalmas ifjú utazása Európában; tájak, történelmi emlékhelyek és a lírai én elmélkedései. A byroni hős mintája.",
+  "structure": "Négy ének; az első kettő 1812-ben, a harmadik és negyedik később jelent meg.",
+  "keys": [
+   "byroni hős",
+   "világfájdalom",
+   "utazás, elvágyódás",
+   "szabadság és történelem"
+  ],
+  "lessons": [
+   "ir-romantika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Lord_Byron"
+ },
+ {
+  "id": "alekszandr-puskin--anyegin",
+  "author": "alekszandr-puskin",
+  "title": "Anyegin",
+  "published": "1825–1833 (folytatásokban 1825–1832, teljes kiadás 1833)",
+  "genre": "verses regény",
+  "theme": "Az unatkozó pétervári dandy, Anyegin elutasítja Tatjána szerelmét, párbajban megöli barátját, Lenszkijt; évekkel később beleszeret a már férjes Tatjánába, aki hűséges marad férjéhez. A fölösleges ember első nagy alakja.",
+  "structure": "Nyolc fejezet, 14 soros Anyegin-strófákban; ironikus, kitérőkkel teli elbeszélő.",
+  "keys": [
+   "fölösleges ember",
+   "Tatjána levele",
+   "párbaj",
+   "elszalasztott boldogság",
+   "romantikus irónia"
+  ],
+  "lessons": [
+   "ir-romantika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Eugene_Onegin"
+ },
+ {
+  "id": "victor-hugo--a-parizsi-notre-dame",
+  "author": "victor-hugo",
+  "title": "A párizsi Notre-Dame",
+  "published": "1831",
+  "genre": "romantikus történelmi regény",
+  "theme": "A középkori Párizsban a torz külsejű harangozó, Quasimodo, a szép cigánylány, Esmeralda, és a szenvedélytől megrontott főesperes, Claude Frollo tragédiája; a székesegyház mint a regény jelképes főszereplője.",
+  "structure": "Nagy tablószerű regény; a középkori város és a katedrális leírásai, éles ellentétek (rút – szép, fenséges – groteszk), tragikus végkifejlet.",
+  "keys": [
+   "groteszk és fenséges",
+   "végzet és szenvedély",
+   "a középkor felfedezése",
+   "a katedrális mint jelkép"
+  ],
+  "lessons": [
+   "ir-romantika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Victor_Hugo"
+ },
+ {
+  "id": "victor-hugo--a-nyomorultak",
+  "author": "victor-hugo",
+  "title": "A nyomorultak",
+  "published": "1862",
+  "genre": "regény",
+  "theme": "A volt fegyenc, Jean Valjean erkölcsi újjászületése; a szegénység, a társadalmi igazságtalanság és a könyörület regénye.",
+  "structure": "Több kötetes, nagy ívű regény, történelmi és társadalmi kitérőkkel.",
+  "keys": [
+   "bűn és megváltás",
+   "társadalmi igazságtalanság",
+   "könyörület",
+   "romantika és társadalmi regény határán"
+  ],
+  "lessons": [
+   "ir-romantika"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Victor_Hugo"
+ }
+]

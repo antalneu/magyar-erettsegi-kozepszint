@@ -1,0 +1,495 @@
+{
+  "id": "ir-regi-magyar",
+  "title": "Régi magyar irodalom: Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen",
+  "topic": "ir-t2",
+  "overview": {
+    "goal": "Áttekinted a magyar irodalmat a humanizmustól a 18. század közepéig: Janus Pannonius latin nyelvű humanista költészetét, a reformáció anyanyelvű vallásos és világi irodalmát (Sylvester, Károli, Heltai, Bornemisza, Tinódi), Balassi Bálint reneszánsz líráját, a barokk Pázmány és Zrínyi műveit, a kuruc kor névtelen költészetét és Mikes Kelemen *Törökországi leveleit*. Megtanulod a korszakok jellemzőit, a fő művek témáját, műfaját és formáját, és azt, hogyan mutass be egy választható szerzőt vagy korszakot egy-két mű értelmezésével.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** a 2024–2026-os feladatlapokon rendszeresen előfordult régi magyar anyag: Zrínyi *Szigeti veszedelem*ének műfaja és tárgya (hibajavító állításban: eposz, nem elbeszélő költemény; a hős a költő dédapja), Balassi három nagy témája, a Balassi-strófa rímképlete, Balassi- és Zrínyi-részlet korstílushoz (reneszánsz, barokk) és verseléshez rendelése, Károli Gáspár bibliafordítása, Mikes Kelemen műve.\n- **Írásbeli II.:** műértelmezésre régi magyar vers is kerülhet (a szerző ismerete nem elvárás, de a korstílus felismerése segít).\n- **Szóbeli:** a 2. témakör választható szerzőjeként vagy korszakaként (életmű-, illetve korszakbemutatás egy-két mű értelmezésével, műrészletekkel).",
+    "prereq": [
+      "ir-vilag-kozepkor-felvilagosodas",
+      "ir-antik-biblia"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "humanizmus, reneszánsz",
+      "def": "A 14–16. századi európai szellemi mozgalom, amely az antik (görög–római) műveltséget és az ember földi értékeit állítja középpontba. Magyarországon Mátyás király udvarában virágzott; nyelve elsősorban a **latin**. Legnagyobb költője **Janus Pannonius**, aki az itáliai humanista iskolában tanult, és antik formákban (epigramma, elégia) írt."
+    },
+    {
+      "term": "epigramma és elégia Janus Pannoniusnál",
+      "def": "Janus fiatalon, Itáliában főként **epigrammákat** írt: rövid, csattanós, gyakran tréfás vagy gúnyos latin verseket (köztük a *Pannonia dicsérete*, amelyben büszkén hirdeti, hogy már Pannónia földje is terem költeményeket). Hazatérése után az **elégia** lett fő műfaja: betegség, háború, magány, a sors törékenysége (*Egy dunántúli mandulafáról*, 1466; *Midőn betegen táborozott*; *Saját lelkéhez*)."
+    },
+    {
+      "term": "reformáció és anyanyelvűség",
+      "def": "A 16. századi egyházújító mozgalom egyik fő törekvése, hogy a hívek **anyanyelvükön** olvashassák a Bibliát. Ez lendítette fel a magyar nyelvű írásbeliséget: **Sylvester János** *Új testamentum*a (Újsziget, 1541) – Sylvester magyar nyelvtant is írt (Sárvár, 1539); **Károli Gáspár** teljes Bibliája (**Vizsoly, 1590**); **Szkhárosi Horvát András** verses prédikációi, amelyek szatirikusan bírálták a katolikus egyházat és az urakat."
+    },
+    {
+      "term": "históriás ének",
+      "def": "Verses, énekelt elbeszélés valós (gyakran egykorú) történelmi eseményekről, főleg a török elleni harcokról; vándor énekmondók adták elő udvarházakban, végvárakban. Legkorábbi fennmaradt példája a *Szabács viadala* (1476). Fő mestere **Tinódi Lantos Sebestyén**, akinek énekei a *Cronica* kötetben jelentek meg (Kolozsvár, 1554), pl. az egri vár 1552-es védelméről szóló ének."
+    },
+    {
+      "term": "a reformáció világi irodalma: fabula és dráma",
+      "def": "**Heltai Gáspár** *Száz fabulá*ja (Kolozsvár, 1566) Aiszóposz állatmeséit dolgozza át, a tanulságokat a korabeli magyar társadalomra vonatkoztatva. **Bornemisza Péter** *Magyar Elektrá*ja (Bécs, 1558) Szophoklész *Élektrá*jának átdolgozása – az egyik első magyar nyelvű dráma; benne a zsarnokot a színen ölik meg."
+    },
+    {
+      "term": "Balassi-strófa",
+      "def": "Balassi Bálint által kialakított versszakforma: kilenc rövid sorra bontható strófa **aab ccb ddb** rímképlettel – azaz három hosszú sor, amelyekben belső rímek csengenek össze, és minden hosszú sor vége (*b*) ugyanarra rímel. Ütemhangsúlyos, énekelhető forma; Balassi verseinek címében gyakran **nótajelzés** áll (melyik dallamra kell énekelni)."
+    },
+    {
+      "term": "vitézi (végvári) költészet",
+      "def": "A török elleni végvári harcok életformáját ábrázoló, dicsőítő líra. Legismertebb darabja Balassi *Egy katonaének* című verse (latin alcíme: *In laudem confiniorum* – A végek dicséretére), amely a végvári élet szabadságát, a tavaszi táj szépségét és a vitézi hivatás dicsőségét énekli meg. Balassi három nagy témája: **istenes**, **szerelmes** és **vitézi** versek."
+    },
+    {
+      "term": "reneszánsz szerelmi líra – a Júlia-ciklus",
+      "def": "Balassi 1588–89-ben írt verssorozata Losonczy Annához, akit verseiben **Júliának** nevez; a ciklus 25 versből áll. A kedvest eszményítő, istennőként magasztaló, halmozott képekkel dicsérő reneszánsz szerelmi költészet hagyományát követi. Későbbi múzsája **Célia** (Wesselényi Ferenc felesége); a Célia-versekben már a reneszánsz utáni, manierista vonások is megjelennek."
+    },
+    {
+      "term": "barokk",
+      "def": "A 16. század végétől a 18. századig tartó európai stílus- és korszak, amely az **ellenreformáció** szolgálatában is állt. Jellemzői: monumentalitás, pompa, erős ellentétek (földi – égi, mulandó – örök), Isten mindenhatósága, a halál és a mulandóság gondolata, bonyolult, hosszú körmondatok. Magyarországon fő alakja **Pázmány Péter** (*Isteni igazságra vezérlő kalauz*, Pozsony, 1613) és **Zrínyi Miklós**."
+    },
+    {
+      "term": "barokk eposz: a Szigeti veszedelem",
+      "def": "Zrínyi Miklós **15 énekes eposza** (az *Adriai tengernek Syrenaia* kötetben, Bécs, 1651) a költő **dédapjának**, a szigetvári hősnek az 1566-os ostromban vállalt hősi halálát dolgozza fel. Barokk világképe: Isten a magyarokat bűneik miatt bünteti, a hős mártírhalála a megváltás, angyalok viszik lelkét a mennybe. Versformája a **Zrínyi-strófa** (négy felező tizenkettes bokorrímmel); a Múzsa helyett **Szűz Máriát** hívja segítségül."
+    },
+    {
+      "term": "kuruc költészet",
+      "def": "A II. Rákóczi Ferenc vezette szabadságharc (**1703–1711**) korának névtelen, kéziratban fennmaradt költészete (a *kuruc* a Habsburg-ellenes felkelők, a *labanc* a császárpártiak neve). Ismert darabjai: a *Rákóczi-nóta* (az osztrák hatóságok betiltották), a derűs *Csinom Palkó*, a lírai szépségű *Buga Jakab éneke*, a történeti tárgyú *Thököly haditanácsa*. Témái: harci kedv, a szabadság, a bujdosás és a vereség fájdalma."
+    },
+    {
+      "term": "fiktív levél, levélgyűjtemény",
+      "def": "Irodalmi műfaj, amelyben a szerző képzelt vagy csak „formálisan” megszólított címzetthez ír leveleket, valójában az olvasóközönségnek. **Mikes Kelemen** *Törökországi levelek* című műve **207** ilyen levélből áll (1717–1758), címzettje egy kitalált konstantinápolyi nagynéni, „P. E. grófné”, akit a levelek „édes néném”-nek szólítanak. A levélforma lehetővé teszi a csevegő, humoros és elmélkedő hang váltogatását."
+    }
+  ],
+  "method": "**Így mutass be egy régi magyar szerzőt vagy korszakot (szóbeli tétel, esszé):**\n\n1. **Helyezd el a korszakban.** Humanizmus (15. század, Mátyás udvara, latin nyelv) → reformáció (16. század, anyanyelvűség) → késő reneszánsz és manierizmus (Balassi, 16. század vége) → barokk (17. század, ellenreformáció, Pázmány, Zrínyi) → kuruc kor és bujdosás (18. század eleje, Mikes). Az irodalomtörténeti korszakokhoz: [[ir-vilag-kozepkor-felvilagosodas]].\n2. **Kösd a történelemhez.** Mohács (1526) után az ország három részre szakad; a török elleni végvári harcok (Tinódi, Balassi, Zrínyi), a vallási megosztottság (reformáció, ellenreformáció) és a Habsburg-ellenes küzdelem (kuruc kor, Rákóczi-emigráció) adja a művek hátterét.\n3. **Nevezd meg a nyelvet és a műfajt.** Latin epigramma és elégia (Janus) – magyar nyelvű históriás ének (Tinódi) – reneszánsz dal, istenes vers, vitézi ének (Balassi) – eposz és politikai próza (Zrínyi) – fiktív levél (Mikes).\n4. **Elemezd a formát.** Balassi-strófa, Zrínyi-strófa (felező tizenkettes, bokorrím), nótajelzés, antik versformák. Verstan: [[ir-poetika]].\n5. **Fogalmazd meg a világlátást.** Reneszánsz: az ember és a földi élet értéke, életöröm, szerelem, vitézség. Barokk: Isten mindenhatósága, bűn és büntetés, mártírium, mulandóság. Bujdosó irodalom: honvágy, hűség, belenyugvás.\n6. **Választ egy-két művet, és értelmezd részletesen** (téma, kompozíció, motívumok, beszédhelyzet), idézz rövid, pontos részletet.\n7. **Kapcsolódások:** antik minták ([[ir-antik-biblia]]), a későbbi továbbélés (pl. a felvilágosodás és Csokonai: [[ir-csokonai]]; Arany János a régi magyar epikus hagyományról: [[ir-arany]]).\n\n**Memoriter-javaslat:** a *Szigeti veszedelem* első két versszaka (lásd a 2. kidolgozott példát és a [[ir-poetika]] lecke 2. példáját).",
+  "examples": [
+    {
+      "title": "1. Balassi Bálint: Egy katonaének (In laudem confiniorum)",
+      "task": "Mutasd be Balassi *Egy katonaének* című versének témáját, beszédhelyzetét, formáját és korstílusát! Mit jelent a latin alcím, és mire utal a Balassi-versek címénél álló nótajelzés?",
+      "solution": "**Cím és alcím:** a kéziratos hagyomány szerint a vers címe *Egy katonaének*, latin alcíme *In laudem confiniorum*, azaz „a végek dicséretére”. Balassi verseinek címe mellett gyakran **nótajelzés** áll (melyik ismert dallamra kell énekelni): verseit dallamra énekelték – Balassi költészete még **énekelt líra**.\n\n**Beszédhelyzet:** a lírai én a **vitézeket szólítja meg**, és azt kérdezi tőlük, lehet-e szebb dolog a földön a végvári életnél – ez **szónoki (retorikai) kérdés**, a válasz benne rejlik.\n\n**Téma és képek:** a vers a végvári életformát dicsőíti: a **tavaszi természet** (madárének, illatos mező, hajnali harmat), a vitézi élet szabadsága, a harc és a dicsőség képei sorakoznak. A végvári vitéz itt nem szenvedő katona, hanem a szép, teljes élet hordozója.\n\n**Forma:** Balassi-strófa (aab ccb ddb rímképlet, belső rímekkel), ütemhangsúlyos, énekelhető verselés.\n\n**Korstílus:** **reneszánsz**: az ember földi életének, a természetnek és a cselekvő életformának az ünneplése; a vers a vitézi eszményt esztétikai élménnyé emeli. (Összevetésre: Zrínyinél a vitézség már barokk módon, az isteni terv és a mártírium felől értelmeződik.)"
+    },
+    {
+      "title": "2. Zrínyi Miklós: Szigeti veszedelem – a nyitány és a barokk világkép",
+      "task": "Elemezd az eposz második versszakát! Milyen eposzi kelléket ismersz fel, és hogyan jelenik meg a mű barokk világképe az eposz egészében?",
+      "solution": "> Fegyvert, s vitézt éneklek, török hatalmát\n> Ki meg merte várni, Szulimán haragját,\n> Ama nagy Szulimánnak hatalmas karját,\n> Az kinek Europa rettegte szablyáját.\n— Zrínyi Miklós: Szigeti veszedelem (1651)\n\n**Eposzi kellék:** a versszak a **propozíció** (tárgymegjelölés): a költő megnevezi, miről fog énekelni – a vitézről, aki szembeszállt a török szultánnal. Az első versszakkal együtt (a beszélő a szerelmes versek után a harci témára tér át) ez a nyitány a nagy antik eposzokat, elsősorban Vergilius *Aeneis*ét idézi ([[ir-antik-biblia]]). Ezután következik az **invokáció**, de nem a Múzsához, hanem **Szűz Máriához** – a keresztény barokk átalakítja az antik mintát.\n\n**Forma:** felező tizenkettesek (6 | 6), bokorrím (*hatalmát – haragját – karját – szablyáját*) → **Zrínyi-strófa**. Az ellenfél nagyságát halmozás és fokozás emeli ki (*hatalmát – haragját – hatalmas karját – szablyáját*): minél félelmetesebb Szulimán, annál nagyobb a hős.\n\n**Barokk világkép az eposz egészében:**\n\n- Isten **büntetésként** küldi a törököt a hitükben megfogyatkozott magyarokra; Mihály arkangyal a fúriát (Alecto) Szulimánhoz küldi.\n- A hős, a költő **dédapja**, Isten akaratát vállalva **mártírhalált** hal: Isten megígéri neki, hogy előbb megöli a szultánt. Az utolsó kirohanásban le is győzi Szulimánt, majd elesik, és **angyalok** viszik lelkét a mennybe.\n- **Ellentétek és pompa:** égi és pokoli erők (a varázsló Alderán ördögöket idéz, Gábriel angyalai harcolnak ellenük), nagy párviadalok (Deli Vid és Demirhám), szerelmi epizód (Delimán és Kumilla).\n\n**Üzenet:** a vereségből erkölcsi győzelem lesz; a mű a 17. századi olvasónak a török elleni összefogás és az erkölcsi megújulás programját adja."
+    },
+    {
+      "title": "3. Mikes Kelemen: Törökországi levelek – a 37. levél",
+      "task": "Értelmezd a 37. levél kezdőmondatát! Milyen hangnemet teremt, és mit árul el Mikes helyzetéről?",
+      "solution": "> Már mi itt derék házastüzes emberek vagyunk, és úgy szeretem már Rodostót, hogy el nem felejthetem Zágont.\n— Mikes Kelemen: Törökországi levelek, 37. levél (Rodostó, 1720. május 28.)\n\n**Helyzet:** Mikes II. Rákóczi Ferenc kíséretében került emigrációba; 1717-ben érkeztek Törökországba, és 1720 áprilisában telepedtek le a Márvány-tenger partján fekvő **Rodostóban**. A levél ennek az új otthonnak az elején született.\n\n**A mondat iróniája:** a mondat első fele az új hely megszeretését ígéri, a fordulat azonban (*úgy szeretem… hogy el nem felejthetem Zágont*) kiderül, hogy éppen az ellenkezőjét állítja: Rodostó semmi, Zágon, a székelyföldi szülőfalu mindig hiányzik. A **tréfás, csevegő hangnem** mögött mély **honvágy** rejlik. A levél folytatásában („De tréfa nélkül…”) maga a szerző is jelzi, hogy az előző mondat tréfa volt.\n\n**Műfaj:** fiktív levél egy kitalált nagynénihez („édes néném”) – a forma lehetővé teszi a személyes vallomás és a humor keverését, a szerző így tud a száműzetés fájdalmáról beszélni panaszkodás nélkül.\n\n**Motívum:** a **haza elvesztése, bujdosás, honvágy** – a hazatérés-motívum „negatív” változata (vö. Odüsszeusz hazatérése, [[ir-antik-biblia]])."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A *Szigeti veszedelmet* elbeszélő költeménynek, hősét a költő nagyapjának vagy apjának mondja.",
+      "fix": "**Eposz** (15 ének, eposzi kellékekkel, csodás elemekkel), hőse a költő **dédapja**, a szigetvári hős (1566). Ez a 2025. májusi hibajavító feladat csapdája is volt."
+    },
+    {
+      "mistake": "Balassi három nagy témájához a „létharc-verseket” vagy a „hazafias ódákat” sorolja.",
+      "fix": "Balassi három nagy témája: **istenes**, **szerelmes** (Júlia- és Célia-versek) és **vitézi** (végvári) költészet."
+    },
+    {
+      "mistake": "Janus Pannoniust magyar nyelvű költőnek tartja, vagy a reformáció korába helyezi.",
+      "fix": "Janus a **15. századi humanizmus** költője, **latinul** írt; Mátyás király korában élt (1434–1472). A magyar nyelvű irodalom fellendülése a 16. századi reformációhoz köthető."
+    },
+    {
+      "mistake": "A Balassi-strófa és a Zrínyi-strófa rímképletét összekeveri.",
+      "fix": "Balassi-strófa: **aab ccb ddb** (kilenc rövid sor). Zrínyi-strófa: **aaaa** (négy felező tizenkettes, bokorrím)."
+    },
+    {
+      "mistake": "Mikes leveleit valódi magánleveleknek tekinti, amelyeket egy élő nagynéninek küldött el.",
+      "fix": "A *Törökországi levelek* **fiktív levelek**: a címzett („P. E. grófné”, „édes néném”) kitalált személy; a mű szépirodalmi alkotás, első kiadása 1794-ben jelent meg, jóval Mikes halála után."
+    },
+    {
+      "mistake": "A barokkot és a reneszánszt csak évszámokkal különbözteti meg, a világkép jellemzése nélkül.",
+      "fix": "Reneszánsz: földi élet, ember, szépség, harmónia (Balassi vitézi és szerelmi versei). Barokk: Isten mindenhatósága, bűn–büntetés, mártírium, mulandóság, pompa, ellentétek (Zrínyi, Pázmány)."
+    }
+  ],
+  "summary": [
+    "A magyarországi humanizmus legnagyobb költője Janus Pannonius (1434–1472), aki latinul írt epigrammákat és elégiákat (*Egy dunántúli mandulafáról*, 1466).",
+    "A reformáció az anyanyelvű írásbeliséget hozta: Sylvester *Új testamentum*a (1541), Károli Vizsolyi Bibliája (1590), Heltai *Száz fabulá*ja (1566), Bornemisza *Magyar Elektrá*ja (1558), Tinódi históriás énekei (*Cronica*, 1554).",
+    "Balassi Bálint (1554–1594) három nagy témája az istenes, a szerelmes és a vitézi költészet; nevéhez fűződik a Balassi-strófa (aab ccb ddb).",
+    "A Júlia-ciklus (1588–89) Losonczy Annához szól; az *Egy katonaének* a végvári élet reneszánsz dicsérete.",
+    "A barokk fő magyar alakjai Pázmány Péter (*Kalauz*, 1613) és Zrínyi Miklós (1620–1664).",
+    "A *Szigeti veszedelem* (1651) 15 énekes barokk eposz a költő dédapjának szigetvári hősi haláláról; formája a Zrínyi-strófa.",
+    "A kuruc költészet a Rákóczi-szabadságharc (1703–1711) névtelen, kéziratos lírája (*Rákóczi-nóta*, *Csinom Palkó*).",
+    "Mikes Kelemen (1690–1761) *Törökországi levelek* című, 207 fiktív levélből álló művében a száműzetés, a honvágy és a humor fonódik össze."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Milyen nyelven írt Janus Pannonius?",
+        "options": [
+          "magyarul",
+          "horvátul",
+          "olaszul",
+          "latinul"
+        ],
+        "answer": 3,
+        "explain": "Janus humanista költő volt, verseit latinul írta; Itáliában, Guarino da Verona ferrarai iskolájában tanult."
+      },
+      {
+        "q": "Melyik rímképlet a Balassi-strófáé?",
+        "options": [
+          "aab ccb ddb",
+          "abab cdcd",
+          "aba bcb cdc",
+          "aabb ccdd"
+        ],
+        "answer": 0,
+        "explain": "Balassi-strófa: aab ccb ddb (kilenc rövid sor). Az aba bcb cdc a tercina, az abab keresztrím, az aabb páros rím; a Zrínyi-strófa aaaa."
+      },
+      {
+        "q": "Kit nevez Balassi verseiben Júliának?",
+        "options": [
+          "Dobó Krisztinát",
+          "Losonczy Annát",
+          "Wesselényi Ferencnét",
+          "Szűz Máriát"
+        ],
+        "answer": 1,
+        "explain": "Júlia Losonczy Anna; Dobó Krisztina Balassi felesége volt (1584), Wesselényi Ferenc felesége a Célia-versek címzettje."
+      },
+      {
+        "q": "Hány énekből áll a *Szigeti veszedelem*?",
+        "options": [
+          "12",
+          "24",
+          "15",
+          "33"
+        ],
+        "answer": 2,
+        "explain": "Zrínyi eposza 15 énekes; az *Adriai tengernek Syrenaia* kötetben jelent meg (Bécs, 1651)."
+      },
+      {
+        "q": "Kit hív segítségül Zrínyi a Múzsa helyett az eposz invokációjában?",
+        "options": [
+          "Mars istent",
+          "Szent Lászlót",
+          "Apollónt",
+          "Szűz Máriát"
+        ],
+        "answer": 3,
+        "explain": "A keresztény barokk eposz a pogány Múzsa helyett Szűz Máriához fohászkodik."
+      },
+      {
+        "q": "Melyik évben jelent meg Károli Gáspár teljes bibliafordítása Vizsolyban?",
+        "options": [
+          "1590",
+          "1541",
+          "1566",
+          "1613"
+        ],
+        "answer": 0,
+        "explain": "A Vizsolyi Biblia 1590-ben jelent meg. 1541: Sylvester *Új testamentum*a; 1566: Heltai *Száz fabulá*ja; 1613: Pázmány *Kalauz*a."
+      },
+      {
+        "q": "Hol írta Mikes Kelemen leveleinek nagy részét?",
+        "options": [
+          "Zágonban",
+          "Rodostóban",
+          "Párizsban",
+          "Bécsben"
+        ],
+        "answer": 1,
+        "explain": "Mikes a Rákóczi-emigrációval 1720-tól Rodostóban élt a Márvány-tenger partján; ott is halt meg 1761-ben."
+      },
+      {
+        "q": "Melyik mű tartozik a kuruc költészethez?",
+        "options": [
+          "Száz fabula",
+          "Magyar Elektra",
+          "Csinom Palkó",
+          "Szép magyar komédia"
+        ],
+        "answer": 2,
+        "explain": "A *Csinom Palkó* névtelen kuruc dal. A *Száz fabula* Heltai, a *Szép magyar komédia* Balassi, a *Magyar Elektra* Bornemisza műve."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szerzőket a műveikkel, és add meg a műfajt is!\n\n*Szerzők:* Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen, Heltai Gáspár, Bornemisza Péter, Tinódi Lantos Sebestyén\n\n*Művek:* Szigeti veszedelem, Törökországi levelek, Egy dunántúli mandulafáról, Száz fabula, Magyar Elektra, Egy katonaének, Cronica",
+        "hints": [
+          "A két latinul író és a két 18. századi szerzőt könnyű azonosítani; a reformáció kori szerzőknél gondolj a műfajokra: állatmese, dráma, históriás ének.",
+          "A *Magyar Elektra* egy görög tragédia átdolgozása."
+        ],
+        "solution": "- **Janus Pannonius** – *Egy dunántúli mandulafáról* – elégia (latin nyelvű)\n- **Balassi Bálint** – *Egy katonaének* – vitézi ének (dal, Balassi-strófában)\n- **Zrínyi Miklós** – *Szigeti veszedelem* – eposz\n- **Mikes Kelemen** – *Törökországi levelek* – fiktív levélgyűjtemény\n- **Heltai Gáspár** – *Száz fabula* – fabula (állatmese)\n- **Bornemisza Péter** – *Magyar Elektra* – tragédia (Szophoklész-átdolgozás)\n- **Tinódi Lantos Sebestyén** – *Cronica* – históriás énekek gyűjteménye"
+      },
+      {
+        "level": "alap",
+        "prompt": "Állítsd időrendbe az eseményeket!\n\nA) Megjelenik a Vizsolyi Biblia.\nB) Janus Pannonius meghal Medvevárban.\nC) Mikes Kelemen megírja első levelét Gallipoliban.\nD) Megjelenik Sylvester János *Új testamentum*a.\nE) Megjelenik az *Adriai tengernek Syrenaia*.\nF) Balassi Bálint halálos sebet kap Esztergom ostrománál.\nG) Megjelenik Pázmány Péter *Kalauz*a.",
+        "hints": [
+          "Janus a 15. században élt, Mikes a 18.-ban.",
+          "A 16. századi események: 1541, 1590, 1594."
+        ],
+        "solution": "**B** (1472) → **D** (1541) → **A** (1590) → **F** (1594) → **G** (1613) → **E** (1651) → **C** (1717)"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Minden állításban EGY hiba van. Húzd alá (írd ki) a hibás adatot, és javítsd!\n\na) Balassi Bálint Júlia-ciklusa Dobó Krisztinához szól.\nb) Zrínyi Miklós *Szigeti veszedelem* című eposza a költő nagyapjának állít emléket.\nc) Mikes Kelemen *Törökországi levelek* című műve 107 levélből áll.\nd) Heltai Gáspár *Száz fabulá*ja Vergilius állatmeséit dolgozza át.\ne) A kuruc költészet a Bocskai-szabadságharc korában virágzott.",
+        "hints": [
+          "Balassi felesége és Júlia nem ugyanaz a személy.",
+          "A *Száz fabula* mintája egy görög meseíró; a kuruc kor II. Rákóczi Ferenc szabadságharcához kötődik."
+        ],
+        "solution": "a) *Dobó Krisztinához* → **Losonczy Annához** (Dobó Krisztina Balassi felesége volt).\nb) *nagyapjának* → **dédapjának**.\nc) *107* → **207** levél.\nd) *Vergilius* → **Aiszóposz** (Ezópus) meséit.\ne) *Bocskai-szabadságharc* → **Rákóczi-szabadságharc** (1703–1711)."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Értelmezd Janus Pannonius *Egy dunántúli mandulafáról* (1466) című elégiájának központi képét! A vers latin eredetijét és fordításait nem kell idézned – a következő összefoglalásból dolgozz:\n\n*A költő egy mandulafát lát Pannóniában, amely a tél végén, túl korán bontja ki virágait; a ritka, szép virágzást azonban elpusztítja a fagy.*\n\na) Milyen műfajba tartozik a vers, és miért?\nb) Mit jelképezhet a korán virágzó mandulafa?\nc) Hogyan kapcsolódik a kép Janus humanista költői helyzetéhez?",
+        "hints": [
+          "Az elégia fájdalmas, merengő hangú, veszteségről szól.",
+          "A mandulafa mediterrán, déli növény – hogyan kerül Pannóniába, és mi történik vele?",
+          "Janus Itáliában tanult, majd hazatért: milyen lehetett „déli” műveltséggel élni Mátyás Magyarországán?"
+        ],
+        "solution": "a) **Elégia**: mérsékelten fájdalmas, elmúláson, veszteségen merengő vers; Janus érett költészetének jellegzetes műfaja.\n\nb) A korán virágzó, de a fagytól elpusztuló fa a **korán jött, idő előtti szépség** és a **törékeny sors** jelképe: a merész kezdeményezés, amely nem találja meg a hozzá illő környezetet.\n\nc) Az értelmezések szerint a kép **Janus önarcképe**: az Itáliában kibontakozott humanista költő Pannóniában a reneszánsz műveltség korai hírnöke, akinek tehetsége a hazai „hideg” környezetben nem bontakozhat ki teljesen. A vers így a **humanista öntudat** (büszkeség a ritka virágzásra) és a **magány, a kiszolgáltatottság** érzésének egysége.\n\n*Fogalmazási tipp:* „A mandulafa a korán érkező humanista költő jelképe” – mindig mondd ki egy mondatban a szimbólum jelentését, majd indokold."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Irodalmi feladatlap-típus (4 pont):** Sorold be a jellemzőket a reneszánsz vagy a barokk korstílushoz! Egy-egy jegy csak egy helyre kerülhet.\n\nA) a földi élet, a természet és a szerelem ünneplése\nB) Isten mindenhatósága, a bűn és a büntetés gondolata\nC) harmónia, arányosság, az antik minták követése\nD) pompa, monumentalitás, erős ellentétek, hosszú körmondatok\nE) mártírium, a halál és a mulandóság hangsúlya\nF) a cselekvő, szép életforma eszménye (pl. a végvári vitéz)\n\nUtána nevezz meg egy-egy magyar művet, amelyben a két korstílus jegyei megjelennek!",
+        "hints": [
+          "A reneszánsz az ember és a földi élet felé fordul, a barokk az égi, isteni rend felé.",
+          "Balassi *Egy katonaének*e és Zrínyi *Szigeti veszedelem*e jó példapár."
+        ],
+        "solution": "- **Reneszánsz:** A, C, F – példa: Balassi Bálint: *Egy katonaének* (vagy a Júlia-versek); Janus Pannonius epigrammái.\n- **Barokk:** B, D, E – példa: Zrínyi Miklós: *Szigeti veszedelem*; Pázmány Péter prózája.\n\n*Pontozás saját szavakkal:* hat helyes besorolás és két helyes példa = 4 pont; két-két hibás besorolás egy-egy pontot von le."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Szóbeli tételvázlat / esszévázlat:** *A vitézi eszmény a 16–17. századi magyar irodalomban: Balassi Bálint és Zrínyi Miklós.* Készíts 8–10 pontos vázlatot, amelyben összeveted a két szerző vitézképét és világlátását!",
+        "hints": [
+          "Kezdd a történelmi háttérrel: török hódoltság, végvári harcok.",
+          "Balassinál a vitézi élet szép, szabad, élvezetes – reneszánsz életérzés; Zrínyinél a vitézség Isten szolgálata, mártírium – barokk világkép.",
+          "Ne felejtsd el a formát: Balassi-strófa (énekelt líra) vs. Zrínyi-strófa (eposz)."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** a török elleni harc a 16–17. századi magyar irodalom központi élménye; a végvári vitéz alakja a korszak hőse.\n2. **Előzmény:** Tinódi Lantos Sebestyén históriás énekei (*Cronica*, 1554) – verses tudósítás a harcokról.\n3. **Balassi Bálint (1554–1594):** maga is végvári katona volt (Eger, Érsekújvár), Esztergom ostrománál halt meg (1594).\n4. **Egy katonaének:** a végek dicsérete, retorikai kérdés, tavaszi táj, a vitézi élet szabadsága és szépsége – **reneszánsz** életöröm, a földi élet értéke.\n5. **Forma:** Balassi-strófa, nótajelzés – énekelt líra.\n6. **Zrínyi Miklós (1620–1664):** hadvezér és költő; a török elleni összefogás programja prózai műveiben is (*Az török áfium ellen való orvosság*, 1660–61).\n7. **Szigeti veszedelem (1651):** a dédapa hősi halála; Isten büntetése és kegyelme, a hős tudatos mártírhalála, angyalok – **barokk** világkép.\n8. **Forma:** eposz, Zrínyi-strófa, eposzi kellékek (propozíció, invokáció Szűz Máriához).\n9. **Összevetés:** Balassinál a vitézség **esztétikai és életforma-eszmény** (a szép, szabad élet), Zrínyinél **erkölcsi-vallási küldetés** (áldozat a közösségért és Istenért). Az egyiknél a jelen, a másiknál az örökkévalóság a viszonyítási pont.\n10. **Befejezés:** a két életmű a reneszánsz és a barokk világlátás különbségét példázza; továbbélésük a 19. század nemzeti irodalmában (pl. Arany Zrínyi-tisztelete, [[ir-arany]]).\n\n*Ellenőrizd:* van-e korszak, két mű pontos ismerete, formai elemzés, és **összevetés** – nem csak két külön bemutatás."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**15. század – humanizmus.** Mátyás király (1458-tól uralkodott) udvara Itália után Európa egyik reneszánsz központja; a műveltség nyelve a latin. Janus Pannonius, Vitéz János nagybátyja támogatásával, Itáliában tanult.\n\n**16. század – reformáció és török hódoltság.** Mohács (1526) után az ország három részre szakad. A reformáció az anyanyelvű kultúrát teremti meg: bibliafordítások (Sylvester 1541, Károli 1590), magyar nyelvű prédikációk, énekek, a nyomdák elterjedése. A török elleni harcokról a históriás énekek (Tinódi) tudósítanak. A század végén Balassi Bálint a magyar nyelvű műlíra megteremtője.\n\n**17. század – barokk és ellenreformáció.** Pázmány Péter (1570–1637), 1616-tól esztergomi érsek, hitvitázó prózája (*Kalauz*, 1613) és a nagyszombati egyetem alapítása (1635) a katolikus megújulás eszközei. Zrínyi Miklós, akinek neveltetését Pázmány felügyelte, eposzában és politikai írásaiban a török kiűzéséért és az erkölcsi megújulásért száll síkra.\n\n**18. század eleje – kuruc kor és emigráció.** II. Rákóczi Ferenc szabadságharca (1703–1711) után a fejedelem és kísérete emigrációba kényszerül (Lengyelország, Franciaország, végül Törökország). Ekkor születnek a kuruc dalok és Mikes Kelemen levelei. A korszakot a felvilágosodás követi ([[ir-csokonai]]).",
+    "career": "**Janus Pannonius (1434–1472):** 1434. augusztus 29-én született Szlavóniában, a Dráva mentén; anyja, Vitéz Borbála, Vitéz János (a későbbi esztergomi érsek) testvére volt. 1447-ben Itáliába küldték: Ferrarában Guarino da Verona iskolájában tanult, majd Padovában egyházjogot végzett. 1458-ban tért haza; a királyi kancellárián dolgozott, pécsi püspök és alkancellár lett. Nagybátyjával együtt csatlakozott a Mátyás elleni összeesküvéshez; menekülés közben halt meg Medvevárban (Zágráb mellett), 1472. március 27-én.\n\n**Balassi Bálint (1554–1594):** 1554. október 20-án született Zólyom várában, protestáns főúri családban; nevelője Bornemisza Péter volt. Megfordult Báthori István erdélyi fejedelem udvarában; 1584-ben feleségül vette unokatestvérét, Dobó Krisztinát (a házasság perekbe fulladt). Egerben, majd Érsekújvárott szolgált végvári tisztként. 1588–89: Júlia-ciklus, *Szép magyar komédia*. 1589-ben Lengyelországba ment. 1594. május 19-én Esztergom ostrománál halálosan megsebesült, május 30-án meghalt. Szerelmes versei életében nem jelentek meg; kéziratuk 1874-ben került elő, 1879-ben adták ki.\n\n**Zrínyi Miklós (1620–1664):** 1620. május 3-án született Csáktornyán; apja halála után Pázmány Péter felügyelte neveltetését. Hadvezér; 1663-ban I. Lipót a magyar haderő főparancsnokává nevezte ki. 1651: *Adriai tengernek Syrenaia* (Bécs) – benne a *Szigeti veszedelem*. Prózai művei: *Vitéz hadnagy* (1650–53), *Mátyás király életéről való elmélkedések* (1656–57), *Az török áfium ellen való orvosság* (1660–61; kéziratban terjedt, nyomtatásban 1705-ben jelent meg). 1664. november 18-án vadászaton egy sebzett vadkan ölte meg a Csáktornya melletti kursaneci erdőben.\n\n**Mikes Kelemen (1690–1761):** 1690 augusztusában született Zágonban (Erdély). 1707 körül került II. Rákóczi Ferenc udvarába belső inasként, később belső kamarás lett. 1711-ben a fejedelemmel Lengyelországba, 1713-ban Franciaországba, 1717-ben Törökországba ment; 1720-tól Rodostóban élt. 1717. október 10. és 1758. december 20. között írta a *Törökországi levelek* 207 levelét; francia vallásos és szórakoztató műveket is fordított. 1761. október 2-án pestisben halt meg Rodostóban. Levelei 1794-ben jelentek meg először.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Nyelv és közönség:** Janus latin verseivel az európai humanista közönséghez szól, és büszkén hirdeti, hogy Pannónia is ad költőt; a 16. századtól a magyar nyelv válik az irodalom nyelvévé (reformáció, Balassi). Balassi versei még énekelt líra (nótajelzések), Zrínyi eposza már olvasásra szánt nagyepika.\n- **Ember és Isten:** Balassinál a földi élet szép és teljes, de istenes verseiben a bűnbánat és a lelki béke vágya is megszólal (*Adj már csendességet*). Zrínyinél minden történés az isteni terv része – barokk teocentrikus világkép.\n- **Haza és közösség:** a török elleni harc (Tinódi, Balassi, Zrínyi), a Habsburg-ellenes küzdelem (kuruc költészet) és a száműzetés (Mikes) a közösségi felelősség és a hazához való kötődés különböző formái.\n- **Személyes hang:** Janus elégiáinak magánya, Balassi szerelmi vallomásai, Mikes leveleinek csevegő, ironikus hangja – a személyes élmény megjelenése a régi irodalomban.\n- **Műfajteremtés:** a magyar irodalom ebben a korszakban veszi át és honosítja meg az európai műfajokat (epigramma, elégia, eposz, komédia, fabula, levél).",
+    "motifs": [
+      "végvár, vitézség",
+      "tavasz és természet (Balassi)",
+      "a kedves eszményítése (Júlia)",
+      "isteni büntetés és mártírium (Zrínyi)",
+      "Fortuna, a forgandó szerencse",
+      "bujdosás, száműzetés, honvágy (kuruc dalok, Mikes)",
+      "a korán virágzó fa (Janus)",
+      "haza és Pannónia"
+    ],
+    "connections": "- **Antik minták:** Janus epigrammái és elégiái, Zrínyi Vergilius-követése, Bornemisza Szophoklész-átdolgozása – [[ir-antik-biblia]], [[ir-drama-vilag]].\n- **Verstan:** Balassi-strófa, Zrínyi-strófa, felező tizenkettes – [[ir-poetika]].\n- **Európai háttér:** reneszánsz és barokk – [[ir-vilag-kozepkor-felvilagosodas]].\n- **Továbbélés:** a felvilágosodás és Csokonai ([[ir-csokonai]]); a 19. század nemzeti romantikája Zrínyit és a kuruc hagyományt eszményíti ([[ir-romantika]]); a hazatérés és száműzetés motívuma: [[sz-temakifejto-motivum]].\n- **Nyelvtörténet:** a reformáció kori nyomtatványok és bibliafordítások szerepe az irodalmi nyelv kialakulásában – [[ny-nyelvtortenet]].",
+    "authors": [
+      "janus-pannonius",
+      "balassi-balint",
+      "zrinyi-miklos",
+      "mikes-kelemen",
+      "sylvester-janos",
+      "karoli-gaspar",
+      "heltai-gaspar",
+      "bornemisza-peter",
+      "tinodi-lantos-sebestyen",
+      "pazmany-peter"
+    ],
+    "works": [
+      "janus-pannonius--pannonia-dicserete",
+      "janus-pannonius--egy-dunantuli-mandulafarol",
+      "janus-pannonius--bucsu-varadtol",
+      "balassi-balint--egy-katonaenek",
+      "balassi-balint--hogy-juliara-talala",
+      "balassi-balint--adj-mar-csendesseget",
+      "balassi-balint--szep-magyar-komedia",
+      "zrinyi-miklos--szigeti-veszedelem",
+      "zrinyi-miklos--az-torok-afium-ellen-valo-orvossag",
+      "mikes-kelemen--torokorszagi-levelek",
+      "sylvester-janos--uj-testamentum",
+      "karoli-gaspar--vizsolyi-biblia",
+      "heltai-gaspar--szaz-fabula",
+      "bornemisza-peter--magyar-elektra",
+      "tinodi-lantos-sebestyen--cronica",
+      "pazmany-peter--kalauz"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Janus Pannonius – életév, nyelv, fő műfajok",
+      "back": "1434–1472; latinul írt; epigramma (fiatalkor, Itália) és elégia (érett kor, pl. *Egy dunántúli mandulafáról*, 1466)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "A reformáció kori „első” magyar könyvek",
+      "back": "Sylvester: *Új testamentum* (Újsziget, 1541); Károli: Vizsolyi Biblia (1590)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Heltai, Bornemisza, Tinódi",
+      "back": "Heltai: *Száz fabula* (1566); Bornemisza: *Magyar Elektra* (1558); Tinódi: *Cronica* (1554, históriás énekek)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Balassi három nagy témája",
+      "back": "Istenes, szerelmes (Júlia, Célia) és vitézi költészet."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Júlia és Célia",
+      "back": "Júlia: Losonczy Anna (Júlia-ciklus, 1588–89, 25 vers). Célia: Wesselényi Ferenc felesége."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Egy katonaének – latin alcím",
+      "back": "*In laudem confiniorum* – A végek dicséretére; Balassi-strófákban írt, énekelt vers a végvári élet dicséretéről."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Balassi-strófa vs. Zrínyi-strófa",
+      "back": "Balassi: aab ccb ddb. Zrínyi: 4 felező tizenkettes, aaaa."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Szigeti veszedelem – alapadatok",
+      "back": "Zrínyi Miklós; *Adriai tengernek Syrenaia*, Bécs, 1651; 15 ének; eposz; hőse a költő dédapja (Szigetvár, 1566); invokáció Szűz Máriához."
+    },
+    {
+      "kind": "korszak",
+      "front": "A barokk jellemzői",
+      "back": "Ellenreformáció, Isten mindenhatósága, bűn és büntetés, mártírium, mulandóság, pompa, ellentétek, körmondatok (Pázmány, Zrínyi)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Pázmány Péter fő műve",
+      "back": "*Isteni igazságra vezérlő kalauz* (Pozsony, 1613); 1616-tól esztergomi érsek; 1635: nagyszombati egyetem."
+    },
+    {
+      "kind": "korszak",
+      "front": "Kuruc költészet",
+      "back": "A Rákóczi-szabadságharc (1703–1711) névtelen, kéziratos dalai: *Rákóczi-nóta*, *Csinom Palkó*, *Buga Jakab éneke*."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Mikes Kelemen: Törökországi levelek",
+      "back": "207 fiktív levél (1717–1758) egy kitalált nagynénihez („édes néném”, P. E. grófné); Rodostó; első kiadás 1794."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Janus Pannonius (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/6.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – reformáció (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/7.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Balassi (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/8.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Pázmány, barokk (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/9.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Zrínyi (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/10.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – Mikes, kuruc dalok (MEK)",
+      "url": "https://mek.oszk.hu/02000/02042/html/12.html"
+    },
+    {
+      "title": "Zrínyi Miklós (költő) – Wikipédia",
+      "url": "https://hu.wikipedia.org/wiki/Zrínyi_Miklós_(költő)"
+    },
+    {
+      "title": "Mikes Kelemen (író) – Wikipédia",
+      "url": "https://hu.wikipedia.org/wiki/Mikes_Kelemen_(író)"
+    },
+    {
+      "title": "Bálint Balassi – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1lint_Balassi"
+    },
+    {
+      "title": "Janus Pannonius – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Janus_Pannonius"
+    },
+    {
+      "title": "The Siege of Sziget – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Siege_of_Sziget"
+    },
+    {
+      "title": "Klaniczay Tibor: Előszó a Szigeti veszedelemhez (1959)",
+      "url": "https://iti.abtk.hu/images/klaniczay-honlap/klaniczay-cikkek/1959/eloszo.-szigeti-veszedelem.pdf"
+    },
+    {
+      "title": "Balassa Bálint minden munkái (Dézsi Lajos kiadása) – MEK",
+      "url": "https://mek.oszk.hu/15100/15110/fulszoveg.html"
+    },
+    {
+      "title": "A magyar irodalom arcképcsarnoka: Janus Pannonius – MEK",
+      "url": "https://mek.oszk.hu/01100/01149/html/janusp.htm"
+    },
+    {
+      "title": "Mikes Kelemen: Törökországi levelek (válogatás) – MEK",
+      "url": "https://www.mek.oszk.hu/00800/00879/00879.pdf"
+    },
+    {
+      "title": "The Life of Bálint Balassi – Hungarian Conservative",
+      "url": "https://hungarianconservative.com/?p=14792"
+    },
+    {
+      "title": "Oktatási Hivatal: 2026. októberi középszintű feladatlap (a Szigeti veszedelem nyitóversszakai) – a projekt src/text mappája"
+    }
+  ],
+  "unverified": [
+    "A Szigeti veszedelem keletkezési idejét a források eltérően adják meg (1645–46 tele: Klaniczay, Czigány; 1647–48: magyar Wikipédia), ezért a leckében csak a megjelenés éve (1651) szerepel.",
+    "A *Pannonia dicsérete* és a *Mars istenhez* tartalmi összefoglalása és az *Egy dunántúli mandulafáról* központi képének (korai virágzás, fagy) leírása saját ismereten alapul; a mandulafa-elégia évét (1466) és műfaját Czigány igazolja.",
+    "Az *Egy katonaének* szerkezetének leírása (megszólítás, retorikai kérdés, tavaszi képek) a MEK Dézsi-kiadásának tartalmi összefoglalásán alapul, a vers szövegét szó szerint nem tudtam ellenőrizni, ezért nem idéztem.",
+    "A *Hogy Júliára talála* halmozó, magasztaló megszólításainak leírása saját ismereten alapul.",
+    "A virágének kifejezés és a kéziratos énekeskönyvek 17–18. századi szerepe nem szerepel a leckében, mert nem találtam rá megbízható forrást; a „népszerű világi költészet” követelménypontot a kuruc dalok képviselik."
+  ],
+  "minutes": 51,
+  "oneMinute": [
+    "Janus Pannonius (1434–1472) a magyarországi humanizmus legnagyobb költője; latinul írt epigrammákat és elégiákat.",
+    "A 16. századi reformáció hozta el az anyanyelvű irodalmat: bibliafordítások (Károli, 1590), Heltai, Bornemisza, Tinódi.",
+    "Balassi Bálint három nagy témája az istenes, a szerelmes és a vitézi költészet; nevéhez fűződik a Balassi-strófa.",
+    "A barokk fő alakjai Pázmány Péter és Zrínyi Miklós, akinek *Szigeti veszedelem* című eposza 1651-ben jelent meg.",
+    "Mikes Kelemen *Törökországi levelek*ében a száműzetés, a honvágy és a humor fonódik össze."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** a *Szigeti veszedelem* műfaja és tárgya, Balassi három témája, a Balassi-strófa rímképlete, részlet korstílushoz (reneszánsz, barokk) rendelése, Károli bibliafordítása, Mikes műve.\n- **Szóbeli:** választható szerző vagy korszak bemutatása egy-két mű alapján."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 0,
+      "title": "Kulcsadatok",
+      "text": "- **Balassi-strófa:** aab ccb ddb\n- **Zrínyi-strófa:** aaaa (négy felező tizenkettes)\n- *Szigeti veszedelem*: 1651, 15 ének, barokk eposz\n- Vizsolyi Biblia (Károli): 1590"
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Memoriter: Szigeti veszedelem",
+      "text": "> Fegyvert, s vitézt éneklek, török hatalmát\n> Ki meg merte várni, Szulimán haragját,\n> Ama nagy Szulimánnak hatalmas karját,\n> Az kinek Europa rettegte szablyáját.\n— Zrínyi Miklós: Szigeti veszedelem (1651)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: Szigeti veszedelem",
+      "text": "A *Szigeti veszedelem* **eposz**, nem elbeszélő költemény, és hőse a költő **dédapja**, a szigetvári hős (1566) – nem az apja vagy a nagyapja."
+    }
+  ],
+  "fullTexts": [
+    {
+      "title": "Egy katonaének",
+      "author": "Balassi Bálint",
+      "authorDied": 1594,
+      "text": "az “Csak búbánat” nótájára\n\n1\n\nVitézek, mi lehet ez széles föld felett\nszebb dolog az végeknél?\nHolott kikeletkor az sok szép madár szól,\nkivel ember ugyan él;\nMező jó illatot, az ég szép harmatot\nád, ki kedves mindennél.\n\n2\n\nEllenség hírére vitézeknek szíve\ngyakorta ott felbuzdul,\nSőt azon kívül is, csak jó kedvébűl is\nvitéz próbálni indul,\nHolott sebesedik, öl, fog, vitézkedik,\nhomlokán vér lecsordul.\n\n3\n\nVeres zászlók alatt lobogós kopiát\nvitézek ott viselik,\nRoppant sereg előtt távol az sík mezőt\nszéllyel nyargalják, nézik;\nAz párduckápákkal, fényes sisakokkal,\nforgókkal szép mindenik.\n\n4\n\nJó szerecsen lovak alattok ugrálnak,\nhogyha trombita riadt,\nKöztök ki strázsát áll, ki lováról leszáll,\nnyugszik reggel, hol virradt,\nMidőn éjten-éjjel csataviseléssel\nmindenik lankadt s fáradt.\n\n5\n\nAz jó hírért, névért s az szép tisztességért\nők mindent hátra hadnak,\nEmberségről példát, vitézségről formát\nmindeneknek ők adnak,\nMidőn, mint jó rárók, mezőn széllyel járók,\nvagdalkoznak, futtatnak.\n\n6\n\nEllenséget látván örömmel kiáltván\nők kopiákot törnek,\nS ha súlyosan vagyon az dolog harcokon,\nszólítatlan megtérnek,\nSok vérben fertezvén arcul reá térvén\nűzőt sokszor megvernek.\n\n7\n\nAz nagy széles mező, az szép liget, erdő\nsétáló palotájok,\nAz utaknak lese, kemény harcok helye\ntanuló oskolájok,\nCsatán való éhség, szomjúság, nagy hévség\ns fáradtság múlatságok.\n\n8\n\nAz éles szablyákban örvendeznek méltán,\nmert ők fejeket szednek,\nViadalhelyeken véresen, sebesen,\nhalva sokan feküsznek,\nSok vad s madár gyomra gyakran koporsója\nvitézül holt testeknek.\n\n9\n\nÓh, végbelieknek, ifjú vitézeknek\ndicséretes serege!\nKiknek ez világon szerteszerént vagyon\nmindeneknél jó neve,\nMint sok fát gyümölccsel, sok jó szerencsékkel\náldjon Isten mezőkbe!",
+      "source": "https://github.com/ELTE-DH/poetry-corpus",
+      "sourceTitle": "ELTE Verskorpusz – Balassi Bálint összes versei (MEK 00609), eredeti helyesírással"
+    }
+  ]
+}

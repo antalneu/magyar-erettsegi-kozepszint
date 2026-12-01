@@ -1,0 +1,438 @@
+[
+ {
+  "id": "petofi-sandor--az-alfold",
+  "author": "petofi-sandor",
+  "title": "Az Alföld",
+  "published": "1844 (Pest, július)",
+  "genre": "tájleíró költemény",
+  "theme": "Az alföldi róna mint a szabadság és a szülőföld tája a romantikus hegyvidékkel szemben.",
+  "structure": "Elutasítás (Kárpátok) → panorámaszerű tájkép, közelítő képek → személyes vallomás (szülőföld, sír).",
+  "keys": [
+   "tájlíra",
+   "Kárpátok – Alföld ellentét",
+   "szabadság-szimbólum",
+   "népiesség"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184403.htm"
+ },
+ {
+  "id": "petofi-sandor--janos-vitez",
+  "author": "petofi-sandor",
+  "title": "János vitéz",
+  "published": "1845 (írta 1844-ben)",
+  "genre": "elbeszélő költemény (népies)",
+  "theme": "A szegény árva Kukorica Jancsi kalandjai és hűsége Iluskához; a szerelem a halálnál erősebb.",
+  "structure": "Népmesei hősi út: elűzetés, huszárkaland, francia hadjárat, csodás próbák, Tündérország.",
+  "keys": [
+   "népmese és hősi epika ötvözete",
+   "a nép fia mint hős",
+   "hűség",
+   "felező tizenkettes"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/00300/00355/html/ABC11587/12155.htm"
+ },
+ {
+  "id": "petofi-sandor--a-xix-szazad-koltoi",
+  "author": "petofi-sandor",
+  "title": "A XIX. század költői",
+  "published": "1847 (Pest, január)",
+  "genre": "ars poetica, programvers",
+  "theme": "A költő felelőssége: a nép vezetője, aki az igazságos társadalom felé mutat utat.",
+  "structure": "Figyelmeztetés → bibliai párhuzam (lángoszlop, Kánaán) → az ál-próféták elítélése → a cél megfogalmazása.",
+  "keys": [
+   "vátesz-költő",
+   "lángoszlop, Kánaán",
+   "társadalmi igazság",
+   "felszólító hangnem"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184701.htm"
+ },
+ {
+  "id": "petofi-sandor--a-tisza",
+  "author": "petofi-sandor",
+  "title": "A Tisza",
+  "published": "1847 (Pest, február)",
+  "genre": "tájleíró költemény (jelképes táj)",
+  "theme": "A nyugodt esti folyó áradó, pusztító erővé változik – a nép kitörő erejének képe.",
+  "structure": "Kétrészes: idilli esti tájkép → az áradás dinamikus képe.",
+  "keys": [
+   "szelíd és pusztító természet ellentéte",
+   "jelképes táj",
+   "forradalmi előérzet"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184701.htm"
+ },
+ {
+  "id": "petofi-sandor--szeptember-vegen",
+  "author": "petofi-sandor",
+  "title": "Szeptember végén",
+  "published": "1847 (szeptember, Koltó)",
+  "genre": "elégikus hitvesi dal",
+  "theme": "A boldog házasság idején az elmúlásra és a halál utáni hűségre gondol a lírai én.",
+  "structure": "Három versszak: tájkép és az élet évszakai → a feleség jövőbeli özvegysége → a halálon túli szerelem képe.",
+  "keys": [
+   "hitvesi líra",
+   "még – már időszerkezet",
+   "táj mint metafora",
+   "szerelem és halál"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184707.htm"
+ },
+ {
+  "id": "petofi-sandor--minek-nevezzelek",
+  "author": "petofi-sandor",
+  "title": "Minek nevezzelek?",
+  "published": "1848 (Pest, január)",
+  "genre": "hitvesi szerelmes vers",
+  "theme": "A szerelem kimondhatatlansága: a lírai én nem talál elég szép nevet a feleségének.",
+  "structure": "Visszatérő kérdés; fokozódó metaforák (szem, hang, csók, ölelés).",
+  "keys": [
+   "Szendrey Júlia",
+   "kérdés-refrén",
+   "fokozás",
+   "himnikus hang"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184801.htm"
+ },
+ {
+  "id": "petofi-sandor--nemzeti-dal",
+  "author": "petofi-sandor",
+  "title": "Nemzeti dal",
+  "published": "1848 (Pest, március 13.)",
+  "genre": "forradalmi dal, közéleti vers",
+  "theme": "Felszólítás a szabadságért vívott harcra; a múlt szégyene és a jövő dicsősége.",
+  "structure": "Hat versszak, mindegyik után eskü-refrén; kérdés–felelet, felszólítás.",
+  "keys": [
+   "március 15. jelképe",
+   "szónoki szerkezet",
+   "refrén mint eskü",
+   "rabság – szabadság"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/01000/01006/html/vs184802.htm"
+ },
+ {
+  "id": "petofi-sandor--az-apostol",
+  "author": "petofi-sandor",
+  "title": "Az apostol",
+  "published": "1848 (augusztus)",
+  "genre": "elbeszélő költemény",
+  "theme": "A kitaszított, a népért és a szabadságért élő forradalmár tragikus sorsa.",
+  "structure": "A hős életútja a születéstől a merénylet kudarcáig; komor társadalomrajz.",
+  "keys": [
+   "a forradalmár magánya",
+   "társadalmi igazságtalanság",
+   "tragikus világkép",
+   "a János vitéz ellenpontja"
+  ],
+  "lessons": [
+   "ir-petofi"
+  ],
+  "source": "https://mek.oszk.hu/00300/00355/html/ABC11587/12155.htm"
+ },
+ {
+  "id": "arany-janos--toldi",
+  "author": "arany-janos",
+  "title": "Toldi",
+  "published": "1847 (írta 1846-ban)",
+  "genre": "elbeszélő költemény",
+  "theme": "Toldi Miklós, az erős és becsületes, de megalázott nemesifjú útja a király kegyéig.",
+  "structure": "Előhang és 12 ének; forrása Ilosvai Selymes Péter históriás éneke.",
+  "keys": [
+   "testi erő és lelki nemesség",
+   "népies hős",
+   "Kisfaludy Társaság díja (1847)",
+   "felező tizenkettes"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+ },
+ {
+  "id": "arany-janos--leteszem-a-lantot",
+  "author": "arany-janos",
+  "title": "Letészem a lantot",
+  "published": "1850 körül (a szabadságharc bukása után)",
+  "genre": "elégikus ars poetica",
+  "theme": "A költői elnémulás: Petőfi és az ifjúság elvesztése, a közösségi költészet értelmének válsága.",
+  "structure": "A múlt (baráti együttlét, lelkesedés) és a reménytelen jelen szembeállítása.",
+  "keys": [
+   "lírai válság",
+   "Petőfi elvesztése",
+   "múlt – jelen ellentét",
+   "a lant mint a költészet jelképe"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+ },
+ {
+  "id": "arany-janos--csaladi-kor",
+  "author": "arany-janos",
+  "title": "Családi kör",
+  "published": "1851 körül",
+  "genre": "életkép, idill",
+  "theme": "Esti falusi családi jelenet, amely a szabadságharc utáni idők menedéke.",
+  "structure": "Kintről befelé haladó képsor (udvar → konyha → család), a vándor érkezése; visszatérő nyitósor.",
+  "keys": [
+   "idill és történelem",
+   "festői életkép",
+   "keretes szerkezet",
+   "népiesség"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+ },
+ {
+  "id": "arany-janos--agnes-asszony",
+  "author": "arany-janos",
+  "title": "Ágnes asszony",
+  "published": "1853 (nagykőrösi korszak)",
+  "genre": "lélektani ballada",
+  "theme": "A férjgyilkosságban bűnrészes asszony bűnhődése: a lelkiismeret furdalása és megőrülése.",
+  "structure": "Kihagyásos cselekmény: mosás – börtön – bíróság – hazatérés és évekig tartó mosás; refrén.",
+  "keys": [
+   "bűn és bűnhődés",
+   "balladai homály",
+   "a folt mint a bűn jele",
+   "belső büntetés"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+ },
+ {
+  "id": "arany-janos--szondi-ket-aprodja",
+  "author": "arany-janos",
+  "title": "Szondi két apródja",
+  "published": "1856 (nagykőrösi korszak)",
+  "genre": "történelmi ballada",
+  "theme": "A Drégelynél hősi halált halt Szondi apródjai nem hajlandók a győztes török basát dicsőíteni.",
+  "structure": "Két váltakozó szólam: az apródok éneke és a török követ csábító szavai.",
+  "keys": [
+   "hűség",
+   "kettős szólam",
+   "áttétel: a bukás utáni helyzet",
+   "költő és hatalom"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00000/00017/html/f02.htm"
+ },
+ {
+  "id": "arany-janos--a-walesi-bardok",
+  "author": "arany-janos",
+  "title": "A walesi bárdok",
+  "published": "írta 1857, megjelent 1863",
+  "genre": "történelmi ballada",
+  "theme": "A zsarnok dicsőítését megtagadó bárdok vállalják a máglyát; a zsarnokot a lelkiismeret üldözi.",
+  "structure": "Edward útja a néma tájon → lakoma, három bárd → máglya → Edward bűnhődése Londonban.",
+  "keys": [
+   "Ferenc József 1857-es látogatása",
+   "költői helytállás",
+   "zsarnok bűnhődése",
+   "cenzúra, késleltetett megjelenés"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Bards_of_Wales"
+ },
+ {
+  "id": "arany-janos--epilogus",
+  "author": "arany-janos",
+  "title": "Epilógus",
+  "published": "1877 (Őszikék)",
+  "genre": "létösszegző vers",
+  "theme": "Visszatekintés az életre: a kötelességek és hivatal terhe, a késve teljesülő vágyak.",
+  "structure": "Életút-metafora; múlt és jelen mérlege, rezignált zárlat.",
+  "keys": [
+   "létösszegzés",
+   "rezignáció",
+   "a független alkotás vágya",
+   "Őszikék"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00500/00596/html/ciklus/index.html"
+ },
+ {
+  "id": "arany-janos--tengeri-hantas",
+  "author": "arany-janos",
+  "title": "Tengeri-hántás",
+  "published": "1877 (Őszikék)",
+  "genre": "lélektani ballada",
+  "theme": "Az elcsábított és elhagyott lány tragédiája és a hűtlen legény bűnhődése, kukoricafosztó esti mesélésben.",
+  "structure": "Keretes: a hántás estéje a keret, benne egy régi, tragikus történet elbeszélése.",
+  "keys": [
+   "kerettörténet",
+   "bűn és bűnhődés",
+   "közösségi emlékezet",
+   "második balladakorszak"
+  ],
+  "lessons": [
+   "ir-arany"
+  ],
+  "source": "https://mek.oszk.hu/00500/00596/html/ciklus/index.html"
+ },
+ {
+  "id": "vorosmarty-mihaly--zalan-futasa",
+  "author": "vorosmarty-mihaly",
+  "title": "Zalán futása",
+  "published": "1825",
+  "genre": "nemzeti eposz",
+  "theme": "A honfoglalás: Árpád győzelme Zalán fölött; a dicső múlt a tétlen jelen tükre.",
+  "structure": "Eposzi kellékek, invokációval induló, időmértékes hexameteres mű.",
+  "keys": [
+   "nemzeti múlt",
+   "romantikus eposz",
+   "hexameter",
+   "múlt – jelen ellentét"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://www.britannica.com/art/Hungarian-literature/The-19th-century"
+ },
+ {
+  "id": "vorosmarty-mihaly--csongor-es-tunde",
+  "author": "vorosmarty-mihaly",
+  "title": "Csongor és Tünde",
+  "published": "1830 (megjelent 1831)",
+  "genre": "drámai költemény (mesedráma)",
+  "theme": "A boldogság keresése: a pénz, a hatalom és a tudás útja kiábrándít, a boldogság a szerelemben található meg.",
+  "structure": "Öt felvonás; hármas út és a három vándor; komikus párhuzam (Balga–Ilma); az Éj monológja.",
+  "keys": [
+   "filozofikus mese",
+   "Kalmár – Fejedelem – Tudós",
+   "Éj monológja",
+   "földi boldogság"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_V%C3%B6r%C3%B6smarty"
+ },
+ {
+  "id": "vorosmarty-mihaly--szozat",
+  "author": "vorosmarty-mihaly",
+  "title": "Szózat",
+  "published": "1836",
+  "genre": "óda (hazafias felszólítás)",
+  "theme": "Felszólítás a haza iránti feltétlen hűségre; a nemzet kétféle jövője.",
+  "structure": "Keretes szerkezet; múlt – jelen – jövő (jobb kor vagy nagyszerű halál).",
+  "keys": [
+   "második nemzeti énekünk",
+   "Egressy Béni zenéje (1843)",
+   "Himnusz-párhuzam",
+   "hűség és cselekvés"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Sz%C3%B3zat"
+ },
+ {
+  "id": "vorosmarty-mihaly--gondolatok-a-konyvtarban",
+  "author": "vorosmarty-mihaly",
+  "title": "Gondolatok a könyvtárban",
+  "published": "1844",
+  "genre": "gondolati vers",
+  "theme": "Halad-e a világ a könyvek, a kultúra által? Kétségek után a cselekvés vállalása.",
+  "structure": "Kiinduló kérdés → pesszimista érvek → fordulat: a munka mégis kötelesség.",
+  "keys": [
+   "kultúra és nyomor",
+   "retorikus kérdések",
+   "rímtelen jambusok",
+   "cselekvő hazafiság"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://www.universalis.fr/encyclopedie/mihaly-vorosmarty/2-au-service-de-la-nation-1830-1848/"
+ },
+ {
+  "id": "vorosmarty-mihaly--az-emberek",
+  "author": "vorosmarty-mihaly",
+  "title": "Az emberek",
+  "published": "1846",
+  "genre": "gondolati vers",
+  "theme": "Az emberi természet romlottsága és a történelem ismétlődő pusztulása – sötét pesszimizmus.",
+  "structure": "Strófánként ismétlődő zárlat, a reménytelenség fokozása.",
+  "keys": [
+   "pesszimizmus",
+   "történelem mint körforgás",
+   "kozmikus kép",
+   "refrénszerű zárás"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://www.universalis.fr/encyclopedie/mihaly-vorosmarty/2-au-service-de-la-nation-1830-1848/"
+ },
+ {
+  "id": "vorosmarty-mihaly--eloszo",
+  "author": "vorosmarty-mihaly",
+  "title": "Előszó",
+  "published": "a bukás után (keletkezése vitatott; hagyományosan 1850–51, újabb vélemény szerint 1853–54)",
+  "genre": "látomásos gondolati vers",
+  "theme": "A szabadságharc és bukás kozmikus látomása: remény, vihar, pusztulás, a jelen „tél”.",
+  "structure": "Idősíkok: alkotó múlt → vihar → téli jelen → bizonytalan jövő; rímtelen jambusok.",
+  "keys": [
+   "látomás",
+   "ironikus cím",
+   "tél – csend – halál",
+   "nemzeti tragédia"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://magyar.fazekas.hu/wp-content/uploads/2024/09/Vorosmarty_Eloszo.pdf"
+ },
+ {
+  "id": "vorosmarty-mihaly--a-ven-cigany",
+  "author": "vorosmarty-mihaly",
+  "title": "A vén cigány",
+  "published": "1854–1855",
+  "genre": "rapszódia",
+  "theme": "A világ szenvedései és a történelem tragédiái, majd a béke és megújulás reménye.",
+  "structure": "Refrénes strófák; bibliai-mitológiai képek (Káin és Ábel, Noé, Prométheusz); reményteli zárás.",
+  "keys": [
+   "rapszódia",
+   "hangulatváltások",
+   "kozmikus látomás",
+   "„Lesz még egyszer ünnep a világon”"
+  ],
+  "lessons": [
+   "ir-vorosmarty"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mih%C3%A1ly_V%C3%B6r%C3%B6smarty"
+ }
+]

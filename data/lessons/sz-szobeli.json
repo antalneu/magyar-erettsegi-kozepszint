@@ -1,0 +1,369 @@
+{
+  "id": "sz-szobeli",
+  "title": "A szóbeli vizsga: tételkifejtés és felelettechnika",
+  "topic": "sz-t3",
+  "minutes": 45,
+  "oneMinute": [
+    "A szóbelin egy nyelvi és egy irodalmi tétel feladatát fejted ki, összesen kb. 15 percben, 50 pontért.",
+    "Pontok: irodalom tartalma 25, nyelv tartalma 15, a két felelet nyelvi minősége együtt 10.",
+    "A tételcímek nyilvánosak, a feladatok nem – minden tételnél készülj több lehetséges szempontra.",
+    "Az irodalmi felelet a kiemelt szempontra épül, a nyelvi felelet súlypontja a melléklet elemzése.",
+    "Kulcsszavas vázlatból beszélj szabadon; jó kiindulás kb. 8–9 perc irodalom, 6–7 perc nyelv."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Mire figyel a bizottság?",
+      "text": "**Tartalom:** tájékozottság, tárgyi tudás, szövegismeret, feladatmegoldás, gondolatgazdagság, önálló vélemény, kifejtettség.\n\n**Nyelvi minőség** (10 pont a két feleletre együtt): rendszerezés, logikus gondolatmenet, tagolt mondatok, pontos szókincs, érthető előadás – a gyengébbik felelet ezt is lehúzza."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Mi nyilvános előre?",
+      "text": "A témakörök és a tételcímek – legalább 60 nappal a vizsgaidőszak előtt. A tételekhez tartozó **feladatokat** csak a vizsgán kapod meg."
+    },
+    {
+      "kind": "tipp",
+      "step": 2,
+      "title": "Nyitómondat-sablon",
+      "text": "*„A feladatom az, hogy …; először …, majd …, végül … beszélek.”* Kimondod a feladatot és a szempontot, a bizottság pedig rögtön látja a felépítést."
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Kimarad a melléklet",
+      "text": "A nyelvi tételnél nem elég felmondani a fogalmakat: minden fogalomhoz mutass példát **a mellékletből**, saját példát csak utána hozz."
+    }
+  ],
+  "overview": {
+    "goal": "Megtanulod, hogyan épül fel a középszintű szóbeli (egy magyar nyelvi és egy irodalmi tétel, összesen kb. 15 perc, 50 pont), hogyan értelmezd a tétellap feladatát és mellékletét, hogyan oszd be a felkészülési időt és a felelet idejét, hogyan építs fel egy nyelvi és egy irodalmi feleletet, és mitől lesz jó a felelet nyelvi minősége.",
+    "examUse": "A szóbeli a vizsga harmada (50 pont a 150-ből). A vizsgaleírás szerint egy magyar nyelvi és egy irodalmi tételhez megfogalmazott feladatot kell megoldani és kifejteni.\n\n**A pontok:**\n- irodalom tartalmi minősége: 25 pont;\n- magyar nyelv tartalmi minősége: 15 pont;\n- a két felelet nyelvi minősége együtt: 10 pont.\n\nA tételcímek nyilvánosak, a tételekhez tartozó feladatokat viszont csak a vizsgán ismered meg – ezért a felelettechnika legalább annyira fontos, mint a tételek anyaga.\n\n**Fontos:** az oldalon található szóbeli tételsor MINTATÉTELSOR; a középszintű vizsga tételsorát a vizsgát szervező iskola állítja össze és hozza nyilvánosságra – a saját iskolád tételsora ettől eltérhet.",
+    "prereq": [
+      "ny-retorika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "Tételsor, tételcím",
+      "def": "20 magyar nyelvi és 20 irodalmi tétel, két külön tételsorban. A témaköröket és a tételcímeket a május–júniusi vizsgaidőszak előtt legalább 60 nappal nyilvánosságra kell hozni; tételsoronként évente legalább 3 tétel változik."
+    },
+    {
+      "term": "Kormányhivatali tételsor",
+      "def": "Az Oktatási Hivatal által évente közzétett, országosan egységes középszintű tételsor azoknak, akik nem iskolában, hanem kormányhivatalnál szóbeliznek. Az oldal a 2026-os változatát dolgozza fel; iskolai vizsgán az iskola saját tételsora érvényes."
+    },
+    {
+      "term": "Tétellap (feladat)",
+      "def": "A tételhez tartozó konkrét feladat, amelyet a vizsgán kapsz meg. Irodalomnál kifejtendő kérdést, kiemelt szempontot és megnevezett szerző(ke)t, mű(ve)ket, részlete(ke)t tartalmaz; nyelvnél egy szövegből vagy dokumentumból és egy utasításból áll."
+    },
+    {
+      "term": "Kiemelt szempont",
+      "def": "Az irodalmi feladat fókusza: lehet műfaji, tematikus, stíluskorszakbeli, poétikai, esztétikai, etikai vagy világértelmezési kérdés. A felelet ehhez igazodik – nem a szerzőről „mindent”, hanem a szempontot fejted ki."
+    },
+    {
+      "term": "Melléklet (felvezető dokumentum)",
+      "def": "Nyelvi tételnél kötelező: szöveg, szövegrészlet, idézet, űrlap, újságoldal, kép, ábra, internetes oldal, szótárrészlet. Irodalmi tételnél lehet: szépirodalmi vagy értekező idézet, kép, színpadkép, filmkép, térkép. Ha van, a feleletnek kapcsolódnia kell hozzá."
+    },
+    {
+      "term": "Segédeszközök",
+      "def": "A tankönyvjegyzékben szereplő irodalmi szöveggyűjtemény (9–12. évf.), valamint a tételhez tartozó kötet vagy más nyomtatott ismerethordozó megfelelő részlete (pl. szótár, térkép, album). A felkészüléshez és a kifejtéshez is használhatók; a vizsgaszervező biztosítja őket."
+    },
+    {
+      "term": "Tartalmi minőség (25 + 15 pont)",
+      "def": "Mérlegelt szempontok: irodalmi, nyelvi, kulturális tájékozottság; tárgyi tudás; szövegismeret, szövegértés; feladatmegoldó képesség; gondolatgazdagság; önálló vélemény; a feladat kifejtettsége."
+    },
+    {
+      "term": "Nyelvi minőség (10 pont, a két feleletre együtt)",
+      "def": "Rendszerezés és lényegkiemelés, logikus gondolatmenet, világos, tagolt szöveg- és mondatszerkesztés, megfelelő szókincs és szóhasználat, érthető előadásmód. Mindkét felelet beszámít – a gyengébb lehúzhatja az egészet."
+    },
+    {
+      "term": "Szabad előadás, kulcsszavas vázlat",
+      "def": "A felkészülés alatt jegyzetet készíthetsz, de a feleletet nem felolvasod, hanem elmondod. A jó vázlat kulcsszavas, számozott, a felolvasandó helyek oldalszámával."
+    },
+    {
+      "term": "Memoriter",
+      "def": "Kívülről megtanult versszöveg vagy részlet. A kötelező szerzőknél a követelmény a memoriterek szöveghű és kifejező előadását is előírja; a felelet része lehet, ha a tételhez illik."
+    },
+    {
+      "term": "A beszéd zenei eszközei",
+      "def": "Artikuláció, tempó, hangerő, hangsúly, hanglejtés, szünet. Tudatos használatuk (szünet a szerkezeti egységek között, hangsúly a kulcsfogalmakon) a nyelvi minőség része."
+    }
+  ],
+  "method": "**1. Felkészülés a vizsga előtt (hetekkel korábban)**\n- Minden tételhez írj **5–7 pontos kulcsszavas vázlatot**: a lehetséges szempontok, 2–3 mű vagy példa, 1–3 idézhető hely (oldalszámmal a szöveggyűjteményben), egy kapcsolódás és egy saját vélemény.\n- Mivel a feladatot nem ismered előre, minden tételnél gondold végig **2–3 lehetséges kiemelt szempontot** (pl. Petőfi tájlírájánál: a táj mint önkifejezés; a szerkezet; a hangnem).\n- **Mondd el hangosan**, órával mérve: az irodalmi tételt kb. 8 percben, a nyelvit kb. 6 percben. Legalább néhány tételt mondj el valakinek vagy vegyél fel hangfelvételre.\n- Memoritereket naponta ismételj, hangosan, kifejezően.\n\n**2. A felkészülési idő a vizsgán**\nA felkészülési időt a vizsgaszabályzat rendezi (vizsgatárgyanként 30 perc gondolkodási idő; lásd a vizsgastratégia „A szóbeli vizsga” részét). Egy lehetséges beosztás:\n1. **(2–3 perc)** Olvasd el mindkét tétellapot; húzd alá a feladat igéit és a kiemelt szempontot; nézd meg a mellékletet.\n2. **(12–14 perc) Irodalom:** írj kulcsszavas vázlatot; a szöveggyűjteményben keresd meg a felolvasandó 1–3 helyet, és írd fel az oldalszámukat; jelöld, hol mondasz memoritert vagy idézetet.\n3. **(9–10 perc) Nyelv:** a mellékletben keress példákat a jelenségre, jelöld őket; írd fel a fogalmakat (definíció + rendszer); gondolj ki egy saját példát.\n4. **(2–3 perc)** Mindkét vázlat elejére írj egy nyitómondatot, a végére egy összegző mondatot.\n\n**3. A felelet időbeosztása (összesen kb. 15 perc a két tételre)**\nA vizsgaleírás a két tételre együtt adja meg a 15 percet. A pontarányhoz (25 : 15) igazodva jó kiindulás: **kb. 8–9 perc irodalom, 6–7 perc nyelv.** A sorrendről az iskolád helyi rendje tájékoztat.\n\n**4. Az irodalmi felelet szerkezete**\n1. **Nyitás (kb. 30 mp):** kimondod a feladatot és a kiemelt szempontot, és előrejelzed a felépítést (*„Először…, majd…, végül…”*).\n2. **Rövid kontextus (kb. 1 perc):** korszak, életműbeli hely – csak annyi, amennyi a szemponthoz kell.\n3. **Kifejtés (kb. 5–6 perc):** a szempont szerint, művenként vagy alpontonként; minden állításhoz szöveghely (felolvasott 1–3 sor, memoriter, utalás egy jelenetre) és értelmezés; poétikai fogalmak funkcióval.\n4. **Kapcsolódás, vélemény (kb. 1 perc):** más mű, kor, hatás; saját, indokolt álláspont.\n5. **Összegzés (kb. 30 mp):** a szempontra adott válasz egy-két mondatban.\n\n**5. A magyar nyelvi felelet szerkezete**\n1. **Nyitás:** a feladat és a jelenség megnevezése.\n2. **Fogalmak:** definíció és rendszerbe helyezés (pl. a kommunikáció tényezői és funkciói) – pontos szakszavakkal.\n3. **A melléklet elemzése:** a feladat konkrét kérdésére válaszolsz, példákkal **a mellékletből** – ez a nyelvi felelet súlypontja.\n4. **Kiegészítés:** saját példa, összefüggés, a jelenség szerepe a mindennapi nyelvhasználatban.\n5. **Összegzés, rövid reflexió.**\n\n**6. Nyelvi minőség – amire mindkét feleletben figyelj**\n- Hallható szerkezet: jelzőszavak (*először, ezzel szemben, ebből következik, összegzésként*), szünet az egységek között.\n- Teljes, áttekinthető mondatok; igényes köznyelv; szakszavak pontosan; töltelékszavak (*ööö, szóval, ilyen*) kerülése.\n- Tempó, hangerő, artikuláció; szemkontaktus a bizottsággal; a vázlatra csak rápillantasz.\n\n**7. Ha elakadsz**\nNe hallgass el: mondd ki az utolsó gondolatot összegezve, és lépj a következő vázlatpontra. A bizottság a vizsgaszabályzat szerint segítő kérdést tehet fel. A részletes szabályokat (önálló felelet, kérdezés, póttétel) a vizsgastratégia szóbeli része foglalja össze.\n\nÖnértékeléshez: a Szóbeli értékelő lap; kapcsolódó leckék: [[ny-retorika]], [[ny-kommunikacio]], [[sz-muertelmezo-lira]], [[sz-temakifejto-motivum]].",
+  "examples": [
+    {
+      "title": "Irodalmi tétellap értelmezése és vázlat (példa)",
+      "task": "Példatétel: *Táj és szerelem Petőfi Sándor lírájában (Az alföld, Szeptember végén).* Egy lehetséges (saját) tétellapi feladat: *„Mutassa be, hogyan válik a táj a lírai én érzelmeinek kifejezőjévé Petőfi Sándor két versében! Térjen ki a versek szerkezetére!”* Készíts kulcsszavas vázlatot időkerettel!",
+      "solution": "**Kiemelt szempont:** a táj mint az érzelmek kifejezője + szerkezet.\n\n**Vázlat (kb. 8–9 perc):**\n1. *(0:30)* Feladat kimondása; előrejelzés: két vers, két tájtípus, két érzés.\n2. *(1:00)* Kontextus: Petőfi tájköltészete; *Az alföld* 1844, *Szeptember végén* 1847, Koltó, a házasság utáni hetek.\n3. *(2:30)* *Az alföld*: a hegyvidék elutasítása és az alföld választása (felolvasás: a nyitó sorok); a tájelemek felsorolása, a tágabb tájképtől a részletek felé haladó, végül a beszélőre visszatérő szerkezet; a táj mint az otthon és a szabadság képe; zárlat: személyes vallomás.\n4. *(2:30)* *Szeptember végén*: a nyárutó és a közelgő tél kettőssége (felolvasás: az első két sor); a táj az elmúlás és a szerelem viszonyát jelképezi; szerkezet: tájkép → önmegszólítás → a feleséghez intézett kérdés a hűségről, halál utáni látomás.\n5. *(1:00)* Összevetés + vélemény: a táj az egyik versben önmeghatározás, a másikban a mulandóság tükre.\n6. *(0:30)* Összegzés.\n\nA felolvasandó helyek oldalszáma a szöveggyűjteményből kerüljön a vázlatba. Részletek: [[ir-petofi]]."
+    },
+    {
+      "title": "Magyar nyelvi tétel: a melléklet használata (példa)",
+      "task": "Példatétel: *A kommunikációs folyamat tényezői és funkciói egy hétköznapi beszédhelyzetben.* A (saját) melléklet egy rövid párbeszéd egy pékségben: a vevő köszön, kér két kiflit, megkérdezi, friss-e; az eladó válaszol, és mosolyogva jó napot kíván. Utasítás: *„Elemezze a párbeszédet a kommunikációs tényezők és funkciók szempontjából!”* Hogyan építsd fel a feleletet?",
+      "solution": "1. **Nyitás:** a feladat kimondása – a párbeszéd elemzése a tényezők és a funkciók szerint.\n2. **Fogalmak:** a kommunikációs folyamat tényezői (adó, vevő, üzenet, csatorna, kód, beszédhelyzet/kontextus, zaj) és a nyelvi funkciók (tájékoztató, kifejező, felhívó, kapcsolatteremtő, metanyelvi, esztétikai) – röviden, rendszerezve.\n3. **A melléklet elemzése (a súlypont!):** adó és vevő szerepe váltakozik; a csatorna a hangképző szervek és a levegő, a kód a magyar nyelv; a beszédhelyzet hivatalos-félhivatalos vásárlás. Funkciók példákkal: a köszönés és a jókívánság **kapcsolatteremtő**, a kérés **felhívó**, a „friss-e?” kérdésre adott válasz **tájékoztató**, a mosoly nem nyelvi jel, amely a kapcsolatot erősíti.\n4. **Kiegészítés:** egy megnyilatkozásnak több funkciója is lehet; saját példa (pl. egy osztálytárs üzenete a csoportban).\n5. **Összegzés:** a hétköznapi párbeszéd is a teljes kommunikációs modellt mutatja.\n\nA melléklet nélküli „fogalomfelmondás” a nyelvi tétel leggyakoribb pontvesztése. Részletek: [[ny-kommunikacio]]."
+    },
+    {
+      "title": "Gyenge feleletrészlet javítása (nyelvi minőség)",
+      "task": "Javítsd a következő, élőszóban elhangzó feleletrészletet: *„Hát szóval ez a vers, ööö, ilyen szerelmes vers, és van benne egy csomó természet, meg hogy a költő meg fog halni, és akkor a feleségét kérdezi, hogy hű lesz-e, szóval ez nagyon szép.”*",
+      "solution": "A részlet gondolatai jók, de a nyelvi minőség gyenge: töltelékszavak (*hát, szóval, ööö, ilyen*), pontatlan szóhasználat (*egy csomó természet*), a lírai én és a költő összemosása, egyetlen hosszú, laza mondat, indoklás nélküli értékelés.\n\n**Javított változat:** *„A* Szeptember végén *a hitvesi líra kiemelkedő darabja. A vers a nyárutó tájképével indul, amelyben a virágzó völgy és a hófödte bérc ellentéte a boldog jelen és a közelgő elmúlás kettősségét fejezi ki. Ebből a tájképből bontakozik ki a lírai én kérdése: hű marad-e hozzá a felesége a halála után? Számomra azért megrendítő a vers, mert a szerelmi vallomást a halál tudatával szembesíti.”*\n\nA javítás eszközei: rövidebb, tagolt mondatok; pontos szakszavak (*hitvesi líra, tájkép, ellentét, lírai én*); a vélemény indoklással."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "A felelet nem a tétellap feladatára, hanem a „bemagolt tételre” épül (pl. teljes életrajz a kiemelt szempont helyett).",
+      "fix": "Az első mondatban mondd ki a feladatot és a szempontot, és minden vázlatpontnál kérdezd meg magadtól: ez a szemponthoz tartozik?"
+    },
+    {
+      "mistake": "A nyelvi tételnél a melléklet kimarad, csak fogalmak hangzanak el.",
+      "fix": "A nyelvi felelet súlypontja a melléklet elemzése: minden fogalomhoz mutass példát a mellékletből, és csak utána hozz saját példát."
+    },
+    {
+      "mistake": "Az irodalmi felelet elviszi a 15 perc nagy részét, a nyelvire alig marad idő.",
+      "fix": "Gyakorlásnál mérd az időt; a vizsgán a vázlatpontok mellé írd a tervezett perceket (kb. 8–9 + 6–7 perc)."
+    },
+    {
+      "mistake": "A jegyzet felolvasása, monoton, gyors vagy halk beszéd.",
+      "fix": "Kulcsszavas vázlatot írj, ne folyó szöveget; beszélj a bizottsághoz, tarts szünetet az egységek között, hangsúlyozd a kulcsfogalmakat."
+    },
+    {
+      "mistake": "Nincs szöveghely: a felelet csak általános állításokból áll, a szöveggyűjtemény nyitva sincs.",
+      "fix": "Tervezz be 1–3 felolvasandó helyet vagy memoritert, és értelmezd őket; a szövegismeret külön értékelési szempont."
+    },
+    {
+      "mistake": "Elakadáskor elhallgatás vagy töltelékszavak sora.",
+      "fix": "Összegezd az utolsó gondolatot egy mondatban, és lépj a következő vázlatpontra; a bizottság segítő kérdést tehet fel."
+    }
+  ],
+  "summary": [
+    "A szóbeli egy magyar nyelvi és egy irodalmi tétel feladatának megoldása, összesen kb. 15 percben, 50 pontért.",
+    "A pontok: irodalom tartalma 25, nyelv tartalma 15, a két felelet nyelvi minősége együtt 10 pont.",
+    "A tételcímek nyilvánosak, a feladatok nem – minden tételnél készülj több lehetséges szempontra.",
+    "Az irodalmi felelet a kiemelt szempontra épül, szöveghelyekkel, felolvasással vagy memoriterrel.",
+    "A nyelvi felelet súlypontja a melléklet elemzése a fogalmak pontos használatával.",
+    "Jó kiindulás az időre: kb. 8–9 perc irodalom, 6–7 perc nyelv.",
+    "A nyelvi minőséget a hallható szerkezet, a tagolt mondatok, a pontos szókincs és az érthető előadás adja.",
+    "Az oldal a 2026-os hivatalos kormányhivatali tételsort mutatja; ha iskolában vizsgázol, az iskolád tételsora érvényes."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Mennyi ideig tart a középszintű szóbeli felelet a vizsgaleírás szerint?",
+        "options": [
+          "Tételenként 15 perc, összesen fél óra",
+          "Összesen kb. 15 perc a két tételre",
+          "Összesen 20 perc, a két tételre fele-fele",
+          "Az irodalmi tétel 15, a nyelvi 10 perc"
+        ],
+        "answer": 1,
+        "explain": "A középszintű szóbeli felelet kb. 15 perc, és ebben a nyelvi és az irodalmi tétel kifejtése együtt fér el."
+      },
+      {
+        "q": "Hogyan oszlik meg a szóbeli 50 pontja?",
+        "options": [
+          "25 irodalom + 20 nyelv + 5 memoriter",
+          "30 irodalom + 15 nyelv + 5 helyesírás",
+          "20 irodalom + 20 nyelv + 10 memoriter",
+          "25 irodalom + 15 nyelv + 10 nyelvi minőség"
+        ],
+        "answer": 3,
+        "explain": "Az irodalmi felelet tartalma 25, a nyelvié 15 pont; a nyelvi minőség 10 pontja a két feleletre együtt jár."
+      },
+      {
+        "q": "Mi nyilvános előre a szóbeli tételsorból?",
+        "options": [
+          "A tételcímek és a feladatok is",
+          "A tételcímek, de a feladatok nem",
+          "Semmi, minden a vizsgán derül ki",
+          "Csak a feladatok, a címek nem"
+        ],
+        "answer": 1,
+        "explain": "A témakörök és a tételcímek nyilvánosak, a tételekhez tartozó feladatokat csak a vizsgán ismered meg."
+      },
+      {
+        "q": "Mi a nyelvi tétel feladatának kötelező része?",
+        "options": [
+          "Egy kívülről megtanult memoriter",
+          "Egy szerző életrajzának ismertetése",
+          "Egy szöveg vagy dokumentum és utasítás",
+          "Egy rövid helyesírási tollbamondás"
+        ],
+        "answer": 2,
+        "explain": "A nyelvi feladat egy szövegből vagy dokumentumból és egy utasításból áll, és egy nyelvi, kommunikációs jelenségre kérdez rá."
+      },
+      {
+        "q": "Melyik NEM a nyelvi minőség értékelési szempontja?",
+        "options": [
+          "A felhasznált idézetek száma",
+          "Logikus gondolatmenet",
+          "Érthető előadásmód",
+          "Megfelelő szókincs, szóhasználat"
+        ],
+        "answer": 0,
+        "explain": "A nyelvi minőség szempontjai: rendszerezés, lényegkiemelés, logikus gondolatmenet, tagolt szöveg- és mondatszerkesztés, szókincs, érthető előadás – az idézetek száma nem tartozik ezek közé."
+      },
+      {
+        "q": "Ki állítja össze a középszintű szóbeli tételsort, amelyből a vizsgán húzol?",
+        "options": [
+          "Az oldalon látható tételsor mindenkire érvényes",
+          "Az Oktatási Hivatal, országosan egységesen",
+          "A vizsgázó maga, a tanárával egyeztetve",
+          "A vizsgát szervező iskola, a szabályok szerint"
+        ],
+        "answer": 3,
+        "explain": "A középszintű tételsort az iskola állítja össze és hozza nyilvánosságra; az oldal tételsora csak minta."
+      },
+      {
+        "q": "Melyik a legjobb nyitómondat egy irodalmi feleletben?",
+        "options": [
+          "„Hát, akkor kezdem azzal, hogy Petőfi Sándor 1823-ban született…”",
+          "„Feladatom a táj szerepe Petőfi két versében; kezdem Az alfölddel.”",
+          "„Őszintén szólva ezt a tételt nem nagyon szerettem tanulni.”",
+          "„Akkor most szépen felolvasom, amit a jegyzetembe írtam.”"
+        ],
+        "answer": 1,
+        "explain": "A jó nyitás kimondja a feladatot és a szempontot, és előrejelzi a felépítést."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Írj nyitómondatot és előrejelzést (2–3 mondat) a következő (saját) irodalmi tétellapi feladathoz: *„Mutassa be Arany János balladáiban a bűn és bűnhődés kapcsolatát az Ágnes asszony és a Szondi két apródja alapján!”*",
+        "hints": [
+          "Mondd ki a feladatot saját szavaiddal.",
+          "Jelezd, milyen sorrendben haladsz."
+        ],
+        "solution": "Lehetséges megoldás: *„Feladatom Arany János balladáinak bemutatása a bűn és bűnhődés szempontjából. Először az* Ágnes asszony *lélektani bűnhődését elemzem, ezután a* Szondi két apródja *példáján megmutatom, hogyan jelenik meg a bűn és a hűség kérdése a történelmi balladában, végül összevetem a két művet.”*\n\nVigyázz: a *Szondi két apródja* inkább a hűség és a zsarnokság szembeállítása – ha a feladat erre a műre is a bűnhődést kéri, a bűnt (pl. a csábítás, a hitszegés ajánlata) és az erkölcsi ítéletet keresd benne."
+      },
+      {
+        "level": "alap",
+        "prompt": "Alakítsd át kulcsszavas vázlattá (legfeljebb 6 pont, pontonként 3–6 szó) ezt a folyó szöveges jegyzetet: *„A szöveg egy reklám, amely a fiatalokat szólítja meg, tegezve. Felhívó funkciója van, mert vásárlásra ösztönöz. A kép és a szöveg együtt hat. Szójáték van a szlogenben. Érzelmekre hat, nem érvekre.”*",
+        "hints": [
+          "Hagyd el a mondatszerkezetet, tartsd meg a fogalmakat.",
+          "Számozd a pontokat a felelet sorrendjében."
+        ],
+        "solution": "1. reklám – célcsoport: fiatalok (tegezés)\n2. felhívó funkció – vásárlásra ösztönzés\n3. kép + szöveg együttes hatása\n4. szlogen: szójáték\n5. érzelmi hatás vs. érvek\n6. saját vélemény, összegzés"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Készíts időkeretes vázlatot (kb. 6–7 perc) egy nyelvi tételhez: *A szövegösszetartó erő: grammatikai és jelentésbeli kapcsolóelemek* – a melléklet egy rövid újságcikk-részlet. Az utasítás: *„Mutassa be a szöveg kohézióját biztosító eszközöket a részlet példáin!”*",
+        "hints": [
+          "Kezdd a fogalmakkal: kohézió, grammatikai és jelentésbeli kapcsolóelemek.",
+          "A súlypont a mellékletből vett példák legyen.",
+          "Hagyj időt összegzésre."
+        ],
+        "solution": "1. *(0:30)* Feladat kimondása, előrejelzés.\n2. *(1:30)* Fogalmak: szövegösszetartó erő; **grammatikai** kapcsolóelemek (névelő, névmás, kötőszó, egyeztetés, utaló szavak, ellipszis) és **jelentésbeli** (ismétlés, szinonima, rokon értelmű szavak, hiperonima, téma–réma).\n3. *(3:00)* A melléklet példái: aláhúzott névmások és visszautalások, kötőszók, szinonimák a cikkben – mindegyiknél megmondod, mire utal vissza és mit kapcsol össze.\n4. *(1:00)* Kiegészítés: mi történne a szöveggel ezek nélkül (ismétlődő, széteső szöveg); saját példa.\n5. *(0:30)* Összegzés.\n\nKapcsolódó lecke: [[ny-szoveg]]."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Mérd le, hogy egy általad választott irodalmi tétel 5 vázlatpontját mennyi idő alatt mondod el hangosan! Ha 10 percnél tovább tart, rövidítsd úgy, hogy 8–9 percbe férjen, és írd le, mit hagytál ki és miért!",
+        "hints": [
+          "Elsőként a szemponthoz nem tartozó életrajzi részleteket rövidítsd.",
+          "A szöveghelyeket és az összegzést ne hagyd ki – ezek pontot érnek."
+        ],
+        "solution": "Önellenőrzés:\n- a nyitás és az összegzés megmaradt;\n- minden kifejtő pontban van legalább egy szöveghely;\n- a kontextus legfeljebb kb. 1 perc;\n- a kihagyott rész valóban nem tartozott a kiemelt szemponthoz.\n\nTipikus rövidítés: a hosszú életrajzi bevezetés két mondatra, a harmadik mű részletes elemzése egy összevető utalásra."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "Teljes próbafelelet: válassz egy irodalmi és egy nyelvi tételt az oldal tételsorából (#/szobeli), írj hozzájuk saját tétellapi feladatot (kiemelt szemponttal, illetve melléklettel és utasítással), készíts 30 perc alatt vázlatot, majd mondd el mindkét feleletet összesen 15 percben (hangfelvétellel)! Értékeld magad a Szóbeli értékelő lappal!",
+        "hints": [
+          "A tétellapi feladat irodalomnál nevezzen meg konkrét műveket és egy szempontot.",
+          "A nyelvi melléklet lehet egy saját üzenet, reklám, hirdetés, újságrészlet.",
+          "Visszahallgatáskor számold a töltelékszavakat, és figyeld, kimondtad-e a feladatot az elején."
+        ],
+        "solution": "**Önértékelő lista (a Szóbeli értékelő lap alapján):**\n- Irodalom: kimondtad a feladatot és a szempontot? Minden megjelölt művet érintettél? Volt felolvasás/memoriter és értelmezés? Volt kapcsolódás és saját vélemény?\n- Nyelv: használtad a mellékletet? Pontosak a definíciók? Volt saját példa? Válaszoltál a feladat konkrét kérdésére?\n- Nyelvi minőség: hallható szerkezet (nyitás – kifejtés – összegzés), tagolt mondatok, kevés töltelékszó, megfelelő tempó, szemkontaktus?\n- Idő: kb. 8–9 + 6–7 perc?\n\nA felvételt egy hét múlva ismételd meg ugyanazzal a tétellel: a javulás a legjobb visszajelzés."
+      }
+    ]
+  },
+  "writing": {
+    "type": "Szóbeli tételkifejtés – kulcsszavas vázlat a felkészülési időre (irodalmi és magyar nyelvi tétel)",
+    "template": [
+      "Nyitás: a feladat és a kiemelt szempont (nyelvnél: a jelenség) kimondása + a felépítés előrejelzése.",
+      "Kontextus / fogalmak: irodalomnál rövid korszak- és életműbeli elhelyezés; nyelvnél definíció és rendszerbe helyezés.",
+      "Kifejtés: irodalomnál a szempont szerinti pontok szöveghelyekkel (felolvasás, memoriter); nyelvnél a melléklet elemzése példákkal.",
+      "Kapcsolódás és vélemény: más mű, kor vagy saját nyelvhasználati tapasztalat; indokolt álláspont.",
+      "Összegzés: a feladatra adott válasz egy-két mondatban."
+    ],
+    "rubricId": "szobeli",
+    "outline": "**Vázlatpélda (cédula) – példatétel, saját feladattal:** *„Mutassa be, hogyan válik a táj a lírai én érzelmeinek kifejezőjévé Petőfi Sándor Az alföld és Szeptember végén című versében!”*\n\n1. **Nyitás** – feladat; két vers, két táj, két érzés (otthon / mulandóság).\n2. **Kontextus** – Petőfi tájlírája; *Az alföld* 1844; *Szeptember végén* 1847, Koltó.\n3. ***Az alföld*** – Kárpátok ↔ alföld; felolvasás: nyitó sorok (a vizsgán használt szöveggyűjtemény megfelelő oldaláról); tájelemek felsorolása; zárlat: vallomás → **táj = önmeghatározás, szabadság**.\n4. ***Szeptember végén*** – virágzó völgy ↔ havas bérc; felolvasás: első két sor; önmegszólítás, kérdés a hűségről → **táj = a mulandóság tükre**.\n5. **Összevetés, vélemény** – büszke választás ↔ szorongó kérdés; miért hat ma is.\n6. **Összegzés** – egy mondat.\n\n*Közkincs idézetek, amelyeket felolvashatsz:*\n\n> Mit nekem te zordon Kárpátoknak\n> Fenyvesekkel vadregényes tája!\n— Petőfi Sándor: Az alföld (1844)\n\n> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n— Petőfi Sándor: Szeptember végén (1847)\n\nEz egy lehetséges felépítés; a vizsgán a tétellap szempontja dönti el, mire kerül a hangsúly."
+  },
+  "samples": [
+    {
+      "title": "MINTA – irodalmi felelet nyitása (saját szöveg, kb. 30 másodperc)",
+      "text": "A feladatom az, hogy bemutassam, hogyan fejezi ki a táj a lírai én érzelmeit Petőfi Sándor két versében. Először Az alföld című verset elemzem, amelyben a táj az otthon és a szabadság képe, ezután a Szeptember végén következik, ahol a természet már a mulandóságra figyelmeztet. Végül összevetem a két verset, és elmondom, miért tartom ma is érvényesnek őket."
+    },
+    {
+      "title": "MINTA – magyar nyelvi felelet nyitása (saját szöveg, részlet)",
+      "text": "A tétellapon egy pékségben lejátszódó rövid párbeszédet kaptam, és azt kell megvizsgálnom, milyen tényezők és funkciók figyelhetők meg benne. Először röviden összefoglalom a kommunikációs folyamat tényezőit és a nyelvi funkciókat, majd a párbeszéd mondatain mutatom meg őket, végül arról beszélek, hogy egy megnyilatkozásnak egyszerre több funkciója is lehet."
+    },
+    {
+      "title": "MINTA – összegzés a felelet végén (saját szöveg, részlet)",
+      "text": "Összegezve: Petőfi mindkét versében a táj nem díszlet, hanem a lírai én érzéseinek tükre. Az alföldben a büszke, szabad otthonszeretetet fejezi ki, a Szeptember végénben pedig a boldogság és az elmúlás feszültségét. Éppen ez a különbség mutatja meg, milyen gazdag eszköz a tájleírás Petőfi kezében."
+    }
+  ],
+  "cards": [
+    {
+      "kind": "fogalom",
+      "front": "A szóbeli szerkezete és időtartama",
+      "back": "Egy magyar nyelvi és egy irodalmi tétel feladata; összesen kb. 15 perc, 50 pont."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A szóbeli pontjai",
+      "back": "Irodalom tartalma 25 + nyelv tartalma 15 + a két felelet nyelvi minősége együtt 10 = 50 pont."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Mi nyilvános előre?",
+      "back": "A témakörök és a tételcímek (legalább 60 nappal a vizsgaidőszak előtt); a feladatok nem."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Kormányhivatali tételsor",
+      "back": "Az Oktatási Hivatal országosan egységes középszintű tételsora a kormányhivatalnál vizsgázóknak; az oldal a 2026-osat dolgozza fel. Iskolai vizsgán az iskola tételsora érvényes."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Irodalmi tétellap",
+      "back": "Kifejtendő kérdés + kiemelt szempont + megnevezett szerző(k), mű(vek), részlet(ek); lehet felvezető dokumentum."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvi tétellap",
+      "back": "Szöveg/dokumentum + utasítás; egy nyelvi, kommunikációs jelenségre kérdez rá. A felelet súlypontja a melléklet elemzése."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Időbeosztás a feleletben",
+      "back": "Kb. 8–9 perc irodalom, 6–7 perc nyelv (a 25 : 15 pontarányhoz igazodva)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Az irodalmi felelet 5 lépése",
+      "back": "Nyitás (feladat + előrejelzés) – kontextus – kifejtés szöveghelyekkel – kapcsolódás, vélemény – összegzés."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Nyelvi minőség szempontjai",
+      "back": "Rendszerezés, lényegkiemelés; logikus gondolatmenet; tagolt szöveg- és mondatszerkesztés; szókincs; érthető előadás."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Segédeszközök a szóbelin",
+      "back": "Irodalmi szöveggyűjtemény (9–12. évf.) és a tételhez illő nyomtatott ismerethordozó részlete; a vizsgaszervező biztosítja."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás: a középszintű vizsga részei 22. o., szóbeli vizsga 26–28. o.; kompetenciák 2. o.; 2.1 Életművek 13. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+    },
+    {
+      "title": "Az oldal curriculum.json notes része (a szóbeli számadatai oldalszámokkal) és vizsgastratégiája („A szóbeli vizsga” szakasz)"
+    },
+    {
+      "title": "Az érettségi vizsga vizsgaszabályzatának kiadásáról szóló 100/1997. (VI. 13.) Korm. rendelet – Nemzeti Jogszabálytár",
+      "url": "https://njt.jog.gov.hu/jogszabaly/1997-100-20-22.58"
+    }
+  ],
+  "unverified": [
+    "A 8–9 / 6–7 perces megosztás javaslat (a 25 : 15 pontarányból), nem jogszabályi előírás; a tételek sorrendjét az iskola helyi rendje határozza meg."
+  ]
+}

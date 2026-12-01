@@ -1,0 +1,451 @@
+{
+  "id": "ir-antik-biblia",
+  "title": "Az antikvitás és a Biblia",
+  "topic": "ir-t6",
+  "overview": {
+    "goal": "Megismered az európai irodalom két alapját: a görög–római irodalmat (Homérosz eposzai, Szapphó lírája, a római aranykor költői: Vergilius, Horatius, Ovidius, Catullus) és a Bibliát (az Ószövetség és az Újszövetség szerkezete, műfajai, legfontosabb történetei). Megtanulod felismerni a belőlük eredő műfajokat, hőstípusokat, motívumokat és toposzokat, és azt, hogyan élnek tovább a magyar irodalomban.",
+    "examUse": "- **Írásbeli I. (irodalmi feladatlap):** szereplő–mű–szerző–műfaj azonosítás (pl. Odüsszeusz, Pénelopé, Aeneas), eposzi kellékek és az eposz meghatározása, műnemi besorolás (az *Odüsszeia* epikai mű), igaz–hamis vagy hibajavító állítások bibliai utalásokról (vigyázz: Jónás története **ószövetségi**, a tékozló fiú **újszövetségi**).\n- **Írásbeli II.:** a motívumos témakifejtő esszében az antik és bibliai előképek (út, vándorlás, hazatérés, alászállás, bűn és bűnhődés, kert, sziget) adják a kiindulópontot; műértelmezésben is gyakori a bibliai vagy mitológiai utalás felismerése.\n- **Szóbeli:** a világirodalmi tétel egyik választható korszaka (műfajok, témák, hőstípusok egy-két mű alapján).",
+    "prereq": [
+      "ir-poetika"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "mítosz, mitológia",
+      "def": "A **mítosz** az istenekről, hősökről, a világ és az ember eredetéről szóló ősi, közösségi történet; a **mitológia** egy nép mítoszainak összessége. A görög mitológia (Zeusz és az olümposzi istenek, a hősök, a trójai monda) a római irodalomban is tovább élt, és az egész európai művészet közös képanyagává vált (pl. Prométheusz, Orpheusz, Ikarosz, Sziszüphosz)."
+    },
+    {
+      "term": "eposz és eposzi kellékek",
+      "def": "Verses nagyepika, amely egy közösség sorsát meghatározó, kiemelkedő hős tetteiről szól, isteni beavatkozással. **Eposzi kellékek:** *invokáció* (segélykérés a Múzsától), *propozíció* (tárgymegjelölés), *in medias res* (a cselekmény közepébe vágó kezdés), *enumeráció* (seregszemle), *epitheton ornans* (állandó díszítő jelző), *eposzi hasonlat*, *csodás elemek* (istenek beavatkozása). Mintái Homérosz eposzai, a rómaiaknál Vergilius *Aeneis*e."
+    },
+    {
+      "term": "homéroszi eposzok",
+      "def": "Az *Iliász* és az *Odüsszeia* a görög irodalom kezdete; mindkettő **24 énekből** áll, **hexameterben** íródott. Az *Iliász* (kb. 15 700 sor) a tízéves trójai háború utolsó heteiről szól, tárgya Akhilleusz haragja; az *Odüsszeia* (kb. 12 100 sor) Odüsszeusz tízéves hazatérésének története. Keletkezésüket a kutatók többsége a Kr. e. 8. század végére teszi."
+    },
+    {
+      "term": "antik lírai műfajok",
+      "def": "A lírai műfajok nagy része görög eredetű. **Szapphó** (Leszbosz, Kr. e. 630 k. – 570 k.) a szerelmi líra első nagy alakja; a róla elnevezett **szapphói strófa** formáját a hagyomány neki tulajdonítja. A rómaiaknál **Horatius** az óda és az episztola (verses levél), **Catullus** a személyes szerelmi epigramma, **Ovidius** az elégia mestere. Az **epigramma** eredetileg sírfelirat volt, később csattanós, rövid vers (gyakran disztichonban)."
+    },
+    {
+      "term": "tragédia",
+      "def": "A görög drámai műfaj, amely Dionüszosz isten ünnepeihez kapcsolódó színjátékokból fejlődött ki: a hős értékes, de végzetes küzdelme, amely bukáshoz vezet. A legismertebb példa Szophoklész *Antigoné*ja – részletesen a [[ir-drama-vilag]] leckében."
+    },
+    {
+      "term": "carpe diem, arany középút",
+      "def": "Horatius életbölcsességének két jelszava. A *carpe diem* („szakítsd le a napot”, azaz élj a mának) az I. könyv 11. ódájából való. Az **arany középút** (a mérték, a szélsőségek kerülése) a II. könyv 10. ódájában jelenik meg. Mindkettő az **epikureus–sztoikus** antik életfilozófiához kapcsolódik, és toposszá vált az európai lírában."
+    },
+    {
+      "term": "Biblia",
+      "def": "A zsidó és a keresztény vallás szent iratainak gyűjteménye (a görög *biblia* = könyvek). Két része: az **Ószövetség** (a protestáns kánonban 39 könyv: Mózes öt könyve, történeti könyvek, bölcsességirodalom, prófétai könyvek) és az **Újszövetség** (27 könyv: négy evangélium, az Apostolok cselekedetei, levelek, a Jelenések könyve). Az első teljes magyar protestáns fordítás **Károli Gáspár** munkája: a **Vizsolyi Biblia** (1590)."
+    },
+    {
+      "term": "bibliai műfajok",
+      "def": "**Teremtéstörténet** (mítosz a világ és az ember eredetéről); **zsoltár** (Istenhez szóló ének, imádság – a himnusz előképe); **bölcsességirodalom** (*Jób könyve*, *Prédikátor*: az élet értelméről elmélkedő szövegek); **prófétai könyv** (*Jónás könyve*); **szerelmi líra** (*Énekek éneke*); **evangélium** („örömhír”: Jézus élete, tanítása, halála és feltámadása); **példázat (parabola)**: tanító célú rövid történet, amelynek elvont, erkölcsi jelentése van (*A tékozló fiú*); **levél** (Pál apostol levelei); **apokalipszis** (látomás a világ végéről: a *Jelenések könyve*)."
+    },
+    {
+      "term": "hőstípusok",
+      "def": "Az antik és bibliai irodalom visszatérő emberi alakjai: a **haragvó hős** (Akhilleusz), a **leleményes, vándorló hős** (Odüsszeusz), a **kötelességtudó, küldetést teljesítő hős** (Aeneas), a **lázadó** (Prométheusz, aki az emberiségnek ellopja a tüzet), a **szenvedő igaz ember** (Jób), a **küldetése elől menekülő próféta** (Jónás), a **testvérgyilkos** (Káin), a **megtérő bűnös** (a tékozló fiú). Ezek a típusok a későbbi irodalomban újraértelmeződnek."
+    },
+    {
+      "term": "motívum, toposz, archetípus",
+      "def": "A **motívum** visszatérő, jelentéshordozó elem; a **toposz** a hagyományban közhellyé vált motívum; az **archetípus** ősképre visszavezethető alapforma. Antik–bibliai eredetű toposzok: **út, vándorlás, hazatérés** (Odüsszeia, tékozló fiú), **alászállás az alvilágba** (Odüsszeusz, Orpheusz), **bűn és bűnhődés** (bűnbeesés, Káin), **kert** (Éden), **sziget** (Kalüpszó, Kirké szigete), **vízözön, hal gyomra** (Noé, Jónás), **hiábavalóság** (Prédikátor)."
+    },
+    {
+      "term": "parafrázis és utalás (allúzió)",
+      "def": "A **parafrázis** egy ismert mű újraírása, átdolgozása (pl. zsoltárparafrázis, bibliai történet modern feldolgozása). Az **utalás (allúzió)** egy szó, név, kép, amely felidézi a forrást (pl. egy versben a „Golgota” vagy „Odüsszeusz” név). A felismerés kulcs az értelmezéshez: Babits *Jónás könyve* a prófétai történet parafrázisa, s így saját költői felelősségéről beszél."
+    }
+  ],
+  "method": "**Így dolgozz antik vagy bibliai anyaggal:**\n\n1. **Azonosítsd a forrást.** Görög mitológia, homéroszi eposz, római költő, Ószövetség vagy Újszövetség? Írd fel a szereplőt és a művet (pl. Pénelopé → *Odüsszeia* → Homérosz → eposz).\n2. **Idézd fel a történet lényegét saját szavaiddal** – csak azt, ami az értelmezéshez kell (ki, mit tesz, mi a következmény).\n3. **Nevezd meg a műfajt és a formai jegyeket.** Eposz → eposzi kellékek, hexameter; óda → emelkedett hang; példázat → elvont erkölcsi tanulság. Verstan: [[ir-poetika]].\n4. **Határozd meg a hőstípust vagy a motívumot.** Melyik ősképet testesíti meg a szereplő (vándor, lázadó, szenvedő igaz, megtérő bűnös)? Milyen toposz jelenik meg (út, alászállás, kert, sziget)?\n5. **Keresd meg a továbbélést.** Melyik magyar mű dolgozza fel vagy idézi? (Zrínyi eposza Vergilius és Homérosz nyomán, Babits *Jónás könyve*, Madách *Az ember tragédiája* bibliai színei, Kölcsey *Vanitatum vanitas*a a Prédikátor könyve nyomán.)\n6. **Értelmezd a változást.** Ugyanaz a motívum mást jelent a forrásban és a későbbi műben: Odüsszeusz hazatérése diadal, a modern hős „hazatérése” sokszor kudarc vagy belső utazás. Ez a változás az esszé legértékesebb része.\n\n**Motívumos esszében** (pl. „az út / a hazatérés / az alászállás”) érdemes egy antik vagy bibliai előképpel kezdeni, majd két-három különböző korszakból választott művel bemutatni a motívum átalakulását. Lásd: [[sz-temakifejto-motivum]].\n\n**Feladatlapon:** a bibliai történeteknél mindig ellenőrizd, melyik szövetséghez tartoznak – ez a hibajavító feladatok kedvenc csapdája.",
+  "examples": [
+    {
+      "title": "1. Az Odüsszeia szerkezete és hőse",
+      "task": "Miért mondjuk, hogy az *Odüsszeia* *in medias res* kezdődik? Hogyan épül fel a mű, és milyen hőstípust képvisel Odüsszeusz?",
+      "solution": "**Szerkezet:**\n\n- A mű nem a trójai háború végénél vagy az indulásnál kezdődik, hanem közel a történet végéhez: Odüsszeusz már évek óta távol van, otthon a kérők Pénelopé kezére pályáznak. Ez az **in medias res** kezdés.\n- Az **1–4. ének** (*Télemakheia*) Télemakhosz, a fiú történetét mondja el: apja hírét keresi.\n- A **9–12. énekben** maga Odüsszeusz meséli el kalandjait a phaiákoknak – **visszatekintő, egyes szám első személyű elbeszélés** (Polüphémosz, a küklopsz, akit „Senki”-ként csap be; Kirké; az alvilágjárás, ahol Teiresziasz jósol; a szirének; Szkülla és Kharübdisz).\n- A második rész **Ithakán** játszódik: koldusnak álcázva tér haza, öreg kutyája, Argosz felismeri, végül az **íjpróbán** leleplezi magát, és leszámol a kérőkkel; Pénelopé az **ágy titkával** teszi próbára.\n\n**Hőstípus:** Odüsszeusz a **leleményes, sokat tűrő, vándorló hős**: nem elsősorban erejével, hanem eszével, cselével győz. A tíz év bolyongás után a hazatérés (*nosztosz*) a mű célja: a család, az otthon, a rend helyreállítása.\n\n**Műfaj és forma:** eposz, 24 ének, hexameter. A **hazatérés, az út és az alászállás** motívumai innen indulnak az európai irodalomban."
+    },
+    {
+      "title": "2. A tékozló fiú példázata",
+      "task": "Értelmezd a tékozló fiú példázatát (Lukács evangéliuma, 15. fejezet)! Milyen műfaj ez, és milyen motívumok kapcsolódnak hozzá?",
+      "solution": "**A történet saját szavakkal:** egy embernek két fia van; a fiatalabb kikéri az örökségét, idegenbe megy, és mindent elherdál. Nyomorában a disznók eledelére vágyik, ekkor magába száll, és hazaindul, hogy béresként kérjen helyet az apjától. Az apa messziről meglátja, elé fut, megöleli, és lakomát rendez. Az idősebb fiú, aki mindig otthon dolgozott, megsértődik; az apa azt feleli, hogy örülni kell, mert a testvére „meghalt, és feltámadott”.\n\n> Monda pedig: Egy embernek vala két fia;\n— Lukács evangéliuma 15,11 (Károli Gáspár fordítása, revideált szöveg)\n\n> Mert ez az én fiam meghalt, és feltámadott; elveszett, és megtaláltatott. Kezdének azért vígadni.\n— Lukács evangéliuma 15,24 (Károli Gáspár fordítása, revideált szöveg)\n\n**Műfaj:** **példázat (parabola)** – a történet egyszerű, hétköznapi eseményt mond el, de elvont jelentése van: az apa Isten feltétel nélküli, megbocsátó szeretetét, a fiú a megtérő embert jelképezi.\n\n**Motívumok:** **eltávolodás és hazatérés**, **bűn és megtérés**, **megbocsátás**, testvéri féltékenység. A „meghalt – feltámadott”, „elveszett – megtaláltatott” **ellentétpárok** a lelki újjászületést fejezik ki.\n\n**Összevetés:** Odüsszeusz hazatérése hősi küzdelem, a tékozló fiúé bűnbánat és kegyelem – két különböző „hazatérés-modell”, amely az esszében jól szembeállítható."
+    },
+    {
+      "title": "3. Két antik életfilozófia: Prédikátor és Horatius",
+      "task": "Hasonlítsd össze a Prédikátor könyvének és Horatius *carpe diem*-ódájának világlátását!",
+      "solution": "**Prédikátor könyve** (Ószövetség, bölcsességirodalom):\n\n> Felette nagy hiábavalóság, azt mondja a prédikátor; felette nagy hiábavalóság! Minden hiábavalóság!\n— Prédikátor könyve 1,2 (Károli Gáspár fordítása, revideált szöveg)\n\n> A mi volt, ugyanaz, a mi ezután is lesz, és a mi történt, ugyanaz, a mi ezután is történik; és semmi nincs új dolog a nap alatt.\n— Prédikátor könyve 1,9 (Károli Gáspár fordítása, revideált szöveg)\n\nA szöveg az emberi törekvések mulandóságáról elmélkedik: a nemzedékek jönnek és mennek, a világ körforgása változatlan. Ebből ered a **hiábavalóság (vanitas) toposza** – Kölcsey *Vanitatum vanitas* című verse már a címében erre utal.\n\n**Horatius**, *Ódák* I. 11.:\n\n> carpe diem, quam minimum credula postero\n— Horatius: Ódák I. 11. (latin eredeti; saját nyersfordítás: „szakítsd le a napot, a holnapban a lehető legkevésbé bízva”)\n\nHoratius is tudja, hogy az idő mulandó, de ebből **más következtetést** von le: élvezd a jelent, ne a bizonytalan jövőre építs.\n\n**Összevetés:** mindkét szöveg kiindulópontja a mulandóság, a Prédikátor azonban a földi dolgok értékét kérdőjelezi meg (és végső soron Istenre irányítja a figyelmet), Horatius pedig a jelen pillanat tudatos megélésére biztat. Mindkettő **toposszá** vált: a *vanitas* és a *carpe diem* a barokktól a modern líráig visszatér."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Jónás történetét újszövetséginek, a tékozló fiú példázatát ószövetséginek mondja.",
+      "fix": "**Jónás könyve** az Ószövetség prófétai könyvei közé tartozik; **a tékozló fiú** Jézus példázata Lukács evangéliumában (Újszövetség). Babits *Jónás könyve* tehát ószövetségi történet parafrázisa."
+    },
+    {
+      "mistake": "Az *Odüsszeiát* és az *Iliászt* összekeveri (pl. Akhilleusz haragját az Odüsszeia témájának mondja).",
+      "fix": "**Iliász:** Trója ostroma, Akhilleusz haragja, Hektór halála. **Odüsszeia:** Odüsszeusz tízéves hazatérése Ithakára, Pénelopé hűsége. Mindkettő 24 ének, hexameter."
+    },
+    {
+      "mistake": "Vergiliust görög, Homéroszt római szerzőnek nevezi, vagy az *Aeneis*t Homérosznak tulajdonítja.",
+      "fix": "Homérosz görög (Kr. e. 8. sz. vége), Vergilius római (Kr. e. 70–19). Az *Aeneis* római nemzeti eposz: Aeneas Trójából Itáliába vezető útjáról, Róma eredetéről szól."
+    },
+    {
+      "mistake": "A *carpe diem*-et „ragadd meg a napot és dolgozz” értelemben használja.",
+      "fix": "Horatiusnál a jelentés: élj a mának, élvezd a jelen pillanatot, mert az idő mulandó és a jövő bizonytalan. Toposzként a mulandóság tudatát is magában hordozza."
+    },
+    {
+      "mistake": "Az eposzi kellékek felsorolásánál a „csattanót” vagy a „refrént” is eposzi kelléknek nevezi.",
+      "fix": "Eposzi kellékek: invokáció, propozíció, in medias res, enumeráció, állandó jelző, eposzi hasonlat, csodás elemek. A csattanó az epigrammára, a refrén a dalra, balladára jellemző."
+    }
+  ],
+  "summary": [
+    "Az európai irodalom két alapja az antik görög–római irodalom és a Biblia: műfajaink, hőstípusaink és toposzaink nagy része innen ered.",
+    "Homérosz *Iliász*a és *Odüsszeiá*ja 24 énekes, hexameteres eposz; az előbbi Akhilleusz haragjáról, az utóbbi Odüsszeusz hazatéréséről szól.",
+    "Az eposzi kellékek: invokáció, propozíció, in medias res, enumeráció, állandó jelző, eposzi hasonlat, csodás elemek.",
+    "A római aranykor költői: Vergilius (*Aeneis*, *Eclogák*), Horatius (*Ódák*, carpe diem, arany középút), Ovidius (*Átváltozások*, száműzetés Tomiba); Catullus a személyes szerelmi líra mestere.",
+    "A Biblia két része az Ószövetség és az Újszövetség; az első teljes magyar protestáns fordítás Károli Gáspár Vizsolyi Bibliája (1590).",
+    "A bibliai műfajok közül az irodalomban különösen fontos a zsoltár, a bölcsességirodalom, a prófétai könyv, az evangélium, a példázat és az apokalipszis.",
+    "Kulcsfontosságú toposzok: út és hazatérés, alászállás, bűn és bűnhődés, kert, sziget, hiábavalóság, carpe diem.",
+    "A magyar irodalom folyamatosan újraírja ezeket az előképeket – Zrínyitől és Janus Pannoniustól Babits *Jónás könyvé*ig."
+  ],
+  "check": {
+    "quick": [
+      {
+        "q": "Hány énekből áll Homérosz *Odüsszeiája*?",
+        "options": [
+          "12",
+          "15",
+          "24",
+          "33"
+        ],
+        "answer": 2,
+        "explain": "Mindkét homéroszi eposz 24 énekes. 12 énekes Vergilius *Aeneis*e, 15 énekes Zrínyi *Szigeti veszedelem*e (és 15 könyves Ovidius *Átváltozások*a)."
+      },
+      {
+        "q": "Melyik a homéroszi eposzok versformája?",
+        "options": [
+          "felező tizenkettes",
+          "jambikus ötös",
+          "daktilikus hexameter",
+          "szapphói strófa"
+        ],
+        "answer": 2,
+        "explain": "A görög eposz sora a daktilikus hexameter. A felező tizenkettes a régi magyar epika ütemhangsúlyos sora."
+      },
+      {
+        "q": "Melyik bibliai könyvhöz tartozik a tékozló fiú példázata?",
+        "options": [
+          "Mózes első könyve",
+          "Lukács evangéliuma",
+          "Jónás könyve",
+          "Prédikátor könyve"
+        ],
+        "answer": 1,
+        "explain": "A tékozló fiú Jézus példázata Lukács evangéliumának 15. fejezetében (Újszövetség)."
+      },
+      {
+        "q": "Ki volt Horatius pártfogója, akitől szabin birtokát kapta?",
+        "options": [
+          "Augustus",
+          "Maecenas",
+          "Julius Caesar",
+          "Vergilius"
+        ],
+        "answer": 1,
+        "explain": "Maecenas, Augustus bizalmasa a költők pártfogója volt – nevéből lett a *mecénás* szavunk."
+      },
+      {
+        "q": "Melyik műben szerepel Dido, Karthágó királynője?",
+        "options": [
+          "Aeneis",
+          "Iliász",
+          "Odüsszeia",
+          "Átváltozások"
+        ],
+        "answer": 0,
+        "explain": "Vergilius *Aeneis*ében Dido beleszeret Aeneasba, és amikor a hős küldetése teljesítéséért elhagyja, önkezével vet véget életének."
+      },
+      {
+        "q": "Melyik állítás igaz Ovidiusra?",
+        "options": [
+          "Ő írta a római nemzeti eposzt, az *Aeneis*t",
+          "Leszbosz szigetén élt görög lírikus volt",
+          "Ő volt Augustus korában a költők pártfogója",
+          "Augustus a Fekete-tenger mellé száműzte"
+        ],
+        "answer": 3,
+        "explain": "Ovidiust Augustus Kr. u. 8-ban Tomiba száműzte; ott írta a *Tristia* elégiáit. Fő műve az *Átváltozások* (15 könyv, hexameter). Az *Aeneis* Vergiliusé, Leszbosz költője Szapphó, a pártfogó Maecenas."
+      },
+      {
+        "q": "Melyik toposz kapcsolódik Odüsszeusz és Orpheusz történetéhez is?",
+        "options": [
+          "az alászállás az alvilágba",
+          "a vízözön és a megmenekülés",
+          "a testvérgyilkosság bűne",
+          "a kert mint elveszett paradicsom"
+        ],
+        "answer": 0,
+        "explain": "Odüsszeusz az alvilágban Teiresziasz jóslatát hallgatja meg, Orpheusz feleségéért, Eurüdikéért száll le – az alászállás (katabázis) ősi toposz."
+      },
+      {
+        "q": "Milyen versformában írta Catullus az *Odi et amo* kezdetű versét?",
+        "options": [
+          "daktilikus hexameterben",
+          "szapphói strófában",
+          "jambikus szonettben",
+          "elégiai disztichonban"
+        ],
+        "answer": 3,
+        "explain": "A kétsoros vers egy hexameter és egy pentameter, azaz disztichon – tömör epigramma a gyűlölet és szerelem egyidejűségéről."
+      }
+    ],
+    "tasks": [
+      {
+        "level": "alap",
+        "prompt": "Párosítsd a szereplőket a művekkel, és add meg a mű szerzőjét is!\n\n*Szereplők:* Pénelopé, Hektór, Dido, Jónás, a tékozló fiú, Prométheusz\n\n*Művek / források:* Odüsszeia, Iliász, Aeneis, Ószövetség, Újszövetség (Lukács evangéliuma), görög mitológia",
+        "hints": [
+          "Kettő Homérosz eposzaiból való: az egyik a hűséges feleség, a másik a trójai hős.",
+          "A karthágói királynő a római eposz szereplője; a bibliai alakoknál gondold végig, melyik szövetség."
+        ],
+        "solution": "- **Pénelopé** – *Odüsszeia* – Homérosz\n- **Hektór** – *Iliász* – Homérosz\n- **Dido** – *Aeneis* – Vergilius\n- **Jónás** – Ószövetség, *Jónás könyve* (prófétai könyv)\n- **a tékozló fiú** – Újszövetség, Lukács evangéliuma (példázat)\n- **Prométheusz** – görög mitológia (a tűzlopó titán, aki az emberiségnek hozta el a tüzet)"
+      },
+      {
+        "level": "alap",
+        "prompt": "Melyik bibliai műfajhoz tartozik? Írd a műfaj nevét a szöveg mellé!\n\n1. Zsoltárok könyve\n2. Lukács evangéliuma\n3. A Jelenések könyve\n4. Jób könyve\n5. Pál apostol levele a korinthusiakhoz\n6. A tékozló fiú története\n\n*Műfajok:* példázat, apokalipszis, levél, zsoltár (ének, imádság), bölcsességirodalom, evangélium",
+        "hints": [
+          "Az „örömhír” jelentésű műfaj Jézus életét beszéli el.",
+          "A világ végéről szóló látomás neve görög eredetű: „kinyilatkoztatás”."
+        ],
+        "solution": "1. **zsoltár** (Istenhez szóló ének, imádság)\n2. **evangélium**\n3. **apokalipszis**\n4. **bölcsességirodalom** (a szenvedő igaz ember és Isten igazságosságának kérdése)\n5. **levél** (ebben található a szeretethimnusz, 13. fejezet)\n6. **példázat (parabola)**"
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Olvasd el a szeretethimnusz két versét, és válaszolj!\n\n> A szeretet hosszútűrő, kegyes; a szeretet nem irígykedik, a szeretet nem kérkedik, nem fuvalkodik fel.\n— Pál apostol első levele a korinthusiakhoz 13,4 (Károli Gáspár fordítása, revideált szöveg)\n\n> Most azért megmarad a hit, remény, szeretet, e három; ezek között pedig legnagyobb a szeretet.\n— Pál apostol első levele a korinthusiakhoz 13,13 (Károli Gáspár fordítása, revideált szöveg)\n\na) Milyen alakzatokat ismersz fel a 4. versben?\nb) Hogyan zárja le a 13. vers a gondolatmenetet?\nc) Miért nevezik ezt a részt *himnusz*nak, holott levélben áll?",
+        "hints": [
+          "Figyeld a *szeretet* szó ismétlődését és a tagadó szerkezetek sorát.",
+          "A 13. vers egy hármas felsorolásból választ ki egyet – milyen gondolatalakzat ez?",
+          "A himnusz eredetileg istenséget magasztaló ének; itt mit magasztal a szöveg?"
+        ],
+        "solution": "a) **Ismétlés / anafora** (*a szeretet … a szeretet …*), **felsorolás (halmozás)**, és **tagadó párhuzamos szerkezetek** (*nem irígykedik, nem kérkedik, nem fuvalkodik fel*): a szeretetet azzal is meghatározza, ami *nem*.\n\nb) A **hármas felsorolás** (hit, remény, szeretet) után **fokozás** és kiemelés következik: a három közül a legnagyobb a szeretet – ez a gondolatmenet csúcspontja, összegzése.\n\nc) A rész emelkedett, ünnepélyes hangon, ritmikusan ismétlődő szerkezetekkel **magasztalja** a szeretetet, ezért lírai, himnikus jellegű – egy prózai levél belsejében. A „szeretethimnusz” elnevezés tehát a hangnemre és a szerkezetre utal, nem a formai műfajra."
+      },
+      {
+        "level": "kozepes",
+        "prompt": "Keresd meg a hibát, és javítsd! (Minden állításban EGY hiba van.)\n\na) Vergilius *Aeneis* című, 24 énekes eposza Róma eredetét Aeneas vándorlásán keresztül mutatja be.\nb) Babits Mihály *Jónás könyve* című műve egy újszövetségi történet parafrázisa.\nc) Az *Iliász* Odüsszeusz tízéves hazatérését beszéli el.\nd) A Vizsolyi Bibliát Károli Gáspár 1541-ben adta ki.",
+        "hints": [
+          "Az *Aeneis* énekszáma fele a homéroszi eposzokénak.",
+          "A Vizsolyi Biblia évszáma a 16. század végére esik; 1541 egy másik reformáció kori fordításhoz (Sylvester János *Új testamentum*ához) kötődik."
+        ],
+        "solution": "a) A hibás adat: *24 énekes* → helyesen: **12** énekes.\nb) *újszövetségi* → **ószövetségi** (Jónás könyve a prófétai könyvek közé tartozik).\nc) *Iliász* → **Odüsszeia** (az *Iliász* Akhilleusz haragjáról, Trója ostromáról szól).\nd) *1541* → **1590** (1541-ben Sylvester János *Új testamentum*a jelent meg, lásd [[ir-regi-magyar]])."
+      },
+      {
+        "level": "erettsegi",
+        "prompt": "**Témakifejtő esszé-vázlat (motívum):** *A hazatérés motívuma az irodalomban.* Készíts vázlatot, amelyben két antik vagy bibliai előképből indulsz ki, majd legalább két további, különböző korszakból választott művel mutatod be a motívum változását!",
+        "hints": [
+          "Előképek: Odüsszeusz (hősi hazatérés, a rend helyreállítása) és a tékozló fiú (bűnbánó hazatérés, megbocsátás).",
+          "Folytatás lehet: Mikes Kelemen *Törökországi levelek* (a haza el nem érhető, honvágy), Petőfi *Szülőföldemen* vagy *Füstbement terv*, Radnóti *Hetedik ecloga* – válassz olyat, amelyet ismersz!",
+          "A befejezésben fogalmazd meg a változás irányát: a külső, földrajzi hazatéréstől a belső, lelki hazatérés vagy a hazatérés lehetetlensége felé."
+        ],
+        "solution": "**Mintavázlat:**\n\n1. **Bevezetés:** a hazatérés (*nosztosz*) az emberi lét egyik alaphelyzete: egy út vége, amely önmagunk megtalálását is jelenti.\n2. **Odüsszeusz** (Homérosz: *Odüsszeia*): tíz év bolyongás után ér haza; koldusként, felismeretlenül érkezik, leszámol a kérőkkel, helyreállítja a rendet. A hazatérés **hősi küzdelem és jutalom**.\n3. **A tékozló fiú** (Lukács 15): a hazatérés **bűnbánat**, az apa feltétel nélküli megbocsátása; az „elveszett – megtaláltatott” ellentét a lelki újjászületés.\n4. **Mikes Kelemen: Törökországi levelek** ([[ir-regi-magyar]]): a száműzött számára a haza **elérhetetlen**; a honvágy humorral, iróniával szelídül (a rodostói levelekben Zágon emléke). A hazatérés vágy marad.\n5. **Egy 19–20. századi mű** (pl. Radnóti *Hetedik ecloga*, [[ir-lira-20]]): a lágerből haza vágyó beszélő számára a hazatérés bizonytalan, a vers maga lesz az otthon pótléka.\n6. **Összevetés:** a hősi, beteljesülő hazatéréstől (Odüsszeusz) a lelki hazatérésen (tékozló fiú) át az elérhetetlen, csak vágyként élő hazatérésig (Mikes, Radnóti).\n7. **Befejezés:** a motívum változása a világlátás változását tükrözi: a rend helyreállíthatóságába vetett antik bizalom helyett a modern irodalomban gyakran a hazatérés lehetetlensége kerül előtérbe.\n\n*Értékelés saját szavakkal:* világos tézis, legalább három mű pontos ismerete, a motívum *változásának* értelmezése (nem csak felsorolás), korszakok közötti kapcsolat. Lásd: [[sz-temakifejto-motivum]]."
+      }
+    ]
+  },
+  "literature": {
+    "context": "**Az antik görög irodalom** (kb. Kr. e. 8–4. század) adta az európai irodalom műnemeit és alapműfajait: az **eposzt** (Homérosz), a **lírát** (Szapphó, Anakreón) és a **drámát** (Aiszkhülosz, Szophoklész, Euripidész; lásd [[ir-drama-vilag]]).\n\n**A római irodalom** a görög mintákat vette át és alakította tovább; virágkora Augustus császár uralkodása, az ún. **aranykor**: ekkor alkotott Vergilius (Kr. e. 70–19), Horatius (Kr. e. 65–8) és Ovidius (Kr. e. 43 – Kr. u. 17/18). A pártfogó **Maecenas** neve a művészetpártolás jelképévé vált.\n\n**A Biblia** évszázadok alatt keletkezett szövegek gyűjteménye: az **Ószövetség** a zsidó nép vallási hagyománya, az **Újszövetség** Jézus életéről, tanításáról és az első keresztény közösségekről szól. A középkortól a Biblia volt az európai kultúra legfontosabb könyve; a reformáció az anyanyelvű fordításokat tette központivá – nálunk Sylvester János *Új testamentum*a (1541) és Károli Gáspár teljes Bibliája (Vizsoly, 1590) nyomán ([[ir-regi-magyar]]).",
+    "interpretation": "**Értelmezési szempontok:**\n\n- **Isten(ek) és ember viszonya:** az antik istenek beavatkoznak a hősök sorsába (eposzi csodás elemek), a Biblia egyetlen Istene szövetséget köt az emberrel; a bűn, a büntetés, a kegyelem kérdése innen ered.\n- **Hősideál:** az antik hős (Akhilleusz, Odüsszeusz, Aeneas) dicsőségre, hazatérésre, küldetése teljesítésére törekszik; a bibliai alakok (Jób, Jónás, a tékozló fiú) próbatétele inkább belső, erkölcsi.\n- **Idő és mulandóság:** a Prédikátor hiábavalóság-gondolata és Horatius carpe diem-je két válasz ugyanarra a kérdésre.\n- **Szerelem:** Szapphó és Catullus személyes, ellentmondásos szerelmi lírája (*Odi et amo* – gyűlölök és szeretek) és az *Énekek éneke* érzéki képei a szerelmi költészet előképei.\n- **Továbbélés:** a későbbi korok a mintát nem egyszerűen másolják, hanem újraértelmezik (parafrázis, paródia, modern átirat) – ez a feladatlap és az esszé fő kérdése.\n\n**Catullus epigrammája (latin eredeti):**\n\n> Odi et amo. Quare id faciam fortasse requiris.\n> Nescio, sed fieri sentio et excrucior.\n— Catullus 85. vers (saját nyersfordítás: „Gyűlölök és szeretek. Kérdezed talán, hogyan lehet ez. Nem tudom, de érzem, hogy így van, és gyötrődöm.”)",
+    "motifs": [
+      "út, vándorlás, hazatérés",
+      "alászállás az alvilágba",
+      "bűn és bűnhődés, megtérés",
+      "kert (Éden), sziget",
+      "vízözön, a hal gyomra (Jónás)",
+      "hiábavalóság (vanitas)",
+      "carpe diem, arany középút",
+      "lázadás az istenek ellen (Prométheusz)",
+      "a szenvedő igaz ember (Jób)"
+    ],
+    "connections": "- **Zrínyi Miklós** *Szigeti veszedelem*e Vergilius és Homérosz eposzainak mintáját követi (propozíció, csodás elemek) – [[ir-regi-magyar]].\n- **Janus Pannonius** humanista latin epigrammái és elégiái az antik formákat honosítják meg – [[ir-regi-magyar]].\n- **Berzsenyi** horatiusi ódái és életbölcsessége, **Kölcsey** *Vanitatum vanitas*a – [[ir-berzsenyi-kolcsey]].\n- **Madách** *Az ember tragédiája* bibliai keretszínei (Éden, Lucifer) – [[ir-drama-magyar]].\n- **Babits** *Jónás könyve* ([[w:babits-mihaly--jonas-konyve]]) és Ady *A Sion-hegy alatt* ([[w:ady-endre--a-sion-hegy-alatt]]) – [[ir-babits]], [[ir-ady]].\n- **Radnóti** eclogái Vergilius pásztori költészetét veszik mintául – [[ir-lira-20]].\n- A verstani háttér (hexameter, disztichon, szapphói strófa): [[ir-poetika]]; a középkori folytatás: [[ir-vilag-kozepkor-felvilagosodas]].",
+    "authors": [
+      "homerosz",
+      "szapho",
+      "vergilius",
+      "horatius",
+      "ovidius",
+      "catullus",
+      "szophoklesz",
+      "karoli-gaspar"
+    ],
+    "works": [
+      "homerosz--iliasz",
+      "homerosz--odusszeia",
+      "szapho--aphroditehez",
+      "vergilius--aeneis",
+      "vergilius--eclogak",
+      "horatius--odak",
+      "ovidius--atvaltozasok",
+      "catullus--odi-et-amo",
+      "karoli-gaspar--vizsolyi-biblia",
+      "szophoklesz--antigone"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "szerzo-mu",
+      "front": "Iliász – tárgy, terjedelem, forma",
+      "back": "Akhilleusz haragja a trójai háború utolsó heteiben; 24 ének, kb. 15 700 sor, hexameter."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Odüsszeia – tárgy, szerkezet",
+      "back": "Odüsszeusz tízéves hazatérése; in medias res; 1–4. ének Télemakheia, 9–12. ének Odüsszeusz saját elbeszélése; 24 ének, hexameter."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Eposzi kellékek",
+      "back": "Invokáció, propozíció, in medias res, enumeráció, állandó jelző (epitheton ornans), eposzi hasonlat, csodás elemek."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Vergilius művei",
+      "back": "*Eclogák* (10 pásztori költemény), *Georgica* (4 könyv), *Aeneis* (12 ének, befejezetlen; Aeneas útja Trójából Itáliába)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Horatius – két híres jelszó",
+      "back": "*Carpe diem* (Ódák I. 11.) és az arany középút (Ódák II. 10.); pártfogója Maecenas."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Ovidius",
+      "back": "*Átváltozások* (15 könyv, hexameter, kb. 250 mítosz); Kr. u. 8-ban Augustus Tomiba száműzte (*Tristia*)."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Szapphó",
+      "back": "Leszboszi görög költőnő (Kr. e. 630 k. – 570 k.); egyetlen biztosan teljes verse az *Aphroditéhez* írt óda; róla kapta nevét a szapphói strófa."
+    },
+    {
+      "kind": "fogalom",
+      "front": "A Biblia két része és könyveinek száma (protestáns kánon)",
+      "back": "Ószövetség: 39 könyv; Újszövetség: 27 könyv."
+    },
+    {
+      "kind": "szerzo-mu",
+      "front": "Károli Gáspár",
+      "back": "Az első teljes magyar protestáns bibliafordítás: Vizsolyi Biblia, 1590."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Példázat (parabola)",
+      "back": "Egyszerű, tanító célú történet elvont, erkölcsi jelentéssel – pl. a tékozló fiú (Lukács 15)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Ószövetség vagy Újszövetség? Jónás, Jób, Káin, tékozló fiú",
+      "back": "Jónás, Jób, Káin: Ószövetség. Tékozló fiú: Újszövetség (Lukács evangéliuma)."
+    },
+    {
+      "kind": "fogalom",
+      "front": "Antik és bibliai hőstípusok",
+      "back": "Haragvó (Akhilleusz), leleményes vándor (Odüsszeusz), kötelességtudó (Aeneas), lázadó (Prométheusz), szenvedő igaz (Jób), menekülő próféta (Jónás), megtérő bűnös (tékozló fiú)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Iliad – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iliad"
+    },
+    {
+      "title": "Odyssey – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Odyssey"
+    },
+    {
+      "title": "Virgil – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Virgil"
+    },
+    {
+      "title": "Horace – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Horace"
+    },
+    {
+      "title": "Carpe diem – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carpe_diem"
+    },
+    {
+      "title": "Ovid – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ovid"
+    },
+    {
+      "title": "Sappho – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sappho"
+    },
+    {
+      "title": "Catullus 85 – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Catullus_85"
+    },
+    {
+      "title": "Szent Biblia (Károli Gáspár fordítása) – MEK",
+      "url": "https://mek.oszk.hu/00100/00161/html/index.html"
+    },
+    {
+      "title": "Károli Biblia: Lukács 15. fejezet – MEK",
+      "url": "https://mek.oszk.hu/00100/00161/html/uj/luk/chap015.html"
+    },
+    {
+      "title": "Károli Biblia: Prédikátor 1. fejezet – MEK",
+      "url": "https://mek.oszk.hu/00100/00161/html/o/pred/chap001.html"
+    },
+    {
+      "title": "Károli Biblia: 1 Korinthus 13. fejezet – MEK",
+      "url": "https://mek.oszk.hu/00100/00161/html/uj/1-kor/chap013.html"
+    },
+    {
+      "title": "Czigány Lóránt: The Oxford History of Hungarian Literature – reformáció (Károli, Sylvester) – MEK",
+      "url": "https://mek.oszk.hu/02000/02042/html/7.html"
+    },
+    {
+      "title": "Biblical literature – New Testament canon (Britannica)",
+      "url": "https://www.britannica.com/topic/biblical-literature/New-Testament-canon-texts-and-versions"
+    },
+    {
+      "title": "Radnóti: about the poems (University at Buffalo, Litgloss)",
+      "url": "https://litgloss.buffalo.edu/radnoti/about.php"
+    }
+  ],
+  "unverified": [
+    "Az Ószövetség eredeti nyelvét (héber, részben arámi) és az Újszövetségét (görög) csak az angol Wikipédia (Bible) alapján ellenőriztem; az Újszövetség 27 könyvét a Britannica, az Ószövetség 39 könyvét a MEK Károli-kiadásának tartalomjegyzéke igazolja.",
+    "A görög tragédia Dionüszosz-ünnepekhez kötődő eredete, Prométheusz, Orpheusz, Sziszüphosz mítoszainak összefoglalása saját ismereten alapul.",
+    "Kölcsey Vanitatum vanitas című versének a Prédikátor könyvére utaló címét nem ellenőriztem webes forrással.",
+    "A Catullus- és Horatius-idézetek magyar nyersfordítása saját munka."
+  ],
+  "minutes": 45,
+  "oneMinute": [
+    "Az európai irodalom két alapja az antik görög–római irodalom és a Biblia.",
+    "Homérosz *Iliász*a és *Odüsszeiá*ja 24 énekes, hexameteres eposz; tőlük erednek az eposzi kellékek.",
+    "A római aranykor költői: Vergilius (*Aeneis*), Horatius (carpe diem, arany középút) és Ovidius (*Átváltozások*).",
+    "A Biblia két része az Ószövetség és az Újszövetség; az első teljes magyar protestáns fordítás a Vizsolyi Biblia (1590).",
+    "Innen erednek a nagy toposzok (út, hazatérés, alászállás, bűn és bűnhődés), amelyeket a magyar irodalom újra és újra feldolgoz."
+  ],
+  "callouts": [
+    {
+      "kind": "erettsegi",
+      "step": 0,
+      "title": "Érettségin ez kell",
+      "text": "- **Írásbeli I.:** szereplő → mű → szerző → műfaj (pl. Pénelopé → *Odüsszeia* → Homérosz → eposz); eposzi kellékek; bibliai történet besorolása (Ó- vagy Újszövetség).\n- **Írásbeli II.:** motívumos esszében antik vagy bibliai előkép (út, hazatérés, alászállás).\n- **Szóbeli:** világirodalmi tétel egy-két mű alapján."
+    },
+    {
+      "kind": "jegyezd",
+      "step": 1,
+      "title": "Az eposzi kellékek",
+      "text": "Invokáció, propozíció, in medias res, enumeráció, állandó jelző (epitheton ornans), eposzi hasonlat, csodás elemek. Minta: Homérosz, a rómaiaknál Vergilius *Aeneis*e."
+    },
+    {
+      "kind": "memoriter",
+      "step": 3,
+      "title": "Idézet: a Prédikátor könyve",
+      "text": "> Felette nagy hiábavalóság, azt mondja a prédikátor; felette nagy hiábavalóság! Minden hiábavalóság!\n— Prédikátor könyve 1,2 (Károli Gáspár fordítása, revideált szöveg)"
+    },
+    {
+      "kind": "hiba",
+      "step": 4,
+      "title": "Gyakori hiba: melyik szövetség?",
+      "text": "**Jónás könyve** ószövetségi prófétai könyv; **a tékozló fiú** Jézus példázata Lukács evangéliumában, tehát újszövetségi."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+ "id": "sz-muertelmezo-lira",
+ "title": "Műértelmező szövegalkotás: lírai mű értelmezése",
+ "topic": "sz-t2",
+ "minutes": 45,
+ "oneMinute": [
+  "A II. feladatlap A) feladatában gyakran verset kell értelmezned a megadott szempontok szerint.",
+  "Először a beszédhelyzetet tisztázd: ki beszél, kihez, milyen helyzetben és idősíkban.",
+  "A vers szerkezetét a változás felől nézd: fordulópont, idősíkok, zárlat.",
+  "A poétikai eszközt mindig funkcióval nevezd meg: idézet, kapcsolat, jelentés vagy hatás.",
+  "A szerző ismerete nem elvárás; a pontot a szövegből igazolt értelmezés hozza."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Mitől kerül a felső sávba a tartalom?",
+   "text": "- minden számozott szempontra érdemben kitérsz;\n- az állításaidat szöveghellyel igazolod, a verset pontosan érted;\n- a szakszavakat helyesen és funkcióval használod;\n- a vers problémájából következtetésre jutsz, és van indokolt véleményed.\n\nA tárgyi tévedés (pl. rosszul megnevezett eszköz) és a kifejtetlen állítás lejjebb visz."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Beszédhelyzet – négy kérdés",
+   "text": "Ki beszél? Kihez? Milyen helyzetben? Mikor és hol? A válaszokból derül ki a vers alapállása: emlékezés, vallomás, töprengés, számvetés vagy felszólítás."
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Eszköz + funkció egy mondatban",
+   "text": "Sablon: *A(z) [eszköz] („rövid idézet”) [mit kapcsol össze], és ezzel [mit tesz hozzá a jelentéshez vagy a hangulathoz].* Két ilyen mondat többet ér, mint öt puszta eszköznév."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "„Az első versszakban a költő elmondja…”",
+   "text": "Ez a kezdés szinte mindig tartalommondáshoz vezet. Indíts értelmező állítással, a vers szövegét pedig bizonyítéknak használd."
+  }
+ ],
+ "overview": {
+  "goal": "Megtanulod, hogyan értelmezz egy ismeretlen verset a feladat szempontjai szerint: hogyan tárd fel a beszédhelyzetet, a szerkezetet, a motívumokat és a poétikai eszközök jelentésformáló szerepét, és hogyan építs erre problémaközpontú, 500–800 szavas dolgozatot.",
+  "examUse": "A II. feladatlap (150 perc, 40 pont) A) feladata, a műértelmező szövegalkotás bázisszövege gyakran lírai mű:\n\n- 2025 őszén Arany-ballada,\n- 2026 májusában Arany János *A tölgyek alatt* című verse,\n- 2026 őszén Babits Mihály *Alkonyi prológus* című költeménye.\n\nA vizsgaleírás szerint a szerző ismerete nem elvárás – a pontokat a vers szövegére épülő értelmezés hozza. A versértelmezés a szóbelin és az I. feladatlap irodalmi részében is visszaköszön.",
+  "prereq": [
+   "sz-szovegalkotas-alapjai",
+   "ir-poetika"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "Lírai én (versbeszélő)",
+   "def": "A versben megszólaló hang. Nem azonos automatikusan a költővel: akkor is a szöveg alapján jellemezd, ha a vers önéletrajzi elemeket tartalmaz."
+  },
+  {
+   "term": "Beszédhelyzet",
+   "def": "Ki beszél, kihez (megszólított vagy általános hallgatóság), milyen helyzetben, időben és térben. Ebből derül ki a vers alapállása: emlékezés, vallomás, töprengés, számvetés, felszólítás."
+  },
+  {
+   "term": "Beszédmód",
+   "def": "Ahogyan a lírai én megszólal: hangnem (elégikus, ironikus, ünnepélyes, meditatív), személyesség foka, mondatfajták (kérdés, felkiáltás, kijelentés), szólamváltások. Gyakori feladatszempont („Jellemezze a lírai én beszédmódját!”)."
+  },
+  {
+   "term": "Motívum, vezérmotívum",
+   "def": "Visszatérő, jelentést hordozó elem (tárgy, kép, helyzet). A vezérmotívum a vers egészét szervezi; jelentése a versben változhat – ezért kérhetik a motívum több „olvasatát”."
+  },
+  {
+   "term": "Költői kép",
+   "def": "Hasonlat, metafora, megszemélyesítés, szinesztézia, szimbólum. Értelmezésnél mindig két kérdés: mit mivel kapcsol össze a kép, és mi lesz ebből a jelentés vagy a hangulat."
+  },
+  {
+   "term": "Ellentét",
+   "def": "Két szembeállított fogalom, kép vagy állapot (pl. múlt–jelen, fény–árnyék, zaj–csend, élet–halál). Gyakran a vers szerkezetét is meghatározza."
+  },
+  {
+   "term": "Ismétlés, anafora, refrén",
+   "def": "Az anafora sor- vagy strófakezdő ismétlés, a refrén visszatérő sor vagy sorpár. Kiemel, ritmust ad, összetartja a szerkezetet, és a változó környezet miatt jelentésük is módosulhat."
+  },
+  {
+   "term": "Versszerkezet, fordulópont",
+   "def": "A vers gondolati íve: egységek, idősíkok (jelen ↔ múlt ↔ jövő), keretes szerkezet, fordulat (gyakran kötőszó jelzi: *de*, *ám*, *mégis*), zárlat. A változás bemutatása sokat ér a dolgozatban."
+  },
+  {
+   "term": "Zenei eszközök",
+   "def": "Ritmus (időmértékes, ütemhangsúlyos), rím, alliteráció, hangszimbolika. Csak akkor érdemes elemezni, ha meg tudod mondani a hatását (pl. lassít, nyugtalanít, összekapcsol)."
+  },
+  {
+   "term": "Jelentésformáló (jelentésteremtő) szerep",
+   "def": "A feladatkiírások kulcsszava: nem az eszköz megnevezése a cél, hanem annak kimutatása, mit tesz hozzá a vers jelentéséhez vagy hatásához."
+  }
+ ],
+ "method": "**Versértelmezés lépésről lépésre (a 150 percből kb. 35 perc előkészítés)**\n\n1. **A feladat szétszedése.** Számozd meg a felszólításokat (pl. I. a motívum olvasatai, II. az ellentétek és a poétikai eszközök szerepe, III. a lírai én beszédmódja). Ezek a javítókulcs feladatspecifikus szempontjai: a legfelső tartalmi sávba csak az a dolgozat kerülhet, amely mindegyikre érdemben kitér.\n2. **Első olvasás: benyomás.** Olvasd el kétszer, lassan, és írd fel egy szóval a hangnemet (pl. *elégikus*, *nyugtalan*, *derűs*) és a téma lehetséges megnevezését. Figyeld a címet, az alcímet, a dátumot – ezek a beszédhelyzet részei.\n3. **Második olvasás: beszédhelyzet és szerkezet.** Versszakonként írj a margóra egy rövid összegzést, és jelöld az idősíkokat (J = jelen, M = múlt, Jv = jövő). Keresd a fordulópontot és a zárlat újdonságát. Ki beszél, kihez, honnan? Változik-e ez?\n4. **Harmadik olvasás: szempontonkénti gyűjtés.** Minden szemponthoz jelölj 2–4 szöveghelyet (aláhúzás, a szempont számával a margón). A poétikai eszközöknél rögtön írd mellé a funkciót: *anafora → a felejtés tudatát nyomatékosítja*.\n5. **Tézis.** Egy mondatban: mi a vers alapproblémája, és hogyan oldja meg/hagyja nyitva? Pl. *„A vers azt mutatja meg, hogy az emlék éppen elhalványulása révén lesz maradandó.”*\n6. **Szerkezet választása.** Két jó út van: (a) **a vers ívét követő**, de minden bekezdésben egy állítással induló felépítés – jó, ha a feladat változást, olvasatokat kér; (b) **szempontonkénti** felépítés – jó, ha a szempontok jól elkülönülnek. A tiszta versszakonkénti „végigmenés” állítás nélkül a tartalommondás csapdája.\n7. **Megírás.** Bekezdésenként: állítás → rövid, idézőjeles szöveghely (1–2 szó vagy legfeljebb egy-két sor) → magyarázat → átvezetés. A szakszó mellé mindig funkció kerüljön. A befejezésben térj vissza a tézishez, és mondj indokolt véleményt (pl. a vers mai érvényességéről).\n8. **Ellenőrzés.** Minden számozott szempont szerepel? Van-e funkció nélküli eszközmegnevezés? Az idézetek betűhívek? 500–800 szó?\n\n**Hogyan pontoznak?** (a 2024–2026-os útmutatók és az értékelő lap alapján, saját szavakkal) – A javító először a feladatspecifikus szempontokat nézi: kitértél-e mindegyikre, és mennyire kifejtetten, a szöveg pontos megértésével. A „lehetséges tartalmi elemek” csak minták: más, a szövegből igazolt értelmezés is teljes értékű. A tartalmi sávot (30–25, 24–19, 18–13, 12–7, 6–0) az dönti el, mennyire kifejtett és megalapozott az értelmezés, mennyire pontos a fogalomhasználat, és van-e saját, indokolt értékítélet. A szövegszerkezet és a nyelvi igényesség 5–5 pont; a helyesírási és íráskép-levonás külön jön. Az önellenőrzéshez használd a Műértelmező értékelő lapot; a fogalmakhoz lásd [[ir-poetika]] és [[ny-stiluseszkozok]], az általános alapokhoz [[sz-szovegalkotas-alapjai]].",
+ "examples": [
+  {
+   "title": "Egy versértelmező feladat szempontjainak tervezése",
+   "task": "A 2026. májusi feladat (Arany János: *A tölgyek alatt*, 1877) három szempontot kért: a címadó motívum versbeli olvasatait, a poétikai eszközök – főleg az ellentétek – jelentésformáló szerepét és a lírai én beszédmódjának jellemzését. Készíts belőle bekezdéstervet!",
+   "solution": "**Megfigyelés:** a versszakok többsége a *„A tölgyek alatt”* sorral indul (refrénszerű ismétlés), miközben a strófák tartalma időben halad: jelenbeli pihenés → gyermekkori emlékek → ifjúkori elszakadás → jelenbeli ábrándozás → alkony → a halál gondolata.\n\n**Bekezdésterv:**\n1. Bevezetés + tézis: a tölgy a versben az otthonosság jelképéből fokozatosan az élet lezárásának jelképévé válik.\n2. I. szempont – a tölgy mint a pihenés és csend helye (jelen).\n3. I. szempont – a tölgy mint a gyermekkor és a szülőföld emléke.\n4. I. szempont – a tölgy mint a halál és a nyugalom (fejfa) képe a zárlatban.\n5. II. szempont – ellentétek: zaj–csend, fény–árnyék, gyermekkor–öregség, otthon–idegenség; a refrén és a rímek szerepe.\n6. III. szempont – beszédmód: emlékező, vallomásos, halkan elégikus hang; idősíkok váltakozása.\n7. Befejezés: összegzés + vélemény.\n\nFigyeld meg: a *„versbeli olvasatai”* kifejezés miatt nem elég egy jelentést leírni – a motívum változását kell megmutatni."
+  },
+  {
+   "title": "Eszközlistából funkcióelemzés",
+   "task": "Javítsd a következő tárgyalási mondatot: *„Juhász Gyula Milyen volt… című versében anafora és szinesztézia is van.”* (A vers 1912-ből való; mindhárom versszaka a „Milyen volt…” kérdéssel indul, a harmadik így: „Milyen volt hangja selyme, sem tudom már,”.)",
+   "solution": "A mondat csak felsorol – funkció nélkül alig ér pontot. Lehetséges javítás:\n\n*„A versszakokat indító anafora (»Milyen volt…«) háromszor is kimondja a felejtés tényét, így a vers szerkezete maga is az emlékezés kudarcát nyomatékosítja. A harmadik strófában a »hangja selyme« szinesztéziája a hallást a tapintással kapcsolja össze: a kedves hangja már nem pontos emlék, hanem puha, érzéki benyomás.”*\n\nMinta: **eszköz + idézet + mit kapcsol össze / mit ismétel + milyen jelentést vagy hatást kelt**."
+  },
+  {
+   "title": "Beszédhelyzet és beszédmód jellemzése",
+   "task": "Jellemezd Juhász Gyula *Milyen volt…* című versének beszédhelyzetét és beszédmódját! (A vers három négysoros strófából áll; a beszélő egyes szám első személyben szól; a kedvesről harmadik személyben beszél, és a harmadik strófában a nevét is kimondja – Anna; a zárósor: „Egy tavaszból, mely messze, mint az ég.”)",
+   "solution": "**Beszédhelyzet:** emlékező helyzet. A lírai én nem szólítja meg a kedvest, hanem harmadik személyben beszél róla – ez maga is a távolságot jelzi. A múlt idejű kérdések (*milyen volt*) és a jelen idejű érzékelés (*nem tudom már*) között feszül a vers.\n\n**Beszédmód:** halk, elégikus, meditatív; a kérdések nem kapnak választ, a beszélő a természet évszakos képeiben (nyári mező, őszi ég, tavaszi rét) találja meg a kedves elhalványult vonásait. A zárósor hasonlata (*messze, mint az ég*) a távolságot egyszerre teszi fájdalmassá és magasztossá.\n\nA dolgozatban ezt egy-egy idézettel és a hatás megnevezésével kell bizonyítani."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "Versszakonkénti tartalommondás („Az első versszakban a költő elmondja, hogy…”).",
+   "fix": "Minden bekezdés egy értelmező állítással kezdődjön (mit jelent, mit fejez ki az adott rész), a vers szövegét csak bizonyítéknak használd."
+  },
+  {
+   "mistake": "Eszközlista funkció nélkül („Van benne metafora, alliteráció és megszemélyesítés.”).",
+   "fix": "Kevesebb eszközt, de funkcióval: idézd a helyet, és mondd meg, mit tesz hozzá a jelentéshez vagy a hangulathoz. A feladatok kifejezetten a jelentésformáló szerepet kérik."
+  },
+  {
+   "mistake": "A lírai én és a költő összemosása, hosszú életrajzi okoskodás.",
+   "fix": "Írj „a lírai én”, „a versbeszélő” kifejezéssel. Életrajzi adatot csak röviden és biztosan tudva említs – a szerző ismerete nem elvárás, a téves adat viszont tárgyi tévedés."
+  },
+  {
+   "mistake": "Kimarad egy szempont, leggyakrabban a beszédmód jellemzése vagy a vers változásának bemutatása.",
+   "fix": "A feladat szempontjait számozd meg, a vázlatban írd a bekezdések mellé, és ellenőrzéskor pipáld ki mindet."
+  },
+  {
+   "mistake": "Pontatlan szakszóhasználat (pl. hasonlatnak nevezel egy metaforát, refrénnek egy egyszeri ismétlést).",
+   "fix": "Bizonytalanság esetén írd körül („a sor ismétlődése…”), mint hogy rossz szakszót használj. Ismételd át a fogalmakat: [[ir-poetika]]."
+  },
+  {
+   "mistake": "Hosszú, egész versszaknyi idézetek, vagy pontatlan, idézőjel nélküli „idézetek”.",
+   "fix": "Rövid, beépített idézetek (egy szó, egy sor) idézőjelben, betűhíven – a bázisszöveg előtted van, másold pontosan."
+  }
+ ],
+ "summary": [
+  "A versértelmező dolgozat pontjait a feladat számozott szempontjaira adott, szövegből igazolt válaszok hozzák.",
+  "Először a beszédhelyzetet tisztázd: ki beszél, kihez, milyen helyzetben és idősíkban.",
+  "A vers szerkezetét a változás felől nézd: fordulópont, idősíkok, zárlat.",
+  "A motívum jelentése a versen belül alakulhat – ha a feladat olvasatokat kér, a változást mutasd be.",
+  "A poétikai eszközt mindig funkcióval együtt nevezd meg: idézet + kapcsolat + jelentés/hatás.",
+  "A lírai én nem azonos automatikusan a költővel; a szerző ismerete nem elvárás.",
+  "A tézis összefogja a dolgozatot: a bevezetés végén fogalmazod meg, a befejezés visszatér rá.",
+  "A „lehetséges tartalmi elemek” nem kötelező lista; minden helytálló, szövegre épülő értelmezés pontot ér."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Melyik mondat elemzi a poétikai eszköz jelentésformáló szerepét?",
+    "options": [
+     "A második versszakban megszemélyesítés és alliteráció is van.",
+     "A felhők megszemélyesítése élővé teszi a tájat, és búcsút sejtet.",
+     "A versben sok szép és hangulatos költői kép van, főleg a végén.",
+     "A költő a megszemélyesítést pályája során gyakran használta."
+    ],
+    "answer": 1,
+    "explain": "Ez a mondat megnevezi az eszközt, megmondja, mit kapcsol össze, és azt is, mit tesz hozzá a jelentéshez. A többi csak megnevez vagy általánosít."
+   },
+   {
+    "q": "Mit jelent a beszédhelyzet?",
+    "options": [
+     "A vers keletkezésének helye és éve",
+     "A vers rímképlete és versformája",
+     "A vers címének szó szerinti jelentése",
+     "Ki beszél, kihez, milyen helyzetben"
+    ],
+    "answer": 3,
+    "explain": "A beszédhelyzet a megszólaló, a megszólított és a helyzet viszonya; ebből indul a versértelmezés."
+   },
+   {
+    "q": "Kötelező-e a vers szerzőjének életrajzát ismertetni a műértelmező dolgozatban?",
+    "options": [
+     "Nem, a szerző ismerete nem elvárás a feladatban",
+     "Igen, a bevezetésben mindig ismertetni kell",
+     "Igen, mert az életrajz külön pontot ér",
+     "Csak akkor, ha a szerző kötelező szerző"
+    ],
+    "answer": 0,
+    "explain": "A vizsgaleírás szerint a szerző ismerete nem elvárás. A pontos, a feladathoz illő tájékozottság erősítheti a dolgozatot, a téves adat viszont tárgyi tévedés."
+   },
+   {
+    "q": "Mi az anafora?",
+    "options": [
+     "Két ellentétes fogalom összekapcsolása",
+     "Különböző érzékterületek összekapcsolása",
+     "Sor- vagy versszakkezdő szavak ismétlése",
+     "A sorvégek hangzásbeli összecsengése"
+    ],
+    "answer": 2,
+    "explain": "Az anafora kezdő ismétlés; a különböző érzékterületek összekapcsolása a szinesztézia, a sorvégi összecsengés a rím."
+   },
+   {
+    "q": "A feladat a motívum „versbeli olvasatait” kéri. Mit vár ez el?",
+    "options": [
+     "A motívum szótári jelentésének leírását",
+     "A motívum változó jelentéseinek bemutatását",
+     "A motívum előfordulásainak pontos megszámolását",
+     "Más költők azonos motívumú verseinek felsorolását"
+    ],
+    "answer": 1,
+    "explain": "Az „olvasatok” többes száma a jelentés változására, rétegeire utal – ezt kell szöveghelyekkel bemutatni."
+   },
+   {
+    "q": "Melyik a legjobb tézis egy versértelmező dolgozatban?",
+    "options": [
+     "Ebben a dolgozatban egy verset fogok elemezni a szempontok szerint.",
+     "A vers szerzője a magyar irodalom egyik legnagyobb alakja.",
+     "A vers három versszakból áll, mindegyik kérdéssel kezdődik.",
+     "Az emlék a versben éppen elhalványulása révén lesz maradandó."
+    ],
+    "answer": 3,
+    "explain": "A tézis vitatható, bizonyítandó állítás a vers jelentéséről – a többi csak bejelentés vagy tény."
+   },
+   {
+    "q": "Melyik szerkezet a legkockázatosabb versértelmezésnél?",
+    "options": [
+     "Versszakonkénti végigmenés, állítások nélkül",
+     "Szempontonkénti, állítással induló felépítés",
+     "A vers ívét követő, állításokra épülő felépítés",
+     "Tézisre épülő, összegző zárlatú felépítés"
+    ],
+    "answer": 0,
+    "explain": "Az állítás nélküli végigmenés tartalommondáshoz vezet, és a szempontokra adott válaszok elsikkadnak."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Bontsd szempontokra a következő (saját gyakorló) feladatot: *„Értelmezze a verset! Mutassa be, hogyan változik a lírai én viszonya a megidézett múlthoz! Térjen ki a természeti képek és az ismétlések szerepére! Jellemezze a vers hangnemét!”*",
+    "hints": [
+     "Keresd a felszólító igéket és a kulcsszavakat.",
+     "A „térjen ki” után két külön dolog szerepel."
+    ],
+    "solution": "1. a lírai én múlthoz való viszonyának **változása** (kezdet → fordulat → zárlat);\n2. a természeti képek szerepe;\n3. az ismétlések szerepe;\n4. a hangnem jellemzése.\n\nA 2. és 3. összevonható egy bekezdésbe, ha mindkettőről érdemben szólsz."
+   },
+   {
+    "level": "alap",
+    "prompt": "Egészítsd ki funkcióval: *„A versben a fény és az árnyék ellentéte jelenik meg.”* Írj hozzá egy magyarázó mondatot egy általad ismert vers alapján (vagy általánosan)!",
+    "hints": [
+     "Mit jelképezhet a fény és az árnyék (pl. öröm–bánat, élet–elmúlás, jelen–múlt)?",
+     "Kapcsold a beszélő helyzetéhez vagy a vers hangulatához."
+    ],
+    "solution": "Lehetséges kiegészítés: *„A fény és az árnyék váltakozása a beszélő kettős lelkiállapotát tükrözi: a jelen nyugalmát már beárnyékolja az elmúlás tudata.”*\n\nA lényeg: az ellentét mögé jelentést kell írni, ami kapcsolódik a vers egészéhez."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj 4–5 mondatos értelmező bekezdést arról, milyen szerepe van a versszakokat indító ismétlésnek Juhász Gyula *Milyen volt…* című versében! (A strófakezdések: „Milyen volt szőkesége, nem tudom már,” – „Milyen volt szeme kékje, nem tudom már,” – „Milyen volt hangja selyme, sem tudom már,”.)",
+    "hints": [
+     "Mi ismétlődik, és mi változik a három sorban?",
+     "Mely érzékterületekhez kapcsolódnak a felidézett vonások (látás: haj, szem; hallás: hang)?",
+     "Mit sugall a háromszori „nem tudom már”: kudarcot vagy éppen a felidézés erejét?"
+    ],
+    "solution": "Értékelési szempontok a saját bekezdésedhez:\n- állítással indul (pl. *az anafora a felejtés és a felidézés feszültségére építi a verset*);\n- legalább egy pontos idézet;\n- észreveszi a változó elemet (szőkeség → szem kékje → hang selyme: a külső vonásoktól az érzékibb, testetlenebb felé);\n- kimondja a hatást (nyomaték, ritmus, a szerkezet összefogása);\n- átvezet a természeti képek értelmezéséhez."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Ellentétpárok gyűjtése: Arany János *A tölgyek alatt* című verse (1877, Margitsziget) a jelen pihenéstől a gyermekkori emlékeken át az alkonyig és a halál gondolatáig halad. Nevezz meg legalább négy ellentétpárt, amely egy ilyen vers értelmezésében szerepelhet, és mindegyikhez írd oda röviden, mit fejez ki!",
+    "hints": [
+     "Gondolj a térre (város – park), az időre (gyermekkor – öregség), a fényviszonyokra.",
+     "Az otthon és az idegenség ellentéte is fontos lehet."
+    ],
+    "solution": "Lehetséges párok:\n- **zaj – csend** (a város zaja kívül reked): a menedék, a nyugalom helye;\n- **fény – árnyék**: a jelen pillanat harmóniája, de az elmúlás előrevetítése is;\n- **gyermekkor – öregség**: a visszaidézett önfeledtség és a jelen fáradtsága;\n- **otthon – idegen föld**: a szülőföld csak ott, ahol a tölgyek vannak;\n- **nappal – alkony**, **élet – halál**: a zárlat felé haladva a pihenés vágya a végső nyugalom gondolatává válik.\n\nA dolgozatban ezeket idézettel és a szerkezeti helyükkel együtt kell bemutatni."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "Készíts vázlatot és tézist (megírás nélkül) a következő, érettségi típusú saját feladathoz: *„Értelmezze Juhász Gyula Milyen volt… című versét! Mutassa be, hogyan idézi fel a lírai én a kedves alakját! Térjen ki a természeti képek és az ismétlés jelentésformáló szerepére! Fogalmazza meg, mit gondol a vers zárlatáról! Megoldása 500–800 szó terjedelmű legyen!”*",
+    "hints": [
+     "Szempontok: (1) a kedves felidézése, (2) természeti képek, (3) ismétlés, (4) vélemény a zárlatról.",
+     "Figyeld a három strófa évszakait és érzékterületeit.",
+     "A tézis a felejtés és az emlékezés feszültségéről szóljon."
+    ],
+    "solution": "Lásd a lecke **vázlatpéldáját** (4. lépés: Kidolgozott példák, a példák után). Ellenőrző lista: mind a négy szempont külön bekezdést vagy bekezdésrészt kap; minden bekezdésben van idézet; a természeti képekhez funkció tartozik; a befejezés saját, indokolt véleményt mond a zárósorról; a tervezett terjedelem kb. 600–700 szó."
+   }
+  ]
+ },
+ "writing": {
+  "type": "Műértelmező szövegalkotás – lírai mű értelmezése (II. feladatlap, A feladat)",
+  "template": [
+   "Bevezetés (3–5 mondat): a vers alapproblémájának felvetése → a beszédhelyzet egy mondatban → tézis.",
+   "Tárgyalás 1. (1–2 bekezdés): a feladat első szempontja – jellemzően a vers témája, motívuma vagy a lírai én helyzete és annak változása, szöveghelyekkel.",
+   "Tárgyalás 2. (1–2 bekezdés): poétikai eszközök (képek, ellentétek, ismétlés, zeneiség) – mindig funkcióval, a tézishez kötve.",
+   "Tárgyalás 3. (1 bekezdés): a további szempont(ok), pl. beszédmód, hangnem, szerkezet, zárlat.",
+   "Befejezés (3–5 mondat): visszatérés a tézishez, a megfigyelések összegzése, saját indokolt vélemény."
+  ],
+  "rubricId": "muertelmezo",
+  "outline": "**Vázlatpélda – Juhász Gyula: *Milyen volt…*** (a MEK Juhász-összkiadása az 1912-es versek között közli; három négysoros strófa). Saját gyakorló szempontok: a kedves felidézése; a természeti képek és az ismétlés szerepe; vélemény a zárlatról.\n\n1. **Bevezetés:** az emlékezés paradoxona – amit elfelejtünk, az is tovább élhet bennünk. Beszédhelyzet: az egyes szám első személyű lírai én egy régi szerelemre emlékezik, a kedvest nem szólítja meg. **Tézis:** a vers azt mutatja meg, hogy a kedves vonásai éppen elhalványulásuk révén olvadnak bele a természetbe, és válnak maradandóvá.\n2. **Az ismétlés szerkezetteremtő szerepe** (2. szempont): a három strófát indító „Milyen volt…” kérdés és a „nem tudom már” beismerése – a felejtés háromszoros kimondása; a felidézett vonások sora (haj → szem → hang).\n3. **A természeti képek** (2. szempont): nyári mező és termés, őszi ég, tavaszi rét – a kedves egy-egy vonása egy-egy évszakban tér vissza; az évszakok körforgása az emlék állandóságát sugallja.\n4. **A kedves felidézése** (1. szempont): nem portré, hanem benyomások; érzékek (látás, hallás, a „hangja selyme” szinesztéziája); a név kimondása a harmadik strófában mint a felidézés csúcspontja.\n5. **A zárlat** (3. szempont): „Egy tavaszból, mely messze, mint az ég.” – a hasonlat a távolságot végtelenné és egyben magasztossá teszi.\n6. **Befejezés:** visszatérés a tézishez; vélemény: a vers azért hiteles, mert nem állítja, hogy pontosan emlékszik – a hiány őszinte kimondása teszi meghatóvá.\n\nEz egy lehetséges felépítés; más tézissel és más bekezdésrenddel is maximális pontszámú dolgozat írható."
+ },
+ "fullTexts": [
+  {
+   "title": "Milyen volt…",
+   "author": "Juhász Gyula",
+   "authorDied": 1937,
+   "text": "Milyen volt szőkesége, nem tudom már,\nDe azt tudom, hogy szőkék a mezők,\nHa dús kalásszal jő a sárguló nyár\nS e szőkeségben újra érzem őt.\n\nMilyen volt szeme kékje, nem tudom már,\nDe ha kinyílnak ősszel az egek,\nA szeptemberi bágyadt búcsuzónál\nSzeme színére visszarévedek.\n\nMilyen volt hangja selyme, sem tudom már,\nDe tavaszodván, ha sóhajt a rét,\nÚgy érzem, Anna meleg szava szól át\nEgy tavaszból, mely messze, mint az ég.",
+   "source": "https://mek.oszk.hu/00700/00709/html/vs191201.htm",
+   "sourceTitle": "MEK – Juhász Gyula összes versei"
+  }
+ ],
+ "samples": [
+  {
+   "title": "MINTA – bevezetés tézissel (saját szöveg, nem teljes dolgozat)",
+   "text": "A szerelmi lírában gyakran az a fájdalom forrása, hogy a kedves elérhetetlen. Juhász Gyula *Milyen volt…* című versében a távolság más természetű: a lírai én már arra sem emlékszik pontosan, milyen volt a szeretett nő. A vers mégsem a felejtésről szól, hanem arról, hogyan marad meg valaki akkor is, amikor arca már elmosódott. Dolgozatomban azt vizsgálom, hogyan olvad bele a kedves alakja a természet képeibe, és miért válik az emlék éppen ettől maradandóvá."
+  },
+  {
+   "title": "MINTA – értelmező tárgyalási bekezdés (saját szöveg, részlet)",
+   "text": "A vers szerkezetét a strófákat indító ismétlés tartja össze. A „Milyen volt…” kérdés mindhárom alkalommal a „nem tudom már” beismerésével folytatódik, így a beszélő háromszor is kimondja emlékezete kudarcát. Az ismétlésen belül azonban változás is történik: a szőkeségtől és a szem kékjétől a hang felé haladunk, vagyis a látható vonásoktól egy testetlenebb, csak érzékelhető minőség felé. A felejtés így nem puszta veszteség: a kedves alakja egyre inkább benyomássá, hangulattá finomul."
+  },
+  {
+   "title": "MINTA – befejezés indokolt véleménnyel (saját szöveg, részlet)",
+   "text": "A *Milyen volt…* tehát nem a pontos emlékezés, hanem a hiány verse, amelyben a kedves vonásait a természet őrzi meg. Számomra a zárósor hasonlata a legmeggyőzőbb: a „messze, mint az ég” egyszerre fejezi ki a távolság fájdalmát és azt, hogy ez a régi tavasz a beszélő számára elérhetetlen, mégis felette álló érték. Úgy gondolom, éppen ezért hat ma is: mindannyian ismerjük azt az élményt, amikor egy illat vagy egy fény hirtelen visszahoz valakit, akinek az arcát már nem tudnánk felidézni."
+  },
+  {
+   "title": "Teljes mintadolgozat (minta – nem az egyetlen helyes megoldás)",
+   "text": "*Saját gyakorló kiírás: Értelmezze Juhász Gyula* Milyen volt… *című versét! Mutassa be, hogyan idézi fel a lírai én a kedvest, milyen szerepe van a természeti képeknek és az ismétlésnek, és fogalmazza meg véleményét a vers zárlatáról!*\n\nGyakran mondjuk, hogy akit igazán szerettünk, azt nem lehet elfelejteni. Juhász Gyula *Milyen volt…* című verse ennél őszintébb és fájdalmasabb tapasztalatot fogalmaz meg: a lírai én bevallja, hogy a régi kedves vonásai elmosódtak az emlékezetében. A beszélő egyes szám első személyben szól, a nőt azonban nem szólítja meg, hanem harmadik személyben emlékezik rá, mintha az már csak a gondolataiban létezne. Dolgozatomban amellett érvelek, hogy a vers mégsem a felejtésről szól: a kedves vonásai éppen elhalványulásuk révén olvadnak bele a természetbe, és ettől válnak maradandóvá.\n\nA három négysoros strófából álló vers szerkezetét az ismétlés teremti meg. Mindhárom versszak ugyanazzal a kérdő szerkezettel indul, és ugyanazzal a beismeréssel folytatódik: „Milyen volt szőkesége, nem tudom már”. Ez az anafora háromszor is kimondja az emlékezés kudarcát, így a felejtés nem egyszeri megállapítás, hanem újra és újra átélt veszteség. A második sor viszont mindig „De” kötőszóval kezdődik, vagyis minden strófa ugyanarra az ellentétre épül: amit az értelem elveszített, azt az érzékek visszaadják. A keresztrímes versszakok első sorának „már” szava minden alkalommal a természet vagy az emlék képével rímel (nyár, búcsuzónál, szól át), mintha a hiányra mindig a táj felelne.\n\nAz ellentét második felében egy-egy évszak képe jelenik meg. A nyári búzamező szőkesége a kedves hajszínét idézi, az őszi ég kékje a szeme színét, a tavaszi rét pedig a hangját. A természet tehát nem díszlet, hanem az emlékezés hordozója: a beszélő nem képzeletben idézi fel a nőt, hanem a tájban érzi újra. A megszemélyesítések („ha kinyílnak ősszel az egek”, „ha sóhajt a rét”) élővé, szinte lélegzővé teszik a tájat, mintha a kedves maga lélegezne benne. Feltűnő az évszakok sorrendje is: nyár, ősz, majd tavasz következik, a tél kimarad. Úgy vélem, ez nem véletlen: a vers megfordítja az elmúlás felé haladó természetes rendet, és a megújulás évszakával zárul. Az évszakok visszatérése azt sugallja, hogy az emlék is minden évben újraéled.\n\nMindebből az is következik, hogy a versben nem rajzolódik ki a kedves portréja. Nem tudjuk meg, milyen volt az arca vagy a természete, a beszélő csak benyomásokat őriz. A felidézett vonások sora ráadásul fokozatosan anyagtalanodik: a hajszín és a szemszín még látható tulajdonság, a hang azonban már csak érzékelhető minőség. A „hangja selyme” szinesztéziája a hallást a tapintással kapcsolja össze, így a kedves hangja puha, simogató érzéssé finomul. Ezzel párhuzamosan erősödik az érzelmi jelenlét: az első két strófa igéi („újra érzem őt”, „visszarévedek”) még a beszélő belső mozdulatait rögzítik, a harmadikban azonban már a kedves szava szól át hozzá. A felidézés csúcspontja, hogy itt hangzik el egyetlen alkalommal a kedves neve, Anna. A név kimondásával a halványuló emlékből személyes jelenlét lesz.\n\nA zárósor – „Egy tavaszból, mely messze, mint az ég.” – hasonlata különösen gazdag jelentésű. Az ég a második strófa „egek” szavát idézi vissza, így a képek összefüggő rendszert alkotnak. A hasonlat egyrészt a távolság mértékét fejezi ki: az a régi tavasz, amelyből Anna szava szól, végtelenül messze van, visszahozhatatlan. Másrészt az ég a magasztosság, az elérhetetlen eszmény képe is: a múlt szerelme nemcsak elveszett, hanem fel is emelkedett, és a beszélő fölött áll. A vers így fájdalmas, mégis megbékélt hangon zárul.\n\nJuhász Gyula költeménye tehát nem a pontos emlékezés, hanem a hiány verse, amelyben a kedves vonásait a természet őrzi meg. Véleményem szerint a zárlat azért meggyőző, mert nem old fel mindent: nem állítja, hogy a beszélő visszakapta az emléket, csak azt, hogy a messzeségből még hallja. Ez az őszinteség teszi hitelessé a verset. Sokan ismerjük azt az élményt, amikor egy illat, egy szín vagy egy dallam hirtelen visszahoz valakit, akinek az arcát már nem tudnánk leírni – Juhász Gyula ezt a hétköznapi tapasztalatot emelte maradandó költészetté.\n\n**Hol szerez pontot ez a dolgozat?** (a [[sz-muertelmezo-lira]] lecke önértékelő lapjának szempontjai szerint)\n\n- **A kiírás minden szempontja:** külön bekezdés jut az ismétlésre, a természeti képekre, a kedves felidézésére, valamint a zárlatra és a véleményre – a javító mindegyiket könnyen megtalálja.\n- **A bázisszöveg pontos megértése:** azonosítja a beszédhelyzetet (első személyű, emlékező beszélő, aki a kedvesről harmadik személyben szól) és a vers szerkezetét.\n- **Állítás + szöveghely + magyarázat:** minden lényeges állítást rövid, pontos idézet támaszt alá, és a dolgozat meg is magyarázza, mit bizonyít.\n- **Poétikai fogalmak funkcióval:** anafora, ellentét, keresztrím, megszemélyesítés, szinesztézia, hasonlat – mindegyiknél ott a jelentésteremtő szerep.\n- **Problémaközpontú értelmezés:** a bevezetés tézisét (a felejtés révén maradandóvá váló emlék) a tárgyalás bizonyítja, a befejezés összegzi; önálló megfigyelés is van (a kimaradó tél).\n- **Tárgyi pontosság:** csak a szövegből igazolható állítást tesz; életrajzi adatokkal nem terheli az értelmezést.\n- **Indokolt vélemény:** a zárlatról alkotott ítéletet indoklás és hétköznapi tapasztalat támasztja alá.\n- **Szerkezet és terjedelem:** arányos bevezetés–tárgyalás–befejezés, hat bekezdés, átvezető mondatokkal („Mindebből az is következik…”); kb. 590 szó (a kért 500–800 között).\n- **Nyelvi igényesség:** értekező hangnem, változatos mondatszerkezetek, pontos szakszókincs; az idézetek idézőjelben, betűhíven."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "fogalom",
+   "front": "Lírai én",
+   "back": "A versben megszólaló hang; nem azonos automatikusan a költővel."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Beszédhelyzet – 4 kérdés",
+   "back": "Ki beszél? Kihez? Milyen helyzetben? Milyen időben és térben?"
+  },
+  {
+   "kind": "fogalom",
+   "front": "Beszédmód",
+   "back": "Hogyan szól a lírai én: hangnem, személyesség, mondatfajták, szólamváltás."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Jelentésformáló szerep",
+   "back": "Nem elég megnevezni az eszközt: idézet + mit kapcsol össze/ismétel + milyen jelentést vagy hatást kelt."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Motívum „olvasatai”",
+   "back": "A motívum különböző jelentései a vers egyes részeiben – a változást kell megmutatni."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Anafora",
+   "back": "Sor- vagy versszakkezdő ismétlés; kiemel, ritmust ad, összetartja a szerkezetet."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Szinesztézia",
+   "back": "Különböző érzékterületek összekapcsolása (pl. „hangja selyme”: hallás + tapintás)."
+  },
+  {
+   "kind": "fogalom",
+   "front": "A versértelmezés három olvasása",
+   "back": "1. benyomás, hangnem; 2. beszédhelyzet, szerkezet, fordulópont; 3. szempontonkénti szöveghely-gyűjtés."
+  },
+  {
+   "kind": "fogalom",
+   "front": "Versszakonkénti végigmenés veszélye",
+   "back": "Tartalommondássá válik; helyette minden bekezdés értelmező állítással induljon."
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Lírai bázisszövegek a 2025–2026-os középszintű érettségin",
+   "back": "2025. okt.: Arany János *A hamis tanú* (ballada); 2026. máj.: Arany János *A tölgyek alatt*; 2026. okt.: Babits Mihály *Alkonyi prológus*."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magyar nyelv és irodalom – részletes érettségi vizsgakövetelmény és vizsgaleírás (2024), C) Vizsgaleírás 23–25. o. (src/pdf/magy_nyelv_es_irod_2024_e.pdf)"
+  },
+  {
+   "title": "Oktatási Hivatal: középszintű magyar nyelv és irodalom feladatlapok és javítási-értékelési útmutatók, 2025. október, 2026. május, 2026. október – II. feladatlap (src/pdf/k_magyir_*_fl.pdf, *_ut.pdf)"
+  },
+  {
+   "title": "Juhász Gyula összes versei – Milyen volt… (Magyar Elektronikus Könyvtár)",
+   "url": "https://mek.oszk.hu/00700/00709/html/vs191201.htm"
+  },
+  {
+   "title": "MEK – Juhász Gyula összes versei: 1912–1914 (a „Milyen volt…” az 1912-es versek között)",
+   "url": "https://mek.oszk.hu/00700/00709/html/v1912-14.htm"
+  }
+ ],
+ "unverified": []
+}

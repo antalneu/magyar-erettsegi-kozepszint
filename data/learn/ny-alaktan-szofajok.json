@@ -1,0 +1,180 @@
+{
+ "id": "ny-alaktan-szofajok",
+ "goals": [
+  "Szóelemeire bontasz egy szóalakot, és megnevezed a szótövet, a képzőt, a jelet és a ragot.",
+  "Megkülönbözteted a -t toldalék három szerepét (tárgyrag, múlt idő jele, igenévképző) a mondatbeli szerep alapján.",
+  "Felismered a szóösszetételt, a szóképzést és a ritkább szóalkotási módokat egy-egy példán.",
+  "Meghatározod egy szó szófaját a mondatbeli szerepe alapján, és elkülöníted az igenevet a múlt idejű igétől.",
+  "Kiválasztasz a szövegből egy szót, amely pontosan a feladatban kért szóelemekből áll."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Mi a különbség a képző és a rag szerepe között?",
+   "options": [
+    "A képző a mondatbeli viszonyt, a rag a szófajt jelöli",
+    "A képző új szót hoz létre, a rag a mondatbeli viszonyt jelöli",
+    "A képző mindig a szó végén áll, a rag közvetlenül a tő után",
+    "A képző csak igéhez, a rag csak névszóhoz járulhat"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a képzővel új szó születik, a rag pedig a szó mondatbeli viszonyát fejezi ki, és a szóalak végén áll.",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Melyik szó felel meg a „szótő + feltételes mód jele + igei személyrag” kérésnek?",
+   "options": [
+    "meglátnánk",
+    "olvasgatnánk",
+    "látnánk",
+    "látnánkban"
+   ],
+   "answer": 2,
+   "explain": "A látnánk pontosan lát + ná + nk; a többiben igekötő, képző vagy további elem is van.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Melyik mondatban a múlt idő jele a -t?",
+   "options": [
+    "Levelet írt a nagymamájának.",
+    "Elolvassa a könyvet este.",
+    "Az írt levél az asztalon maradt.",
+    "Az almát a kosárba teszi."
+   ],
+   "answer": 0,
+   "explain": "Az írt itt állítmány, múlt idejű ige, ezért a -t az idő jele; az írt levél-ben igenévképző, a könyvet és az almát szóban tárgyrag.",
+   "basis": "callouts[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Melyik szóalkotási mód példája a *busz* az *autóbusz* szóból?",
+   "options": [
+    "szórövidülés",
+    "szóösszevonás",
+    "szóhasadás",
+    "szóelvonás"
+   ],
+   "answer": 3,
+   "explain": "A lecke a busz szót a szóelvonás példájaként hozza (az autóbusz szóból).",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Szóelemzés közben a rag után még egy toldalékot találsz. Mi következik ebből a módszer szerint?",
+   "options": [
+    "Valamelyik toldalékot rosszul azonosítottad",
+    "A szó biztosan összetett szó, két tővel",
+    "A második toldalék is rag, ez teljesen szabályos",
+    "A szótő többalakú, ezért változott meg"
+   ],
+   "answer": 0,
+   "explain": "A módszer utolsó lépése szerint a sorrend képző – jel – rag; ha a rag után még toldalék jön, valamit rosszul határoztál meg.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Milyen kérdéssel ismered fel a határozószót a módszer szerint?",
+   "options": [
+    "Milyen? Melyik?",
+    "Hány? Hányadik?",
+    "Hol? Mikor? Hogyan?",
+    "Mit csinál? Mi történik?"
+   ],
+   "answer": 2,
+   "explain": "A módszer szerint a ragtalan hol? mikor? hogyan? kérdésre felelő szó határozószó.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Mi a *-ünk* a *kertünkből* szóban?",
+   "options": [
+    "igei személyrag (T/1)",
+    "birtokos személyjel",
+    "többes szám jele",
+    "helyhatározó rag"
+   ],
+   "answer": 1,
+   "explain": "A kidolgozott példa szerint kert + -ünk (birtokos személyjel, T/1) + -ből (helyhatározó rag).",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért ikerszó a *csigabiga*?",
+   "options": [
+    "Mert két önálló szó egyenrangú kapcsolata",
+    "Mert az előtag az utótag jelzője",
+    "Mert képzővel jött létre egy főnévből",
+    "Mert a második tag önállóan nem él"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint mellérendelő összetétel, ikerszó: a biga önállóan nem létező szó.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Valaki „határozóragos összetett szóként” a *barátságban* szót írja. Miért rossz?",
+   "options": [
+    "Mert a -ban nem határozórag, hanem jel",
+    "Mert a szó képzett, nem összetett",
+    "Mert a szó végén nincs semmilyen rag",
+    "Mert a barát nem önálló szótő"
+   ],
+   "answer": 1,
+   "explain": "Két feltétel kell: összetett szó és határozórag. A barátságban képzett szó, ezért nem felel meg.",
+   "basis": "mistakes[4]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Miért jel (és nem rag) a birtokos személyjel a *kertem* szóban?",
+   "options": [
+    "Mert nem a mondatbeli viszonyt fejezi ki",
+    "Mert új szót hoz létre a tőből, mint a képző",
+    "Mert mindig a szóalak legvégén áll",
+    "Mert csak igéhez kapcsolódhat"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint a birtokos személyjel nem a mondatbeli viszonyt jelöli, ezért utána még rag is jöhet (kertemben).",
+   "basis": "mistakes[2]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Melyik csoportba tartozik az igekötő a lecke szófaji rendszerében?",
+   "options": [
+    "alapszófajok",
+    "mondatszók",
+    "viszonyszók",
+    "igenevek"
+   ],
+   "answer": 2,
+   "explain": "Az összefoglalás a viszonyszók közé sorolja az igekötőt a névelővel, névutóval, kötőszóval együtt.",
+   "basis": "summary[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5b",
+   "q": "Melyik a beálló melléknévi igenév képzője?",
+   "options": [
+    "-ó/-ő",
+    "-t/-tt",
+    "-va/-ve",
+    "-andó/-endő"
+   ],
+   "answer": 3,
+   "explain": "Az összefoglalás szerint a beálló melléknévi igenév képzője -andó/-endő (pl. olvasandó).",
+   "basis": "summary[4]"
+  }
+ ]
+}

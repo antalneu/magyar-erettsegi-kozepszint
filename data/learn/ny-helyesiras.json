@@ -1,0 +1,166 @@
+{
+ "id": "ny-helyesiras",
+ "goals": [
+  "Megnevezed a helyesírás négy alapelvét, és egy adott szónál megmondod, melyik elv magyarázza az írásmódját.",
+  "Helyesen írod a -val/-vel és -vá/-vé ragos alakokat, a j-s toldalékokat és a felszólító módú igéket.",
+  "Eldöntöd, hogy egy szót egybe vagy külön kell írni, és mikor kell kis vagy nagy kezdőbetű.",
+  "Vesszőt teszel a tagmondatok határára, és helyesen használod az idézőjelet.",
+  "Az írásbeli végén öt körben átnézed a dolgozatodat, hogy minél kevesebb levonást kapj."
+ ],
+ "stepQuiz": [
+  {
+   "step": 0,
+   "id": "s0a",
+   "q": "Melyik része számít bele az írásbelin a helyesírási levonásba?",
+   "options": [
+    "Csak a II. feladatlap szövegalkotása",
+    "A teljes dolgozat, a válaszokkal együtt",
+    "Csak a feladatlap helyesírási kérdései",
+    "Csak a szövegalkotás végleges szövege"
+   ],
+   "answer": 1,
+   "explain": "A lecke szerint a helyesírást a teljes írásbelin együtt értékelik: az I. feladatlap válaszait és a II. szövegalkotást is.",
+   "basis": "callouts[0]"
+  },
+  {
+   "step": 0,
+   "id": "s0b",
+   "q": "Miért írjuk *látja*, és nem a kiejtés szerinti alakot?",
+   "options": [
+    "A kiejtés szerinti írásmód miatt",
+    "Az egyszerűsítő írásmód miatt",
+    "A hagyomány szerinti írásmód miatt",
+    "A szóelemző írásmód miatt"
+   ],
+   "answer": 3,
+   "explain": "A szóelemzés elve szerint a tő és a toldalék eredeti alakban marad, ezért a hasonulást nem jelöljük.",
+   "basis": "oneMinute[1]"
+  },
+  {
+   "step": 1,
+   "id": "s1a",
+   "q": "Miért írunk kötőjelet a *Kiss-sel* alakban?",
+   "options": [
+    "Mert kettős mássalhangzóra végződő családnév",
+    "Mert minden tulajdonnév után kötőjel kell",
+    "Mert a -sel rag egyalakú toldalék",
+    "Mert hat szótagnál hosszabb a szó"
+   ],
+   "answer": 0,
+   "explain": "A lecke szerint kettős mássalhangzóra végződő családnévnél kötőjellel kapcsoljuk a -val/-vel ragot.",
+   "basis": "concepts[3]"
+  },
+  {
+   "step": 1,
+   "id": "s1b",
+   "q": "Miért nincs egyszerűsítés a *jegygyűrű* szóban?",
+   "options": [
+    "Mert a gy nem többjegyű betű",
+    "Mert összetett szó határán áll",
+    "Mert a hagyomány elve érvényesül",
+    "Mert a kiejtésben is három g hangzik"
+   ],
+   "answer": 1,
+   "explain": "Az egyszerűsítő írásmódnak kivétele az összetett szavak határa: ott nem egyszerűsítünk (jegygyűrű, kulcscsomó).",
+   "basis": "concepts[5]"
+  },
+  {
+   "step": 2,
+   "id": "s2a",
+   "q": "Melyik kör a legfontosabb a súlyos hibák szempontjából a módszer szerint?",
+   "options": [
+    "a nagybetűs kezdések köre",
+    "az idézőjelek köre",
+    "a felszólító mód köre",
+    "a vesszők köre"
+   ],
+   "answer": 2,
+   "explain": "A módszer a felszólító módról írja, hogy ott van a legtöbb súlyos hiba.",
+   "basis": "method"
+  },
+  {
+   "step": 2,
+   "id": "s2b",
+   "q": "Hogyan javítasz szabályosan egy elírt szót a dolgozatban?",
+   "options": [
+    "Egy vonallal áthúzod, mellé írod a helyeset",
+    "Többször áthúzod, hogy ne lehessen olvasni",
+    "Ráírsz a hibás betűre a helyes betűvel",
+    "Zárójelbe teszed, és a lap aljára írod újra"
+   ],
+   "answer": 0,
+   "explain": "A módszer szerint egy vonallal húzd át a hibás szót, és írd mellé a helyeset; ez az íráskép-pontot is védi.",
+   "basis": "method"
+  },
+  {
+   "step": 3,
+   "id": "s3a",
+   "q": "Melyik alapelv magyarázza az *asszonnyal* írásmódját?",
+   "options": [
+    "kiejtés szerinti írásmód",
+    "szóelemző írásmód",
+    "hagyomány szerinti írásmód",
+    "egyszerűsítő írásmód"
+   ],
+   "answer": 3,
+   "explain": "A példa szerint az ny + ny helyett csak az első betűt kettőzzük, ez az egyszerűsítés elve.",
+   "basis": "examples[0]"
+  },
+  {
+   "step": 3,
+   "id": "s3b",
+   "q": "Miért kisbetűs a *himnusz* szó a „himnusz mint műfaj” szerkezetben?",
+   "options": [
+    "Mert régies, eredeti címalak",
+    "Mert köznév, egy műfaj neve",
+    "Mert tulajdonnévből képzett melléknév",
+    "Mert idézett szó a költőtől"
+   ],
+   "answer": 1,
+   "explain": "A kidolgozott példa szerint itt a műfaj nevéről, azaz köznévről van szó, ezért kisbetűs.",
+   "basis": "examples[2]"
+  },
+  {
+   "step": 4,
+   "id": "s4a",
+   "q": "Melyik a *hisz* ige helyes felszólító módú alakja?",
+   "options": [
+    "higyjen",
+    "hidjen",
+    "higgyen",
+    "higyen"
+   ],
+   "answer": 2,
+   "explain": "A lecke mintája szerint hisz → higgy, higgyen; a higyjen súlyos hiba.",
+   "basis": "mistakes[1]"
+  },
+  {
+   "step": 4,
+   "id": "s4b",
+   "q": "Melyik írásmód helyes?",
+   "options": [
+    "a petőfi versek",
+    "Adys hangvétel",
+    "petőfis hangvétel",
+    "a Petőfiversek"
+   ],
+   "answer": 2,
+   "explain": "Egyelemű tulajdonnévből képzett melléknév kisbetűs (petőfis); a szerkezet helyesen Petőfi versei vagy Petőfi-versek.",
+   "basis": "mistakes[3]"
+  },
+  {
+   "step": 5,
+   "id": "s5a",
+   "q": "Hogyan írjuk az igekötőt, ha segédige áll az ige előtt?",
+   "options": [
+    "Egybe az igével: elfog menni",
+    "Kötőjellel: el-fog menni",
+    "Egybe a segédigével: elfog",
+    "Külön: el fog menni"
+   ],
+   "answer": 3,
+   "explain": "Az összefoglalás szerint az igekötőt hátravetve vagy segédigével külön írjuk.",
+   "basis": "summary[4]"
+  }
+ ]
+}

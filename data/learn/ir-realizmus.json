@@ -1,0 +1,166 @@
+{
+  "id": "ir-realizmus",
+  "goals": [
+    "Felismered egy szövegrészletben a realizmus jegyeit, és szempontonként szétválasztod a romantika és a realizmus jellemzőit.",
+    "Párosítod a francia és orosz realisták fő műveit a hőseikkel (pl. Julien Sorel, Emma Bovary, Akakij Akakijevics, Raszkolnyikov).",
+    "Megmagyarázod a realista regény kulcsfogalmait: típusalkotás, ok-okozati motiváció, mindentudó és személytelen elbeszélő, bovaryzmus.",
+    "Bemutatod Gárdonyi Géza pályáját, és megindokolod, mi romantikus és mi realista az Egri csillagokban.",
+    "Elmondod szóban egy realizmus-tétel vázát egy-két mű alapján, megfogalmazva a mű erkölcsi-filozófiai kérdését."
+  ],
+  "stepQuiz": [
+    {
+      "step": 0,
+      "id": "s0a",
+      "q": "Milyen gondolkodás hatott a realista íróra a korszak hátteréről szóló rész szerint?",
+      "options": [
+        "A misztika és a titkos tanok iránti vonzalom",
+        "A természettudományok és a pozitivizmus tekintélye",
+        "A középkori skolasztika és a hit elsődlegessége",
+        "A népköltészet gyűjtése, utánzása és a dal műfaja"
+      ],
+      "answer": 1,
+      "explain": "A természettudományok és a pozitivista gondolkodás tekintélye miatt az író úgy akarja megfigyelni a társadalmat, mint a tudós a természetet.",
+      "basis": "literature.context"
+    },
+    {
+      "step": 0,
+      "id": "s0b",
+      "q": "Mi hozta meg Gárdonyi Géza első népszerűségét?",
+      "options": [
+        "Az Egri csillagok első, könyv alakú kiadása",
+        "A bor című színmű nemzeti színházi bemutatója",
+        "Az akadémiai tagsága és díjai",
+        "A népies Göre Gábor-történetek"
+      ],
+      "answer": 3,
+      "explain": "Újságíróként a Göre Gábor-történetek hozták meg első népszerűségét – később igyekezett elfelejteni őket.",
+      "basis": "literature.career"
+    },
+    {
+      "step": 1,
+      "id": "s1a",
+      "q": "Mit jelent a realista regényben a típusalkotás?",
+      "options": [
+        "Egy réteg vagy magatartás vonásai sűrűsödnek benne",
+        "Az író minden szereplőt egy valós személyről mintáz",
+        "A hős rendkívüli, eszményített, magányos lázadó",
+        "A szereplőket csak a nevük különbözteti meg"
+      ],
+      "answer": 0,
+      "explain": "A típusalkotásnál a szereplőben egy társadalmi réteg, korszak vagy magatartás jellegzetes vonásai sűrűsödnek (pl. karrierista fiatalember, kisember).",
+      "basis": "concepts[2]"
+    },
+    {
+      "step": 1,
+      "id": "s1b",
+      "q": "Miben más Flaubert elbeszélője, mint Balzacé?",
+      "options": [
+        "Mindent kommentál, és erkölcsi ítéletet mond",
+        "Egyes szám első személyben vall önmagáról",
+        "Visszahúzódik, személytelen, nem ítélkezik",
+        "Versben, rímes strófákban beszéli el a történetet"
+      ],
+      "answer": 2,
+      "explain": "Balzac elbeszélője mindentudó és kommentáló; Flaubert-nél az elbeszélő visszahúzódik, tárgyilagos, és az olvasóra bízza az ítéletet.",
+      "basis": "concepts[3]"
+    },
+    {
+      "step": 2,
+      "id": "s2a",
+      "q": "A módszer szerint mi akadályozza Julien Sorel vágyát, a becsvágyát?",
+      "options": [
+        "Súlyos, gyógyíthatatlan betegsége",
+        "A cári bürokrácia embertelensége",
+        "A vidéki élet szürke unalma",
+        "A származása, társadalmi helyzete"
+      ],
+      "answer": 3,
+      "explain": "A hőselemzés példái szerint Julien Sorelnél a becsvágy és a származás ütközik; a vidéki valóság Emma, a kiszolgáltatottság Akakij akadálya.",
+      "basis": "method"
+    },
+    {
+      "step": 2,
+      "id": "s2b",
+      "q": "Mi a javasolt felépítés egy Gárdonyi-tételnél?",
+      "options": [
+        "Pálya → Egri csillagok → második mű → összegzés",
+        "Egri csillagok → összegzés → pálya → második mű",
+        "Második mű → pálya → összegzés → Egri csillagok",
+        "Összegzés → második mű → Egri csillagok → pálya"
+      ],
+      "answer": 0,
+      "explain": "A tipp szerint a tétel négy lépése: pálya (tanító, újságíró, Eger), Egri csillagok, egy második mű, végül összegzés.",
+      "basis": "callouts[2]"
+    },
+    {
+      "step": 3,
+      "id": "s3a",
+      "q": "Melyik párosítás helyes a romantika és a realizmus összevetésében?",
+      "options": [
+        "Realizmus: véletlenek, csodák és végletes, rendkívüli helyzetek",
+        "Romantika: tárgyilagos, személytelen elbeszélő",
+        "Realizmus: ok-okozati, lélektanilag motivált cselekmény",
+        "Romantika: hétköznapi hős, társadalmi típus"
+      ],
+      "answer": 2,
+      "explain": "Az összevetés szerint a realista cselekmény ok-okozati és lélektanilag motivált; a véletlenek és csodák a romantika jegyei.",
+      "basis": "examples[0]"
+    },
+    {
+      "step": 3,
+      "id": "s3b",
+      "q": "Miért jelentős, hogy a Bovaryné a házassággal kezdődik?",
+      "options": [
+        "Mert így a regény boldog véggel zárulhat",
+        "Mert így a hétköznapok valóságát mutatja meg",
+        "Mert így az elbeszélő mindent kommentálhat",
+        "Mert így a történet a múltban, egzotikus tájon játszódik"
+      ],
+      "answer": 1,
+      "explain": "A kidolgozott példa szerint a regény a házassággal kezdődik, nem azzal végződik – így a hétköznapok valóságát mutatja meg.",
+      "basis": "examples[1]"
+    },
+    {
+      "step": 3,
+      "id": "s3c",
+      "q": "Melyik az Egri csillagok realista eleme a kidolgozott példa szerint?",
+      "options": [
+        "Az egyértelmű jó–rossz szembeállítás",
+        "A kalandos, fordulatos cselekmény",
+        "A hősök eszményítése és a romantikus szerelmi szál",
+        "A kor tárgyi világának gondos, forráshű rajza"
+      ],
+      "answer": 3,
+      "explain": "Realista elem a kor tárgyi világának gondos ábrázolása és a lélektani fejlődés; a kaland, az eszményítés és a jó–rossz ellentét romantikus.",
+      "basis": "examples[2]"
+    },
+    {
+      "step": 4,
+      "id": "s4a",
+      "q": "Miért hiba a realizmust „fényképszerű másolásnak” tekinteni?",
+      "options": [
+        "Mert az író válogat, alakít és típust teremt",
+        "Mert a realista művek mindig mesések",
+        "Mert a realizmus csak verses műveket ismer",
+        "Mert a realisták kerülték a társadalmi témát"
+      ],
+      "answer": 0,
+      "explain": "A realista író válogat és alakít: típusokat teremt, ok-okozati összefüggéseket mutat meg; célja a valóság lényegének megértetése.",
+      "basis": "mistakes[0]"
+    },
+    {
+      "step": 5,
+      "id": "s5a",
+      "q": "Kinek a regényét nevezi a lecke a lélektani realizmus 20. századi örökösének?",
+      "options": [
+        "Jókai A kőszívű ember fiai című regényét",
+        "Puskin Anyegin című művét",
+        "Kosztolányi Édes Anna című regényét",
+        "Herczeg Ferenc történelmi regényeit"
+      ],
+      "answer": 2,
+      "explain": "A kapcsolódások szerint Kosztolányi Édes Annája a lélektani realizmus örököse; Jókai és Herczeg a történelmi regény sorához, Puskin az átmenethez tartozik.",
+      "basis": "literature.connections"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+ "id": "ir-realizmus",
+ "title": "A realizmus: európai regény és a magyar próza – Gárdonyi Géza",
+ "topic": "ir-t6",
+ "overview": {
+  "goal": "Megérted, mi a realizmus mint korstílus, miben különbözik a romantikától, és hogyan változik meg a 19. század közepén a regény világlátása és kifejezésmódja. Megismered a francia és az orosz realista próza néhány kulcsművét (Balzac, Stendhal, Flaubert, Gogol, Tolsztoj, Dosztojevszkij), majd Gárdonyi Géza pályáját és fő műveit mint a századforduló magyar prózájának egyik választható szerzőjét.",
+  "examUse": "- **Írásbeli I. (irodalmi feladatlap):** korstílus felismerése szövegrészlet alapján, szerző–mű–szereplő párosítás (pl. Julien Sorel, Emma Bovary, Raszkolnyikov, Akakij Akakijevics, Bornemissza Gergely), korstílusok jegyeinek szétválogatása (romantika vagy realizmus?).\n- **Írásbeli II.:** motívumos esszében a magány témájához 2026 októberében Gogol *A köpönyeg* és Tolsztoj *Ivan Iljics halála* is javasolt mű volt; a közösségi emlékezet, a történelmi múlt témájához (2025. május) Gárdonyi *Egri csillagok* című regénye.\n- **Szóbeli:** világirodalmi tétel (a realizmus jellemzői egy-két mű alapján) és választható magyar szerző (Gárdonyi Géza).\n\nLásd még: [[ir-romantika]], [[ir-mikszath]].",
+  "prereq": [
+   "ir-romantika"
+  ]
+ },
+ "concepts": [
+  {
+   "term": "realizmus",
+   "def": "A 19. század középső harmadától meghatározó korstílus, amely a valóságot – különösen a társadalmi viszonyokat és a hétköznapi embert – hitelesen, tárgyilagosan, részletgazdagon akarja ábrázolni. Fő műfaja a regény és a novella."
+  },
+  {
+   "term": "valószerűség, ok-okozati motiváció",
+   "def": "A realista mű szereplőinek tettei a jellemükből és a társadalmi körülményeikből következnek, nem a véletlenből vagy a csodából. A cselekmény logikusan, lélektanilag hitelesen épül fel – szemben a romantika véletlenszerű fordulataival."
+  },
+  {
+   "term": "típusalkotás",
+   "def": "A realista író olyan szereplőket teremt, akikben egy társadalmi réteg, korszak vagy emberi magatartás jellegzetes vonásai sűrűsödnek (pl. a karrierista fiatalember, a kisember, a szerelmi illúzióiban élő vidéki asszony)."
+  },
+  {
+   "term": "mindentudó (omniszciens) elbeszélő",
+   "def": "A klasszikus realista regény elbeszélője mindent tud a szereplők múltjáról, gondolatairól, és kommentálhatja is az eseményeket (Balzac). Flaubert-nél az elbeszélő visszahúzódik: tárgyilagos, személytelen, nem mond ítéletet."
+  },
+  {
+   "term": "személytelen elbeszélés (Flaubert)",
+   "def": "Az elbeszélő nem lép előtérbe, nem moralizál; a szereplők világát belülről vagy semleges nézőpontból mutatja be, és az olvasóra bízza az ítéletet. A *Bovaryné* ennek a technikának az iskolapéldája."
+  },
+  {
+   "term": "lélektani realizmus",
+   "def": "A realizmus olyan változata, amely elsősorban a szereplők belső folyamatait (bűntudat, halálfélelem, lelkiismeret) követi aprólékosan. Fő képviselői az orosz realisták, Tolsztoj és Dosztojevszkij."
+  },
+  {
+   "term": "kisember",
+   "def": "Az orosz realizmus jellegzetes hőstípusa: jelentéktelen, kiszolgáltatott, szegény hivatalnok, akit a társadalom és a bürokrácia észre sem vesz. Iskolapéldája Gogol *A köpönyeg* (1842) című elbeszélésének hőse, Akakij Akakijevics."
+  },
+  {
+   "term": "regényciklus, visszatérő szereplők",
+   "def": "Balzac az *Emberi színjáték* (*La Comédie humaine*) címen fűzte egybe regényeit, amelyekben ugyanazok a szereplők több műben is felbukkannak (pl. Rastignac). Így egy egész társadalom körképe rajzolódik ki."
+  },
+  {
+   "term": "bovaryzmus",
+   "def": "Emma Bovaryról elnevezett magatartás: a valóság és az olvasmányokból táplálkozó, romantikus ábrándkép közötti feloldhatatlan ellentét, amely az egyén boldogtalanságához, pusztulásához vezet."
+  },
+  {
+   "term": "történelmi regény",
+   "def": "Olyan regény, amely egy múltbeli korszakot, történelmi eseményt kitalált és valós szereplők sorsán keresztül mutat be. Gárdonyi *Egri csillagok* (1901) című regénye az 1552-es egri ostromot dolgozza fel."
+  }
+ ],
+ "method": "**Így ismersz fel és elemzel egy realista művet:**\n\n1. **Korstílus-felismerés – tedd fel a kérdéseket:**\n   - Hétköznapi, társadalmilag pontosan elhelyezett szereplők? (realizmus) – vagy rendkívüli, eszményített/démonikus hősök? (romantika)\n   - Ok-okozati, lélektanilag motivált cselekmény? – vagy véletlenek, csodák, végletek?\n   - Részletező, tárgyilagos leírás (lakás, ruha, pénz, foglalkozás)? – vagy hangulatfestő, egzotikus tájak?\n2. **Helyezd el a művet a korban:** Franciaországban a restauráció és a júliusi monarchia polgári társadalma (Balzac, Stendhal), a Második Császárság vidéki polgársága (Flaubert); Oroszországban a cári bürokrácia, a jobbágyfelszabadítás körüli válság (Gogol, Tolsztoj, Dosztojevszkij).\n3. **Elemezd a hőst mint típust:** milyen társadalmi réteget, magatartást képvisel? Mi a vágya, és mi akadályozza? (Julien Sorel: becsvágy és származás; Emma: ábránd és vidéki valóság; Akakij: a kisember kiszolgáltatottsága.)\n4. **Figyeld az elbeszélőt:** kommentáló, mindentudó (Balzac) vagy személytelen, tárgyilagos (Flaubert)? Mennyire lát bele a szereplők lelkébe (Tolsztoj, Dosztojevszkij)?\n5. **Fogalmazd meg az erkölcsi-filozófiai kérdést:** pénz és érvényesülés, illúzió és valóság, bűn és bűnhődés, élet és halál értelme.\n6. **Magyar kapcsolódás:** Mikszáth a romantika és a realizmus határán ([[ir-mikszath]]); Gárdonyi történelmi regénye romantikus kalandot és realista részletességet ötvöz.\n\n**Gárdonyi-tételnél:** pálya (tanító, újságíró, Eger) → *Egri csillagok* (történelmi regény, közösségi emlékezet) → egy második mű (*A láthatatlan ember* vagy *Isten rabjai*) → összegzés: a nemzeti múlt és az erkölcsi példa írója.",
+ "examples": [
+  {
+   "title": "1. Romantika vagy realizmus? – korstílusok összevetése",
+   "task": "Készíts szempontonkénti összevetést a romantika és a realizmus regényéről (hős, cselekmény, elbeszélő, ábrázolásmód, cél)!",
+   "solution": "- **Hős:** romantika – rendkívüli, eszményített vagy démonikus, magányos lázadó; realizmus – hétköznapi ember, társadalmi típus.\n- **Cselekmény:** romantika – véletlenek, fordulatok, csodák, végletes helyzetek; realizmus – ok-okozati, lélektanilag motivált.\n- **Helyszín:** romantika – egzotikus táj, múlt, mesés világ; realizmus – jelenkori város, vidék, pontos társadalmi közeg.\n- **Elbeszélő:** romantika – érzelmes, gyakran lelkesítő; realizmus – tárgyilagos, kommentáló vagy személytelen.\n- **Ábrázolás:** romantika – ellentétek, eszményítés, túlzás; realizmus – részletezés, hitelesség, árnyaltság.\n- **Cél:** romantika – érzelmi hatás, eszmék (szabadság, nemzet); realizmus – a társadalom és az ember megismerése, kritikája.\n\n**Fontos:** a két irányzat nem válik el élesen – sok műben keverednek (pl. Stendhal romantikus becsvágyú hőse realista társadalmi közegben; Mikszáth és Gárdonyi prózája). Lásd: [[ir-romantika]]."
+  },
+  {
+   "title": "2. Flaubert: Bovaryné – ábránd és valóság",
+   "task": "Mutasd be röviden a *Bovaryné* (1857) alapkonfliktusát, és magyarázd meg, miért tartják a realista regény egyik csúcsának!",
+   "solution": "**Keletkezés:** a regény 1856 őszén folytatásokban jelent meg a *Revue de Paris* című folyóiratban; a szerzőt erkölcstelenség vádjával bíróság elé állították, de felmentették, és a mű 1857-ben könyvként is megjelent. Alcíme: *Vidéki erkölcsök*.\n\n**Alapkonfliktus:** Emma, aki ifjúkorában romantikus regényeken nevelkedett, egy jóindulatú, de unalmas vidéki orvoshoz, Charles Bovaryhoz megy feleségül. A vidéki élet szürkesége és ábrándjai közötti szakadékot szerelmi kalandokkal (Rodolphe, majd Léon) és költekezéssel próbálja áthidalni; eladósodik, és végül arzénnel megmérgezi magát.\n\n**Miért realista csúcs?**\n- a regény a házassággal **kezdődik**, nem azzal végződik – a hétköznapok valóságát mutatja meg;\n- az elbeszélő **személytelen**, nem ítélkezik; a részletek (tárgyak, pénz, vidéki társaság) önmagukban beszélnek;\n- Emma alakja **típus**: a romantikus illúziók és a polgári valóság ütközésének áldozata (**bovaryzmus**);\n- a regény egyszerre bírálja a **romantikus ábrándozást** és a **polgári világ** kisszerűségét."
+  },
+  {
+   "title": "3. Gárdonyi: Egri csillagok – történelem és közösségi emlékezet",
+   "task": "Miért nevezhetjük az *Egri csillagok*at „identitásképző” történelmi regénynek? Mely jellemzői romantikusak, és melyek realisták?",
+   "solution": "**A mű:** Gárdonyi Géza történelmi regénye könyvként **1901**-ben jelent meg. Középpontjában az **1552-es egri ostrom** áll, amikor a vár kis létszámú védői Dobó István vezetésével visszaverték a hatalmas török sereget. A cselekmény egy fiatal pár, Bornemissza Gergely és Cecey Éva sorsát követi gyermekkoruktól az ostromig.\n\n**Identitásképző szerep:** a regény a közösség számára fontos történelmi pillanatot emel a jelenbe; a hősies helytállás, a hazaszeretet, a hűség példáját adja, és az olvasó érzelmi azonosulását váltja ki. (A 2025. májusi javítási útmutató is ilyen szerepű művek között említi, Jókai és Herczeg műveivel együtt.)\n\n**Romantikus elemek:** kalandos cselekmény, nagy fordulatok, egyértelmű jó–rossz szembeállítás, hősi eszményítés, a szerelmi szál.\n\n**Realista elemek:** a korszak tárgyi világának (fegyverek, hadviselés, mindennapok) gondos, történeti forrásokon alapuló ábrázolása, a szereplők lélektani fejlődése (Gergely felnőtté válása), a hétköznapi emberek (nem csak a vezérek) hősiessége.\n\n**Összegzés:** az *Egri csillagok* a romantikus történelmi regény hagyományát (Walter Scott, Jókai) realista részletességgel ötvözi."
+  }
+ ],
+ "mistakes": [
+  {
+   "mistake": "A realizmust „a valóság fényképszerű lemásolásának” tekinteni.",
+   "fix": "A realista író **válogat és alakít**: típusokat teremt, ok-okozati összefüggéseket mutat meg. A cél a valóság **lényegének** megértetése, nem a puszta másolás."
+  },
+  {
+   "mistake": "Minden 19. századi regényt realistának nevezni.",
+   "fix": "Jókai regényei romantikusak ([[ir-jokai]]); Mikszáth a romantika és a realizmus határán áll ([[ir-mikszath]]). A korstílust a mű jegyei alapján döntsd el!"
+  },
+  {
+   "mistake": "Gogol *A köpönyeg* című művét regénynek nevezni.",
+   "fix": "*A köpönyeg* (1842) **elbeszélés** (novella); Gogol regénye a *Holt lelkek*."
+  },
+  {
+   "mistake": "Az *Ivan Iljics halálá*t Dosztojevszkijnek tulajdonítani.",
+   "fix": "Az *Ivan Iljics halála* (1886) **Tolsztoj** kisregénye; Dosztojevszkij fő műve a *Bűn és bűnhődés* (Raszkolnyikov)."
+  },
+  {
+   "mistake": "Az *Egri csillagok* ostromát Mohácshoz vagy 1526-hoz kötni.",
+   "fix": "Az egri ostrom éve **1552**; a várvédők kapitánya **Dobó István**."
+  },
+  {
+   "mistake": "Gárdonyit csak az *Egri csillagok* szerzőjeként bemutatni.",
+   "fix": "Említsd *A láthatatlan ember* (1902) és az *Isten rabjai* (1908) című regényt, a Göre Gábor-történeteket és *A bor* (1901) című színművet is; a pályaképhez hozzátartozik a tanítóskodás és az újságírás."
+  }
+ ],
+ "summary": [
+  "A realizmus a 19. század középső harmadától meghatározó korstílus: a társadalom és a hétköznapi ember hiteles, tárgyilagos, ok-okozatilag motivált ábrázolására törekszik; fő műfaja a regény.",
+  "Balzac *Emberi színjáték* címen fogta egybe regényeit; a *Goriot apó* (1835) visszatérő szereplője, Rastignac a ciklus egyik központi alakja.",
+  "Stendhal *Vörös és fekete* (1830) című regényének hőse, Julien Sorel a restauráció korának becsvágyó fiatalembere; a cím a hadsereg és az egyház közötti választásra utal.",
+  "Flaubert *Bovaryné* (1857) című regénye az ábránd és a vidéki polgári valóság ütközését mutatja be személytelen elbeszéléssel.",
+  "Az orosz realizmus a kisember (Gogol: *A köpönyeg*, 1842) és a lélektani elemzés (Tolsztoj: *Ivan Iljics halála*, 1886; Dosztojevszkij: *Bűn és bűnhődés*) irodalma.",
+  "Gárdonyi Géza (Agárdpuszta, 1863 – Eger, 1922) tanítóként és újságíróként kezdte; 1897-től Egerben élt visszavonultan, és csak az irodalomnak szentelte magát.",
+  "Gárdonyi fő műve az *Egri csillagok* (1901), az 1552-es egri ostromot feldolgozó, identitásképző történelmi regény; további regényei *A láthatatlan ember* (1902) és az *Isten rabjai* (1908).",
+  "Gárdonyi prózája a romantikus történelmi regény hagyományát realista részletességgel és lélektani hitelességgel ötvözi."
+ ],
+ "check": {
+  "quick": [
+   {
+    "q": "Melyik NEM a realizmus jellemzője?",
+    "options": [
+     "ok-okozati, lélektanilag motivált cselekmény",
+     "eszményített hősök, csodás fordulatok",
+     "társadalmi típusok ábrázolása",
+     "részletező, tárgyilagos leírás"
+    ],
+    "answer": 1,
+    "explain": "Az eszményítés és a csoda a romantika jellemzője."
+   },
+   {
+    "q": "Melyik regény hőse Julien Sorel?",
+    "options": [
+     "Goriot apó",
+     "Bovaryné",
+     "Bűn és bűnhődés",
+     "Vörös és fekete"
+    ],
+    "answer": 3,
+    "explain": "Stendhal *Vörös és fekete* (1830) című regényének főhőse."
+   },
+   {
+    "q": "Mi a *Bovaryné* alcíme?",
+    "options": [
+     "Egy kisember története",
+     "Krónika a restaurációról",
+     "Vidéki erkölcsök",
+     "Pétervári történet"
+    ],
+    "answer": 2,
+    "explain": "Az alcím (*Mœurs de province*) a vidéki polgári világra utal."
+   },
+   {
+    "q": "Ki Akakij Akakijevics?",
+    "options": [
+     "Gogol *A köpönyeg*ének kishivatalnok hőse",
+     "Tolsztoj Ivan Iljicsének hűséges szolgája",
+     "Dosztojevszkij regényének vizsgálóbírója",
+     "Balzac regényciklusának gazdag bankára"
+    ],
+    "answer": 0,
+    "explain": "A szegény hivatalnok új köpenyét ellopják, ő pedig belebetegszik és meghal – a „kisember” tragédiája."
+   },
+   {
+    "q": "Melyik évben ostromolták a törökök Egert, Gárdonyi regényének központi eseményében?",
+    "options": [
+     "1526",
+     "1541",
+     "1552",
+     "1566"
+    ],
+    "answer": 2,
+    "explain": "Az egri ostrom 1552-ben volt; a várat Dobó István vezetésével megvédték."
+   },
+   {
+    "q": "Hol élt Gárdonyi Géza 1897-től haláláig?",
+    "options": [
+     "Budapesten",
+     "Egerben",
+     "Agárdon",
+     "Szegeden"
+    ],
+    "answer": 1,
+    "explain": "1897-től Egerben élt visszavonultan; háza ma múzeum."
+   },
+   {
+    "q": "Melyik Tolsztoj-műben ismeri fel a haldokló főhős élete ürességét?",
+    "options": [
+     "Háború és béke",
+     "A köpönyeg",
+     "Holt lelkek",
+     "Ivan Iljics halála"
+    ],
+    "answer": 3,
+    "explain": "Az *Ivan Iljics halála* (1886) a lélektani realizmus remeke; Gogol művei a *Köpönyeg* és a *Holt lelkek*."
+   },
+   {
+    "q": "Melyik Balzac-szereplő tűnik fel az *Emberi színjáték* több regényében is?",
+    "options": [
+     "Rastignac",
+     "Julien Sorel",
+     "Raszkolnyikov",
+     "Léon"
+    ],
+    "answer": 0,
+    "explain": "Rastignac a *Goriot apó* fiatal joghallgatója, aki a ciklus több művében visszatér."
+   }
+  ],
+  "tasks": [
+   {
+    "level": "alap",
+    "prompt": "Párosítsd a szereplőket a művekkel és a szerzőkkel!\nSzereplők: Rastignac, Julien Sorel, Emma, Akakij Akakijevics, Ivan Iljics, Bornemissza Gergely\nMűvek: *Goriot apó*, *Vörös és fekete*, *Bovaryné*, *A köpönyeg*, *Ivan Iljics halála*, *Egri csillagok*\nSzerzők: Balzac, Stendhal, Flaubert, Gogol, Tolsztoj, Gárdonyi",
+    "hints": [
+     "Két szerző orosz, három francia, egy magyar.",
+     "A címszereplőt tartalmazó cím segít: Ivan Iljics, Bovaryné."
+    ],
+    "solution": "Rastignac – *Goriot apó* – Balzac; Julien Sorel – *Vörös és fekete* – Stendhal; Emma – *Bovaryné* – Flaubert; Akakij Akakijevics – *A köpönyeg* – Gogol; Ivan Iljics – *Ivan Iljics halála* – Tolsztoj; Bornemissza Gergely – *Egri csillagok* – Gárdonyi."
+   },
+   {
+    "level": "alap",
+    "prompt": "Igaz vagy hamis? Javítsd ki a hamis állításokat!\na) A *Bovaryné* megjelenése után Flaubert-t erkölcstelenség vádjával perbe fogták, de felmentették.\nb) Gogol *A köpönyeg* című műve verses regény.\nc) Gárdonyi Géza eredeti neve Ziegler Géza.\nd) Az *Egri csillagok* 1901-ben jelent meg könyvként.\ne) Stendhal *Vörös és fekete* című regénye a 20. század elején jelent meg.",
+    "hints": [
+     "Egy műfaji és egy időrendi csapda van a listában.",
+     "A *Vörös és fekete* címe a restauráció korára utal."
+    ],
+    "solution": "a) igaz; b) **hamis** – *A köpönyeg* (1842) prózai elbeszélés; c) igaz; d) igaz; e) **hamis** – 1830-ban jelent meg."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Mutasd be 6–8 mondatban a „kisember” típusát Gogol *A köpönyeg* című elbeszélése alapján! Miért tekinthető ez a mű az orosz realizmus egyik alapművének?",
+    "hints": [
+     "Ki Akakij Akakijevics, mi a foglalkozása, mi az élete célja?",
+     "Hogyan viselkednek vele a hivatalok és a „tekintélyes személyiség”?",
+     "Mi történik a halála után, és ez mit jelent?"
+    ],
+    "solution": "Gogol *A köpönyeg* (1842) című elbeszélésének hőse, Akakij Akakijevics szegény, jelentéktelen, alulfizetett hivatalnok, akit kollégái kigúnyolnak, felettesei észre sem vesznek. Élete egyetlen nagy vállalkozása, hogy hónapokig tartó takarékoskodással új köpönyeget csináltasson – a köpönyeg számára az emberi méltóság jelképe lesz. Amikor az első este kirabolják, a rendőrség közönyös, egy „tekintélyes személyiség” pedig durván elutasítja. Akakij megbetegszik és meghal. Halála után egy kísértet köpönyegeket rabol a városban, és végül a tekintélyes személyiség köpönyegét is elveszi. A mű a **kisember** kiszolgáltatottságát és a bürokrácia embertelenségét mutatja meg; a részletező, hétköznapi ábrázolás és a társadalombírálat az orosz realizmus alapjává tette, a groteszk-fantasztikus zárlat pedig az elnyomott ember jelképes elégtételét fejezi ki. A téma a magány motívumával is összeköthető ([[sz-temakifejto-motivum]])."
+   },
+   {
+    "level": "kozepes",
+    "prompt": "Írj 5–7 mondatos pályaképet Gárdonyi Gézáról! Térj ki származására, foglalkozásaira, egri éveire és legalább három művére!",
+    "hints": [
+     "Milyen végzettséget szerzett az egri tanítóképzőben?",
+     "Mivel lett először népszerű, és miért akarta ezt később elfelejteni?",
+     "Melyik évtől élt Egerben, és mit írt ott?"
+    ],
+    "solution": "Gárdonyi Géza Ziegler Géza néven született 1863. augusztus 3-án Agárdpusztán. Az egri érseki tanítóképzőben szerzett oklevelet (1882), és több faluban segéd-, illetve kántortanítóként dolgozott. Ezután újságíró lett, számos lapnál dolgozott; a népies-humoros Göre Gábor-történetek hozták meg első népszerűségét, amelyet később igyekezett elfelejteni. 1897-től Egerben élt visszavonultan, kizárólag az irodalomnak szentelve magát. Itt születtek fő művei: az *Egri csillagok* (1901), *A láthatatlan ember* (1902) és az *Isten rabjai* (1908), valamint *A bor* című színműve (1901, Nemzeti Színház). Az MTA levelező (1910), majd tiszteleti tagja (1920) lett. 1922. október 30-án halt meg Egerben."
+   },
+   {
+    "level": "erettsegi",
+    "prompt": "**Világirodalmi tétel-vázlat (szóbeli vagy esszé):** Mutasd be a realizmus világlátását és kifejezésmódját két mű alapján! Az egyik legyen francia (*Vörös és fekete* vagy *Bovaryné*), a másik orosz (*A köpönyeg* vagy *Ivan Iljics halála*)!",
+    "hints": [
+     "Kezdd a korstílus 3–4 jellemzőjével, és vesd össze a romantikával.",
+     "Mindkét műnél: hős mint típus + társadalmi közeg + elbeszélésmód + erkölcsi kérdés.",
+     "A befejezésben mutasd meg a francia és az orosz realizmus különbségét (társadalomrajz ↔ lélektan, lelkiismeret)."
+    ],
+    "solution": "**Mintavázlat:**\n\n1. **Bevezetés – a korstílus:** a 19. század közepének realizmusa a romantika eszményítésével szemben a hétköznapi ember és a társadalom hiteles ábrázolására törekszik; ok-okozati motiváció, típusalkotás, részletezés, tárgyilagos elbeszélő ([[ir-romantika]]).\n2. **Flaubert: Bovaryné (1857):**\n   - hős mint típus: a romantikus olvasmányokon nevelkedett vidéki asszony (bovaryzmus);\n   - közeg: a vidéki kispolgári világ (alcím: *Vidéki erkölcsök*);\n   - elbeszélésmód: személytelen, nem ítélkező elbeszélő, beszédes részletek;\n   - erkölcsi kérdés: illúzió és valóság; a regény kezdetén áll a házasság – a hétköznapok tragédiája.\n3. **Átvezetés:** a francia regény a társadalmi közeget, az orosz realizmus egyre inkább a lelkiismeretet és a lélek mélységeit vizsgálja.\n4. **Tolsztoj: Ivan Iljics halála (1886):**\n   - hős: a mintaszerű, karrierjét gondosan építő hivatalnok, aki mindenben a társadalmi elvárásokhoz igazodik;\n   - szerkezet: a mű a halál utáni gyászolók képmutatásával kezdődik, majd visszatekint az életre;\n   - lélektani realizmus: a betegség, a tagadás, a félelem, majd a szembenézés aprólékos ábrázolása; az egyszerű szolga, Geraszim őszinte együttérzése;\n   - erkölcsi-filozófiai kérdés: a mások elvárásai szerint élt élet üressége; a halál tudata mint felismerés.\n5. **Összevetés:** mindkét hős a társadalmi szerepekben elveszett ember; Emma a menekülés, Ivan Iljics a szembenézés útját járja.\n6. **Befejezés:** a realizmus nemcsak társadalomrajz, hanem az ember erkölcsi és lélektani vizsgálata is; ezt a hagyományt folytatja a 20. századi próza ([[ir-vilag-modern]]).\n\n*Értékelés szempontjai saját szavakkal:* a korstílus jellemzőinek pontos megnevezése; mindkét műnél a világlátás (értékek, kérdések) és a kifejezésmód (elbeszélő, szerkezet) bemutatása; legalább egy összevető gondolat; helyes szerző–cím–évszám adatok."
+   }
+  ]
+ },
+ "literature": {
+  "context": "**Korszak:** a realizmus nagyjából a 19. század középső harmadától a század utolsó évtizedeiig volt meghatározó Európában. Háttere a **polgári társadalom** megszilárdulása, az **ipari forradalom**, a városiasodás, a pénz és a karrier új szerepe, valamint a **természettudományok** és a pozitivista gondolkodás tekintélye: az író a társadalmat úgy akarja „megfigyelni”, mint a tudós a természetet. A romantika csalódott, illúzióvesztett utóéletéből nő ki: Balzac és Stendhal még romantikus vonásokat is hordoz, Flaubert már tudatosan leszámol a romantikus ábrándokkal.\n\n**Oroszország:** a cári abszolutizmus, a bürokrácia és a jobbágyrendszer válsága adja a hátteret; Gogoltól Tolsztojig és Dosztojevszkijig az orosz realizmus különösen a lélek, a lelkiismeret és a hit kérdései felé fordul.\n\n**Magyarország:** a kiegyezés (1867) utáni polgárosodás korában Jókai romantikája mellett Mikszáth ironikus anekdotikus prózája, majd a századfordulón Gárdonyi Géza történelmi és lélektani regényei képviselik a realista hagyomány különböző változatait. Lásd: [[ir-jokai]], [[ir-mikszath]].",
+  "career": "**Gárdonyi Géza (1863–1922)**\n- **1863. augusztus 3.:** születik Agárdpusztán, Ziegler Géza néven.\n- **1882:** tanítói oklevél az egri érseki tanítóképzőben; segédtanító, kántortanító több faluban (Karád, Devecser, Sárvár, Dabrony).\n- **Újságíró** számos lapnál (pl. *Magyar Hírlap*); a népies-humoros **Göre Gábor**-történetek hozzák meg első népszerűségét – később igyekezett elfelejteni őket.\n- **1897-től** Egerben él visszavonultan, csak az irodalomnak szentelve magát (háza ma múzeum).\n- **1901:** *Egri csillagok* (könyvként); *A bor* című színművét a Nemzeti Színház mutatja be.\n- **1902:** *A láthatatlan ember*; **1908:** *Isten rabjai*.\n- **1910:** az MTA levelező, **1920:** tiszteleti tagja.\n- **1922. október 30.:** meghal Egerben; sírfelirata: „Csak a teste.”\n\n**Az európai realisták (röviden):**\n- **Honoré de Balzac** (1799–1850): *Emberi színjáték*; *Goriot apó* (1835).\n- **Stendhal** (1783–1842): *Vörös és fekete* (1830).\n- **Gustave Flaubert** (1821–1880): *Bovaryné* (folytatásokban 1856, könyvként 1857).\n- **Nyikolaj Gogol** (1809–1852): *A köpönyeg* (1842), *Holt lelkek*.\n- **Lev Tolsztoj** (1828–1910): *Háború és béke*, *Anna Karenina*, *Ivan Iljics halála* (1886).\n- **Fjodor Dosztojevszkij** (1821–1881): *Bűn és bűnhődés* (1866).",
+  "interpretation": "**A realista világlátás kulcskérdései:**\n- **Pénz és érvényesülés:** Balzac regényeiben a pénz mozgatja a társadalmat; Rastignac a párizsi társaság meghódítására készül. Stendhal Julien Sorelje a származás korlátait becsvágyával akarja áttörni.\n- **Illúzió és valóság:** Flaubert Emmája a romantikus ábrándok és a szürke vidéki valóság közé szorul (bovaryzmus).\n- **A kisember kiszolgáltatottsága:** Gogol Akakij Akakijevicse a bürokrácia embertelenségének áldozata.\n- **Élet és halál értelme:** Tolsztoj Ivan Iljicse a halál közelében ismeri fel, hogy élete üres volt; a mű a mások elvárásai szerint élt élet kritikája.\n- **Bűn és lelkiismeret:** Dosztojevszkij Raszkolnyikova egy elmélet nevében gyilkol, majd a lelkiismeret gyötrelmei és Szonya szeretete vezetik a bűnbánat felé.\n\n**Gárdonyi értelmezési szempontjai:**\n- **Történelmi regény mint közösségi emlékezet:** az *Egri csillagok* a hősi múltat a jelen számára példaként mutatja fel.\n- **Erkölcsi példa és nevelő szándék:** a tanító Gárdonyi a becsület, a hűség, a hazaszeretet értékeit állítja középpontba.\n- **Romantika és realizmus ötvözése:** kalandos cselekmény és pontos korrajz, lélektani fejlődés.\n- **Lélektani érdeklődés:** *A láthatatlan ember* (a hun korban játszódó történet, Attila udvarában) és az *Isten rabjai* (a középkori kolostori élet) a belső világ, a lemondás és a hit kérdéseit is vizsgálják.",
+  "motifs": [
+   "pénz, karrier",
+   "illúzió és valóság",
+   "kisember",
+   "hivatal, bürokrácia",
+   "betegség, halál",
+   "bűn és bűnhődés",
+   "magány",
+   "vár, ostrom, hősiesség",
+   "hűség, szerelem"
+  ],
+  "connections": "- **Romantika:** a realizmus a romantika ellenhatásaként és folytatásaként is értelmezhető ([[ir-romantika]]); Puskin *Anyegin*je már átmenetet jelent.\n- **Mikszáth Kálmán:** a romantika és a realizmus határán, ironikus társadalomrajz ([[ir-mikszath]]); **Jókai Mór:** romantikus regény ([[ir-jokai]]).\n- **Dráma:** a realista-naturalista színház (Ibsen, Csehov) a 19. század végén ugyanezeket a kérdéseket viszi színpadra ([[ir-drama-vilag]]).\n- **20. század:** Kosztolányi *Édes Anna* című regénye a lélektani realizmus örököse ([[ir-kosztolanyi]]); Kafka *Az átváltozás* a magány és elidegenedés modern változata ([[ir-vilag-modern]]).\n- **Történelmi regény:** Walter Scott, Jókai *A kőszívű ember fiai*, Herczeg Ferenc ([[ir-herczeg]]) – Gárdonyi az *Egri csillagok*kal ebbe a sorba illeszkedik.\n- **Motívumos esszé:** magány (Gogol, Tolsztoj), pénz, illúzióvesztés – [[sz-temakifejto-motivum]].",
+  "authors": [
+   "honore-de-balzac",
+   "stendhal",
+   "gustave-flaubert",
+   "nyikolaj-gogol",
+   "lev-tolsztoj",
+   "fjodor-dosztojevszkij",
+   "gardonyi-geza"
+  ],
+  "works": [
+   "honore-de-balzac--goriot-apo",
+   "stendhal--voros-es-fekete",
+   "gustave-flaubert--bovaryne",
+   "nyikolaj-gogol--a-kopenyeg",
+   "lev-tolsztoj--ivan-iljics-halala",
+   "fjodor-dosztojevszkij--bun-es-bunhodes",
+   "gardonyi-geza--egri-csillagok",
+   "gardonyi-geza--a-lathatatlan-ember",
+   "gardonyi-geza--isten-rabjai"
+  ]
+ },
+ "cards": [
+  {
+   "kind": "korszak",
+   "front": "A realizmus 4 fő jellemzője",
+   "back": "Hétköznapi, tipikus hős; ok-okozati, lélektanilag motivált cselekmény; részletező, tárgyilagos ábrázolás; társadalomrajz és -kritika"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Balzac regényciklusa és egy regénye",
+   "back": "*Emberi színjáték*; *Goriot apó* (1835) – visszatérő szereplő: Rastignac"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Vörös és fekete* – szerző, év, hős",
+   "back": "Stendhal, 1830; Julien Sorel – a cím: hadsereg (vörös) vagy egyház (fekete)"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Bovaryné* – megjelenés",
+   "back": "Flaubert; folytatásokban 1856 (*Revue de Paris*), per és felmentés után könyvként 1857"
+  },
+  {
+   "kind": "fogalom",
+   "front": "bovaryzmus",
+   "back": "A romantikus ábrándkép és a valóság feloldhatatlan ellentéte, amely boldogtalansághoz, pusztuláshoz vezet"
+  },
+  {
+   "kind": "fogalom",
+   "front": "kisember",
+   "back": "Az orosz realizmus kiszolgáltatott, jelentéktelen hivatalnokhőse – Gogol: *A köpönyeg* (1842), Akakij Akakijevics"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Ivan Iljics halála* – szerző, év, téma",
+   "back": "Tolsztoj, 1886; a haldokló hivatalnok felismeri élete ürességét – lélektani realizmus"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Raszkolnyikov",
+   "back": "Dosztojevszkij *Bűn és bűnhődés* című regényének főhőse"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Gárdonyi Géza – születés, halál, Eger",
+   "back": "Agárdpuszta, 1863 (Ziegler Géza) – Eger, 1922; 1897-től Egerben élt"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "*Egri csillagok* – év, téma",
+   "back": "Könyvként 1901; az 1552-es egri ostrom, Dobó István, Bornemissza Gergely és Cecey Éva"
+  },
+  {
+   "kind": "szerzo-mu",
+   "front": "Gárdonyi további regényei",
+   "back": "*A láthatatlan ember* (1902), *Isten rabjai* (1908)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Gárdonyi Géza – akadémikusi adatlap (SZE, MTA200)",
+   "url": "https://ovarikar.sze.hu/images/2025/20250909_MTA200/akademikusok/gardonyi_geza.pdf"
+  },
+  {
+   "title": "Géza Gárdonyi – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/G%C3%A9za_G%C3%A1rdonyi"
+  },
+  {
+   "title": "Madame Bovary – Britannica",
+   "url": "https://www.britannica.com/topic/Madame-Bovary-novel"
+  },
+  {
+   "title": "The Red and the Black – Britannica",
+   "url": "https://www.britannica.com/topic/The-Red-and-the-Black"
+  },
+  {
+   "title": "The Overcoat – Britannica",
+   "url": "https://britannica.com/topic/The-Overcoat"
+  },
+  {
+   "title": "The Death of Ivan Ilyich – Britannica",
+   "url": "https://www.britannica.com/topic/The-Death-of-Ivan-Ilyich"
+  },
+  {
+   "title": "Le Père Goriot – háttér (SuperSummary)",
+   "url": "https://www.supersummary.com/le-pere-goriot/background/"
+  },
+  {
+   "title": "Eclipse of the Crescent Moon (Egri csillagok) – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Eclipse_of_the_Crescent_Moon"
+  },
+  {
+   "title": "Crime and Punishment – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+  },
+  {
+   "title": "Slave of the Huns (A láthatatlan ember) – Wikipedia (angol)",
+   "url": "https://en.wikipedia.org/wiki/Slave_of_the_Huns"
+  }
+ ],
+ "unverified": [
+  "Stendhal (1783–1842), Flaubert (1821–1880), Gogol (1809–1852), Dosztojevszkij (1821–1881) és Tolsztoj (1828–1910) életéveit az ellenőrzés során egyetlen összefoglaló webes forrással vetettük össze (razonysaber.com), akadémiai forrással nem.",
+  "A *Goriot apó* cselekményének részletei a leckében szándékosan rövidek; Rastignac és a megjelenési év (1835) ellenőrzött.",
+  "Az *Egri csillagok* folytatásos (1899, Pesti Hírlap) megjelenését nem erősítette meg két forrás (az angol Wikipédia 1899-et, az akadémiai adatlap 1901-et ad könyvként), ezért a leckében csak a könyvkiadás éve (1901) szerepel.",
+  "Az *Isten rabjai* (Árpád-kori kolostori élet) témamegjelölése saját ismereten alapul. *A láthatatlan ember* megjelenési éve: a leckében 1902, az angol Wikipédia (Slave of the Huns) 1901-et ad – nem tisztáztuk.",
+  "Az *Ivan Iljics halála* szerkezetének leírása (a temetés utáni nyitás) a Britannica összefoglalóján alapul; a szolga nevének magyar átírása (Geraszim) saját.",
+  "A realizmus korszakhatárai (a 19. század középső harmadától a század végéig) általános tankönyvi megfogalmazás, külön forrással nem ellenőriztem."
+ ],
+ "minutes": 40,
+ "oneMinute": [
+  "A realizmus a 19. század középső harmadától meghatározó korstílus: a társadalmat és a hétköznapi embert hitelesen, tárgyilagosan ábrázolja.",
+  "Szereplői társadalmi típusok, a cselekmény ok-okozatilag és lélektanilag motivált; fő műfaja a regény.",
+  "Francia mesterei Balzac, Stendhal és Flaubert (*Bovaryné*, 1857); az orosz realizmus a kisember és a lélek irodalma (Gogol, Tolsztoj, Dosztojevszkij).",
+  "Gárdonyi Géza fő műve az *Egri csillagok* (1901), amely az 1552-es egri ostromot dolgozza fel.",
+  "Gárdonyi a romantikus történelmi regényt realista részletességgel és lélektani hitelességgel ötvözi."
+ ],
+ "callouts": [
+  {
+   "kind": "erettsegi",
+   "step": 0,
+   "title": "Érettségin ez kell",
+   "text": "- **Írásbeli I.:** szerző–mű–szereplő párosítás, a romantika és a realizmus jegyeinek szétválogatása.\n- **Írásbeli II.:** motívumos esszé (pl. magány: Gogol, Tolsztoj; közösségi emlékezet: *Egri csillagok*).\n- **Szóbeli:** realizmus-tétel vagy Gárdonyi Géza."
+  },
+  {
+   "kind": "jegyezd",
+   "step": 1,
+   "title": "Szerző – mű – hős",
+   "text": "- Stendhal: *Vörös és fekete* (1830) – Julien Sorel\n- Balzac: *Goriot apó* (1835) – Rastignac\n- Flaubert: *Bovaryné* (1857) – Emma\n- Gogol: *A köpönyeg* (1842) – Akakij Akakijevics\n- Dosztojevszkij: *Bűn és bűnhődés* (1866) – Raszkolnyikov"
+  },
+  {
+   "kind": "tipp",
+   "step": 2,
+   "title": "Gárdonyi-tétel négy lépésben",
+   "text": "Pálya (tanító, újságíró, Eger) → *Egri csillagok* (1552, közösségi emlékezet) → egy második mű (*A láthatatlan ember* vagy *Isten rabjai*) → összegzés."
+  },
+  {
+   "kind": "hiba",
+   "step": 4,
+   "title": "Gyakori hiba: műfaj és szerző",
+   "text": "*A köpönyeg* **elbeszélés**, nem regény; az *Ivan Iljics halála* **Tolsztoj** műve, nem Dosztojevszkijé."
+  }
+ ]
+}
