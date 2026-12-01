@@ -1267,3 +1267,8 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .topsearch input[type=search]:hover{background:var(--dock-hover)!important}
 .topsearch .i{left:12px!important}
 .dr-home{background:var(--bg2);margin-bottom:-28px}
+/* egységes ikonok a töri oldallal */
+.tile{padding:24px}
+.tile strong{display:flex;align-items:center;gap:10px}
+.tile strong .i{width:18px;height:18px;color:var(--ink2);flex:none}
+.lessonmeta .time .emo{width:14px;height:14px}
