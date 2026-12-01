@@ -1289,6 +1289,11 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .topsearch input[type=search]:hover{background:var(--dock-hover)!important}
 .topsearch .i{left:12px!important}
 .dr-home{background:var(--bg2);margin-bottom:-28px}
+/* egységes ikonok a töri oldallal */
+.tile{padding:24px}
+.tile strong{display:flex;align-items:center;gap:10px}
+.tile strong .i{width:18px;height:18px;color:var(--ink2);flex:none}
+.lessonmeta .time .emo{width:14px;height:14px}
 </style>
 </head>
 <body>
@@ -1388,7 +1393,8 @@ var SVGP = {
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   chev: '<path d="m9 6 6 6-6 6"/>',
   tick: '<path d="m5.5 12.5 4.2 4.2 8.8-9.4"/>',
-  cross: '<path d="M7 7l10 10M17 7 7 17"/>'
+  cross: '<path d="M7 7l10 10M17 7 7 17"/>',
+  image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 18 5-5 3.5 3.5 2.5-2.5 4 4"/>'
 };
 function SV(name, cls) { return SVGP[name] ? '<svg class="i' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + SVGP[name] + '</svg>' : ''; }
 var EMO_MAP = { '🏠': 'home', '📚': 'book', '🗺️': 'map', '✏️': 'pencil', '📝': 'exam', '🎤': 'mic', '✒️': 'person', '📖': 'glossary', '🎯': 'target', '📅': 'cal', '🗓️': 'cal', '📊': 'chart', '✅': 'check', '🔍': 'search', '📂': 'grid', '⏱️': 'clock', '🔤': 'type', '⏳': 'timer', '📌': 'bookmark', '🧠': 'quote', '⚠️': 'alert', '💡': 'bulb', '🔗': 'link', '☀️': 'sun', '🌙': 'moon', '🌓': 'auto', '☰': 'menu', '✖️': 'close', '🧭': 'compass', '📜': 'file', '🛠️': 'sliders', '✍️': 'pencil', '🖨️': 'printer', '📄': 'file', '🗂': 'layers', '🗂️': 'layers', '🔑': 'key', '❓': 'help' };
@@ -1612,7 +1618,7 @@ var SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__S
 var SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/SXfVD1Dqa9eX6ZyD7LSEJ4', title: 'Történelem', short: 'Töri', attrs: SITE ? '' : ' target="_blank" rel="noopener"', arrow: SITE ? '' : ' ↗' };
 (function () { if (!SITE || !SITE.home) return; var b = document.querySelector('.topbar .brand'); if (b) { b.setAttribute('href', SITE.home); b.setAttribute('aria-label', 'érettségi – minden tantárgy'); } })();
 function bottomNavHTML(cur) {
-  var items = [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['erettsegi', 'Érettségi', IC.exam]];
+  var items = [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['erettsegi', 'Feladatok', IC.exam]];
   var curTop = cur;
   var inMain = items.some(function (n) { return n[0] === curTop; });
   return items.map(function (n) { return '<a href="#/' + n[0] + '"' + (curTop === n[0] ? ' aria-current="page"' : '') + '>' + n[2] + '<span>' + esc(n[1]) + '</span></a>'; }).join('') +
@@ -2277,7 +2283,7 @@ function sel(name, label, opts, cur) {
   return '<div class="field"><label for="f-' + name + '">' + esc(label) + '</label><select id="f-' + name + '" name="' + name + '">' + opts.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (o[0] === cur ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select></div>';
 }
 function pdfLink(path, page, label) {
-  return '<a class="btn secondary" href="' + esc(path) + '#page=' + page + '" target="_blank" rel="noopener" data-pdf="' + esc(path) + '" data-page="' + page + '">' + esc(label) + '</a>';
+  return '<a class="btn secondary" href="' + esc(path) + '#page=' + page + '" target="_blank" rel="noopener" data-pdf="' + esc(path) + '" data-page="' + page + '">' + SV(/útmutató/i.test(label) ? 'check' : 'file') + esc(label) + '</a>';
 }
 function viewOffTask(id) {
   var t = has(OT, id) ? OT[id] : null; if (!t) throw nf('Nincs ilyen hivatalos feladat: „' + id + '”.');
@@ -2490,7 +2496,8 @@ function viewGyakorlas(p, q) {
   if (sub) throw nf('Nincs ilyen gyakorlási mód.');
   var dueN = dueCards().filter(function (c) { return S.cards[c.id]; }).length, failN = OFF.tasks.filter(function (t) { return t.points > 0 && S.official[t.id] === 'fail'; }).length;
   var h = '<h1>Gyakorlás</h1><p class="lead">Ismétlés, kérdések és szövegalkotás – a leckéken kívül, a saját tempódban.</p>';
-  var tile = function (x) { return '<a class="tile" href="' + x[0] + '"><strong>' + esc(x[1]) + '</strong><small>' + esc(x[2]) + '</small></a>'; };
+  var TIC = { '#/gyakorlas/kartyak': 'layers', '#/gyakorlas/kviz': 'target', '#/gyakorlas/memoriter': 'quote', '#/gyakorlas/muhely': 'pencil', '#/gyakorlas/onertekeles': 'check', '#/gyakorlas/feladatok': 'file', '#/erettsegi?status=fail': 'exam', '#/gyakorlas/diagnozis': 'help' };
+  var tile = function (x) { return '<a class="tile" href="' + x[0] + '"><strong>' + SV(TIC[x[0]] || 'file') + esc(x[1]) + '</strong><small>' + esc(x[2]) + '</small></a>'; };
   h += '<h2>Ismétlés</h2><div class="grid">' + [['#/gyakorlas/kartyak', 'Ismétlőkártyák', dueN ? dueN + ' kártya vár ismétlésre' : 'Fogalmak, szerző–mű párok, korszakok, elrontott kérdések'], ['#/gyakorlas/kviz', 'Vegyes kvíz', '10 kérdés több leckéből és területről'], ['#/gyakorlas/memoriter', 'Memoriter-gyakorló', 'Első betűs segítséggel, aztán fokozatosan eltűnő szöveggel']].map(tile).join('') + '</div>';
   h += '<h2>Írás és feladatok</h2><div class="grid">' + [['#/gyakorlas/muhely', 'Szövegalkotás-műhely', 'A II. feladat lépésről lépésre, mentett vázlattal'], ['#/gyakorlas/onertekeles', 'Önértékelés', 'A hivatalos értékelési szempontok szerint'], ['#/gyakorlas/feladatok', 'Gyakorlófeladatok', 'A leckék saját feladatai szint és állapot szerint'], ['#/erettsegi?status=fail', 'Elrontott érettségi feladatok', failN ? failN + ' feladatot jelöltél „Nem sikerült”-nek' : 'Amit „Nem sikerült”-nek jelölsz, itt gyűlik'], ['#/gyakorlas/diagnozis', 'Hol akadtál el?', 'Pár kérdés, és megmutatjuk, melyik leckét nézd át']].map(tile).join('') + '</div>';
   return { title: 'Gyakorlás', html: h };
