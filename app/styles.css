@@ -1266,3 +1266,4 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .topsearch input[type=search]{min-height:44px!important;height:44px;border-radius:0!important;background:transparent!important;border-left:1px solid rgba(255,255,255,.12)!important;padding-left:34px!important}
 .topsearch input[type=search]:hover{background:var(--dock-hover)!important}
 .topsearch .i{left:12px!important}
+.dr-home{background:var(--bg2);margin-bottom:-28px}

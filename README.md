@@ -34,6 +34,18 @@ node scripts/build.mjs      # -> build/site/index.html és build/erettsegi-kozep
 
 A füstteszthez (`scripts/smoke.mjs`) Playwright és Chrome szükséges.
 
+## Közös oldal (magyar + töri egy címen)
+
+A `portal/index.html` a két tantárgy közös kezdőoldala; a `scripts/build-combined.mjs` egy webhellyé fűzi össze a két kész oldalt:
+
+```bash
+node scripts/build.mjs                                   # magyar -> build/site
+(cd ../tori-erettsegi && python3 scripts/build.py)       # töri -> ../tori-erettsegi/dist/site
+node scripts/build-combined.mjs [töri dist/site mappa]   # -> build/combined/{index.html, magyar/, tori/}
+```
+
+A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a címen a másik tantárgyra visz, az „érettségi” felirat a közös kezdőoldalra. A kezdőoldal mindkét tantárgy böngészőben tárolt haladását mutatja. Az önálló buildek változatlanok.
+
 ## Források és jogok
 
 - A hivatalos feladatlapok és javítási-értékelési útmutatók az **Oktatási Hivatal** kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.

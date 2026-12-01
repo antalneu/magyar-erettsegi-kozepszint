@@ -288,7 +288,10 @@ function navHTML(cur) {
   }).join('') + '</nav>';
 }
 var TOPNAV = [['', 'Kezdőlap'], ['tananyag', 'Tananyag'], ['gyakorlas', 'Gyakorlás'], ['erettsegi', 'Feladatok'], ['szobeli', 'Szóbeli']];
-var SIBLING = { url: 'https://claude.ai/artifact/SXfVD1Dqa9eX6ZyD7LSEJ4', title: 'Történelem', short: 'Töri' };
+/* Közös oldal (mindkét tantárgy egy címen): a build window.__SITE__-ot ad át; önállóan a másik tantárgy külön linken van */
+var SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
+var SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/SXfVD1Dqa9eX6ZyD7LSEJ4', title: 'Történelem', short: 'Töri', attrs: SITE ? '' : ' target="_blank" rel="noopener"', arrow: SITE ? '' : ' ↗' };
+(function () { if (!SITE || !SITE.home) return; var b = document.querySelector('.topbar .brand'); if (b) { b.setAttribute('href', SITE.home); b.setAttribute('aria-label', 'érettségi – minden tantárgy'); } })();
 function bottomNavHTML(cur) {
   var items = [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['erettsegi', 'Érettségi', IC.exam]];
   var curTop = cur;
@@ -339,7 +342,8 @@ function render() {
   var bn = $('#bottomnav'); if (bn) bn.innerHTML = bottomNavHTML(navSec);
   var tn = $('#topnav'); if (tn) tn.innerHTML = TOPNAV.map(function (n) { return '<a href="#/' + n[0] + '"' + (navSec === n[0] ? ' aria-current="page"' : '') + '>' + esc(n[1]) + '</a>'; }).join('');
   $('#drawer .panel').innerHTML = '<div class="dr-head"><span class="dr-k">Magyar nyelv és irodalom · középszint</span><button class="iconbtn" data-act="closenav" aria-label="Menü bezárása">' + ICON.close + '</button></div>' + navHTML(navSec) +
-    '<a class="dr-x" href="' + SIBLING.url + '" target="_blank" rel="noopener"><span class="dr-xk">Másik tantárgy</span><span class="dr-xt">' + esc(SIBLING.title) + '</span><span class="dr-xa" aria-hidden="true">' + SV('arrow') + '</span></a>';
+    (SITE && SITE.home ? '<a class="dr-x dr-home" href="' + esc(SITE.home) + '"><span class="dr-xk">érettségi</span><span class="dr-xt">Minden tantárgy</span><span class="dr-xa" aria-hidden="true">' + SV('grid') + '</span></a>' : '') +
+    '<a class="dr-x" href="' + SIBLING.url + '"' + SIBLING.attrs + '><span class="dr-xk">Másik tantárgy</span><span class="dr-xt">' + esc(SIBLING.title) + '</span><span class="dr-xa" aria-hidden="true">' + SV('arrow') + '</span></a>';
   closeNav(true);
   ['#modal', '#lightbox', '#searchpanel'].forEach(function (id) { var d = $(id); if (d && d.open) { try { d.close(); } catch (e) { d.removeAttribute('open'); } } });
   var key = r.parts.join('/'), full = location.hash;
@@ -373,7 +377,7 @@ function errorPage(msg) {
   return '<h1>Hoppá, ez nem sikerült</h1><div class="notice bad" role="alert">' + esc(msg) + '</div><p>Lehet, hogy hibás vagy elavult linket nyitottál meg.</p><div class="btnrow"><a class="btn" href="#/">Vissza a kezdőlapra</a><a class="btn secondary" href="#/tananyag">Tananyag</a><a class="btn ghost" href="#/kereses">Keresés</a></div>';
 }
 function footer() {
-  return '<div class="footer"><nav class="foot-links" aria-label="Lábléc"><a href="' + SIBLING.url + '" target="_blank" rel="noopener">Történelem ↗</a><a href="#/kereses">Keresés</a><a href="#/haladas">Haladás mentése</a><a href="#/vizsga">Vizsgastratégia</a></nav><p>Középszintű magyar nyelv és irodalom érettségi felkészítő. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek. A haladásod csak ebben a böngészőben tárolódik.</p><p>Az adatok összeállítva: ' + esc(D.meta.built) + '.</p></div>';
+  return '<div class="footer"><nav class="foot-links" aria-label="Lábléc">' + (SITE && SITE.home ? '<a href="' + esc(SITE.home) + '">Minden tantárgy</a>' : '') + '<a href="' + SIBLING.url + '"' + SIBLING.attrs + '>Történelem' + SIBLING.arrow + '</a><a href="#/kereses">Keresés</a><a href="#/haladas">Haladás mentése</a><a href="#/vizsga">Vizsgastratégia</a></nav><p>Középszintű magyar nyelv és irodalom érettségi felkészítő. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek. A haladásod csak ebben a böngészőben tárolódik.</p><p>Az adatok összeállítva: ' + esc(D.meta.built) + '.</p></div>';
 }
 
 /* ---------- Haladás-számítás ---------- */
@@ -489,7 +493,7 @@ function memoQuotes() {
   });
   return out;
 }
-function subjectSwitch() { return '<nav class="switch" aria-label="Tantárgy"><span aria-current="page"><i class="sd" aria-hidden="true"></i>Irodalom</span><a href="' + SIBLING.url + '" target="_blank" rel="noopener"><i class="sd alt" aria-hidden="true"></i>Történelem</a></nav>'; }
+function subjectSwitch() { return '<nav class="switch" aria-label="Tantárgy"><span aria-current="page"><i class="sd" aria-hidden="true"></i>Irodalom</span><a href="' + SIBLING.url + '"' + SIBLING.attrs + '><i class="sd alt" aria-hidden="true"></i>Történelem</a></nav>'; }
 function stepDots(id) { var seen = (S.lessons[id] || {}).steps || [], cur = lessonProg(id).steps ? nextStep(id) : -1; return '<ol class="dots" aria-label="' + seen.length + ' / 7 rész megnyitva">' + STEP_NAMES.map(function (n, i) { return '<li class="' + (i === cur ? 'cur' : seen.indexOf(i) >= 0 ? 'on' : '') + '" title="' + esc(n) + '"></li>'; }).join('') + '</ol>'; }
 function stageCard(l, label) {
   var p = lessonProg(l.id), t = T[l.topic];

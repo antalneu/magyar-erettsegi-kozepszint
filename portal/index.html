@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Érettségi – magyar és történelem</title>
+<meta name="description" content="Középszintű érettségi felkészítő egy helyen: magyar nyelv és irodalom, valamint történelem – leckék, gyakorlás, hivatalos feladatsorok, haladáskövetés.">
+<meta name="color-scheme" content="light dark">
+<script>/* téma: a tantárgyi oldalakon választott beállítást követi */(function(){try{var m=JSON.parse(localStorage.getItem('mner1:state')||'{}');var t=(m.settings||{}).theme;if(!t||t==='auto'){var s=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}');t=s.theme||'auto';}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<style>/*__FONTS__*/
+/* ===== érettségi – közös kezdőoldal (Truffle-ihletésű rendszer, 7. változat) ===== */
+:root{
+  --bg:#ffffff; --bg2:#f2f2f2; --sunk:#f7f7f7; --ink:#000000; --ink2:#333333; --muted:#666666;
+  --line:#e6e6e6; --line2:#b3b3b3; --btn:#333333; --btn-hover:#000000; --btn-ink:#ffffff; --btn2:#ededed; --btn2-hover:#d9d9d9;
+  --cream:#f2ebe2; --cream2:#f8f4ee; --fog:#e4ebef; --fog2:#f3f6f8; --orange:#fc4c02; --slate:#46708a;
+  --dock:rgba(0,0,0,.8); --dock-ink:#ffffff; --dock-muted:rgba(255,255,255,.6); --dock-hover:rgba(255,255,255,.1);
+  --sans:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1); --margin:24px;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
+  --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf;
+  --dock:rgba(26,26,26,.86); color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
+  --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf;
+  --dock:rgba(26,26,26,.86); color-scheme:dark;
+}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:4px;z-index:100;text-decoration:none}
+.skip:focus{top:10px}
+/* dokk */
+.topbar{position:sticky;top:0;z-index:40;padding:12px max(var(--margin),env(safe-area-inset-left)) 0;pointer-events:none}
+@media (min-width:980px){.topbar{padding-top:16px}}
+.dock{pointer-events:auto;max-width:560px;margin:0 auto;display:flex;align-items:center;height:44px;padding:0 4px 0 6px;border-radius:8px;background:var(--dock);color:var(--dock-ink);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 8px 30px -14px rgba(0,0,0,.45);animation:dockin .6s var(--ease) both}
+@keyframes dockin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.brand{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 8px;color:var(--dock-ink);text-decoration:none}
+.brand i{width:6px;height:6px;border-radius:50%;background:linear-gradient(90deg,var(--orange) 50%,var(--slate) 50%)}
+.brand b{font-weight:400;letter-spacing:-.01em}
+.dock .sp{flex:1}
+.dock a.nl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;color:var(--dock-muted);font-size:.8125rem;text-decoration:none;transition:color .2s var(--ease)}
+.dock a.nl:hover{color:var(--dock-ink)}
+.dock a.nl i{width:6px;height:6px;border-radius:50%}
+main{max-width:1240px;margin:0 auto;padding:56px max(var(--margin),env(safe-area-inset-left)) 64px}
+@media (min-width:980px){main{padding-top:72px}}
+.label{display:block;font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+/* bevezető */
+.intro{text-align:center;max-width:760px;margin:0 auto;padding:24px 0 8px}
+.intro .label{margin-bottom:18px}
+h1{font-weight:400;font-size:clamp(1.75rem,1.3rem + 1.5vw,2.25rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.intro p{font-size:1.125rem;color:var(--muted);margin:0 auto;max-width:36rem}
+/* tantárgy-panelek */
+.subjects{display:grid;grid-template-columns:1fr;gap:16px;margin:56px auto 0;max-width:1180px}
+@media (min-width:860px){.subjects{grid-template-columns:1fr 1fr}}
+.subj{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:420px;padding:clamp(24px,4vw,40px);border-radius:12px;color:var(--ink);text-decoration:none;overflow:hidden;isolation:isolate;transition:transform .6s var(--ease)}
+.subj.m{background:radial-gradient(120% 90% at 50% 0%,var(--cream2),var(--cream) 60%)}
+.subj.t{background:radial-gradient(120% 90% at 50% 0%,var(--fog2),var(--fog) 60%)}
+.subj:hover{transform:translateY(-2px)}
+@media (max-width:859px){.subj{min-height:0}.card{margin-top:28px}}
+.subj-top{display:flex;align-items:center;gap:8px}
+.subj-top i{width:6px;height:6px;border-radius:50%}
+.subj.m .subj-top i,.dot-m{background:var(--orange)} .subj.t .subj-top i,.dot-t{background:var(--slate)}
+.subj h2{font-weight:400;font-size:1.5rem;line-height:1.25;letter-spacing:-.015em;margin:14px 0 6px}
+.subj .meta{font-size:.8125rem;color:var(--muted);letter-spacing:.01em;margin:0}
+.card{margin-top:40px;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-radius:12px;padding:22px 22px 20px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 24px 60px -30px rgba(0,0,0,.3)}
+.prog{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:.8125rem;color:var(--muted);margin:0 0 10px}
+.prog b{font-weight:400;font-size:.9375rem;color:var(--ink)}
+.bar{height:2px;border-radius:1px;background:var(--line);overflow:hidden}
+.bar span{display:block;height:100%;background:var(--ink);transform-origin:left;animation:grow 1s var(--ease) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.cont{font-size:.8125rem;color:var(--muted);margin:16px 0 0;min-height:1.4em}
+.cont b{font-weight:400;color:var(--ink)}
+.go{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:4px;background:var(--btn);color:var(--btn-ink);font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;transition:background .25s var(--ease)}
+.subj:hover .btn{background:var(--btn-hover)}
+.go small{font-size:.8125rem;color:var(--muted)}
+/* címke | tartalom szakaszok */
+.split{display:grid;grid-template-columns:1fr;gap:20px 24px;max-width:1180px;margin:0 auto;padding:72px 0 0}
+@media (min-width:900px){.split{grid-template-columns:repeat(12,minmax(0,1fr))}.split-l{grid-column:1/span 4}.split-r{grid-column:6/span 7}}
+.split h2{font-weight:400;font-size:1.125rem;line-height:1.4;margin:0 0 6px}
+.split-l p{font-size:.8125rem;color:var(--muted);margin:0;max-width:22rem}
+.spec{margin:0;border-top:1px solid var(--ink)}
+.spec div{display:grid;grid-template-columns:minmax(96px,.35fr) minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line2)}
+.spec dt{font-size:.8125rem;color:var(--muted)}
+.spec dd{margin:0;font-size:.9375rem}
+.spec span{font-size:.8125rem;color:var(--muted);white-space:nowrap}
+@media (max-width:560px){.spec div{grid-template-columns:minmax(0,1fr) auto}.spec dt{grid-column:1/-1}}
+.band{position:relative;margin-top:72px;padding-bottom:72px;isolation:isolate}
+.band::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--bg2);z-index:-1}
+details{border-bottom:1px solid var(--line2)}
+.faq{border-top:1px solid var(--ink)}
+summary{cursor:pointer;min-height:52px;padding:14px 0;display:flex;align-items:center;gap:10px;list-style:none;font-size:.9375rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:1.25px solid var(--ink);border-bottom:1.25px solid var(--ink);transform:rotate(45deg) translateY(-2px);transition:transform .25s var(--ease);flex:none}
+details[open]>summary::after{transform:rotate(-135deg)}
+summary:hover{color:var(--muted)}
+details p{margin:0;padding:0 0 18px;color:var(--muted);font-size:.9375rem;line-height:1.55}
+footer{max-width:880px;margin:96px auto 0;padding:28px max(var(--margin),env(safe-area-inset-left)) 40px;border-top:1px solid var(--line);text-align:center;font-size:.8125rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin:0 0 14px}
+footer nav a{font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+footer p{margin:.4em auto;max-width:42rem}
+.rv{animation:enter .7s var(--ease) both}
+.rv:nth-child(2){animation-delay:.06s}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header class="topbar"><div class="dock">
+  <a class="brand" href="index.html" aria-label="érettségi – kezdőoldal"><i aria-hidden="true"></i><b>érettségi</b></a>
+  <span class="sp"></span>
+  <a class="nl" href="magyar/index.html"><i class="dot-m" aria-hidden="true"></i>Irodalom</a>
+  <a class="nl" href="tori/index.html"><i class="dot-t" aria-hidden="true"></i>Történelem</a>
+</div></header>
+<main id="main" tabindex="-1">
+  <header class="intro rv">
+    <span class="label">Középszintű érettségi · <span id="year"></span></span>
+    <h1>Magyar és történelem</h1>
+    <p id="lead">Két tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
+  </header>
+  <div class="subjects rv" id="subjects"></div>
+  <section class="split" aria-labelledby="exh"><div class="split-l"><h2 id="exh">Vizsgák</h2><p>A 2026/2027. tanév rendje szerinti időpontok.</p></div><div class="split-r"><dl class="spec" id="exams"></dl></div></section>
+  <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindkét tantárgy haladása ebben a böngészőben tárolódik; mentést a tantárgyak Haladás oldalán készíthetsz.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
+  <section class="split" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">
+    <details><summary>Hogyan váltok a tantárgyak között?</summary><p>A tantárgyak kezdőlapján fent található kapcsolóval, a menüben a „Másik tantárgy” sorral, vagy az „érettségi” feliratra kattintva visszajutsz ide.</p></details>
+    <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben, tantárgyanként külön. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át.</p></details>
+    <details><summary>Honnan valók a hivatalos feladatok?</summary><p>Az Oktatási Hivatal legutóbbi középszintű írásbeli feladatsoraiból, eredeti feladatlapokkal és javítási-értékelési útmutatókkal, hivatkozással.</p></details>
+  </div></section>
+</main>
+<footer><nav aria-label="Lábléc"><a href="magyar/index.html">Magyar nyelv és irodalom</a><a href="tori/index.html">Történelem</a></nav><p>Középszintű érettségi felkészítő. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.</p><p id="built"></p></footer>
+<script type="application/json" id="site-data">/*__DATA__*/</script>
+<script>
+(function () {
+  'use strict';
+  var D; try { D = JSON.parse(document.getElementById('site-data').textContent); } catch (e) { return; }
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var read = function (k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  var day0 = function () { var d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  var parse = function (s) { var p = String(s || '').split('-'); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : null; };
+  var left = function (s) { var d = parse(s); return d ? Math.round((d - day0()) / 864e5) : null; };
+  var pct = function (a, b) { return b ? Math.round(a * 100 / b) : 0; };
+  var hr = new Date().getHours(), greet = hr >= 5 && hr < 10 ? 'Jó reggelt' : hr >= 10 && hr < 18 ? 'Szép napot' : hr >= 18 && hr < 23 ? 'Jó estét' : 'Szia';
+  /* magyar: mner1:state – lessons[id].done, .st, .steps; last */
+  var ms = read('mner1:state') || {}, mls = ms.lessons && typeof ms.lessons === 'object' ? ms.lessons : {};
+  var mDone = 0, mDoing = 0; Object.keys(D.m.lessons).forEach(function (id) { var p = mls[id]; if (!p || typeof p !== 'object') return; if (p.done) mDone++; else if (p.st === 't' || (Array.isArray(p.steps) && p.steps.length > 1)) mDoing++; });
+  var mLast = ms.last && D.m.lessons[ms.last] && !(mls[ms.last] || {}).done ? D.m.lessons[ms.last] : '';
+  /* töri: tortkozep.v1.lessons – [id].steps (7 = kész), .last időbélyeg */
+  var tl = read('tortkozep.v1.lessons') || {}, tDone = 0, tDoing = 0, tLast = '', tLastTs = 0;
+  Object.keys(D.t.lessons).forEach(function (id) { var p = tl[id]; if (!p || !Array.isArray(p.steps)) return; if (p.steps.length >= 7) tDone++; else if (p.steps.length) { tDoing++; if ((p.last || 0) > tLastTs) { tLastTs = p.last || 0; tLast = D.t.lessons[id]; } } });
+  var subj = [
+    { k: 'm', d: D.m, done: mDone, doing: mDoing, last: mLast },
+    { k: 't', d: D.t, done: tDone, doing: tDoing, last: tLast }
+  ];
+  document.getElementById('year').textContent = D.year;
+  var first = subj.map(function (s) { return left(s.d.exam); }).filter(function (x) { return x != null && x >= 0; }).sort(function (a, b) { return a - b; })[0];
+  document.getElementById('lead').textContent = greet + '. ' + (first != null ? 'Még ' + first + ' nap az első írásbeliig. ' : '') + 'Két tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.';
+  document.getElementById('subjects').innerHTML = subj.map(function (s) {
+    var n = s.d.total, l = left(s.d.exam);
+    return '<a class="subj ' + s.k + '" href="' + esc(s.d.href) + '"><div><span class="subj-top"><i aria-hidden="true"></i><span class="label">' + esc(s.d.short) + '</span></span><h2>' + esc(s.d.title) + '</h2><p class="meta">' + esc(s.d.meta) + '</p></div>' +
+      '<div class="card"><p class="prog"><span>Haladás</span><b>' + s.done + ' / ' + n + ' lecke kész</b></p><div class="bar" aria-hidden="true"><span style="width:' + pct(s.done, n) + '%"></span></div>' +
+      '<p class="cont">' + (s.last ? 'Folytasd: <b>' + esc(s.last) + '</b>' : s.done ? s.doing + ' lecke folyamatban' : 'Még nem kezdted el') + '</p>' +
+      '<div class="go"><small>' + (l != null && l >= 0 ? 'Írásbeli ' + l + ' nap múlva' : esc(s.d.examLabel)) + '</small><span class="btn">' + (s.done || s.doing ? 'Folytatás' : 'Megnyitás') + '</span></div></div></a>';
+  }).join('');
+  document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><span>' + (l != null && l >= 0 ? l + ' nap' : '') + '</span></div>'; }).join('');
+  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><span>' + pct(s.done, s.d.total) + '%</span></div>'; }).join('');
+  document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
+})();
+</script>
+</body>
+</html>
