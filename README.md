@@ -38,4 +38,4 @@ A füstteszthez (`scripts/smoke.mjs`) Playwright és Chrome szükséges.
 
 - A hivatalos feladatlapok és javítási-értékelési útmutatók az **Oktatási Hivatal** kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.
 - A teljes szöveggel közölt versek közkincsek; a szövegek az ELTE Verskorpuszból (a Magyar Elektronikus Könyvtár szövegei alapján) származnak.
-- Betűtípusok: Inter (felület) és Literata (irodalmi szövegek), SIL Open Font License 1.1 (`assets/fonts/`).
+- Betűtípusok: Instrument Serif (címek), Literata (olvasószöveg), Inter (felület), Geist Mono (metaadat) – SIL Open Font License 1.1 (`assets/fonts/`).
