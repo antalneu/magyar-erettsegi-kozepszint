@@ -149,3 +149,11 @@ Lecke:
 A „Minta” és „Kapcsolódik” dobozokat az alkalmazás a meglévő `samples`, illetve `literature.connections` mezőből rajzolja.
 Témakör (curriculum.json topics[]): `"intro": "3–5 mondat: mit tanulsz, miért fontos az érettségin, melyik feladattípusban jön elő"`.
 Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["lecke-id"]}]` időrendben (évszám nélkül; az időrendet a szerzők ellenőrzött születési évei adják).
+
+## 11. Szereplők és kapcsolataik: `data/characters.json`
+```json
+{"works": {"<mű-id>": {"p": [["azonosító", "Név", "szerep egy mondatban"]], "l": [["honnan", "hová", "csalad|szerelem|konfliktus|szovetseg|hatalom|egyeb", "rövid felirat"]]}}}
+```
+- Az első szereplő a főhős, ő kerül az ábra közepére.
+- A felirat első, pontosvessző előtti része kerül az ábrára, a teljes felirat a listába.
+- Csak a mű megértéséhez szükséges fő szereplők és biztos kapcsolatok kerülhetnek bele. A validátor ellenőrzi a mű-id-t, a végpontokat és a típusokat.

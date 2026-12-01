@@ -61,7 +61,7 @@ const data = {
   areas: curr.areas, topics, lessons, requirements: curr.requirements,
   authors, works, glossary, cards,
   rubrics: readJSON(P('data/rubrics.json'), []), strategy: readJSON(P('data/strategy.json'), { sections: [] }),
-  diagnosis: readJSON(P('data/diagnosis.json'), null), eras: readJSON(P('data/eras.json'), []), oral: readJSON(P('data/oral.json'), { nyelv: [], irodalom: [] }),
+  diagnosis: readJSON(P('data/diagnosis.json'), null), eras: readJSON(P('data/eras.json'), []), characters: (readJSON(P('data/characters.json'), { works: {} }).works || {}), oral: readJSON(P('data/oral.json'), { nyelv: [], irodalom: [] }),
   official
 };
 

@@ -1,0 +1,185 @@
+{
+  "_note": "Szereplők és kapcsolataik a fontosabb epikus és drámai művekhez (saját összeállítás a művek alapján, csak a mű megértéséhez szükséges fő szereplők). Formátum: p = [azonosító, név, szerep]; l = [honnan, hová, típus, felirat]. Típusok: csalad, szerelem, konfliktus, szovetseg, hatalom, egyeb. Az első szereplő a főhős (az ábra közepén).",
+  "works": {
+    "arany-janos--toldi": {
+      "p": [["miklos", "Toldi Miklós", "a főhős: nagy erejű nemesifjú, akit bátyja parasztsorban tart"], ["gyorgy", "Toldi György", "Miklós bátyja, a királyi udvarban élő, irigy és kapzsi"], ["anya", "Miklós anyja", "özvegy, aki titokban segíti fiát"], ["bence", "Bence", "öreg szolga, Miklós hű segítője"], ["lajos", "Nagy Lajos király", "megjutalmazza és vitézzé fogadja Miklóst"], ["cseh", "A cseh vitéz", "idegen bajvívó, akit Miklós legyőz"]],
+      "l": [["gyorgy", "miklos", "konfliktus", "bátyja; kisemmizi, megalázza"], ["anya", "miklos", "csalad", "anyja; titokban segíti"], ["bence", "miklos", "szovetseg", "hű szolgája, élelmet visz neki"], ["lajos", "miklos", "hatalom", "vitézzé fogadja"], ["miklos", "cseh", "konfliktus", "párviadalban legyőzi"], ["gyorgy", "lajos", "hatalom", "a király udvarában szolgál"]]
+    },
+    "petofi-sandor--janos-vitez": {
+      "p": [["jancsi", "Kukorica Jancsi (János vitéz)", "árva juhászbojtár, a főhős"], ["iluska", "Iluska", "árva lány, Jancsi szerelme"], ["mostoha", "Iluska mostohája", "gonosz mostohaanya"], ["gazda", "A gazda", "Jancsi gazdája, aki elkergeti"], ["kiraly", "A francia király", "akit Jancsi a huszárokkal megsegít a török ellen"], ["lany", "A francia királylány", "akit Jancsi kiszabadít"], ["oriaskiraly", "Az óriások királya", "akit Jancsi legyőz"]],
+      "l": [["jancsi", "iluska", "szerelem", "szerelmesek"], ["mostoha", "iluska", "konfliktus", "gyötri"], ["gazda", "jancsi", "hatalom", "elkergeti a nyáj miatt"], ["jancsi", "kiraly", "szovetseg", "megsegíti a török ellen"], ["kiraly", "lany", "csalad", "apja"], ["jancsi", "lany", "szovetseg", "kiszabadítja; kezét nem fogadja el"], ["jancsi", "oriaskiraly", "konfliktus", "legyőzi"]]
+    },
+    "katona-jozsef--bank-ban": {
+      "p": [["bank", "Bánk bán", "Magyarország nádora, a király helyettese"], ["melinda", "Melinda", "Bánk felesége"], ["gertrudis", "Gertrudis", "királyné, II. Endre meráni származású felesége"], ["otto", "Ottó", "Gertrudis öccse, Melinda elcsábítója"], ["biberach", "Biberach", "lézengő ritter, Ottó kétszínű cinkosa"], ["petur", "Petur bán", "az elégedetlen magyar urak vezetője"], ["tiborc", "Tiborc", "paraszt, a nép nyomorának hangja"], ["endre", "II. Endre", "a király, a darab nagy részében hadjáraton"]],
+      "l": [["bank", "melinda", "szerelem", "házastársak"], ["otto", "melinda", "konfliktus", "elcsábítja, megbecsteleníti"], ["gertrudis", "otto", "csalad", "testvérek"], ["biberach", "otto", "szovetseg", "cinkosa, cselszövő"], ["bank", "gertrudis", "konfliktus", "megöli"], ["petur", "bank", "szovetseg", "összeesküvésbe hívja"], ["tiborc", "bank", "hatalom", "panaszt tesz a nép nevében"], ["endre", "gertrudis", "szerelem", "házastársak"], ["endre", "bank", "hatalom", "nádora, helyettese"]]
+    },
+    "madach-imre--az-ember-tragediaja": {
+      "p": [["adam", "Ádám", "az ember; a történelmi színekben más-más alakban"], ["eva", "Éva", "Ádám társa"], ["lucifer", "Lucifer", "a tagadás szelleme, Ádám kísértője és kalauza"], ["ur", "Az Úr", "a teremtő"]],
+      "l": [["adam", "eva", "szerelem", "társak"], ["lucifer", "adam", "konfliktus", "kísérti, végigvezeti a történelmen"], ["ur", "lucifer", "konfliktus", "Lucifer szembeszáll vele"], ["ur", "adam", "hatalom", "„Ember, küzdj és bízva bízzál!”"], ["lucifer", "eva", "konfliktus", "megkísérti a tudás fájával"]]
+    },
+    "vorosmarty-mihaly--csongor-es-tunde": {
+      "p": [["csongor", "Csongor", "a boldogságot, Tündét kereső ifjú"], ["tunde", "Tünde", "tündérlány, Csongor szerelme"], ["balga", "Balga", "Csongor szolgája, Ilma férje"], ["ilma", "Ilma", "Tünde szolgálója"], ["mirigy", "Mirígy", "gonosz boszorkány"], ["leder", "Ledér", "csábító lány"], ["ordogfik", "A három ördögfi", "Kurrah, Berreh és Duzzog, a varázseszközök birtokosai"], ["vandorok", "A három vándor", "Kalmár, Fejedelem, Tudós: a pénz, a hatalom és a tudás útja"]],
+      "l": [["csongor", "tunde", "szerelem", "szerelmesek"], ["balga", "ilma", "szerelem", "házastársak"], ["csongor", "balga", "hatalom", "úr és szolgája"], ["tunde", "ilma", "hatalom", "úrnő és szolgálója"], ["mirigy", "tunde", "konfliktus", "akadályozza a szerelmet"], ["leder", "csongor", "konfliktus", "el akarja csábítani"], ["csongor", "ordogfik", "konfliktus", "csellel elnyeri varázsszereiket"], ["csongor", "vandorok", "egyeb", "a hármas úton találkoznak"]]
+    },
+    "jokai-mor--az-arany-ember": {
+      "p": [["timar", "Tímár Mihály", "hajóbiztos, majd gazdag kereskedő: az „arany ember”"], ["timea", "Tímea", "Ali Csorbadzsi lánya, Tímár felesége"], ["noemi", "Noémi", "a Senki szigetén élő lány, Tímár igaz szerelme"], ["ali", "Ali Csorbadzsi", "menekülő gazdag kereskedő, Tímea apja"], ["brazovics", "Brazovics Athanáz", "komáromi kereskedő, Tímea gyámja"], ["athalie", "Athalie", "Brazovics lánya, Tímea ellensége"], ["kacsuka", "Kacsuka Imre", "katonatiszt, Athalie egykori vőlegénye"], ["tereza", "Teréza mama", "Noémi anyja"], ["krisztyan", "Krisztyán Tódor", "kalandor, Tímár zsarolója"]],
+      "l": [["timar", "timea", "szerelem", "házastársak; Tímea hálából megy hozzá"], ["timar", "noemi", "szerelem", "igaz szerelem a Senki szigetén"], ["ali", "timea", "csalad", "apja"], ["ali", "timar", "szovetseg", "rábízza lányát"], ["brazovics", "timea", "hatalom", "gyámja"], ["brazovics", "athalie", "csalad", "apja"], ["athalie", "timea", "konfliktus", "gyűlöli, az életére tör"], ["kacsuka", "timea", "szerelem", "kimondatlan vonzalom"], ["tereza", "noemi", "csalad", "anyja"], ["krisztyan", "timar", "konfliktus", "zsarolja"]]
+    },
+    "jokai-mor--a-koszivu-ember-fiai": {
+      "p": [["maria", "Baradlayné Mária", "az anya, aki szembeszegül férje végakaratával"], ["kazimir", "Baradlay Kazimír", "a „kőszívű ember”, aki fiait Habsburg-hű pályára szánja"], ["odon", "Baradlay Ödön", "a legidősebb fiú"], ["richard", "Baradlay Richárd", "huszártiszt, a szabadságharc katonája"], ["jeno", "Baradlay Jenő", "a legfiatalabb fiú, Bécsben hivatalnok"], ["plankenhorst", "Plankenhorst Alfonsine", "bécsi intrikus, a család ellensége"]],
+      "l": [["kazimir", "maria", "szerelem", "házastársak; végakarata a Habsburg-hűség"], ["maria", "odon", "csalad", "anyja; a haza szolgálatára küldi"], ["maria", "richard", "csalad", "anyja"], ["maria", "jeno", "csalad", "anyja"], ["plankenhorst", "maria", "konfliktus", "ellenségek"]]
+    },
+    "gardonyi-geza--egri-csillagok": {
+      "p": [["gergely", "Bornemissza Gergely", "a főhős: árva fiúból Eger egyik hős védője"], ["eva", "Cecey Éva", "Gergely felesége"], ["jancsi", "Bornemissza Jancsika", "Gergely és Éva fia"], ["jumurdzsak", "Jumurdzsák", "török tiszt, Gergely ellensége (a talizmán)"], ["dobo", "Dobó István", "Eger várkapitánya"], ["mekcsey", "Mekcsey István", "Dobó kapitánytársa"], ["torok", "Török Bálint", "Gergely pártfogója, nevelője"], ["cecey", "Cecey Péter", "Éva apja"]],
+      "l": [["gergely", "eva", "szerelem", "házastársak"], ["gergely", "jancsi", "csalad", "apja"], ["gergely", "jumurdzsak", "konfliktus", "ellenségek; a talizmán"], ["jumurdzsak", "jancsi", "konfliktus", "elrabolja"], ["dobo", "gergely", "hatalom", "parancsnoka"], ["dobo", "mekcsey", "szovetseg", "kapitánytársak"], ["torok", "gergely", "szovetseg", "pártfogója"], ["cecey", "eva", "csalad", "apja"]]
+    },
+    "mikszath-kalman--szent-peter-esernyoje": {
+      "p": [["wibra", "Wibra György", "besztercebányai ügyvéd, Gregorics Pál fia"], ["veronka", "Veronka", "a glogovai pap húga"], ["bely", "Bélyi János", "glogovai pap"], ["gregorics", "Gregorics Pál", "Wibra apja; vagyonát az esernyő nyelébe rejti"], ["rokonok", "Gregorics Gáspár és Boldizsár", "Pál rokonai, az örökségre áhítoznak"], ["ernyo", "Az esernyő", "a falu szerint Szent Péter esernyője"]],
+      "l": [["wibra", "veronka", "szerelem", "egymásba szeretnek"], ["bely", "veronka", "csalad", "testvérek"], ["gregorics", "wibra", "csalad", "apja (titokban)"], ["gregorics", "ernyo", "egyeb", "pénzét a nyelébe rejti"], ["wibra", "ernyo", "egyeb", "az örökségért keresi"], ["ernyo", "veronka", "egyeb", "fölé kerül az esőben"], ["rokonok", "wibra", "konfliktus", "vetélkednek az örökségért"]]
+    },
+    "mikszath-kalman--a-noszty-fiu-esete-toth-marival": {
+      "p": [["feri", "Noszty Feri", "eladósodott huszártiszt"], ["mari", "Tóth Mari", "gazdag földbirtokos lánya"], ["tothmihaly", "Tóth Mihály", "Mari apja"], ["nosztypal", "Noszty Pál", "Feri apja, a hozományszerzés kitervelője"]],
+      "l": [["feri", "mari", "szerelem", "érdekből udvarol; Mari őszintén szereti"], ["tothmihaly", "mari", "csalad", "apja"], ["nosztypal", "feri", "csalad", "apja; tervezi a házasságot"], ["tothmihaly", "feri", "konfliktus", "átlátja a szándékát"]]
+    },
+    "kosztolanyi-dezso--edes-anna": {
+      "p": [["anna", "Édes Anna", "cselédlány"], ["vizyne", "Vizyné Angéla", "a háziasszony, Anna úrnője"], ["vizy", "Vizy Kornél", "méltóságos úr, Angéla férje"], ["jancsi", "Báthory Jancsi", "Vizyék unokaöccse"], ["ficsor", "Ficsor", "házmester, Anna rokona"], ["moviszter", "Moviszter doktor", "orvos, Vizyék vendége"]],
+      "l": [["vizyne", "anna", "hatalom", "úrnője"], ["vizy", "vizyne", "szerelem", "házastársak"], ["jancsi", "anna", "konfliktus", "elcsábítja, majd magára hagyja"], ["ficsor", "anna", "csalad", "rokona; ő szerez neki helyet"], ["anna", "vizy", "konfliktus", "megöli feleségével együtt"], ["moviszter", "anna", "szovetseg", "a tárgyaláson mellette szól"], ["jancsi", "vizyne", "csalad", "unokaöccse"]]
+    },
+    "kosztolanyi-dezso--pacsirta": {
+      "p": [["pacsirta", "Pacsirta (Vajkay Sarolta)", "hajadon, csúnya lány, a szülei egyetlen gyermeke"], ["akos", "Vajkay Ákos", "nyugalmazott levéltáros, az apja"], ["antonia", "Vajkayné Antónia", "az anyja"]],
+      "l": [["akos", "pacsirta", "csalad", "apja"], ["antonia", "pacsirta", "csalad", "anyja"], ["akos", "antonia", "szerelem", "házastársak; a lány távollétében felszabadulnak"]]
+    },
+    "moricz-zsigmond--uri-muri": {
+      "p": [["zoltan", "Szakhmáry Zoltán", "földbirtokos, az úri világ lázadója"], ["eszter", "Rhédey Eszter", "a felesége"], ["rozika", "Rozika", "fiatal lány, Zoltán szerelme"], ["csuli", "Csörgheő Csuli", "Zoltán barátja, a mulatozó dzsentri"]],
+      "l": [["zoltan", "eszter", "szerelem", "házastársak, elhidegültek"], ["zoltan", "rozika", "szerelem", "szerelem"], ["zoltan", "csuli", "szovetseg", "barátok"]]
+    },
+    "moricz-zsigmond--barbarok": {
+      "p": [["bodri", "Bodri juhász", "pásztor a pusztán"], ["fia", "Bodri fia", "kisfiú"], ["felesege", "Bodri felesége", "aki férjét és fiát keresi"], ["veres", "Veres juhász", "a gyilkos"], ["biro", "A vizsgálóbíró", "aki kihallgatja Verest"]],
+      "l": [["veres", "bodri", "konfliktus", "megöli a nyájért"], ["veres", "fia", "konfliktus", "őt is megöli"], ["bodri", "fia", "csalad", "apja"], ["felesege", "bodri", "szerelem", "felesége; hónapokig keresi"], ["biro", "veres", "hatalom", "kihallgatja"]]
+    },
+    "orkeny-istvan--totek": {
+      "p": [["tot", "Tót Lajos", "mátraszentannai tűzoltóparancsnok"], ["mariska", "Mariska", "Tót felesége"], ["agika", "Ágika", "a lányuk"], ["gyula", "Tót Gyula", "a fiuk, a fronton (meghalt)"], ["ornagy", "Az őrnagy", "Gyula parancsnoka, Tótéknál pihen"], ["postas", "A postás", "visszatartja a halálhírt"]],
+      "l": [["tot", "mariska", "szerelem", "házastársak"], ["tot", "agika", "csalad", "apja"], ["tot", "gyula", "csalad", "apja"], ["ornagy", "gyula", "hatalom", "parancsnoka"], ["tot", "ornagy", "konfliktus", "kiszolgálja, végül négybe vágja"], ["postas", "tot", "egyeb", "eltitkolja Gyula halálhírét"]]
+    },
+    "szophoklesz--antigone": {
+      "p": [["antigone", "Antigoné", "Oidipusz lánya, aki eltemeti bátyját"], ["kreon", "Kreón", "Théba királya, Antigoné nagybátyja"], ["iszmene", "Iszméné", "Antigoné húga"], ["haimon", "Haimón", "Kreón fia, Antigoné jegyese"], ["euridike", "Eurüdiké", "Kreón felesége"], ["teiresziasz", "Teiresziász", "vak jós"], ["polunejkesz", "Polüneikész", "Antigoné halott bátyja"]],
+      "l": [["antigone", "kreon", "konfliktus", "isteni törvény ↔ állami parancs"], ["antigone", "iszmene", "csalad", "testvérek"], ["haimon", "antigone", "szerelem", "jegyesek"], ["kreon", "haimon", "csalad", "apja"], ["kreon", "euridike", "szerelem", "házastársak"], ["teiresziasz", "kreon", "egyeb", "figyelmezteti"], ["antigone", "polunejkesz", "csalad", "eltemeti"]]
+    },
+    "szophoklesz--oidipusz-kiraly": {
+      "p": [["oidipusz", "Oidipusz", "Théba királya"], ["iokaszte", "Iokaszté", "a királyné"], ["laiosz", "Laiosz", "a meggyilkolt előző király"], ["kreon", "Kreón", "Iokaszté fivére"], ["teiresziasz", "Teiresziász", "vak jós"], ["pasztor", "A pásztor", "aki csecsemőként megmentette Oidipuszt"]],
+      "l": [["oidipusz", "iokaszte", "szerelem", "felesége – és tudtán kívül anyja"], ["oidipusz", "laiosz", "konfliktus", "tudtán kívül megöli az apját"], ["laiosz", "iokaszte", "szerelem", "házastársak voltak"], ["kreon", "oidipusz", "egyeb", "sógora; Oidipusz gyanúsítja"], ["teiresziasz", "oidipusz", "egyeb", "kimondja az igazságot"], ["pasztor", "oidipusz", "szovetseg", "megmentette csecsemőként"]]
+    },
+    "william-shakespeare--hamlet": {
+      "p": [["hamlet", "Hamlet", "dán királyfi"], ["claudius", "Claudius", "a király, Hamlet nagybátyja"], ["gertrud", "Gertrúd", "a királyné, Hamlet anyja"], ["szellem", "Az apa szelleme", "a meggyilkolt király"], ["polonius", "Polonius", "főkamarás"], ["ophelia", "Ophelia", "Polonius lánya"], ["laertes", "Laertes", "Polonius fia"], ["horatio", "Horatio", "Hamlet barátja"]],
+      "l": [["hamlet", "claudius", "konfliktus", "bosszút áll rajta"], ["claudius", "gertrud", "szerelem", "házastársak"], ["gertrud", "hamlet", "csalad", "anyja"], ["szellem", "hamlet", "csalad", "apja; bosszúra szólítja"], ["claudius", "szellem", "konfliktus", "megölte"], ["hamlet", "ophelia", "szerelem", "szerelem"], ["hamlet", "polonius", "konfliktus", "véletlenül megöli"], ["polonius", "ophelia", "csalad", "apja"], ["laertes", "hamlet", "konfliktus", "párbaj, bosszú"], ["horatio", "hamlet", "szovetseg", "hű barát"]]
+    },
+    "william-shakespeare--romeo-es-julia": {
+      "p": [["romeo", "Romeo", "a Montague család fia"], ["julia", "Júlia", "a Capulet család lánya"], ["mercutio", "Mercutio", "Romeo barátja"], ["tybalt", "Tybalt", "Júlia unokatestvére"], ["lorinc", "Lőrinc barát", "ferences szerzetes"], ["dajka", "A dajka", "Júlia bizalmasa"], ["paris", "Paris gróf", "a szülők választottja"]],
+      "l": [["romeo", "julia", "szerelem", "titokban összeházasodnak"], ["tybalt", "mercutio", "konfliktus", "megöli"], ["romeo", "tybalt", "konfliktus", "megöli"], ["romeo", "mercutio", "szovetseg", "barátok"], ["lorinc", "romeo", "szovetseg", "összeadja őket, tervet sző"], ["dajka", "julia", "szovetseg", "bizalmasa"], ["paris", "julia", "egyeb", "a szülők neki szánják"], ["tybalt", "julia", "csalad", "unokatestvére"]]
+    },
+    "moliere--a-fosveny": {
+      "p": [["harpagon", "Harpagon", "a fösvény apa"], ["cleante", "Cléante", "a fia"], ["elise", "Élise", "a lánya"], ["valere", "Valère", "Élise szerelme, Harpagon intézője"], ["mariane", "Mariane", "Cléante szerelme"], ["anselme", "Anselme", "gazdag öregúr, kiderül: Valère és Mariane apja"], ["laflèche", "La Flèche", "Cléante inasa"]],
+      "l": [["harpagon", "cleante", "konfliktus", "apja; vetélytársak Mariane-ért"], ["harpagon", "elise", "csalad", "apja; Anselme-hoz adná"], ["valere", "elise", "szerelem", "szerelmesek"], ["cleante", "mariane", "szerelem", "szerelmesek"], ["anselme", "valere", "csalad", "apja (felismerés)"], ["anselme", "mariane", "csalad", "apja (felismerés)"], ["laflèche", "harpagon", "konfliktus", "elviszi a pénzesládát"]]
+    },
+    "moliere--tartuffe": {
+      "p": [["orgon", "Orgon", "gazdag polgár"], ["tartuffe", "Tartuffe", "álszent, a család élősködője"], ["elmire", "Elmire", "Orgon felesége"], ["mariane", "Mariane", "Orgon lánya"], ["valere", "Valère", "Mariane szerelme"], ["damis", "Damis", "Orgon fia"], ["dorine", "Dorine", "szobalány, a józan ész hangja"]],
+      "l": [["orgon", "tartuffe", "szovetseg", "vakon hisz neki"], ["tartuffe", "elmire", "konfliktus", "el akarja csábítani"], ["orgon", "elmire", "szerelem", "házastársak"], ["orgon", "mariane", "csalad", "apja; Tartuffe-höz adná"], ["valere", "mariane", "szerelem", "jegyesek"], ["damis", "tartuffe", "konfliktus", "le akarja leplezni"], ["dorine", "orgon", "egyeb", "kineveti, figyelmezteti"]]
+    },
+    "henrik-ibsen--babahaz": {
+      "p": [["nora", "Nóra", "fiatal feleség és anya"], ["helmer", "Torvald Helmer", "Nóra férje, bankigazgató"], ["krogstad", "Krogstad", "ügyvéd, a bank tisztviselője"], ["linde", "Kristine Linde", "Nóra barátnője"], ["rank", "Rank doktor", "a család barátja"]],
+      "l": [["nora", "helmer", "szerelem", "házastársak: „babaház”"], ["krogstad", "nora", "konfliktus", "zsarolja a hamisított aláírás miatt"], ["helmer", "krogstad", "hatalom", "el akarja bocsátani"], ["linde", "krogstad", "szerelem", "egykori szerelmesek"], ["linde", "nora", "szovetseg", "barátnők"], ["rank", "nora", "szerelem", "titkon szereti"]]
+    },
+    "anton-csehov--siraly": {
+      "p": [["treplev", "Konsztantyin Treplev", "fiatal író"], ["nyina", "Nyina Zarecsnaja", "színésznőnek készülő lány"], ["arkagyina", "Irina Arkagyina", "híres színésznő, Treplev anyja"], ["trigorin", "Trigorin", "író, Arkagyina szeretője"]],
+      "l": [["treplev", "nyina", "szerelem", "viszonzatlan szerelem"], ["arkagyina", "treplev", "csalad", "anyja"], ["arkagyina", "trigorin", "szerelem", "szeretők"], ["trigorin", "nyina", "szerelem", "elcsábítja, majd elhagyja"]]
+    },
+    "anton-csehov--cseresznyeskert": {
+      "p": [["ranyevszkaja", "Ranyevszkaja", "a birtok úrnője"], ["gajev", "Gajev", "a bátyja"], ["anya", "Ánya", "Ranyevszkaja lánya"], ["varja", "Varja", "fogadott lánya"], ["lopahin", "Lopahin", "kereskedő, egykori jobbágyok fia"], ["trofimov", "Trofimov", "örök diák"], ["firsz", "Firsz", "öreg inas"]],
+      "l": [["ranyevszkaja", "gajev", "csalad", "testvérek"], ["ranyevszkaja", "anya", "csalad", "anyja"], ["ranyevszkaja", "varja", "csalad", "fogadott lánya"], ["lopahin", "ranyevszkaja", "konfliktus", "megveszi a cseresznyéskertet"], ["lopahin", "varja", "szerelem", "elmaradó leánykérés"], ["trofimov", "anya", "szovetseg", "az új élet eszméje köti össze"], ["firsz", "gajev", "hatalom", "öreg inasa"]]
+    },
+    "alekszandr-puskin--anyegin": {
+      "p": [["anyegin", "Anyegin", "kiábrándult fiatal nemes: a „fölösleges ember”"], ["tatjana", "Tatjána", "vidéki nemeslány"], ["olga", "Olga", "Tatjána húga"], ["lenszkij", "Lenszkij", "fiatal költő, Anyegin barátja"]],
+      "l": [["tatjana", "anyegin", "szerelem", "levélben vall; Anyegin elutasítja, később fordítva"], ["anyegin", "lenszkij", "konfliktus", "barátok, majd párbajban megöli"], ["lenszkij", "olga", "szerelem", "jegyesek"], ["tatjana", "olga", "csalad", "testvérek"]]
+    },
+    "honore-de-balzac--goriot-apo": {
+      "p": [["goriot", "Goriot apó", "nyugalmazott tésztagyáros, mindenét lányaira költi"], ["rastignac", "Eugène de Rastignac", "vidéki joghallgató, karrierre vágyik"], ["delphine", "Delphine", "Goriot lánya (Nucingen bárónő)"], ["anastasie", "Anastasie", "Goriot lánya (Restaud grófné)"], ["vautrin", "Vautrin", "szökött fegyenc a panzióban"]],
+      "l": [["goriot", "delphine", "csalad", "apja; kihasználja"], ["goriot", "anastasie", "csalad", "apja; kihasználja"], ["rastignac", "delphine", "szerelem", "szeretők"], ["vautrin", "rastignac", "konfliktus", "bűnös karriert kínál"], ["rastignac", "goriot", "szovetseg", "gondozza halálos ágyán"]]
+    },
+    "fjodor-dosztojevszkij--bun-es-bunhodes": {
+      "p": [["raszkolnyikov", "Raszkolnyikov", "szegény volt joghallgató"], ["szonya", "Szonya Marmeladova", "a családjáért áldozatot hozó lány"], ["porfirij", "Porfirij Petrovics", "vizsgálóbíró"], ["dunya", "Dunya", "Raszkolnyikov húga"], ["razumihin", "Razumihin", "Raszkolnyikov barátja"], ["uzsoras", "Az uzsorásnő", "Aljona Ivanovna"]],
+      "l": [["raszkolnyikov", "uzsoras", "konfliktus", "meggyilkolja"], ["raszkolnyikov", "szonya", "szerelem", "a vallomás felé vezeti, követi Szibériába"], ["porfirij", "raszkolnyikov", "konfliktus", "lélektani vadászat"], ["raszkolnyikov", "dunya", "csalad", "testvérek"], ["razumihin", "raszkolnyikov", "szovetseg", "barátok"], ["razumihin", "dunya", "szerelem", "szerelem"]]
+    },
+    "gustave-flaubert--bovaryne": {
+      "p": [["emma", "Emma Bovary", "romantikus álmokat kergető vidéki asszony"], ["charles", "Charles Bovary", "a férje, vidéki orvos"], ["rodolphe", "Rodolphe", "földbirtokos, Emma szeretője"], ["leon", "Léon", "joggyakornok, Emma szeretője"], ["lheureux", "Lheureux", "kereskedő, uzsorás"], ["homais", "Homais", "patikus"]],
+      "l": [["emma", "charles", "szerelem", "házastársak; Emma unja"], ["emma", "rodolphe", "szerelem", "viszony; elhagyja"], ["emma", "leon", "szerelem", "viszony"], ["lheureux", "emma", "konfliktus", "eladósítja"], ["homais", "charles", "egyeb", "szomszéd, tanácsadó"]]
+    },
+    "stendhal--voros-es-fekete": {
+      "p": [["julien", "Julien Sorel", "ácsfiú, nagyratörő ifjú"], ["renalne", "De Rênalné", "a polgármester felesége"], ["renal", "De Rênal úr", "Verrières polgármestere"], ["mathilde", "Mathilde de la Mole", "a márki lánya"], ["mole", "De la Mole márki", "párizsi arisztokrata, Julien munkaadója"]],
+      "l": [["julien", "renalne", "szerelem", "szerelem; később rálő"], ["renal", "julien", "hatalom", "gyermekei nevelőjévé fogadja"], ["renal", "renalne", "szerelem", "házastársak"], ["julien", "mathilde", "szerelem", "szerelem és becsvágy"], ["mole", "julien", "hatalom", "titkárává teszi"], ["mole", "mathilde", "csalad", "apja"]]
+    },
+    "victor-hugo--a-nyomorultak": {
+      "p": [["valjean", "Jean Valjean", "volt fegyenc, aki erkölcsileg újjászületik"], ["myriel", "Myriel püspök", "a jóság példája"], ["javert", "Javert", "rendőrfelügyelő"], ["fantine", "Fantine", "nyomorba jutott anya"], ["cosette", "Cosette", "Fantine lánya"], ["marius", "Marius", "fiatal republikánus"], ["thenardier", "Thénardier-ék", "kapzsi fogadósok"]],
+      "l": [["myriel", "valjean", "szovetseg", "megbocsát neki (ezüst gyertyatartók)"], ["javert", "valjean", "konfliktus", "évtizedeken át üldözi"], ["valjean", "fantine", "szovetseg", "megígéri, hogy gondoskodik a lányáról"], ["fantine", "cosette", "csalad", "anyja"], ["valjean", "cosette", "csalad", "fogadott apja"], ["thenardier", "cosette", "konfliktus", "kihasználják gyerekként"], ["marius", "cosette", "szerelem", "szerelmesek"]]
+    },
+    "victor-hugo--a-parizsi-notre-dame": {
+      "p": [["quasimodo", "Quasimodo", "a púpos harangozó"], ["esmeralda", "Esmeralda", "cigánylány, utcai táncosnő"], ["frollo", "Claude Frollo", "főesperes"], ["phoebus", "Phoebus", "királyi testőrkapitány"]],
+      "l": [["frollo", "quasimodo", "hatalom", "nevelőapja"], ["frollo", "esmeralda", "konfliktus", "beteges szenvedély, a vesztét okozza"], ["esmeralda", "phoebus", "szerelem", "szerelmes belé"], ["quasimodo", "esmeralda", "szerelem", "önfeláldozó szeretet"]]
+    },
+    "george-orwell--1984": {
+      "p": [["winston", "Winston Smith", "az Igazság Minisztériumának tisztviselője"], ["julia", "Julia", "fiatal párttag, Winston szerelme"], ["obrien", "O'Brien", "a Belső Párt tagja"], ["nagytestver", "Nagy Testvér", "a Párt vezére, mindent lát"]],
+      "l": [["winston", "julia", "szerelem", "tiltott szerelem"], ["obrien", "winston", "konfliktus", "csapdába csalja, megtöri"], ["nagytestver", "winston", "hatalom", "megfigyeli; a végén Winston „szereti”"]]
+    },
+    "albert-camus--kozony": {
+      "p": [["meursault", "Meursault", "algíri hivatalnok, a közönyös elbeszélő"], ["anya", "Az anyja", "akinek temetésén a regény kezdődik"], ["marie", "Marie", "Meursault barátnője"], ["raymond", "Raymond", "a szomszédja"], ["arab", "Az arab", "akit Meursault lelő"], ["pap", "A börtönlelkész", "a végén meglátogatja"]],
+      "l": [["meursault", "anya", "csalad", "anyja; a temetésen nem sír"], ["meursault", "marie", "szerelem", "kapcsolat; Marie házasságot akar"], ["raymond", "meursault", "szovetseg", "szomszéd, „barát”"], ["meursault", "arab", "konfliktus", "lelövi a tengerparton"], ["pap", "meursault", "egyeb", "Meursault elutasítja a vigaszt"]]
+    },
+    "franz-kafka--az-atvaltozas": {
+      "p": [["gregor", "Gregor Samsa", "utazó ügynök, aki féreggé változik"], ["grete", "Grete", "a húga"], ["apa", "Az apa", "a család feje"], ["anya", "Az anya", "Gregor anyja"]],
+      "l": [["grete", "gregor", "csalad", "húga; előbb gondozza, végül elfordul tőle"], ["apa", "gregor", "konfliktus", "almával megdobja"], ["anya", "gregor", "csalad", "anyja"], ["apa", "anya", "szerelem", "házastársak"]]
+    },
+    "miguel-de-cervantes--don-quijote": {
+      "p": [["quijote", "Don Quijote", "a lovagregényektől megzavarodott nemes"], ["sancho", "Sancho Panza", "a fegyverhordozója"], ["dulcinea", "Dulcinea", "az eszményített hölgy"], ["rocinante", "Rocinante", "a lova"]],
+      "l": [["sancho", "quijote", "szovetseg", "fegyverhordozója"], ["quijote", "dulcinea", "szerelem", "eszményíti, neki ajánlja tetteit"], ["quijote", "rocinante", "egyeb", "a lova"]]
+    },
+    "lev-tolsztoj--ivan-iljics-halala": {
+      "p": [["ivan", "Ivan Iljics", "sikeres bíró, halálos beteg"], ["praszkovja", "Praszkovja Fjodorovna", "a felesége"], ["geraszim", "Geraszim", "egyszerű szolga"]],
+      "l": [["ivan", "praszkovja", "szerelem", "házastársak, elidegenedve"], ["geraszim", "ivan", "szovetseg", "egyedül ő ápolja őszintén"]]
+    },
+    "nyikolaj-gogol--a-kopenyeg": {
+      "p": [["akakij", "Akakij Akakijevics", "szegény pétervári kistisztviselő"], ["petrovics", "Petrovics", "szabó"], ["szemelyiseg", "A „jelentős személyiség”", "magas rangú hivatalnok"], ["kopeny", "Az új köpönyeg", "Akakij életének célja"]],
+      "l": [["petrovics", "akakij", "egyeb", "megvarrja az új köpönyeget"], ["akakij", "kopeny", "egyeb", "erre gyűjt; ellopják"], ["szemelyiseg", "akakij", "hatalom", "durván elutasítja"]]
+    },
+    "johann-wolfgang-goethe--werther": {
+      "p": [["werther", "Werther", "érzékeny ifjú, a levelek írója"], ["lotte", "Lotte", "akibe Werther beleszeret"], ["albert", "Albert", "Lotte jegyese, majd férje"]],
+      "l": [["werther", "lotte", "szerelem", "reménytelen szerelem"], ["albert", "lotte", "szerelem", "jegyese, majd férje"], ["werther", "albert", "egyeb", "barátság és féltékenység"]]
+    },
+    "voltaire--candide": {
+      "p": [["candide", "Candide", "jóhiszemű ifjú"], ["kunigunda", "Kunigunda", "a báró lánya, Candide szerelme"], ["pangloss", "Pangloss", "tanítója: „minden a lehető legjobb”"], ["martin", "Martin", "pesszimista útitárs"], ["cacambo", "Cacambo", "hű szolgája"]],
+      "l": [["candide", "kunigunda", "szerelem", "szerelme"], ["pangloss", "candide", "hatalom", "tanítója"], ["martin", "candide", "szovetseg", "útitárs"], ["cacambo", "candide", "szovetseg", "szolgája"]]
+    },
+    "homerosz--iliasz": {
+      "p": [["akhilleusz", "Akhilleusz", "a legnagyobb görög hős"], ["agamemnon", "Agamemnón", "a görög sereg fővezére"], ["patroklosz", "Patroklosz", "Akhilleusz barátja"], ["hektor", "Hektór", "a legnagyobb trójai hős"], ["priamosz", "Priamosz", "Trója királya, Hektór apja"], ["parisz", "Parisz", "Priamosz fia, Helené elrablója"], ["helene", "Helené", "Menelaosz felesége"]],
+      "l": [["akhilleusz", "agamemnon", "konfliktus", "harag Briszéisz miatt"], ["akhilleusz", "patroklosz", "szovetseg", "barátok"], ["hektor", "patroklosz", "konfliktus", "megöli"], ["akhilleusz", "hektor", "konfliktus", "megöli"], ["priamosz", "akhilleusz", "egyeb", "kiváltja fia holttestét"], ["priamosz", "hektor", "csalad", "apja"], ["parisz", "helene", "szerelem", "elrabolja"]]
+    },
+    "homerosz--odusszeia": {
+      "p": [["odusszeusz", "Odüsszeusz", "Ithaka királya, a hazatérő hős"], ["penelope", "Pénelopé", "hűséges felesége"], ["telemakhosz", "Télemakhosz", "a fiuk"], ["athene", "Pallasz Athéné", "pártfogó istennő"], ["poszeidon", "Poszeidón", "a tenger istene"], ["polyphemosz", "Polüphémosz", "küklopsz, Poszeidón fia"], ["kerok", "A kérők", "Pénelopé kezére pályázó ithakai urak"]],
+      "l": [["odusszeusz", "penelope", "szerelem", "házastársak; Pénelopé hűsége"], ["odusszeusz", "telemakhosz", "csalad", "apja"], ["athene", "odusszeusz", "szovetseg", "pártfogolja"], ["poszeidon", "odusszeusz", "konfliktus", "haragszik rá"], ["odusszeusz", "polyphemosz", "konfliktus", "megvakítja"], ["poszeidon", "polyphemosz", "csalad", "apja"], ["kerok", "penelope", "konfliktus", "ostromolják; Odüsszeusz végez velük"]]
+    },
+    "vergilius--aeneis": {
+      "p": [["aeneas", "Aeneas", "trójai hős, Róma ősatyja"], ["dido", "Dido", "Karthágó királynője"], ["anchises", "Anchises", "Aeneas apja"], ["venus", "Venus", "Aeneas anyja, istennő"], ["ascanius", "Ascanius", "Aeneas fia"], ["turnus", "Turnus", "a rutulok királya"], ["lavinia", "Lavinia", "Latinus király lánya"]],
+      "l": [["aeneas", "dido", "szerelem", "szerelem; Aeneas elhagyja"], ["anchises", "aeneas", "csalad", "apja"], ["venus", "aeneas", "csalad", "anyja"], ["aeneas", "ascanius", "csalad", "apja"], ["turnus", "aeneas", "konfliktus", "párviadal, Aeneas megöli"], ["aeneas", "lavinia", "szerelem", "jegyese"]]
+    },
+    "dante-alighieri--isteni-szinjatek": {
+      "p": [["dante", "Dante", "a túlvilágot bejáró elbeszélő"], ["vergilius", "Vergilius", "kalauza a Pokolban és a Purgatóriumban"], ["beatrice", "Beatrice", "kalauza a Paradicsomban"]],
+      "l": [["vergilius", "dante", "szovetseg", "vezeti: az értelem"], ["beatrice", "dante", "szerelem", "vezeti: a szeretet és a hit"]]
+    },
+    "marai-sandor--a-gyertyak-csonkig-egnek": {
+      "p": [["henrik", "Henrik", "nyugalmazott tábornok"], ["konrad", "Konrád", "gyerekkori barátja"], ["krisztina", "Krisztina", "Henrik halott felesége"], ["nini", "Nini", "a dajka"]],
+      "l": [["henrik", "konrad", "szovetseg", "barátok; 41 év után találkoznak"], ["henrik", "krisztina", "szerelem", "házastársak"], ["konrad", "krisztina", "szerelem", "titkos viszony"], ["nini", "henrik", "hatalom", "dajkája, hű szolgálója"]]
+    },
+    "szabo-magda--az-ajto": {
+      "p": [["emerenc", "Szeredás Emerenc", "házvezetőnő"], ["irono", "Az írónő", "az elbeszélő, Emerenc munkaadója"], ["viola", "Viola", "Emerenc kutyája"]],
+      "l": [["emerenc", "irono", "szovetseg", "bonyolult, mély kapcsolat"], ["viola", "emerenc", "egyeb", "a kutyája"]]
+    }
+  }
+}

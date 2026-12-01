@@ -83,6 +83,9 @@ for (const id of Object.keys(content)) if (!lessonIds.has(id)) E('Leckefájl, am
 // --- szerzők, művek
 const dupA = authors.map(a => a.id).filter((x, i, a) => a.indexOf(x) !== i); if (dupA.length) Wn('Duplikált szerző-id-k (összevonjuk): ' + [...new Set(dupA)].join(', '));
 authors.forEach(a => { if (!ID.test(a.id) || !a.name || !a.summary) E('Hibás szerző: ' + a.id); (a.lessons || []).forEach(l => { if (!lessonIds.has(l)) E(`Szerző ${a.id}: ismeretlen lecke ${l}`); }); walk('szerző ' + a.id, a.summary); });
+// szereplők és kapcsolataik (data/characters.json)
+{ const ch = rj('data/characters.json', { works: {} }) || { works: {} }; const TYPES = new Set(['csalad', 'szerelem', 'konfliktus', 'szovetseg', 'hatalom', 'egyeb']);
+  Object.entries(ch.works || {}).forEach(([wid, o]) => { if (!WID.has(wid)) E(`Szereplők: ismeretlen mű ${wid}`); const ids = (o.p || []).map(p => p[0]); if (ids.length < 2) E(`Szereplők ${wid}: legalább 2 szereplő kell`); if (new Set(ids).size !== ids.length) E(`Szereplők ${wid}: ismétlődő azonosító`); (o.p || []).forEach(p => { if (p.length !== 3 || !p[1] || !p[2]) E(`Szereplők ${wid}: hiányos szereplő ${p[0]}`); }); (o.l || []).forEach(l => { if (!ids.includes(l[0]) || !ids.includes(l[1])) E(`Szereplők ${wid}: ismeretlen végpont ${l[0]}–${l[1]}`); if (!TYPES.has(l[2])) E(`Szereplők ${wid}: ismeretlen típus ${l[2]}`); if (!l[3]) E(`Szereplők ${wid}: felirat nélküli kapcsolat`); }); }); }
 works.forEach(x => { if (!/^[a-z0-9-]+--[a-z0-9-]+$/.test(x.id) || !x.title || !x.genre) E('Hibás mű: ' + x.id); if (!AID.has(x.author)) E(`Mű ${x.id}: ismeretlen szerző ${x.author}`); (x.lessons || []).forEach(l => { if (!lessonIds.has(l)) E(`Mű ${x.id}: ismeretlen lecke ${l}`); }); walk('mű ' + x.id, [x.theme, x.structure, x.keys]); });
 
 // --- egyéb adatok

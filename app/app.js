@@ -654,7 +654,7 @@ function poemsBlock(l) {
   ft.forEach(function (p, i) {
     var lines = String(p.text).split('\n'), n = lines.filter(function (x) { return x.trim(); }).length;
     var body = String(p.text).split(/\n\s*\n/).map(function (st) { return '<p>' + st.split('\n').map(esc).join('<br>') + '</p>'; }).join('');
-    h += '<details class="card poemcard"' + (i === 0 ? ' open' : '') + '><summary><span class="pt">' + esc(p.title) + '</span><span class="pm">' + esc(p.author) + ', ' + n + ' sor</span></summary><div class="inner"><div class="poem" lang="hu">' + body + '</div><p class="small muted src">Forrás: <a href="' + esc(p.source) + '" target="_blank" rel="noopener noreferrer">' + esc(p.sourceTitle || p.source) + '</a></p></div></details>';
+    h += '<details class="card poemcard"' + (i === 0 ? ' open' : '') + '><summary><span class="pt">' + esc(p.title) + '</span><span class="pm">' + esc(p.author) + ', ' + n + ' sor</span></summary><div class="inner"><div class="poem" lang="hu">' + body + '</div>' + poemSketch(poemWork(p)) + '<p class="small muted src">Forrás: <a href="' + esc(p.source) + '" target="_blank" rel="noopener noreferrer">' + esc(p.sourceTitle || p.source) + '</a></p></div></details>';
   });
   return h;
 }
@@ -677,6 +677,87 @@ function sampleCard(sm) {
 function samplesBlock(l) {
   var sm = l.samples || []; if (!sm.length) return '';
   return (sm.some(function (x) { return x.kind; }) ? essayDiagram() : '') + sm.map(sampleCard).join('');
+}
+/* ---------- Szereplők és kapcsolataik (D.characters) ----------
+   Középen a főhős, körülötte a többi szereplő; a vonal színe és mintája a kapcsolat típusa.
+   Az ábra mellett mindig ott a szöveges lista is (képernyőolvasó, nyomtatás, gyors ismétlés). */
+var NET_TYPE = { csalad: 'család', szerelem: 'szerelem, házasság', konfliktus: 'ellentét, konfliktus', szovetseg: 'szövetség, barátság, segítség', hatalom: 'alá- és fölérendeltség', egyeb: 'egyéb kapcsolat' };
+function charsOf(wid) { var c = D.characters || {}; return has(c, wid) ? c[wid] : null; }
+function netWrap(s, max) { var w = String(s).split(/\s+/), out = [], cur = ''; w.forEach(function (x) { if ((cur + ' ' + x).trim().length > max && cur) { out.push(cur); cur = x; } else cur = (cur + ' ' + x).trim(); }); if (cur) out.push(cur); return out.slice(0, 3); }
+function netLayout(c, W, H, rx, ry) {
+  var P = c.p || [], ids = P.map(function (p) { return p[0]; }), Ls = c.l || [], cx = W / 2, cy = H / 2, order = ids.slice(1);
+  var place = function (ord) { var pos = M(); pos[ids[0]] = { x: cx, y: cy }; ord.forEach(function (id, i) { var a = -Math.PI / 2 + i * 2 * Math.PI / Math.max(1, ord.length); pos[id] = { x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) }; }); return pos; };
+  var orient = function (a, b, q) { return (b.x - a.x) * (q.y - a.y) - (b.y - a.y) * (q.x - a.x); };
+  var cross = function (a, b, c2, d) { return (orient(c2, d, a) > 0) !== (orient(c2, d, b) > 0) && (orient(a, b, c2) > 0) !== (orient(a, b, d) > 0); };
+  var near = function (a, b, q) { var dx = b.x - a.x, dy = b.y - a.y, t = ((q.x - a.x) * dx + (q.y - a.y) * dy) / (dx * dx + dy * dy || 1); if (t <= 0.04 || t >= 0.96) return 1e9; return Math.hypot(q.x - a.x - t * dx, q.y - a.y - t * dy); };
+  var cost = function (pos) {
+    var k = 0;
+    for (var i = 0; i < Ls.length; i++) {
+      var a = pos[Ls[i][0]], b = pos[Ls[i][1]]; if (!a || !b) continue;
+      k += Math.hypot(a.x - b.x, a.y - b.y) / 250;
+      for (var j = i + 1; j < Ls.length; j++) { var e = Ls[j]; if (e[0] === Ls[i][0] || e[0] === Ls[i][1] || e[1] === Ls[i][0] || e[1] === Ls[i][1] || !pos[e[0]] || !pos[e[1]]) continue; if (cross(a, b, pos[e[0]], pos[e[1]])) k += 10; }
+      for (var m = 0; m < ids.length; m++) { var id = ids[m]; if (id !== Ls[i][0] && id !== Ls[i][1] && near(a, b, pos[id]) < 30) k += 8; }
+    }
+    return k;
+  };
+  var best = cost(place(order)), more = true, guard = 0;
+  while (more && guard++ < 30) {
+    more = false;
+    for (var i = 0; i < order.length; i++) for (var j = i + 1; j < order.length; j++) { var o2 = order.slice(), t = o2[i]; o2[i] = o2[j]; o2[j] = t; var cs = cost(place(o2)); if (cs < best - 1e-6) { best = cs; order = o2; more = true; } }
+  }
+  return place(order);
+}
+function netSVG(c, W, H, rx, ry, cls, maxc, lmax) {
+  var P = c.p || [], pos = netLayout(c, W, H, rx, ry);
+  var s = '<svg class="' + cls + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Kapcsolati ábra: ' + esc(P.map(function (p) { return p[1]; }).join(', ')) + '. A kapcsolatok szövegesen az ábra alatt.">';
+  (c.l || []).forEach(function (l) { var a = pos[l[0]], b = pos[l[1]]; if (a && b) s += '<line class="e-' + esc(l[2]) + '" x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '"/>'; });
+  P.forEach(function (p, i) {
+    var q = pos[p[0]], lines = netWrap(p[1], maxc), wd = Math.max.apply(null, lines.map(function (x) { return x.length; })) * 6.5 + 18, ht = lines.length * 14 + 12;
+    s += '<g class="nd' + (i === 0 ? ' hero' : '') + '"><rect x="' + (q.x - wd / 2).toFixed(1) + '" y="' + (q.y - ht / 2).toFixed(1) + '" width="' + wd.toFixed(1) + '" height="' + ht + '" rx="' + (ht / 2 > 14 ? 10 : ht / 2) + '"/>' + lines.map(function (ln, k) { return '<text x="' + q.x.toFixed(1) + '" y="' + (q.y - ht / 2 + 18 + k * 14).toFixed(1) + '" text-anchor="middle">' + esc(ln) + '</text>'; }).join('') + '</g>';
+  });
+  var hero = P.length ? P[0][0] : '';
+  (c.l || []).forEach(function (l) {
+    var a = pos[l[0]], b = pos[l[1]]; if (!a || !b) return;
+    var t = l[0] === hero ? 0.62 : l[1] === hero ? 0.38 : 0.5, x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t, lines = netWrap(l[3].split(';')[0], lmax);
+    s += '<text class="el" x="' + x.toFixed(1) + '" y="' + (y - (lines.length - 1) * 6 + 4).toFixed(1) + '" text-anchor="middle">' + lines.map(function (ln, k) { return '<tspan x="' + x.toFixed(1) + '" dy="' + (k ? 12 : 0) + '">' + esc(ln) + '</tspan>'; }).join('') + '</text>';
+  });
+  return s + '</svg>';
+}
+function netFigure(w, c, hidden, idx) {
+  var P = c.p || [], name = M(); P.forEach(function (p) { name[p[0]] = p[1]; });
+  var types = uniq((c.l || []).map(function (l) { return l[2]; }));
+  var big = P.length > 6;
+  return '<figure class="lx-net" data-wi="' + idx + '"' + (hidden ? ' hidden' : '') + '><figcaption><b><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></b>' + (A[w.author] ? '<span>' + esc(A[w.author].name) + (w.genre ? ' · ' + esc(w.genre) : '') + '</span>' : '') + '</figcaption>' +
+    netSVG(c, 640, big ? 420 : 360, big ? 236 : 220, big ? 168 : 140, 'nt-d', 18, 24) + netSVG(c, 340, big ? 520 : 440, big ? 112 : 106, big ? 206 : 172, 'nt-m', 13, 17) +
+    '<ul class="lx-legend" aria-label="Jelmagyarázat">' + types.map(function (t) { return '<li><svg viewBox="0 0 28 8" aria-hidden="true"><line class="e-' + esc(t) + '" x1="1" y1="4" x2="27" y2="4"/></svg>' + esc(NET_TYPE[t] || t) + '</li>'; }).join('') + '</ul>' +
+    '<div class="lx-net-b"><div><span class="lx-lbl">Szereplők</span><dl class="lx-cast">' + P.map(function (p, i) { return '<div' + (i === 0 ? ' class="hero"' : '') + '><dt>' + esc(p[1]) + '</dt><dd>' + esc(p[2]) + '</dd></div>'; }).join('') + '</dl></div>' +
+    '<div><span class="lx-lbl">Kapcsolatok</span><ul class="lx-rel">' + (c.l || []).map(function (l) { return '<li><svg viewBox="0 0 20 8" aria-hidden="true"><line class="e-' + esc(l[2]) + '" x1="1" y1="4" x2="19" y2="4"/></svg><span><b>' + esc(name[l[0]] || l[0]) + '</b> → <b>' + esc(name[l[1]] || l[1]) + '</b>: ' + esc(l[3]) + '</span></li>'; }).join('') + '</ul></div></div></figure>';
+}
+function netBlock(ws) {
+  var list = ws.filter(function (w) { return charsOf(w.id); }); if (!list.length) return '';
+  var h = list.length > 1 ? '<div class="lx-pick" role="group" aria-label="Válassz művet">' + list.map(function (w, i) { return '<button type="button" class="lx-pk" data-act="chnet" data-i="' + i + '" aria-pressed="' + (i === 0) + '"><i>' + esc(w.title) + '</i></button>'; }).join('') + '</div>' : '';
+  h += list.map(function (w, i) { return netFigure(w, charsOf(w.id), i > 0, i); }).join('');
+  return h + '<p class="lx-note">A szereplők és kapcsolataik a mű alapján, saját összeállításban: csak a mű megértéséhez szükséges fő szereplők. A teljes kép a művek elolvasásával áll össze.</p>';
+}
+/* szerkezet ábrán: a „→” lépésekre bontott szerkezeti leírás folyamatként */
+function structFlow(s) {
+  s = String(s || ''); if (s.indexOf('→') < 0) return inline(s);
+  var pre = '', body = s, m = s.match(/^([^:→]{2,60}):\s*(.+)$/); if (m) { pre = m[1]; body = m[2]; }
+  var steps = body.replace(/\.\s*$/, '').split(/\s*→\s*/).filter(Boolean);
+  if (steps.length < 2) return inline(s);
+  return (pre ? '<span class="lx-sfp">' + inline(pre) + '</span>' : '') + '<ol class="lx-sflow" aria-label="Szerkezet lépésenként">' + steps.map(function (x, i) { return '<li><span class="n" aria-hidden="true">' + (i + 1) + '</span>' + inline(x) + '</li>'; }).join('') + '</ol>';
+}
+/* vers mellé: a hozzá tartozó mű adatlapja elemzési vázlatként */
+function poemWork(p) {
+  var t = norm(p.title).replace(/\s+/g, ' '), au = norm(p.author);
+  return (D.works || []).filter(function (w) { return norm(w.title) === t && (!A[w.author] || norm(A[w.author].name) === au); })[0] || null;
+}
+function poemSketch(w) {
+  if (!w) return '';
+  return '<aside class="lx-pa" aria-label="Elemzési vázlat"><span class="lx-lbl">Elemzési vázlat</span><dl>' +
+    (w.published ? '<div><dt>Keletkezés</dt><dd>' + esc(w.published) + '</dd></div>' : '') + (w.genre ? '<div><dt>Műfaj</dt><dd>' + esc(w.genre) + '</dd></div>' : '') +
+    (w.theme ? '<div><dt>Téma</dt><dd>' + inline(w.theme) + '</dd></div>' : '') + (w.structure ? '<div><dt>Szerkezet</dt><dd>' + structFlow(w.structure) + '</dd></div>' : '') + '</dl>' +
+    ((w.keys || []).length ? '<span class="lx-lbl" style="margin-top:12px">Értelmezési kulcsok</span><ul class="lx-chips">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : '') + '</aside>';
 }
 /* ---------- Lecke: közös tanulási rendszer (LX) ----------
    Egy lecke = egy oldal, három szakaszban: Megértés → Alkalmazás → Ismétlés.
@@ -768,7 +849,7 @@ function lxPeople(au) {
 }
 function lxWorkCard(w) {
   return '<article class="lx-work"><h3><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></h3><p class="lx-wm">' + (w.published ? '<span>' + esc(w.published) + '</span>' : '') + (w.genre ? '<span>' + esc(w.genre) + '</span>' : '') + '</p>' +
-    '<dl>' + (w.theme ? '<dt>Téma</dt><dd>' + inline(w.theme) + '</dd>' : '') + (w.structure ? '<dt>Szerkezet, kompozíció</dt><dd>' + inline(w.structure) + '</dd>' : '') + '</dl>' +
+    '<dl>' + (w.theme ? '<dt>Téma</dt><dd>' + inline(w.theme) + '</dd>' : '') + (w.structure ? '<dt>Szerkezet, kompozíció</dt><dd>' + structFlow(w.structure) + '</dd>' : '') + '</dl>' +
     ((w.keys || []).length ? '<span class="lx-lbl" style="margin-top:14px">Értelmezési kulcsok</span><ul class="lx-chips">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : '') + '</article>';
 }
 function lxWorksBlock(ws) {
@@ -812,6 +893,7 @@ function lxChapters(l) {
     if (ws.length) C.push({ id: 'muvek', ph: 0, step: 0, t: ws.length > 1 ? 'A művek' : 'A mű', sub: 'Művenként: keletkezés, műfaj, téma, szerkezet és értelmezési kulcsok.' });
     if ((l.fullTexts || []).length) C.push({ id: 'versek', ph: 0, step: 0, t: l.fullTexts.length > 1 ? 'A versek szövege' : 'A mű szövege', sub: 'Teljes, közkincs szöveg. Olvasd el, mielőtt az értelmezést nézed.' });
     if ((lit.motifs || []).length || ws.some(function (w) { return w.theme; })) C.push({ id: 'temak', ph: 0, step: 0, t: 'Témák és motívumok', sub: 'Visszatérő képek és gondolatok, amelyekre a dolgozatban építhetsz.' });
+    if (ws.some(function (w) { return charsOf(w.id); })) C.push({ id: 'szereplok', ph: 0, step: 0, t: 'Szereplők és kapcsolatok', sub: 'Ki kicsoda, és hogyan kapcsolódnak egymáshoz? A konfliktusok egy ábrán.' });
     if (lit.interpretation) C.push({ id: 'ertelmezes', ph: 0, step: 0, t: 'Értelmezés', sub: 'A fő értelmezési szempontok, amelyekkel egy művet vagy életművet bemutatsz.' });
   }
   C.push({ id: 'fogalmak', ph: 0, step: 1, t: lit ? 'Fogalmak és eszközök' : 'Fogalmak', sub: lit ? 'A szakkifejezések, amelyekkel pontosan írhatsz a művekről.' : 'A szakkifejezések pontos jelentése: erre épül a lecke.' });
@@ -854,6 +936,7 @@ function lxBody(l, c, C) {
       var th = ws.filter(function (w) { return w.theme; });
       return k + ((lit.motifs || []).length ? '<span class="lx-lbl">Motívumok</span><ul class="lx-chips big">' + lit.motifs.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '') +
         (th.length ? '<h3>A művek témái egy pillantásra</h3><ul class="lx-themes">' + th.map(function (w) { return '<li><span>' + (au.length > 1 && A[w.author] ? esc(A[w.author].name) + ': ' : '') + '<a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></span><span>' + inline(w.theme) + '</span></li>'; }).join('') + '</ul>' : '');
+    case 'szereplok': return k + netBlock(ws);
     case 'ertelmezes': return lxStruct(lit.interpretation, 'leads') + (k ? '<h3>Idézetek, amelyeket érdemes tudni</h3>' + k : '');
     case 'fogalmak': return k + '<dl class="lx-defs">' + (l.concepts || []).map(function (x, i) { return '<div class="concept" id="fog-' + i + '" data-term="' + esc(norm(x.term)) + '"><dt>' + inline(x.term) + '</dt><dd>' + inline(x.def) + '</dd></div>'; }).join('') + '</dl>';
     case 'modszer': return k + lxStruct(l.method, 'steps') + (wr && wr.template && wr.template.length ? '<h3>Szerkezeti sablon</h3><ol class="lx-steps">' + wr.template.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ol>' : '');
@@ -1312,9 +1395,10 @@ function viewSzerzok(p, q) {
     var a = A[w.author];
     var h = '<div class="crumbs"><a href="#/szerzok">Szerzők és művek</a>' + (a ? ' › <a href="#/szerzok/' + esc(a.id) + '">' + esc(a.name) + '</a>' : '') + '</div><h1><i>' + esc(w.title) + '</i></h1>';
     h += '<div class="card"><div class="tablewrap" style="border:0"><table style="min-width:0"><tbody>' +
-      [['Szerző', a ? '<a href="#/szerzok/' + esc(a.id) + '">' + esc(a.name) + '</a>' : esc(w.author)], ['Cím', '<i>' + esc(w.title) + '</i>'], ['Megjelenés', esc(w.published || '–')], ['Műfaj', esc(w.genre || '–')], ['Téma', inline(w.theme || '–')], ['Szerkezet', inline(w.structure || '–')]]
+      [['Szerző', a ? '<a href="#/szerzok/' + esc(a.id) + '">' + esc(a.name) + '</a>' : esc(w.author)], ['Cím', '<i>' + esc(w.title) + '</i>'], ['Megjelenés', esc(w.published || '–')], ['Műfaj', esc(w.genre || '–')], ['Téma', inline(w.theme || '–')], ['Szerkezet', w.structure ? structFlow(w.structure) : '–']]
         .map(function (r) { return '<tr><th scope="row" style="width:32%">' + r[0] + '</th><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
     if (w.keys && w.keys.length) h += '<h2>Értelmezési kulcsok</h2><ul class="prose">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>';
+    if (charsOf(w.id)) h += '<h2>Szereplők és kapcsolatok</h2>' + netFigure(w, charsOf(w.id), false, 0);
     if (w.lessons && w.lessons.length) h += '<p>Leckék: ' + w.lessons.filter(function (x) { return L[x]; }).map(function (x) { return refLink(x); }).join(', ') + '</p>';
     return { title: w.title, html: h };
   }
@@ -1791,6 +1875,7 @@ document.addEventListener('click', function (e) {
     case 'closenav': closeNav(); break;
     case 'theme': S.settings.theme = { auto: 'light', light: 'dark', dark: 'auto' }[S.settings.theme]; save(); applyTheme(); if (parseHash().parts[0] === 'haladas') render(); toast({ auto: 'Téma: a rendszer beállítása szerint', light: 'Téma: világos', dark: 'Téma: sötét' }[S.settings.theme]); break;
     case 'print': try { window.print(); } catch (x) {} break;
+    case 'chnet': var sc0 = el.closest('section') || document, i0 = el.getAttribute('data-i'); $$('.lx-pk', sc0).forEach(function (b) { b.setAttribute('aria-pressed', String(b === el)); }); $$('.lx-net', sc0).forEach(function (f) { f.hidden = f.getAttribute('data-wi') !== i0; }); break;
     case 'lxmap': var mp = el.closest('.lx-map'), op = !mp.classList.contains('open'); mp.classList.toggle('open', op); el.setAttribute('aria-expanded', String(op)); break;
     case 'rcflip':
       var rc = el.closest('.lx-rc'); rc.classList.add('open'); $('.lx-rc-b', rc).hidden = false;
