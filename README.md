@@ -2,7 +2,7 @@
 
 Középszintű érettségi felkészítő egy helyen: **magyar nyelv és irodalom** és **történelem**. Leckék, gyakorlás, az Oktatási Hivatal hivatalos írásbeli feladatsorai, szóbeli tételek és haladáskövetés – Truffle-ihletésű, letisztult felületen.
 
-**Élő oldal:** https://antalneu.github.io/erettsegi/ (GitHub Pages)
+**Élő oldal:** https://antalneu.github.io/magyar-erettsegi-kozepszint/ (GitHub Pages, a `gh-pages` ágról)
 
 ## Felépítés
 
@@ -12,7 +12,7 @@ Középszintű érettségi felkészítő egy helyen: **magyar nyelv és irodalom
 | `magyar/` | magyar nyelv és irodalom tanulóoldal |
 | `tori/` | történelem tanulóoldal |
 
-Ez a tároló a kész, statikus oldalt tartalmazza. A forráskód két külön tárolóban van:
+Ez az ág (`gh-pages`) a kész, statikus oldalt tartalmazza. A forráskód két külön tárolóban van:
 
 - [antalneu/magyar-erettsegi-kozepszint](https://github.com/antalneu/magyar-erettsegi-kozepszint) – magyar oldal, a közös kezdőoldal (`portal/`) és az összefűző szkript (`scripts/build-combined.mjs`)
 - [antalneu/tori-erettsegi](https://github.com/antalneu/tori-erettsegi) – töri oldal
