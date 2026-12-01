@@ -71,12 +71,16 @@ const RANGES = {
   'latin-ext': 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'
 };
 let fontCSS = '';
-for (const [fam, file] of [['Literata', 'literata'], ['Source Sans 3', 'source-sans-3']]) {
-  for (const sub of ['latin', 'latin-ext']) for (const w of ['400-normal', '400-italic', '600-normal', '700-normal']) {
-    const f = P('assets/fonts', `${file}-${sub}-${w}.woff2`); if (!fs.existsSync(f)) continue;
-    const [wt, st] = w.split('-');
-    fontCSS += `@font-face{font-family:"${fam}";font-style:${st};font-weight:${wt};font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
-  }
+// Inter (változó betűvastagság) – felület és címek
+for (const sub of ['latin', 'latin-ext']) for (const st of ['normal', 'italic']) {
+  const f = P('assets/fonts', `inter-${sub}-wght-${st}.woff2`); if (!fs.existsSync(f)) continue;
+  fontCSS += `@font-face{font-family:"Inter";font-style:${st};font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
+}
+// Literata – csak irodalmi szövegekhez (versek, idézetek, mintadolgozatok)
+for (const sub of ['latin', 'latin-ext']) for (const w of ['400-normal', '400-italic', '600-normal']) {
+  const f = P('assets/fonts', `literata-${sub}-${w}.woff2`); if (!fs.existsSync(f)) continue;
+  const [wt, st] = w.split('-');
+  fontCSS += `@font-face{font-family:"Literata";font-style:${st};font-weight:${wt};font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
 }
 const css = fs.readFileSync(P('app/styles.css'), 'utf8');
 const js = fs.readFileSync(P('app/app.js'), 'utf8');

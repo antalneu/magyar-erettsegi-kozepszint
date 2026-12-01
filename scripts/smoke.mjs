@@ -6,7 +6,7 @@ import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+let chromium; try { ({ chromium } = require('/opt/npm-tools/node_modules/playwright')); } catch (e) { ({ chromium } = require('playwright')); }
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'build/site');
 const quick = process.argv.includes('--quick'), shots = process.argv.includes('--shots');
@@ -30,7 +30,7 @@ const badFilter = ['#/erettsegi?topic=zzz', '#/erettsegi?set=99xx&pts=abc', '#/g
 const MIME = { '.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.pdf': 'application/pdf', '.json': 'application/json' };
 const server = http.createServer((req, res) => { const u = decodeURIComponent(req.url.split('?')[0]); const f = path.join(SITE, u === '/' ? 'index.html' : u); if (!f.startsWith(SITE) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res); });
 await new Promise(r => server.listen(0, r)); const URL0 = `http://127.0.0.1:${server.address().port}/`;
-const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const browser = await chromium.launch(fs.existsSync('/usr/bin/google-chrome') ? { executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] } : {});
 
 async function newPage(width, scheme, init) {
   const ctx = await browser.newContext({ viewport: { width, height: 800 }, colorScheme: scheme, deviceScaleFactor: 1 });
@@ -226,7 +226,7 @@ if (!quick) {
   await page.goto('file://' + path.join(ROOT, 'build/erettsegi-kozep-offline.html') + (T0 ? '#/erettsegi/' + T0.id : '#/'));
   await page.waitForSelector('main h1');
   if (T0) { const ok = await page.evaluate(() => [...document.querySelectorAll('.offimg img')].filter(i => !i.closest('details:not([open])')).every(i => i.complete && i.naturalWidth > 0)); if (!ok) F('Offline: a feladatkép nem töltődött be'); }
-  const fontOk = await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('600 16px "Literata"') && document.fonts.check('16px "Source Sans 3"'); }); if (!fontOk) F('Offline: betűtípus nem érhető el');
+  const fontOk = await page.evaluate(async () => { await document.fonts.ready; await Promise.all([document.fonts.load('600 16px "Literata"'), document.fonts.load('16px "Inter"')]); return document.fonts.check('600 16px "Literata"') && document.fonts.check('16px "Inter"'); }); if (!fontOk) F('Offline: betűtípus nem érhető el');
   if (reqs.length) F('Offline: külső kérés: ' + reqs.slice(0, 3).join(', '));
   if (errs.length) F('Offline: hibák ' + errs[0]);
   await ctx.close();
