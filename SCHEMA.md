@@ -152,10 +152,12 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 
 ## 11. Szereplők és kapcsolataik: `data/characters.json`
 ```json
-{"works": {"<mű-id>": {"p": [["azonosító", "Név", "szerep egy mondatban"]], "l": [["honnan", "hová", "csalad|szerelem|konfliktus|szovetseg|hatalom|egyeb", "rövid felirat"]]}}}
+{"works": {"<mű-id>": {"p": [["azonosító", "Név", "szerep egy mondatban", "Rövid név (csak a főhősnél, nem kötelező)"]], "l": [["honnan", "hová", "csalad|szerelem|konfliktus|szovetseg|hatalom|egyeb", "rövid felirat"]]}}}
 ```
-- Az első szereplő a főhős, ő kerül az ábra közepére.
-- A felirat első, pontosvessző előtti része kerül az ábrára, a teljes felirat a listába.
+- Az első szereplő a főhős, ő kerül az ábra (a „buboréktó”) közepére. A 4. elem a főhős rövid neve (pl. „Jancsi”, „Gergely”, legfeljebb 16 karakter): a feliratok ezzel jelzik, hogy a főhős a kapcsolat forrása („Jancsi: legyőzi”).
+- **A felirat mindig a forrásról szól:** „Toldi György → Toldi Miklós: bátyja” (György a bátyja), „Jancsi → óriáskirály: legyőzi” (Jancsi győzi le). Kölcsönös viszonynál (házastársak, szerelmesek, barátok, testvérek…) mindegy az irány.
+- A felirat első, pontosvessző előtti része kerül az ábrára (a kő alá), a teljes felirat a listába.
+- Az ábrán nincs vonal: a főhőssel való kapcsolatot a kő alatti felirat és a gyűrű színe, a két mellékszereplő közti kapcsolatot buborékhíd mutatja.
 - Csak a mű megértéséhez szükséges fő szereplők és biztos kapcsolatok kerülhetnek bele. A validátor ellenőrzi a mű-id-t, a végpontokat és a típusokat.
 
 ## 12. Szerzői portrék: `data/portraits.json`
