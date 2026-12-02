@@ -2,7 +2,9 @@
 
 Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok, szóbeli tételek kidolgozva, ábrákkal.
 
-Élő változat: https://claude.ai/artifact/7J9gxriKE8w5U1qp6MNSWD
+Élő változat (közös oldal a történelemmel, a `gh-pages` ágról): https://antalneu.github.io/magyar-erettsegi-kozepszint/ – a magyar rész: https://antalneu.github.io/magyar-erettsegi-kozepszint/magyar/
+
+Önálló, egyfájlos változat: https://claude.ai/artifact/7J9gxriKE8w5U1qp6MNSWD
 
 ## Mi van benne?
 

@@ -48,6 +48,8 @@
  {
   "id": "sylvester-janos",
   "name": "Sylvester János",
+  "born": "1504 k.",
+  "died": "1552 után",
   "lessons": [
    "ir-regi-magyar"
   ],
@@ -167,6 +169,8 @@
  {
   "id": "catullus",
   "name": "Gaius Valerius Catullus",
+  "born": "Kr. e. 84 k.",
+  "died": "Kr. e. 54 k.",
   "lessons": [
    "ir-antik-biblia"
   ],
