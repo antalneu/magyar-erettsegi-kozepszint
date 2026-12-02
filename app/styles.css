@@ -1699,6 +1699,17 @@ main:has(.lx){max-width:1080px}
 
 /* gyakorlás (aktív ismétlés) csempéi: mályva ikon mindkét oldalon */
 .tile strong .i,a.cardlink .card h3 .i{color:var(--p-mauve)}
+/* szerzői portré (szerzői adatlap és csoportlecke) */
+.lx-port{margin:10px 0 0}
+.lx-port>h2{margin-top:30px}
+.lx-port-k{margin:4px 0 6px}
+.lx-port-lead{font-size:1.0625rem;line-height:1.6;color:var(--ink);margin:6px 0 12px;max-width:var(--text)}
+.lx-motifs{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.lx-motifs li{padding:5px 12px;border-radius:999px;background:var(--p-sand-soft,var(--lx-bg2));color:var(--p-walnut,var(--ink));font-size:.8125rem;line-height:1.35}
+details.lx-pd{margin:10px 0}
+details.lx-pd>summary{font-weight:500}
+details.lx-pd .inner>h4{margin:24px 0 4px;font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+details.lx-pd .inner>h4:first-of-type{margin-top:18px}
 /* LX-END */
 /* UI-SUBJ-BEGIN */
 /* UI – tantárgyi árnyalat: irodalom (meleg: krém, barack, rózsa – a Truffle barackszínű termékpaneljéből) */
@@ -1713,6 +1724,8 @@ main:has(.lx){max-width:1080px}
 /* elsődleges gomb (irodalom: az alap .btn) */
 .btn:not(.secondary):not(.ghost):not(.ok):not(.bad){box-shadow:var(--u-btn-shadow)}
 .btn:not(.secondary):not(.ghost):not(.ok):not(.bad):hover{box-shadow:var(--u-btn-shadow-h)}
+/* a keskenyebb szöveghasáb (prose, lead) a címsorokkal egy vonalban, az oszlop bal szélén kezdődjön – ne középre húzva */
+main>.prose,main>p.lead{margin-left:max(0px,calc((100% - 880px) / 2))!important;margin-right:auto!important}
 /* UI-SUBJ-END */
 /* UI-BEGIN */
 /* =====================================================================

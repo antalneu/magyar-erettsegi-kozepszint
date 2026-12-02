@@ -679,6 +679,33 @@ function samplesBlock(l) {
   var sm = l.samples || []; if (!sm.length) return '';
   return (sm.some(function (x) { return x.kind; }) ? essayDiagram() : '') + sm.map(sampleCard).join('');
 }
+/* ---------- Szerzői portrék (D.portraits) ----------
+   A választható és régi magyar szerzők részletes portréja a követelmény középszintű szempontjai szerint:
+   pályaszakaszok, világlátás, kifejezésmód, motívumok, kiemelt művek, kapcsolódások, szóbeli vázlat. */
+var PORTRAIT_TOPIC = { '2': 'Régi magyar irodalom – 2. témakör, választható szerző', '3': '19–20. századi portrék – 3. témakör, választható szerző', '4': 'Határon túli magyar irodalom – 4. témakör' };
+function portraitOf(aid) { var p = D.portraits || {}; return has(p, aid) ? p[aid] : null; }
+function portraitHTML(a, inLesson) {
+  var P = portraitOf(a.id); if (!P) return '';
+  var H = inLesson ? 'h4' : 'h2', hd = function (t) { return '<' + H + '>' + t + '</' + H + '>'; };
+  var lead2 = function (x) { return '<li><b>' + inline(x[0]) + '</b>' + inline(x[1]) + '</li>'; };
+  var ws = (P.works || []).filter(function (id) { return has(W, id); }).map(function (id) { return W[id]; });
+  var h = '<p class="lx-port-k"><span class="badge">' + esc(PORTRAIT_TOPIC[P.topic] || '') + '</span></p><p class="lx-port-lead">' + inline(P.lead) + '</p>';
+  h += hd('Pályaszakaszok') + lxTl((P.periods || []).map(function (x) { return { y: esc(x[1]), nm: !/^\d/.test(x[1]), t: '<b>' + inline(x[0]) + '.</b> ' + inline(x[2]) }; }));
+  h += hd('Világlátás') + '<ul class="lx-leads">' + (P.worldview || []).map(lead2).join('') + '</ul>';
+  h += hd('Kifejezésmód') + '<ul class="lx-leads">' + (P.style || []).map(lead2).join('') + '</ul>';
+  h += hd('Jellemző motívumok') + '<ul class="lx-motifs">' + (P.motifs || []).map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>';
+  if (ws.length) h += hd('Kiemelt művek') + (inLesson
+    ? '<ul class="lx-themes">' + ws.map(function (w) { return '<li><span><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></span><span>' + inline(w.theme || w.genre || '') + '</span></li>'; }).join('') + '</ul>'
+    : '<div class="lx-works">' + ws.map(lxWorkCard).join('') + '</div>');
+  h += hd('Kapcsolódások') + '<div class="prose"><ul>' + (P.links || []).map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ul></div>';
+  h += hd('Szóbeli felelet vázlata') + '<ol class="lx-steps">' + (P.oral || []).map(function (x) { return '<li class="nl"><span>' + inline(x) + '</span></li>'; }).join('') + '</ol>';
+  return h;
+}
+function lxPortraits(au) {
+  var ps = au.filter(function (a) { return portraitOf(a.id); }); if (!ps.length) return '';
+  return '<h3>Részletes szerzői portrék</h3><p class="lx-note">Pályakép, világlátás, kifejezésmód, kiemelt művek és szóbeli vázlat – nyisd ki azt a szerzőt, akire készülsz.</p>' +
+    ps.map(function (a) { return '<details class="card lx-pd"><summary>' + esc(a.name) + (yrs(a) ? ' <span class="small muted">' + yrs(a) + '</span>' : '') + '</summary><div class="inner">' + portraitHTML(a, true) + '<p class="lx-note"><a href="#/szerzok/' + esc(a.id) + '">' + esc(a.name) + ' adatlapja →</a></p></div></details>'; }).join('');
+}
 /* ---------- Szereplők és kapcsolataik (D.characters) ----------
    Középen a főhős, körülötte a többi szereplő; a vonal színe és mintája a kapcsolat típusa.
    Az ábra mellett mindig ott a szöveges lista is (képernyőolvasó, nyomtatás, gyors ismétlés). */
@@ -972,7 +999,7 @@ function lxBody(l, c, C) {
     case 'attekintes': return '<div class="lx-intro">' + oneMinuteBox(l) + goalsBox(l) + '</div>' + k + lessonStep(l, 0, true);
     case 'kor': return lxEra(l) + '<div class="prose lx-ledewrap">' + md(lit.context) + '</div><p class="lx-note"><a href="#/tananyag/korszakok">Az irodalomtörténeti korszakok áttekintése →</a></p>' + k;
     case 'szerzo':
-      return k + (au.length === 1 ? lxAuthorProfile(au[0]) : lxLife(au) + lxPeople(au)) + (lit.career ? (au.length > 1 ? '<h3>Pályakép</h3>' : '<h3>Életút időrendben</h3>') + lxCareerBlock(l, au.length === 1) : '');
+      return k + (au.length === 1 ? lxAuthorProfile(au[0]) : lxLife(au) + lxPeople(au)) + (lit.career ? (au.length > 1 ? '<h3>Pályakép</h3>' : '<h3>Életút időrendben</h3>') + lxCareerBlock(l, au.length === 1) : '') + lxPortraits(au);
     case 'muvek': return k + lxWorksBlock(ws);
     case 'versek': return k + poemsBlock(l);
     case 'temak':
@@ -1449,7 +1476,8 @@ function viewSzerzok(p, q) {
     var au = has(A, p[0]) ? A[p[0]] : null; if (!au) throw nf('Nincs ilyen szerző az adatbázisban.');
     var ws = (D.works || []).filter(function (x) { return x.author === au.id; });
     var hh = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/szerzok">Szerzők és művek</a></nav><h1>' + esc(au.name) + '</h1><p class="meta">' + (yrs(au) ? '<span class="badge">' + yrs(au) + '</span>' : '') + '</p><div class="prose">' + md(au.summary) + '</div>';
-    if (ws.length) hh += '<h2>Művek adatlapja</h2><ul class="list card">' + ws.map(function (x) { return '<li><a class="rowlink" href="#/szerzok/mu/' + esc(x.id) + '"><span class="t"><i>' + esc(x.title) + '</i></span><span class="r">' + (x.published ? '<span class="badge">' + esc(x.published) + '</span>' : '') + '<span class="badge">' + esc(x.genre || '') + '</span></span></a></li>'; }).join('') + '</ul>';
+    if (portraitOf(au.id)) hh += '<div class="lx-port">' + portraitHTML(au, false) + '</div>';
+    if (ws.length) hh += '<h2>' + (portraitOf(au.id) ? 'Minden mű adatlapja' : 'Művek adatlapja') + '</h2><ul class="list card">' + ws.map(function (x) { return '<li><a class="rowlink" href="#/szerzok/mu/' + esc(x.id) + '"><span class="t"><i>' + esc(x.title) + '</i></span><span class="r">' + (x.published ? '<span class="badge">' + esc(x.published) + '</span>' : '') + '<span class="badge">' + esc(x.genre || '') + '</span></span></a></li>'; }).join('') + '</ul>';
     if (au.lessons && au.lessons.length) hh += '<p>Leckék: ' + au.lessons.filter(function (x) { return L[x]; }).map(function (x) { return refLink(x); }).join(', ') + '</p>';
     return { title: au.name, html: hh };
   }

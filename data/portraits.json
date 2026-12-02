@@ -1,0 +1,585 @@
+{
+ "_note": "Választható és régi magyar szerzők részletes portréja a 2024-es részletes vizsgakövetelmény (2.1 Szerzők, művek: 2–4. témakör) középszintű szempontjai szerint: az életmű néhány jellemzője, néhány mű értelmezése (korstílus, téma, műfaj, kompozíció, motívumok, világlátás), a világlátás és a kifejezésmód sajátosságai, kapcsolódások, szóbeli felelet vázlata. Az évszámokat a magyar Wikipédia szócikkeivel egyeztettük; ahol a keletkezési év nem biztos, nem adunk meg évet.",
+ "authors": {
+  "janus-pannonius": {
+   "topic": "2",
+   "lead": "A magyarországi humanizmus legnagyobb költője, az első név szerint ismert, európai rangú lírikusunk. Latinul írt, de verseiben már ott van a magyar táj, a betegség és a halál személyes tapasztalata.",
+   "periods": [
+    ["Itáliai tanulóévek", "1447–1458", "Nagybátyja, Vitéz János támogatásával Ferrarában, Guarino da Verona iskolájában tanult latinul és görögül, majd Padovában kánonjogot végzett. Csípős, gyakran pajzán epigrammái és dicsőítő költeményei miatt már Itáliában ismert költő volt."],
+    ["Pécsi püspök Mátyás udvarában", "1458–1471", "Hazatérve Mátyás király kancelláriájában dolgozott, 1459-től pécsi püspök. Költészete elmélyül: elégiáiban a betegség, a halálfélelem, a hazai táj és a humanista öntudat jelenik meg (*Pannonia dicsérete*, *Egy dunántúli mandulafáról*)."],
+    ["Összeesküvés és halál", "1471–1472", "Vitéz Jánossal együtt részt vett a Mátyás elleni összeesküvésben. Menekülés közben, a Zágráb melletti Medvevárban halt meg 1472-ben."]
+   ],
+   "worldview": [
+    ["Humanista öntudat", "A költői hírnév és a műveltség a legfőbb érték; büszke arra, hogy a múzsák az ő révén jutnak el Pannóniába."],
+    ["A test és a halál tapasztalata", "A betegség, a mulandóság és a halál utáni lét kérdése személyes, vallomásos hangon szólal meg elégiáiban."],
+    ["Béke és kultúra", "A háborút pusztításként mutatja be, és a békét, a műveltséget állítja szembe vele (*Mars istenhez, békességért*)."]
+   ],
+   "style": [
+    ["Latin nyelv, antik formák", "Epigramma és elégia, disztichonban; antik minták: Martialis, Ovidius, Vergilius."],
+    ["Mitológiai keret", "Az antik istenek és mítoszok hordozzák a személyes mondanivalót."],
+    ["Allegória és csattanó", "Rövid verseiben egyetlen kép vagy fordulat sűríti a jelentést (a korán virágzó mandulafa)."]
+   ],
+   "motifs": ["Pannónia", "mandulafa", "múzsák, Helikon", "betegség", "halál és lélek", "béke"],
+   "works": ["janus-pannonius--pannonia-dicserete", "janus-pannonius--egy-dunantuli-mandulafarol", "janus-pannonius--bucsu-varadtol", "janus-pannonius--mars-istenhez"],
+   "links": [
+    "Vitéz János és Mátyás király udvara: a magyarországi reneszánsz műveltség központja.",
+    "Antik minták: Martialis epigrammái, Ovidius és Tibullus elégiái.",
+    "Utóélet: a 20. században költő-fordítók tolmácsolásában vált közismertté (pl. Csorba Győző válogatásai).",
+    "Párhuzam: Balassi Bálint, az első jelentős magyar nyelvű lírikus."
+   ],
+   "oral": [
+    "Bevezetés: a reneszánsz és a humanizmus Magyarországon, Mátyás udvara.",
+    "Pályakép röviden: Itália (Guarino, Padova), pécsi püspökség, összeesküvés, halál.",
+    "*Pannonia dicsérete*: a humanista öntudat epigrammája – a műveltség útja Itáliából Pannóniába.",
+    "*Egy dunántúli mandulafáról*: allegória – a korán nyíló, a fagytól elpusztuló mandulafa a koraérett költő sorsa.",
+    "Egy elégia (*Búcsú Váradtól* vagy *Mars istenhez, békességért*): személyes hang antik keretben.",
+    "Összegzés: latin nyelvű, de magyar tárgyú, személyes líra – az első európai rangú magyarországi költő."
+   ]
+  },
+  "balassi-balint": {
+   "topic": "2",
+   "lead": "Az első jelentős magyar nyelvű lírikus: a reneszánsz szerelmi, vitézi és istenes költészet megteremtője, a róla elnevezett versszak és az első tudatosan megszerkesztett magyar verseskötet terve az ő nevéhez fűződik.",
+   "periods": [
+    ["Ifjúság és vitézi évek", "1554–1580-as évek", "Zólyomban született főúri családban. Katonaként a végvárakban szolgált, fogságba is esett. Szerelmes lett Losonczy Annába, akit később Júliaként énekelt meg; életét birtokperek és botrányok kísérték."],
+    ["A Júlia-versek és a kötet terve", "1588–1589", "Ekkor írta a Júlia-ciklust, és megtervezte verseinek kötetét, amelyet a szent számok (3 × 33) rendje szerint akart felépíteni."],
+    ["Istenes versek és hősi halál", "1589–1594", "Utolsó éveiben bujdosott, majd újra katonáskodott; istenes verseiben bűnbánat és Istenhez fordulás szól. 1594-ben Esztergom ostrománál halálos sebet kapott."]
+   ],
+   "worldview": [
+    ["Reneszánsz életöröm", "A szerelem, a természet és a vitézi élet szépsége: a földi lét értékeinek felfedezése."],
+    ["Szerelemkultusz", "Júlia a tökéletes, elérhetetlen eszmény; a szerelem egyszerre boldogság és szenvedés (petrarkizmus)."],
+    ["Bűntudat és istenkeresés", "Az istenes versekben a bűnös ember kegyelemért fohászkodik (*Adj már csendességet…*)."]
+   ],
+   "style": [
+    ["Balassi-strófa", "Kilenc rövid sor, aab ccb ddb rímképlettel (6, 6, 7 szótagos sorhármasok); dallamra írt versek."],
+    ["Ciklusba rendezés", "A versek egymásra épülnek, a kötet egésze is jelentést hordoz."],
+    ["Petrarkista képek, latin minták", "Petrarca és a humanista Marullus hatása; halmozott metaforák a kedves dicséretére."]
+   ],
+   "motifs": ["Júlia", "végvári élet", "ló és szablya", "tavaszi természet", "bűn és kegyelem", "bujdosás"],
+   "works": ["balassi-balint--egy-katonaenek", "balassi-balint--hogy-juliara-talala", "balassi-balint--adj-mar-csendesseget", "balassi-balint--szep-magyar-komedia"],
+   "links": [
+    "Minták: Petrarca, Marullus; a magyar virágének hagyománya.",
+    "Követő: Rimay János, Balassi tanítványa és barátja.",
+    "Párhuzam: Janus Pannonius latin nyelvű humanista lírája; Zrínyi Miklós barokk hősi költészete.",
+    "A *Szép magyar komédia* az első magyar nyelvű pásztorjáték."
+   ],
+   "oral": [
+    "Bevezetés: reneszánsz, a magyar nyelvű költészet kezdetei.",
+    "Pályakép: főúri család, végvári élet, szerelmek, bujdosás, hősi halál (Esztergom, 1594).",
+    "Vitézi költészet: *Egy katonaének* – a végvári élet, a természet és a szabadság dicsérete.",
+    "Szerelmi költészet: a Júlia-ciklus, *Hogy Júliára talála…* – a kedves dicsérete, metaforák halmozása.",
+    "Istenes vers: *Adj már csendességet…* – bűnbánat és fohász.",
+    "Forma és összegzés: Balassi-strófa, ciklusszerkezet – a magyar líra megteremtője."
+   ]
+  },
+  "zrinyi-miklos": {
+   "topic": "2",
+   "lead": "Hadvezér, politikus és költő, a magyar barokk legnagyobb alakja: a *Szigeti veszedelem* az első jelentős magyar nyelvű eposz, prózai műveiben pedig a török elleni önvédelem programját fogalmazta meg.",
+   "periods": [
+    ["Neveltetés és hadvezéri pálya", "1620–1640-es évek", "Csáktornyán született horvát–magyar főúri családban; nevelését a király Pázmány Péterre bízta. A török elleni harcokban kitűnt, horvát bán és főkapitány lett."],
+    ["*Adriai tengernek Syrenaia*", "1651", "Bécsben megjelent verseskötete, benne a *Szigeti veszedelem* eposza dédapja, a szigetvári kapitány 1566-os hősi haláláról, és lírai versek."],
+    ["Politikai próza, téli hadjárat, halál", "1650-es évek–1664", "Prózai műveiben (*Vitéz hadnagy*, *Mátyás király életéről való elmélkedések*, *Az török áfium ellen való orvosság*) a nemzeti önerőből való felszabadulást sürgette. 1664 elején sikeres téli hadjáratot vezetett; még abban az évben vadászaton halt meg."]
+   ],
+   "worldview": [
+    ["Barokk gondviselés-hit", "Isten a bűnös nemzetet a törökkel bünteti, de bűnbánat és hősi helytállás után újra kegyelmet ad."],
+    ["Hősi áldozat", "A hős a hazáért és a hitért vállalt halállal nyer örök életet (Zrínyi Miklós, a szigetvári kapitány)."],
+    ["Nemzeti önerő", "A török elleni harcot a magyarságnak saját erejéből, állandó hadsereggel kell megvívnia."]
+   ],
+   "style": [
+    ["Eposzi kellékek", "Segélykérés, tárgymegjelölés (propozíció), isteni beavatkozás, seregszemle, csodás elemek."],
+    ["Verselés", "Négysoros, bokorrímes (aaaa) strófák, felező tizenkettesek; 15 ének."],
+    ["Minták", "Vergilius és Tasso eposzai; barokk pátosz, éles ellentétek."]
+   ],
+   "motifs": ["hősi halál", "isteni gondviselés", "a török mint Isten ostora", "szerelem és hősiesség (Delimán és Cumilla)", "nemzeti önvédelem"],
+   "works": ["zrinyi-miklos--szigeti-veszedelem", "zrinyi-miklos--az-torok-afium-ellen-valo-orvossag"],
+   "links": [
+    "Eposzi előzmények: Homérosz, Vergilius, Tasso (*A megszabadított Jeruzsálem*).",
+    "Történelmi háttér: Szigetvár ostroma (1566).",
+    "Utóélet: Kölcsey *Zrínyi dala* és *Zrínyi második éneke*; a 19. századi nemzeti eposz-hagyomány."
+   ],
+   "oral": [
+    "Bevezetés: a barokk stílus és világkép, a török kor Magyarországon.",
+    "Pályakép: hadvezér-költő, horvát bán, téli hadjárat, halál (1664).",
+    "*Szigeti veszedelem*: tárgy, szerkezet (15 ének), eposzi kellékek; a gondviselés és a hősi áldozat.",
+    "Egy jelenet részletesen: a kirohanás és Zrínyi halála, vagy Delimán és Cumilla története.",
+    "*Az török áfium ellen való orvosság*: a nemzeti önerő programja.",
+    "Összegzés: az első magyar eposz és a hős költő példája."
+   ]
+  },
+  "berzsenyi-daniel": {
+   "topic": "3",
+   "lead": "A magyar klasszicizmus legnagyobb ódaköltője: antik formákban, a romantika felé hajló érzelmességgel írt a nemzet erkölcsi romlásáról, az elmúlásról és a sztoikus nyugalom vágyáról.",
+   "periods": [
+    ["Ifjúság és vidéki magány", "1776–1808", "Egyházashetyén született, Sopronban tanult, majd Sömjénben, később Niklán gazdálkodott. Verseit titokban írta."],
+    ["Felfedezés és a *Versei*", "1808–1816", "Barátja, Kis János révén versei Kazinczy Ferenchez jutottak, aki lelkesen támogatta; 1808-tól leveleztek. 1813-ban megjelent első kötete, 1816-ban bővített kiadása."],
+    ["A kritika és az elhallgatás", "1817–1836", "Kölcsey Ferenc 1817-es szigorú bírálata (*Tudományos Gyűjtemény*) mélyen megsebezte; ezután alig írt verset, tanulmányokban (*Poétai harmonistika*) védte költészetét. Niklán halt meg 1836-ban."]
+   ],
+   "worldview": [
+    ["Erkölcsi nemzetostorozás", "A nemzet hanyatlásának oka az erkölcsi romlás: a régi dicsőség és a jelen romlottsága áll szemben (*A magyarokhoz*)."],
+    ["Horatiusi középszer", "A csendes, szerény élet és a lelki nyugalom eszménye (*Osztályrészem*)."],
+    ["Az elmúlás fájdalma", "Az ifjúság és a szépség elvesztése, az öregedés tudata (*A közelítő tél*, *Levéltöredék barátnémhoz*)."]
+   ],
+   "style": [
+    ["Antik időmérték", "Alkaioszi és aszklepiadészi strófák, ódai emelkedettség."],
+    ["Ellentétek", "Múlt és jelen, ifjúság és öregség, nyár és tél szembeállítása."],
+    ["Erőteljes, festői képek", "Merész metaforák, zengő hangzás, egyéni szóalkotások."]
+   ],
+   "motifs": ["Róma bukása", "romló nemzet", "ősz és tél", "csend és kert", "sors", "Isten"],
+   "works": ["berzsenyi-daniel--a-magyarokhoz", "berzsenyi-daniel--a-kozelito-tel", "berzsenyi-daniel--osztalyreszem", "berzsenyi-daniel--fohaszkodas", "berzsenyi-daniel--levelttoredek-baratnemhoz"],
+   "links": [
+    "Kazinczy Ferenc: levelezés, támogatás, a kötet megjelentetése.",
+    "Kölcsey Ferenc 1817-es kritikája és Kölcsey emlékbeszéde Berzsenyi felett.",
+    "Minta: Horatius ódái. Párhuzam: Kölcsey *Himnusz*a és Vörösmarty *Szózat*a mint nemzeti óda."
+   ],
+   "oral": [
+    "Bevezetés: a klasszicizmus és a felvilágosodás kora Magyarországon.",
+    "Pályakép: vidéki magány, Kazinczy, a *Versei* (1813), Kölcsey kritikája, elhallgatás.",
+    "*A magyarokhoz*: nemzetostorozó óda, erkölcsi romlás, Róma példája.",
+    "*A közelítő tél*: elmúlás, az ifjúság elvesztése, nyár és tél ellentéte.",
+    "*Osztályrészem*: horatiusi középszer, sztoikus nyugalom.",
+    "Összegzés: antik forma és személyes, romantika felé hajló érzés."
+   ]
+  },
+  "kolcsey-ferenc": {
+   "topic": "3",
+   "lead": "Költő, kritikus és szónok, a reformkor eszmei előkészítője: a *Himnusz* szerzője, akinek lírájában a nemzet sorsa bűn és bűnhődés, kétségbeesés és remény feszültségében jelenik meg.",
+   "periods": [
+    ["Tanulóévek és a nyelvújítás", "1790–1815", "Sződemeteren született; a debreceni kollégiumban tanult. Kazinczy köréhez csatlakozott, a nyelvújítás híve lett; Szemere Pállal írta a *Felelet a Mondolatra* című vitairatot (1815)."],
+    ["Csekei évek: költő és kritikus", "1815–1832", "Szatmárcsekén gazdálkodott. Kritikái (Csokonai és Berzsenyi bírálata, 1817) és fő versei ekkor születtek: *Hymnus* (1823), *Vanitatum vanitas* (1823), *Huszt* (1831)."],
+    ["Politikus és szónok", "1832–1838", "Szatmár vármegye követe a pozsonyi országgyűlésen, a reformellenzék szónoka; 1835-ben lemondott. Utolsó éveiben írta a *Parainesis*t és a *Zrínyi második éneké*t. 1838-ban halt meg Szatmárcsekén."]
+   ],
+   "worldview": [
+    ["Nemzeti sorsvallomás", "A magyarság történelmét bűn és bűnhődés, isteni büntetés és kegyelemkérés kereteiben látja (*Himnusz*)."],
+    ["Kétség és remény", "A nemzethalál látomása és a cselekvés parancsa váltakozik (*Zrínyi dala*, *Zrínyi második éneke*, *Huszt*)."],
+    ["Erkölcsi kötelesség", "A haza és az emberiség szolgálata a legfőbb erkölcsi parancs (*Parainesis*)."]
+   ],
+   "style": [
+    ["Klasszicizmusból romantikába", "Fegyelmezett formák, retorikus szerkezet, ugyanakkor szenvedélyes, látomásos hang."],
+    ["Keretes szerkezet és ellentét", "A *Himnusz* fohásszal indul és zárul; a dicső múlt és a szenvedéssel teli jelen áll szemben."],
+    ["Epigrammatikus tömörség", "A *Huszt* rövid, intelmes epigramma; szónoki prózájának mondatai is csiszoltak."]
+   ],
+   "motifs": ["haza", "Isten büntetése és kegyelme", "zivataros századok", "romok", "Zrínyi alakja", "tett és munka"],
+   "works": ["kolcsey-ferenc--himnusz", "kolcsey-ferenc--huszt", "kolcsey-ferenc--vanitatum-vanitas", "kolcsey-ferenc--zrinyi-dala", "kolcsey-ferenc--zrinyi-masodik-eneke", "kolcsey-ferenc--parainesis"],
+   "links": [
+    "Kazinczy és a nyelvújítás; Berzsenyi-kritika (1817).",
+    "Párhuzam: Vörösmarty *Szózat*a (1836), a *Himnusz* párverse.",
+    "Utóélet: Erkel Ferenc 1844-es zenéje révén a *Himnusz* nemzeti himnusz lett."
+   ],
+   "oral": [
+    "Bevezetés: a reformkor kezdete, nyelvújítás, nemzeti eszmék.",
+    "Pályakép: Debrecen, Kazinczy köre, Szatmárcseke, országgyűlési követség.",
+    "*Himnusz*: műfaj, keretes szerkezet, bűn és bűnhődés, történelmi képek.",
+    "*Huszt* vagy *Zrínyi második éneke*: kétség és cselekvés, a nemzethalál látomása.",
+    "*Parainesis*: a hazafiság és az emberiesség erkölcse.",
+    "Összegzés: a nemzeti líra és a közéleti költő mintája."
+   ]
+  },
+  "juhasz-gyula": {
+   "topic": "3",
+   "lead": "Az első Nyugat-nemzedék szegedi költője: impresszionista tájversekben és elégikus szerelmi lírában fogalmazta meg a vidéki élet magányát, a múló idő fájdalmát és a magyar valóság sivárságát.",
+   "periods": [
+    ["Indulás, *A Holnap*", "1900-as évek", "Szegeden született; Budapesten bölcsészként Babits és Kosztolányi barátja lett. Tanárként Máramarosszigeten, majd Nagyváradon tanított, ahol *A Holnap* antológia egyik alapítója volt."],
+    ["Az Anna-szerelem és a vidéki évek", "1908–1910-es évek", "Nagyváradon megismerte Sárvári Anna színésznőt; a reménytelen szerelemből születtek az Anna-versek (az első 1908-ban). Szakolcai és makói tanárévei magánya, a vidéki „számkivetettség” lett verseinek alaphangja."],
+    ["Szeged, betegség, halál", "1910-es évek–1937", "Szegeden újságíróként és költőként élt; idegbaja egyre súlyosabb lett. 1937-ben Szegeden önkezével vetett véget életének."]
+   ],
+   "worldview": [
+    ["Magány és elvágyódás", "A vidéki élet szürkesége, a kiúttalanság érzése, az elszalasztott lehetőségek fájdalma."],
+    ["Az emlékezés szerelme", "Anna alakja az idő múlásával egyre inkább emlékké, az elérhetetlen szépség jelképévé válik (*Milyen volt…*, *Anna örök*)."],
+    ["Táj és társadalom", "Az alföldi táj szépsége mögött a szegénység és a magyar sors sivársága (*Magyar táj, magyar ecsettel*)."]
+   ],
+   "style": [
+    ["Impresszionista hangulatfestés", "Színek, fények, csend; a táj a lelkiállapot tükre (*Tiszai csönd*)."],
+    ["Szonett és dal", "Kötött formák, zeneiség, finom rímek."],
+    ["Elégikus hangnem", "Lemondó, szelíd melankólia, visszafogott pátosz."]
+   ],
+   "motifs": ["Tisza", "alföldi táj", "csönd", "Anna", "alkony és ősz", "magány"],
+   "works": ["juhasz-gyula--tiszai-csond", "juhasz-gyula--milyen-volt", "juhasz-gyula--anna-orok", "juhasz-gyula--magyar-taj-magyar-ecsettel"],
+   "links": [
+    "A Nyugat első nemzedéke: Babits, Kosztolányi; Ady és *A Holnap* köre.",
+    "Párhuzam: Tóth Árpád elégikus lírája; Ady Léda-versei mint ellenpélda a szerelmi lírában.",
+    "A szegedi irodalmi hagyomány meghatározó alakja."
+   ],
+   "oral": [
+    "Bevezetés: a Nyugat és a századforduló modern lírája (impresszionizmus, szimbolizmus).",
+    "Pályakép: Szeged, vidéki tanárévek, *A Holnap*, Anna-szerelem, tragikus halál.",
+    "*Tiszai csönd*: impresszionista tájvers – a csend és a magány.",
+    "Az Anna-versek: *Milyen volt…*, *Anna örök* – az emlékezés és az idő.",
+    "*Magyar táj, magyar ecsettel*: a táj mint a magyar valóság képe.",
+    "Összegzés: elégikus hang, a vidék és az emlékezés költője."
+   ]
+  },
+  "toth-arpad": {
+   "topic": "3",
+   "lead": "Az első Nyugat-nemzedék elégikus költője: zenei, gazdag rímű verseiben a betegség és a magány árnyékában a szépség rövid pillanatait örökítette meg. Kiváló műfordító volt.",
+   "periods": [
+    ["Arad, Debrecen, indulás", "1886–1913", "Aradon született, Debrecenben nőtt fel; apja Tóth András szobrász. Budapesten bölcsészkarra járt, de anyagi okokból abbahagyta; a *Nyugat* munkatársa lett. Első kötete: *Hajnali szerenád* (1913)."],
+    ["Betegség és költői kiteljesedés", "1913–1922", "Tüdőbaja egyre súlyosabb lett, a Tátrában gyógyíttatta magát. A háború éveiben a fájdalom és a béke vágya szólalt meg verseiben; kötete: *Az öröm illan* (1922)."],
+    ["Kései versek és fordítások", "1923–1928", "A *Körúti hajnal* és a *Lélektől lélekig* (1923) a kései pálya csúcsai. Babitscsal és Szabó Lőrinccel lefordította Baudelaire *A romlás virágai* című kötetét (1923). 1928-ban halt meg Budapesten."]
+   ],
+   "worldview": [
+    ["Melankólia és világfájdalom", "A beteg ember elszigeteltsége, a halál közelsége."],
+    ["A pillanat szépsége", "A boldogság csak röpke pillanat, amelyet a vers megőriz (*Esti sugárkoszorú*, *Körúti hajnal*)."],
+    ["Elidegenedés", "A lelkek közötti áthidalhatatlan távolság (*Lélektől lélekig*)."]
+   ],
+   "style": [
+    ["Zeneiség és rím", "Hosszú, lassú sorok, gazdag, csengő rímek, zárt strófák."],
+    ["Impresszionizmus", "Színek, fények, szinesztéziák: a látvány hangulattá válik."],
+    ["Szelíd elégikus hang", "Halk, önironikus, visszafogott beszédmód."]
+   ],
+   "motifs": ["alkony", "hajnal", "fény", "betegség", "magány", "a pillanat öröme"],
+   "works": ["toth-arpad--esti-sugarkoszoru", "toth-arpad--elegia-egy-rekettyebokorhoz", "toth-arpad--isten-olto-kese", "toth-arpad--koruti-hajnal", "toth-arpad--lelektol-lelekig"],
+   "links": [
+    "A Nyugat első nemzedéke: Babits, Kosztolányi, Juhász Gyula.",
+    "Műfordítás: Baudelaire, Keats, Shelley, Oscar Wilde (*A readingi fegyház balladája*).",
+    "Párhuzam: Juhász Gyula elégikus tájlírája."
+   ],
+   "oral": [
+    "Bevezetés: a Nyugat első nemzedéke, impresszionizmus a lírában.",
+    "Pályakép: Debrecen, Nyugat, betegség, műfordítások.",
+    "*Esti sugárkoszorú*: a pillanatnyi boldogság és a szerelem.",
+    "*Körúti hajnal*: a városi hajnal szépsége és a fordulat a hétköznapok felé.",
+    "*Lélektől lélekig*: elidegenedés, magány.",
+    "Összegzés: zenei, elégikus líra, a szépség és a betegség feszültsége."
+   ]
+  },
+  "szabo-lorinc": {
+   "topic": "3",
+   "lead": "A Nyugat második nemzedékének kiemelkedő költője: a modern ember magányát, az én és a világ viszonyát elemző, „gondolkodó” líra mestere; életművét a *Tücsökzene* és *A huszonhatodik év* koronázza.",
+   "periods": [
+    ["Indulás Babits mellett", "1920-as évek", "Miskolcon született; Budapesten Babits tanítványa és munkatársa lett. Első kötete a *Föld, Erdő, Isten* (1922), majd expresszionista hatású kötetek következtek (*Kalibán!*, 1923)."],
+    ["A *Te meg a világ* fordulata", "1930-as évek", "A *Te meg a világ* (1932) intellektuális, elemző lírája a független, magányos én programja; ebből a korszakból való a *Semmiért egészen*. Később: *Különbéke* (1936), *Harc az ünnepért* (1938)."],
+    ["Számvetés a háború után", "1945–1957", "A háború után mellőzték, műfordításból élt. Kései főművei: a *Tücsökzene* (1947) lírai önéletrajza és *A huszonhatodik év* (1957) szonettciklusa Vékesné Korzáti Erzsébet emlékére. 1957-ben halt meg."]
+   ],
+   "worldview": [
+    ["Individualizmus", "A független, mindenkitől elkülönülő én eszménye; a társadalom és a közösség iránti bizalmatlanság."],
+    ["A szerelem ellentmondásai", "A szerelem birtoklás és önfeladás; a *Semmiért egészen* ezt a zsarnoki igényt mondja ki és leplezi le."],
+    ["Emlékezés és számvetés", "A kései művekben az életút és a veszteség feldolgozása (*Tücsökzene*, *A huszonhatodik év*)."]
+   ],
+   "style": [
+    ["Gondolati, elemző líra", "Logikus, érvelő gondolatmenet; a vers mint gondolkodási folyamat."],
+    ["Köznyelv és áthajlás", "Hosszú, áthajló mondatok, köznapi szavak, beszédszerű ritmus."],
+    ["Ciklusok", "Verssorozatok és szonettciklus: a részek együtt adnak teljes képet."]
+   ],
+   "motifs": ["én és világ", "magány", "szerelem", "emlékezés", "tücsök", "szonett"],
+   "works": ["szabo-lorinc--te-meg-a-vilag", "szabo-lorinc--semmiert-egeszen", "szabo-lorinc--tucsokzene", "szabo-lorinc--a-huszonhatodik-ev", "szabo-lorinc--mozart-hallgatasa-kozben"],
+   "links": [
+    "Mester és pályatárs: Babits Mihály; a Nyugat második nemzedéke (József Attila, Illyés Gyula, Radnóti Miklós).",
+    "Műfordítás: Baudelaire (*A romlás virágai*, Babitscsal és Tóth Árpáddal), Shakespeare szonettjei.",
+    "Párhuzam: József Attila és Szabó Lőrinc eltérő válasza a modern ember elidegenedésére."
+   ],
+   "oral": [
+    "Bevezetés: a Nyugat második nemzedéke, az intellektuális líra.",
+    "Pályakép: Babits mellett, a *Te meg a világ* fordulata, háború utáni mellőzés.",
+    "*Te meg a világ* / *Semmiért egészen*: individualizmus, a szerelem mint önfeladás követelése.",
+    "*Tücsökzene*: lírai önéletrajz, emlékezés.",
+    "*A huszonhatodik év*: szonettciklus, gyász és számvetés.",
+    "Összegzés: a gondolkodó, elemző líra mestere."
+   ]
+  },
+  "radnoti-miklos": {
+   "topic": "3",
+   "lead": "A 20. századi magyar líra egyik legnagyobb alakja: a fasizmus és a háború korában a szerelem, a béke és a humanista értékek hűségét fogalmazta meg; utolsó verseit a halálba vezető erőltetett menetben írta.",
+   "periods": [
+    ["Indulás", "1930–1935", "Budapesten született; Szegeden tanult bölcsészként. Első kötete a *Pogány köszöntő* (1930); avantgárd, expresszionista hang, szabad vers. 1935-ben feleségül vette Gyarmati Fannit."],
+    ["A fenyegetettség évei", "1936–1940", "*Járkálj csak, halálraítélt!* (1936), *Meredek út* (1938): a halál előérzete, a költő mint tanú; 1938-tól írja eclogáit."],
+    ["Munkaszolgálat és halál", "1940–1944", "Többször behívták munkaszolgálatra. 1944-ben a bori táborban és az onnan induló erőltetett menetben írta utolsó verseit (bori notesz). 1944 novemberében Abdánál megölték; posztumusz kötete, a *Tajtékos ég* 1946-ban jelent meg."]
+   ],
+   "worldview": [
+    ["Humanista értékhűség", "A barbársággal szemben a szerelem, a béke, a kultúra és az ember méltósága a mérték."],
+    ["Idill és pusztulás", "A béke, a táj és a szerelem idillje és a háború valósága áll szemben (eclogák)."],
+    ["Szerelem mint erő", "Fanni alakja a túlélés és a hazatérés reménye (*Levél a hitveshez*)."]
+   ],
+   "style": [
+    ["Klasszikus formák", "Ecloga, hexameter, disztichon; vergiliusi hagyomány."],
+    ["Dátum és hely", "A versek alatt pontos keltezés: a vers dokumentum és tanúságtétel."],
+    ["Dialógus és leltár", "Párbeszédes eclogák, a haza és a táj leltárszerű számbavétele (*Nem tudhatom…*)."]
+   ],
+   "motifs": ["Fanni", "haza és táj", "halál", "menetelés", "hazatérés", "képeslap (Razglednica)"],
+   "works": ["radnoti-miklos--nem-tudhatom", "radnoti-miklos--hetedik-ecloga", "radnoti-miklos--level-a-hitveshez", "radnoti-miklos--eroltetett-menet", "radnoti-miklos--razglednicak"],
+   "links": [
+    "Antik minta: Vergilius eclogái – a polgárháborútól fenyegetett pásztori idillben Radnóti a saját korára ismert.",
+    "Kortársak: József Attila, Szabó Lőrinc; a holokauszt irodalma.",
+    "Párhuzam: Pilinszky János láger-versei."
+   ],
+   "oral": [
+    "Bevezetés: a második világháború és a holokauszt a magyar lírában.",
+    "Pályakép: indulás, Fanni, a fenyegetettség kötetei, munkaszolgálat, Bor, Abda.",
+    "*Nem tudhatom…*: a haza fogalma, madártávlat és bombázó nézőpont.",
+    "*Hetedik ecloga* vagy *Levél a hitveshez*: idill és valóság, a szerelem mint erő.",
+    "*Razglednicák* / *Erőltetett menet*: tanúságtétel, töredezettség.",
+    "Összegzés: klasszikus forma és embertelen kor – a humanizmus költője."
+   ]
+  },
+  "illyes-gyula": {
+   "topic": "3",
+   "lead": "A népi írók legjelentősebb költője és prózaírója: a pusztai cselédség sorsától a zsarnokság természetrajzáig a nemzet és a szabadság felelős költője.",
+   "periods": [
+    ["Puszta és Párizs", "1902–1926", "Felsőrácegrespusztán született uradalmi cselédcsaládban. 1922 és 1926 között Párizsban élt, ahol megismerte az avantgárd mozgalmakat."],
+    ["Népi író, *Nyugat*, *Magyar Csillag*", "1926–1944", "Hazatérve a *Nyugat* munkatársa és a népi írók mozgalmának vezéralakja lett. *Puszták népe* (1936): szociográfia a pusztai cselédségről. Babits halála után a *Magyar Csillag* szerkesztője (1941–1944)."],
+    ["A zsarnokság ellen, kései pálya", "1945–1983", "Az *Egy mondat a zsarnokságról* 1950 körül készült, 1956-ban jelent meg. *Bartók* (1955); drámák és esszék (*Kháron ladikján*, 1969). 1983-ban halt meg."]
+   ],
+   "worldview": [
+    ["Közösségi felelősség", "A költő a népért és a nemzetért felelős; a parasztság felemelése és a nemzeti megmaradás a feladat."],
+    ["Szabadság és zsarnokság", "A zsarnokság mindent átható, az emberi lelket is megmérgező rendszer (*Egy mondat a zsarnokságról*)."],
+    ["Igazságkimondás", "A művészetnek a fájdalmas igazságot kell kimondania (*Bartók*)."]
+   ],
+   "style": [
+    ["Tárgyias, értelmező líra", "Világos, racionális beszédmód, klasszicizáló tisztaság."],
+    ["Felsorolás és halmozás", "Az *Egy mondat a zsarnokságról* egyetlen hatalmas, halmozó mondat."],
+    ["Szociografikus pontosság", "A valóság tényszerű, mégis költői bemutatása (*Puszták népe*)."]
+   ],
+   "motifs": ["puszta", "cselédsors", "zsarnokság", "Bartók zenéje", "haza", "szabadság"],
+   "works": ["illyes-gyula--pusztak-nepe", "illyes-gyula--egy-mondat-a-zsarnoksagrol", "illyes-gyula--bartok"],
+   "links": [
+    "A népi írók mozgalma; a Nyugat második nemzedéke (Szabó Lőrinc, József Attila, Radnóti).",
+    "Párhuzam: Petőfi forradalmi költészete; Bartók és Kodály népzenei hagyománya.",
+    "Utóélet: az *Egy mondat a zsarnokságról* 1956 egyik szimbolikus szövege."
+   ],
+   "oral": [
+    "Bevezetés: a népi írók és a szociográfia, a két világháború közötti Magyarország.",
+    "Pályakép: puszta, Párizs, népi író, *Magyar Csillag*, kései pálya.",
+    "*Puszták népe*: a pusztai cselédség világa, szociográfia és vallomás.",
+    "*Egy mondat a zsarnokságról*: a zsarnokság természetrajza, halmozás, egyetlen mondat.",
+    "*Bartók*: művészet és igazság, disszonancia.",
+    "Összegzés: a felelős, közösségi költő."
+   ]
+  },
+  "nagy-laszlo": {
+   "topic": "3",
+   "lead": "A 20. század második felének látomásos költője: a népköltészetből és a bartóki hagyományból táplálkozó, mitikus-szürreális lírájában a szerelem, a szépség és az emberség megmentéséért küzd.",
+   "periods": [
+    ["Iszkáz és az indulás", "1925–1949", "Felsőiszkázon született parasztcsaládban; grafikusnak készült, az Iparművészeti Főiskolán kezdett tanulni, majd költőként indult."],
+    ["Bulgária és a nehéz évek", "1949–1956", "1949 és 1951 között Bulgáriában élt, bolgár népköltészetet fordított. Az ötvenes években kiábrándult a hivatalos optimizmusból, évekig főként műfordításból élt."],
+    ["A nagy versek kora", "1957–1978", "*Ki viszi át a Szerelmet* (1957), *Menyegző* (1964), *Himnusz minden időben* (1965); Kossuth-díj (1966). Felesége Szécsi Margit költő. 1978-ban halt meg Budapesten."]
+   ],
+   "worldview": [
+    ["Értékmentés", "A szerelem, a szépség és az emberség megőrzése a pusztulással és a közönnyel szemben."],
+    ["Mitikus-archaikus világ", "A népi kultúra és a mítoszok világa az emberi lét örök kérdéseinek kerete."],
+    ["Drámai létszemlélet", "Az élet harc, áldozat és ünnep egyszerre (*Menyegző*)."]
+   ],
+   "style": [
+    ["Látomásos metaforák", "Szürreális, merész képek, sűrű képzettársítások."],
+    ["Népköltészeti hagyomány", "Népdal, népballada, siratók és ráolvasók formái."],
+    ["Ismétlés és kérdés", "Litániaszerű ismétlés, a kérdés mint szerkezeti elv (*Ki viszi át a Szerelmet*)."]
+   ],
+   "motifs": ["Szerelem", "tűz", "ló, csikó", "menyegző", "nap", "áldozat"],
+   "works": ["nagy-laszlo--ki-viszi-at-a-szerelmet", "nagy-laszlo--menyegzo", "nagy-laszlo--himnusz-minden-idoben"],
+   "links": [
+    "Hagyomány: Bartók Béla és a népköltészet; Ady látomásos lírája.",
+    "Kortársak: Juhász Ferenc, Pilinszky János, Weöres Sándor.",
+    "Utóélet: Kányádi Sándor népköltészeti ihletésű lírája."
+   ],
+   "oral": [
+    "Bevezetés: a 20. század második fele, a népi és a modern hagyomány találkozása.",
+    "Pályakép: Iszkáz, grafika, Bulgária, a nagy versek.",
+    "*Ki viszi át a Szerelmet*: ars poetica, a költő felelőssége, kérdésszerkezet.",
+    "*Menyegző*: poéma, mitikus ünnep és pusztulás.",
+    "*Himnusz minden időben*: litánia, látomásos metaforák.",
+    "Összegzés: látomás és népi hagyomány – az értékmentés költője."
+   ]
+  },
+  "pilinszky-janos": {
+   "topic": "3",
+   "lead": "A 20. század második felének egyik legnagyobb magyar költője: katolikus, szakrális-tragikus költészetében a lágerek botránya a modern ember alapélménye, a szenvedést a passió távlatában szemléli.",
+   "periods": [
+    ["Indulás és a láger élménye", "1940-es évek", "Budapesten született. 1944 végén katonaként Németországba került, ahol Harbachban és más táborokban látta a lágerek foglyait – ez lett költészete alapélménye. Első kötete: *Trapéz és korlát* (1946)."],
+    ["*Harmadnapon* és a hallgatás", "1950-es évek", "1951 és 1956 között nem publikálhatott. A *Harmadnapon* (1959) kötet hozta meg az elismerést: *Apokrif*, *Harbach 1944*, *Ravensbrücki passió*, *Négysoros*."],
+    ["Kései pálya", "1960–1981", "*Nagyvárosi ikonok* (1970), *Szálkák* (1972), *Végkifejlet* (1974), *Kráter* (1975); színpadi művek, prózai jegyzetek. Kossuth-díj (1980); 1981-ben halt meg."]
+   ],
+   "worldview": [
+    ["A lágerek botránya", "A 20. század szenvedése mindenkit érint; a költő tanúként szembesül vele (*Harbach 1944*)."],
+    ["Passió és megváltás", "A szenvedés Krisztus passiójának távlatában nyer értelmet; a feltámadás reménye (*Harmadnapon*)."],
+    ["Magány", "A végletes, egyetemes emberi magány és a kommunikáció nehézsége (*Négysoros*, *Apokrif*)."]
+   ],
+   "style": [
+    ["Végletes tömörség", "Kevés szó, kopár, hiányos mondatok, nagy csend a szavak körül."],
+    ["Tárgyias képek", "Egyszerű tárgyak és mozdulatok kimerevítése, amelyek szakrális jelentést kapnak."],
+    ["Bibliai utalások", "A tékozló fiú, a passió, a feltámadás mint értelmezési keret."]
+   ],
+   "motifs": ["láger", "passió", "szeg és vér", "magány", "hazatérés", "harmadnap"],
+   "works": ["pilinszky-janos--apokrif", "pilinszky-janos--harbach-1944", "pilinszky-janos--ravensbrucki-passio", "pilinszky-janos--negysoros"],
+   "links": [
+    "Hagyomány: a Biblia, Dosztojevszkij, Simone Weil gondolkodása.",
+    "Párhuzam: Radnóti Miklós láger-versei; Weöres Sándor és Nagy László, a második félszázad nagy lírikusai.",
+    "Utóélet: angol fordítója Ted Hughes volt; a holokauszt-irodalom egyik legfontosabb költője."
+   ],
+   "oral": [
+    "Bevezetés: a holokauszt és a háború tapasztalata a 20. század második felének lírájában.",
+    "Pályakép: láger-élmény, *Trapéz és korlát*, hallgatás, *Harmadnapon*, kései kötetek.",
+    "*Harbach 1944*: a menetelő foglyok látomása, a költő mint tanú.",
+    "*Apokrif*: a tékozló fiú újraírása, apokaliptikus magány.",
+    "*Négysoros* vagy *Ravensbrücki passió*: tömörség, passió, kimerevített pillanat.",
+    "Összegzés: szakrális-tragikus líra, a 20. század szenvedésének költője."
+   ]
+  },
+  "weores-sandor": {
+   "topic": "3",
+   "lead": "A formák és a hangzás legnagyobb virtuóza a 20. századi magyar lírában: a játékos gyermekversektől a mitikus és filozófiai költeményekig, a „teljesség” keresésének költője.",
+   "periods": [
+    ["Csönge és a korai tehetség", "1913–1930-as évek", "Szombathelyen született, Csöngén nőtt fel; kamaszként Babits figyelt fel rá, fiatalon publikált a *Nyugat*ban. Pécsett tanult; doktori értekezése: *A vers születése* (1939)."],
+    ["*A teljesség felé*", "1940-es évek", "*A teljesség felé* (1945) elmélkedései a személyiségen túli egység keresését fogalmazzák meg; nagy formajátékok és mitikus versek."],
+    ["Gyermekversek és nagy kötetek", "1950–1989", "Az ötvenes években mellőzték; gyermekversei (*Bóbita*, 1955) tették közismertté. *Tűzkút* (1964), *Psyché* (1972). Felesége Károlyi Amy költő. 1989-ben halt meg."]
+   ],
+   "worldview": [
+    ["A teljesség keresése", "Az én korlátain túli egység, a mindenséggel való összhang; keleti filozófiák hatása."],
+    ["Játék és mítosz", "A világ játék és rítus is: a gyermeki játékosság és a mitikus komolyság összefér."],
+    ["Személytelenség", "A költő sokféle hangon, szerepekben szólal meg (*Psyché*)."]
+   ],
+   "style": [
+    ["Zeneiség és ritmus", "Ritmusbravúrok, hangutánzás, hangfestés; a vers mint zene."],
+    ["Formajáték", "A népdaltól az időmértékes formákig minden versforma; nyelvi kísérletek."],
+    ["Szerepvers és álarc", "A *Psyché* egy kitalált 19. századi költőnő életműve."]
+   ],
+   "motifs": ["játék", "gyermek", "zene", "mitológia", "ritmus", "teljesség"],
+   "works": ["weores-sandor--bobita", "weores-sandor--a-teljesseg-fele", "weores-sandor--psyche"],
+   "links": [
+    "Mester: Babits Mihály; barát és szellemi társ: Hamvas Béla.",
+    "Kortársak: Pilinszky János, Nagy László.",
+    "Utóélet: gyermekversei a magyar gyerekkultúra klasszikusai."
+   ],
+   "oral": [
+    "Bevezetés: a 20. század második felének lírája, formai sokszínűség.",
+    "Pályakép: Csönge, Babits, Pécs, *A teljesség felé*, mellőzés, gyermekversek.",
+    "*Bóbita* és a gyermekversek: ritmus, hangzás, játék.",
+    "*A teljesség felé*: a személyiségen túli egység keresése.",
+    "*Psyché*: szerepvers, irodalmi álarc, nyelvi bravúr.",
+    "Összegzés: a formák virtuóza és a teljesség keresője."
+   ]
+  },
+  "aprily-lajos": {
+   "topic": "4",
+   "lead": "Az erdélyi magyar líra klasszicizáló, természetközeli költője: elégiáiban és balladáiban a táj, az emlékezés és az erkölcsi tisztaság szól; az *Erdélyi Helikon* első szerkesztője.",
+   "periods": [
+    ["Erdélyi ifjúság és tanárévek", "1887–1920-as évek", "Brassóban született (eredeti neve Jékely Lajos), Parajdon és Kolozsvárott nőtt fel. A kolozsvári egyetemen végzett, Nagyenyeden a Bethlen Kollégium tanára lett. Első kötete: *Falusi elégia* (Kolozsvár, 1921)."],
+    ["Kolozsvár és az *Erdélyi Helikon*", "1924–1929", "Kolozsvárott irodalmi lapot szerkesztett, 1928-tól az *Erdélyi Helikon* szerkesztője volt, részt vett a marosvécsi írótalálkozókon."],
+    ["Budapest és Visegrád", "1929–1967", "1929 őszén Magyarországra költözött, Budapesten tanított. Nyugdíjba vonulva Visegrád mellett, Szentgyörgypusztán élt. *Az aranymosó balladája* (1934); kiváló műfordító. 1967-ben halt meg."]
+   ],
+   "worldview": [
+    ["Ember és természet", "A természet a nyugalom, a tisztaság és az erkölcsi mérték forrása."],
+    ["Emlékezés és honvágy", "A szülőföld, Erdély emléke elégikus hangon."],
+    ["Erkölcsi tartás", "Csendes, méltóságteljes helytállás a nehéz időkben."]
+   ],
+   "style": [
+    ["Klasszikus formafegyelem", "Zárt, csiszolt versformák, szonett, ballada, elégia."],
+    ["Impresszionista tájkép", "Finom színek, hangok, évszakok; a táj lelki tükör."],
+    ["Balladás sűrítés", "Drámai, kihagyásos történetmondás (*Az aranymosó balladája*)."]
+   ],
+   "motifs": ["erdélyi táj", "havasok", "tavasz", "temető és emlékezés", "aranymosó", "honvágy"],
+   "works": ["aprily-lajos--falusi-elegia", "aprily-lajos--tavasz-a-hazsongardi-temetoben", "aprily-lajos--az-aranymoso-balladaja"],
+   "links": [
+    "Az *Erdélyi Helikon* köre: Reményik Sándor, Dsida Jenő, Tamási Áron.",
+    "Párhuzam: a Nyugat első nemzedékének impresszionista lírája.",
+    "Fia, Jékely Zoltán is költő lett."
+   ],
+   "oral": [
+    "Bevezetés: az erdélyi magyar irodalom a két világháború között, transzszilvanizmus.",
+    "Pályakép: Brassó, Nagyenyed, Kolozsvár, *Erdélyi Helikon*, Visegrád.",
+    "*Falusi elégia*: a táj és az emlékezés.",
+    "*Tavasz a házsongárdi temetőben*: élet és halál, megújulás.",
+    "*Az aranymosó balladája*: ballada, sűrítés, sors.",
+    "Összegzés: klasszikus forma, természet és erkölcsi tartás."
+   ]
+  },
+  "dsida-jeno": {
+   "topic": "4",
+   "lead": "Az erdélyi magyar líra rendkívüli formaművésze: a halálközelség, a keresztény hit és az életöröm költője, aki harmincegy évesen halt meg.",
+   "periods": [
+    ["Szatmár és Kolozsvár", "1907–1928", "Szatmárnémetiben született; Kolozsvárott élt, újságíróként dolgozott. Első kötete: *Leselkedő magány* (1928)."],
+    ["*Nagycsütörtök*", "1928–1933", "A *Nagycsütörtök* (1933) a halálközelség és a passió költészete; szívbetegsége egész életét meghatározta."],
+    ["Utolsó évek", "1933–1938", "1937-ben feleségül vette Imbery Melindát. 1938-ban Kolozsvárott halt meg; posztumusz kötete az *Angyalok citeráján* (1938). A Házsongárdi temetőben nyugszik."]
+   ],
+   "worldview": [
+    ["A halál közelsége", "A betegség és a halál tudata, ugyanakkor az élet szépségének ünneplése."],
+    ["Hit és passió", "Keresztény hit, a szenvedés Krisztus passiójának tükrében (*Nagycsütörtök*)."],
+    ["Nemzeti hűség", "A kisebbségi sors és a magyarsághoz való ragaszkodás (*Psalmus Hungaricus*)."]
+   ],
+   "style": [
+    ["Virtuóz formakezelés", "Bravúros rímek, zeneiség, kötött és szabad formák váltakozása."],
+    ["Liturgikus elemek", "Zsoltár, ima, egyházi szövegek formái."],
+    ["Játékosság", "Könnyed, derűs hang a komoly témák mellett is."]
+   ],
+   "motifs": ["Nagycsütörtök", "magány", "angyalok", "betegség", "zsoltár", "szerelem"],
+   "works": ["dsida-jeno--nagycsutortok", "dsida-jeno--psalmus-hungaricus", "dsida-jeno--angyalok-citerajan"],
+   "links": [
+    "Az *Erdélyi Helikon* köre: Áprily Lajos, Reményik Sándor.",
+    "Párhuzam: Kosztolányi Dezső formaművészete; Pilinszky János passió-motívumai.",
+    "Utóélet: az erdélyi magyar líra egyik legtöbbet idézett költője."
+   ],
+   "oral": [
+    "Bevezetés: az erdélyi magyar irodalom a két világháború között.",
+    "Pályakép: Szatmárnémeti, Kolozsvár, betegség, korai halál.",
+    "*Nagycsütörtök*: passió, magány, halálközelség.",
+    "*Psalmus Hungaricus*: nemzeti hűség, kisebbségi sors.",
+    "*Angyalok citeráján*: hit és életöröm.",
+    "Összegzés: formaművészet és szakrális élmény."
+   ]
+  },
+  "remenyik-sandor": {
+   "topic": "4",
+   "lead": "Az erdélyi magyarság „végvári” költője: gondolati lírájában a kisebbségi lét erkölcsi kérdései – anyanyelv, hit, maradás – állnak a középpontban.",
+   "periods": [
+    ["Indulás", "1890–1918", "Kolozsvárott született és élt. Első kötete: *Mindhalálig* (1918)."],
+    ["A *Végvári versek*", "1918–1921", "Az impériumváltás után Végvári álnéven írt, kézről kézre járó versei a lelki ellenállás jelképei lettek (*Végvári versek*, 1921). 1921-től a *Pásztortűz* főszerkesztője."],
+    ["A megmaradás költője", "1921–1941", "Későbbi verseiben a kisebbségi lét erkölcsi kérdései szólalnak meg (*Templom és iskola*, *Eredj, ha tudsz!*); az erdélyi irodalmi élet egyik szervezője. 1941-ben halt meg Kolozsvárott."]
+   ],
+   "worldview": [
+    ["Megmaradás", "A közösség megmaradásának alapja a hit és az anyanyelvű műveltség (*Templom és iskola*)."],
+    ["Maradás mint erkölcsi döntés", "A szülőföld elhagyása és a maradás dilemmája (*Eredj, ha tudsz!*)."],
+    ["Belső szabadság", "A lelki ellenállás és a hűség a külső elnyomás idején."]
+   ],
+   "style": [
+    ["Gondolati líra", "Elvont, erkölcsi kérdések versben kifejtve."],
+    ["Retorikus, felszólító hang", "Prédikációszerű megszólítás, ismétlés, fokozás."],
+    ["Egyszerű képek", "Templom, iskola, végvár: kevés, erős jelkép."]
+   ],
+   "motifs": ["templom", "iskola", "anyanyelv", "végvár", "maradás és elmenés", "hit"],
+   "works": ["remenyik-sandor--vegvari-versek", "remenyik-sandor--templom-es-iskola", "remenyik-sandor--eredj-ha-tudsz"],
+   "links": [
+    "Az erdélyi irodalmi élet: *Pásztortűz*, *Erdélyi Helikon*; Áprily Lajos, Dsida Jenő.",
+    "Párhuzam: Kölcsey *Parainesis*e és a közösségi felelősség hagyománya.",
+    "Utóélet: a határon túli magyarság megmaradás-költészetének egyik forrása."
+   ],
+   "oral": [
+    "Bevezetés: Trianon után – a kisebbségi magyar irodalom születése.",
+    "Pályakép: Kolozsvár, Végvári álnév, *Pásztortűz*.",
+    "*Végvári versek*: lelki ellenállás, hűség.",
+    "*Templom és iskola*: a megmaradás két pillére.",
+    "*Eredj, ha tudsz!*: maradni vagy elmenni.",
+    "Összegzés: a megmaradás erkölcsi parancsának költője."
+   ]
+  },
+  "kanyadi-sandor": {
+   "topic": "4",
+   "lead": "A 20. század második felének meghatározó erdélyi magyar költője: a népköltészettől a modern szabadversig ívelő lírájában a megmaradás, az emlékezés és az emberség kérdései szólalnak meg; gyermekversei is klasszikusok.",
+   "periods": [
+    ["Indulás", "1929–1960-as évek", "Nagygalambfalván született székely parasztcsaládban, Kolozsvárott tanult. Az ötvenes években népköltészeti ihletésű versekkel indult."],
+    ["A modern hang", "1960–1980-as évek", "Kötetei (*Fától fáig*, 1970) a népdaltól a modern szabadversig és a tárgyias versig tágítják formakincsét. A *Halottak napja Bécsben* rekviemszerű, létösszegző poéma."],
+    ["Számvetés", "1989–2018", "*Sörény és koponya* (1989), *Valaki jár a fák hegyén* (1997); Kossuth-díj (1993). 2018-ban Budapesten halt meg."]
+   ],
+   "worldview": [
+    ["Megmaradás", "A kisebbségi lét és a közösség fennmaradásának kérdései."],
+    ["Hagyomány és modernség", "A falusi, népi világ értékei a modern kor fenyegetésében."],
+    ["Erkölcsi tartás és emberség", "A történelmi szenvedés, a gonosz és Isten hallgatásának kérdése (*Halottak napja Bécsben*)."]
+   ],
+   "style": [
+    ["Népköltészeti formák", "Dal, ballada, siratóénekek hangja."],
+    ["Modern szabadvers", "Tárgyias, sűrített, kihagyásos versbeszéd."],
+    ["Gyermekversek", "Ritmus, hangzás, játékos képek."]
+   ],
+   "motifs": ["fa", "ló", "falu", "nyelv", "halottak", "emlékezés"],
+   "works": ["kanyadi-sandor--sorenyes-es-koponya", "kanyadi-sandor--halottak-napja-becsben", "kanyadi-sandor--valaki-jar-a-fak-hegyen"],
+   "links": [
+    "Hagyomány: népköltészet, Reményik és Áprily erdélyi lírája.",
+    "Kortárs párhuzam: Nagy László népköltészeti ihletésű, látomásos lírája.",
+    "Utóélet: a határon túli magyar irodalom egyik legismertebb alakja."
+   ],
+   "oral": [
+    "Bevezetés: a határon túli magyar irodalom a 20. század második felében.",
+    "Pályakép: Nagygalambfalva, Kolozsvár, a népi és a modern hang.",
+    "*Sörény és koponya*: a kötet témái, a megmaradás kérdése.",
+    "*Halottak napja Bécsben*: rekviem, történelmi emlékezet.",
+    "Gyermekversek és *Valaki jár a fák hegyén*: a hagyomány és a játék.",
+    "Összegzés: hagyomány és modernség, a megmaradás költője."
+   ]
+  }
+ }
+}

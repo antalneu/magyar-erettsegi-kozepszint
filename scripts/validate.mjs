@@ -83,6 +83,20 @@ for (const id of Object.keys(content)) if (!lessonIds.has(id)) E('Leckefájl, am
 // --- szerzők, művek
 const dupA = authors.map(a => a.id).filter((x, i, a) => a.indexOf(x) !== i); if (dupA.length) Wn('Duplikált szerző-id-k (összevonjuk): ' + [...new Set(dupA)].join(', '));
 authors.forEach(a => { if (!ID.test(a.id) || !a.name || !a.summary) E('Hibás szerző: ' + a.id); (a.lessons || []).forEach(l => { if (!lessonIds.has(l)) E(`Szerző ${a.id}: ismeretlen lecke ${l}`); }); walk('szerző ' + a.id, a.summary); });
+// szerzői portrék (data/portraits.json): létező szerző, a saját műveire hivatkozik, minden rész kitöltve
+{ const pt = rj('data/portraits.json', { authors: {} }) || { authors: {} }; const wOf = new Map(works.map(w => [w.id, w.author]));
+  Object.entries(pt.authors || {}).forEach(([aid, o]) => {
+    if (!AID.has(aid)) E(`Portré: ismeretlen szerző ${aid}`);
+    if (!['2', '3', '4'].includes(String(o.topic))) E(`Portré ${aid}: a témakör 2, 3 vagy 4 lehet`);
+    if (!o.lead || String(o.lead).length < 40) E(`Portré ${aid}: hiányzó vagy túl rövid bevezető`);
+    const pairs = (k, n) => { if (!Array.isArray(o[k]) || o[k].length < 2 || o[k].some(x => !Array.isArray(x) || x.length !== n || x.some(y => !String(y).trim()))) E(`Portré ${aid}: hibás „${k}” (legalább 2 db, ${n}-elemű tételek)`); };
+    pairs('periods', 3); pairs('worldview', 2); pairs('style', 2);
+    ['motifs', 'links', 'oral'].forEach(k => { if (!Array.isArray(o[k]) || o[k].length < 2 || o[k].some(x => !String(x).trim())) E(`Portré ${aid}: hibás „${k}”`); });
+    if (!Array.isArray(o.works) || o.works.length < 2) E(`Portré ${aid}: legalább 2 kiemelt mű kell`);
+    (o.works || []).forEach(w => { if (!wOf.has(w)) E(`Portré ${aid}: ismeretlen mű ${w}`); else if (wOf.get(w) !== aid) E(`Portré ${aid}: a ${w} más szerző műve`); });
+    walk('portré ' + aid, o);
+  });
+}
 // szereplők és kapcsolataik (data/characters.json)
 { const ch = rj('data/characters.json', { works: {} }) || { works: {} }; const TYPES = new Set(['csalad', 'szerelem', 'konfliktus', 'szovetseg', 'hatalom', 'egyeb']);
   Object.entries(ch.works || {}).forEach(([wid, o]) => { if (!WID.has(wid)) E(`Szereplők: ismeretlen mű ${wid}`); const ids = (o.p || []).map(p => p[0]); if (ids.length < 2) E(`Szereplők ${wid}: legalább 2 szereplő kell`); if (new Set(ids).size !== ids.length) E(`Szereplők ${wid}: ismétlődő azonosító`); (o.p || []).forEach(p => { if (p.length !== 3 || !p[1] || !p[2]) E(`Szereplők ${wid}: hiányos szereplő ${p[0]}`); }); (o.l || []).forEach(l => { if (!ids.includes(l[0]) || !ids.includes(l[1])) E(`Szereplők ${wid}: ismeretlen végpont ${l[0]}–${l[1]}`); if (!TYPES.has(l[2])) E(`Szereplők ${wid}: ismeretlen típus ${l[2]}`); if (!l[3]) E(`Szereplők ${wid}: felirat nélküli kapcsolat`); }); }); }

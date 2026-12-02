@@ -432,5 +432,24 @@
    "ir-antik-biblia"
   ],
   "source": "https://en.wikipedia.org/wiki/Catullus_85"
+ },
+ {
+  "id": "janus-pannonius--mars-istenhez",
+  "author": "janus-pannonius",
+  "title": "Mars istenhez, békességért",
+  "published": "",
+  "genre": "elégia (fohász)",
+  "theme": "A háború pusztításától megrendült költő a hadistent, Marsot szólítja meg, és a háború megszüntetését kéri; a béke és a műveltség értékét állítja szembe a fegyverek uralmával.",
+  "structure": "Antik himnuszformát idéző megszólítás és dicséret → a háború okozta szenvedés bemutatása → a kérés: nyugodjanak a fegyverek; disztichonokban.",
+  "keys": [
+   "antik mitológiai keret",
+   "béke és háború",
+   "humanista értékrend",
+   "disztichon"
+  ],
+  "lessons": [
+   "ir-regi-magyar"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Janus_Pannonius"
  }
 ]

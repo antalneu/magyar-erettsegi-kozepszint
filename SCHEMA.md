@@ -157,3 +157,21 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 - Az első szereplő a főhős, ő kerül az ábra közepére.
 - A felirat első, pontosvessző előtti része kerül az ábrára, a teljes felirat a listába.
 - Csak a mű megértéséhez szükséges fő szereplők és biztos kapcsolatok kerülhetnek bele. A validátor ellenőrzi a mű-id-t, a végpontokat és a típusokat.
+
+## 12. Szerzői portrék: `data/portraits.json`
+```json
+{"authors": {"<szerző-id>": {
+  "topic": "2|3|4",
+  "lead": "egy-két mondat: ki ő, mi az életmű lényege",
+  "periods": [["szakasz címe", "évek", "szöveg"]],
+  "worldview": [["vezérszó", "magyarázat"]],
+  "style": [["vezérszó", "magyarázat"]],
+  "motifs": ["rövid motívum"],
+  "works": ["<mű-id>"],
+  "links": ["kapcsolódás: hagyomány, kortárs, párhuzam, utóélet"],
+  "oral": ["a szóbeli felelet egy lépése"]}}}
+```
+- A részletes vizsgakövetelmény 2–4. irodalmi témakörének (régi magyar, 19–20. századi választható, határon túli) szerzőihez. A szempontok a középszintű követelményt követik: az életmű néhány jellemzője, néhány mű értelmezése (korstílus, téma, műfaj, kompozíció, motívumok, világlátás), a világlátás és a kifejezésmód sajátosságai.
+- A `works` csak a szerző saját, már létező mű-adatlapjaira hivatkozhat (`data/works/*.json`). Bizonytalan keletkezési évet ne adj meg.
+- Megjelenik a szerző adatlapján (teljes portré, műkártyákkal) és a csoportlecke „Szerző” fejezetében (lenyitható kártya, rövid műlistával). A validátor ellenőrzi a szerzőt, a műveket és a kötelező részeket.
+

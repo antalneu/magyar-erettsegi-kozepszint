@@ -445,5 +445,24 @@
    "ir-vilag-kozepkor-felvilagosodas"
   ],
   "source": "https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther"
+ },
+ {
+  "id": "berzsenyi-daniel--levelttoredek-baratnemhoz",
+  "author": "berzsenyi-daniel",
+  "title": "Levéltöredék barátnémhoz",
+  "published": "",
+  "genre": "elégia (episztola formában)",
+  "theme": "A világtól elvonult, magányos élet és a lemondás fájdalma; a költő egy barátnőjéhez írt levélben vall reménytelenné vált életéről és csendes melankóliájáról.",
+  "structure": "Levélforma, megszólítással; rímes versszakok, amelyekben a külvilág képei a belső magány tükrévé válnak; a vers a lemondó, csendes nyugalomba zárul.",
+  "keys": [
+   "magány és lemondás",
+   "elégikus hang",
+   "rímes, nem időmértékes forma",
+   "a romantika felé hajló érzelmesség"
+  ],
+  "lessons": [
+   "ir-berzsenyi-kolcsey"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Berzsenyi_D%C3%A1niel"
  }
 ]

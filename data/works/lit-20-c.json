@@ -568,5 +568,119 @@
    "ir-realizmus"
   ],
   "source": "https://ovarikar.sze.hu/images/2025/20250909_MTA200/akademikusok/gardonyi_geza.pdf"
+ },
+ {
+  "id": "szabo-lorinc--semmiert-egeszen",
+  "author": "szabo-lorinc",
+  "title": "Semmiért egészen",
+  "published": "a Te meg a világ (1932) korszakából",
+  "genre": "lírai költemény (szerelmi vers)",
+  "theme": "A szerelem mint teljes önfeladás követelése: a lírai én azt kívánja társától, hogy a végletekig neki rendelje alá magát; a vers kimondja – és ezzel le is leplezi – a birtokló szerelem önző, zsarnoki logikáját.",
+  "structure": "Monologikus, érvelő szerkezet: a megszólított társhoz intézett követelések sora; hosszú, áthajló mondatok, logikus gondolatmenet, köznyelvi szavak.",
+  "keys": [
+   "individualizmus",
+   "birtokló szerelem",
+   "analitikus líra",
+   "Te meg a világ-korszak"
+  ],
+  "lessons": [
+   "ir-lira-20"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Szab%C3%B3_L%C5%91rinc"
+ },
+ {
+  "id": "szabo-lorinc--tucsokzene",
+  "author": "szabo-lorinc",
+  "title": "Tücsökzene",
+  "published": "1947",
+  "genre": "versciklus (lírai önéletrajz)",
+  "theme": "Az életút felidézése a gyermekkortól a jelenig: emlékek, tájak, emberek és sorsfordulók – számvetés a háború utáni, mellőzött helyzetben.",
+  "structure": "Sok rövid, rímes vers láncolata, nagyjából időrendben; a cím a nyári éjszaka tücsökhangjára utal, amely az emlékezés zenéjévé válik.",
+  "keys": [
+   "emlékezés",
+   "lírai önéletrajz",
+   "versciklus",
+   "számvetés"
+  ],
+  "lessons": [
+   "ir-lira-20"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Szab%C3%B3_L%C5%91rinc"
+ },
+ {
+  "id": "illyes-gyula--bartok",
+  "author": "illyes-gyula",
+  "title": "Bartók",
+  "published": "1955",
+  "genre": "óda (ars poetica)",
+  "theme": "Bartók Béla zenéje mint a fájdalmas igazság kimondása: a költő a hamis harmónia és a kötelező derű ellen a disszonancia, a „hangzavar” jogát védi; a vers a művészet és a nemzet sorsának összetartozásáról szól.",
+  "structure": "Megszólító, érvelő óda: a harmónia és a disszonancia ellentétére épül; a zene leírásától jut el a művészet erkölcsi feladatáig.",
+  "keys": [
+   "művészet és igazság",
+   "disszonancia",
+   "ars poetica",
+   "az 1950-es évek kötelező derűje ellen"
+  ],
+  "lessons": [
+   "ir-lira-20"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Illy%C3%A9s_Gyula"
+ },
+ {
+  "id": "nagy-laszlo--himnusz-minden-idoben",
+  "author": "nagy-laszlo",
+  "title": "Himnusz minden időben",
+  "published": "a Himnusz minden időben (1965) kötetben",
+  "genre": "himnusz",
+  "theme": "A szerelem és az élet himnusza: a megszólított – a szeretett lény, egyben az élet értelme – látomásos metaforák sorában jelenik meg; az érték megmentése a pusztulás és a reménytelenség ellenében.",
+  "structure": "Megszólító himnusz: halmozott, látomásos metaforák és ismétlések sora (litániaszerű szerkezet), zenei, fokozó ritmus.",
+  "keys": [
+   "értékmentés",
+   "látomásos metafora",
+   "litániaszerű ismétlés",
+   "szerelem mint létérték"
+  ],
+  "lessons": [
+   "ir-masodik-felszazad"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Nagy_L%C3%A1szl%C3%B3_%28k%C3%B6lt%C5%91%29"
+ },
+ {
+  "id": "pilinszky-janos--ravensbrucki-passio",
+  "author": "pilinszky-janos",
+  "title": "Ravensbrücki passió",
+  "published": "a Harmadnapon (1959) kötetben",
+  "genre": "lírai költemény",
+  "theme": "Egy fogoly kivégzése a láger udvarán, a passió (Krisztus szenvedéstörténete) távlatában: az egyedi szenvedés egyetemes, szakrális jelentést kap.",
+  "structure": "Tárgyilagos, kimerevített jelenet: a fogoly kilép a többiek közül, és a kivégzés előtti csendben áll; a vers vége a lélek ürességére és a teljes kiszolgáltatottságra mutat. A cím a lágert és a passiót kapcsolja össze.",
+  "keys": [
+   "láger",
+   "passió",
+   "tárgyiasság",
+   "kimerevített pillanat"
+  ],
+  "lessons": [
+   "ir-masodik-felszazad"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Pilinszky_J%C3%A1nos"
+ },
+ {
+  "id": "weores-sandor--a-teljesseg-fele",
+  "author": "weores-sandor",
+  "title": "A teljesség felé",
+  "published": "1945",
+  "genre": "elmélkedések, aforizmák (költői próza)",
+  "theme": "A személyiség korlátain túli egység, a „teljesség” keresése; a keleti filozófiákból is táplálkozó létszemlélet, amely az ént a mindenséggel köti össze.",
+  "structure": "Rövid gondolati egységek, aforizmák és elmélkedések gyűjteménye, költői prózában.",
+  "keys": [
+   "teljesség",
+   "keleti filozófia",
+   "a személyiségen túli én",
+   "gondolati próza"
+  ],
+  "lessons": [
+   "ir-masodik-felszazad"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/We%C3%B6res_S%C3%A1ndor"
  }
 ]

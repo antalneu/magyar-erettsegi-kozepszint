@@ -441,5 +441,62 @@
    "ir-proza-20"
   ],
   "source": "https://mek.oszk.hu/00000/00017/html/f14.htm"
+ },
+ {
+  "id": "juhasz-gyula--magyar-taj-magyar-ecsettel",
+  "author": "juhasz-gyula",
+  "title": "Magyar táj, magyar ecsettel",
+  "published": "",
+  "genre": "lírai költemény (tájvers)",
+  "theme": "A Tisza menti alföldi táj festői képe, amelyben a szépség mögött a szegénység, a sivárság és a reménytelenség is ott van: a táj a magyar valóság jelképe.",
+  "structure": "Festményszerű képsor (fűzfák, folyóvíz, ég, emberi alakok) → a látványtól a táj és a nemzet sorsának gondolatáig; a cím a festészetre utal.",
+  "keys": [
+   "impresszionista tájfestés",
+   "Tisza-vidék",
+   "magyar valóság",
+   "festészeti cím"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/Juh%C3%A1sz_Gyula_%28k%C3%B6lt%C5%91%29"
+ },
+ {
+  "id": "toth-arpad--koruti-hajnal",
+  "author": "toth-arpad",
+  "title": "Körúti hajnal",
+  "published": "1923",
+  "genre": "lírai költemény",
+  "theme": "A városi hajnal pillanatnyi csodája: a felkelő nap fénye átlényegíti a szürke körutat, de a varázs hamar elmúlik, és visszatér a hétköznapok sivársága.",
+  "structure": "A hajnali fény- és színjáték (szinesztéziák, mitológiai képek) → fordulat: az ébredő város prózai valósága; a napszakváltás ősi metaforája.",
+  "keys": [
+   "szinesztézia",
+   "a pillanat szépsége",
+   "a nagyváros mint téma",
+   "impresszionizmus"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/T%C3%B3th_%C3%81rp%C3%A1d_%28k%C3%B6lt%C5%91%29"
+ },
+ {
+  "id": "toth-arpad--lelektol-lelekig",
+  "author": "toth-arpad",
+  "title": "Lélektől lélekig",
+  "published": "1923 (kötetben: Lélektől lélekig, 1928)",
+  "genre": "lírai költemény (meditatív vers)",
+  "theme": "Az emberek közötti elidegenedés: a lélektől lélekig vezető út áthidalhatatlan távolsága, a magány egyetemes, kozmikus távlatban.",
+  "structure": "Klasszikus meditációs helyzet (magányos szemlélődés) → a távolság képeinek kibontása → a kapcsolat lehetetlenségének belátása; nagy, zárt strófák, telt rímek.",
+  "keys": [
+   "elidegenedés",
+   "magány",
+   "meditatív líra",
+   "kései pálya"
+  ],
+  "lessons": [
+   "ir-nyugat"
+  ],
+  "source": "https://hu.wikipedia.org/wiki/T%C3%B3th_%C3%81rp%C3%A1d_%28k%C3%B6lt%C5%91%29"
  }
 ]

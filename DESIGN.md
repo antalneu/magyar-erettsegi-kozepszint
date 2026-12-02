@@ -65,6 +65,7 @@ Minden fejezet felépítése: sorszám, cím, egymondatos cél (`.lxc-h`), tarta
 
 
 **Irodalmi ábrák (csak az irodalom oldalon).**
+- **Szerzői portrék:** a választható és régi magyar szerzők (a követelmény 2–4. témaköre) részletes portréja a `data/portraits.json` alapján: pályaszakaszok (idősor), világlátás és kifejezésmód (vezérszavas kártyák), motívumcímkék, kiemelt művek, kapcsolódások, számozott szóbeli vázlat. A szerző adatlapján teljes formában, a csoportlecke „Szerző” fejezetében lenyitható kártyaként.
 - **Szereplők és kapcsolatok:** a `data/characters.json` alapján, a fontosabb epikus és drámai művekhez. Az ábra közepén a főhős áll, a vonal színe és mintája a kapcsolat típusát mutatja (család, szerelem, ellentét, szövetség, alá- és fölérendeltség). Az elrendezést úgy optimalizálja, hogy kevés vonal keresztezze egymást, a csomópontok ne fedjék egymást, és a kapcsolatfeliratok se a nevekre, se egymásra ne csússzanak (a szereplőkör elforgatása is szabad; minden felirat az élen vagy rövid élnél az él mellett a legkevesebb átfedést adó helyre kerül). Az eredményt műként és nézetenként gyorsítótárazza. Mellette mindig ott a szöveges szereplő- és kapcsolatlista, több műnél műválasztóval. Az ábra a mű adatlapján is megjelenik.
 - **Szerkezet ábrán:** a „→” lépésekre bontott szerkezeti leírás számozott folyamatként jelenik meg.
 - **Elemzési vázlat a vers mellett:** a teljes versszöveg alatt a hozzá tartozó mű adatlapja (keletkezés, műfaj, téma, szerkezet, értelmezési kulcsok).
