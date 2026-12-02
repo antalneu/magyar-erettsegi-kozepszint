@@ -1879,7 +1879,7 @@ body{background-color:var(--bg);background-image:var(--u-page-glow);background-r
 .lx-rc:not(.open):hover{transform:translateY(-1px)}
 .opt{background:var(--card);border-color:var(--u-line-2);transition:border-color .2s var(--u-ease-in),background-color .2s var(--u-ease-in),box-shadow .2s var(--u-ease-in),transform .16s var(--u-ease-out)}
 .opt:hover{border-color:var(--u-line-3);background:var(--card)}
-.opt:active{transform:scale(.995)}
+.opt:not(:where(text)):active{transform:scale(.995)}
 
 /* --- 6. szegmentált vezérlők, fülek, állapotválasztó --- */
 .seg,.switch,.lstat .lst-g,.chips-f{background:var(--u-fill-2)}
