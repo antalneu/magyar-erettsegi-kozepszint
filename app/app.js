@@ -1112,10 +1112,27 @@ function lxAuthorProfile(a) {
 function lxPeople(au) {
   return '<ul class="lx-people">' + au.map(function (a) { return '<li><span class="lx-pn"><a href="#/szerzok/' + esc(a.id) + '" style="color:inherit">' + esc(a.name) + '</a><small>' + (yrs(a) || '&nbsp;') + (has(MUST_AUTHOR, a.id) ? ' · kötelező' : '') + '</small></span><div class="lx-pr">' + md(a.summary || '') + '</div></li>'; }).join('') + '</ul>';
 }
+/* ---------- Költemények részletes elemzése (D.analyses) ----------
+   keletkezés, beszédhelyzet, a mű menete, forma és verselés, képek és stíluseszközök, motívumok, értelmezés, kapcsolódások, érettségi tipp */
+function analysisOf(id) { var x = D.analyses || {}; return has(x, id) ? x[id] : null; }
+function analysisHTML(x, H) {
+  var hd = function (t) { return '<' + H + '>' + t + '</' + H + '>'; }, pr = function (t) { return '<div class="prose">' + md(t) + '</div>'; }, h = '';
+  if (x.context) h += hd('Keletkezés és háttér') + pr(x.context);
+  if (x.speaker) h += hd('Beszédhelyzet') + pr(x.speaker);
+  if ((x.parts || []).length) h += hd('A mű menete') + '<ol class="lx-steps an-parts">' + x.parts.map(function (p) { return '<li class="nl"><span><b>' + inline(p[0]) + '</b> ' + inline(p[1]) + '</span></li>'; }).join('') + '</ol>';
+  if (x.form) h += hd('Forma és verselés') + pr(x.form);
+  if ((x.devices || []).length) h += hd('Képek és stíluseszközök') + '<ul class="lx-leads">' + x.devices.map(function (d) { return '<li><b>' + inline(d[0]) + '</b>' + inline(d[1]) + '</li>'; }).join('') + '</ul>';
+  if ((x.motifs || []).length) h += hd('Motívumok') + '<ul class="lx-motifs">' + x.motifs.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>';
+  if (x.interpretation) h += hd('Értelmezés') + pr(x.interpretation);
+  if ((x.connections || []).length) h += hd('Kapcsolódások') + '<div class="prose"><ul>' + x.connections.map(function (c) { return '<li>' + inline(c) + '</li>'; }).join('') + '</ul></div>';
+  if (x.exam) h += '<div class="lx-box tint an-exam"><span class="lx-lbl">Érettségin</span>' + md(x.exam) + '</div>';
+  return h;
+}
 function lxWorkCard(w) {
   return '<article class="lx-work"><h3><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></h3><p class="lx-wm">' + (w.published ? '<span>' + esc(w.published) + '</span>' : '') + (w.genre ? '<span>' + esc(w.genre) + '</span>' : '') + '</p>' +
     '<dl>' + (w.theme ? '<dt>Téma</dt><dd>' + inline(w.theme) + '</dd>' : '') + (w.structure ? '<dt>Szerkezet, kompozíció</dt><dd>' + structFlow(w.structure) + '</dd>' : '') + '</dl>' +
-    ((w.keys || []).length ? '<span class="lx-lbl" style="margin-top:14px">Értelmezési kulcsok</span><ul class="lx-chips">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : '') + '</article>';
+    ((w.keys || []).length ? '<span class="lx-lbl" style="margin-top:14px">Értelmezési kulcsok</span><ul class="lx-chips">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : '') +
+    (analysisOf(w.id) ? '<p class="lx-wa"><a href="#/szerzok/mu/' + esc(w.id) + '">Részletes elemzés: beszédhelyzet, menet, verselés, értelmezés →</a></p>' : '') + '</article>';
 }
 function lxWorksBlock(ws) {
   var byA = [], idx = M();
@@ -1663,6 +1680,7 @@ function viewSzerzok(p, q) {
       [['Szerző', a ? '<a href="#/szerzok/' + esc(a.id) + '">' + esc(a.name) + '</a>' : esc(w.author)], ['Cím', '<i>' + esc(w.title) + '</i>'], ['Megjelenés', esc(w.published || '–')], ['Műfaj', esc(w.genre || '–')], ['Téma', inline(w.theme || '–')], ['Szerkezet', w.structure ? structFlow(w.structure) : '–']]
         .map(function (r) { return '<tr><th scope="row" style="width:32%">' + r[0] + '</th><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
     if (w.keys && w.keys.length) h += '<h2>Értelmezési kulcsok</h2><ul class="prose">' + w.keys.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>';
+    if (analysisOf(w.id)) h += '<section class="an" aria-labelledby="an-h"><h2 id="an-h">Részletes elemzés</h2>' + analysisHTML(analysisOf(w.id), 'h3') + '</section>';
     if (charsOf(w.id)) h += '<h2>Szereplők és kapcsolatok</h2>' + netFigure(w, charsOf(w.id), false, 0);
     if (w.lessons && w.lessons.length) h += '<p>Leckék: ' + w.lessons.filter(function (x) { return L[x]; }).map(function (x) { return refLink(x); }).join(', ') + '</p>';
     return { title: w.title, html: h };

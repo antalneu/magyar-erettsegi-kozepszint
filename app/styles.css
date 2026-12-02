@@ -1743,6 +1743,13 @@ details.lx-pd .inner>h4:first-of-type{margin-top:18px}
 .btn:not(.secondary):not(.ghost):not(.ok):not(.bad):hover{box-shadow:var(--u-btn-shadow-h)}
 /* a keskenyebb szöveghasáb (prose, lead) a címsorokkal egy vonalban, az oszlop bal szélén kezdődjön – ne középre húzva */
 main>.prose,main>p.lead{margin-left:max(0px,calc((100% - 880px) / 2))!important;margin-right:auto!important}
+/* költemény részletes elemzése a műoldalon; link a leckék műkártyáján */
+.an{margin-top:8px}
+.an h3{margin:1.8em 0 .5em;font-size:1.0625rem;letter-spacing:-.01em}
+.an .an-parts{margin:6px 0 0}
+.an .lx-leads,.an .lx-motifs{margin-top:6px}
+.an-exam{margin:24px 0 0}
+.lx-wa{margin:14px 0 0;font-size:.875rem}
 /* UI-SUBJ-END */
 /* UI-BEGIN */
 /* =====================================================================

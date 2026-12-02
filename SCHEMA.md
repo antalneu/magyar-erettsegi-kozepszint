@@ -177,3 +177,22 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 - A `works` csak a szerző saját, már létező mű-adatlapjaira hivatkozhat (`data/works/*.json`). Bizonytalan keletkezési évet ne adj meg.
 - Megjelenik a szerző adatlapján (teljes portré, műkártyákkal) és a csoportlecke „Szerző” fejezetében (lenyitható kártya, rövid műlistával). A validátor ellenőrzi a szerzőt, a műveket és a kötelező részeket.
 
+
+## 13. Költemények részletes elemzése: `data/analyses.json`
+```json
+{"works": {"<mű-id>": {
+  "context": "keletkezés és háttér, 2–3 mondat (ellenőrzött évszám, hely)",
+  "speaker": "beszédhelyzet: ki beszél, kihez, milyen helyzetben, milyen hangnemben",
+  "parts": [["1–2. versszak", "mi történik ebben a szakaszban"], ["…", "…"]],
+  "form": "műfaj és verselés: strófa, sorhossz, ritmus (ütemhangsúlyos / időmértékes / szimultán), rím",
+  "devices": [["eszköz", "rövid példa vagy hely és a hatása"], ["…", "…"]],
+  "motifs": ["motívum", "…"],
+  "interpretation": "értelmezés, 3–5 mondat",
+  "connections": ["[[w:mu-id]]: miért kapcsolódik", "…"],
+  "exam": "hogyan jöhet elő az érettségin (feladattípus, összevetés, kulcsfogalmak)"
+}}}
+```
+- Minden rész kötelező: `parts` és `devices` legalább 2 pár, `motifs` legalább 3, `connections` legalább 1 elem; a validátor ellenőrzi a mű-id-t és a hivatkozásokat.
+- A szerkezeti adatok (versszakok, sorok, szótagszám, rím) a közkincs szövegből számolva; ha nem biztos, általánosan fogalmazz (pl. „négysoros strófák”).
+- Idézet csak közkincs műből, legfeljebb egy-két sor; jogvédett szerzőnél (halála óta 70 év nem telt el) csak néhány szavas utalás.
+- Az elemzés a műoldalon „Részletes elemzés” címmel jelenik meg; a leckék műkártyáján link vezet oda.

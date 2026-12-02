@@ -83,6 +83,21 @@ for (const id of Object.keys(content)) if (!lessonIds.has(id)) E('Leckefájl, am
 // --- szerzők, művek
 const dupA = authors.map(a => a.id).filter((x, i, a) => a.indexOf(x) !== i); if (dupA.length) Wn('Duplikált szerző-id-k (összevonjuk): ' + [...new Set(dupA)].join(', '));
 authors.forEach(a => { if (!ID.test(a.id) || !a.name || !a.summary) E('Hibás szerző: ' + a.id); (a.lessons || []).forEach(l => { if (!lessonIds.has(l)) E(`Szerző ${a.id}: ismeretlen lecke ${l}`); }); walk('szerző ' + a.id, a.summary); });
+// költemények részletes elemzése (data/analyses.json): létező mű, minden rész kitöltve, érvényes hivatkozások, HTML nélkül
+{ const an = rj('data/analyses.json', { works: {} }) || { works: {} }; const WIDS = new Set(works.map(w => w.id));
+  const refs = (t) => [...String(t).matchAll(/\[\[([^\]|]+)/g)].map(m => m[1]);
+  Object.entries(an.works || {}).forEach(([id, x]) => {
+    if (!WIDS.has(id)) E(`Elemzés: ismeretlen mű ${id}`);
+    ['context', 'speaker', 'form', 'interpretation', 'exam'].forEach(k => { if (typeof x[k] !== 'string' || x[k].length < 40) E(`Elemzés ${id}: hiányzó vagy túl rövid „${k}”`); });
+    if (!Array.isArray(x.parts) || x.parts.length < 2 || !x.parts.every(p => Array.isArray(p) && p.length === 2 && p[0] && p[1])) E(`Elemzés ${id}: a „parts” legalább 2 [szakasz, tartalom] pár`);
+    if (!Array.isArray(x.devices) || x.devices.length < 2 || !x.devices.every(p => Array.isArray(p) && p.length === 2 && p[0] && p[1])) E(`Elemzés ${id}: a „devices” legalább 2 [eszköz, magyarázat] pár`);
+    if (!Array.isArray(x.motifs) || x.motifs.length < 3) E(`Elemzés ${id}: legalább 3 motívum kell`);
+    if (!Array.isArray(x.connections) || !x.connections.length) E(`Elemzés ${id}: legalább 1 kapcsolódás kell`);
+    const strs = []; (function walk(v) { if (typeof v === 'string') strs.push(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(x); const all = strs.join('\n');
+    if (/<[a-z\/][^>]*>/i.test(all)) E(`Elemzés ${id}: HTML nem lehet benne`);
+    refs(all).forEach(r => { if (r.startsWith('w:') ? !WIDS.has(r.slice(2)) : r.startsWith('a:') ? !AID.has(r.slice(2)) : !lessonIds.has(r)) E(`Elemzés ${id}: ismeretlen hivatkozás ${r}`); });
+  });
+  console.log(`Költemény-elemzések: ${Object.keys(an.works || {}).length}`); }
 // szerzői portrék (data/portraits.json): létező szerző, a saját műveire hivatkozik, minden rész kitöltve
 { const pt = rj('data/portraits.json', { authors: {} }) || { authors: {} }; const wOf = new Map(works.map(w => [w.id, w.author]));
   Object.entries(pt.authors || {}).forEach(([aid, o]) => {
