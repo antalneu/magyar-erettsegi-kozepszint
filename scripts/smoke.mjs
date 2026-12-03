@@ -218,6 +218,27 @@ if (!quick) {
   if (errs.length) F('Asztali keresés: konzol hibák: ' + errs[0]);
   await ctx.close();
 }
+// 5c) Szereplőábra: kiválasztás, részletkártya, bezárás billentyűvel; minden kövön típusjel
+{
+  const { ctx, page, errs } = await newPage(1280, 'light');
+  await page.goto(URL0 + '#/szerzok/mu/homerosz--odusszeia'); await page.waitForSelector('.lx-net svg.nt-d');
+  const nSt = await page.locator('.lx-net:not([hidden]) svg.nt-d g.st').count(), nIc = await page.locator('.lx-net:not([hidden]) svg.nt-d g.st .st-ic').count();
+  if (!nSt || nSt !== nIc) F(`Szereplőábra: ${nIc}/${nSt} kövön van típusjel`);
+  if (!(await page.locator('.lx-net:not([hidden]) svg.nt-d[role=group][aria-label]').count())) F('Szereplőábra: hiányzó role=group / aria-label');
+  const nid = await page.getAttribute('.lx-net:not([hidden]) svg.nt-d g.st', 'data-nid');
+  await page.click(`.lx-net:not([hidden]) svg.nt-d g.st[data-nid="${nid}"]`); await page.waitForTimeout(100);
+  if (!(await page.isVisible(`.lx-net:not([hidden]) .net-card[data-nid="${nid}"]`))) F('Szereplőábra: kattintásra nem jelent meg a részletkártya');
+  if (await page.getAttribute(`.lx-net:not([hidden]) svg.nt-d g.st[data-nid="${nid}"]`, 'aria-pressed') !== 'true') F('Szereplőábra: aria-pressed nem true a kiválasztott kövön');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(80);
+  if (await page.locator('.lx-net.has-sel').count()) F('Szereplőábra: Escape nem szüntette meg a kiválasztást');
+  if (await page.evaluate(() => document.activeElement && document.activeElement.getAttribute('data-nid')) !== nid) F('Szereplőábra: Escape után a fókusz nem tért vissza a kőre');
+  await page.keyboard.press('Enter'); await page.waitForTimeout(80);
+  if (!(await page.locator('.lx-net.has-sel').count())) F('Szereplőábra: Enterrel nem választható ki a kő');
+  await page.click('.lx-net:not([hidden]) .net-card:not([hidden]) .net-x'); await page.waitForTimeout(80);
+  if (await page.locator('.lx-net.has-sel').count()) F('Szereplőábra: a × nem szüntette meg a kiválasztást');
+  if (errs.length) F('Szereplőábra: konzol hibák: ' + errs[0]);
+  await ctx.close();
+}
 // 6) Egyfájlos változat file:// alatt, internet nélkül
 {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, offline: true }); const page = await ctx.newPage(); const errs = [];

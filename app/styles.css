@@ -1669,6 +1669,7 @@ main:has(.lx){max-width:1080px}
 .lx-net .st-o{fill:var(--stone);stroke:var(--tc);stroke-width:1.6;filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--ink) 16%,transparent))}
 .lx-net .st-i{fill:none;stroke:color-mix(in srgb,var(--ink) 6%,transparent);stroke-width:1}
 .lx-net .st-m{fill:color-mix(in srgb,var(--tc) 15%,var(--stone))}
+.lx-net .st-bd{fill:color-mix(in srgb,var(--tc) 15%,var(--stone));stroke:var(--tc);stroke-width:1.2}
 .lx-net .st-mt{fill:var(--lx-ink2);font-family:var(--lx-sans);font-weight:600;letter-spacing:.03em}
 .lx-net .st-n{fill:var(--ink);font-family:var(--lx-sans);font-weight:600;letter-spacing:-.005em}
 .lx-net .st-c{fill:var(--lx-ink2);font-family:var(--lx-sans);font-weight:400;paint-order:stroke;stroke:var(--pond);stroke-width:3.5px;stroke-linejoin:round}
@@ -1692,9 +1693,41 @@ main:has(.lx){max-width:1080px}
 .lx-cast dd{margin:0;color:var(--muted)}
 .lx-cast>div.hero dt{font-weight:500}
 .lx-rel{list-style:none;margin:4px 0 0;padding:0}
-.lx-rel li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.45;color:var(--lx-ink2)}
-.lx-rel li svg{width:20px;height:8px}
+.lx-rel li{display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.45;color:var(--lx-ink2)}
+.lx-rel li svg{width:20px;height:8px;margin-top:6px}
+.lx-rel li svg.ni{width:18px;height:18px;margin-top:1px}
 .lx-rel b{font-weight:500;color:var(--ink)}
+/* szereplőábra: típusjelek, kiválasztás, részletkártya (érthetőbb olvasat) */
+.ni{width:18px;height:18px;flex:none;overflow:visible}
+.ni circle{fill:color-mix(in srgb,var(--tc,var(--muted)) 14%,var(--card));stroke:var(--tc,var(--muted));stroke-width:1.3}
+.ni path{fill:none;stroke:var(--tc,var(--muted));stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ni.t-csalad{--tc:var(--p-walnut)} .ni.t-szerelem{--tc:var(--p-rose)} .ni.t-konfliktus{--tc:var(--p-orange)} .ni.t-szovetseg{--tc:var(--p-steel)} .ni.t-hatalom{--tc:var(--p-mauve)} .ni.t-egyeb{--tc:var(--muted)}
+.lx-legend .ni{width:16px;height:16px}
+.lx-net .st-ic{fill:none;stroke:var(--tc);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lx-net svg [data-nid]{cursor:pointer;outline:none}
+.lx-net svg .st,.lx-net svg .hero-n,.lx-net svg .bridge{transition:opacity .25s ease}
+.lx-net.has-sel svg [data-nid]:not(.on),.lx-net.has-sel svg .bridge:not(.on){opacity:.18}
+.lx-net svg .st.sel .st-o,.lx-net svg .st:focus-visible .st-o{stroke-width:3.6}
+.lx-net svg .st:focus-visible .st-i{stroke:var(--p-orange);stroke-width:2}
+.lx-net svg .hero-n.sel .hr-g,.lx-net svg .hero-n:focus-visible .hr-g{stroke:var(--p-orange);stroke-width:3}
+@media (hover:hover){.lx-net svg .st:hover .st-o{stroke-width:2.8}}
+.net-info{margin:10px 0 0}
+.net-hint{display:flex;gap:10px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:var(--lx-rs);background:color-mix(in srgb,var(--ink) 4%,var(--card));font-size:.8125rem;line-height:1.45;color:var(--lx-ink2)}
+.net-hint[hidden],.net-card[hidden]{display:none}
+.net-hint svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.net-hint b{font-weight:600;color:var(--ink)}
+.net-card{padding:4px 14px 4px;border:1px solid var(--line);border-left:3px solid var(--ink);border-radius:var(--lx-rs);background:var(--card)}
+.net-ch{display:flex;align-items:center;gap:10px;min-height:44px}
+.net-ch b{font-size:1rem;font-weight:600;color:var(--ink)}
+.net-hb{font-size:.6875rem;line-height:1;padding:4px 8px;border-radius:999px;background:var(--ink);color:var(--card);white-space:nowrap}
+.net-x{flex:none;margin:0 -10px 0 auto;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:1.375rem;line-height:1;cursor:pointer}
+.net-x:hover{background:color-mix(in srgb,var(--ink) 6%,transparent);color:var(--ink)}
+.net-card>p{margin:0 0 8px;font-size:.875rem;line-height:1.45;color:var(--lx-ink2)}
+.net-card .lx-rel li:last-child{border-bottom:0}
+.net-ty{font-style:normal;font-size:.75rem;color:var(--muted);white-space:nowrap}
+.net-rule{margin:2px 0 4px;font-size:.75rem;line-height:1.4;color:var(--muted)}
+.net-sub{display:block;margin:10px 0 0;font-size:.8125rem;font-weight:600;color:var(--ink)}
+@media print{.net-info{display:none!important}}
 
 /* --- szerkezet ábrán (mű) --- */
 .lx-sfp{display:block;font-size:.8125rem;color:var(--muted);margin:0 0 6px}

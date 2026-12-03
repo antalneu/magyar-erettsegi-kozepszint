@@ -953,26 +953,26 @@ function netPondLayout(c, o) {
 }
 function netSVG(c, o, cls) {
   var P = c.p || [], L = netPondLayout(c, o), pos = L.pos, N = L.N, uid = 'np' + (++NET_UID), f = function (x) { return x.toFixed(1); };
-  var s = '<svg class="' + cls + '" viewBox="' + L.vb.join(' ') + '" role="img" aria-label="Kapcsolati ábra: ' + esc(P.map(function (p) { return p[1]; }).join(', ')) + '. A kapcsolatok szövegesen az ábra alatt.">' +
+  var s = '<svg class="' + cls + '" viewBox="' + L.vb.join(' ') + '" role="group" aria-label="Kapcsolati ábra: ' + esc(P.map(function (p) { return p[1]; }).join(', ')) + '. Válassz ki egy szereplőt, és megjelennek a kapcsolatai; szövegesen az ábra alatt is olvashatók.">' +
     '<defs><pattern id="' + uid + '" width="14" height="14" patternUnits="userSpaceOnUse"><circle class="pd-dot" cx="7" cy="7" r=".8"/></pattern></defs>' +
     '<path class="pond" d="' + L.pond + '"/><path class="pond-g" d="' + L.pond + '" fill="url(#' + uid + ')"/>';
   var boxes = P.map(function (p) { var nd = N[p[0]], q = pos[p[0]]; return [q.x - nd.bw / 2 - 3, q.y + nd.r + 2, q.x + nd.bw / 2 + 3, q.y + nd.bot + 3, q.x, q.y, nd.r + 3]; });
   var free = function (x, y, r) { return !boxes.some(function (b) { return (x + r > b[0] && x - r < b[2] && y + r > b[1] && y - r < b[3]) || Math.hypot(x - b[4], y - b[5]) < b[6] + r; }); };
   L.br.forEach(function (l) { var a = pos[l[0]], b = pos[l[1]], g = netBridge(a, N[l[0]].r - 1, b, N[l[1]].r - 1); if (!g) return;
-    if (g.d) { s += '<path class="bridge b-' + esc(l[2]) + '" d="' + g.d + '"/>'; return; }
+    if (g.d) { s += '<path class="bridge b-' + esc(l[2]) + '" data-a="' + esc(l[0]) + '" data-b="' + esc(l[1]) + '" d="' + g.d + '"/>'; return; }
     var dots = g.dots.replace(/<circle cx="([\d.-]+)" cy="([\d.-]+)" r="([\d.]+)"\/>/g, function (m0, x, y, r) { return free(+x, +y, +r) ? m0 : ''; });
-    if (dots) s += '<g class="bridge b-' + esc(l[2]) + '">' + dots + '</g>'; });
+    if (dots) s += '<g class="bridge b-' + esc(l[2]) + '" data-a="' + esc(l[0]) + '" data-b="' + esc(l[1]) + '">' + dots + '</g>'; });
   P.forEach(function (p) {
     var nd = N[p[0]], q = pos[p[0]];
     if (nd.hero) {
-      s += '<g class="hero-n"><circle class="hr-g" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + (o.hr + 6) + '"/><circle class="hr" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + o.hr + '"/>' +
+      s += '<g class="hero-n" data-nid="' + esc(p[0]) + '" tabindex="0" role="button" aria-pressed="false" aria-label="' + esc(netShort(p[1])) + ' (' + NET_HW + '): kapcsolatai"><circle class="hr-g" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + (o.hr + 6) + '"/><circle class="hr" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + o.hr + '"/>' +
         '<text class="hr-m" x="' + f(q.x) + '" y="' + f(q.y + o.fs * 0.42) + '" text-anchor="middle" font-size="' + (o.fs + 2) + '">' + esc(nd.mono) + '</text>' +
         nd.hn.map(function (ln, k) { return '<text class="hr-n" x="' + f(q.x) + '" y="' + f(q.y + o.hr + 9 + (o.fs + 1.5) * (0.95 + k * 1.2)) + '" text-anchor="middle" font-size="' + (o.fs + 1.5) + '">' + esc(ln) + '</text>'; }).join('') + '</g>';
       return;
     }
     var ft = nd.fit;
-    s += '<g class="st t-' + esc(nd.type) + '"><circle class="st-o" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + o.R + '"/><circle class="st-i" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + (o.R - 5) + '"/>' +
-      (ft.mono ? '<circle class="st-m" cx="' + f(q.x) + '" cy="' + f(q.y - o.R * 0.36) + '" r="' + f(o.R * 0.3) + '"/><text class="st-mt" x="' + f(q.x) + '" y="' + f(q.y - o.R * 0.36 + o.R * 0.11) + '" text-anchor="middle" font-size="' + f(o.R * 0.3) + '">' + esc(nd.mono) + '</text>' : '') +
+    s += '<g class="st t-' + esc(nd.type) + '" data-nid="' + esc(p[0]) + '" tabindex="0" role="button" aria-pressed="false" aria-label="' + esc(netShort(p[1])) + ' (' + esc(NET_TYPE[nd.type] || nd.type) + '): kapcsolatai"><circle class="st-o" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + o.R + '"/><circle class="st-i" cx="' + f(q.x) + '" cy="' + f(q.y) + '" r="' + (o.R - 5) + '"/>' +
+      (ft.mono ? '<circle class="st-m" cx="' + f(q.x) + '" cy="' + f(q.y - o.R * 0.36) + '" r="' + f(o.R * 0.3) + '"/>' + netIcoAt(nd.type, q.x, q.y - o.R * 0.36, o.R * 0.3) : '<circle class="st-bd" cx="' + f(q.x + o.R * 0.72) + '" cy="' + f(q.y - o.R * 0.72) + '" r="' + f(o.R * 0.27) + '"/>' + netIcoAt(nd.type, q.x + o.R * 0.72, q.y - o.R * 0.72, o.R * 0.27)) +
       ft.lines.map(function (ln, k) { return '<text class="st-n" x="' + f(q.x) + '" y="' + f(q.y + ft.base[k]) + '" text-anchor="middle" font-size="' + ft.fs.toFixed(1) + '">' + esc(ln) + '</text>'; }).join('') +
       nd.cap.map(function (ln, k) { return '<text class="st-c" x="' + f(q.x) + '" y="' + f(q.y + o.R + 6 + o.capFs * (0.95 + k * 1.25)) + '" text-anchor="middle" font-size="' + o.capFs + '">' + esc(ln) + '</text>'; }).join('') + '</g>';
   });
@@ -984,17 +984,83 @@ function netOpts(n, mobile) {
   if (mobile) return { W: 340, R: 33, hr: 27, fs: 10.4, capFs: 9.6, capW: 104, pad: 16, g: 5, rx: k <= 2 ? 0 : k <= 4 ? 88 : 96, ry: k <= 2 ? 120 : k <= 4 ? 150 : k <= 6 ? 200 : 236 };
   return { W: 640, R: 40, hr: 31, fs: 11.2, capFs: 10, capW: 132, pad: 20, g: 5, rx: k <= 2 ? 150 : k <= 4 ? 190 : 222, ry: k <= 2 ? 80 : k <= 4 ? 120 : k <= 6 ? 150 : 170 };
 }
-function netFigure(w, c, hidden, idx) {
-  var P = c.p || [], name = M(); P.forEach(function (p) { name[p[0]] = p[1]; });
-  var types = uniq((c.l || []).map(function (l) { return l[2]; })), hero = P.length ? P[0][0] : '';
-  var hasBr = (c.l || []).some(function (l) { return l[0] !== hero && l[1] !== hero; });
-  return '<figure class="lx-net" data-wi="' + idx + '"' + (hidden ? ' hidden' : '') + '><figcaption><b><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></b>' + (A[w.author] ? '<span>' + esc(A[w.author].name) + (w.genre ? ' · ' + esc(w.genre) : '') + '</span>' : '') + '</figcaption>' +
-    netSVG(c, netOpts(P.length, false), 'nt-d') + netSVG(c, netOpts(P.length, true), 'nt-m') +
-    '<ul class="lx-legend" aria-label="Jelmagyarázat"><li><svg viewBox="0 0 14 14" aria-hidden="true"><circle class="lg-hero" cx="7" cy="7" r="5.5"/></svg>főhős</li>' +
-    types.map(function (t) { return '<li><svg viewBox="0 0 14 14" aria-hidden="true"><circle class="lg-st t-' + esc(t) + '" cx="7" cy="7" r="5.2"/></svg>' + esc(NET_TYPE[t] || t) + '</li>'; }).join('') +
-    (hasBr ? '<li><svg viewBox="0 0 30 14" aria-hidden="true"><path class="lg-br" d="M7,1.6C10.5,1.6 12,5 15,5C18,5 19.5,1.6 23,1.6L23,12.4C19.5,12.4 18,9 15,9C12,9 10.5,12.4 7,12.4Z"/><circle class="lg-st" cx="7" cy="7" r="5.2"/><circle class="lg-st" cx="23" cy="7" r="5.2"/></svg>összeolvadó buborékok: két mellékszereplő közvetlen kapcsolata</li>' : '') + '</ul>' +
+var NET_HW = 'főhős';
+/* ---- szereplőábra: típusjelek, kiválasztás és részletkártya (a két oldalon betűre azonos) ----
+   A kő felső korongjában a kapcsolattípus jele (nem csak a szín), a kőre koppintva kiemelődnek a kapcsolatai,
+   és az ábra alatt megjelenik, ki ő és kivel milyen viszonyban áll. */
+var NET_ICON = {
+  csalad: 'M4.5 11.2 12 4.8l7.5 6.4M6.8 9.5v9.7h10.4V9.5M10.2 19.2v-4.6h3.6v4.6',
+  szerelem: 'M12 19.4c-4.6-3-7.6-5.9-7.6-9.4a3.9 3.9 0 0 1 7.6-1.3A3.9 3.9 0 0 1 19.6 10c0 3.5-3 6.4-7.6 9.4z',
+  konfliktus: 'M13.6 3.6 6.2 13.3h5.2l-1 7.1 7.4-9.7h-5.2z',
+  szovetseg: 'M13.4 12a4.6 4.6 0 1 1-9.2 0 4.6 4.6 0 0 1 9.2 0zM19.8 12a4.6 4.6 0 1 1-9.2 0 4.6 4.6 0 0 1 9.2 0z',
+  hatalom: 'M5 17.4 4.2 8.6l4.6 3.6L12 6.4l3.2 5.8 4.6-3.6-.8 8.8zM5.4 20h13.2',
+  egyeb: 'M4.4 12h15.2M7.6 8.8 4.4 12l3.2 3.2M16.4 8.8l3.2 3.2-3.2 3.2'
+};
+function netIco(t) { return '<svg class="ni t-' + esc(t) + '" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="' + (NET_ICON[t] || NET_ICON.egyeb) + '"/></svg>'; }
+/* a kő korongjába rajzolt jel (cx, cy középpont, rd a korong sugara) */
+function netIcoAt(t, cx, cy, rd) { var s = rd * 1.5 / 24; return '<path class="st-ic" vector-effect="non-scaling-stroke" transform="translate(' + (cx - 12 * s).toFixed(1) + ' ' + (cy - 12 * s).toFixed(1) + ') scale(' + s.toFixed(3) + ')" d="' + (NET_ICON[t] || NET_ICON.egyeb) + '"/>'; }
+/* az ábra alatti rész: tipp / részletkártyák, jelmagyarázat, csoportosított listák; hw: „főhős” vagy „központi szereplő” */
+function netBody(c, hw) {
+  var P = c.p || [], Ls = c.l || [], name = Object.create(null), hero = P.length ? P[0][0] : '', types = [];
+  P.forEach(function (p) { name[p[0]] = p[1]; });
+  Ls.forEach(function (l) { if (types.indexOf(l[2]) < 0) types.push(l[2]); });
+  var hls = Ls.filter(function (l) { return l[0] === hero || l[1] === hero; }), brs = Ls.filter(function (l) { return l[0] !== hero && l[1] !== hero; });
+  var rel = function (l) { return '<li>' + netIco(l[2]) + '<span><b>' + esc(name[l[0]] || l[0]) + '</b> → <b>' + esc(name[l[1]] || l[1]) + '</b>: ' + esc(l[3]) + ' <em class="net-ty">' + esc(NET_TYPE[l[2]] || l[2]) + '</em></span></li>'; };
+  var cards = P.map(function (p) {
+    var id = p[0], mine = Ls.filter(function (l) { return l[0] === id || l[1] === id; }), oth = mine.map(function (l) { return l[0] === id ? l[1] : l[0]; });
+    return '<div class="net-card" data-nid="' + esc(id) + '" data-rel="' + esc(oth.join(' ')) + '" hidden><div class="net-ch"><b>' + esc(p[1]) + '</b>' + (id === hero ? '<span class="net-hb">' + esc(hw) + '</span>' : '') +
+      '<button type="button" class="net-x" aria-label="Kiválasztás megszüntetése">×</button></div><p>' + esc(p[2]) + '</p>' +
+      (mine.length ? '<span class="lx-lbl">Kapcsolatai (' + mine.length + ')</span><ul class="lx-rel">' + mine.map(rel).join('') + '</ul>' : '') + '</div>';
+  }).join('');
+  var ex = brs[0] ? ' (például ' + esc(netShort(name[brs[0][0]])) + ' és ' + esc(netShort(name[brs[0][1]])) + ')' : '';
+  return '<div class="net-info" aria-live="polite"><p class="net-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11.5V5.8a1.8 1.8 0 0 1 3.6 0v4.7m0-1a1.8 1.8 0 0 1 3.6 0v1.3m0-.3a1.8 1.8 0 0 1 3.4.8v3.9c0 3.4-2.3 5.8-5.6 5.8h-1.4c-2 0-3.3-.8-4.4-2.3L5 15.3a1.7 1.7 0 0 1 2.6-2.2L9 14.6"/></svg><span><b>Koppints egy szereplőre:</b> kiemeljük a kapcsolatait, és itt megjelenik, ki ő és kivel milyen viszonyban áll.</span></p>' + cards + '</div>' +
+    '<ul class="lx-legend" aria-label="Jelmagyarázat"><li><svg viewBox="0 0 14 14" aria-hidden="true"><circle class="lg-hero" cx="7" cy="7" r="5.5"/></svg>' + esc(hw) + ' (középen)</li>' +
+    types.map(function (t) { return '<li>' + netIco(t) + esc(NET_TYPE[t] || t) + '</li>'; }).join('') +
+    (brs.length ? '<li><svg viewBox="0 0 30 14" aria-hidden="true"><path class="lg-br" d="M7,1.6C10.5,1.6 12,5 15,5C18,5 19.5,1.6 23,1.6L23,12.4C19.5,12.4 18,9 15,9C12,9 10.5,12.4 7,12.4Z"/><circle class="lg-st" cx="7" cy="7" r="5.2"/><circle class="lg-st" cx="23" cy="7" r="5.2"/></svg>összeérő buborékok: ők ketten is kapcsolatban állnak' + ex + '</li>' : '') + '</ul>' +
     '<div class="lx-net-b"><div><span class="lx-lbl">Szereplők</span><dl class="lx-cast">' + P.map(function (p, i) { return '<div' + (i === 0 ? ' class="hero"' : '') + '><dt>' + esc(p[1]) + '</dt><dd>' + esc(p[2]) + '</dd></div>'; }).join('') + '</dl></div>' +
-    '<div><span class="lx-lbl">Kapcsolatok</span><ul class="lx-rel">' + (c.l || []).map(function (l) { return '<li><svg viewBox="0 0 20 8" aria-hidden="true"><line class="e-' + esc(l[2]) + '" x1="1" y1="4" x2="19" y2="4"/></svg><span><b>' + esc(name[l[0]] || l[0]) + '</b> → <b>' + esc(name[l[1]] || l[1]) + '</b>: ' + esc(l[3]) + '</span></li>'; }).join('') + '</ul></div></div></figure>';
+    '<div><span class="lx-lbl">Kapcsolatok</span><p class="net-rule">„A → B: …”: a felirat A-ról szól, azt mondja meg, ki ő B-nek, vagy mit tett vele.</p>' +
+    (hls.length ? '<span class="net-sub">A ' + esc(hw) + ' kapcsolatai</span><ul class="lx-rel">' + hls.map(rel).join('') + '</ul>' : '') +
+    (brs.length ? '<span class="net-sub">A többiek egymás közt</span><ul class="lx-rel">' + brs.map(rel).join('') + '</ul>' : '') + '</div></div>';
+}
+/* kiválasztás: a kő, a vele kapcsolatban állók és a hídjai kiemelve, a többi halványítva; üres id: alaphelyzet */
+function netSel(fig, id) {
+  var i, card = null, cards = fig.querySelectorAll('.net-card'), els = fig.querySelectorAll('svg [data-nid], svg .bridge');
+  for (i = 0; i < cards.length; i++) { var on = !!id && cards[i].getAttribute('data-nid') === id; cards[i].hidden = !on; if (on) card = cards[i]; }
+  if (!card) id = '';
+  var rel = card ? ' ' + card.getAttribute('data-rel') + ' ' : '';
+  for (i = 0; i < els.length; i++) {
+    var e = els[i], n = e.getAttribute('data-nid');
+    if (n !== null) { e.classList.toggle('sel', !!id && n === id); e.classList.toggle('on', !!id && (n === id || rel.indexOf(' ' + n + ' ') >= 0)); e.setAttribute('aria-pressed', String(!!id && n === id)); }
+    else e.classList.toggle('on', !!id && (e.getAttribute('data-a') === id || e.getAttribute('data-b') === id));
+  }
+  fig.classList.toggle('has-sel', !!id);
+  var hint = fig.querySelector('.net-hint'); if (hint) hint.hidden = !!id;
+  return card;
+}
+function netWire() {
+  if (window.__netWired) return; window.__netWired = 1;
+  var vis = function (fig, sel) { var gs = fig.querySelectorAll(sel); for (var i = 0; i < gs.length; i++) if (gs[i].getBoundingClientRect().width) return gs[i]; return null; };
+  var act = function (e, kb) {
+    var t = e.target; if (!t || !t.closest) return;
+    var fig = t.closest('.lx-net'); if (!fig) return;
+    if (t.closest('.net-x')) { var cur = vis(fig, 'svg .sel'); netSel(fig, ''); if (cur) cur.focus({ preventScroll: true }); return; }
+    var g = t.closest('svg [data-nid]'); if (!g) return;
+    if (kb) e.preventDefault();
+    var card = netSel(fig, g.classList.contains('sel') ? '' : g.getAttribute('data-nid'));
+    if (card) { var r = card.getBoundingClientRect(); if (r.bottom > window.innerHeight || r.top < 0) card.scrollIntoView({ block: 'nearest', behavior: window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  };
+  document.addEventListener('click', function (e) { act(e, false); });
+  document.addEventListener('keydown', function (e) {
+    var t = e.target; if (!t || !t.closest) return;
+    if ((e.key === 'Enter' || e.key === ' ') && t.closest('svg [data-nid]')) act(e, true);
+    else if (e.key === 'Escape') { var fig = t.closest('.lx-net.has-sel'); if (fig) { var cur = vis(fig, 'svg .sel'); netSel(fig, ''); if (cur) cur.focus({ preventScroll: true }); } }
+  });
+}
+netWire();
+function netFigure(w, c, hidden, idx) {
+  var P = c.p || [];
+  return '<figure class="lx-net" data-wi="' + idx + '"' + (hidden ? ' hidden' : '') + '><figcaption><b><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></b>' + (A[w.author] ? '<span>' + esc(A[w.author].name) + (w.genre ? ' · ' + esc(w.genre) : '') + '</span>' : '') + '</figcaption>' +
+    netSVG(c, netOpts(P.length, false), 'nt-d') + netSVG(c, netOpts(P.length, true), 'nt-m') + netBody(c, NET_HW) + '</figure>';
 }
 function netBlock(ws) {
   var list = ws.filter(function (w) { return charsOf(w.id); }); if (!list.length) return '';

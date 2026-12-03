@@ -103,11 +103,11 @@
     },
     "honore-de-balzac--goriot-apo": {
       "p": [["goriot", "Goriot apó", "nyugalmazott tésztagyáros, mindenét lányaira költi", "Goriot"], ["rastignac", "Eugène de Rastignac", "vidéki joghallgató, karrierre vágyik"], ["delphine", "Delphine", "Goriot lánya (Nucingen bárónő)"], ["anastasie", "Anastasie", "Goriot lánya (Restaud grófné)"], ["vautrin", "Vautrin", "szökött fegyenc a panzióban"]],
-      "l": [["goriot", "delphine", "csalad", "apja; kihasználja"], ["goriot", "anastasie", "csalad", "apja; kihasználja"], ["rastignac", "delphine", "szerelem", "szeretők"], ["vautrin", "rastignac", "konfliktus", "bűnös karriert kínál"], ["rastignac", "goriot", "szovetseg", "gondozza halálos ágyán"]]
+      "l": [["goriot", "delphine", "csalad", "apja; mindenét neki adja, a lánya kihasználja"], ["goriot", "anastasie", "csalad", "apja; kifizeti az adósságait, a lánya kihasználja"], ["rastignac", "delphine", "szerelem", "szeretők"], ["vautrin", "rastignac", "konfliktus", "bűnös karriert kínál"], ["rastignac", "goriot", "szovetseg", "gondozza halálos ágyán"]]
     },
     "fjodor-dosztojevszkij--bun-es-bunhodes": {
       "p": [["raszkolnyikov", "Raszkolnyikov", "szegény volt joghallgató"], ["szonya", "Szonya Marmeladova", "a családjáért áldozatot hozó lány"], ["porfirij", "Porfirij Petrovics", "vizsgálóbíró"], ["dunya", "Dunya", "Raszkolnyikov húga"], ["razumihin", "Razumihin", "Raszkolnyikov barátja"], ["uzsoras", "Az uzsorásnő", "Aljona Ivanovna"]],
-      "l": [["raszkolnyikov", "uzsoras", "konfliktus", "meggyilkolja"], ["raszkolnyikov", "szonya", "szerelem", "a vallomás felé vezeti, követi Szibériába"], ["porfirij", "raszkolnyikov", "konfliktus", "lélektani vadászat"], ["raszkolnyikov", "dunya", "csalad", "testvérek"], ["razumihin", "raszkolnyikov", "szovetseg", "barátok"], ["razumihin", "dunya", "szerelem", "szerelem"]]
+      "l": [["raszkolnyikov", "uzsoras", "konfliktus", "meggyilkolja"], ["szonya", "raszkolnyikov", "szerelem", "a vallomás felé vezeti; követi Szibériába"], ["porfirij", "raszkolnyikov", "konfliktus", "lélektani vadászat"], ["raszkolnyikov", "dunya", "csalad", "testvérek"], ["razumihin", "raszkolnyikov", "szovetseg", "barátok"], ["razumihin", "dunya", "szerelem", "szerelem"]]
     },
     "gustave-flaubert--bovaryne": {
       "p": [["emma", "Emma Bovary", "romantikus álmokat kergető vidéki asszony", "Emma"], ["charles", "Charles Bovary", "a férje, vidéki orvos"], ["rodolphe", "Rodolphe", "földbirtokos, Emma szeretője"], ["leon", "Léon", "joggyakornok, Emma szeretője"], ["lheureux", "Lheureux", "kereskedő, uzsorás"], ["homais", "Homais", "patikus"]],
@@ -131,7 +131,7 @@
     },
     "albert-camus--kozony": {
       "p": [["meursault", "Meursault", "algíri hivatalnok, a közönyös elbeszélő"], ["anya", "Az anyja", "akinek temetésén a regény kezdődik"], ["marie", "Marie", "Meursault barátnője"], ["raymond", "Raymond", "a szomszédja"], ["arab", "Az arab", "akit Meursault lelő"], ["pap", "A börtönlelkész", "a végén meglátogatja"]],
-      "l": [["anya", "meursault", "csalad", "anyja; a temetésen nem sír"], ["meursault", "marie", "szerelem", "kapcsolat; Marie házasságot akar"], ["raymond", "meursault", "szovetseg", "szomszéd, „barát”"], ["meursault", "arab", "konfliktus", "lelövi a tengerparton"], ["pap", "meursault", "egyeb", "Meursault elutasítja a vigaszt"]]
+      "l": [["anya", "meursault", "csalad", "anyja; fia nem sír a temetésén"], ["meursault", "marie", "szerelem", "kapcsolat; Marie házasságot akar"], ["raymond", "meursault", "szovetseg", "szomszéd, „barát”"], ["meursault", "arab", "konfliktus", "lelövi a tengerparton"], ["pap", "meursault", "egyeb", "vigasztalni próbálja; Meursault elutasítja"]]
     },
     "franz-kafka--az-atvaltozas": {
       "p": [["gregor", "Gregor Samsa", "utazó ügynök, aki féreggé változik", "Gregor"], ["grete", "Grete", "a húga"], ["apa", "Az apa", "a család feje"], ["anya", "Az anya", "Gregor anyja"]],
@@ -167,7 +167,7 @@
     },
     "vergilius--aeneis": {
       "p": [["aeneas", "Aeneas", "trójai hős, Róma ősatyja"], ["dido", "Dido", "Karthágó királynője"], ["anchises", "Anchises", "Aeneas apja"], ["venus", "Venus", "Aeneas anyja, istennő"], ["ascanius", "Ascanius", "Aeneas fia"], ["turnus", "Turnus", "a rutulok királya"], ["lavinia", "Lavinia", "Latinus király lánya"]],
-      "l": [["aeneas", "dido", "szerelem", "szerelem; Aeneas elhagyja"], ["anchises", "aeneas", "csalad", "apja"], ["venus", "aeneas", "csalad", "anyja"], ["aeneas", "ascanius", "csalad", "apja"], ["turnus", "aeneas", "konfliktus", "párviadal, Aeneas megöli"], ["aeneas", "lavinia", "szerelem", "jegyese"]]
+      "l": [["aeneas", "dido", "szerelem", "szerelem; Aeneas elhagyja"], ["anchises", "aeneas", "csalad", "apja"], ["venus", "aeneas", "csalad", "anyja"], ["aeneas", "ascanius", "csalad", "apja"], ["turnus", "aeneas", "konfliktus", "vetélytársa Laviniáért; a párviadalban elesik"], ["aeneas", "lavinia", "szerelem", "jegyese"]]
     },
     "dante-alighieri--isteni-szinjatek": {
       "p": [["dante", "Dante", "a túlvilágot bejáró elbeszélő"], ["vergilius", "Vergilius", "kalauza a Pokolban és a Purgatóriumban"], ["beatrice", "Beatrice", "kalauza a Paradicsomban"]],
