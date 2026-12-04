@@ -56,6 +56,7 @@ glossary.sort((a, b) => a.term.localeCompare(b.term, 'hu'));
 for (const l of lessons) delete l.cards;
 
 const official = readJSON(P('data/official/official.json'), { sets: [], tasks: [] });
+official.szk = readJSON(P('data/official/szovegalkotas.json'), null);   // szövegalkotási típusok és besorolás
 const data = {
   meta: { ...meta, built: new Date().toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }).replace(/\.$/, '') },
   areas: curr.areas, topics, lessons, requirements: curr.requirements,

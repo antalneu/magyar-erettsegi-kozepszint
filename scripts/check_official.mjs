@@ -184,6 +184,35 @@ console.log(`Feladatok: ${off.tasks.length}, képek: ${(off.tasks || []).reduce(
 if (imgBytes > 25 * 1048576) warn(`a képek összmérete meghaladja a 25 MB-ot`);
 if (!sharp) warn('sharp nem érhető el – a képméretek fájlszintű ellenőrzése kimaradt');
 for (const w of warns) console.log('FIGYELEM: ' + w);
+// Szövegalkotási típusok (data/official/szovegalkotas.json): minden fogalmazásfeladatnak pontosan egy ismert típusa van
+{
+  const szkPath = P('data/official/szovegalkotas.json');
+  if (!fs.existsSync(szkPath)) err('hiányzik: data/official/szovegalkotas.json');
+  else {
+    const szk = JSON.parse(fs.readFileSync(szkPath, 'utf8'));
+    const gIds = new Set((szk.groups || []).map((g) => g.id)), tIds = new Set();
+    for (const k of szk.types || []) {
+      if (tIds.has(k.id) || gIds.has(k.id)) err(`szövegalkotás: ismétlődő típusazonosító: ${k.id}`);
+      tIds.add(k.id);
+      if (!gIds.has(k.group)) err(`szövegalkotás: ${k.id} ismeretlen csoportban van: ${k.group}`);
+      for (const f of ['label', 'long', 'desc']) if (!k[f]) err(`szövegalkotás: ${k.id} – hiányzó mező: ${f}`);
+      if (k.lesson && lessonIds.size && !lessonIds.has(k.lesson)) err(`szövegalkotás: ${k.id} – ismeretlen lecke: ${k.lesson}`);
+    }
+    for (const f of ['uj', 'regi', 'pontozas']) if (!(szk.facts || {})[f]) err(`szövegalkotás: hiányzó tény: facts.${f}`);
+    const byId = new Map(off.tasks.map((t) => [t.id, t]));
+    for (const [id, k] of Object.entries(szk.tasks || {})) {
+      if (!byId.has(id)) err(`szövegalkotás: ismeretlen feladat: ${id}`);
+      if (!tIds.has(k)) err(`szövegalkotás: ${id} – ismeretlen típus: ${k}`);
+      const t = byId.get(id);
+      if (t && t.legacyType && !['osszehasonlito', 'erveles', 'gyakorlati'].includes(k)) err(`szövegalkotás: ${id} 2024 óta nem létező típus, mégis új típusba sorolva: ${k}`);
+      if (t && !t.legacyType && ['osszehasonlito', 'erveles', 'gyakorlati'].includes(k)) err(`szövegalkotás: ${id} régi típusba sorolva, de nincs legacyType jelölése`);
+    }
+    for (const t of off.tasks) if ((t.part === 'II' || t.part === 'I-szovegalkotas') && t.points > 0 && !(szk.tasks || {})[t.id]) err(`szövegalkotás: besorolatlan fogalmazásfeladat: ${t.id}`);
+    const cnt = {}; for (const k of Object.values(szk.tasks || {})) cnt[k] = (cnt[k] || 0) + 1;
+    console.log('Szövegalkotási típusok: ' + (szk.types || []).map((k) => `${k.id} ${cnt[k.id] || 0}`).join(', '));
+  }
+}
+
 if (errors.length) {
   for (const e of errors) console.error('HIBA: ' + e);
   console.error(`${errors.length} hiba.`);

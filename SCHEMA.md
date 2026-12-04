@@ -127,6 +127,14 @@ Képek: `assets/img/off/` alá, a build `img/off/...` útvonalon szolgálja ki.
 - Előállítás: `python3 scripts/crop_official_regi.py` (kivágás + `data/official/regi-index.json`), a besorolás `data/official/regi-besorolas.json`, befűzés: `python3 scripts/merge_official_regi.py` (a régi feladatok a `tasks` végére kerülnek, mert az app a piszkozatokat a tömbindexszel menti). Ellenőrzés: `node scripts/check_official.mjs` (a régi sorok pontösszegeit a feladatlap végi összesítő táblából olvassa).
 - Forrás: a hivatalos OH-feladatlapok és útmutatók eredeti PDF-jei (`src/pdf/k_magyir_<sor>_{fl,ut}.pdf`).
 
+### 7/b. Fogalmazástípusok: `data/official/szovegalkotas.json`
+A szövegalkotási feladatok típusai a vizsgaleírás (`src/pdf/magy_nyelv_es_irod_2024_e.pdf`, középszint, II. feladatlap, 23. és 25. o.) szerint, és minden fogalmazásfeladat (`II` és `I-szovegalkotas` rész) besorolása. A build `official.szk` néven fűzi be.
+- `facts`: `uj` (mikből kell fogalmazást írni 2024-től), `regi` (a 2023-ig érvényes felépítés), `pontozas`.
+- `groups`: `mu` (A) műértelmezés), `tk` (B) témakifejtés), `regi` (2023-ig) – `era`: `uj` | `regi`.
+- `types`: `{id, group, label, long, desc, lesson}`; jelenleg `vers`, `proza`, `drama` (műértelmezés), `motivum`, `eletmu` (témakifejtés), `osszehasonlito`, `erveles`, `gyakorlati` (2023-ig).
+- `tasks`: feladat-id → típus-id. A `check_official.mjs` ellenőrzi, hogy minden pontozott fogalmazásfeladat pontosan egy ismert típusba tartozik, és a `legacyType` feladatok csak a régi típusokba kerülnek.
+- Az app: érettségi-szűrő (`?szk=<típus vagy csoport>`), típus szerinti csoportosítás (`?csop=tipus`), műhely-típusválasztó (`#/gyakorlas/muhely?tipus=<típus>&feladat=<id>`).
+
 ## 8. Szóbeli tételvázlatok: `data/oral.json` (szóbeli-ügynök)
 A tételcímeket a `curriculum.json` `oral` része adja (MINTATÉTELSOR – nem egy iskola hivatalos tételsora).
 ```json
