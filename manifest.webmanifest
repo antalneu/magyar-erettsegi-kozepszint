@@ -1,0 +1,83 @@
+{
+ "id": "./",
+ "name": "Érettségi – magyar és történelem",
+ "short_name": "Érettségi",
+ "lang": "hu",
+ "dir": "ltr",
+ "description": "Középszintű érettségi felkészítő: magyar nyelv és irodalom, történelem. Leckék, szóbeli tételek, gyakorlás – internet nélkül is.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f8f4ee",
+ "theme_color": "#f8f4ee",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Magyar nyelv és irodalom",
+   "short_name": "Magyar",
+   "url": "./magyar/index.html",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Történelem",
+   "short_name": "Töri",
+   "url": "./tori/index.html",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Szóbeli tételek – történelem",
+   "short_name": "Töri szóbeli",
+   "url": "./tori/index.html#/szobeli",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Szóbeli tételek – magyar",
+   "short_name": "Magyar szóbeli",
+   "url": "./magyar/index.html#/szobeli",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
