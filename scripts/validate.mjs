@@ -144,13 +144,14 @@ const setIds = new Set(off.sets.map(s => s.id)); const tids = new Set();
 off.tasks.forEach(t => {
   if (tids.has(t.id)) E('Duplikált feladat-id: ' + t.id); tids.add(t.id);
   if (!setIds.has(t.set)) E(`Feladat ${t.id}: ismeretlen feladatsor`);
-  if (!['I-szovegertes', 'I-irodalmi', 'II'].includes(t.part)) E(`Feladat ${t.id}: hibás rész`);
+  if (!['I-szovegertes', 'I-irodalmi', 'I-szovegalkotas', 'II'].includes(t.part)) E(`Feladat ${t.id}: hibás rész`);
   if (!(t.images || []).length) E(`Feladat ${t.id}: nincs kép`);
   (t.images || []).forEach(i => { if (!fs.existsSync(P('assets', i.src))) E(`Feladat ${t.id}: hiányzó kép ${i.src}`); });
   if (!Number.isInteger(t.flPage) || !Number.isInteger(t.utPage)) E(`Feladat ${t.id}: oldalszám hiányzik`);
-  if (t.points > 0) { if (!topicIds.has(t.topic)) E(`Feladat ${t.id}: ismeretlen témakör ${t.topic}`); if (!(t.lessons || []).length) E(`Feladat ${t.id}: nincs leckéhez sorolva`); if (!t.solution?.summary && !t.solution?.parts?.length) E(`Feladat ${t.id}: nincs megoldás`); }
+  if (t.points > 0) { if (!topicIds.has(t.topic)) E(`Feladat ${t.id}: ismeretlen témakör ${t.topic}`); if (!(t.lessons || []).length) E(`Feladat ${t.id}: nincs leckéhez sorolva`); if (!t.classOnly && !t.solution?.summary && !t.solution?.parts?.length) E(`Feladat ${t.id}: nincs megoldás`); if (t.classOnly && !Number.isInteger(t.utPage)) E(`Feladat ${t.id}: csak besorolt feladatnál kell az útmutató oldalszáma`); }
   (t.lessons || []).forEach(l => { if (!lessonIds.has(l)) E(`Feladat ${t.id}: ismeretlen lecke ${l}`); });
   if (t.solution) walk('feladat ' + t.id, t.solution);
+  if (t.note) walk('feladat ' + t.id + ' megjegyzés', { note: t.note });
 });
 
 // --- másolás-gyanú: hosszú szó szerinti egyezés az útmutatókkal

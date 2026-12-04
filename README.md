@@ -1,6 +1,6 @@
 # Magyar érettségi – középszint
 
-Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok, szóbeli tételek kidolgozva, ábrákkal.
+Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok (2020–2026, mind a 14 középszintű sor, feladatonként témakörhöz és leckéhez sorolva), szóbeli tételek kidolgozva, ábrákkal.
 
 Élő változat (közös oldal a történelemmel, a `gh-pages` ágról): https://antalneu.github.io/magyar-erettsegi-kozepszint/ – a magyar rész: https://antalneu.github.io/magyar-erettsegi-kozepszint/magyar/
 

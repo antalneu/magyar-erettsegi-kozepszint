@@ -107,7 +107,7 @@ A pontozási szempontok és részpontok a javítási-értékelési útmutatókb�
 {
   "sets":[{"id":"24maj","label":"2024. május","date":"2024-05-06","fl":"pdf/k_magyir_24maj_fl.pdf","ut":"pdf/k_magyir_24maj_ut.pdf"}],
   "tasks":[{
-    "id":"24maj-I-sz-03","set":"24maj","part":"I-szovegertes|I-irodalmi|II",
+    "id":"24maj-I-sz-03","set":"24maj","part":"I-szovegertes|I-irodalmi|I-szovegalkotas|II",
     "num":"3.","title":"rövid saját cím","points":3,
     "topic":"topic-id","lessons":["lecke-id"],
     "images":[{"src":"img/off/24maj-I-sz-03-1.webp","w":1600,"h":900}],
@@ -118,6 +118,14 @@ A pontozási szempontok és részpontok a javítási-értékelési útmutatókb�
 }
 ```
 Képek: `assets/img/off/` alá, a build `img/off/...` útvonalon szolgálja ki.
+
+**2020–2023-as (régi szerkezetű) feladatsorok** (2026. dec.): 8 feladatsor (20maj–23okt), a 2024 előtti vizsgaleírás szerint.
+- set: `"format":"regi"` (kötelező a 2024 előtti dátumnál), `"theme"`: a szövegértési szöveg témája.
+- Részek: `I-szovegertes` (forrásszöveg `-00` + kérdések, 40 pont), `I-szovegalkotas` (id-kód `I-szk`: `-01` érvelés, `-02` gyakorlati szövegalkotás, egyet kellett választani, 10–10 pont), `II` (`-01` egy mű értelmezése, `-02` összehasonlító elemzés, 40–40 pont). Irodalmi feladatlap (`I-irodalmi`) nincs.
+- `"classOnly":true`: csak besorolás (cím, témakör, leckék), saját megoldás nélkül – a feladatoldal a javítási útmutató `utPage` oldalára mutat; `solution` ilyenkor nem lehet.
+- `"note"`: rövid magyarázat a feladatoldalon; `"legacyType":true`: 2024-től megszűnt feladattípus (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) – a napi tervben és a vizsgatérképen nem szerepel.
+- Előállítás: `python3 scripts/crop_official_regi.py` (kivágás + `data/official/regi-index.json`), a besorolás `data/official/regi-besorolas.json`, befűzés: `python3 scripts/merge_official_regi.py` (a régi feladatok a `tasks` végére kerülnek, mert az app a piszkozatokat a tömbindexszel menti). Ellenőrzés: `node scripts/check_official.mjs` (a régi sorok pontösszegeit a feladatlap végi összesítő táblából olvassa).
+- Forrás: a hivatalos OH-feladatlapok és útmutatók eredeti PDF-jei (`src/pdf/k_magyir_<sor>_{fl,ut}.pdf`).
 
 ## 8. Szóbeli tételvázlatok: `data/oral.json` (szóbeli-ügynök)
 A tételcímeket a `curriculum.json` `oral` része adja (MINTATÉTELSOR – nem egy iskola hivatalos tételsora).
