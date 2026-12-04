@@ -213,6 +213,29 @@ for (const w of warns) console.log('FIGYELEM: ' + w);
   }
 }
 
+// Fogalmazás-útmutatók és mintadolgozatok (data/fogalmazas.json, forrás: tools/fogalmazas/*.py)
+{
+  const fgPath = P('data/fogalmazas.json');
+  if (fs.existsSync(fgPath)) {
+    const fg = JSON.parse(fs.readFileSync(fgPath, 'utf8'));
+    const szk = JSON.parse(fs.readFileSync(P('data/official/szovegalkotas.json'), 'utf8'));
+    const byId = new Map(off.tasks.map((t) => [t.id, t])), seen = new Set();
+    for (const k of Object.keys(fg.guides || {})) if (!(szk.types || []).some((x) => x.id === k)) err(`fogalmazás: az útmutató típusa ismeretlen: ${k}`);
+    for (const e of fg.essays || []) {
+      if (seen.has(e.id)) err(`fogalmazás: ismétlődő minta: ${e.id}`); seen.add(e.id);
+      if (!fg.guides[e.tipus]) err(`fogalmazás: ${e.id} – nincs útmutató a típushoz: ${e.tipus}`);
+      if (e.task && !byId.has(e.task)) err(`fogalmazás: ${e.id} – ismeretlen feladat: ${e.task}`);
+      if (e.task && (szk.tasks || {})[e.task] !== e.tipus) err(`fogalmazás: ${e.id} – a feladat típusa nem egyezik (${(szk.tasks || {})[e.task]} ≠ ${e.tipus})`);
+      if (!(e.szo >= 500 && e.szo <= 800)) err(`fogalmazás: ${e.id} – ${e.szo} szó (500–800 kell)`);
+      for (const x of e.lessons || []) if (lessonIds.size && !lessonIds.has(x)) err(`fogalmazás: ${e.id} – ismeretlen lecke: ${x}`);
+    }
+    for (const r of fg.lessonSamples || []) { if (seen.has(r.id)) err(`fogalmazás: ismétlődő minta: ${r.id}`); seen.add(r.id); if (lessonIds.size && !lessonIds.has(r.lesson)) err(`fogalmazás: ${r.id} – ismeretlen lecke: ${r.lesson}`); }
+    const covered = new Set((fg.essays || []).map((e) => e.task).filter(Boolean));
+    const newII = off.tasks.filter((t) => t.part === 'II' && t.points > 0 && !t.legacyType && /^2[4-9]/.test(t.set));
+    console.log(`Fogalmazás: ${Object.keys(fg.guides || {}).length} útmutató, ${(fg.essays || []).length} saját + ${(fg.lessonSamples || []).length} lecke-minta; a 2024 utáni II. feladatokból ${newII.filter((t) => covered.has(t.id)).length}/${newII.length}-hez van minta`);
+  }
+}
+
 if (errors.length) {
   for (const e of errors) console.error('HIBA: ' + e);
   console.error(`${errors.length} hiba.`);

@@ -1,0 +1,1308 @@
+{
+ "_info": "Fogalmazás-útmutatók és mintadolgozatok (saját szövegek). Forrás: tools/fogalmazas/*.py – ne szerkeszd kézzel, futtasd: python3 tools/fogalmazas/build_data.py",
+ "marks": {
+  "T": {
+   "label": "Tézis, vezérgondolat",
+   "desc": "Mit állítasz? A bevezetés végén kimondod, a befejezés visszautal rá.",
+   "crit": [
+    "m-tart-problema",
+    "t-tart-tema"
+   ]
+  },
+  "I": {
+   "label": "Idézet, pontos szöveghely",
+   "desc": "Rövid, betűhív idézet idézőjelben, utána a magyarázata.",
+   "crit": [
+    "m-tart-bizonyitas",
+    "t-tart-ertelmezes"
+   ]
+  },
+  "F": {
+   "label": "Szakszó funkcióval",
+   "desc": "Pontos poétikai fogalom, és megmondod, mit ér el a műben.",
+   "crit": [
+    "m-tart-fogalmak",
+    "t-tart-poetika"
+   ]
+  },
+  "A": {
+   "label": "Átvezetés, összevetés",
+   "desc": "Összeköti a bekezdéseket vagy a műveket: hasonlóság, különbség, változás.",
+   "crit": [
+    "m-szerk-bekezdes",
+    "t-tart-osszevetes"
+   ]
+  },
+  "V": {
+   "label": "Saját, indokolt vélemény",
+   "desc": "Személyes, de érvekkel alátámasztott értékítélet.",
+   "crit": [
+    "m-tart-velemeny",
+    "t-tart-velemeny"
+   ]
+  }
+ },
+ "steps": [
+  "**A feladat felbontása (5 perc).** Számozd meg a kiírás utasításait (1., 2., 3.). Ezek lesznek a tárgyalás bekezdései, és a javító is ezeket keresi.",
+  "**Olvasás és jegyzetelés (20–25 perc).** Olvasd el a szöveget kétszer. Másodszorra ceruzával dolgozz: húzd alá a kulcsszavakat, ismétlődéseket, ellentéteket és a fordulópontot.",
+  "**Tézis és vázlat (10 perc).** Írd le egy mondatban, mit állítasz. Alá jöjjön bekezdésenként egy sor: miről szól, melyik idézettel bizonyítod.",
+  "**Írás (70–80 perc).** Bekezdésenként haladj. Minden bekezdés első mondata mondja meg, miről szól, és zárd egy rövid, a tézishez visszakötő mondattal.",
+  "**Ellenőrzés (15 perc).** Számold meg a szavakat (egy sor átlagos szószáma × a sorok száma). Olvasd át külön helyesírásra, idézőjelekre és tulajdonnevekre."
+ ],
+ "stepsTk": [
+  "**A feladat felbontása (5 perc).** Számozd meg a kiírás kéréseit: a téma, a művek száma és fajtája (különböző szerzők, korszakok vagy műnemek?), a külön kért szempont (például poétikai eszközök, beszédmód), és a vélemény, ha kérik.",
+  "**Műválasztás és gyűjtés (20–25 perc).** Írj fel 4–5 szóba jöhető művet, és válaszd ki azt a hármat-négyet, amelyekről a legtöbbet tudsz, és amelyek megfelelnek a kiírásnak. Mindegyikhez jegyezz fel 1–2 pontos idézetet vagy szöveghelyet és egy poétikai eszközt.",
+  "**Tézis és vázlat (10 perc).** Egy mondatban: mi a közös a művekben, és miben különböznek? Bekezdésenként egy mű (vagy egy szempont), a végére egy összevető bekezdés.",
+  "**Írás (70–80 perc).** Művenként haladj, de ne három külön elemzést írj: minden új mű elején egy átvezető mondat kösse az előzőhöz (hasonlóság, különbség, változás).",
+  "**Ellenőrzés (15 perc).** Megvan-e minden kért elem (művek száma, szempont, vélemény)? Számold meg a szavakat, és nézd át a címeket, neveket, idézőjeleket és a helyesírást."
+ ],
+ "guides": {
+  "vers": {
+   "cim": "Verselemzés",
+   "alcim": "Műértelmezés: lírai alkotás (vers, ballada)",
+   "rubric": "muertelmezo",
+   "rovid": "Egy vers értelmezése a kiírás szempontjai szerint: beszédhelyzet, szerkezet, képek és hangnem – mindig idézettel és funkcióval.",
+   "mikor": "Az **A) feladatot** választod, és a bázisszöveg egy vers (ide tartozik a ballada is). A verset a feladatlapon megkapod; a szerzőt nem kell ismerned. A kiírás 2–4 szempontot ad, például: egy motívum olvasatai, a poétikai eszközök szerepe, a lírai én beszédmódja, a szerkezet. A pontok nagy része azon múlik, hogy **minden szempontra külön, kifejtett bekezdéssel** felelsz-e.",
+   "kerdesek": [
+    "**Ki beszél, kihez, milyen helyzetben?** Lírai én, megszólított, napszak, évszak, életkor, hely.",
+    "**Hogyan tagolódik a vers?** Strófák, szerkezeti egységek, keret; hol van a fordulat (hangulat- vagy hangnemváltás)?",
+    "**Mi a vezérmotívum?** Hogyan változik a jelentése a vers elejétől a végéig?",
+    "**Milyen ellentétek szervezik?** Múlt – jelen, fény – sötét, zaj – csend, egyén – közösség.",
+    "**Milyen a hangnem?** Elégikus, ironikus, emelkedett, vallomásos, ünnepélyes – és változik-e?",
+    "**Mit tesz hozzá a forma?** Ismétlés, refrén, rím, ritmus, sorhossz: mit nyomatékosít, milyen hatást kelt?",
+    "**Mit jelent a cím** a vers végére érve?"
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "60–100",
+     "mit": "A vers problémája vagy helyzete egy-két mondatban, nem életrajz. Szerző, cím, ha tudod, keletkezés és műfaj. A végén a **tézis**: mit állítasz a versről a kiírás szempontjai szerint."
+    },
+    {
+     "resz": "Beszédhelyzet és szerkezet",
+     "szo": "100–150",
+     "mit": "Ki beszél, kihez, milyen helyzetben? Hogyan halad a vers, hol a fordulat? Ez a váz, erre épül a többi bekezdés."
+    },
+    {
+     "resz": "A kiírás 1–2. szempontja",
+     "szo": "200–300",
+     "mit": "Szempontonként egy-egy bekezdés. Minden állításhoz rövid idézet, utána a magyarázat: mit jelent, mit bizonyít."
+    },
+    {
+     "resz": "Poétikai eszközök funkcióval",
+     "szo": "100–150",
+     "mit": "2–3 eszköz pontos névvel (metafora, ellentét, ismétlés, alliteráció, verselés). Mindegyiknél mondd meg, mit erősít, milyen hatást kelt."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "Vissza a tézishez: mire jutottál? Utána **indokolt saját vélemény**, például a vers mai érvényességéről vagy arról, mi hatott rád."
+    }
+   ],
+   "fordulatok": [
+    "„A vers egy olyan pillanatot ragad meg, amikor…”",
+    "„Tézisem az, hogy…” / „Dolgozatomban azt mutatom meg, hogyan…”",
+    "„Ezt jól mutatja a(z) … sor: „…”. Itt a … azt fejezi ki, hogy…”",
+    "„A … versszakban fordulat következik be: …”",
+    "„Az ismétlés nyomatékosítja…” / „Az ellentét kiélezi…”",
+    "„Összegezve: …” / „Számomra a vers azért érvényes ma is, mert…”"
+   ],
+   "hibak": [
+    "**Tartalommondás értelmezés helyett.** Az „ezután a költő leírja…” típusú mondatok nem érnek pontot, ha nem követi őket magyarázat.",
+    "**Eszközlista funkció nélkül.** A „van benne metafora és megszemélyesítés” mondat önmagában semmit nem bizonyít.",
+    "**Életrajzzal indítás.** A szerző születési éve nem bevezetés; a vers problémája az.",
+    "**Kimarad egy szempont.** Ha a kiírás három dolgot kér, és csak kettőre felelsz, a tartalmi pont nagy része elveszik.",
+    "**Pontatlan vagy jelöletlen idézet.** Az idézet betűhív, és mindig idézőjelben áll.",
+    "**Nincs tézis.** Ilyenkor a dolgozat megfigyelések halmaza, nem értelmezés."
+   ],
+   "checklist": [
+    "A kiírás minden szempontjára van külön, kifejtett bekezdés.",
+    "A bevezetés végén ott a tézis, és a befejezés visszautal rá.",
+    "Megneveztem a beszédhelyzetet és a vers fordulatát.",
+    "Legalább 4–6 rövid, pontos idézet áll idézőjelben, mindegyik után magyarázat.",
+    "Minden poétikai eszköz mellett ott a funkciója.",
+    "Van saját, indokolt véleményem.",
+    "500–800 szó.",
+    "Külön helyesírási kör: ékezetek, egybeírás, vesszők, tulajdonnevek."
+   ],
+   "vazlat": {
+    "task": "26maj-II-01",
+    "pontok": [
+     "**Tézis:** a tölgy a versben egyszerre menedék, emlékidéző, szülőföld és sírjel. Az ellentétek (zaj – csend, öregség – gyermekkor, élet – halál) ezeket a jelentéseket kapcsolják össze egy életív képévé.",
+     "**Szerkezet:** nyolc strófa, mindegyik az „A tölgyek alatt” sorral indul. A jelen pihenéséből (1–2.) az emlékekbe lép (2–5.), majd vissza a jelenbe (6–7.), végül a jövőbe, a halál felé (8.).",
+     "**1. olvasat – menedék és emlék:** „Hova el nem hat / Város zaja semmi”, „Évem leapadt: / Ime, gyermek lettem”.",
+     "**2. olvasat – szülőföld:** „Szűlőhonomat – / Csakis ott – találtam”; Kanaán – „honom” ellentéte.",
+     "**3. olvasat – sírjel:** a kezdő „pihenni” a zárlatban „lenyugodni” lesz: „Tölgy lenne a fejfám!”",
+     "**Eszközök:** anafora, ellentétek, rövid dalszerű sorok, keresztrím, a hajókerék–vízimalom hangja. **Beszédmód:** E/1, meditatív, emlékező, a végén óhajtó.",
+     "**Befejezés:** az öregkori számvetés derűje; vélemény."
+    ]
+   }
+  },
+  "proza": {
+   "cim": "Novellaelemzés",
+   "alcim": "Műértelmezés: szépprózai mű vagy részlet (novella, regényrészlet)",
+   "rubric": "muertelmezo",
+   "rovid": "Egy novella vagy regényrészlet értelmezése: elbeszélő, szerkezet, szereplők, motívumok és üzenet – nem a cselekmény újramesélése.",
+   "mikor": "Az **A) feladatot** választod, és a bázisszöveg prózai: novella vagy regényrészlet. 2020 óta ez a leggyakoribb műértelmező feladat. A kiírás jellemzően három dolgot kér: egy **tartalmi kérdést** (szereplők, viszonyok, egy jelenség), egy **szerkezeti kérdést** (felépítés, ellenpont, motívumok) és egy **elbeszélésmódbeli kérdést** (nézőpont, idő, párbeszéd). A cselekményt a javító ismeri: csak annyit idézz fel belőle, amennyi az állításodhoz kell.",
+   "kerdesek": [
+    "**Ki mondja el a történetet?** E/1 vagy E/3 elbeszélő; mit tud, mit nem; milyen távolságból beszél?",
+    "**Hogyan épül fel?** Expozíció, bonyodalom, fordulópont, zárlat. Van-e keret, két idősík, visszatekintés?",
+    "**Mi a konfliktus?** Szereplők között, a szereplő és a világ között, vagy a szereplőn belül?",
+    "**Mit mondanak és mit hallgatnak el a szereplők?** Párbeszéd, gesztus, tekintet, kimondatlanság.",
+    "**Milyen motívumok térnek vissza?** Tárgyak, napszak, időjárás, színek, hangok – mit jelentenek a történetben?",
+    "**Hogyan zárul?** Csattanó, nyitott vég, ironikus fordulat – és mit kezd vele az olvasó?",
+    "**Mi az általános érvényű üzenet?** Miért több a történet egyetlen esetnél?"
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "60–100",
+     "mit": "A novella alapproblémája egy-két mondatban. Szerző, cím, ha tudod, a kor. A végén a **tézis**: mit mutat meg a mű, és milyen eszközökkel."
+    },
+    {
+     "resz": "Helyzet és elbeszélő",
+     "szo": "80–120",
+     "mit": "Röviden a kiinduló helyzet. Ki beszél és honnan (nézőpont, idősík)? Ez a keret, ebben helyezed el a többi megfigyelést."
+    },
+    {
+     "resz": "A kiírás tartalmi szempontja",
+     "szo": "150–250",
+     "mit": "Szereplők, viszonyok, a kért jelenség, jelenetekre bontva. Minden állításhoz szöveghely vagy rövid idézet."
+    },
+    {
+     "resz": "Szerkezet és motívumok",
+     "szo": "120–180",
+     "mit": "Hogyan épül fel a történet (fordulópont, ellenpont, keret)? Mely motívumok térnek vissza, és mit jelentenek?"
+    },
+    {
+     "resz": "Elbeszélésmód",
+     "szo": "80–120",
+     "mit": "Nézőpont, párbeszéd, idő, hangnem (irónia, tárgyilagosság), a zárlat hatása."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "Az általános érvényű üzenet, visszakötve a tézishez. **Indokolt vélemény:** miért fontos ma is a kérdés, amit a mű felvet?"
+    }
+   ],
+   "fordulatok": [
+    "„A novella egy hétköznapinak tűnő helyzetből indul: …”",
+    "„Az elbeszélő … nézőpontjából látjuk az eseményeket, ezért…”",
+    "„A fordulópont az a pillanat, amikor…”",
+    "„A … motívum a történet elején még csak…, a végére azonban…”",
+    "„A szöveg nem mondja ki, hogy…, de a … (gesztus, tárgy) jelzi.”",
+    "„A zárlat nyitva hagyja a kérdést, hogy… – ez az olvasót arra készteti, hogy…”"
+   ],
+   "hibak": [
+    "**Végigmeséli a cselekményt.** A javító ismeri a szöveget; a puszta újramesélés nem értelmezés.",
+    "**Összekeveri a szerzőt és az elbeszélőt.** Mindig az elbeszélőről írj, akkor is, ha E/1-ben beszél.",
+    "**Nem nevezi meg a fordulópontot és a zárlat szerepét.**",
+    "**Motívumokat felsorol, de nem értelmez.** Az „visszatér a köd motívuma” mondat után kell a jelentése is.",
+    "**Elmarad az elbeszélésmód.** Ezt a kiírás szinte mindig kéri.",
+    "**Túl hosszú bevezetés** a korszakról vagy a szerzőről."
+   ],
+   "checklist": [
+    "Kimondtam, ki az elbeszélő és milyen nézőpontból beszél.",
+    "Megneveztem a fordulópontot, és értelmeztem a zárlatot.",
+    "A kiírás minden szempontjára van külön bekezdés.",
+    "Legalább három visszatérő motívumot értelmeztem.",
+    "A cselekményből csak annyi van benne, amennyi az állításaimhoz kell.",
+    "Van tézis, és van indokolt vélemény.",
+    "500–800 szó, helyesírási kör kész."
+   ],
+   "vazlat": {
+    "task": "24okt-II-01",
+    "pontok": [
+     "**Tézis:** a novellában a ki nem mondott szó alakítja a sorsokat. Egy elmaradt kérdés és egy elhárító mozdulat huszonkét évet határoz meg. Az elbeszélés maga is elhallgatja a kérdést, ettől lesz általános érvényű.",
+     "**Elbeszélő, keret:** E/3, a fiatal pap nézőpontja (szabad függő beszéd), benne az özvegy beágyazott vallomása; a ködös estébe érkezés és távozás kerete.",
+     "**A pap:** merev, óvatos, ítélkező gondolatok („Milyen büszkék ezek!”, „Rossz házasság volt”), szűkszavú válaszok („Azt hiszem, értem”, „Talán”).",
+     "**Az özvegy:** fegyelmezett, „bezárt és szenvtelen”; hangtalan sírás, akadozó, kihagyásos vallomás, a végén „gonosz, fájdalmas” kitörés.",
+     "**Z.:** szemérmes, szűkszavú, nem nyelvi jelek (bokaösszevágás, mennyezetre nézés), a tükörjelenet ki nem mondott kérdése, a halálos ágyon írt „A választ!”.",
+     "**Prózapoétika:** névtelen szereplők (típusok), tárgyak (tükör, esküvői kép, lovaglócsizma), köd és eső, három pont és gondolatjel a beszédben, paradox cím.",
+     "**Befejezés:** a szavak és a tettek viszonya; vélemény."
+    ]
+   }
+  },
+  "drama": {
+   "cim": "Drámarészlet elemzése",
+   "alcim": "Műértelmezés: drámarészlet",
+   "rubric": "muertelmezo",
+   "rovid": "Egy jelenet értelmezése: helyzet, konfliktus, a szereplők beszédmódja és viszonya, a szerzői utasítások, a jelenet szerepe a műben.",
+   "mikor": "Az **A) feladatot** választod, és a bázisszöveg drámarészlet. A vizsgaleírás szerint ez is lehetséges típus, de 2020 óta még nem volt ilyen feladat, ezért kevesen készülnek rá. A drámát **színpadi szövegként** olvasd: beszéd és cselekvés, párbeszéd, monológ, szerzői utasítás. A kiírás jellemzően a konfliktust, a szereplők jellemét és viszonyát, a dialógus sajátosságait és a jelenet szerepét kéri.",
+   "kerdesek": [
+    "**Hol tart a jelenet?** Ha részlet, mi történhetett előtte, és mi következhet? Ezt a szövegből következtesd ki.",
+    "**Ki kivel áll szemben, és mi a tét?** Milyen értékek, érdekek ütköznek?",
+    "**Hogyan beszélnek a szereplők?** Dialógus, monológ, félreszólás, kérdés–felelet, hallgatás, közbevágás.",
+    "**Mit árulnak el a szerzői utasítások?** Gesztus, tér, kellék, belépés és kilépés.",
+    "**Van-e fordulat a jelenetben?** Helyzetváltozás, felismerés, döntés.",
+    "**Milyen a hangnem?** Tragikus, komikus, groteszk, ironikus – és hogyan jön létre?",
+    "**Hogyan jellemzi a nyelv a szereplőt?** Szókincs, mondathossz, verses vagy prózai beszéd, régies vagy köznapi hang."
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "60–100",
+     "mit": "A mű és a jelenet helye egy-két mondatban. A **tézis**: mit tár fel ez a jelenet a konfliktusról és a szereplőkről."
+    },
+    {
+     "resz": "A helyzet és a konfliktus",
+     "szo": "100–150",
+     "mit": "Ki van a színen, mi a tét, mi a szembenállás alapja?"
+    },
+    {
+     "resz": "A szereplők és beszédmódjuk",
+     "szo": "150–250",
+     "mit": "Szereplőnként vagy a párbeszéd menetében: mit mondanak, hogyan, és mit árul el ez róluk? Rövid replikák idézve."
+    },
+    {
+     "resz": "Dramaturgia",
+     "szo": "100–150",
+     "mit": "Fordulat, szerzői utasítások, tér és kellék, a hangnem; a jelenet szerepe a mű egészében."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "Összegzés a tézis fényében, és **indokolt vélemény** a kérdés mai érvényességéről vagy a jelenet színházi hatásáról."
+    }
+   ],
+   "fordulatok": [
+    "„A jelenet a dráma … pontján áll: …”",
+    "„A párbeszédben … kérdez, … pedig kitér – ez a viszonyukat…”",
+    "„A szerzői utasítás (…) jelzi, hogy…”",
+    "„A replikák egyre rövidebbek, ami a feszültség növekedését…”",
+    "„A jelenet a mű egészében azért fontos, mert…”"
+   ],
+   "hibak": [
+    "**Úgy elemzi, mint egy novellát.** Elmarad a dialógus, a szerzői utasítás, a színpadi helyzet.",
+    "**Az egész drámáról ír, nem a megadott részletről.**",
+    "**Nem nevezi meg a konfliktust.**",
+    "**Szereplőleírás idézet nélkül.** A jellemet a replikák bizonyítják."
+   ],
+   "checklist": [
+    "Elhelyeztem a jelenetet a mű menetében (amennyire a szövegből kiderül).",
+    "Megneveztem a konfliktust és a tétet.",
+    "Legalább két szereplő beszédmódját idézettel jellemeztem.",
+    "Kitértem a szerzői utasításokra vagy a színpadi helyzetre.",
+    "Van tézis, van vélemény, 500–800 szó."
+   ],
+   "vazlat": {
+    "essay": "m-madach-tragedia-1",
+    "pontok": [
+     "**Tézis:** az első szín a mű egész konfliktusát megalapozza. Az Úr teremtő rendje és Lucifer tagadása áll szemben, és ebből a vitából születik az ember próbája.",
+     "**Helyzet:** a teremtés befejezése, az angyalok dicsérete; Lucifer egyedül nem dicsér.",
+     "**Az Úr beszédmódja:** nyugodt, ünnepélyes, rövid, kijelentő mondatok („A gép forog, az alkotó pihen”).",
+     "**Lucifer beszédmódja:** vitatkozó, gúnyos, kérdező; a teremtést gépnek, a dicséretet hiúságnak láttatja.",
+     "**Fordulat:** a kiűzés és Lucifer követelése: „egy talpalatnyi föld” – a két fa, ahol az ember próbája kezdődik.",
+     "**Szerep a műben:** keret; az utolsó szín zárómondatával („küzdj és bízva bízzál!”) együtt értelmeződik.",
+     "**Befejezés:** a kétely és a hit vitája ma is; vélemény."
+    ]
+   }
+  },
+  "motivum": {
+   "cim": "Témakifejtés: motívum, toposz, téma",
+   "alcim": "Témakifejtő dolgozat: egy motívum, toposz vagy téma több szerző műveiben",
+   "rubric": "temakifejto",
+   "rovid": "Egy motívum vagy téma bemutatása 3–5 mű alapján, művenként értelmezve és egymással összevetve – nem egymás mellé téve.",
+   "mikor": "A **B) feladatot** választod: nincs megadott szöveg, a műveket **te választod**. A kiírás megadja a témát (pl. az este és az éjszaka, az út és az utazás, a történelem) és a **formai feltételeket**: hány mű, hány különböző szerző, milyen műnem vagy korszak. Gyakran véleményt is kér. A pontok nagy része azon múlik, hogy a választott művekben a téma valóban központi-e, és hogy **összeveted-e** őket.",
+   "kerdesek": [
+    "**Mit jelent a motívum vagy toposz?** Mi az alapjelentése, és milyen jelentésekben él tovább?",
+    "**Mely művekben központi a téma?** Nem elég, ha csak megemlítik.",
+    "**Mit jelent a téma az egyes művekben?** Művenként egy fő jelentés és egy-két szöveghely.",
+    "**Mi a közös, és mi a különbség?** Korszak, műnem, hangnem, beszédhelyzet szerint.",
+    "**Hogyan változik a jelentés?** Korszakról korszakra vagy alkotóról alkotóra.",
+    "**Milyen poétikai eszközök hordozzák?** Kép, szimbólum, allegória, ismétlés.",
+    "**Kér-e a kiírás véleményt?** Ha igen, annak külön bekezdés jár."
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "80–120",
+     "mit": "A téma meghatározása (mit értesz rajta), miért visszatérő. A **tézis** arról, hogyan változik vagy gazdagodik a jelentése. Megnevezed a műveket és a haladás szempontját (időrend vagy jelentés)."
+    },
+    {
+     "resz": "1. mű",
+     "szo": "120–160",
+     "mit": "Mit jelent itt a téma? Szöveghely vagy rövid idézet, értelmezés; a cselekményből csak a szükséges."
+    },
+    {
+     "resz": "2. mű (átvezetéssel)",
+     "szo": "120–160",
+     "mit": "Az első mondat összeköt az előzővel („Míg…, addig…”, „Hasonlóan…, de…”), utána az értelmezés."
+    },
+    {
+     "resz": "3. mű (átvezetéssel)",
+     "szo": "120–160",
+     "mit": "Ugyanígy; ha a kiírás 4–5 művet enged, a negyedik lehet rövidebb."
+    },
+    {
+     "resz": "Összevetés",
+     "szo": "60–100",
+     "mit": "A közös vonások és az eltérések egy helyen: így függ össze a jelentések sora."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "Vissza a tézishez; ha a kiírás kéri, **indokolt vélemény** példával."
+    }
+   ],
+   "fordulatok": [
+    "„Az … toposza az irodalom egyik legrégebbi képe: …”",
+    "„Tézisem az, hogy a … jelentése … felől … felé mozdul.”",
+    "„Míg …-nál a … menedék, addig …-nál…”",
+    "„Hasonló helyzetből indul …, de egészen más következtetésre jut: …”",
+    "„A három mű közös vonása, hogy…; különbségük pedig abban áll, hogy…”",
+    "„Véleményem szerint a téma azért tér vissza újra és újra, mert…”"
+   ],
+   "hibak": [
+    "**A művek egymás mellé téve, összevetés nélkül.** Ez három kis dolgozat, nem egy.",
+    "**Tartalommondás.** A cselekmény helyett a téma jelentésére figyelj.",
+    "**Pontatlan cím vagy szerző**, rosszul felidézett idézet. Fejből csak azt idézd, amit biztosan tudsz; különben pontos utalás.",
+    "**Nem teljesül a formai feltétel:** kevesebb mű, vagy azonos szerző, amikor különbözőt kér.",
+    "**Olyan mű, amelyben a téma csak mellékes.**",
+    "**Elmarad a kért vélemény.**"
+   ],
+   "checklist": [
+    "Teljesül a formai feltétel: a művek száma, a különböző szerzők, a műnem.",
+    "A bevezetés meghatározza a témát, és kimondja a tézist.",
+    "Minden műnél konkrét szöveghely vagy rövid idézet áll.",
+    "Átvezető mondatok kötik össze a műveket, és van egy összevető bekezdés.",
+    "Ha kérte a kiírás, van külön, indokolt vélemény.",
+    "A címek és a szerzők pontosak; 500–800 szó."
+   ],
+   "vazlat": {
+    "task": "25okt-II-02",
+    "pontok": [
+     "**Tézis:** az út a kezdetektől az emberi élet képe. A hazatérés és a beavatás útjától a megtisztulás útján át a kényszerű menetig jut el, és mindig arról szól, ki az ember, amikor úton van.",
+     "**1. Homérosz: *Odüsszeia*** – a hazatérés útja, a kaland mint próbatétel; az eposzi előadásmód.",
+     "**2. Dante: *Isteni színjáték*** – „Az emberélet útjának felén”: az élet útja, az eltévedés és a megtisztulás allegóriája.",
+     "**3. Petőfi Sándor: *János vitéz*** – a mesei beavatási út, a valós és a mesés tér.",
+     "**4. Radnóti Miklós: *Erőltetett menet*** – az út mint kényszer és mégis a hazatérés reménye.",
+     "**Összevetés:** önként vagy kényszerből, kifelé vagy befelé vezető út.",
+     "**Befejezés:** miért él tovább a toposz."
+    ]
+   }
+  },
+  "eletmu": {
+   "cim": "Témakifejtés: életmű, verstípus, műfaj",
+   "alcim": "Témakifejtő dolgozat: egy életmű témája, egy verstípus vagy egy műfaj",
+   "rubric": "temakifejto",
+   "rovid": "Egy szerző pályáján végigvitt téma vagy egy verstípus bemutatása 3 mű alapján: mi marad állandó, és mi változik.",
+   "mikor": "A **B) feladatot** választod, és a kiírás vagy **egy szerző életművében** kér végigkövetni egy témát (pl. Babits ars poeticájának alakulása), vagy **egy verstípust** mutattat be több költőnél (pl. a létösszegző vers). Életműnél a kulcs a **változás**: különböző alkotói korszakokból válassz, és mondd meg, mi változik. Verstípusnál a kulcs a **meghatározás**: mondd ki az ismertetőjegyeket, és mutasd meg őket minden versben.",
+   "kerdesek": [
+    "**Mi a téma vagy a verstípus lényege?** Ezt a bevezetésben definiáld.",
+    "**Milyen korszakokra tagolódik a pálya?** Melyik mű melyikhez tartozik?",
+    "**Mi változik, és mi marad állandó?** A költői szerep, a hangnem, a forma, a világkép.",
+    "**Milyen lírai beszédmódok jelennek meg?** Vallomásos, tárgyias, szerepvers, megszólító, imaszerű, ironikus.",
+    "**Verstípusnál:** milyen élethelyzetben szólal meg a beszélő? Milyen motívumok, képek fejezik ki a típus lényegét?"
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "80–120",
+     "mit": "A téma vagy verstípus meghatározása. A **tézis** a változás irányáról, illetve a típus közös vonásairól. A három mű megnevezése."
+    },
+    {
+     "resz": "1. mű / korszak",
+     "szo": "130–170",
+     "mit": "A korszak egy mondatban, majd a mű értelmezése a téma szempontjából, rövid idézettel; a beszédmód megnevezése."
+    },
+    {
+     "resz": "2. mű / korszak",
+     "szo": "130–170",
+     "mit": "Átvezetés: mi változott és miért? Utána értelmezés idézettel."
+    },
+    {
+     "resz": "3. mű / korszak",
+     "szo": "130–170",
+     "mit": "Ugyanígy. Életműnél ez gyakran a pálya összegzése."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "A változás íve egy-két mondatban, vissza a tézishez; saját vélemény."
+    }
+   ],
+   "fordulatok": [
+    "„A pálya elején … még…, később azonban…”",
+    "„A változás oka részben a kor (…), részben a költő személyes sorsa (…).”",
+    "„Ez a vers már egészen más beszédmódban szól: …”",
+    "„A létösszegző vers beszélője olyan helyzetben szólal meg, amikor…”",
+    "„Mindhárom versben közös, hogy…, eltérő viszont…”"
+   ],
+   "hibak": [
+    "**Életrajz a téma helyett.** A pálya adatai csak a változás magyarázatához kellenek.",
+    "**Azonos korszakból választott művek**, amikor a kiírás különbözőt kér; így nem látszik a változás.",
+    "**Nincs meghatározás** a verstípusról.",
+    "**Elmarad a beszédmód**, pedig a kiírás gyakran külön kéri."
+   ],
+   "checklist": [
+    "A bevezetés meghatározza a témát vagy a verstípust.",
+    "A művek különböző korszakokból valók (életmű), vagy különböző költőktől (verstípus).",
+    "Minden műnél megneveztem a beszédmódot, és van rövid idézet.",
+    "Kimondtam, mi változik és miért.",
+    "Van tézis és vélemény, 500–800 szó."
+   ],
+   "vazlat": {
+    "task": "24maj-II-02",
+    "pontok": [
+     "**Tézis:** Babits költői hitvallása a magába zárt lírikus elszigeteltségétől a közösségért felelős, szóló költőig jut el. A változást a világháború és a személyes szenvedés indítja el.",
+     "**1. A lírikus epilógja (1903):** „Csak én birok versemnek hőse lenni” – az én börtöne, „az alany és a tárgy”; filozofikus, zárt forma.",
+     "**(+ In Horatium, 1904):** a változás vállalása – a fiatal költő programja.",
+     "**2. Húsvét előtt (1916):** a háború ellen kiáltó költő, „S ha kiszakad ajkam, akkor is”; szenvedélyes, közösségi hang.",
+     "**3. Jónás könyve / Jónás imája (1938–39):** „vétkesek közt cinkos aki néma”; önironikus prófétaszerep, imaszerű beszéd.",
+     "**Befejezés:** az ívet a felelősség szó foglalja össze; vélemény."
+    ]
+   }
+  },
+  "osszehasonlito": {
+   "cim": "Összehasonlító elemzés (2023-ig)",
+   "alcim": "Két vers összevetése – 2024 óta nem vizsgafeladat, de jó gyakorlás",
+   "rubric": "muertelmezo",
+   "rovid": "Két vers közös témájának és eltérő megközelítésének bemutatása: a hasonlóságok alapján a különbségek értelmezése.",
+   "mikor": "2023-ig a II. feladatlap egyik választható feladata volt. 2024 óta nem kérik, de a témakifejtő dolgozat összevető része ugyanezt a készséget méri, ezért a régi feladatok jó gyakorlást adnak. Két olyan vers a bázis, amelyben közös a téma vagy a helyzet, de más a korszak, a hangnem vagy a beszédmód.",
+   "kerdesek": [
+    "**Mi a két vers közös pontja?** Téma, helyzet, motívum, műfaj.",
+    "**Miben különböznek?** Beszédhelyzet, hangnem, szerkezet, forma, korszak.",
+    "**Mi a különbségek oka?** Kor, stílusirányzat, alkati vagy élethelyzetbeli különbség.",
+    "**Melyik felépítés illik jobban?** Művenként haladsz (A, aztán B, végén összevetés), vagy szempontonként (beszédhelyzet A–B, képek A–B…)?"
+   ],
+   "sablon": [
+    {
+     "resz": "Bevezetés",
+     "szo": "60–100",
+     "mit": "A közös téma, a két vers megnevezése, és a **tézis** a lényegi különbségről."
+    },
+    {
+     "resz": "Első vers",
+     "szo": "150–200",
+     "mit": "Beszédhelyzet, szerkezet, képek, idézettel – a közös téma szempontjából."
+    },
+    {
+     "resz": "Második vers, folyamatos összevetéssel",
+     "szo": "150–200",
+     "mit": "Minden megfigyelést az első vershez viszonyítasz („ezzel szemben…”, „hasonlóan…”)."
+    },
+    {
+     "resz": "Összegző összevetés",
+     "szo": "80–120",
+     "mit": "Hasonlóságok és különbségek egy helyen, a különbségek okával."
+    },
+    {
+     "resz": "Befejezés",
+     "szo": "60–100",
+     "mit": "Vissza a tézishez, saját vélemény: melyik megközelítés áll közelebb hozzád, és miért."
+    }
+   ],
+   "fordulatok": [
+    "„Mindkét vers … helyzetből szólal meg, de…”",
+    "„Ezzel szemben a második versben…”",
+    "„A különbség oka részben a korszak: …”"
+   ],
+   "hibak": [
+    "**Két külön elemzés, összevetés nélkül.**",
+    "**Csak hasonlóságok** – a különbségek adják az értelmezés lényegét.",
+    "**Egyenetlen arány:** az egyik vers alig szerepel."
+   ],
+   "checklist": [
+    "Kimondtam a közös témát és a lényegi különbséget.",
+    "Mindkét vers nagyjából azonos súllyal szerepel.",
+    "Van összevető bekezdés, a különbségek okával.",
+    "500–800 szó."
+   ],
+   "vazlat": {
+    "task": "20okt-II-02",
+    "pontok": [
+     "**Közös téma:** az ősz mint az elmúlás évszaka.",
+     "**Berzsenyi: *A közelítő tél*** – elégikus, a mulandóság fájdalma, klasszicista képek.",
+     "**Petőfi: *Itt van az ősz, itt van újra*** – derűs, bensőséges hang, a természet pihenése.",
+     "**Különbség oka:** alkat, kor, élethelyzet.",
+     "**Vélemény:** melyik hang áll közelebb hozzád."
+    ]
+   }
+  }
+ },
+ "essays": [
+  {
+   "id": "m-25okt-hamis-tanu",
+   "tipus": "vers",
+   "cim": "Arany János: A hamis tanú",
+   "works": [],
+   "lessons": [
+    "ir-arany",
+    "sz-muertelmezo-lira"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "A hazugságnak vannak olyan formái, amelyek kívülről igazságnak látszanak: aki ügyesen fogalmaz, szó szerint nem hazudik, mégis becsap másokat. Arany János 1852-ben, nagykőrösi éveiben írt balladája, *A hamis tanú* egy ilyen „ravasz” eskü történetét mondja el egy Körös menti monda alapján. [T]Tézisem az, hogy a ballada a bűn, a büntetés és a bűnhődés hármasát úgy bontja ki, hogy az elbeszélő hangja, a háromrészes balladai szerkezet és a baljós képek együtt mutatják meg: a lelkiismeretet nem lehet kijátszani, és a magunkra mondott átok beteljesül.[/T]"
+    ],
+    [
+     "1. szempont · az elbeszélői szólam",
+     "A ballada drámai módon, egy felszólítással indul: „Állj elő, vén Márkus! vedd le a süveget”. Nem tudjuk pontosan, ki beszél, de a hang ünnepélyes és ellentmondást nem tűrő, mintha a közösség és Isten nevében szólna. [F]Az eskü-jelenet kérdés–felelet szerkezete[/F] (az „Esküszöl” kérdésre újra és újra „Esküszöm” a felelet) fokozza a feszültséget: Márkus egyre súlyosabb átkot mond magára. Az elbeszélő ugyanakkor nem mindentudó bíró, hanem kérdező szemlélő: „Kezei reszketnek: tán erő hijában? / Tán a lelki vádtól, vénség álarcában?” Ezek a kérdések sejtetik a bűnt, de nem mondják ki, így az olvasó is a gyanakvó tanú helyzetébe kerül. A csalás titkát végül nem az elbeszélő, hanem a ladányi lakoma mulatozó közössége fecsegi ki: „Talpa alá tette, úgy esküdt a földre.” A harmadik részben az elbeszélő hangja megváltozik: a halászokhoz fordul, figyelmeztet és tanít, mint egy prédikátor."
+    ],
+    [
+     "2. szempont · műfaj és szerkezet",
+     "[A]Ez a hangváltás már a ballada szerkezetéhez vezet.[/A] A ballada Gyulai Pál meghatározása szerint „tragédia dalban elbeszélve”: drámai, epikus és lírai elemeket egyesít. Arany a művet három számozott részre osztja, és ez a tagolás pontosan követi az alapmotívumot. Az első rész a **bűn**: a hamis eskü. A második a **bűnhődés és a büntetés**: Márkus a lakomán „mintha keserűt érezne a borban”, komor lesz, elsorvad, és „aznap esztendőre” meghal. Halála után pedig szó szerint beteljesül az átok, amelyet magára mondott: a föld kiveti, és az örvény hánytatja. A harmadik rész a tanulság: „S ne mondjatok esküt, ha nem igaz hittel.” [F]A balladai homály, vagyis a kihagyásos előadás[/F] itt is fontos: nem látjuk az ítéletet, sem azt, mit érez Márkus, csak a jeleket. A belső, lelki bűnhődés így a külső, természetfeletti büntetés előzményévé válik, és a kettő egyetlen láncot alkot."
+    ],
+    [
+     "3. szempont · a képvilág",
+     "A ballada képei előre jelzik a véget. Márkus már az eskü pillanatában úgy áll, „mintha sírt keresne”, [F]a hasonlat[/F] pedig zúzmarás téli fához méri: „Téli fának hinnéd, mit a zúz belombol”. A „galamb-ősz” fej az ártatlanság és a tisztes öregség színe, ezért ironikus ellentétben áll a hamis esküvel. A legerősebb kép az eskütevő mozdulat visszatérése: a sírból kikelt halott „három ujját emeli az égre”, és az „mintha kékes lánggal égne”. Az eskü gesztusa így a kárhozat jelévé válik. A temetés jelenetében [F]a szóismétlés[/F] („amint hull, amint hull”) a hulló föld ritmusát utánozza, a holdfényes örvény képe pedig („ezüst pikkelyekkel”) kísértetiessé teszi a tájat. Az „Oldjak-e? kössek-e?” kérdés is, amelyről a vers azt mondja: „Kétélű a kérdés”, a hamis eskü természetét mutatja: aki kétértelmű szóval csalt, az örökre kétértelmű szóval kísért. [F]A felező tizenkettes sorok és a páros rímek[/F] egyenletes lüktetése a népi mondák előadásmódját idézi."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Összegezve: Arany balladájában az elbeszélő kérdező, majd figyelmeztető hangja, a háromrészes szerkezet és a sötét, előrejelző képek együtt mutatják meg, hogyan vezet a bűn a bűnhődésig és a büntetésig. [V]Véleményem szerint a mű ma is érvényes, mert a talpa alá tett föld trükkje ma is ismerős: a formailag igaz, valójában megtévesztő kijelentés. Arany azt üzeni, hogy az igazmondás nem szavak technikája, hanem lelkiismeret kérdése, és ezzel én is egyetértek.[/V]"
+    ]
+   ],
+   "task": "25okt-II-01",
+   "megj": "Figyeld meg: a dolgozat a kiírás három szempontját (elbeszélő, műfaj és szerkezet, képvilág) három külön bekezdésben tárgyalja, és mindegyiket visszaköti a bűn–bűnhődés–büntetés alapmotívumhoz.",
+   "szo": 569
+  },
+  {
+   "id": "m-26maj-tolgyek-alatt",
+   "tipus": "vers",
+   "cim": "Arany János: A tölgyek alatt",
+   "works": [],
+   "lessons": [
+    "ir-arany",
+    "sz-muertelmezo-lira"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Az öregség egyik ajándéka, hogy egy hely, egy hang vagy egy fa árnyéka egyszerre hozza vissza az egész életet. Arany János 1877 nyarán, a Margitszigeten írta *A tölgyek alatt* című versét, élete utolsó alkotói korszakában, amikor a kapcsos könyv verseiben számot vetett önmagával. [T]Tézisem az, hogy a címadó tölgy a versben egyszerre menedék, emlékidéző, szülőföld és sírjel, és ezeket a jelentéseket az ellentétek kapcsolják össze egy teljes életív képévé.[/T]"
+    ],
+    [
+     "Szerkezet · az ismétlés mint keret",
+     "A vers nyolc versszaka közül szinte mindegyik ugyanazzal a sorral kezdődik: „A tölgyek alatt”. [F]Ez az anaforaszerű ismétlés refrénként[/F] tartja össze a verset, és minden strófában új oldalról mutatja meg ugyanazt a helyet. A vers íve az időben halad: a jelen pihenéséből az emlékekbe lép, aztán visszatér a jelenbe, a záró versszak pedig a jövőbe, a halál felé tekint. Így a tölgyek alatti hely az élet minden szakaszát magába fogadja."
+    ],
+    [
+     "1. szempont · a tölgy olvasatai",
+     "Az első olvasat a **menedék**: a tölgyek alá „el nem hat / Város zaja semmi”, ott árnyak és fényfoltok vegyülnek. A második az **emlékidézés**: a hely visszafiatalítja a beszélőt: „Évem leapadt: / Ime, gyermek lettem”. Felidézi, hogyan mászta meg a tölgy sudarát, és madarászott. Az emlékezés őszinte: azt is bevallja, hogy gyerekként a társaival „Madárfiakat / Kifeszíténk nyárssal”. [A]Az emlékekből egy újabb, tágabb jelentés nő ki:[/A] a tölgy a **szülőföld** jelképe lesz. „Szűlőhonomat – / Csakis ott – találtam”, mondja, és ahol a tölgy „tengve, tunyán” nő, ott a bőség földje, a bibliai Kanaán sem lett hazája. Végül a zárlatban a tölgy **sírjel**: „Egyszerüen, bár / Tölgy lenne a fejfám!” Az erős, hosszú életű fa így az életet és a halált, a gyermekkort és az öregséget egyaránt magába foglalja."
+    ],
+    [
+     "2. szempont · az ellentétek szerepe",
+     "A vers jelentését [F]ellentétpárok[/F] építik. A város zaja áll szemben a sziget csendjével, az árnyék a fénnyel, az öregség a gyermekkorral („Évem leapadt”). A bőség földje, Kanaán, a szegényebb, de igazi „hon” ellentéte. Különösen szép a jelen és a múlt összejátszása: a Dunán járó gőzhajók kerekének zubogását a beszélő ábrándjában a gyerekkori vízimalom hangjának hallja: „Hajrá, gyerekek: / A vízi malom!” A legfontosabb ellentét keretet is ad a versnek: az első versszak még csak „pihenni” szeret a tölgyek alatt, az utolsó már „lenyugodni” vágyik ott. A pihenés örök nyugalommá mélyül. Az alkony képe is ezt készíti elő: a „Hűsebb fuvalat” és a hazasietés azt jelzi, hogy a napszak az élet estéjének metaforája."
+    ],
+    [
+     "3. szempont · a lírai én beszédmódja",
+     "A lírai én első személyben, vallomásosan és meditatívan szól. Hangja közvetlen és egyszerű, szinte beszélgető: „Oly otthonos itten!” [F]A rövid, dalszerű sorok és a keresztrímek[/F] könnyed, népdalszerű lüktetést adnak a versnek, ami ellensúlyozza a téma komolyságát. A beszélő önmagát is szelíd iróniával látja: „Jobb ott, melegebben, / Ki vén, ki beteg...” A zárlat óhajtó módja („Vágynám lenyugodni”) pedig nem tragikus, hanem megbékélt: nem a halált siratja, hanem egyszerű sírhelyet kér."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Arany verse tehát a tölgy képébe sűríti egy élet egészét: a menedéket, a gyermekkort, a szülőföldet és a végső nyugalmat. Az ellentétek nem szakítják szét, hanem összekötik az élet szakaszait. [V]Számomra az a legmeghatóbb, hogy az idős költő nem fél az elmúlástól, és nem nagy szavakkal búcsúzik: egyetlen egyszerű kívánsága van, egy fa. Szerintem ez a derűs elfogadás ma is erőt adhat annak, aki szembenéz a saját múltjával.[/V]"
+    ]
+   ],
+   "task": "26maj-II-01",
+   "megj": "A dolgozat a „motívum olvasatai” kérést négy pontosan elkülönített jelentéssel teljesíti, és mindegyikhez idézetet hoz. Az ellentétekről szóló bekezdés nem felsorol, hanem megmutatja, mit érnek el.",
+   "szo": 509
+  },
+  {
+   "id": "m-26okt-alkonyi-prologus",
+   "tipus": "vers",
+   "cim": "Babits Mihály: Alkonyi prológus",
+   "works": [],
+   "lessons": [
+    "ir-babits",
+    "sz-muertelmezo-lira"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Sokan tapasztaljuk, hogy a nap zaja után, az esti csendben jönnek a legmélyebb gondolatok. Babits Mihály 1909-ben írt *Alkonyi prológus* című verse erről a pillanatról szól: arról, hogyan születik meg a dal, amikor elcsendesedik a nappal. A cím műfajmegjelölése, a prológus (*előhang*) is erre utal: a vers egy kezdet, a dal születésének előjátéka. [T]Tézisem az, hogy a versben az alkony a takarás, a csend és a felszabadulás napszaka. Ezek a tulajdonságai teszik lehetővé, hogy a nappal elnémított, fájdalmas lélek dalra fakadjon, és a költő meglássa azt, ami másoknak rejtve marad.[/T]"
+    ],
+    [
+     "1. szempont · érzések és viselkedésformák",
+     "Az alkonyhoz a versben többféle érzés kapcsolódik. Az első a **fájdalom**: a beszélő így szólítja meg a dalt: „ki fájsz a szívemben ki tudja mióta?”, önmagáról pedig azt mondja: „mert fájni születtem, ki dalra születtem”. [F]A párhuzamos szerkezet[/F] azonosítja a fájdalmat és a költészetet: aki dalra született, annak a fájdalom is sorsa. A második a **remény és a dac**: „megéri, megéri, aki fiatal”. Az alkony a **lázadóké és a szerelmeseké** is: „kedves az alkony annak, aki lázad / és kedves az alkony annak, ki szeret”. A viselkedésformák ehhez illenek: a nappal és a lárma „magányba” űzte a beszélőt, most pedig ki akar törni a házból, és „nem tűrni az égnél lentebb födelet”. Az alkony tehát a menekülés, a titkos találkozás és a szabadság ideje."
+    ],
+    [
+     "2. szempont · miért az alkony a dal napszaka?",
+     "[A]Ezekből az érzésekből érthető, miért éppen az alkony segíti a dal születését.[/A] Az első jellemvonása a **takarás**: a vers első sora szerint „jó takaró”, amely elrejti és védi azt, ami nappal sebezhető. A második a **csend**: „csittul a zaj: elhallgat a fény és fölvillan a dal”. Ebben a sorban [F]a szinesztézia[/F] (a fény „elhallgat”) azt fejezi ki, hogy a nappal fénye és zaja egyformán elnyomja a belső hangot. A harmadik a **kitárulkozás**: ilyenkor „Az ég is ilyenkor kitakarózik / és emberi szemnek kirakja a kincsét”, vagyis megjelennek a csillagok, a lélek pedig „fölakarózik”, és „rázza bilincsét”. A zárlat ezt a költő kiváltságaként fogalmazza meg: „másnak csupa fátyol, neked csupa látás”. Ami a többieknek sötétség, az a dalnak, és így a költőnek is, látás és megértés: „itt van az alkonyat, itt van az áldás”."
+    ],
+    [
+     "3. szempont · a költői eszközök szerepe",
+     "A vers hatását elsősorban a zenei eszközök adják. [F]A refrénszerű ismétlés[/F] („itt van az alkony”) keretbe foglalja a művet: az első sorban még bejelentés, az utolsóban már áldás. [F]A belső rímek és az alliteráció[/F] („Villanj csodavillany, villanj csodanóta”) a felvillanó dal fényét és lendületét érzékeltetik; a modern „villany” szó pedig a századelő városi világát hozza a természeti képbe. A dalt [F]megszólítja[/F] a beszélő, és két merész [F]hasonlattal[/F] jellemzi: „mint éji merénylő, titkos szerető”. Ez a két kép a dal veszélyes, tiltott, de vágyott természetét mutatja: a költészet egyszerre támadás a nappali rend ellen és szerelmi találkozás. Az ég [F]megszemélyesítése[/F] („kitakarózik”) pedig az egész világot az intimitás, a meghitt feltárulkozás pillanatává teszi."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Babits verse tehát az alkonyt a költészet szülőidejeként mutatja be: a takaró, elcsendesítő, kitárulkozó napszak felszabadítja a fájdalmas, lázadó és szerelmes lelket, és látóvá teszi a költőt. [V]Szerintem a vers ma is igaz, mert a nappali „lárma” ma talán még hangosabb, mint 1909-ben. Aki alkot, vagy csak gondolkodni szeretne, annak ma is szüksége van egy saját *alkonyra*, egy csendes órára, amikor meghallja a belső hangját.[/V]"
+    ]
+   ],
+   "task": "26okt-II-01",
+   "megj": "A kiírás három kérdést tesz fel, és a dolgozat mindháromra külön bekezdéssel felel. Figyeld meg az átvezetést a második bekezdés elején: összeköti az érzéseket a napszak jellemvonásaival.",
+   "szo": 521
+  },
+  {
+   "id": "m-24maj-olasz-fagylaltos",
+   "tipus": "proza",
+   "cim": "Karinthy Frigyes: Az olasz fagylaltos",
+   "works": [
+    "karinthy-frigyes--az-olasz-fagylaltos"
+   ],
+   "lessons": [
+    "ir-nyugat",
+    "sz-muertelmezo-epika"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Mennyit ér egy ember terve, ha a történelem közbeszól? És meg lehet-e érteni ésszel azt, amit valaki csak megérez? Karinthy Frigyes *Az olasz fagylaltos* című novellája ezt a két kérdést kapcsolja össze egy különös véletlen történetében. [T]Tézisem az, hogy a novella kétrészes, ellenpontozó szerkezete és visszatérő motívumai azt mutatják meg, hogy a történelem vakon, névtelenül sújt le az egyénre, és hogy a művész ösztönös megérzése olyasmit tud, amit a tudományos magyarázat nem ér el.[/T]"
+    ],
+    [
+     "Szerkezet · két idősík, egy titok",
+     "A novella két számozott részből áll, köztük tizenhárom év telik el. Az első rész 1914 tavaszán, Budapesten játszódik: az elbeszélő a fiatal zeneszerzővel, B.-vel sétál a Liget felé, aki lelkesen beszél készülő operájáról. Egyszerre „halálosan rosszkedvű” lesz, amikor elhalad mellettük egy olasz fagylaltos. A második rész Padovában történik, egy osteriában, ahol a pincér elmondja, hogy 1914-ben Pesten volt fagylaltárus, aztán az Isonzónál lelőtt egy magyar tisztet, akiről később megtudta, hogy „híres zenész volt odahaza”. [F]A két rész ellenpontozza egymást[/F]: az első kérdést tesz fel (mi okozta a rosszkedvet?), a második megadja a választ. A titok kulcsa, a név, csak a legutolsó mondatban hangzik el, [F]csattanóként[/F]."
+    ],
+    [
+     "1. szempont · egyén és történelem",
+     "Az első részben az egyén terve határtalannak látszik: B. azt hiszi, operája „nemcsak az ő életében, de a muzsika történetében is fordulópont lesz”. Az elbeszélő ezt a reményt két szűkszavú mondattal zárja le: „Akkor beszéltem vele utoljára. Egy hónap múlva kitört a világháború, és ő az első csapatokkal elment.” [F]A tömör, tényközlő mondatok[/F] ellentétben állnak az előző oldalak áradó, zenei képeivel: a világtörténelem nem magyaráz, csak bekövetkezik. A gyilkos sem gonosz ember. Az elbeszélő „jelentéktelen, érdektelen arc”-ként emlékszik rá, a pincér pedig így beszél tettéről: „nagyon sajnáltam szegényt”, és keresztet tett a sírjára. A háború egymást nem ismerő, egymást nem gyűlölő embereket fordít egymás ellen; az egyik kitüntetést kap, a másik meghal. Az egyén sorsa a történelemben tehát véletlennek látszik, és éppen ez benne a kegyetlen."
+    ],
+    [
+     "2. szempont · ösztönös és tudományos megismerés",
+     "[A]A novella másik ellentéte a két megismerési mód szembeállítása.[/A] Az elbeszélő a „szigorúan egzakt lélekelemző módszer”, vagyis Freud pszichoanalízisének lelkes híve. Azt magyarázza B.-nek, hogy „véletlen nincsen”, és a rosszkedv oka egy elfelejtett gyermekkori emlék lehet. B. „Udvariasan végighallgatott”, de nem győzte meg. A második rész fordít egyet ezen: az elbeszélőnek igaza van abban, hogy nincs véletlen, csak éppen rossz irányba keresett. A magyarázat nem a múltban, hanem a jövőben volt. A művész ösztöne előre megérezte a halálát hozó embert, az ész pedig a múltban kutatott. [F]Az irónia[/F] abban is megmutatkozik, hogy az elbeszélő saját tudattalanja működik úgy, ahogy elmélete leírja: a pincér „valami oknál fogva” egy ismerősére emlékezteti, és csak a történet végén jön rá, kire."
+    ],
+    [
+     "3. szempont · motívumok",
+     "A novella egyik legfontosabb motívuma a **zene**. Az első rész tele van zenei képekkel: szvit, opera, a „Szférák zenéjének” szólamai, a harangszó mint „árva timpano”. A második részben a zene lefokozva tér vissza: a pincér egy pesti slágert dalol („Ujjé, a lizsében nagyszerű”), a nagy zeneszerző nevét pedig „képtelenül torz módon ejtve” mondja ki. Az **alkony** és a felhők mögül előtörő „szikrázó paripák” látomása előre jelzi a háborút. Beszédes az a mozdulat is, hogy a fagylaltos kocsija miatt „félre is álltunk egy pillanatra, hogy elmehessen mellettünk”: [F]szimbolikusan[/F] a két fiatalember félreáll, hogy elmenjen mellettük a sors."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Karinthy novellája tehát a két idősík ellenpontjával, a zene és az alkony motívumával és az elbeszélő önironikus hangjával mutatja meg az egyén kiszolgáltatottságát a történelemnek. Megmutatja azt is, hol ér véget a racionális magyarázat. [V]Számomra a novella azért nyugtalanító, mert nem ad megnyugtató választ: nem mondja, hogy a megérzés mindig igaz, de azt sem, hogy az ész mindent megmagyaráz. Szerintem éppen ez a nyitottság teszi ma is érvényessé: a háborúk áldozatai ma is névtelen, „jelentéktelen” emberek kezétől halnak meg.[/V]"
+    ]
+   ],
+   "task": "24maj-II-01",
+   "megj": "A dolgozat a szerkezetet az elején tárgyalja, mert a másik két szempont (egyén és történelem, kétféle megismerés) csak a két rész ellenpontjából érthető.",
+   "szo": 597
+  },
+  {
+   "id": "m-24okt-a-valasz",
+   "tipus": "proza",
+   "cim": "Márai Sándor: A válasz",
+   "works": [
+    "marai-sandor--a-valasz"
+   ],
+   "lessons": [
+    "ir-proza-20",
+    "sz-muertelmezo-epika"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Van, amikor egyetlen ki nem mondott mondat egy egész életet meghatároz. Márai Sándor *A válasz* című novellája egy temetés estéjén játszódik, és egy huszonkét éve megválaszolatlan kérdésről szól. [T]Tézisem az, hogy a novellában a kimondatlanság alakítja a sorsokat. Egy elmaradt kérdés és egy elhárító mozdulat egy egész házasságot határoz meg, az elbeszélés pedig maga is elhallgatja a kérdést, és ettől válik a történet általános érvényűvé.[/T]"
+    ],
+    [
+     "1. szempont · a három szereplő kommunikációja",
+     "A **fiatal pap** feszesen, óvatosan viselkedik az idegen, gazdag házban: „nem nyúlt a borhoz és nem beszélt”. Gondolatai annál ítélkezőbbek: „Milyen büszkék ezek!”, és az esküvői kép láttán azt gondolja: „Rossz házasság volt”. Szóban végig szűkszavú marad: „Azt hiszem, értem”, majd egyetlen szó: „Talán”. Az **özvegy** a temetésen „bezárt és szenvtelen”, szemével igazgatja a felszolgálókat. Amikor egyedül marad a pappal, megtörik, de a sírása is „szemérmes”, „hangtalan”. Vallomása tele van elakadásokkal, kihagyásokkal és önjavításokkal („nem, nem tudom elmondani”), a végén pedig „gonosz, fájdalmas hangsúllyal” tör ki belőle a kérdés: „De hát ki ért egy embert?” A halott **Z.** szinte csak nem nyelvi jelekkel beszélt: „Összevágta bokáját”, úgy kérte meg a felesége kezét, kérések előtt a mennyezetre nézett, „mintha számolna”. A döntő jelenetben is a teste beszél: két kezét az asszony vállára teszi, a tükörben kérdező arccal hajol fölé, „Már megmozdult az ajka”. Utolsó üzenete is írás, nem beszéd: „A választ!”"
+    ],
+    [
+     "2. szempont · a kimondatlanság szerepe",
+     "[A]A három szereplő tehát mind hallgat valamiről, és ez a hallgatás alakítja a történetet.[/A] A házasság kezdettől a kimondatlanságra épült: „De soha nem beszéltünk erről.” Az özvegy szerint „Csak az élet tud válaszolni”, a szavak keveset érnek. A fordulópont is egy elmaradt beszélgetés: a férj kérdezni akar, az asszony rosszkedvűen ellöki a kezét, és Z. „Soha többé nem beszélt róla”. Egy pillanat huszonkét évet határoz meg. A halálos ágyon írt két szó a kimondatlanság utolsó, kétségbeesett áttörése, de már késő. [F]Az elbeszélés maga is kihagyásos[/F]: sem az özvegy, sem az olvasó nem tudja meg, mi volt a kérdés. Az özvegy záró kérdései („Nem volt válasz az egész életem? Szavakkal is meg kellett volna mondani?”) nyitva maradnak, a pap pedig csak annyit felel: „Talán”."
+    ],
+    [
+     "3. szempont · prózapoétikai jegyek",
+     "A novella egyik fontos eszköze a **nézőpont**: [F]az E/3-as elbeszélő a pap szemével láttat, szabad függő beszéddel[/F] („A gyászhoz alázat kell, gondolta”), így az olvasó vele együtt ítél elhamarkodottan, majd vele együtt döbben rá tévedésére. [F]A beágyazott elbeszélés[/F], az özvegy vallomása, a történet magját a mű közepére helyezi. Az **atmoszféra** is jelentést hordoz: az eső „nedves gyolcsán” át alig érezni az ősz illatát, a döntő beszélgetés félhomályban zajlik, a pap pedig ködben érkezik és ködben távozik. Beszédesek a **tárgyak**: a szigorú tekintetű esküvői kép, a tükör, amelyben „találkoztak pillantásaink”, mintha a két ember csak közvetve, tükörképen keresztül láthatná egymást. A szereplők **névtelensége** (Z., az özvegy, a pap) típussá emeli őket. A cím pedig [F]paradox[/F]: *A válasz* éppen arról szól, hogy válasz nincs."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Márai novellája a szereplők szűkszavú beszédével, gesztusaival és hallgatásával, a kihagyásos elbeszéléssel, a jelentéses tárgyakkal és a névtelen szereplőkkel mutatja meg, milyen súlya lehet a ki nem mondott szónak. A pap a végén „öregebbnek érezte magát”: megtanulta, hogy egy ember belső világát nem lehet egy pillantásból megítélni. [V]Szerintem a novella ma különösen érvényes. Rengeteget kommunikálunk, mégis gyakran éppen a legfontosabbat nem mondjuk ki, mert félünk vagy szégyelljük. A mű arra figyelmeztet, hogy a szeretetet nemcsak élni, hanem néha szavakkal is mondani kell.[/V]"
+    ]
+   ],
+   "task": "24okt-II-01",
+   "megj": "A kiírás három szereplőt nevez meg; a dolgozat mindhármat külön jellemzi nyelvi ÉS nem nyelvi jelekkel, és csak utána értelmezi a kimondatlanságot.",
+   "szo": 542
+  },
+  {
+   "id": "m-25maj-meddig-el-egy-fa",
+   "tipus": "proza",
+   "cim": "Örkény István: Meddig él egy fa?",
+   "works": [
+    "orkeny-istvan--meddig-el-egy-fa"
+   ],
+   "lessons": [
+    "ir-masodik-felszazad",
+    "sz-muertelmezo-epika"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Mit tesz az ember, ha tudja, hogy kevés ideje maradt? Örkény István *Meddig él egy fa?* című novellája egy különös adásvétel történetét mondja el a második világháború végén, egy ködös téli napon. [T]Tézisem az, hogy a novella két női szereplő ellenpontjára épül: az egyik az életet, a másik a halált hordozza. A motívumok és a tárgyilagos, párbeszédes elbeszélésmód azt mutatják meg, hogy a halállal szembenéző ember az életnél tartósabb nyomot keres.[/T]"
+    ],
+    [
+     "1. szempont · az ellenpontozó szerkezet",
+     "A novella minden elemében ellentétpárokat épít. **Bánné** fiatal; az elbeszélő szerint „Élettel teli kis asszony volt, minden porcikája kerek”, és márciusra gyermeket vár. **Az idegen asszony** öregedő, divatjamúlt, arcáról „pikkelyekben pattogzott a púder”, és méhében rákos daganat van. [F]A legélesebb ellenpont[/F] éppen a méh: az egyikben új élet, a másikban halálos betegség növekszik. A párbeszédben a két dolog közvetlenül egymás mellé kerül: az idegen közli betegségét, és rögtön megkérdezi: „Mikorra várja?” Bánné a jövőnek él (gyümölcsfák, ára, haszon), az idegen a múltnak: retiküljében régi levelek, lejárt zsebnaptárak, elmosódott fényképek vannak. A háttér is kettős: közeledik a front, a németek rekvirálnak, Bánnéék mégis disznóölésre készülnek."
+    ],
+    [
+     "2. szempont · a motívumok jelentése",
+     "[A]Ezt az ellentétet a visszatérő motívumok mélyítik el.[/A] A **köd** a bizonytalanság és a halál közelségének jele: eltünteti a kerítést, a fák csak „halvány ceruzavonás”-ként derengenek benne. Az elbeszélő mégis meglepő [F]hasonlattal[/F] írja le: „mint egy gyerekpelenka, olyan sűrű szövésű volt a köd” – a halál képébe az élet képe szövődik. A **fa** a novella központi motívuma. Az idegen először a „zörgő, csontos ágaival” álló fűzre figyel fel, végül a magányos hársat választja, amely „egy életrevaló, izmos, de nem nagyon szép kamasz”-hoz hasonlít. Nem elvinni akarja, hanem megvenni úgy, hogy ott maradjon: „Itt marad, ahol van”, mondja, majd hozzáteszi: „De azért az enyém.” A fa az ő túlélése, valami élő, ami utána is megmarad. Fontos a **retikül** és a papagájfejű **esernyő** is: az egyik egy egész élet emlékeit cipeli, a másik groteszk, „hűdésesen” néző üvegszemeivel az asszony bénultságát tükrözi."
+    ],
+    [
+     "3. szempont · az elbeszélésmód",
+     "Örkény elbeszélője [F]E/3-ban, tárgyilagosan[/F] szól, és szinte semmit nem magyaráz. A novella nagy része párbeszéd, rövid, kopogó mondatokban. Az érzelmeket nem nevezi meg, csak a gesztusokat mutatja: Bánné kétszer is „köhintett”, és „rekedten” ígéri meg, hogy gondját viseli a fának. Az idegen asszony neve el sem hangzik; az elbeszélő hol *érkezőnek*, hol *őszülő asszonynak*, a végén már *ősz hajú asszonynak* nevezi, mintha a szemünk előtt öregedne. [F]A groteszk[/F] is jellemző Örkényre: az asszony arcát egy könnyek nélkül síró, „belisztezett arcú bohóc”-éhoz hasonlítja. A cím kérdése a végén hangzik el: „Meddig él egy hárs?” – „Még annál is tovább”, mint száz év. A zárókép pedig az élet győzelmét mutatja: Bánné úgy dolgozik, „mint egy táncosnő, aki füllel nem hallható zenére mozog”."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Örkény novellája tehát az élet és a halál ellenpontjára épül, a köd, a fa és a tárgyak motívumai mélyítik el ezt az ellentétet, a tárgyilagos, párbeszédes elbeszélésmód pedig visszafogottságával teszi megrendítővé a történetet. [V]Engem az ragadott meg a legjobban, hogy a haldokló asszony nem panaszkodik, hanem gondoskodik: ápolási díjat fizet egy fáért. Szerintem ez a novella azt mutatja meg, hogy a halál tudatában is lehet méltósággal, sőt reménnyel cselekedni, és ezt ma is fontos üzenetnek tartom.[/V]"
+    ]
+   ],
+   "task": "25maj-II-01",
+   "megj": "Az ellenpontozó szerkezet bizonyításához a dolgozat konkrét párokat állít szembe (fiatal–öregedő, terhesség–daganat, jövő–múlt), és mindegyiket a szövegből igazolja.",
+   "szo": 508
+  },
+  {
+   "id": "m-madach-tragedia-1",
+   "tipus": "drama",
+   "cim": "Madách Imre: Az ember tragédiája – az első szín",
+   "works": [
+    "madach-imre--az-ember-tragediaja"
+   ],
+   "lessons": [
+    "ir-drama-magyar",
+    "sz-muertelmezo-epika"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Van-e értelme a világnak, és érdemes-e küzdeni benne? Madách Imre 1859–1860-ban írt drámai költeménye, *Az ember tragédiája* erre a kérdésre keresi a választ az emberiség történetén keresztül. A mű tizenöt színből áll: az első három és az utolsó szín a bibliai keret, a közbülső színek pedig Ádám álmaiban az emberiség történetének egy-egy korszakát mutatják be. Az első szín a mennyben játszódik, a teremtés befejezésének pillanatában. [T]Tézisem az, hogy ez a rövid szín a mű egész konfliktusát megalapozza: az Úr teremtő rendje és Lucifer tagadása között itt kezdődik a vita, amelynek próbája az ember lesz.[/T]"
+    ],
+    [
+     "1. szempont · a helyzet és a konfliktus",
+     "A szín ünnepélyes helyzettel indul: a teremtés kész, az angyalok, Gábor, Mihály és Rafael főangyal sorra dicsérik a művet. Az Úr maga jelenti be: „Be van fejezve a nagy mű, igen. / A gép forog, az alkotó pihen.” [F]A konfliktus[/F] akkor robban ki, amikor Lucifer nem csatlakozik a dicsérethez. Nem tiszteletlenségből hallgat, hanem elvből: szerinte a teremtésben nincs semmi csodálnivaló, és ő maga is ott volt a kezdetnél, mint a tagadás szelleme. A tét tehát óriási: a világ értelme és jósága kerül kérdőjelre."
+    ],
+    [
+     "2. szempont · a szereplők beszédmódja",
+     "[A]A két fél nemcsak a véleményében, hanem a beszédmódjában is különbözik.[/A] Az Úr nyugodtan, rövid, kijelentő mondatokban szól. Neki nem kell érvelnie, hiszen ő a teremtő; tekintélye a hangjában van. Az angyalok himnikus hangon, egymást követve dicsérnek, beszédük a rendet tükrözi. Lucifer ezzel szemben [F]vitatkozó, gúnyos, kérdező[/F] hangon beszél. A teremtést gépnek, a dicséretet üres hízelgésnek látja, és a teremtő célját is megkérdőjelezi. Érdekes, hogy az Úr saját szavai adnak ehhez kapaszkodót: a „gép” [F]metaforája[/F] az Úr szájából a tökéletes rendet jelenti, Lucifer felől nézve viszont lélektelen szerkezetet. A szín drámaisága ebben a nézőpontütközésben rejlik: ugyanaz a világ az egyik félnek mű, a másiknak hiba."
+    ],
+    [
+     "3. szempont · a fordulat",
+     "A szín fordulata a szakítás. Az Úr elveti magától Lucifert, aki azonban nem távozik üres kézzel: részt követel a teremtésből, hiszen szerinte ő is ott volt a kezdetnél. Az Úr gúnyosan teljesíti a kérést: neki adja az Éden két fáját, a tudás és az örök élet fáját, de előbb megátkozza őket. Lucifer szerint ennyi is elég: „S egy talpalatnyi föld elég nekem”, vagyis egyetlen kis pont, ahonnan a tagadás megdöntheti a világot. Ezzel [F]a drámai helyzet[/F] alapjai megteremtődnek: a következő színben ezek a fák lesznek az ember kísértésének eszközei. A vita a mennyből a földre kerül át, és a világ értelméről szóló kérdésre nem érvekkel, hanem az ember sorsával kell felelni."
+    ],
+    [
+     "4. szempont · a szín szerepe a műben",
+     "Az első szín [F]keretet[/F] teremt: a mű végén, a tizenötödik színben ismét az Úr szól, és az utolsó szavai („Mondottam, ember: küzdj és bízva bízzál!”) válaszolnak arra a kétségre, amelyet Lucifer az első színben felvetett. A történelmi színek, amelyekben Ádám újra és újra csalódik, így egyetlen nagy vita érvei lesznek. Az első szín nélkül nem értenénk, miért vezeti Lucifer Ádámot a korokon át: azért, hogy bebizonyítsa, a teremtés kudarc. Az ember tehát nem egyszerűen szereplője, hanem tétje a műnek: az ő küzdelme dönti el, kinek van igaza."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Az első szín tehát a mű alapkonfliktusát fogalmazza meg: a teremtő rend és a tagadás összecsapását, amelyet a két fél eltérő beszédmódja tesz láthatóvá. Lucifer követelése pedig elindítja a drámát. [V]Szerintem Lucifer kérdései azért nyugtalanítóak ma is, mert sokszor mi is feltesszük őket: van-e értelme annak, amit csinálunk? Madách nem hallgattatja el a kételkedőt, hanem végigjárja vele az emberiség útját, és ezt nagyon becsületes válasznak tartom.[/V]"
+    ]
+   ],
+   "kiiras": "*Saját gyakorló kiírás:* Értelmezze Madách Imre *Az ember tragédiája* című drámai költeményének első színét! Mutassa be az Úr és Lucifer konfliktusát, a szereplők beszédmódját, és térjen ki arra, milyen szerepe van a színnek a mű egészében! Írásműve 500–800 szó terjedelmű legyen!",
+   "megj": "Drámarészletnél mindig írj a beszédmódról és a színpadi helyzetről, ne csak a tartalomról. 2020 óta nem volt drámarészlet a vizsgán, ezért ez gyakorló feladat.",
+   "szo": 545
+  },
+  {
+   "id": "m-24maj-babits-ars-poetica",
+   "tipus": "eletmu",
+   "cim": "Babits Mihály ars poeticájának alakulása",
+   "works": [
+    "babits-mihaly--a-lirikus-epilogja",
+    "babits-mihaly--in-horatium",
+    "babits-mihaly--husvet-elott",
+    "babits-mihaly--jonas-konyve",
+    "babits-mihaly--jonas-imaja"
+   ],
+   "lessons": [
+    "ir-babits",
+    "sz-temakifejto-eletmu"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Az ars poetica, a költői hitvallás arra felel, mit gondol a költő a saját szerepéről: kinek és miért ír, mit tud és mit akar a költészet. Babits Mihály pályáján ez a kérdés végig jelen van, de a válasz sokat változik. [T]Tézisem az, hogy Babits költői hitvallása a magába zárt, a világot csak önmagán át látó lírikus elszigeteltségétől a közösségért felelős, szólni kötelességének érző költőig jut el. A változást a világháború és a személyes szenvedés indítja el.[/T] Ezt három korszak műveivel mutatom be: *A lírikus epilógja*, a *Húsvét előtt* és a *Jónás könyve*, illetve *Jónás imája* alapján."
+    ],
+    [
+     "1. korszak · a bezárt lírikus",
+     "Az első kötet, a *Levelek Iris koszorújából* (1909) záróverse, *A lírikus epilógja* (1903) a fiatal Babits ars poeticája. A vers kezdete pontosan megfogalmazza a költői helyzetet: „Csak én birok versemnek hőse lenni, / első s utolsó mindenik dalomban”. A költő az egész mindenséget szeretné versbe venni, de csak önmagáig jut el. A zárlatban önmagát börtönnek nevezi, mert ő egyszerre „az alany és a tárgy”. [F]A beszédmód filozofikus és vallomásos[/F], a szigorú, zárt szonettforma pedig maga is a bezártság élményét erősíti. [A]Ugyanebben a korszakban azonban már megszólal a nyitás vágya is:[/A] az *In Horatium* (1904) a horatiusi „arany középszer” ellen érvel. Szerinte az emberi lélek „törékeny bár, tengerre termett”, vagyis vállalnia kell a változást és a kockázatot."
+    ],
+    [
+     "2. korszak · a háború ellen kiáltó költő",
+     "[A]Az első világháború alapjaiban változtatja meg ezt a hitvallást.[/A] A *Húsvét előtt* 1916 márciusában született, és Babits maga olvasta fel a Zeneakadémián, a háborús lelkesedés közepén. A vers első sora már nem a bezárt énről, hanem a kimondás kényszeréről szól: „S ha kiszakad ajkam, akkor is”. A költő itt vállalja a következményeket, és a hivatalos hanggal szemben a béke vágyát kiáltja ki, többször ismételt, kiáltásszerű „béke” szavakkal. [F]A beszédmód szenvedélyes, közösségi[/F], a felkiáltások és ismétlések szónoki erőt adnak a versnek. A zárlat népdalszerű egyszerűsége („adjon Isten bort, buzát, / bort a feledésre!”) az egyszerű emberi élet értékét állítja szembe a pusztítással. A költő már nem önmaga hőse, hanem a közösség szószólója."
+    ],
+    [
+     "3. korszak · a próféta felelőssége",
+     "Pályája végén, súlyos betegsége, a gégeműtét idején írta Babits a *Jónás könyvé*t (1938). A bibliai próféta, aki menekül a feladata elől, a költő önironikus önarcképe. Jónás végül teljesíti küldetését, és a mű kimondja az egész életmű egyik legfontosabb tanulságát: „vétkesek közt cinkos aki néma”. A felelősség tehát nem választható: aki látja a bajt, és hallgat, maga is bűnös. Az utóhangként írt *Jónás imája* (1939) imaszerű, alázatos megszólalás. Kezdősora a költő válságát mondja ki („Hozzám már hűtlen lettek a szavak”), és azért könyörög, hogy újra „bátran / szólhassak”. [F]A beszédmód itt elbeszélő, önironikus, majd imaszerű[/F], és már nem a fiatalkori fölény, hanem a kötelesség és az alázat hangja szól."
+    ],
+    [
+     "Befejezés · összegzés és vélemény",
+     "Babits ars poeticája tehát nagy ívet ír le: a „Csak én” költőjéből a „vétkesek közt cinkos aki néma” felismeréséig jut el. A változás iránya a befelé fordulástól a felelősség vállalásáig mutat, és ezzel párhuzamosan változik a beszédmód is: a filozofikus vallomásból szenvedélyes kiáltás, majd alázatos ima lesz. [V]Szerintem Babits pályája azért ma is tanulságos, mert azt mutatja, hogy a tehetség önmagában nem elég: a kimondott szónak súlya van, és aki szólni tud, annak néha kötelessége is szólni.[/V]"
+    ]
+   ],
+   "task": "24maj-II-02",
+   "megj": "Életmű-feladatnál a három mű különböző korszakból való, és minden korszaknál megnevezi a dolgozat a beszédmódot is, mert a kiírás ezt külön kéri.",
+   "szo": 506
+  },
+  {
+   "id": "m-24okt-este-ejszaka",
+   "tipus": "motivum",
+   "cim": "Az este és az éjszaka a magyar lírában",
+   "works": [
+    "babits-mihaly--esti-kerdes",
+    "toth-arpad--esti-sugarkoszoru",
+    "jozsef-attila--kulvarosi-ej"
+   ],
+   "lessons": [
+    "sz-temakifejto-motivum",
+    "ir-babits",
+    "ir-nyugat",
+    "ir-jozsef-attila"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Az este és az éjszaka a líra egyik legrégebbi toposza. A nappal munkájának és zajának vége, ilyenkor az ember magára marad: elgondolkodik, emlékezik, szeret vagy fél. A sötétség egyszerre takar és felfed. [T]Tézisem az, hogy a magyar költők esti verseiben a napszak hol a filozófiai kérdések, hol a szerelmi áhítat, hol a társadalmi nyomor ideje, de mindig a nappal elrejtett igazságok előhívója.[/T] Ezt három költő, Babits Mihály, Tóth Árpád és József Attila egy-egy versén mutatom be."
+    ],
+    [
+     "1. mű · Babits Mihály: Esti kérdés",
+     "Babits 1909-ben írt *Esti kérdés* című verse egyetlen hatalmas mondattal indul, amely az estét gondoskodó takaróként írja le: „Midőn az est, e lágyan takaró / fekete, síma bársonytakaró”. [F]A metafora[/F] szerint az est egy „óriási dajka” leple, amely alatt minden fűszál és lepkeszárny épen pihen. Ez a nyugalom azonban csak felvezetés. Bárhol legyen is az ember, a szépség közepette is ugyanaz a kérdés tör rá: „ez a sok szépség mind mire való?” Az este itt a **létkérdések** napszaka: ilyenkor a lélek nem tud elrejtőzni a végső miértek elől. A hangulat a lágy, ringató képektől a nyugtalan, sorjázó kérdésekig jut el, és a vers végén is „minek az est, e szárnyas takaró?” kérdése marad nyitva."
+    ],
+    [
+     "2. mű · Tóth Árpád: Esti sugárkoszorú",
+     "[A]Míg Babitsnál az este a magányos töprengés ideje, Tóth Árpádnál a szerelmi közösségé.[/A] Az 1920-as években írt *Esti sugárkoszorú* egy közös esti séta pillanatát idézi fel. Az alkonyi fény a kedves hajába „sugárkoszorút” fon, és ez a kép a szerelmes nőt szinte szentté emeli. A lírai én nem tudja, a kedvest látja-e, vagy az „áldott csipkebokor”-t, amelyben egy isten szállt le a földre. [F]A bibliai utalás[/F] az áhítatot fejezi ki: a szerelem pillanata megszentelt. A hosszú, igézett csendet a zárlat oldja fel, amikor a kedves megfogja a kezét, és kitör a vallomás: „mennyire szeretlek!” Itt az este a ritka, törékeny boldogság napszaka, amely a beteg költő számára éppen múlandósága miatt ragyog."
+    ],
+    [
+     "3. mű · József Attila: Külvárosi éj",
+     "[A]József Attila 1932-es *Külvárosi éj*e egészen más éjszakát mutat.[/A] Ez nem a szépség, hanem a nyomor éjszakája. A külvárosban az éj szegényes és fáradt: „S olajos rongyokban az égen / megáll, sóhajt az éj; / leül a város szélinél.” [F]A megszemélyesítés[/F] a munkáshoz teszi hasonlóvá az éjszakát: rongyos, sóhajtozik, leül, és csak „egy kevés holdat gyújt, hogy égjen”. A gyárak „Mint az omladék, úgy állnak”, a szövőgyárakban pedig „a gépek mogorván szövik / szövőnők omló álmait”. Az éjszaka itt társadalmi kép: a kizsákmányolt emberek álmát is a gép szövi, a nyugalom csak látszat. A sötétség a nyomor valóságát nem elrejti, hanem felnagyítja."
+    ],
+    [
+     "Összevetés",
+     "A három vers közös vonása, hogy az este bennük a nappal elrejtett dolgok előhívója: Babitsnál a létkérdéseké, Tóth Árpádnál a szerelem szentségéé, József Attilánál a társadalmi igazságtalanságé. Különbözik azonban a hangulatuk. Babitsnál a kezdeti nyugalom nyugtalanságba fordul, Tóth Árpádnál az áhítat örömbe, József Attilánál a nyomasztó csend lázadó részvétbe. A takaró képe mindhárom versben megjelenik valahogy: Babitsnál bársony, Tóth Árpádnál fénykoszorú, József Attilánál olajos rongy. Ebből a sorból jól látszik, hogyan változik a toposz jelentése."
+    ],
+    [
+     "Befejezés · összegzés",
+     "Az este és az éjszaka tehát a magyar lírában sokféle jelentést hordoz, de mindig a csend és a befelé figyelés pillanata. Ezért alkalmas arra, hogy a költő kimondja, amit nappal elfed a zaj. [V]Szerintem ez a toposz azért él tovább, mert az esti órák ma is ilyenek: amikor elcsendesedik körülöttünk minden, nekünk is ilyenkor jutnak eszünkbe a legfontosabb kérdések.[/V]"
+    ]
+   ],
+   "task": "24okt-II-02",
+   "megj": "Figyeld meg az átvezető mondatokat a 2. és 3. mű elején, és a külön összevető bekezdést: ettől lesz a három elemzésből egy dolgozat.",
+   "szo": 534
+  },
+  {
+   "id": "m-25maj-tortenelem",
+   "tipus": "motivum",
+   "cim": "A történelem mint az irodalom visszatérő témája",
+   "works": [
+    "zrinyi-miklos--szigeti-veszedelem",
+    "kolcsey-ferenc--himnusz",
+    "arany-janos--a-walesi-bardok",
+    "jokai-mor--a-koszivu-ember-fiai"
+   ],
+   "lessons": [
+    "sz-temakifejto-motivum",
+    "ir-regi-magyar",
+    "ir-berzsenyi-kolcsey",
+    "ir-arany",
+    "ir-jokai"
+   ],
+   "bek": [
+    [
+     "Bevezetés · vélemény és tézis",
+     "Az irodalom a kezdetektől mesél a múltról: az eposzok hősei, a krónikák csatái, a nemzeti dalok mind a közös emlékezetet őrzik. [V]Véleményem szerint a történelem azért visszatérő téma, mert az irodalom feladata az, hogy egy közösség megértse önmagát. A múlt eseményei a jelen kérdéseire adnak választ, és az író a régmúlt álarcában a saját korához is szólhat.[/V] [T]Tézisem az, hogy a történelmi művek sosem csak a múltról szólnak: a szerzők a múlt példáját felmutatva saját koruk közösségét akarják bátorítani, figyelmeztetni vagy vigasztalni.[/T] Ezt négy, különböző korban született művön mutatom be."
+    ],
+    [
+     "1. mű · Zrínyi Miklós: Szigeti veszedelem (eposz, 17. század)",
+     "Zrínyi Miklós 1651-ben megjelent eposza dédapja, a szigetvári hős 1566-os hősi halálát dolgozza fel. [F]Az eposz műfaja[/F] alkalmas arra, hogy a történelmi eseményt üdvtörténetté emelje: a mű szerint a török pusztítás Isten büntetése a magyarság bűneiért, Zrínyi és katonái önfeláldozása pedig megváltó cselekedet. Az eposzi kellékek, az isteni beavatkozás és a seregszemle, a várvédők harcát az egész nemzet sorsdöntő ügyévé emelik. A szerző azonban nem csak a múltról beszél. Saját korában, a török elleni harc idején példát akart állítani a nemesség elé: ahogy a dédapa feláldozta magát, úgy kell a jelen nemzedékének is összefognia."
+    ],
+    [
+     "2. mű · Kölcsey Ferenc: Himnusz (líra, 19. század eleje)",
+     "[A]Kölcsey két évszázaddal később lírai formában fordul a múlthoz.[/A] Az 1823-ban írt *Himnusz* alcíme szerint „A magyar nép zivataros századaiból” szól. A vers felidézi a honfoglalást és a dicsőséget, majd a csapásokat: a tatárjárást, a török hódítást, a belviszályokat. A múlt itt a nemzet bűneinek és szenvedéseinek sora, a vers ezért imádság: „Megbünhödte már e nép / A multat s jövendőt!” A történelem felidézése tehát a reformkor előtti nemzetet a megújulás reményére hangolja. A múlt bűnhődése után jövőt kér a közösségnek. [F]A keretes szerkezet[/F] is ezt szolgálja: a vers eleje és vége szinte ugyanazzal a fohásszal fordul Istenhez, a kettő között pedig a történelem képei állnak, mintha a költő bizonyítékokat sorolna a nemzet védelmében."
+    ],
+    [
+     "3. mű · Arany János: A walesi bárdok (ballada, 1857)",
+     "Arany a magyar történelmet idegen díszletek közé rejti. A walesi bárdok a 13. századi Walesben játszódik, ahol Edward király a meghódított tartományban lakomát tart: „Edward király, angol király / Léptet fakó lován”. A bárdok nem hajlandók dicsőíteni a zsarnokot, ezért máglyára kerülnek: „Ötszáz, bizony, dalolva ment / Lángsírba velszi bárd”. [F]A történelmi ballada allegória[/F]: a szabadságharc leverése utáni Magyarországon a költők helytállására és a zsarnokkal szembeni hallgatásra utal. A közvetlen kimondás akkoriban veszélyes lett volna, ezért a költő a múlt álarca mögött mondja el, amit gondol: a költő nem szegődhet a hatalom szolgálatába, még akkor sem, ha az életével fizet érte. A múlt itt rejtett beszéd a jelenről."
+    ],
+    [
+     "4. mű · Jókai Mór: A kőszívű ember fiai (regény, 1869)",
+     "Jókai regénye a közelmúltat, az 1848–49-es szabadságharcot egy család sorsán keresztül mutatja be. A Baradlay fiúk anyjuk hatására apjuk végakarata ellenére a nemzet ügye mellé állnak. A testvérek különböző utakon, a csatatéren, a politikában és a hivatalban szolgálják ugyanazt az ügyet, és mindegyikük áldozatot hoz érte. [F]A regény epikus terjedelme[/F] lehetővé teszi, hogy a történelem nagy eseményei egyéni döntéseken és áldozatokon keresztül váljanak átélhetővé. A kiegyezés után megjelent mű a szabadságharc emlékét a fiatal nemzedék hősi példájaként őrzi meg."
+    ],
+    [
+     "Összevetés és befejezés",
+     "A négy mű négy műnemben és műfajban, négy különböző korban dolgozza fel a történelmet, de céljuk közös: a múlt példájával a jelen közösségéhez szólnak. Zrínyi buzdít, Kölcsey könyörög, Arany rejtett formában figyelmeztet, Jókai emlékeztet és lelkesít. Ez erősíti meg kezdeti véleményemet: a történelem azért tér vissza újra és újra az irodalomban, mert minden kor a múltban keresi önmaga megértését, és az irodalom az a hely, ahol a múlt élővé válik."
+    ]
+   ],
+   "task": "25maj-II-02",
+   "megj": "A kiírás elején kért véleményt a dolgozat rögtön a bevezetésben megfogalmazza, a végén pedig visszatér rá. A négy mű különböző korokból és műnemekből való, ahogy a feladat előírja.",
+   "szo": 552
+  },
+  {
+   "id": "m-25okt-ut-utazas",
+   "tipus": "motivum",
+   "cim": "Az út és az utazás toposza",
+   "works": [
+    "homerosz--odusszeia",
+    "dante-alighieri--isteni-szinjatek",
+    "petofi-sandor--janos-vitez",
+    "radnoti-miklos--eroltetett-menet"
+   ],
+   "lessons": [
+    "sz-temakifejto-motivum",
+    "ir-antik-biblia",
+    "ir-vilag-kozepkor-felvilagosodas",
+    "ir-petofi",
+    "ir-lira-20"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Az út az irodalom egyik legősibb toposza, mert maga az élet is út: van kiindulópontja, akadályai, célja és vége. Aki úton van, az változik, próbára teszik, és közben megtudja, ki ő. [T]Tézisem az, hogy az út toposza a hazatérés és a beavatás kalandjától a lelki megtisztuláson át a kényszerű menetelésig sokféle jelentést hordoz, de mindig arról szól, mi marad meg az emberből, amikor elindul.[/T] Ezt négy szerző művén mutatom be: Homérosz, Dante, Petőfi Sándor és Radnóti Miklós alkotásain."
+    ],
+    [
+     "1. mű · Homérosz: Odüsszeia",
+     "Az *Odüsszeia* az európai irodalom nagy úttörténete. Odüsszeusz a trójai háború után tíz évig bolyong, mire hazajut Ithakába, feleségéhez, Pénelopéhoz. Az út itt **hazatérés**: a hős célja nem a kaland, hanem az otthon visszaszerzése. Az eposz elején a nimfa szigetén vágyakozik haza, a végén pedig álruhában tér vissza, és le kell számolnia a kérőkkel, hogy újra a saját háza ura lehessen. A kalandok, a küklopsz barlangja, a szirének vagy Kirké szigete, próbatételek, amelyekben Odüsszeusz leleményessége és kitartása mutatkozik meg. [F]Az eposzi előadásmód[/F], a nagy ívű, sok epizódból álló elbeszélés azt érzékelteti, hogy a hazatérés hosszú, nehéz folyamat, amelyben a hős maga is megváltozik."
+    ],
+    [
+     "2. mű · Dante: Isteni színjáték",
+     "[A]Dante útja már nem a térben, hanem a lélekben vezet.[/A] Az *Isteni színjáték* első sorai Babits Mihály fordításában így szólnak: „Az emberélet útjának felén / egy nagy sötétlő erdőbe jutottam, / mivel az igaz útat nem lelém.” [F]Az allegória[/F] szerint az út az emberi élet, a sötét erdő a bűnben való eltévedés, a túlvilági vándorlás pedig a lélek megtisztulása. Az útnak kísérője és célja is van: a Pokolban és a Purgatóriumban Vergilius, a római költő vezeti, a Paradicsomban pedig Beatrice. A Poklon, a Purgatóriumon és a Paradicsomon át vezető út a bűn felismerésétől a megváltásig tart. Itt az utazás belső átalakulás."
+    ],
+    [
+     "3. mű · Petőfi Sándor: János vitéz",
+     "Petőfi 1844-ben írt elbeszélő költeményében az út mesei **beavatási út**. Kukorica Jancsi elveszíti a szeretett Iluskát, a sírjáról szedett rózsát magához veszi, elindul, és huszárként, majd mesebeli hősként jut egyre messzebb: óriások, boszorkányok, az Óperencián túli Tündérország. [F]A mese és a valóság keveredése[/F] azt fejezi ki, hogy a szegény juhászbojtár az úton válik igazi hőssé, János vitézzé. Az út vége a szerelem beteljesülése: Iluska rózsából újra életre kel. Ez az út tehát felemel és jutalmaz."
+    ],
+    [
+     "4. mű · Radnóti Miklós: Erőltetett menet",
+     "[A]Radnóti verse a toposz legsötétebb változata.[/A] Az *Erőltetett menet* 1944 szeptemberében született a bori munkatábor felől induló halálmenetben. Az út itt kényszer, a fogoly sorsa: „Bolond, ki földre rogyván fölkél és újra lépked”. A menetelő ember „vándorló fájdalomként” mozdítja testét. A versben mégis megjelenik a hazatérés reménye, az otthon és a feleség képe. Ez a remény adja az erőt a továbbmenéshez, a zárlatban pedig a beszélő társához fordul: „Ne hagyj el, barátom, kiálts rám! s fölkelek!” [F]A hosszú, nehézkes, középen megtört sorok[/F] a vonszolódó lépések ritmusát idézik. A remény és a reménytelenség váltakozása a vers szerkezetét is meghatározza: a beszélő sejti, hogy az otthont talán már feldúlták, mégis ehhez a képhez ragaszkodik, mert csak ez tartja életben."
+    ],
+    [
+     "Összevetés és befejezés",
+     "A négy mű közös vonása, hogy az út próba, amelyen a hős vagy a beszélő megmutatja, mi marad meg benne. A különbség az, hogy kifelé vagy befelé vezet, és önként vagy kényszerből indul el rajta az ember. Odüsszeusz és Radnóti útja egyaránt a hazatérés vágyáról szól, de az egyik kalandos eposz, a másik halálmenet. Dante és Petőfi hőse pedig átalakul az úton. [V]Szerintem a toposz azért él tovább, mert ma is úton vagyunk: költözünk, keressük a helyünket, és nekünk is az a kérdés, hogy hazatalálunk-e önmagunkhoz.[/V]"
+    ]
+   ],
+   "task": "25okt-II-02",
+   "megj": "A kiírás poétikai-nyelvi eszközöket is kér: a dolgozat minden műnél megnevez egyet (eposzi előadásmód, allegória, mesei elemek, sorritmus), és megmondja a funkcióját.",
+   "szo": 558
+  },
+  {
+   "id": "m-26maj-letosszegzo",
+   "tipus": "eletmu",
+   "cim": "Létösszegző versek a magyar lírában",
+   "works": [
+    "arany-janos--epilogus",
+    "kosztolanyi-dezso--boldog-szomoru-dal",
+    "jozsef-attila--szuletesnapomra"
+   ],
+   "lessons": [
+    "sz-temakifejto-eletmu",
+    "ir-arany",
+    "ir-kosztolanyi",
+    "ir-jozsef-attila"
+   ],
+   "bek": [
+    [
+     "Bevezetés · a verstípus és a tézis",
+     "A létösszegző vers olyan lírai alkotás, amelyben a beszélő megáll, visszatekint addigi életére, és mérleget von: mit ért el, mit mulasztott, ki lett belőle. Ehhez mindig egy különleges élethelyzet kell: öregség, betegség, egy születésnap vagy egy fordulópont. A beszélő ilyenkor kívülről is látja önmagát, és egyszerre szól a múltról és a jelenről. [T]Tézisem az, hogy bár a létösszegzés mindhárom általam választott versben számvetés, a mérleg más-más hangnemben és más-más képekkel készül el: Aranynál elégikusan, Kosztolányinál a boldog-szomorú kettősség jegyében, József Attilánál ironikusan.[/T]"
+    ],
+    [
+     "1. vers · Arany János: Epilógus (1877)",
+     "Arany az *Epilógus*t idős korában, betegen írta, és a kapcsos könyv, az *Őszikék* verseinek élére szánta. A számvetés helyzete az öregség, az élet vége felől visszatekintő ember helyzete. A vers kezdete [F]az életút metaforájával[/F] foglalja össze a múltat: „Az életet már megjártam. / Többnyire csak gyalog jártam”. A gyaloglás a szerény, kényelem nélküli, munkás élet képe, szemben a „kevély fogatok”-kal, amelyeket a beszélő soha nem irigyelt. A mérleg fájdalmas: „Mily temérdek munka várt még!... / Mily kevés, amit beválték”. A vers a romantikus, nagy elhivatottságú költőszerep helyett szerény, szinte polgári életet állít elénk: a beszélő nem dicsőséget, hanem nyugalmat kért volna az élettől. Legfőbb vágya, „Egy kis független nyugalmat, / Melyben a dal megfoganhat”, sosem teljesült. [F]Az elégikus hangnem[/F] és a rövid, felező sorok csendes beletörődést fejeznek ki."
+    ],
+    [
+     "2. vers · Kosztolányi Dezső: Boldog, szomorú dal (1917)",
+     "[A]Kosztolányi számvetése egy egészen más élethelyzetből indul:[/A] a beszélő nem öreg, hanem a polgári élet csúcsán áll. A vers első része leltár: „Van már kenyerem, borom is van, / van gyermekem és feleségem.” [F]Az anafora[/F] (a „van” szó ismétlése) a felhalmozott javakat sorolja, és ezzel a boldogság látszatát kelti. A második részben azonban fordulat következik: a beszélő úgy érzi, elveszítette ifjúkori álmait, a nagyobb célt. A tárgyak megvannak, de az a vágy, amely egykor hajtotta, kihunyt, ezért idegennek érzi magát a saját életében. A zárlat egy [F]ellentétes párral[/F] mondja ki a mérleget: „Itthon vagyok itt e világban / s már nem vagyok otthon az égben.” A cím oximoronja pontosan összefoglalja a verset: a földi biztonságért a lélek magasabb otthonával fizetett."
+    ],
+    [
+     "3. vers · József Attila: Születésnapomra (1937)",
+     "József Attila a harminckettedik születésnapján, egy alkalmi helyzetből szólal meg, és a létösszegzést játékossá teszi: „Harminckét éves lettem én – / meglepetés e költemény”. [F]A rövid, csengő rímek és a szójátékok[/F] („csecse / becse”) az önirónia eszközei: a költő mosolyogva vet számot szegénységével és kudarcaival. A vers keletkezésének idején már súlyos lelki válságban élt, az önirónia ezért a fájdalom elviselésének módja is. A vers közepén felidézi, hogyan tanácsolta el az egyetemről professzora egy verse miatt, és ezt a sérelmet büszke dacba fordítja: „Ön, amíg szóból értek én, / nem lesz tanár e féltekén”. A mérleg tehát nem beletörődő: a beszélő minden kudarc ellenére vállalja költői hivatását, és úgy érzi, a nép tanítója lehet."
+    ],
+    [
+     "Összevetés és befejezés",
+     "A három vers közös vonása, hogy egy számvetésre alkalmas élethelyzetben szólal meg a beszélő, és az életét egy-egy jellegzetes képpel összegzi: a gyalog megjárt úttal, a kenyér és bor leltárával, a születésnapi ajándékkal. Különbözik viszont a hangnemük és a mérlegük: Arany beletörődő, Kosztolányi kettős érzésű, József Attila dacos és ironikus. Mindhárom vers azt is megmutatja, hogy a számvetéshez bátorság kell: szembe kell nézni azzal, ami nem sikerült. [V]Számomra József Attila verse a legerősebb, mert megmutatja, hogy a számvetés nem feltétlenül szomorú: a kudarcokból is lehet erőt meríteni, ha az ember vállalja, ki ő.[/V]"
+    ]
+   ],
+   "task": "26maj-II-02",
+   "megj": "Verstípusnál a bevezetés meghatározza a típust, és mindhárom versnél megnevezi a dolgozat a számvetés élethelyzetét, ahogy a kiírás kéri.",
+   "szo": 528
+  },
+  {
+   "id": "m-26okt-maganyos-hosok",
+   "tipus": "motivum",
+   "cim": "Magányos hősök döntései epikai és drámai művekben",
+   "works": [
+    "szophoklesz--antigone",
+    "katona-jozsef--bank-ban",
+    "william-shakespeare--hamlet"
+   ],
+   "lessons": [
+    "sz-temakifejto-motivum",
+    "ir-drama-vilag",
+    "ir-drama-magyar"
+   ],
+   "bek": [
+    [
+     "Bevezetés · tézis",
+     "Vannak helyzetek, amikor az ember nem várhat másokra: egyedül kell döntenie, és a döntése nemcsak a saját sorsát, hanem mások életét is meghatározza. Az irodalom magányos hősei éppen ilyen helyzetben állnak. Belső indítékaikat a környezetük gyakran nem látja, és nem érti. [T]Tézisem az, hogy ezeket a hősöket mindig egy erkölcsi kényszer viszi a döntésre: egy olyan érték, amelyet fontosabbnak tartanak a saját biztonságuknál. Tetteik következményei viszont túlnőnek rajtuk, és tragédiát okoznak.[/T] Ezt három drámán, Szophoklész *Antigoné*ján, Katona József *Bánk bán*ján és Shakespeare *Hamlet*jén mutatom be."
+    ],
+    [
+     "1. mű · Szophoklész: Antigoné",
+     "Antigoné döntése a legtisztább példa. Kreón király megtiltja, hogy Polüneikészt, a városa ellen harcoló testvért eltemessék. Antigoné az istenek íratlan törvénye és a testvéri kötelesség nevében mégis eltemeti. **Egyedül** cselekszik: húga, Iszméné nem mer vele tartani. Döntését a lelkiismeret szava viszi, és vállalja érte a halált. Kreón is a maga módján magányos: a város rendjét védi, és sokáig senkire sem hallgat. A következmények azonban túlnőnek rajta. Kreón csak Teiresziasz figyelmeztetése után enged, de akkor már késő: Antigoné meghal, a fia, Haimón is a halálba követi, majd Kreón felesége is. [F]A tragikus konfliktus[/F] abból fakad, hogy két érthető érték ütközik, és egyik fél sem enged."
+    ],
+    [
+     "2. mű · Katona József: Bánk bán",
+     "[A]Antigonéval szemben Bánk sokáig nem tudja, mit tegyen.[/A] Ő az ország nádora, aki a király távollétében egyszerre kerül szembe a közéleti és a magánéleti válsággal. A meráni Gertrudis királyné idegen udvara kifosztja az országot, Tiborc, a paraszt a nép nyomorát panaszolja el neki, közben pedig a királyné öccse, Ottó elcsábítja feleségét, Melindát. Bánk végül a királyné megölésével dönt, de úgy, hogy nem lát tisztán. [F]Tragikus vétsége[/F], hogy tettével semmit sem old meg: Melinda megtébolyodik és elpusztul, ő maga erkölcsileg összeomlik. A dráma szerkezete is ezt a magányt erősíti: mindenki tőle vár döntést, Petur bán összeesküvői éppúgy, mint Tiborc, de senkiben sem bízhat igazán. Bánk magányos hős, mert a rá nehezedő kötelességek között senki nem segít neki dönteni."
+    ],
+    [
+     "3. mű · Shakespeare: Hamlet",
+     "Hamlet magánya a gondolkodás magánya. Apja szelleme elárulja neki, hogy nagybátyja, Claudius gyilkolta meg, és bosszút követel. A dán királyfi egyedül marad a titokkal: barátja, Horatio az egyetlen, akiben megbízhat, de a döntés terhét ő sem veheti le róla. Hamlet színlelt őrületbe menekül, és nagy monológjaiban a létről és a cselekvésről töpreng. A „Lenni vagy nem lenni” kérdése az emberi cselekvés értelmét firtatja. Hamlet tehát nem a döntésképtelenség, hanem a túlzott lelkiismeretesség hőse. Amikor mégis cselekszik, tévedésből megöli Poloniust, és ez elindítja a katasztrófák láncát: Ophélia beleőrül és vízbe fullad, a végső párviadalban pedig Gertrud, Laertes, Claudius és Hamlet is elpusztul. [F]A drámai irónia[/F] itt az, hogy a megtisztítani akart világ a tisztítás áldozatává válik."
+    ],
+    [
+     "Összevetés · és ma?",
+     "A három hős közös vonása, hogy egy erkölcsi parancs viszi őket a döntésre, egyedül maradnak vele, és a tettük messze túlmutat rajtuk. Antigoné határozottan cselekszik, Bánk és Hamlet hosszan vívódik, de mindhárman mások életét is megváltoztatják. [V]Véleményem szerint ilyen magányos hősök napjainkban is léteznek: azok, akik egyedül szólalnak fel egy igazságtalanság ellen a munkahelyükön, az iskolában vagy a nyilvánosság előtt, és vállalják a következményeket. Ilyen lehet egy diák, aki kiáll egy megalázott osztálytársa mellett, vagy egy szakember, aki egyedül figyelmeztet egy veszélyre, amikor a többiek hallgatnak. Az ő motivációjuk is gyakran láthatatlan, és sokszor csak évekkel később derül ki, mennyit köszönhet nekik a közösség.[/V]"
+    ]
+   ],
+   "task": "26okt-II-02",
+   "megj": "A kiírás három kérést tartalmaz (a döntés körülményei, a következmények, és vélemény a mai magányos hősökről); a dolgozat mindhármat teljesíti, a véleményt külön bekezdésben.",
+   "szo": 528
+  }
+ ],
+ "lessonSamples": [
+  {
+   "id": "m-ady-ugaron",
+   "lesson": "ir-ady",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Ady Endre: A magyar Ugaron",
+   "works": [
+    "ady-endre--a-magyar-ugaron"
+   ]
+  },
+  {
+   "id": "m-ady-szerelem",
+   "lesson": "ir-ady",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "A szerelem változó képe Ady Endre költészetében",
+   "works": [
+    "ady-endre--heja-nasz-az-avaron",
+    "ady-endre--elbocsato-szep-uzenet",
+    "ady-endre--orizem-a-szemed"
+   ]
+  },
+  {
+   "id": "m-arany-agnes",
+   "lesson": "ir-arany",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Arany János: Ágnes asszony",
+   "works": [
+    "arany-janos--agnes-asszony"
+   ]
+  },
+  {
+   "id": "m-arany-bun",
+   "lesson": "ir-arany",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "A bűn és a bűnhődés Arany János balladáiban",
+   "works": [
+    "arany-janos--agnes-asszony",
+    "arany-janos--a-walesi-bardok"
+   ]
+  },
+  {
+   "id": "m-babits-esti",
+   "lesson": "ir-babits",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Babits Mihály: Esti kérdés",
+   "works": [
+    "babits-mihaly--esti-kerdes"
+   ]
+  },
+  {
+   "id": "m-babits-szerep",
+   "lesson": "ir-babits",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "A költői szerep változása Babits Mihály pályáján",
+   "works": [
+    "babits-mihaly--a-lirikus-epilogja",
+    "babits-mihaly--husvet-elott",
+    "babits-mihaly--jonas-konyve",
+    "babits-mihaly--jonas-imaja"
+   ]
+  },
+  {
+   "id": "m-berzsenyi-tel",
+   "lesson": "ir-berzsenyi-kolcsey",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Berzsenyi Dániel: A közelítő tél",
+   "works": [
+    "berzsenyi-daniel--a-kozelito-tel"
+   ]
+  },
+  {
+   "id": "m-haza-sorsa",
+   "lesson": "ir-berzsenyi-kolcsey",
+   "i": 1,
+   "tipus": "motivum",
+   "cim": "A haza sorsa Berzsenyi Dániel és Kölcsey Ferenc költészetében",
+   "works": [
+    "berzsenyi-daniel--a-magyarokhoz",
+    "kolcsey-ferenc--himnusz",
+    "kolcsey-ferenc--huszt"
+   ]
+  },
+  {
+   "id": "m-csokonai-remeny",
+   "lesson": "ir-csokonai",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Csokonai Vitéz Mihály: A Reményhez",
+   "works": [
+    "csokonai-vitez-mihaly--a-remenyhez"
+   ]
+  },
+  {
+   "id": "m-csokonai-stilus",
+   "lesson": "ir-csokonai",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "Stílusirányzatok találkozása Csokonai Vitéz Mihály lírájában",
+   "works": [
+    "csokonai-vitez-mihaly--a-remenyhez",
+    "csokonai-vitez-mihaly--a-tihanyi-ekhohoz"
+   ]
+  },
+  {
+   "id": "m-herczeg-sors",
+   "lesson": "ir-herczeg",
+   "i": 0,
+   "tipus": "eletmu",
+   "cim": "A nemzeti sors kérdései Herczeg Ferenc történelmi műveiben",
+   "works": [
+    "herczeg-ferenc--bizanc",
+    "herczeg-ferenc--a-het-svab",
+    "herczeg-ferenc--az-elet-kapuja"
+   ]
+  },
+  {
+   "id": "m-jokai-hos",
+   "lesson": "ir-jokai",
+   "i": 0,
+   "tipus": "eletmu",
+   "cim": "A romantikus hős alakja Jókai Mór regényeiben",
+   "works": [
+    "jokai-mor--az-arany-ember",
+    "jokai-mor--a-koszivu-ember-fiai",
+    "jokai-mor--egy-magyar-nabob"
+   ]
+  },
+  {
+   "id": "m-ja-mama",
+   "lesson": "ir-jozsef-attila",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "József Attila: Mama",
+   "works": [
+    "jozsef-attila--mama"
+   ]
+  },
+  {
+   "id": "m-ja-anya",
+   "lesson": "ir-jozsef-attila",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "Az anya alakja József Attila költészetében",
+   "works": [
+    "jozsef-attila--mama",
+    "jozsef-attila--tiszta-szivvel"
+   ]
+  },
+  {
+   "id": "m-kosztolanyi-dal",
+   "lesson": "ir-kosztolanyi",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Kosztolányi Dezső: Boldog, szomorú dal",
+   "works": [
+    "kosztolanyi-dezso--boldog-szomoru-dal"
+   ]
+  },
+  {
+   "id": "m-kosztolanyi-halal",
+   "lesson": "ir-kosztolanyi",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "Élet és halál Kosztolányi Dezső költészetében",
+   "works": [
+    "kosztolanyi-dezso--hajnali-reszegseg",
+    "kosztolanyi-dezso--halotti-beszed",
+    "kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai"
+   ]
+  },
+  {
+   "id": "m-mikszath-videk",
+   "lesson": "ir-mikszath",
+   "i": 0,
+   "tipus": "eletmu",
+   "cim": "A vidéki világ ábrázolása Mikszáth Kálmán műveiben",
+   "works": [
+    "mikszath-kalman--a-jo-palocok",
+    "mikszath-kalman--szent-peter-esernyoje",
+    "mikszath-kalman--a-noszty-fiu-esete-toth-marival"
+   ]
+  },
+  {
+   "id": "m-petofi-szeptember",
+   "lesson": "ir-petofi",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Petőfi Sándor: Szeptember végén",
+   "works": [
+    "petofi-sandor--szeptember-vegen"
+   ]
+  },
+  {
+   "id": "m-petofi-taj",
+   "lesson": "ir-petofi",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "A táj szerepe Petőfi Sándor költészetében",
+   "works": [
+    "petofi-sandor--az-alfold",
+    "petofi-sandor--a-tisza",
+    "petofi-sandor--szeptember-vegen"
+   ]
+  },
+  {
+   "id": "m-vorosmarty-szozat",
+   "lesson": "ir-vorosmarty",
+   "i": 0,
+   "tipus": "vers",
+   "cim": "Vörösmarty Mihály: Szózat",
+   "works": [
+    "vorosmarty-mihaly--szozat"
+   ]
+  },
+  {
+   "id": "m-vorosmarty-nemzet",
+   "lesson": "ir-vorosmarty",
+   "i": 1,
+   "tipus": "eletmu",
+   "cim": "A nemzet sorsa Vörösmarty Mihály lírájában",
+   "works": [
+    "vorosmarty-mihaly--szozat",
+    "vorosmarty-mihaly--eloszo",
+    "vorosmarty-mihaly--gondolatok-a-konyvtarban",
+    "vorosmarty-mihaly--a-ven-cigany"
+   ]
+  },
+  {
+   "id": "m-lira-minta",
+   "lesson": "sz-muertelmezo-lira",
+   "i": 3,
+   "tipus": "vers",
+   "cim": "Teljes mintadolgozat (minta – nem az egyetlen helyes megoldás)",
+   "works": [
+    "juhasz-gyula--milyen-volt"
+   ]
+  },
+  {
+   "id": "m-motivum-minta",
+   "lesson": "sz-temakifejto-motivum",
+   "i": 3,
+   "tipus": "motivum",
+   "cim": "Teljes mintadolgozat (minta – nem az egyetlen helyes megoldás)",
+   "works": [
+    "babits-mihaly--esti-kerdes",
+    "kosztolanyi-dezso--hajnali-reszegseg"
+   ]
+  }
+ ]
+}

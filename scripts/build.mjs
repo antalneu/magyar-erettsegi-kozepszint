@@ -63,7 +63,8 @@ const data = {
   authors, works, glossary, cards,
   rubrics: readJSON(P('data/rubrics.json'), []), strategy: readJSON(P('data/strategy.json'), { sections: [] }),
   diagnosis: readJSON(P('data/diagnosis.json'), null), eras: readJSON(P('data/eras.json'), []), characters: (readJSON(P('data/characters.json'), { works: {} }).works || {}), portraits: (readJSON(P('data/portraits.json'), { authors: {} }).authors || {}), analyses: (readJSON(P('data/analyses.json'), { works: {} }).works || {}), oral: readJSON(P('data/oral.json'), { nyelv: [], irodalom: [] }),
-  official
+  official,
+  fogalmazas: readJSON(P('data/fogalmazas.json'), null)   // típusútmutatók és mintadolgozatok (tools/fogalmazas/build_data.py)
 };
 
 // betűtípusok
