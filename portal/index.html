@@ -6,6 +6,8 @@
 <title>Érettségi – magyar és történelem</title>
 <meta name="description" content="Középszintű érettségi felkészítő egy helyen: magyar nyelv és irodalom, valamint történelem – leckék, gyakorlás, hivatalos feladatsorok, haladáskövetés.">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120f0c" media="(prefers-color-scheme: dark)">
 <script>/* téma: a tantárgyi oldalakon választott beállítást követi */(function(){try{var t=localStorage.getItem('erettsegi:theme');if(!/^(auto|light|dark)$/.test(t||'')){var m=JSON.parse(localStorage.getItem('mner1:state')||'{}');t=(m.settings||{}).theme;if(!t||t==='auto'){var s=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}');t=s.theme||'auto';}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <style>/*__FONTS__*/
 /* ===== érettségi – közös kezdőoldal (Truffle-ihletésű rendszer, 7. változat) ===== */
@@ -81,6 +83,20 @@ h1{font-weight:400;font-size:clamp(1.75rem,1.3rem + 1.5vw,2.25rem);line-height:1
 @keyframes grow{from{transform:scaleX(0)}}
 .cont{font-size:.8125rem;color:var(--muted);margin:16px 0 0;min-height:1.4em}
 .cont b{font-weight:400;color:var(--ink)}
+.app-act{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+button.btn{border:0;cursor:pointer;font-family:inherit}
+.btn.alt{background:var(--btn2);color:var(--ink)}
+.btn.alt:hover{background:var(--btn2-hover)}
+.btn[disabled]{opacity:.55;cursor:default}
+.app-prog{margin:14px 0 0}
+.app-howto{margin:16px 0 0;font-size:.875rem;line-height:1.55}
+.app-howto ol{margin:6px 0 0;padding-left:1.3em}
+.app-note{font-size:.8125rem;line-height:1.5;color:var(--muted);margin:14px 0 0;max-width:42rem}
+.app-note b{color:var(--ink);font-weight:500}
+.gyl{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.8125rem;color:var(--muted);margin:8px 0 0}
+.gyl b{font-weight:500;color:var(--ink)}
+.gyl i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:0}
+.gyl .k1{background:#2f8a57}.gyl .k2{background:#c08a1e}.gyl .k3{background:#c4412f}
 .go{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:4px;background:var(--btn);color:var(--btn-ink);font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;transition:background .25s var(--ease)}
 .subj:hover .btn{background:var(--btn-hover)}
@@ -190,6 +206,13 @@ summary::after{transition:transform .32s var(--ease)}
     <p id="lead">Két tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
   </header>
   <div class="subjects rv" id="subjects"></div>
+  <section class="split" aria-labelledby="aph" id="app"><div class="split-l"><h2 id="aph">Telepítsd a telefonodra</h2><p>Ikon a kezdőképernyőn, és internet nélkül is működik: a leckék, a szóbeli tételek, a gyakorlás és a haladásod mind elérhető offline.</p></div><div class="split-r">
+    <dl class="spec" id="app-status"></dl>
+    <div class="app-act" id="app-act"></div>
+    <div class="bar app-prog" id="app-prog" hidden aria-hidden="true"><span style="width:0%"></span></div>
+    <div class="app-howto" id="app-howto" hidden></div>
+    <p class="app-note" id="app-note"></p>
+  </div></section>
   <section class="split" aria-labelledby="exh"><div class="split-l"><h2 id="exh">Vizsgák</h2><p>A 2026/2027. tanév rendje szerinti időpontok.</p></div><div class="split-r"><dl class="spec" id="exams"></dl></div></section>
   <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindkét tantárgy haladása ebben a böngészőben tárolódik; mentést a tantárgyak Haladás oldalán készíthetsz.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
   <section class="split" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">
@@ -220,10 +243,13 @@ summary::after{transition:transform .32s var(--ease)}
   /* töri: tortkozep.v1.lessons – [id].steps (7 = kész), .ch (végigolvasott fejezetek), .last időbélyeg */
   var tl = read('tortkozep.v1.lessons') || {}, tDone = 0, tDoing = 0, tLast = '', tLastTs = 0;
   Object.keys(D.t.lessons).forEach(function (id) { var p = tl[id]; if (!p || typeof p !== 'object') return; var n = Array.isArray(p.steps) ? p.steps.length : 0; if (n >= 7) tDone++; else if (n || (Array.isArray(p.ch) && p.ch.length)) { tDoing++; if ((p.last || 0) > tLastTs) { tLastTs = p.last || 0; tLast = D.t.lessons[id]; } } });
+  /* szóbeli gyengeségtérkép: a tantárgyi oldalak összegzése (erettsegi:gy:magyar / :tori) */
+  var gyOk = function (g) { return g && typeof g === 'object' && g.n > 0 && [g.ok, g.mid, g.no].every(function (x) { return typeof x === 'number' && x >= 0; }) && g.ok + g.mid + g.no > 0 ? g : null; };
   var subj = [
-    { k: 'm', d: D.m, done: mDone, doing: mDoing, last: mLast },
-    { k: 't', d: D.t, done: tDone, doing: tDoing, last: tLast }
+    { k: 'm', d: D.m, done: mDone, doing: mDoing, last: mLast, gy: gyOk(read('erettsegi:gy:magyar')) },
+    { k: 't', d: D.t, done: tDone, doing: tDoing, last: tLast, gy: gyOk(read('erettsegi:gy:tori')) }
   ];
+  var gyLine = function (g) { return g ? '<p class="gyl"><span>Szóbeli:</span><span><i class="k1" aria-hidden="true"></i><b>' + g.ok + '</b> megy</span><span><i class="k2" aria-hidden="true"></i><b>' + g.mid + '</b> bizonytalan</span><span><i class="k3" aria-hidden="true"></i><b>' + g.no + '</b> még nem</span></p>' : ''; };
   document.getElementById('year').textContent = D.year;
   var first = subj.map(function (s) { return left(s.d.exam); }).filter(function (x) { return x != null && x >= 0; }).sort(function (a, b) { return a - b; })[0];
   document.getElementById('lead').textContent = greet + '. ' + (first != null ? 'Még ' + first + ' nap az első írásbeliig. ' : '') + 'Két tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.';
@@ -231,12 +257,85 @@ summary::after{transition:transform .32s var(--ease)}
     var n = s.d.total, l = left(s.d.exam);
     return '<a class="subj ' + s.k + '" href="' + esc(s.d.href) + '"><div><span class="subj-top"><i aria-hidden="true"></i><span class="label">' + esc(s.d.short) + '</span></span><h2>' + esc(s.d.title) + '</h2><p class="meta">' + esc(s.d.meta) + '</p></div>' +
       '<div class="card"><p class="prog"><span>Haladás</span><b>' + s.done + ' / ' + n + ' lecke kész</b></p><div class="bar" aria-hidden="true"><span style="width:' + pct(s.done, n) + '%"></span></div>' +
-      '<p class="cont">' + (s.last ? 'Folytasd: <b>' + esc(s.last) + '</b>' : s.done ? s.doing + ' lecke folyamatban' : 'Még nem kezdted el') + '</p>' +
+      '<p class="cont">' + (s.last ? 'Folytasd: <b>' + esc(s.last) + '</b>' : s.done ? s.doing + ' lecke folyamatban' : 'Még nem kezdted el') + '</p>' + gyLine(s.gy) +
       '<div class="go"><small>' + (l != null && l >= 0 ? 'Írásbeli ' + l + ' nap múlva' : esc(s.d.examLabel)) + '</small><span class="btn">' + (s.done || s.doing ? 'Folytatás' : 'Megnyitás') + '</span></div></div></a>';
   }).join('');
   document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><span>' + (l != null && l >= 0 ? l + ' nap' : '') + '</span></div>'; }).join('');
-  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><span>' + pct(s.done, s.d.total) + '%</span></div>'; }).join('');
+  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><span>' + pct(s.done, s.d.total) + '%</span></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><span>' + pct(s.gy.ok, s.gy.n) + '%</span></div>' : ''); }).join('');
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
+})();
+/* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben) */
+(function () {
+  'use strict';
+  var sec = document.getElementById('app'); if (!sec) return;
+  var PUB = ''; try { PUB = JSON.parse(document.getElementById('site-data').textContent).pub || ''; } catch (e) {}
+  var framed = false; try { framed = window.top !== window.self; } catch (e) { framed = true; }
+  var onPub = PUB && location.href.indexOf(PUB) === 0;
+  var $ = function (id) { return document.getElementById(id); };
+  var ua = navigator.userAgent || '', ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
+  var standalone = function () { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; };
+  var swOk = 'serviceWorker' in navigator && 'caches' in window && /^https?:$/.test(location.protocol);
+  var mb = function (b) { return (b / 1048576).toLocaleString('hu-HU', { maximumFractionDigits: b < 10485760 ? 1 : 0 }) + ' MB'; };
+  var list = null, have = 0, haveB = 0, busy = false, done = 0, coreReady = false, installed = false;
+  function row(dt, dd, sp) { return '<div><dt>' + dt + '</dt><dd>' + dd + '</dd><span>' + (sp || '') + '</span></div>'; }
+  function draw() {
+    var st = standalone() || installed, P = window.__PWA || {}, off = !swOk || P.err || framed;
+    var appTxt = st ? 'Telepítve, a kezdőképernyőről indul' : P.prompt ? 'Telepíthető erre az eszközre' : ios ? 'Telepíthető a Safari Megosztás menüjéből' : 'Böngészőben fut';
+    var offTxt = off ? 'Ebben a megnyitási módban nem érhető el' : coreReady ? 'Kész: a leckék, tételek és feladatok internet nélkül is működnek' : 'Előkészítés… (az első megnyitáskor kb. 10 MB töltődik le)';
+    var assetTxt = !list ? '–' : busy ? 'Letöltés: ' + done + ' / ' + list.files.length + ' fájl' : have + ' / ' + list.files.length + ' fájl a készüléken (' + mb(haveB) + ' / ' + mb(list.total) + ')';
+    $('app-status').innerHTML = row('Alkalmazás', appTxt) + row('Offline', offTxt) + (off ? '' : row('Képek, feladatlapok', assetTxt));
+    var act = '';
+    if (P.prompt && !st) act += '<button type="button" class="btn" id="app-install">Telepítés</button>';
+    if (!off && list && have < list.files.length) act += '<button type="button" class="btn' + (P.prompt && !st ? ' alt' : '') + '" id="app-dl"' + (busy || !coreReady ? ' disabled' : '') + '>' + (busy ? 'Letöltés folyamatban…' : 'Képek és feladatlapok letöltése (' + mb(list.total - haveB) + ')') + '</button>';
+    $('app-act').innerHTML = act; $('app-act').hidden = !act;
+    var how = '';
+    if (off && PUB && !onPub) how = '<b>Telepítéshez</b> nyisd meg a közös oldal webcímét a telefonod böngészőjében: <a href="' + PUB + '" target="_blank" rel="noopener">' + PUB.replace(/^https:\/\//, '').replace(/\/$/, '') + '</a>. Ott ikonként a kezdőképernyőre teheted, és internet nélkül is működik.';
+    else if (!st && !P.prompt) {
+      if (ios) how = '<b>iPhone, iPad:</b><ol><li>Nyisd meg ezt az oldalt a <b>Safariban</b>.</li><li>Koppints a <b>Megosztás</b> gombra (négyzet felfelé mutató nyíllal).</li><li>Válaszd a <b>Főképernyőhöz adás</b> sort, majd a <b>Hozzáadás</b> gombot.</li></ol>';
+      else if (android) how = '<b>Android:</b><ol><li>Nyisd meg ezt az oldalt a <b>Chrome</b>-ban.</li><li>Koppints a jobb felső <b>⋮</b> menüre.</li><li>Válaszd az <b>Alkalmazás telepítése</b> vagy a <b>Hozzáadás a kezdőképernyőhöz</b> sort.</li></ol>';
+      else how = '<b>Számítógépen:</b> Chrome-ban vagy Edge-ben a címsor jobb szélén lévő telepítés ikonnal (képernyő lefelé nyíllal) önálló ablakként is megnyithatod.';
+    }
+    $('app-howto').innerHTML = how; $('app-howto').hidden = !how;
+    $('app-note').innerHTML = ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb a tantárgy <b>Haladás</b> oldalán készíts mentőkódot, és azt töltsd vissza a telepített appban.'
+      : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át. Ha új változat érkezik, egy értesítésen frissítheted.';
+    if (!off && list && have < list.files.length) $('app-note').innerHTML += ' A képek és feladatlapok megnyitáskor maguktól is eltárolódnak; a gombbal mind egyszerre letöltheted (Wi-Fi-n érdemes).';
+    var bi = $('app-install'); if (bi) bi.onclick = function () { var pr = (window.__PWA || {}).prompt; if (!pr) return; pr.prompt(); pr.userChoice.then(function (c) { if (c && c.outcome === 'accepted') installed = true; window.__PWA.prompt = null; draw(); }).catch(function () {}); };
+    var bd = $('app-dl'); if (bd) bd.onclick = download;
+  }
+  function count() {
+    if (!swOk || !list) return Promise.resolve();
+    return caches.open('erettsegi-assets').then(function (c) { return c.keys(); }).then(function (ks) {
+      var got = {}; ks.forEach(function (r) { got[r.url] = 1; });
+      have = 0; haveB = 0; list.files.forEach(function (f) { if (got[new URL(f[0], location.href).href]) { have++; haveB += f[1]; } });
+    }).catch(function () {});
+  }
+  function checkCore() {
+    if (!swOk) return Promise.resolve();
+    return caches.keys().then(function (ks) { var k = ks.filter(function (x) { return x.indexOf('erettsegi-core-') === 0; })[0]; return k ? caches.open(k).then(function (c) { return c.keys(); }).then(function (r) { coreReady = r.length >= 3 && !!navigator.serviceWorker.controller; }) : null; }).catch(function () {});
+  }
+  function download() {
+    if (busy || !list) return; busy = true; done = 0; draw();
+    var bar = $('app-prog'); bar.hidden = false;
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+    caches.open('erettsegi-assets').then(function (c) {
+      var q = list.files.slice(), fails = 0;
+      function next() {
+        var f = q.shift(); if (!f) return Promise.resolve();
+        var u = new URL(f[0], location.href).href;
+        return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (r.status === 200) return c.put(u, r); fails++; }); }).catch(function () { fails++; })
+          .then(function () { done++; bar.firstChild.style.width = Math.round(done * 100 / list.files.length) + '%'; if (done % 5 === 0 || done === list.files.length) draw(); return next(); });
+      }
+      return Promise.all([next(), next(), next(), next()]).then(function () { return fails; });
+    }).then(function (fails) {
+      busy = false; bar.hidden = true; return count().then(function () { draw(); if (fails) $('app-note').innerHTML = '<b>' + fails + ' fájl nem töltődött le</b> (nincs internet?). Próbáld újra a gombbal.'; });
+    }).catch(function () { busy = false; bar.hidden = true; draw(); });
+  }
+  draw();
+  document.addEventListener('pwa:change', function (e) { if (e.detail === 'installed') installed = true; checkCore().then(count).then(draw); });
+  if (swOk) {
+    navigator.serviceWorker.addEventListener('controllerchange', function () { checkCore().then(draw); });
+    fetch('offline-assets.json').then(function (r) { return r.json(); }).then(function (j) { if (j && Array.isArray(j.files)) list = j; return checkCore().then(count); }).then(draw).catch(function () { draw(); });
+  }
 })();
 </script>
 </body>

@@ -1,9 +1,11 @@
 // Közös oldal: a magyar és a töri tanulóoldal egy címen.
-// Kimenet: build/combined/index.html (közös kezdőoldal) + magyar/ + tori/ (a két kész oldal, egymásra mutató linkekkel).
+// Kimenet: build/combined/index.html (közös kezdőoldal) + magyar/ + tori/ (a két kész oldal, egymásra mutató linkekkel),
+// valamint a telepíthető app (PWA) fájljai: manifest.webmanifest, sw.js (offline működés), icons/, offline-assets.json.
 // Használat: node scripts/build.mjs && (cd ../tori-erettsegi && python3 scripts/build.py) && node scripts/build-combined.mjs [töri dist/site mappa]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import crypto from 'node:crypto';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => path.join(ROOT, ...a);
@@ -20,10 +22,22 @@ fs.cpSync(TSITE, path.join(OUT, 'tori'), { recursive: true });
 
 // a két oldal közös módba kapcsolása: a másik tantárgy és a kezdőoldal ugyanazon a címen
 const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling })};</script>`;
+// telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
+const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
+if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
+const pwaHead = (root) => [
+  `<link rel="manifest" href="${root}manifest.webmanifest">`,
+  `<link rel="apple-touch-icon" href="${root}icons/apple-touch-icon.png">`,
+  '<meta name="mobile-web-app-capable" content="yes">',
+  '<meta name="apple-mobile-web-app-capable" content="yes">',
+  '<meta name="apple-mobile-web-app-title" content="Érettségi">',
+  '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
+  `<script>window.__PWA_ROOT__=${JSON.stringify(root)};\n${PWA_JS}</script>`
+].join('\n');
 const inject = (file, sibling) => {
   const f = path.join(OUT, file); const html = fs.readFileSync(f, 'utf8');
   if (!html.includes('<head>')) throw new Error('Nincs <head>: ' + file);
-  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling)));
+  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling) + '\n' + pwaHead('../')));
 };
 inject('magyar/index.html', '../tori/index.html');
 inject('tori/index.html', '../magyar/index.html');
@@ -35,7 +49,10 @@ const TD = appData(path.join(TSITE, 'index.html'));
 const mLessons = Object.fromEntries(MD.lessons.map(l => [l.id, l.title]));
 const tLessons = Object.fromEntries(TD.leckek.map(l => [l.id, l.cim]));
 const huDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }); };
+// a közös oldal nyilvános címe (GitHub Pages): beágyazott előnézetből ide mutat a telepítési útmutató
+const PUBLIC_URL = 'https://antalneu.github.io/magyar-erettsegi-kozepszint/';
 const data = {
+  pub: PUBLIC_URL,
   year: (MD.meta.examDate || '2027').slice(0, 4),
   built: new Date().toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }).replace(/\.$/, ''),
   m: { title: 'Magyar nyelv és irodalom', short: 'Irodalom', href: 'magyar/index.html', total: MD.lessons.length, meta: `${MD.lessons.length} lecke · ${MD.areas.length} terület · ${MD.topics.length} témakör · szóbeli tételek`, exam: MD.meta.examDate, examLabel: MD.meta.examDateShort || huDate(MD.meta.examDate), lessons: mLessons },
@@ -59,7 +76,44 @@ for (const sub of ['latin', 'latin-ext']) {
 }
 const safeJSON = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const portal = fs.readFileSync(P('portal/index.html'), 'utf8').replace('/*__FONTS__*/', () => fonts).replace('/*__DATA__*/', () => safeJSON(data));
-fs.writeFileSync(path.join(OUT, 'index.html'), portal);
+fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
+
+// ---------- Telepíthető app (PWA) ----------
+fs.cpSync(P('assets/icons'), path.join(OUT, 'icons'), { recursive: true });
+const manifest = {
+  id: './', name: 'Érettségi – magyar és történelem', short_name: 'Érettségi', lang: 'hu', dir: 'ltr',
+  description: 'Középszintű érettségi felkészítő: magyar nyelv és irodalom, történelem. Leckék, szóbeli tételek, gyakorlás – internet nélkül is.',
+  start_url: './index.html', scope: './', display: 'standalone', orientation: 'any',
+  background_color: '#f8f4ee', theme_color: '#f8f4ee', categories: ['education'],
+  icons: [
+    { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+    { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+  ],
+  shortcuts: [
+    { name: 'Magyar nyelv és irodalom', short_name: 'Magyar', url: './magyar/index.html', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+    { name: 'Történelem', short_name: 'Töri', url: './tori/index.html', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+    { name: 'Szóbeli tételek – történelem', short_name: 'Töri szóbeli', url: './tori/index.html#/szobeli', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+    { name: 'Szóbeli tételek – magyar', short_name: 'Magyar szóbeli', url: './magyar/index.html#/szobeli', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] }
+  ]
+};
+fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest, null, 1));
+// offline fájllista: a képek és PDF-ek tartalomhash-sel (a service worker ebből tudja, mi változott)
+const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
+const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
+const CORE = ['index.html', 'magyar/index.html', 'tori/index.html', 'manifest.webmanifest', 'offline-assets.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const ASSETS = {}, files = [];
+for (const rel of walk(OUT).sort()) {
+  if (CORE.includes(rel) || rel === 'sw.js' || !/^(magyar|tori)\//.test(rel)) continue;
+  if (/\.html?$/.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
+  const buf = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
+}
+fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files }));
+const VERSION = sha(Buffer.concat(CORE.map(f => fs.readFileSync(path.join(OUT, f))).concat(Buffer.from(JSON.stringify(ASSETS)))));
+const sw = fs.readFileSync(P('portal/sw.js'), 'utf8');
+for (const k of ['/*__VERSION__*/', '/*__CORE__*/[]', '/*__ASSETS__*/{}']) if (!sw.includes(k)) throw new Error('portal/sw.js: hiányzó helyőrző ' + k);
+fs.writeFileSync(path.join(OUT, 'sw.js'), sw.replace('/*__VERSION__*/', VERSION).replace('/*__CORE__*/[]', () => JSON.stringify(CORE)).replace('/*__ASSETS__*/{}', () => JSON.stringify(ASSETS)));
+console.log(`PWA: sw.js ${VERSION}, ${CORE.length} alapfájl (${(CORE.reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1048576).toFixed(1)} MB), ${files.length} kép/PDF offline csomagban (${(files.reduce((a, f) => a + f[1], 0) / 1048576).toFixed(1)} MB)`);
 
 const count = (d) => { let n = 0; for (const e of fs.readdirSync(d, { withFileTypes: true })) n += e.isDirectory() ? count(path.join(d, e.name)) : 1; return n; };
 console.log(`build/combined: ${count(OUT)} fájl (kezdőoldal + magyar/ + tori/); töri forrás: ${TSITE}`);

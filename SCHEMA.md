@@ -127,6 +127,8 @@ A tételcímeket a `curriculum.json` `oral` része adja (MINTATÉTELSOR – nem 
 ```
 A felelet teljes ideje kb. 15 perc (a két tétel együtt) – az időbeosztást a vizsgaleírás alapján add meg.
 
+**Gyengeségtérkép** (a Szóbeli oldal tetején, tömören a Haladás oldalon). A közös motor az `app.js` `GY-BEGIN … GY-END` blokkja (a töri oldallal azonos, a CSS az LX-blokk végén). Jelek tételenként (`<nyelv|irodalom>:<n>` kulcs a `mner1:learn` tárolóban): önértékelés (`or`: `{ v: "ok"|"mid"|"no", ts }`, súly 1), felmondás (`fm`: `{ c: kipipált szempontok, m: összes, ts }`, súly 1), kapcsolódó leckék kérdései (`S.quick` + `LS.sq`, legalább 2 válasz, súly 0,5; ha csak ez van, legfeljebb sárga). Zöld ≥ 75%, sárga 45–75%, piros < 45%, szürke: nincs adat; 21 napnál régebbi utolsó jel: csíkos csempe. Mentés/visszatöltés: a `learn` részben. A közös kezdőoldal az `erettsegi:gy:magyar` összegzést olvassa.
+
 ## 9. Közkincs teljes szöveg (opcionális lecke-mező)
 `"fullTexts": [{"title":"…","author":"…","authorDied":1937,"translator":"(ha van)","translatorDied":null,"text":"sorok \n-nel","source":"https://mek.oszk.hu/…","sourceTitle":"MEK – …"}]`
 Csak közkincs (a szerző és a fordító is ≤1955-ben halt meg), forrásból szó szerint átvett szöveg. A 4. lépésben, lenyitható dobozban jelenik meg.

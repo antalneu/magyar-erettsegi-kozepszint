@@ -278,6 +278,29 @@ if (!quick) {
   if (errs.length) F('Kiemelések: konzol hibák: ' + errs[0]);
   await ctx.close();
 }
+// 5d) Gyengeségtérkép: 40 csempe, színek a jelekből, önértékelés és felmondás mentése, összegzés a kezdőoldalnak
+{
+  const { ctx, page, errs } = await newPage(1280, 'light');
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  await page.evaluate(() => { const now = Date.now(), k = Object.keys(localStorage).find(x => /learn$/.test(x)) || 'mner1:learn', o = JSON.parse(localStorage.getItem(k) || '{"v":1}'); o.v = 1;
+    o.or = { 'nyelv:1': { v: 'ok', ts: now }, 'irodalom:1': { v: 'no', ts: now } }; o.fm = { 'nyelv:2': { c: 3, m: 5, ts: now } }; localStorage.setItem(k, JSON.stringify(o)); });
+  await page.reload(); await goHash(page, '#/szobeli'); await page.waitForSelector('main .gy-map');
+  const g = await page.evaluate(() => { const m = [...document.querySelectorAll('main .gy-map')], lv = a => ['ok', 'mid', 'no', 'none'].find(k => a.classList.contains('gy-' + k));
+    return { n: m.map(x => x.querySelectorAll('.gy-tile').length), ny: [...m[0].querySelectorAll('.gy-tile')].slice(0, 3).map(lv), ir: lv(m[1].querySelector('.gy-tile')), top: document.querySelectorAll('main .gy-top li').length }; });
+  if (JSON.stringify(g.n) !== '[20,20]') F('Gyengeségtérkép: nem 2 × 20 csempe ' + JSON.stringify(g.n));
+  if (JSON.stringify(g.ny) !== '["ok","mid","none"]' || g.ir !== 'no') F('Gyengeségtérkép: hibás színek ' + JSON.stringify(g));
+  if (g.top !== 5) F('Gyengeségtérkép: nincs 5 teendő');
+  await goHash(page, '#/szobeli/nyelv/3'); await page.waitForSelector('main .gy-rate'); await page.click('main .gy-rate [data-gy-rate="mid"]');
+  const lr = () => page.evaluate(() => { const k = Object.keys(localStorage).find(x => /learn$/.test(x)); return JSON.parse(localStorage.getItem(k)); });
+  if (((await lr()).or['nyelv:3'] || {}).v !== 'mid') F('Gyengeségtérkép: az önértékelés nem mentődött');
+  await goHash(page, '#/szobeli/nyelv/3?mod=felmondas'); await page.waitForSelector('main .fm-chk input'); await page.locator('main .fm-chk input').first().check();
+  if (((await lr()).fm['nyelv:3'] || {}).c !== 1) F('Gyengeségtérkép: a felmondás eredménye nem mentődött');
+  const sm = await page.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:gy:magyar') || 'null'));
+  if (!sm || sm.n !== 40 || sm.ok !== 1 || sm.no !== 2) F('Gyengeségtérkép: hibás összegzés ' + JSON.stringify(sm));
+  await goHash(page, '#/haladas'); await page.waitForSelector('main .gy-compact');
+  if (errs.length) F('Gyengeségtérkép: konzol hibák: ' + errs[0]);
+  await ctx.close();
+}
 // 6) Egyfájlos változat file:// alatt, internet nélkül
 {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, offline: true }); const page = await ctx.newPage(); const errs = [];
