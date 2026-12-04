@@ -2203,3 +2203,19 @@ mark.mk mark.mk{border-bottom-style:dotted}
 #fg-work{scroll-margin-top:calc(var(--top) + 12px)}
 .fg-n{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--bg2);font-size:.75rem;font-weight:600;flex:0 0 auto}
 .fg-bar span{font-weight:600;font-size:.75rem}
+
+/* Gyakorlás-főoldal: egy mutató a hivatalos feladatokra, tiszta csoportok */
+.gy-off{display:flex;align-items:center;gap:14px;min-height:var(--tap);margin:14px 0 4px;padding:14px 18px;border-radius:var(--r-m);background:var(--sunk);color:var(--ink);text-decoration:none!important;max-width:880px}
+.gy-off:hover{background:var(--bg2)}
+.gy-off>span:nth-child(2){display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.gy-off small{font-size:.8125rem;color:var(--muted)}
+.gy-off svg{flex:none;width:22px;height:22px}
+.gy-sec{margin-top:30px}
+.gy-sec h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:2px}
+.gy-tag{font-size:.8125rem;font-weight:500;color:var(--muted);letter-spacing:0}
+.gy-sub{margin:0 0 12px;color:var(--ink-2,var(--muted));font-size:.9375rem}
+/* Fogalmazás: mi kerül az adott részbe, jelölésszám a minta alatt */
+.fg-mkp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 0!important;font-size:.8125rem!important}
+.fg-mkp mark.mk,.fg-cnt mark.mk{font-size:.8125rem;padding:1px 6px}
+.fg-cnt{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 18px;font-size:.875rem}
+.fg-cnt span{display:inline-flex;align-items:center;gap:6px}

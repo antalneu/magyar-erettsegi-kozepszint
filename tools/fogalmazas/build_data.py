@@ -98,12 +98,75 @@ def check_quotes(where, s):
             W(f'{where}: idézet csak kis/nagybetű-eltéréssel van meg: „{q}”'); continue
         E(f'{where}: idézet nincs a repó szövegeiben: „{q}”')
 
+# ---- több kiemelés a saját mintákban (determinisztikus, a jelöléseket a check_marks ellenőrzi) ----
+# T: a befejezés első mondata visszautal a tézisre; A: kötőszóval induló összevető mondat;
+# F: a szövegben szereplő poétikai szakszavak (bekezdésenként legfeljebb 2, esszénként szavanként egyszer).
+AUTO_F = ['balladai homály', 'keretes szerkezet', 'szabad függő beszéd', 'belső monológ', 'retorikus kérdés', 'költői kérdés',
+          'megszemélyesítés', 'metafor', 'hasonlat', 'szimbólum', 'jelkép', 'allegóri', 'alliteráció', 'anafor', 'refrén', 'oximoron',
+          'paradox', 'szinesztézia', 'ellentét', 'fokozás', 'felsorolás', 'enjambement', 'hexameter', 'időmértékes', 'ütemhangsúlyos',
+          'hangnem', 'irónia', 'ironikus', 'groteszk', 'toposz', 'motívum', 'vezérmotívum', 'nézőpont', 'elbeszélő', 'narrátor', 'megszólítás',
+          'elégikus', 'elégia', 'ódai', 'himnikus', 'lírai én', 'beszédhelyzet', 'zárlat', 'versszak', 'strófa', 'rímképlet', 'keresztrím',
+          'páros rím', 'ritmus', 'dialógus', 'monológ', 'konfliktus', 'tetőpont', 'fordulópont', 'tragikum', 'tragikus', 'katarzis',
+          'ars poetica', 'eposz', 'ballada', 'novella', 'időszembesítés', 'életkép', 'tájleírás', 'archetípus']
+A_START = re.compile(r'^(Ezzel szemben|Míg |Hasonló|Ugyanakkor|Ehhez képest|Ellentétben|Ugyanígy|Ugyanez|Egészen más|Más a helyzet|Akárcsak|Szintén|Vele szemben|Ezzel rokon|A különbség|A közös)')
+MK_ANY = re.compile(r'\[/?[TFAV]\]')
+
+def sentences(p):
+    out, st, q = [], 0, 0
+    for j, c in enumerate(p):
+        if c == '„': q += 1
+        elif c == '”': q = max(0, q - 1)
+        elif not q and c in '.!?' and j + 2 < len(p) and p[j + 1].isspace() and re.match(r'[A-ZÁÉÍÓÖŐÚÜŰ„*(0-9\[]', p[j + 2]):
+            out.append(p[st:j + 1]); st = j + 2
+    if st < len(p): out.append(p[st:])
+    return out
+
+def protected(p):
+    """azok a karakterek, ahová nem kerülhet új jelölés: meglévő jelölés, idézet, dőlt cím, félkövér"""
+    mask = [False] * len(p)
+    for rx in (r'\[([TFAV])\].*?\[/\1\]', r'„[^”]*”', r'\*\*[^*]+\*\*', r'(?<!\*)\*[^*\n]+\*(?!\*)'):
+        for m in re.finditer(rx, p):
+            for i in range(m.start(), m.end()): mask[i] = True
+    return mask
+
+def enrich(bek):
+    out, used_terms, added = [], set(), {'T': 0, 'A': 0, 'F': 0}
+    n = len(bek)
+    for i, (lab, p) in enumerate(bek):
+        ss = sentences(p)
+        if i == n - 1 and n > 2 and ss and not MK_ANY.search(ss[0]):
+            ss[0] = '[T]' + ss[0] + '[/T]'; added['T'] += 1
+        if 0 < i < n - 1 or i == n - 1:
+            for k, x in enumerate(ss):
+                if not MK_ANY.search(x) and A_START.match(x) and '„' not in x:
+                    ss[k] = '[A]' + x + '[/A]'; added['A'] += 1; break
+        p = ' '.join(ss)
+        fN = 0
+        for term in AUTO_F:
+            if fN >= 2: break
+            if term in used_terms: continue
+            mask = protected(p)
+            for m in re.finditer(r'(?<![A-Za-zÀ-žőűŐŰ])(' + re.escape(term) + r'[a-záéíóöőúüű]*)', p):
+                if any(mask[m.start():m.end()]): continue
+                if m.group(1).lower() in ('ellentétben', 'ellentétes'): continue   # névutószerű használat, nem szakszó
+                p = p[:m.start()] + '[F]' + m.group(1) + '[/F]' + p[m.end():]
+                used_terms.add(term); fN += 1; added['F'] += 1
+                break
+        out.append([lab, p])
+    return out, added
+
+ENRICH = {'T': 0, 'A': 0, 'F': 0}
+BEFORE_MK = 0
+
 # ---- saját mintadolgozatok ----
 essays = []
 seen = set()
 for mod in (essays_a, essays_b, essays_c):
     for e in mod.ESSAYS:
         w = f"essay {e['id']}"
+        BEFORE_MK += len(re.findall(r'\[[TFAV]\]', ' '.join(t for _, t in e['bek'])))
+        e = dict(e); e['bek'], add = enrich(e['bek'])
+        for k in add: ENRICH[k] += add[k]
         if e['id'] in seen: E(f'{w}: ismétlődő azonosító')
         seen.add(e['id'])
         if e['tipus'] not in GUIDES: E(f'{w}: ismeretlen típus {e["tipus"]}')
@@ -160,7 +223,20 @@ for r in LESSON_SAMPLES:
     lesson_refs.append({'id': r['id'], 'lesson': r['lesson'], 'i': r['i'], 'tipus': r['tipus'], 'cim': s['title'], 'works': works})
 
 # ---- útmutatók ----
+# a felépítés részeihez: melyik jelölés kerül oda (a mintadolgozatok színeivel)
+SABLON_MK = {
+    'vers': [['T'], ['I', 'F'], ['I', 'F'], ['F', 'I'], ['T', 'V']],
+    'proza': [['T'], ['I', 'F'], ['I'], ['F', 'I'], ['F'], ['T', 'V']],
+    'drama': [['T'], ['I'], ['I', 'F'], ['F'], ['T', 'V']],
+    'motivum': [['T'], ['I', 'F'], ['A', 'I'], ['A', 'I'], ['A'], ['T', 'V']],
+    'eletmu': [['T'], ['I', 'F'], ['A', 'I'], ['A', 'I'], ['T', 'V']],
+    'osszehasonlito': [['T'], ['I', 'F'], ['A', 'I'], ['A'], ['T', 'V']],
+}
 for k, g in GUIDES.items():
+    sm = SABLON_MK.get(k)
+    if not sm or len(sm) != len(g.get('sablon', [])): E(f'guide {k}: a SABLON_MK nem illik a sablonhoz')
+    else:
+        for part, mk in zip(g['sablon'], sm): part['mk'] = mk
     for f in ('cim', 'alcim', 'rubric', 'rovid', 'mikor', 'kerdesek', 'sablon', 'fordulatok', 'hibak', 'checklist', 'vazlat'):
         if f not in g: E(f'guide {k}: hiányzik: {f}')
     v = g.get('vazlat', {})
@@ -175,6 +251,7 @@ data = {
 
 for m in warns: print('FIGYELEM:', m)
 for m in errors: print('HIBA:', m)
+print(f'kiemelések a saját mintákban: {BEFORE_MK} -> {BEFORE_MK + sum(ENRICH.values())} (+T {ENRICH["T"]}, +A {ENRICH["A"]}, +F {ENRICH["F"]})')
 print(f'{len(essays)} saját minta ({sum(e["szo"] for e in essays) // max(1, len(essays))} szó átlag), {len(lesson_refs)} lecke-minta, {len(GUIDES)} útmutató; {len(errors)} hiba, {len(warns)} figyelmeztetés')
 if errors and '--force' not in sys.argv:
     sys.exit(1)
