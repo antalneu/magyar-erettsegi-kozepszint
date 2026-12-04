@@ -337,10 +337,10 @@
   ],
   "minutes": 38,
   "oneMinute": [
-    "A retorika a meggyőzés tudománya: ethosz (hitelesség), pathosz (érzelem), logosz (logika).",
+    "==A retorika a meggyőzés tudománya: ethosz (hitelesség), pathosz (érzelem), logosz (logika).==",
     "A beszédfajták: tanácsadó (jövő), törvényszéki (múlt), bemutató vagy alkalmi (jelen).",
     "A beszéd öt lépésben készül: anyaggyűjtés, elrendezés, megformálás, emlékezetbe vésés, előadás.",
-    "Az érv ok, tény, példa vagy tekintély, amely új információval támasztja alá a tételt.",
+    "==Az érv ok, tény, példa vagy tekintély, amely új információval támasztja alá a tételt.==",
     "Kerüld az érvelési hibákat: személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás."
   ],
   "callouts": [

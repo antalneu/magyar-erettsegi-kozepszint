@@ -139,7 +139,7 @@ Lecke:
 "callouts": [{"kind": "erettsegi|jegyezd|memoriter|hiba|tipp", "step": 0, "title": "rövid cím", "text": "markdown, 1–4 mondat vagy rövid lista"}]
 ```
 - `minutes`: becsült idő a teljes leckére (olvasás + önellenőrzés), egész szám 10–90.
-- `oneMinute`: 3–5 elem, mindegyik max. kb. 25 szó; csak a lecke meglévő, ellenőrzött tartalmából.
+- `oneMinute`: 3–5 elem, mindegyik max. kb. 25 szó; csak a lecke meglévő, ellenőrzött tartalmából. 1–2 elemet `==…==` jelöl **kulcsmondatnak**: ez a lecke kiemelősávjának „Kulcsgondolatok” kategóriája (sárga aláhúzás). A leckében a félkövér részek fogalomként, a szóbeli tételekben az egyszavas félkövérek fogalomként, a többszavasak kulcsgondolatként jelennek meg; évszámot, szerzőt, művet, szereplőt a felület magától emel ki.
 - `callouts`: 2–4 elem. `step` = melyik lépésben jelenjen meg (0 Áttekintés … 6 Önellenőrzés). Fajták:
   - `erettsegi` – „Érettségin ez kell”: konkrétan pontot érő tudás (pl. milyen feladattípusban, mit kell tudni);
   - `jegyezd` – „Jegyezd meg”: kulcsadat, évszám, definíció (csak ellenőrzött adat);

@@ -344,11 +344,11 @@
   ],
   "minutes": 40,
   "oneMinute": [
-    "A szóalak felépítése: szótő + képző + jel + rag, ebben a kötött sorrendben.",
+    "==A szóalak felépítése: szótő + képző + jel + rag, ebben a kötött sorrendben.==",
     "A képző új szót hoz létre, a jel árnyalja a jelentést, a rag a mondatbeli viszonyt jelöli.",
     "A fő szóalkotási módok a szóösszetétel és a szóképzés; ritkábbak a szórövidülés, a mozaikszó, a szóelvonás és a szóösszevonás.",
     "A szófaji rendszer három nagy csoportja: alapszófajok, viszonyszók, mondatszók.",
-    "A szófajt a mondatbeli szerep dönti el: a -t/-tt végű szó lehet ige és melléknévi igenév is."
+    "==A szófajt a mondatbeli szerep dönti el: a -t/-tt végű szó lehet ige és melléknévi igenév is.=="
   ],
   "callouts": [
     {

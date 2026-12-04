@@ -340,9 +340,9 @@
   "minutes": 40,
   "oneMinute": [
     "A szószerkezet legalább két önálló szó kapcsolata: alaptag + bővítmény.",
-    "A mondatrészek – állítmány, alany, tárgy, határozó, jelző – a kérdésükkel kereshetők meg.",
+    "==A mondatrészek – állítmány, alany, tárgy, határozó, jelző – a kérdésükkel kereshetők meg.==",
     "Az értelmező jelző a jelzett szó után áll, vesszővel elválasztva, ugyanazzal a raggal.",
-    "Összetett mondatban ahány állítmány, annyi tagmondat; a viszony alárendelő vagy mellérendelő.",
+    "==Összetett mondatban ahány állítmány, annyi tagmondat; a viszony alárendelő vagy mellérendelő.==",
     "A mellékmondat fajtáját az utalószó dönti el: tedd ki, és kérdezz rá."
   ],
   "callouts": [

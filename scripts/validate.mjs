@@ -73,6 +73,12 @@ for (const cl of curr.lessons) {
   const strict = !partial; const R2 = strict ? E : Wn;
   if (c.minutes === undefined) R2(`${w}: hiányzik a minutes`); else if (!(Number.isInteger(c.minutes) && c.minutes >= 10 && c.minutes <= 90)) E(`${w}: minutes 10–90 egész legyen`);
   if (c.oneMinute === undefined) R2(`${w}: hiányzik az oneMinute`); else if (!Array.isArray(c.oneMinute) || c.oneMinute.length < 3 || c.oneMinute.length > 5 || c.oneMinute.some(x => typeof x !== 'string' || x.split(/\s+/).length > 40)) E(`${w}: oneMinute 3–5 rövid mondat legyen`);
+  if (Array.isArray(c.oneMinute)) { // ==kulcsmondat==: 1–2 db, páros jelölés, nem vág ketté félkövért
+    const om = c.oneMinute.join('\n'), km = om.match(/==(.+?)==/g) || [];
+    if ((om.match(/==/g) || []).length % 2) E(`${w}: páratlan számú == jel az oneMinute-ban`);
+    else if (km.some(x => (x.match(/\*\*/g) || []).length % 2)) E(`${w}: a kulcsmondat ketté vág egy félkövér részt`);
+    else if (km.length < 1 || km.length > 2) R2(`${w}: ${km.length} kulcsmondat az oneMinute-ban (1–2 várható)`);
+  }
   if (c.callouts === undefined) R2(`${w}: hiányzik a callouts`); else if (!Array.isArray(c.callouts) || c.callouts.length < 2 || c.callouts.length > 4) E(`${w}: callouts 2–4 elem legyen`); else c.callouts.forEach((k, i) => { if (!['erettsegi', 'jegyezd', 'memoriter', 'hiba', 'tipp'].includes(k.kind) || !(Number.isInteger(k.step) && k.step >= 0 && k.step <= 6) || !k.title || !k.text) E(`${w}: hibás callout #${i}`); if (k.kind === 'memoriter' && !/^\s*>/m.test(k.text)) E(`${w}: memoriter callout #${i} – idézetsor (> ) kell`); });
   if (c.writing) { need(c.writing.template?.length && c.writing.outline, 'writing.template/outline'); }
   if ((c.unverified || []).length) Wn(`${w}: ${c.unverified.length} ellenőrizetlen állítás`);

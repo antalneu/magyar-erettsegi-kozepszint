@@ -4,10 +4,10 @@
  "topic": "sz-t2",
  "minutes": 40,
  "oneMinute": [
-  "Az életmű-feladatban egy téma vagy szerep változását követed végig egy szerző különböző pályaszakaszain.",
+  "==Az életmű-feladatban egy téma vagy szerep változását követed végig egy szerző különböző pályaszakaszain.==",
   "A verstípus-feladatban több szerző művén mutatod meg egy típus közös és egyedi vonásait.",
   "Életműnél idővonallal kezdj, verstípusnál a típus meghatározásával.",
-  "Az életrajz csak a változás magyarázatára szolgál, nem a dolgozat tárgya.",
+  "==Az életrajz csak a változás magyarázatára szolgál, nem a dolgozat tárgya.==",
   "Bizonytalan évszám helyett elég a pontos relatív időrend."
  ],
  "callouts": [

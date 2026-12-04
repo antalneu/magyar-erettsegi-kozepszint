@@ -333,8 +333,8 @@
   "oneMinute": [
     "A nyelv szintjei: hang → szóelem → szó → szószerkezet → mondat → szöveg.",
     "A köznyelvben 14 magánhangzó és 25 mássalhangzó van; hangtani elemzésnél a kiejtésből indulj ki, ne a betűkből.",
-    "A toldalék magánhangzója igazodik a tőhöz: ez a hangrendi és az ajakműködés szerinti illeszkedés (házhoz – kézhez – körhöz).",
-    "A mássalhangzó-törvények: részleges és teljes hasonulás, összeolvadás, rövidülés, kiesés.",
+    "==A toldalék magánhangzója igazodik a tőhöz: ez a hangrendi és az ajakműködés szerinti illeszkedés (házhoz – kézhez – körhöz).==",
+    "==A mássalhangzó-törvények: részleges és teljes hasonulás, összeolvadás, rövidülés, kiesés.==",
     "A szóelemző írásmód miatt a legtöbbet nem jelöljük; jelölt a -val/-vel, -vá/-vé teljes hasonulása mássalhangzó után (kézzel, vízzé)."
   ],
   "callouts": [

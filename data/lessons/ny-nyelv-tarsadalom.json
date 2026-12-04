@@ -366,11 +366,11 @@
   ],
   "minutes": 45,
   "oneMinute": [
-    "A nyelvi jel jelölőből és jelöltből áll; kapcsolatuk önkényes, megállapodáson alapul.",
+    "==A nyelvi jel jelölőből és jelöltből áll; kapcsolatuk önkényes, megállapodáson alapul.==",
     "Jeltípusok: index (természetes kapcsolat), ikon (hasonlóság), szimbólum (megállapodás).",
     "A köznyelv a legszélesebb körben használt változat; a nyelvjárás területhez, a szaknyelv, a szleng és az argó társadalmi csoporthoz kötődik.",
     "Magyarországon 13 nemzetiséget ismer el a 2011-es nemzetiségi törvény; a határon túli magyarok többsége kétnyelvű.",
-    "A nyelvjárás nem hibás nyelv: mindig azt kérdezd, illik-e a változat a helyzethez."
+    "==A nyelvjárás nem hibás nyelv: mindig azt kérdezd, illik-e a változat a helyzethez.=="
   ],
   "callouts": [
     {

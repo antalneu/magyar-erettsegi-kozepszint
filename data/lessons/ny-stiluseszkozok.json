@@ -356,11 +356,11 @@
   ],
   "minutes": 42,
   "oneMinute": [
-    "A szókép jelentésátvitel, az alakzat a szavak elrendezésén alapul.",
+    "==A szókép jelentésátvitel, az alakzat a szavak elrendezésén alapul.==",
     "A hasonlatban van viszonyítószó (mint, akár); a metafora hasonlóság alapján nevez meg.",
     "A metonímia érintkezésen alapul, a szinekdoché rész–egész cseréje.",
     "Az allegória pontosan megfejthető képsor, a szimbólum nyitott, többértelmű jelkép.",
-    "Az érettségin az eszköz hatását is meg kell fogalmaznod, nem elég a neve."
+    "==Az érettségin az eszköz hatását is meg kell fogalmaznod, nem elég a neve.=="
   ],
   "callouts": [
     {

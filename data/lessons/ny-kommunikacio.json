@@ -366,8 +366,8 @@
   ],
   "minutes": 40,
   "oneMinute": [
-    "A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna és valóság.",
-    "Mindegyikhez tartozik egy funkció; egy szövegben több is lehet, de egy az elsődleges.",
+    "==A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna és valóság.==",
+    "==Mindegyikhez tartozik egy funkció; egy szövegben több is lehet, de egy az elsődleges.==",
     "A nem nyelvi jelek (gesztus, mimika, tekintet, távolság) kiegészítik vagy módosítják a szavakat.",
     "A tény ellenőrizhető, a vélemény értékelés: ez választja el a hírt a kommentártól.",
     "Az érettségin a szöveg funkcióját, műfaját és a beszédhelyzetet kell felismerned."

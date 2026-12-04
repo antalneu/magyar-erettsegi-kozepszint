@@ -356,9 +356,9 @@
   "unverified": [],
   "minutes": 40,
   "oneMinute": [
-    "A szöveg témájában egységes, lezárt, összefüggő nyelvi egység, amelynek kommunikációs funkciója van.",
+    "==A szöveg témájában egységes, lezárt, összefüggő nyelvi egység, amelynek kommunikációs funkciója van.==",
     "A mondatokat grammatikai (névmás, névelő, kötőszó) és jelentésbeli (kulcsszó, szinonima) kapcsolóelemek fűzik össze.",
-    "A bekezdés egy részgondolatot fejt ki; ezt a tételmondat mondja ki.",
+    "==A bekezdés egy részgondolatot fejt ki; ezt a tételmondat mondja ki.==",
     "A szövegközi kapcsolat formái: idézet, utalás, parafrázis, paródia.",
     "Az önéletrajz, a motivációs levél és a kérvény kötött szerkezetű, tárgyszerű szöveg."
   ],

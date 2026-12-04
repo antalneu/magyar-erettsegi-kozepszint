@@ -239,6 +239,45 @@ if (!quick) {
   if (errs.length) F('Szereplőábra: konzol hibák: ' + errs[0]);
   await ctx.close();
 }
+// 5b) Kiemelések: sáv, számlálók, kapcsolók (megőrzéssel), átfutás
+{
+  const { ctx, page, errs } = await newPage(1280, 'light');
+  await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
+  const CATS = ['ev', 'nv', 'fo', 'km'];
+  for (const [h, need] of [['#/szobeli/irodalom/1', CATS], ['#/szobeli/nyelv/1', ['fo', 'km']], ['#/tananyag/ir-vorosmarty', ['ev', 'nv', 'km']], [`#/tananyag/${L0.id}/egyben`, ['km']]]) {
+    await goHash(page, h); await page.waitForSelector('main .hl-bar'); await page.waitForTimeout(60);
+    const r = await page.evaluate(C => {
+      const m = document.querySelector('main'), n = {};
+      C.forEach(c => { n[c] = m.querySelectorAll('.hlx .hl-' + c).length; });
+      const cnt = [...m.querySelectorAll('.hl-bar .hl-t[data-hl]:not(.hl-sk)')].every(b => (b.hidden && !n[b.dataset.hl]) || +b.querySelector('.hl-n').textContent === n[b.dataset.hl]);
+      return { n, cnt, nested: m.querySelectorAll('.hl .hl').length, inCtl: m.querySelectorAll(':is(a,button,h1,h2,h3,summary,label) .hl').length, bars: m.querySelectorAll('.hl-bar').length };
+    }, CATS);
+    for (const c of need) if (!r.n[c]) F(`Kiemelések ${h}: nincs „${c}” kiemelés`);
+    if (!r.cnt) F(`Kiemelések ${h}: a számláló nem egyezik a kiemelések számával`);
+    if (r.nested) F(`Kiemelések ${h}: egymásba ágyazott kiemelés (${r.nested})`);
+    if (r.inCtl) F(`Kiemelések ${h}: kiemelés linkben/gombban/címben (${r.inCtl})`);
+    if (r.bars !== 1) F(`Kiemelések ${h}: ${r.bars} kiemelősáv`);
+  }
+  await goHash(page, '#/szobeli/irodalom/1'); await page.waitForSelector('main .hl-bar'); await page.waitForTimeout(60);
+  const off = async () => page.evaluate(() => { const k = Object.keys(localStorage).find(x => /hl$/.test(x)); return k ? JSON.parse(localStorage.getItem(k)).off : null; });
+  await page.click('main .hl-t[data-hl="nv"]'); await page.waitForTimeout(300);
+  if (!(await page.evaluate(() => document.documentElement.classList.contains('hlo-nv')))) F('Kiemelések: a kategória kikapcsolása nem működik');
+  if (await page.getAttribute('main .hl-t[data-hl="nv"]', 'aria-pressed') !== 'false') F('Kiemelések: kikapcsolt gomb aria-pressed ≠ false');
+  if (await page.evaluate(() => getComputedStyle(document.querySelector('main .hlx .hl-nv')).backgroundColor) !== 'rgba(0, 0, 0, 0)') F('Kiemelések: kikapcsolt kategória háttere megmaradt');
+  if (JSON.stringify(await off()) !== '["nv"]') F('Kiemelések: a kikapcsolás nem mentődött');
+  await page.reload(); await page.waitForSelector('main .hl-bar'); await page.waitForTimeout(60);
+  if (await page.getAttribute('main .hl-t[data-hl="nv"]', 'aria-pressed') !== 'false') F('Kiemelések: újratöltés után nem maradt kikapcsolva');
+  await page.click('main .hl-t[data-hl="nv"]'); await page.waitForTimeout(60);
+  if (JSON.stringify(await off()) !== '[]' || await page.evaluate(() => document.documentElement.classList.contains('hlo-nv'))) F('Kiemelések: a visszakapcsolás nem működik');
+  await page.focus('main .hl-sk'); await page.keyboard.press('Space'); await page.waitForTimeout(60);
+  if (!(await page.evaluate(() => document.documentElement.classList.contains('hl-skim'))) || await page.getAttribute('main .hl-sk', 'aria-pressed') !== 'true') F('Kiemelések: az Átfutás billentyűzettel nem kapcsolható be');
+  const fade = await page.evaluate(() => { const p = document.querySelector('main .hlx p, main .hlx li'); const k = document.querySelector('main .hlx .hl-km'); return [getComputedStyle(p).color, getComputedStyle(k).color]; });
+  if (fade[0] === fade[1]) F('Kiemelések: Átfutás módban a szöveg nem halványult el');
+  await goHash(page, '#/szobeli/irodalom/2'); await page.waitForSelector('main .hl-bar'); await page.waitForTimeout(60);
+  if (await page.evaluate(() => document.documentElement.classList.contains('hl-skim'))) F('Kiemelések: az Átfutás új oldalon is bekapcsolva maradt');
+  if (errs.length) F('Kiemelések: konzol hibák: ' + errs[0]);
+  await ctx.close();
+}
 // 6) Egyfájlos változat file:// alatt, internet nélkül
 {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, offline: true }); const page = await ctx.newPage(); const errs = [];
