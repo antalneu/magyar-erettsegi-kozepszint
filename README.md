@@ -1,6 +1,6 @@
 # Magyar érettségi – középszint
 
-Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok (2020–2026, mind a 14 középszintű sor, feladatonként témakörhöz és leckéhez sorolva), szóbeli tételek kidolgozva, ábrákkal.
+Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok (2020–2026, mind a 14 középszintű sor, feladatonként témakörhöz és leckéhez sorolva, kidolgozott megoldással; a 2020–2023-as sorokból csak a ma is létező feladattípusok: szövegértés és egy mű értelmezése), szóbeli tételek kidolgozva, ábrákkal.
 
 Élő változat (közös oldal a történelemmel, a `gh-pages` ágról): https://antalneu.github.io/magyar-erettsegi-kozepszint/ – a magyar rész: https://antalneu.github.io/magyar-erettsegi-kozepszint/magyar/
 
@@ -10,7 +10,7 @@
 
 - **Tananyag**: leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész).
 - **Gyakorlás**: kvíz, kártyák, memoriter, szövegalkotási műhely, önértékelő lapok.
-- **Érettségi feladatok**: az Oktatási Hivatal 2024–2026-os középszintű feladatlapjai és javítási útmutatói.
+- **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.
 - Offline is működik, a haladás csak a böngészőben tárolódik (localStorage, `mner1:` előtag).
 

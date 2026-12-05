@@ -5,6 +5,9 @@
   feladatok sorszáma így nem változik (az app a piszkozatokat a feladat tömbbeli indexével tárolja).
 - A kidolgozott megoldások a data/official/regi-megoldas.json-ból jönnek (saját megfogalmazás a javítási útmutató
   alapján); ahol nincs megoldás, ott classOnly marad, és a javítási útmutató adott oldalára mutatunk.
+- A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) nem fűzzük be:
+  a regi-index.json és a regi-besorolas.json a teljes régi feladatlapot leírja, a besorolás note-kulcsa alapján
+  hagyjuk ki ezeket (KIHAGYOTT).
 - Újrafuttatható: a korábban befűzött régi feladatsorokat előbb kiveszi.
 """
 import json
@@ -18,6 +21,7 @@ off = json.loads(OFF.read_text(encoding='utf-8'))
 SOLP = ROOT / 'data/official/regi-megoldas.json'
 sols = json.loads(SOLP.read_text(encoding='utf-8')) if SOLP.exists() else {}
 OLD = list(bes['sets'])
+KIHAGYOTT = {'erveles', 'gyakorlati', 'osszehasonlito'}   # 2024 óta nincs ilyen feladattípus az írásbelin
 
 sets = [s for s in off['sets'] if s['id'] not in OLD]
 tasks = [t for t in off['tasks'] if t['set'] not in OLD]
@@ -30,11 +34,14 @@ for sid in OLD:
 missing = [t['id'] for t in idx if t['id'] not in bes['tasks']]
 extra = [k for k in bes['tasks'] if k not in {t['id'] for t in idx}]
 assert not missing and not extra, (missing, extra)
-new_tasks = []
+new_tasks, skipped = [], []
 for t in idx:
     b = bes['tasks'][t['id']]
     title, topic, lessons = b[0], b[1], b[2]
     nk = b[3] if len(b) > 3 else None
+    if nk in KIHAGYOTT:
+        skipped.append(t['id'])
+        continue
     o = {'id': t['id'], 'set': t['set'], 'part': t['part'], 'num': t['num'], 'title': title, 'points': t['points'],
          'topic': topic, 'lessons': lessons, 'images': t['images'], 'flPage': t['flPage'], 'utPage': t['utPage'],
          'searchText': t['searchText']}
@@ -44,11 +51,11 @@ for t in idx:
         o['classOnly'] = True
     if nk:
         o['note'] = bes['notes'][nk]
-        if nk in ('erveles', 'gyakorlati', 'osszehasonlito'):
-            o['legacyType'] = True
     assert o['utPage'], t['id']
     new_tasks.append(o)
+stale = sorted(k for k in sols if k in skipped)
+assert not stale, f'kihagyott feladathoz megoldás a regi-megoldas.json-ban: {stale}'
 off['sets'] = new_sets + sets
 off['tasks'] = tasks + new_tasks
 OFF.write_text(json.dumps(off, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-print(f"official.json: {len(off['sets'])} feladatsor, {len(off['tasks'])} feladat (ebből régi: {len(new_tasks)}, kidolgozott megoldással: {sum(1 for o in new_tasks if 'solution' in o)})")
+print(f"official.json: {len(off['sets'])} feladatsor, {len(off['tasks'])} feladat (ebből régi: {len(new_tasks)}, kidolgozott megoldással: {sum(1 for o in new_tasks if 'solution' in o)}; 2024 óta nem létező típus, kihagyva: {len(skipped)})")

@@ -144,7 +144,7 @@ const setIds = new Set(off.sets.map(s => s.id)); const tids = new Set();
 off.tasks.forEach(t => {
   if (tids.has(t.id)) E('Duplikált feladat-id: ' + t.id); tids.add(t.id);
   if (!setIds.has(t.set)) E(`Feladat ${t.id}: ismeretlen feladatsor`);
-  if (!['I-szovegertes', 'I-irodalmi', 'I-szovegalkotas', 'II'].includes(t.part)) E(`Feladat ${t.id}: hibás rész`);
+  if (!['I-szovegertes', 'I-irodalmi', 'II'].includes(t.part)) E(`Feladat ${t.id}: hibás rész`);
   if (!(t.images || []).length) E(`Feladat ${t.id}: nincs kép`);
   (t.images || []).forEach(i => { if (!fs.existsSync(P('assets', i.src))) E(`Feladat ${t.id}: hiányzó kép ${i.src}`); });
   if (!Number.isInteger(t.flPage) || !Number.isInteger(t.utPage)) E(`Feladat ${t.id}: oldalszám hiányzik`);

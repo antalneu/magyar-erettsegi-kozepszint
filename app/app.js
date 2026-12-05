@@ -13,7 +13,7 @@ var STATE_KEY = PREFIX + 'state';
 var STEP_NAMES = ['Áttekintés', 'Fogalmak', 'Módszer', 'Kidolgozott példák', 'Gyakori hibák', 'Összefoglalás', 'Önellenőrzés'];
 var STEP_SLUGS = ['attekintes', 'fogalmak', 'modszer', 'peldak', 'hibak', 'osszefoglalas', 'onellenorzes'];
 var LEVELS = { alap: 'Alap', kozepes: 'Közepes', erettsegi: 'Érettségi szint' };
-var PARTS = { 'I-szovegertes': 'I. – Szövegértési-nyelvi', 'I-irodalmi': 'I. – Irodalmi feladatlap', 'I-szovegalkotas': 'I. – Érvelés / gyakorlati (2023-ig)', 'II': 'II. – Szövegalkotás' };
+var PARTS = { 'I-szovegertes': 'I. – Szövegértési-nyelvi', 'I-irodalmi': 'I. – Irodalmi feladatlap', 'II': 'II. – Szövegalkotás' };
 var BOX_DAYS = [0, 1, 3, 7, 14];
 
 function M() { return Object.create(null); }
@@ -33,7 +33,7 @@ SZK.types.forEach(function (k) { SZKT[k.id] = k; }); SZK.groups.forEach(function
 function szkOf(t) { var k = (SZK.tasks || {})[t.id]; return k && SZKT[k] ? SZKT[k] : null; }
 function szkMatch(t, v) { var k = szkOf(t); return !!k && (k.id === v || k.group === v); }
 function szkCount(v) { return OFF.tasks.filter(function (t) { return szkMatch(t, v); }).length; }
-function szkShort(k) { return k.group === 'regi' ? k.label.replace(/ \(2023-ig\)$/, '') : k.label.replace(/^[^:]*:\s*/, ''); }
+function szkShort(k) { return k.label.replace(/^[^:]*:\s*/, ''); }
 function szkFacts(open) {
   if (!SZK.facts || !SZK.facts.uj) return '';
   return '<details class="card"' + (open ? ' open' : '') + '><summary><strong>Mikből kell fogalmazást írni?</strong> <span class="small muted">(a 2024-től érvényes vizsgaleírás szerint)</span></summary><div class="inner"><p>' + esc(SZK.facts.uj) + '</p>'
@@ -43,7 +43,7 @@ function szkFacts(open) {
 /* A megjelenítéshez: legújabb feladatsor elöl (a tömb sorrendje nem változhat, mert a piszkozatok indexszel mentődnek). */
 var SETS_ORD = OFF.sets.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
 var SET_RANK = M(); SETS_ORD.forEach(function (s, i) { SET_RANK[s.id] = i; });
-var PART_ORD = { 'I-szovegertes': 0, 'I-irodalmi': 1, 'I-szovegalkotas': 2, 'II': 3 };
+var PART_ORD = { 'I-szovegertes': 0, 'I-irodalmi': 1, 'II': 2 };
 var OFF_ORD = OFF.tasks.map(function (t, i) { return [t, i]; }).sort(function (a, b) { return (SET_RANK[a[0].set] - SET_RANK[b[0].set]) || (PART_ORD[a[0].part] - PART_ORD[b[0].part]) || (a[1] - b[1]); }).map(function (x) { return x[0]; });
 function oldSet(sid) { return !!(SETS[sid] && SETS[sid].format === 'regi'); }
 var NEW_SETS_N = OFF.sets.filter(function (s) { return s.format !== 'regi'; }).length;
@@ -527,7 +527,7 @@ function sanitize(s) {
   Object.keys(s.lessons || {}).filter(okKey).forEach(function (k) { var v = s.lessons[k]; if (isObj(v)) { c.lessons[k] = { steps: Array.isArray(v.steps) ? v.steps.filter(function (n) { return n >= 0 && n < 7; }) : [], done: !!v.done }; if (v.st === 't' && !v.done) c.lessons[k].st = 't'; } });
   Object.keys(s.tasks || {}).filter(okKey).forEach(function (k) { var v = s.tasks[k]; if (isObj(v) && /^[a-z0-9-]+:\d+$/.test(k)) c.tasks[k] = { tried: !!v.tried, status: (v.status === 'ok' || v.status === 'fail') ? v.status : null }; });
   Object.keys(s.quick || {}).filter(okKey).forEach(function (k) { if (typeof s.quick[k] === 'boolean') c.quick[k] = s.quick[k]; });
-  Object.keys(s.official || {}).filter(okKey).forEach(function (k) { if (s.official[k] === 'ok' || s.official[k] === 'fail') c.official[k] = s.official[k]; });
+  Object.keys(s.official || {}).filter(okKey).forEach(function (k) { if (has(OT, k) && (s.official[k] === 'ok' || s.official[k] === 'fail')) c.official[k] = s.official[k]; });
   Object.keys(s.cards || {}).filter(okKey).forEach(function (k) { var v = s.cards[k]; if (isObj(v) && v.box >= 1 && v.box <= 5) c.cards[k] = { box: Math.floor(v.box), due: Number(v.due) || 0 }; });
   Object.keys(s.rubric || {}).filter(okKey).forEach(function (k) { var v = s.rubric[k]; if (isObj(v)) { c.rubric[k] = {}; Object.keys(v).forEach(function (cid) { if (v[cid] === true) c.rubric[k][cid] = true; }); } });
   var st = isObj(s.settings) ? s.settings : {};
@@ -539,6 +539,21 @@ function sanitize(s) {
 }
 var DRAFT_KEY = PREFIX + 'drafts', drafts = {};
 try { var dr = JSON.parse(lsGet(DRAFT_KEY) || '{}'); if (isObj(dr)) Object.keys(dr).filter(function (k) { return /^[a-z0-9-]+:\d+$/.test(k) && typeof dr[k] === 'string'; }).forEach(function (k) { drafts[k] = dr[k].slice(0, 20000); }); } catch (e) { drafts = {}; }
+/* A 2024 óta nem létező feladattípusok (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) kivétele után az
+   off-<tömbindex> piszkozatkulcsok egyszeri átszámozása (a kivett feladatok régi indexei: OFF_REM). */
+(function () {
+  var MK = PREFIX + 'offidx', OFF_REM = [138, 139, 141, 152, 153, 155, 168, 169, 171, 185, 186, 188, 200, 201, 203, 218, 219, 221, 235, 236, 238, 251, 252, 254];
+  if (lsGet(MK) === '2') return;
+  var out = {}, ch = false;
+  Object.keys(drafts).forEach(function (k) {
+    var m = /^off-(\d+):(\d+)$/.exec(k); if (!m) { out[k] = drafts[k]; return; }
+    var n = Number(m[1]); if (OFF_REM.indexOf(n) >= 0) { ch = true; return; }
+    var d = OFF_REM.filter(function (r) { return r < n; }).length; if (d) ch = true;
+    out['off-' + (n - d) + ':' + m[2]] = drafts[k];
+  });
+  if (ch) { drafts = out; lsSet(DRAFT_KEY, JSON.stringify(drafts)); }
+  lsSet(MK, '2');
+})();
 var draftTimer; function saveDrafts() { clearTimeout(draftTimer); draftTimer = setTimeout(function () { lsSet(DRAFT_KEY, JSON.stringify(drafts)); }, 400); }
 /* Tanulási adatok külön kulcson: célok pipái, lépéskérdések, legutóbbiak, hibaokok, próbálkozások, mai terv */
 var LEARN_KEY = PREFIX + 'learn', LS;
@@ -795,7 +810,7 @@ function buildToday() {
   else items.push({ kind: 'Lecke', title: 'Minden leckét befejeztél', sub: 'Nézd át a Haladás oldalon a leggyengébb témakört', href: '#/haladas', min: 10 });
   var dayN = Math.floor(today0().getTime() / 864e5), lid = nl ? nl.id : '';
   if (dayN % 2 === 0) {
-    var pool = OFF.tasks.filter(function (t) { return t.points > 0 && !t.legacyType; });
+    var pool = OFF.tasks.filter(function (t) { return t.points > 0; });
     var t = pool.filter(function (x) { return S.official[x.id] === 'fail'; })[0] || pool.filter(function (x) { return !S.official[x.id] && (x.lessons || []).indexOf(lid) >= 0; })[0] || pool.filter(function (x) { return !S.official[x.id] && nl && x.topic === nl.topic; })[0] || pool.filter(function (x) { return !S.official[x.id]; })[dayN % Math.max(1, pool.length)] || pool[0];
     if (t) items.push({ kind: 'Érettségi feladat', title: t.title, sub: (SETS[t.set] ? SETS[t.set].label : '') + ', ' + (PARTS[t.part] || '') + (S.official[t.id] === 'fail' ? ' – újra' : ''), href: '#/erettsegi/' + t.id, min: t.part === 'II' ? 45 : Math.max(5, Math.min(20, t.points * 2)) });
   } else {
@@ -1856,7 +1871,7 @@ function practiceTask(lid, t, i) {
 /* ---------- Hivatalos feladatok ---------- */
 function offRow(t) {
   var st = offStatus(t.id);
-  return '<li><a class="rowlink" href="#/erettsegi/' + esc(t.id) + '"><span class="t">' + esc(t.title) + '<span class="rmeta">' + esc(SETS[t.set] ? SETS[t.set].label : t.set) + ', ' + esc(/^\d/.test(t.num) ? t.num + ' feladat' : t.num) + (t.points ? ', ' + t.points + ' pont' : '') + (szkOf(t) && szkOf(t).group !== 'regi' ? ' · ' + esc(szkShort(szkOf(t))) : '') + (t.legacyType ? ' · 2024-től nincs ilyen feladattípus' : '') + '</span></span>' + (st !== 'new' ? '<span class="r">' + offBadge(t.id) + '</span>' : '') + '</a></li>';
+  return '<li><a class="rowlink" href="#/erettsegi/' + esc(t.id) + '"><span class="t">' + esc(t.title) + '<span class="rmeta">' + esc(SETS[t.set] ? SETS[t.set].label : t.set) + ', ' + esc(/^\d/.test(t.num) ? t.num + ' feladat' : t.num) + (t.points ? ', ' + t.points + ' pont' : '') + (szkOf(t) ? ' · ' + esc(szkShort(szkOf(t))) : '') + '</span></span>' + (st !== 'new' ? '<span class="r">' + offBadge(t.id) + '</span>' : '') + '</a></li>';
 }
 var FILTER_OPEN = false;
 var PTS_FILTERS = { '1': [1, 1], '2': [2, 2], '3': [3, 3], '4-6': [4, 6], '7+': [7, 999] };
@@ -1893,7 +1908,7 @@ function viewErettsegi(p, q) {
   var scored = OFF.tasks.filter(function (t) { return t.points > 0; }), okN = scored.filter(function (t) { return S.official[t.id] === 'ok'; }).length, failN = scored.filter(function (t) { return S.official[t.id] === 'fail'; }).length;
   var oldN = OFF.sets.length - NEW_SETS_N;
   if (f.topic) rememberTopic(f.topic);
-  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/erettsegi">Témaválasztó</a> › Feladatlista</nav><h1>Érettségi feladatok</h1><p class="lead">' + (oldN ? 'Mind a ' + OFF.sets.length + ' hivatalos középszintű feladatsor (' + SETS_ORD[SETS_ORD.length - 1].label.slice(0, 4) + '–' + SETS_ORD[0].label.slice(0, 4) + ') minden feladata, témakörökhöz és leckékhez rendelve.' : 'Az utolsó ' + OFF.sets.length + ' hivatalos középszintű feladatsor minden feladata, leckékhez rendelve.') + '</p><details class="small muted"><summary>Honnan valók a feladatok?</summary><p>Feladatsorok: ' + SETS_ORD.map(function (s) { return esc(s.label); }).join(', ') + '. A feladat az eredeti feladatlap kivágott képeként jelenik meg. A megoldásokat minden feladatsornál a hivatalos javítási-értékelési útmutató alapján, saját megfogalmazásban dolgoztuk ki' + (oldN ? '; a 2020–2023-as feladatoknál a 2024 előtti pontozást írjuk le, és a témakörökhöz rendelés is a miénk' : '') + '. A kötelező érvényű szöveg mindig a hivatalos útmutató.</p>' + (oldN ? '<p>A 2024 előtti feladatsorok még a régi vizsgaleírás szerint készültek: az I. részben a szövegértés mellett egy rövid érvelés vagy gyakorlati szövegalkotás volt (irodalmi feladatlap nem), a II. részben egy mű értelmezése vagy két mű összehasonlító elemzése. A szövegértési és a műértelmező feladatok ma is pontosan ilyenek; az érvelés, a gyakorlati szövegalkotás és az összehasonlító elemzés 2024-től nincs az írásbelin, ezeket külön jelöljük.</p>' : '') + '</details>';
+  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/erettsegi">Témaválasztó</a> › Feladatlista</nav><h1>Érettségi feladatok</h1><p class="lead">' + (oldN ? 'Mind a ' + OFF.sets.length + ' hivatalos középszintű feladatsor (' + SETS_ORD[SETS_ORD.length - 1].label.slice(0, 4) + '–' + SETS_ORD[0].label.slice(0, 4) + ') minden feladata, témakörökhöz és leckékhez rendelve.' : 'Az utolsó ' + OFF.sets.length + ' hivatalos középszintű feladatsor minden feladata, leckékhez rendelve.') + '</p><details class="small muted"><summary>Honnan valók a feladatok?</summary><p>Feladatsorok: ' + SETS_ORD.map(function (s) { return esc(s.label); }).join(', ') + '. A feladat az eredeti feladatlap kivágott képeként jelenik meg. A megoldásokat minden feladatsornál a hivatalos javítási-értékelési útmutató alapján, saját megfogalmazásban dolgoztuk ki' + (oldN ? '; a 2020–2023-as feladatoknál a 2024 előtti pontozást írjuk le, és a témakörökhöz rendelés is a miénk' : '') + '. A kötelező érvényű szöveg mindig a hivatalos útmutató.</p>' + (oldN ? '<p>A 2024 előtti feladatsorok még a régi vizsgaleírás szerint készültek: az I. részben a szövegértés mellett egy rövid érvelés vagy gyakorlati szövegalkotás volt (irodalmi feladatlap nem), a II. részben egy mű értelmezése vagy két mű összehasonlító elemzése. Ezekből csak a ma is létező feladattípusokat vettük át: a szövegértési feladatokat és egy mű értelmezését. Az érvelés, a gyakorlati szövegalkotás és az összehasonlító elemzés 2024 óta nincs az írásbelin, ezért kihagytuk őket.</p>' : '') + '</details>';
   var baseQ = { era: f.era, topic: f.topic, lesson: f.lesson, set: f.set, part: f.part, pts: f.pts, q: f.q, csop: f.csop, szk: f.szk };
   h += '<nav class="seg" aria-label="Állapot szerinti gyorsszűrő">' + [['', 'Mind', scored.length], ['new', 'Új', scored.length - okN - failN], ['fail', 'Nem sikerült', failN], ['ok', 'Sikerült', okN]].map(function (x) { var o = Object.assign({}, baseQ, { status: x[0] }); return '<a href="#/erettsegi' + offQ(o) + '"' + (f.status === x[0] ? ' aria-current="true"' : '') + '>' + esc(x[1]) + ' <span class="n">' + x[2] + '</span></a>'; }).join('') + '</nav>';
   h += '<nav class="seg" aria-label="Vizsgarész szerinti gyorsszűrő">' + [['', 'Minden rész']].concat(Object.keys(PARTS).map(function (k) { return [k, PARTS[k]]; })).map(function (x) { var o = Object.assign({}, baseQ, { status: f.status, part: x[0] }); return '<a href="#/erettsegi' + offQ(o) + '"' + (f.part === x[0] ? ' aria-current="true"' : '') + '>' + esc(x[1]) + '</a>'; }).join('') + '</nav>';
@@ -1995,7 +2010,7 @@ function viewOffTask(id) {
   var kz = szkOf(t);
   if (kz) h += '<p class="small">Fogalmazástípus: <a href="#/erettsegi' + qs({ csop: 'tipus', szk: kz.id }) + '">' + esc(kz.long) + '</a> <span class="muted">(' + (szkCount(kz.id) - 1) + ' további ilyen feladat)</span>' + (FG.guides[kz.id] ? ' · <a href="#/gyakorlas/fogalmazas/' + esc(kz.id) + '">Hogyan írd meg?</a>' : '') + (t.part === 'II' ? ' · <a href="#/gyakorlas/muhely' + qs({ tipus: kz.id, feladat: t.id }) + '">' + (mhWords('t-' + t.id.toLowerCase()) ? 'Folytatom a műhelyben (' + mhWords('t-' + t.id.toLowerCase()) + ' szó)' : 'Megírom a műhelyben') + '</a>' : '') + '</p>';
   if (t.lessons && t.lessons.length) h += '<p class="small">Kapcsolódó lecke: ' + t.lessons.filter(function (x) { return L[x]; }).map(function (x) { return refLink(x); }).join(', ') + '</p>';
-  if (t.note) { var nti = t.note.indexOf('. ') + 1 || t.note.length; h += '<div class="notice' + (t.legacyType ? ' warn' : '') + '"><strong>' + esc(t.note.slice(0, nti)) + '</strong>' + esc(t.note.slice(nti)) + '</div>'; }
+  if (t.note) { var nti = t.note.indexOf('. ') + 1 || t.note.length; h += '<div class="notice"><strong>' + esc(t.note.slice(0, nti)) + '</strong>' + esc(t.note.slice(nti)) + '</div>'; }
   else if (oldSet(t.set)) h += '<p class="small muted">Ez a feladatsor még a 2024 előtti vizsgaleírás szerint készült; ez a feladattípus ma is előfordul.</p>';
   var srcT = t.points > 0 && t.part === 'I-szovegertes' ? OFF.tasks.filter(function (x) { return x.set === t.set && x.part === t.part && !x.points; })[0] : null;
   if (srcT) h += '<details class="card srcbox"><summary>Forrásszöveg: ' + esc(srcT.title.replace(/^Forrásszöveg:\s*/, '')) + '</summary><div class="inner"><p class="small muted">Ehhez a szöveghez tartozik a feladat. Olvasd el, mielőtt válaszolsz.</p><div class="offwrap">' + (srcT.images || []).map(function (im, i) { return '<button class="offimg" data-act="zoom" data-src="' + esc(im.src) + '" aria-label="Forrásszöveg nagyítása, ' + (i + 1) + '. rész"><img src="' + esc(asset(im.src)) + '" alt="A forrásszöveg ' + (i + 1) + '. kivágása az eredeti feladatlapról" width="' + (im.w || '') + '" height="' + (im.h || '') + '" loading="lazy"></button>'; }).join('') + '</div><p><a href="#/erettsegi/' + esc(srcT.id) + '">A forrásszöveg külön oldalon</a></p></div></details>';
@@ -2384,7 +2399,7 @@ function viewMuhely(q) {
   var cur = drafts['mh-cur:0'] && mhInfo(drafts['mh-cur:0']) ? drafts['mh-cur:0'] : 'szabad', info = mhInfo(cur), selT = info.task || null;
   var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Szövegalkotás-műhely</h1><p class="lead">A II. feladatlap szövegét lépésről lépésre írod meg. Minden feladathoz és műhöz külön mentődik, amit írsz, ebben a böngészőben.</p>';
   var iiT = OFF_ORD.filter(function (t) { return t.part === 'II' && t.points > 0; }), iiN = iiT.length;
-  var MT = SZK.types.filter(function (k) { return k.group !== 'regi' || k.id === 'osszehasonlito'; });   // a II. feladatlap típusai (az érvelés és a gyakorlati szöveg az I. lapon volt)
+  var MT = SZK.types;   // a II. feladatlap típusai
   var tip = q.tipus && MT.some(function (k) { return k.id === q.tipus; }) ? SZKT[q.tipus] : null;
   var ofType = function (k) { return iiT.filter(function (t) { var x = szkOf(t); return x && x.id === k.id; }); };
   var others = mhList().filter(function (x) { return x.tg !== cur; });
@@ -2432,7 +2447,7 @@ function muhelyHint(wc) { return wc === 0 ? 'A vizsgán 500–800 szavas szöveg
    Útmutató típusonként (#/gyakorlas/fogalmazas/<típus>), mintadolgozat jelölésekkel (#/gyakorlas/fogalmazas/minta/<id>).
    A saját minták a tools/fogalmazas/*.py-ból jönnek; a leckék mintáit itt alakítjuk át (bekezdés-címkék, automatikus jelölés). */
 var FG = D.fogalmazas || { marks: {}, steps: [], stepsTk: [], guides: {}, essays: [], lessonSamples: [] };
-var FG_ORDER = ['vers', 'proza', 'drama', 'motivum', 'eletmu', 'osszehasonlito'].filter(function (k) { return FG.guides && FG.guides[k]; });
+var FG_ORDER = ['vers', 'proza', 'drama', 'motivum', 'eletmu'].filter(function (k) { return FG.guides && FG.guides[k]; });
 var FG_MK = ['T', 'I', 'F', 'A', 'V'];
 var ESS = null, ESSID = M();
 var MK_KEY = PREFIX + 'jelolesek', FGCK_KEY = PREFIX + 'fgck';
@@ -2746,8 +2761,7 @@ function examMap() {
   var groups = [];
   Object.keys(PARTS).forEach(function (pk) {
     rows = []; groups.push(rows);
-    if (pk === 'I-szovegalkotas') return;
-    var byT = {}; OFF.tasks.forEach(function (t) { if (t.part === pk && t.points > 0 && !t.legacyType) (byT[t.topic] = byT[t.topic] || []).push(t); });
+    var byT = {}; OFF.tasks.forEach(function (t) { if (t.part === pk && t.points > 0) (byT[t.topic] = byT[t.topic] || []).push(t); });
     Object.keys(byT).filter(function (tid) { return has(T, tid); }).sort(function (a, b) { return byT[b].length - byT[a].length; }).forEach(function (tid, i, arr) {
       var ls = uniq([].concat.apply([], byT[tid].map(function (t) { return t.lessons || []; }))).filter(function (x) { return has(L, x); }).sort(function (a, b) { return (L[a].order || 999) - (L[b].order || 999); });
       rows.push('<tr>' + (i === 0 ? '<th scope="rowgroup" rowspan="' + arr.length + '">' + esc(PARTS[pk]) + '</th>' : '') + '<td>' + esc(T[tid].title) + '</td><td>' + ls.slice(0, 4).map(function (x) { return refLink(x); }).join(', ') + (ls.length > 4 ? ' és még ' + (ls.length - 4) : '') + '</td><td class="num"><a href="#/erettsegi' + qs({ part: pk, topic: tid }) + '">' + byT[tid].length + '</a></td></tr>');

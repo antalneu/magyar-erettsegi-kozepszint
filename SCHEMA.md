@@ -107,7 +107,7 @@ A pontozási szempontok és részpontok a javítási-értékelési útmutatókb�
 {
   "sets":[{"id":"24maj","label":"2024. május","date":"2024-05-06","fl":"pdf/k_magyir_24maj_fl.pdf","ut":"pdf/k_magyir_24maj_ut.pdf"}],
   "tasks":[{
-    "id":"24maj-I-sz-03","set":"24maj","part":"I-szovegertes|I-irodalmi|I-szovegalkotas|II",
+    "id":"24maj-I-sz-03","set":"24maj","part":"I-szovegertes|I-irodalmi|II",
     "num":"3.","title":"rövid saját cím","points":3,
     "topic":"topic-id","lessons":["lecke-id"],
     "images":[{"src":"img/off/24maj-I-sz-03-1.webp","w":1600,"h":900}],
@@ -121,18 +121,19 @@ Képek: `assets/img/off/` alá, a build `img/off/...` útvonalon szolgálja ki.
 
 **2020–2023-as (régi szerkezetű) feladatsorok** (2026. dec.): 8 feladatsor (20maj–23okt), a 2024 előtti vizsgaleírás szerint.
 - set: `"format":"regi"` (kötelező a 2024 előtti dátumnál), `"theme"`: a szövegértési szöveg témája.
-- Részek: `I-szovegertes` (forrásszöveg `-00` + kérdések, 40 pont), `I-szovegalkotas` (id-kód `I-szk`: `-01` érvelés, `-02` gyakorlati szövegalkotás, egyet kellett választani, 10–10 pont), `II` (`-01` egy mű értelmezése, `-02` összehasonlító elemzés, 40–40 pont). Irodalmi feladatlap (`I-irodalmi`) nincs.
+- Részek: `I-szovegertes` (forrásszöveg `-00` + kérdések, 40 pont) és `II` (`-01` egy mű értelmezése, 40 pont). Irodalmi feladatlap (`I-irodalmi`) nincs.
+- **Kihagyott feladatok (2026. dec.):** a régi feladatlap 2024 óta nem létező típusai – I. rész: érvelés (`I-szk-01`) és gyakorlati szövegalkotás (`I-szk-02`); II. rész: összehasonlító elemzés (`II-02`) – nincsenek az adatban. A `regi-index.json` és a `regi-besorolas.json` a teljes régi lapot leírja; a `merge_official_regi.py` a besorolás note-kulcsa (`erveles`, `gyakorlati`, `osszehasonlito`) alapján hagyja ki őket, a `check_official.mjs` pedig hibát jelez, ha mégis bekerülnének.
 - `"classOnly":true`: csak besorolás (cím, témakör, leckék), saját megoldás nélkül – a feladatoldal a javítási útmutató `utPage` oldalára mutat; `solution` ilyenkor nem lehet.
-- `"note"`: rövid magyarázat a feladatoldalon; `"legacyType":true`: 2024-től megszűnt feladattípus (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) – a napi tervben és a vizsgatérképen nem szerepel.
-- Előállítás: `python3 scripts/crop_official_regi.py` (kivágás + `data/official/regi-index.json`), a besorolás `data/official/regi-besorolas.json`, befűzés: `python3 scripts/merge_official_regi.py` (a régi feladatok a `tasks` végére kerülnek, mert az app a piszkozatokat a tömbindexszel menti). Ellenőrzés: `node scripts/check_official.mjs` (a régi sorok pontösszegeit a feladatlap végi összesítő táblából olvassa).
+- `"note"`: rövid magyarázat a feladatoldalon (pl. a régi és a mai pontozás eltérése).
+- Előállítás: `python3 scripts/crop_official_regi.py` (kivágás + `data/official/regi-index.json`), a besorolás `data/official/regi-besorolas.json`, befűzés: `python3 scripts/merge_official_regi.py` (a régi feladatok a `tasks` végére kerülnek, mert az app a piszkozatokat a tömbindexszel menti; a 24 kihagyott feladat utáni indexeket az app egyszer átszámozza – `OFF_REM` az `app.js`-ben). Ellenőrzés: `node scripts/check_official.mjs` (a régi sorok pontösszegeit a feladatlap végi összesítő táblából olvassa).
 - Forrás: a hivatalos OH-feladatlapok és útmutatók eredeti PDF-jei (`src/pdf/k_magyir_<sor>_{fl,ut}.pdf`).
 
 ### 7/b. Fogalmazástípusok: `data/official/szovegalkotas.json`
-A szövegalkotási feladatok típusai a vizsgaleírás (`src/pdf/magy_nyelv_es_irod_2024_e.pdf`, középszint, II. feladatlap, 23. és 25. o.) szerint, és minden fogalmazásfeladat (`II` és `I-szovegalkotas` rész) besorolása. A build `official.szk` néven fűzi be.
-- `facts`: `uj` (mikből kell fogalmazást írni 2024-től), `regi` (a 2023-ig érvényes felépítés), `pontozas`.
-- `groups`: `mu` (A) műértelmezés), `tk` (B) témakifejtés), `regi` (2023-ig) – `era`: `uj` | `regi`.
-- `types`: `{id, group, label, long, desc, lesson}`; jelenleg `vers`, `proza`, `drama` (műértelmezés), `motivum`, `eletmu` (témakifejtés), `osszehasonlito`, `erveles`, `gyakorlati` (2023-ig).
-- `tasks`: feladat-id → típus-id. A `check_official.mjs` ellenőrzi, hogy minden pontozott fogalmazásfeladat pontosan egy ismert típusba tartozik, és a `legacyType` feladatok csak a régi típusokba kerülnek.
+A szövegalkotási feladatok típusai a vizsgaleírás (`src/pdf/magy_nyelv_es_irod_2024_e.pdf`, középszint, II. feladatlap, 23. és 25. o.) szerint, és minden fogalmazásfeladat (`II` rész) besorolása. A build `official.szk` néven fűzi be.
+- `facts`: `uj` (mikből kell fogalmazást írni 2024-től), `regi` (a 2023-ig érvényes felépítés, és hogy mit hagytunk ki belőle), `pontozas`.
+- `groups`: `mu` (A) műértelmezés), `tk` (B) témakifejtés) – `era`: `uj`.
+- `types`: `{id, group, label, long, desc, lesson}`; jelenleg `vers`, `proza`, `drama` (műértelmezés), `motivum`, `eletmu` (témakifejtés). 2024 óta nem létező típus nincs benne.
+- `tasks`: feladat-id → típus-id. A `check_official.mjs` ellenőrzi, hogy minden pontozott fogalmazásfeladat pontosan egy ismert, 2024-től érvényes típusba tartozik.
 - Az app: érettségi-szűrő (`?szk=<típus vagy csoport>`), típus szerinti csoportosítás (`?csop=tipus`), műhely-típusválasztó (`#/gyakorlas/muhely?tipus=<típus>&feladat=<id>`).
 
 ## 8. Szóbeli tételvázlatok: `data/oral.json` (szóbeli-ügynök)

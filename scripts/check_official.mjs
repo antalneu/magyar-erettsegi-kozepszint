@@ -23,9 +23,11 @@ const topicIds = new Set((cur?.topics || []).map((t) => t.id));
 let sharp = null;
 try { sharp = createRequire(import.meta.url)('/opt/npm-tools/node_modules/sharp'); } catch { /* opcionális */ }
 
-const PART_CODE = { 'I-szovegertes': 'I-sz', 'I-irodalmi': 'I-ir', 'I-szovegalkotas': 'I-szk', 'II': 'II' };
-// 2024 előtti (régi) szerkezet: I. szövegértés 40 + érvelés VAGY gyakorlati szövegalkotás 10, II. műértelmezés 40
-const REGI_PARTS = new Set(['I-szovegertes', 'I-szovegalkotas', 'II']);
+const PART_CODE = { 'I-szovegertes': 'I-sz', 'I-irodalmi': 'I-ir', 'II': 'II' };
+// 2024 előtti (régi) szerkezet: I. szövegértés 40 + érvelés VAGY gyakorlati szövegalkotás 10, II. egy mű értelmezése VAGY
+// összehasonlító elemzés 40. Az érvelés, a gyakorlati szövegalkotás és az összehasonlító elemzés 2024 óta nem vizsgafeladat,
+// ezért nincsenek benne az adatban: a régi feladatsorokból csak a szövegértés és a II/1. (egy mű értelmezése) maradt.
+const REGI_PARTS = new Set(['I-szovegertes', 'II']);
 const UJ_PARTS = new Set(['I-szovegertes', 'I-irodalmi', 'II']);
 
 // --- sets ---
@@ -51,8 +53,8 @@ function officialTotals(setId, format) {
     // a feladatlap végi összesítő táblázatából; a nyelvi igényesség az utolsó előfordulás (az előző a rövid fogalmazásé)
     const ny = [...t.matchAll(/igényesség \(stílus,\s*\n\s*(\d+)/g)].map((m) => Number(m[1])).pop();
     const tart = num(/Tartalmi minőség[ \t]+(\d+)/), szerk = num(/Szövegszerkezet[ \t]+(\d+)/);
-    return { sz: num(/Szövegértés[ \t]+(\d+)[ \t]*\n/), szk: num(/gyakorlati szövegalkotás[ \t]+(\d+)/),
-      ii: tart != null && szerk != null && ny != null ? tart + szerk + ny : null, nII: (t.match(/MŰÉRTELMEZŐ SZÖVEGALKOTÁS:/g) || []).length, nSzk: 2 };
+    return { sz: num(/Szövegértés[ \t]+(\d+)[ \t]*\n/),
+      ii: tart != null && szerk != null && ny != null ? tart + szerk + ny : null, nII: (t.match(/MŰÉRTELMEZŐ SZÖVEGALKOTÁS:/g) || []).length };
   }
   const sz = num(/Szövegértési-nyelvi feladatsor\s+(\d+)\s*\n/);
   const ir = num(/Irodalmi feladatlap\s+(\d+)\s*\n/);
@@ -92,9 +94,9 @@ for (const t of off.tasks || []) {
   if (sf && !(sf.format === 'regi' ? REGI_PARTS : UJ_PARTS).has(t.part)) err(`${where}: a(z) ${t.part} rész nem létezik a(z) ${sf.format === 'regi' ? 'régi (2024 előtti)' : '2024-es'} szerkezetben`);
   if (!t.classOnly && !t.solution) err(`${where}: hiányzó mező: solution (vagy classOnly: true)`);
   if (t.classOnly && t.solution) err(`${where}: classOnly feladatnál nem lehet solution`);
-  if (t.legacyType && !t.note) err(`${where}: legacyType mellé note (magyarázat) kell`);
+  if (t.legacyType !== undefined) err(`${where}: 2024 óta nem létező feladattípus (legacyType) nem kerülhet az adatba`);
   if (t.note !== undefined && (typeof t.note !== 'string' || t.note.length < 20)) err(`${where}: a note túl rövid vagy nem szöveg`);
-  const m = /^(\d{2}(?:maj|okt))-(I-szk|I-sz|I-ir|II)-(\d{2})$/.exec(t.id || '');
+  const m = /^(\d{2}(?:maj|okt))-(I-sz|I-ir|II)-(\d{2})$/.exec(t.id || '');
   if (!m) err(`${where}: hibás id-formátum`);
   else {
     if (m[1] !== t.set) err(`${where}: az id nem a set-tel kezdődik`);
@@ -161,19 +163,17 @@ for (const s of sets.values()) {
   const o = officialTotals(s.id, s.format);
   const sz = sums[`${s.id}|I-szovegertes`] || { total: 0, n: 0, items: [] };
   const ir = sums[`${s.id}|I-irodalmi`] || { total: 0, n: 0, items: [] };
-  const szk = sums[`${s.id}|I-szovegalkotas`] || { total: 0, n: 0, items: [] };
   const ii = sums[`${s.id}|II`] || { total: 0, n: 0, items: [] };
-  if (o.sz == null || (regi ? o.szk == null : o.ir == null) || o.ii == null) err(`${s.id}: a hivatalos összpontszám nem olvasható ki a feladatlapból`);
+  if (o.sz == null || (!regi && o.ir == null) || o.ii == null) err(`${s.id}: a hivatalos összpontszám nem olvasható ki a feladatlapból`);
   if (sz.total !== o.sz) err(`${s.id}: szövegértési(-nyelvi) rész ${sz.total} pont ≠ hivatalos ${o.sz}`);
-  if (regi) {
-    if (szk.n !== o.nSzk) err(`${s.id}: ${szk.n} választható rövid szövegalkotási feladat, a feladatlapon ${o.nSzk} (érvelés, gyakorlati)`);
-    for (const t of szk.items) if (t.points !== o.szk) err(`${t.id}: ${t.points} pont ≠ hivatalos ${o.szk} (érvelés / gyakorlati szövegalkotás)`);
-  } else if (ir.total !== o.ir) err(`${s.id}: irodalmi feladatlap ${ir.total} pont ≠ hivatalos ${o.ir}`);
-  if (ii.n !== o.nII) err(`${s.id}: ${ii.n} választható II. feladat, a feladatlapon ${o.nII}`);
+  if (!regi && ir.total !== o.ir) err(`${s.id}: irodalmi feladatlap ${ir.total} pont ≠ hivatalos ${o.ir}`);
+  // régi feladatsor: a feladatlap két II. feladatából csak az egy mű értelmezése (II-01) maradt, az összehasonlító elemzés nem
+  if (regi ? !(o.nII === 2 && ii.n === 1 && ii.items[0].id === `${s.id}-II-01`) : ii.n !== o.nII)
+    err(`${s.id}: ${ii.n} II. feladat az adatban, a feladatlapon ${o.nII}` + (regi ? ' (régi feladatsornál csak a II-01 maradhat)' : ''));
   for (const t of ii.items) if (t.points !== o.ii) err(`${t.id}: ${t.points} pont ≠ hivatalos ${o.ii} (II. rész, választható feladatonként)`);
   if (!sz.items.some((t) => t.num === 'Forrásszöveg')) err(`${s.id}: hiányzik a forrásszöveg-tétel`);
   report.push(regi
-    ? `${s.id} (régi): I-sz ${sz.n - 1}+forrás (${sz.total}/${o.sz} p), érvelés/gyakorlati ${szk.n} × ${o.szk} p, II ${ii.n} × ${o.ii} p`
+    ? `${s.id} (régi): I-sz ${sz.n - 1}+forrás (${sz.total}/${o.sz} p), II ${ii.n}/${o.nII} × ${o.ii} p (az összehasonlító elemzés kihagyva)`
     : `${s.id}: I-sz ${sz.n - 1}+forrás (${sz.total}/${o.sz} p), I-ir ${ir.n} (${ir.total}/${o.ir} p), II ${ii.n} × ${o.ii} p`);
 }
 
@@ -204,10 +204,10 @@ for (const w of warns) console.log('FIGYELEM: ' + w);
       if (!byId.has(id)) err(`szövegalkotás: ismeretlen feladat: ${id}`);
       if (!tIds.has(k)) err(`szövegalkotás: ${id} – ismeretlen típus: ${k}`);
       const t = byId.get(id);
-      if (t && t.legacyType && !['osszehasonlito', 'erveles', 'gyakorlati'].includes(k)) err(`szövegalkotás: ${id} 2024 óta nem létező típus, mégis új típusba sorolva: ${k}`);
-      if (t && !t.legacyType && ['osszehasonlito', 'erveles', 'gyakorlati'].includes(k)) err(`szövegalkotás: ${id} régi típusba sorolva, de nincs legacyType jelölése`);
+      const g = (szk.groups || []).find((x) => x.id === ((szk.types || []).find((x) => x.id === k) || {}).group);
+      if (g && g.era !== 'uj') err(`szövegalkotás: ${id} – 2024 óta nem létező típusba sorolva: ${k}`);
     }
-    for (const t of off.tasks) if ((t.part === 'II' || t.part === 'I-szovegalkotas') && t.points > 0 && !(szk.tasks || {})[t.id]) err(`szövegalkotás: besorolatlan fogalmazásfeladat: ${t.id}`);
+    for (const t of off.tasks) if (t.part === 'II' && t.points > 0 && !(szk.tasks || {})[t.id]) err(`szövegalkotás: besorolatlan fogalmazásfeladat: ${t.id}`);
     const cnt = {}; for (const k of Object.values(szk.tasks || {})) cnt[k] = (cnt[k] || 0) + 1;
     console.log('Szövegalkotási típusok: ' + (szk.types || []).map((k) => `${k.id} ${cnt[k.id] || 0}`).join(', '));
   }
@@ -231,7 +231,7 @@ for (const w of warns) console.log('FIGYELEM: ' + w);
     }
     for (const r of fg.lessonSamples || []) { if (seen.has(r.id)) err(`fogalmazás: ismétlődő minta: ${r.id}`); seen.add(r.id); if (lessonIds.size && !lessonIds.has(r.lesson)) err(`fogalmazás: ${r.id} – ismeretlen lecke: ${r.lesson}`); }
     const covered = new Set((fg.essays || []).map((e) => e.task).filter(Boolean));
-    const newII = off.tasks.filter((t) => t.part === 'II' && t.points > 0 && !t.legacyType && /^2[4-9]/.test(t.set));
+    const newII = off.tasks.filter((t) => t.part === 'II' && t.points > 0 && /^2[4-9]/.test(t.set));
     console.log(`Fogalmazás: ${Object.keys(fg.guides || {}).length} útmutató, ${(fg.essays || []).length} saját + ${(fg.lessonSamples || []).length} lecke-minta; a 2024 utáni II. feladatokból ${newII.filter((t) => covered.has(t.id)).length}/${newII.length}-hez van minta`);
   }
 }

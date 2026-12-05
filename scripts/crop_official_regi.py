@@ -12,6 +12,8 @@ Kimenet:
 Futtatás: python3 scripts/crop_official_regi.py   (pymupdf + Pillow kell)
 A besorolást (cím, témakör, leckék) a data/official/regi-besorolas.json adja; a kettőt a
 scripts/merge_official_regi.py fűzi az official.json-be.
+A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a merge kihagyja;
+ezek képeit a kivágás elkészíti, de az oldal nem használja (a build csak a hivatkozott képeket másolja), törölhetők.
 """
 import io, json, re, unicodedata
 from pathlib import Path

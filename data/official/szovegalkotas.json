@@ -2,13 +2,12 @@
   "_info": "A szövegalkotási (fogalmazás-) feladatok típusai és a hivatalos feladatok besorolása. Forrás: Magyar nyelv és irodalom vizsgaleírás (2024-től), középszint, írásbeli, II. feladatlap (src/pdf/magy_nyelv_es_irod_2024_e.pdf, 23. és 25. oldal), valamint a 2020–2026-os központi feladatlapok. A leírások saját megfogalmazások.",
   "facts": {
     "uj": "A II. feladatlapon (150 perc, 40 pont) két feladat közül választasz egyet, és 500–800 szavas szöveget írsz. A) Műértelmező szövegalkotás: egy mű vagy műrészlet értelmezése a megadott szempontok szerint. A bázisszöveg lehet lírai alkotás (vers), szépprózai mű vagy részlet (novella, regényrészlet), illetve drámarészlet, a magyar irodalom bármely korszakából; a szerzőt nem kell ismerned, és részletnél a teljes művet sem. B) Témakifejtő dolgozat/esszé: egy irodalmi téma kifejtése irodalmi művekhez kötve. A feladatlapon jelölnöd kell, melyiket választottad.",
-    "regi": "2023-ig a felépítés más volt: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül kellett választani, a II. feladatlapon pedig egy mű értelmezése és két mű összehasonlító elemzése közül. Ezek a feladatok gyakorlásnak most is jók, de az érvelés, a gyakorlati szövegalkotás és az összehasonlító elemzés 2024 óta nem vizsgafeladat.",
+    "regi": "2023-ig a felépítés más volt: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül kellett választani, a II. feladatlapon pedig egy mű értelmezése és két mű összehasonlító elemzése közül. Az érvelés, a gyakorlati szövegalkotás és az összehasonlító elemzés 2024 óta nem vizsgafeladat, ezért ezeket a régi feladatsorokból nem vettük át; az egy mű értelmezését igen, mert ma is ilyen az A) feladat.",
     "pontozas": "Pontozás: tartalom 30 pont, szövegszerkezet 5 pont, nyelvi igényesség 5 pont; a helyesírásért legfeljebb 8, az írásképért legfeljebb 2 pont vonható le."
   },
   "groups": [
     { "id": "mu", "label": "A) Műértelmezés", "era": "uj", "desc": "Egy mű vagy műrészlet értelmezése a feladatban megadott szempontok szerint." },
-    { "id": "tk", "label": "B) Témakifejtés", "era": "uj", "desc": "Egy irodalmi téma, motívum vagy életmű-kérdés kifejtése több mű alapján." },
-    { "id": "regi", "label": "2023-ig", "era": "regi", "desc": "A régi felépítés szövegalkotási típusai, 2024 óta nem vizsgafeladatok." }
+    { "id": "tk", "label": "B) Témakifejtés", "era": "uj", "desc": "Egy irodalmi téma, motívum vagy életmű-kérdés kifejtése több mű alapján." }
   ],
   "types": [
     { "id": "vers", "group": "mu", "label": "Műértelmezés: vers", "long": "Műértelmezés: lírai alkotás (vers, ballada)", "lesson": "sz-muertelmezo-lira",
@@ -20,13 +19,7 @@
     { "id": "motivum", "group": "tk", "label": "Témakifejtés: motívum, toposz, téma", "long": "Témakifejtés: motívum, toposz vagy téma több szerző műveiben", "lesson": "sz-temakifejto-motivum",
       "desc": "Egy motívum, toposz vagy téma bemutatása több szerző műveiben (magyar és akár világirodalmi példákkal), pl. az este és az éjszaka, az út és az utazás, a történelem, a magányos hős döntései. Két-három művet érdemes részletesen elemezni és összevetni." },
     { "id": "eletmu", "group": "tk", "label": "Témakifejtés: életmű, verstípus, műfaj", "long": "Témakifejtés: egy életmű témája, egy verstípus vagy műfaj", "lesson": "sz-temakifejto-eletmu",
-      "desc": "Egy téma végigkövetése egy szerző pályáján (pl. Babits ars poeticájának alakulása), vagy egy verstípus, műfaj több példája (pl. létösszegző versek). Itt a korszakolás és a változás bemutatása a lényeg." },
-    { "id": "osszehasonlito", "group": "regi", "label": "Összehasonlító elemzés (2023-ig)", "long": "Összehasonlító elemzés: két vers (2023-ig)", "lesson": "sz-muertelmezo-lira",
-      "desc": "Két költemény összehasonlító értelmezése: közös téma vagy motívum, eltérő beszédhelyzet, hangnem és forma. 2024 óta nincs ilyen feladattípus, de a versértelmezéshez és a témakifejtéshez jó gyakorlás." },
-    { "id": "erveles", "group": "regi", "label": "Érvelés (2023-ig)", "long": "Érvelés (I. feladatlap, 2023-ig)", "lesson": "sz-szovegalkotas-alapjai",
-      "desc": "Rövid érvelő szöveg egy hétköznapi vagy közéleti kérdésről: állítás, érvek, példák, cáfolat, következtetés. Az I. feladatlap része volt; 2024 óta nincs." },
-    { "id": "gyakorlati", "group": "regi", "label": "Gyakorlati szövegalkotás (2023-ig)", "long": "Gyakorlati szövegalkotás (I. feladatlap, 2023-ig)", "lesson": "sz-szovegalkotas-alapjai",
-      "desc": "Hivatalos levél, kérvény, panaszlevél, hozzászólás, motivációs vagy ajánlólevél egy megadott helyzetre, a műfaj formai szabályai szerint. Az I. feladatlap része volt; 2024 óta nincs." }
+      "desc": "Egy téma végigkövetése egy szerző pályáján (pl. Babits ars poeticájának alakulása), vagy egy verstípus, műfaj több példája (pl. létösszegző versek). Itt a korszakolás és a változás bemutatása a lényeg." }
   ],
   "tasks": {
     "24maj-II-01": "proza", "24okt-II-01": "proza", "25maj-II-01": "proza",
@@ -34,12 +27,6 @@
     "24maj-II-02": "eletmu", "26maj-II-02": "eletmu",
     "24okt-II-02": "motivum", "25maj-II-02": "motivum", "25okt-II-02": "motivum", "26okt-II-02": "motivum",
     "20maj-II-01": "proza", "20okt-II-01": "proza", "21maj-II-01": "proza", "21okt-II-01": "proza",
-    "22maj-II-01": "proza", "22okt-II-01": "proza", "23maj-II-01": "proza", "23okt-II-01": "proza",
-    "20maj-II-02": "osszehasonlito", "20okt-II-02": "osszehasonlito", "21maj-II-02": "osszehasonlito", "21okt-II-02": "osszehasonlito",
-    "22maj-II-02": "osszehasonlito", "22okt-II-02": "osszehasonlito", "23maj-II-02": "osszehasonlito", "23okt-II-02": "osszehasonlito",
-    "20maj-I-szk-01": "erveles", "20okt-I-szk-01": "erveles", "21maj-I-szk-01": "erveles", "21okt-I-szk-01": "erveles",
-    "22maj-I-szk-01": "erveles", "22okt-I-szk-01": "erveles", "23maj-I-szk-01": "erveles", "23okt-I-szk-01": "erveles",
-    "20maj-I-szk-02": "gyakorlati", "20okt-I-szk-02": "gyakorlati", "21maj-I-szk-02": "gyakorlati", "21okt-I-szk-02": "gyakorlati",
-    "22maj-I-szk-02": "gyakorlati", "22okt-I-szk-02": "gyakorlati", "23maj-I-szk-02": "gyakorlati", "23okt-I-szk-02": "gyakorlati"
+    "22maj-II-01": "proza", "22okt-II-01": "proza", "23maj-II-01": "proza", "23okt-II-01": "proza"
   }
 }

@@ -230,7 +230,6 @@ SABLON_MK = {
     'drama': [['T'], ['I'], ['I', 'F'], ['F'], ['T', 'V']],
     'motivum': [['T'], ['I', 'F'], ['A', 'I'], ['A', 'I'], ['A'], ['T', 'V']],
     'eletmu': [['T'], ['I', 'F'], ['A', 'I'], ['A', 'I'], ['T', 'V']],
-    'osszehasonlito': [['T'], ['I', 'F'], ['A', 'I'], ['A'], ['T', 'V']],
 }
 for k, g in GUIDES.items():
     sm = SABLON_MK.get(k)

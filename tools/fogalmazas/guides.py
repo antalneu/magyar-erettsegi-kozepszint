@@ -302,49 +302,6 @@ GUIDES = {
       "**Befejezés:** az ívet a felelősség szó foglalja össze; vélemény.",
     ]},
   },
-  "osszehasonlito": {
-    "cim": "Összehasonlító elemzés (2023-ig)",
-    "alcim": "Két vers összevetése – 2024 óta nem vizsgafeladat, de jó gyakorlás",
-    "rubric": "muertelmezo",
-    "rovid": "Két vers közös témájának és eltérő megközelítésének bemutatása: a hasonlóságok alapján a különbségek értelmezése.",
-    "mikor": "2023-ig a II. feladatlap egyik választható feladata volt. 2024 óta nem kérik, de a témakifejtő dolgozat összevető része ugyanezt a készséget méri, ezért a régi feladatok jó gyakorlást adnak. Két olyan vers a bázis, amelyben közös a téma vagy a helyzet, de más a korszak, a hangnem vagy a beszédmód.",
-    "kerdesek": [
-      "**Mi a két vers közös pontja?** Téma, helyzet, motívum, műfaj.",
-      "**Miben különböznek?** Beszédhelyzet, hangnem, szerkezet, forma, korszak.",
-      "**Mi a különbségek oka?** Kor, stílusirányzat, alkati vagy élethelyzetbeli különbség.",
-      "**Melyik felépítés illik jobban?** Művenként haladsz (A, aztán B, végén összevetés), vagy szempontonként (beszédhelyzet A–B, képek A–B…)?",
-    ],
-    "sablon": [
-      {"resz": "Bevezetés", "szo": "60–100", "mit": "A közös téma, a két vers megnevezése, és a **tézis** a lényegi különbségről."},
-      {"resz": "Első vers", "szo": "150–200", "mit": "Beszédhelyzet, szerkezet, képek, idézettel – a közös téma szempontjából."},
-      {"resz": "Második vers, folyamatos összevetéssel", "szo": "150–200", "mit": "Minden megfigyelést az első vershez viszonyítasz („ezzel szemben…”, „hasonlóan…”)."},
-      {"resz": "Összegző összevetés", "szo": "80–120", "mit": "Hasonlóságok és különbségek egy helyen, a különbségek okával."},
-      {"resz": "Befejezés", "szo": "60–100", "mit": "Vissza a tézishez, saját vélemény: melyik megközelítés áll közelebb hozzád, és miért."},
-    ],
-    "fordulatok": [
-      "„Mindkét vers … helyzetből szólal meg, de…”",
-      "„Ezzel szemben a második versben…”",
-      "„A különbség oka részben a korszak: …”",
-    ],
-    "hibak": [
-      "**Két külön elemzés, összevetés nélkül.**",
-      "**Csak hasonlóságok** – a különbségek adják az értelmezés lényegét.",
-      "**Egyenetlen arány:** az egyik vers alig szerepel.",
-    ],
-    "checklist": [
-      "Kimondtam a közös témát és a lényegi különbséget.",
-      "Mindkét vers nagyjából azonos súllyal szerepel.",
-      "Van összevető bekezdés, a különbségek okával.",
-      "500–800 szó.",
-    ],
-    "vazlat": {"task": "20okt-II-02", "pontok": [
-      "**Közös téma:** az ősz mint az elmúlás évszaka.",
-      "**Berzsenyi: *A közelítő tél*** – elégikus, a mulandóság fájdalma, klasszicista képek.",
-      "**Petőfi: *Itt van az ősz, itt van újra*** – derűs, bensőséges hang, a természet pihenése.",
-      "**Különbség oka:** alkat, kor, élethelyzet.",
-      "**Vélemény:** melyik hang áll közelebb hozzád.",
-    ]},
-  },
 }
 
 # A meglévő lecke-mintadolgozatok besorolása (a szöveg a leckében marad, a build szegmentálja)
