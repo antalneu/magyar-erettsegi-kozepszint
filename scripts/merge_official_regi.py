@@ -3,7 +3,8 @@
 
 - A régi feladatsorok a sets elejére kerülnek (időrend), a feladatok a tasks VÉGÉRE: a meglévő 2024–2026-os
   feladatok sorszáma így nem változik (az app a piszkozatokat a feladat tömbbeli indexével tárolja).
-- A régi feladatokhoz nincs saját kidolgozású megoldás (classOnly), a javítási útmutató adott oldalára mutatunk.
+- A kidolgozott megoldások a data/official/regi-megoldas.json-ból jönnek (saját megfogalmazás a javítási útmutató
+  alapján); ahol nincs megoldás, ott classOnly marad, és a javítási útmutató adott oldalára mutatunk.
 - Újrafuttatható: a korábban befűzött régi feladatsorokat előbb kiveszi.
 """
 import json
@@ -14,6 +15,8 @@ OFF = ROOT / 'data' / 'official' / 'official.json'
 idx = json.loads((ROOT / 'data/official/regi-index.json').read_text(encoding='utf-8'))
 bes = json.loads((ROOT / 'data/official/regi-besorolas.json').read_text(encoding='utf-8'))
 off = json.loads(OFF.read_text(encoding='utf-8'))
+SOLP = ROOT / 'data/official/regi-megoldas.json'
+sols = json.loads(SOLP.read_text(encoding='utf-8')) if SOLP.exists() else {}
 OLD = list(bes['sets'])
 
 sets = [s for s in off['sets'] if s['id'] not in OLD]
@@ -34,7 +37,11 @@ for t in idx:
     nk = b[3] if len(b) > 3 else None
     o = {'id': t['id'], 'set': t['set'], 'part': t['part'], 'num': t['num'], 'title': title, 'points': t['points'],
          'topic': topic, 'lessons': lessons, 'images': t['images'], 'flPage': t['flPage'], 'utPage': t['utPage'],
-         'searchText': t['searchText'], 'classOnly': True}
+         'searchText': t['searchText']}
+    if t['id'] in sols:
+        o['solution'] = sols[t['id']]
+    else:
+        o['classOnly'] = True
     if nk:
         o['note'] = bes['notes'][nk]
         if nk in ('erveles', 'gyakorlati', 'osszehasonlito'):
@@ -44,4 +51,4 @@ for t in idx:
 off['sets'] = new_sets + sets
 off['tasks'] = tasks + new_tasks
 OFF.write_text(json.dumps(off, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-print(f"official.json: {len(off['sets'])} feladatsor, {len(off['tasks'])} feladat (ebből régi: {len(new_tasks)})")
+print(f"official.json: {len(off['sets'])} feladatsor, {len(off['tasks'])} feladat (ebből régi: {len(new_tasks)}, kidolgozott megoldással: {sum(1 for o in new_tasks if 'solution' in o)})")

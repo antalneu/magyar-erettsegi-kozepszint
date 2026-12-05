@@ -2219,3 +2219,21 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .fg-mkp mark.mk,.fg-cnt mark.mk{font-size:.8125rem;padding:1px 6px}
 .fg-cnt{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 18px;font-size:.875rem}
 .fg-cnt span{display:inline-flex;align-items:center;gap:6px}
+.cellprose{font-size:inherit;line-height:1.55;max-width:none}.cellprose p{margin:0 0 .6em}.cellprose ul,.cellprose ol{margin:.3em 0 .6em}
+
+/* megoldástáblázat: keskeny kijelzőn a rész + pont egy sorban, a szöveg alatta teljes szélességben */
+.soltable-u{display:none}
+@media (max-width:600px){
+  .soltable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .soltable tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 14px;border-bottom:1px solid var(--line)}
+  .soltable tbody tr:last-child{border-bottom:0}
+  .soltable td{display:block;border:0;padding:0;hyphens:manual;overflow-wrap:break-word}
+  .soltable td:nth-child(1){font-weight:600}
+  .soltable td:nth-child(2){color:var(--muted);white-space:nowrap;text-align:right}
+  .soltable td:nth-child(3){grid-column:1/-1;margin-top:4px}
+  .soltable .soltable-u{display:inline}
+}
+@media (min-width:601px){
+  .soltable th:nth-child(1),.soltable td:nth-child(1){width:9.5rem;hyphens:manual;overflow-wrap:normal}
+  .soltable th:nth-child(2),.soltable td:nth-child(2){width:1%;white-space:nowrap;text-align:right}
+}

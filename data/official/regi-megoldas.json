@@ -1,0 +1,2209 @@
+{
+ "20maj-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "20maj-I-sz-01": {
+  "summary": "Az 1. bekezdés alapján. A szerző úgy szól az olvasóhoz, mintha együtt gondolkodnának.",
+  "parts": [
+   {
+    "label": "a) igealakok",
+    "points": 1,
+    "text": "Három pontosan idézett igealak, amely bevonja az olvasót, pl. *gondoljuk el*, *csaphatnánk*, *olvassuk*, *vihetnénk*, *hódolhatnánk*, *olvassunk*. A pont csak három pontos alakért jár."
+   },
+   {
+    "label": "a) helyzetek",
+    "points": 1,
+    "text": "Két ismerős olvasási helyzet, pl.: a könyvet a hónunk alá csapjuk, és ott és akkor olvasunk, amikor kedvünk tartja; kiránduláson, utazáson, a szabadban olvasunk; ágyban fekve olvasunk."
+   },
+   {
+    "label": "b)",
+    "points": 2,
+    "text": "A „Nem…” kezdetű mondatok ismétlésének szerepe, 2 pont: nyomatékosít, felkelti az érdeklődést, késlelteti a lényeg (a fő téma) kimondását, gondolatritmust teremt. Két helytálló szerep kell."
+   }
+  ]
+ },
+ "20maj-I-sz-02": {
+  "summary": "Három önálló mondat kell, mindegyikben a pergamen egy-egy előnye a papirusszal szemben.",
+  "parts": [
+   {
+    "label": "három előny",
+    "points": 3,
+    "text": "Mondatonként 1 pont, pl.: a pergamen **tartósabb**, mint a törékeny papirusz; a pergamen **mindkét oldalára** lehet írni; a pergamen **hajtogatható**, a papirusz merev; a pergamenből **könyv** (kódex) formát lehetett kialakítani, a papiruszt tekercsben tárolták."
+   },
+   {
+    "label": "nyelvhelyesség",
+    "points": 1,
+    "text": "Ha a három mondat nyelvileg hibátlan, és valóban teljes mondat."
+   }
+  ]
+ },
+ "20maj-I-sz-03": {
+  "summary": "A pergamen feltalálásáról szóló bekezdések alapján.",
+  "parts": [
+   {
+    "label": "a) bizonyosság",
+    "points": 1,
+    "text": "Az állítást megerősítő kifejezések: *a valóság az*, *valóban*."
+   },
+   {
+    "label": "a) bizonytalanság",
+    "points": 1,
+    "text": "Az állítást gyengítő kifejezések: *a legenda szerint*, *állítólag*."
+   },
+   {
+    "label": "b) latin szó",
+    "points": 1,
+    "text": "A latin szakszó szakszerűvé, tudományos hitelűvé teszi a szöveget, és a középkor hangulatát idézi."
+   },
+   {
+    "label": "b) magyar megfelelő",
+    "points": 1,
+    "text": "A magyar megfelelő a laikus olvasónak is érthetővé teszi a fogalmat."
+   }
+  ]
+ },
+ "20maj-I-sz-04": {
+  "summary": "A pergamenkészítés folyamata a szöveg alapján. A teljes folyamat: a bőr lenyúzása → áztatás meszes vízben → a szőr és a hús lekaparása → kifeszítés keretre, szárítás → mindkét oldal lekaparása éles késsel → csiszolás habkővel → kész a hajlékony, sárgásfehér lap.",
+  "parts": [
+   {
+    "label": "hiányzó lépések",
+    "points": 3,
+    "text": "Minden helyesen kitöltött hiányzó lépés 1 pont, ha a kulcsfogalom benne van (pl. *meszes víz*, *keretre feszítés*, *éles kés*, *habkő*, *hajlékony, sárgásfehér lap* / vágható, hajtogatható hártya)."
+   }
+  ]
+ },
+ "20maj-I-sz-05": {
+  "summary": "A kép és az 5–6., illetve a 8–10. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 3,
+    "text": "Három, a szövegben is említett jellemző, 1-1 pont: **két hasábra** osztott szöveg; **lapszéli díszítés**; a sorok közé rajzolt **iniciálé**, **miniatúra**; **nincs lapszámozás**; (színes kezdőbetűk; többféle szín használata)."
+   },
+   {
+    "label": "b) díszes kötés",
+    "points": 1,
+    "text": "A díszes, ötvösmunkás kötéshez: feketésbarna vagy vöröses, **kézi aranyozással** díszített **kecskebőr kötés**; a táblákon a **hollós címer**, illetve Magyarország / Csehország préselt címere."
+   },
+   {
+    "label": "b) műtárgy, nagy becs",
+    "points": 1,
+    "text": "A kódex mint nagy becsben tartott műtárgy: a Bibliotheca Corviniana a **budai várpalota** két, erre a célra díszesen átalakított termében volt; a könyvek a falak mentén polcokon feküdtek, **díszes függönyök** óvták őket a portól."
+   },
+   {
+    "label": "b) világi másolók",
+    "points": 1,
+    "text": "Világi másolók, gazdag gyűjtő szolgálatában: Mátyás **királyi másoló-, festő- és kötőműhelyt** állított fel Budán; **Firenzében öt** neves miniátort foglalkoztatott."
+   }
+  ]
+ },
+ "20maj-I-sz-06": {
+  "summary": "A szöveg három nagy tartalmi egységre bontható; az a) az 1–3., a b) a 4–6. bekezdésről szól.",
+  "parts": [
+   {
+    "label": "a) cím",
+    "points": 1,
+    "text": "Legalább négyszavas, a lényeget kifejező cím, pl. *A pergamen születése és készítése*; *Pergamen és papirusz: előnyök és hátrányok*; *A pergamen feltalálása: legenda és valóság*."
+   },
+   {
+    "label": "b) kivonat",
+    "points": 5,
+    "text": "Öt kiegészítés, 1-1 pont, ha a mondat nyelvileg is helyes lesz: a másolás a szerzetesek után a **világiak** (nem egyházi személyek) feladata is lett; a szerzetesek a **(kolostori) másolóműhely** / a Benedek-rend tagjaként dolgoztak; munkájukat a **másolóműhely vezetője** (*scriptuarius*) irányította; a borítót arannyal, ezüsttel, **ötvösmunkával, drágakövekkel** díszítették; a könyvet tulajdonosa **lánccal rögzítette** a polchoz / **nagy becsben tartotta**."
+   }
+  ]
+ },
+ "20maj-I-sz-07": {
+  "summary": "Soronként 1 pont, ha a sor hibátlan; idézni nem kell.",
+  "parts": [
+   {
+    "label": "II. Eumenész",
+    "points": 1,
+    "text": "**Pergamon** (II. Eumenész udvara), **Kr. e. 2. század**: a király elrendelte, hogy bőrből készítsenek írásra alkalmas hártyát a papirusz pótlására."
+   },
+   {
+    "label": "rabszolgák",
+    "points": 1,
+    "text": "**Róma** / Római Birodalom, **ókor**: szövegeket másoltak."
+   },
+   {
+    "label": "Benedek-rendi szerzetesek",
+    "points": 1,
+    "text": "**Itália** / kolostori másolóműhely, időpontot a szöveg nem ad: a Bibliát és más szent könyveket, kódexeket másoltak."
+   },
+   {
+    "label": "Mátyás király",
+    "points": 1,
+    "text": "**Buda**, **1476 (után)**: a Beatrixszel kötött házassága után nagy lendületet vett könyvgyűjtő szenvedélye."
+   }
+  ]
+ },
+ "20maj-I-sz-08": {
+  "summary": "Öt, egymástól tartalmilag különböző tény kell, 1-1 pont.",
+  "parts": [
+   {
+    "label": "öt tény",
+    "points": 5,
+    "text": "Pl.: királyi másoló-, könyvkötő- és könyvfestőműhely Budán; **30 külföldi** másoló és díszítő Budán; **öt firenzei** miniátor foglalkoztatása; nagy könyvtárterem építése és berendezése; saját arcképét és címerét a kódexekbe festette; minden jelentős kéziratot megvett vagy lemásoltatott; **2000–2500 kötet** összegyűjtése; tartalmi gazdagság (ókori szerzők, egyházatyák, humanisták); kutatók olvashatták a kódexeket."
+   }
+  ]
+ },
+ "20maj-I-sz-09": {
+  "summary": "Minden helyes jelölés 1 pont. Ha valaki 5-nél több választ jelöl, a többletjelölésekért pontlevonás jár.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**D)** ókori írók, egyházi művek, humanisták – ez a legteljesebb leírás."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**C)** megkoronázását követően."
+   },
+   {
+    "label": "c)",
+    "points": 2,
+    "text": "Két helyes válasz: **C)** a kódexekben a lap alján őrszó segítette a tájékozódást; **D)** a mai könyvekből egy példány gyorsabban elkészül."
+   }
+  ]
+ },
+ "20maj-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Álláspont a fiatalok versenyszerű, rendszeres sportolásának előnyeiről vagy hátrányairól, 3–5 érvvel, Szent-Györgyi Albert gondolataira (a sport lelki nevelés, de nem rekord- és nyereségvadászat) is reagálva.\n\n**Tipp:** egy oldalt válassz (előny vagy hátrány), és minden érvnél utalj vissza legalább egyszer a Szent-Györgyi-idézetre.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) legalább három, legfeljebb öt világos, egymástól elkülönülő érv;\nb) foglalkozik a megadott szemponttal (a versenysport előnyei vagy hátrányai);\nc) az érvelés kapcsolódik a felvezető szöveg gondolataihoz is.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**Előnyök:**\n\n- fizikailag erősít, kemény munkára, önfegyelemre, kitartásra nevel;\n- kivételes sikerélményt adhat;\n- fegyelemre, küzdeni tudásra, a kudarc elviselésére tanít;\n- csapatszellemet, közösségi érzést alakít ki (a csapat a társadalom kicsinyített képe);\n- bizalmi kapcsolat épül az edzővel;\n- később anyagi elismerést, ismertséget hozhat.\n\n**Hátrányok:**\n\n- kevés idő marad tanulásra, pihenésre, alvásra;\n- le kell mondani családi és baráti programokról;\n- nagyobb a sérülésveszély;\n- az eredménykényszer stresszt, túlhajszoltságot, kiégést okozhat;\n- a rekord- és nyereségvadászat elnyomhatja a sport nevelő szerepét – épp ez, amitől Szent-Györgyi óv."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "20maj-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Hivatalos levél az iskola igazgatójának (Kovács Péter, 1234 Kővár, Rezeda utca 2.): egy alacsony költségű program terve fogyatékkal élők számára, a megvalósítás engedélyezését kérve.\n\n**Tipp:** a program legyen valóban megvalósítható az adott célcsoporttal; az értékelő ezt is mérlegeli.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) megnevez egy konkrét programot fogyatékkal élőknek;\nb) a program olcsó, és a célcsoport számára kellemes, örömteli;\nc) engedélyt kér az igazgatótól a megvalósításra.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- a célcsoport pontos megnevezése (pl. mozgásukban korlátozottak, látássérültek);\n- a program menete, helyszíne, időpontja, a diákok szerepe;\n- miért olcsó (önkéntes munka, iskolai eszközök, adomány) és miért örömteli a résztvevőknek;\n- mit kér konkrétan az igazgatótól (terem, időpont, engedély), és köszönet a figyelemért."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: címzés (név, beosztás, cím), hivatalos megszólítás, a téma tagolt kifejtése, záróformula, dátum, aláírás. Ha 1–2 elem hiányzik, 1 pont levonás; ha 3–4, 2 pont levonás; ha ennél több, a szerkezetre nem jár pont. Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "20maj-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a motívumokat ne csak felsorold: mindegyiknél mondd meg, mit jelent a gyermek és mit a felnőtt szemében.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. bemutatja a gyermek és a felnőttek világának ellentétét;\n2. értelmezi a novella motívumait (pl. kert, lopás);\n3. kitér az elbeszélői szerkezet sajátosságaira és szerepére a gyermeki világ elvesztésében.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**A két világ ellentéte:**\n\n- az emlékező felnőtt elbeszélő gyermekkori nézőpontot idéz fel;\n- az elhagyott kert a gyermek saját teremtésű mesevilága (Ali baba, Robinson szigete), a felnőttek számára csak gazos telek;\n- a hamis gyanúsítás (Deres néni) és a megszégyenítés: a felnőtt világ racionális, tulajdonközpontú, durva;\n- a nagybácsi „szólj előbb” mondata kimondja, hogy a kert nem az övé – a gyermek többé nem tér vissza;\n- a cím kettős jelentése: nem ő a tolvaj, hanem tőle vették el a gyermekkor szabadságát.\n\n**Motívumok:**\n\n- kert: édenkert, elveszett paradicsom, Robinson szigete, a lélek tükre, a mulandóság helye;\n- háborús, sebesülés-képek (a gyermek játékában), amelyek a felnőttség fenyegetését vetítik előre;\n- lopás: a gyermek számára a kert gyümölcse a természet ajándéka, a felnőtteknek tulajdon.\n\n**Elbeszélői szerkezet:**\n\n- keretes szerkezet: a jelenbeli diólopás epizódja visszautal a gyermekkori élményre;\n- a keret példázattá emeli a történetet: az öregek mindent megtartanának, a fiatalok mindent elvennének;\n- az idősíkok váltakozása és a felnőtt elbeszélő reflexiói érzékeltetik a gyermeki világ visszahozhatatlan elvesztését.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "20maj-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** szerkeszd párhuzamosan: minden szempontnál előbb az egyik, aztán a másik vers, végül a hasonlóság vagy különbség kimondása.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. mindkét versben bemutatja a vershelyzetet és a költői magatartást;\n2. értelmezi a versekben megjelenő, az emberi kapcsolatokra vonatkozó gondolatokat;\n3. kitér a szerkesztési és poétikai eljárásokra, hangnemi (műfaji) és motivikus példákkal.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Vershelyzet, magatartás:**\n\n- mindkettő első személyű, szemlélődő, elmélkedő (meditatív) vers;\n- Arany: idilli kerti munka közben a szomszédot figyeli (halott asszony, gyászoló férj, árva, durva szolga);\n- Tóth Árpád: éjjel az ablaknál, a Szíriusz fényét nézve jut el a lelkek közötti távolság gondolatáig.\n\n**Az emberi kapcsolatokról:**\n\n- Arany: „Közönyös a világ…”, „Önző, falékony húsdarab” – az ember közönyös társai szenvedése iránt; feloldatlan pesszimizmus;\n- Tóth Árpád: kozmikus magány, „jeges űr” a lelkek között, de a fénysugár átjut rajta – a magány talán feloldható.\n\n**Szerkesztés, poétika:**\n\n- mindkét vers a konkrét képtől halad az általánosítás felé;\n- elégikus, rezignált hangnem; Aranynál éles kontraszt az idill és a halál között;\n- közös motívumok (szív, sugár, fény); Tóth Árpádnál anaforikus „ó, jaj”, időmértékes (jambikus) lüktetés.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "20okt-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "20okt-I-sz-01": {
+  "summary": "Az 1–2. bekezdés alapján: két olyan sajátosság, amelyet a szerző biztosnak tart, és amely mutatja, hogy a zene minden kultúrában jelen van.",
+  "parts": [
+   {
+    "label": "két sajátosság",
+    "points": 2,
+    "text": "1-1 pont, pl.: a Föld bármely pontján született gyermeket egészen kicsi korától **zene veszi körül**; a zene nagy valószínűséggel **minden ember számára örömforrás**; a zene szeretete **egyetemes** emberi tulajdonság."
+   }
+  ]
+ },
+ "20okt-I-sz-02": {
+  "summary": "Alcímek hozzárendelése a 4–7. bekezdésekhez (két szám kimarad), majd saját alcím a 8. bekezdéshez.",
+  "parts": [
+   {
+    "label": "a) Zene és társas kötődés",
+    "points": 1,
+    "text": "**5.** bekezdés."
+   },
+   {
+    "label": "a) Anya–gyerek kapcsolat felnőtt nézőpontból",
+    "points": 1,
+    "text": "**7.** bekezdés."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "Legalább háromszavas, a 8. bekezdés lényegét kifejező alcím, pl. *Zene, tánc, vadászat*; *Zene és csoportos együttműködés*; *Bronwyn Tarr elképzelése*."
+   }
+  ]
+ },
+ "20okt-I-sz-03": {
+  "summary": "A 3–4. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "A) hasonlóság",
+    "points": 2,
+    "text": "Két állítás, 1-1 pont, pl.: mindkettő hangmintázatokra, szabályrendszerekre épül; agyunk mindkettő felé érdeklődéssel fordul; mindkettőt az agy dolgozza fel; agyunk mindkettőnek megtanulja felismerni és élvezni a szabályait; mindkettő elkülöníthető hangokból áll."
+   },
+   {
+    "label": "A) különbség",
+    "points": 2,
+    "text": "Két állítás, 1-1 pont, pl.: a zenét főként a **jobb**, a beszédet a **bal** agyfélteke dolgozza fel; vannak, akiknek nincs érzékük a zenéhez, de a nyelvi készségük rendben van; a kettő feldolgozása nem ugyanúgy megy végbe; a zenei fogékonyság az agy jól elkülöníthető tulajdonsága."
+   },
+   {
+    "label": "B)",
+    "points": 2,
+    "text": "A szerző **nem ért egyet teljesen** Steven Pinkerrel (az ő elképzelése nem magyarázza meg teljesen a zene kialakulását), **de nem zárja ki**, hogy állításában van részigazság. Mindkét elem 1-1 pont."
+   }
+  ]
+ },
+ "20okt-I-sz-04": {
+  "summary": "Ismeretterjesztő szöveg, a művelt nagyközönségnek.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "Az **érdeklődő, művelt nagyközönségnek**."
+   },
+   {
+    "label": "b) két indoklás",
+    "points": 2,
+    "text": "A két aláhúzott szemponthoz egy-egy egész mondatos megállapítás, 1-1 pont, pl. **szókincs:** használ szakszavakat, de érthetően fogalmaz, az idegen szavakat megmagyarázza; **mondatszerkesztés:** világosan tagolt, választékos, de nem túl bonyolult mondatok; **tartalmi felépítés:** a fő kérdést az elején felveti, aztán logikus részekre bontja; **témaválasztás:** az átfogó, nagy kérdés inkább a nagyközönséget érdekli, a szakembert a részletek."
+   },
+   {
+    "label": "b) nyelvi minőség",
+    "points": 2,
+    "text": "Mondatonként 1-1 pont, ha a megállapítás nyelvileg igényes, egész mondat."
+   }
+  ]
+ },
+ "20okt-I-sz-05": {
+  "summary": "A 6–7. bekezdés alapján; a kiegészítéssel értelmes mondatnak kell létrejönnie.",
+  "parts": [
+   {
+    "label": "a) és b)",
+    "points": 2,
+    "text": "**megnyugszanak**, **egymásra hangolódnak** (bármilyen sorrendben)."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "**élő személytől** / élőben (nem hangszóróból, nem felvételről) hallják a ritmust."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "**féléves** korban."
+   }
+  ]
+ },
+ "20okt-I-sz-06": {
+  "summary": "A 8. bekezdés alapján; ugyanaz a tartalom más szavakkal csak egyszer ér pontot.",
+  "parts": [
+   {
+    "label": "három helyzet",
+    "points": 3,
+    "text": "1-1 pont, pl.: zenehallgatás; zenélés; bármilyen fizikai tevékenység; szinkronizált, közös mozgás, tánc; vadászat, gyűjtögetés."
+   }
+  ]
+ },
+ "20okt-I-sz-07": {
+  "summary": "Mindkét fogalomnál: a jelentés idézettel (1 pont, idézőjel nélkül is) és a kapcsolódás a gondolatmenethez (1 pont).",
+  "parts": [
+   {
+    "label": "a) amuzikális",
+    "points": 2,
+    "text": "Jelentés: „olyan emberek, akik semmilyen érdeklődést nem mutatnak a zene iránt”. Kapcsolódás: ellenpéldaként cáfolja a „melléktermék-elméletet”; azt bizonyítja, hogy a zenéért és a beszédért az agy más-más része felel."
+   },
+   {
+    "label": "b) univerzális",
+    "points": 2,
+    "text": "Jelentés: „minden emberi kultúra része”. Kapcsolódás: ez a gondolatmenet kiindulópontja – mivel a zene egyetemes, olyan magyarázatot kell keresni a létrejöttére, amely minden emberre érvényes."
+   }
+  ]
+ },
+ "20okt-I-sz-08": {
+  "summary": "Elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**Igaz** – négyévesen a gyerekek általában még nem alkotnak önálló dalokat."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**Hamis** – Tarrék nem arra voltak kíváncsiak, hogyan hat a csoport viselkedése a zenére (hanem fordítva: a zene a csoportra)."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "**Igaz** – dajkanyelven az anya magasabb hangon, szinte énekelve beszél."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "**Hamis** – a szöveg nem állítja, hogy a zenei készség mindkét nemnél kiemelt a párválasztásban."
+   }
+  ]
+ },
+ "20okt-I-sz-09": {
+  "summary": "A) vázlat az egész szövegről; B) párhuzam a kép és a szöveg között.",
+  "parts": [
+   {
+    "label": "A) a)",
+    "points": 1,
+    "text": "A fő kérdés: *Miért szeretjük a zenét?* / a zene iránti fogékonyság (evolúciós) okai / a zene egyetemessége."
+   },
+   {
+    "label": "A) b)",
+    "points": 1,
+    "text": "A zene növeli a rátermettséget, a túlélés esélyét / a természetes kiválasztódás eredménye."
+   },
+   {
+    "label": "A) c)",
+    "points": 1,
+    "text": "Erősíti az **anya és a gyermek** kapcsolatát."
+   },
+   {
+    "label": "A) d)",
+    "points": 1,
+    "text": "Erősíti a **csoport tagjai** közötti kapcsolatot."
+   },
+   {
+    "label": "A) e)",
+    "points": 1,
+    "text": "Segíti az együttműködést az élelemszerzésben (vadászat, gyűjtögetés) / előnyt ad más csoportokkal szemben."
+   },
+   {
+    "label": "B) párhuzamok",
+    "points": 3,
+    "text": "Három különböző párhuzam egész mondatban, 1-1 pont, pl.: a szöveg a zenei fogékonyságról szól, a képen zenélő emberek vannak; mindkettő a zene és a társas kapcsolatok összefüggését állítja középpontba; a szövegben fontos az öröm (örömhormonok), a képen a fiatalok élvezik a zenét és az együttlétet; a zenei fogékonyság kamaszkorban felerősödik, a képen fiatalok láthatók; a zenének a párválasztásban is szerepe lehet."
+   },
+   {
+    "label": "B) nyelvi minőség",
+    "points": 1,
+    "text": "Igényes, egész mondatos válaszokért."
+   }
+  ]
+ },
+ "20okt-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Álláspont arról, hogy az udvariasság kellemesebbé, élhetőbbé teszi-e a mindennapokat, 3–5 érvvel, Ottlik Károly és Márai Sándor gondolataira és saját tapasztalatokra építve.\n\n**Tipp:** a személyes tapasztalat itt külön feltétel: legalább egy saját élményt (pl. iskolai, közlekedési helyzet) írj le konkrétan.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) legalább három, legfeljebb öt világos, egymástól elkülönülő érv;\nb) érdemben foglalkozik az udvariasság hatásával;\nc) utal a felvezető szövegek gondolataira;\nd) felhasználja saját, személyes tapasztalatait.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**Mellette:**\n\n- az udvarias, tapintatos embert jobban elfogadja a közösség, ügyeit is szívesebben intézik;\n- sok kellemetlenségtől megkíméli magát és a környezetét;\n- az udvariasság a tisztelet jele, jó érzést kelt a másikban;\n- az udvariatlanság sért és bosszant (közlekedés, bolt, étterem) – Ottlik szerint az „őszinte” udvariatlan valójában kíméletlen;\n- Márai: a szélsőséges indulatok korában az udvariasság megtartja a párbeszéd lehetőségét;\n- nyelvi udvariasság: köszönés, megszólítás, tegezés–magázás, a társalgási szabályok (Grice-maximák).\n\n**Ellene, árnyalás:**\n\n- ha formális, mesterkélt, tolakodó vagy felszínes, kellemetlen lehet;\n- a gúny, az irónia eszköze is lehet;\n- őszinte magatartás nélkül elveszíti az értékét."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "20okt-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Figyelemfelkeltő hozzászólás az ifjúsági parlament környezettudatossági szakmai napján a környezettudatos élelmiszer-vásárlásról és táplálkozásról, legalább 3–4 konkrét javaslattal.\n\n**Tipp:** kezdd azzal, hogy reagálsz az előtted szólóra, és zárd kérdéssel vagy felhívással a többiekhez.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) a vásárlásról és az étkezésről is szól, legalább 3–4 konkrét elemmel;\nb) a javaslatok reálisak, megvalósíthatók;\nc) problémaérzékeny, és további hozzászólásra ösztönöz.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- étkezés: szezonális zöldség és gyümölcs, csapvíz palackos helyett, friss ételek, az étkezések előre tervezése, komposztálás;\n- vásárlás: csak a szükséges mennyiség, saját szatyor, nejlonzacskó kerülése, csomagolásmentes bolt, újrahasznosítható csomagolás, helyi piac;\n- saját tapasztalat, példa egy-egy javaslathoz."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: kapcsolódás a témához és az előző felszólalókhoz; kapcsolattartó (fatikus) elemek a szövegben (pl. megszólítás, „ahogy az előttem szóló is mondta”); felkérés további hozzászólásra. Ha 1 elem hiányzik, 1 pont levonás; ha 2, 2 pont levonás; ha mindhárom hiányzik, a szerkezetre nem jár pont (a szöveg nem tekinthető hozzászólásnak). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "20okt-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a változást mutasd be lépésenként (kiinduló állapot → fokozódó elutasítás → fordulat), és minden lépéshez kapcsolj egy elbeszélői eszközt.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. értelmezi a tanárnő lelkiállapotában, személyiségében bekövetkező változást;\n2. bemutatja, milyen elbeszélői eszközök fejezik ki a főszereplő lelkiállapotának, személyiségének átalakulását;\n3. kitér arra, hogyan jelennek meg az emberi sorsokat és kapcsolatokat is meghatározó történelmi események.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**A kiinduló krízis:**\n\n- a tanárnő konfliktusban van az igazgatóval (a hibás „cs” betű, megalázó megjegyzések), a kollégáival és a „buta, indolens” Katussal, akit korrepetálnia kell;\n- a háttérben feldolgozatlan gyász: vőlegénye, Sándor elesett a háborúban, nincs senkije, de a veszteségét magába fojtja;\n- el akar menni az iskolából – a környezet és a saját szerepe elutasítása tipikus gyászreakció.\n\n**A változás:**\n\n- a készülődés közben a belső tagadás fokozódik, Katus a tanárnőt sújtó minden baj jelképévé válik;\n- a korrepetáláson kiderül: a gyerek a szegénység és a háború miatt nem ismerheti a diktált szavakat (csemege, csikó, madárles az aknás erdőben);\n- amikor Katus maga sorol „cs” betűs szavakat (csata, csizma, csajka, csont, csönd), a tanárnő megérti, hogy a lány ugyanazt a veszteséget hordozza, rezzenetlen arca mögé rejtve;\n- a felismerés oldja a magányát („mégis van hát valakihez köze a világon”) – elfogadás, egy új élet kezdete.\n\n**Elbeszélői eszközök:**\n\n- névtelen főszereplő: sorsa a korban általános; a többiek titulussal vagy névvel (igazgató, Kovácsné, Katus);\n- a narrátori és a szereplői nézőpont közel kerül egymáshoz: egyenes beszéd és szabad függő beszéd váltakozik – megértő, nem ítélkező lélekrajz;\n- rövid, lineáris cselekményidő (néhány óra) szemben a hosszú belső idővel; három nagy jelenet, drámai sűrítés; lélektani realizmus;\n- Katus a tanárnő tükörképe; a cím („csé”) a gyászfeldolgozás és a személyiség megváltozásának kiinduló betűje.\n\n**Történelmi háttér:**\n\n- pontos dátum: **1945 áprilisa**, a háború vége – a fordulópont az új élet lehetősége;\n- a háborús veszteségek jelei: hiányzó férfiak, aknazár az erdőben, a háborúba elvitt lovak, szegénység;\n- az iskola a társadalom kicsinyített képe; az újrakezdés feltétele a gyászmunka és a másik ember felé fordulás.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "20okt-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a két vers ugyanarról az évszakról ellentétes szemléletet mutat; ezt az ellentétet tedd a dolgozat tengelyévé.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. mindkét versben értelmezi az évszak-toposzok jelentését a költő szemléletmódjával összefüggésben;\n2. értelmezi a műfaji, hangnemi sajátosságokat;\n3. bemutatja a főbb szerkezeti jellemzőket;\n4. példákat hoz poétikai megoldásokra (képalkotás, elrendezés, zeneiség).\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Évszak-toposz, szemlélet:**\n\n- Berzsenyi: az ősz az elmúlás, a pusztulás toposza; a tél közeledése az öregedés, a mulandóság személyes átélése („minden csak jelenés… enyész”);\n- Petőfi: az ősz a megújuló élet része – „ősszel a föld csak elalszik, nem hal meg”; a természet körforgása, a jelen szépségének élvezete;\n- párhuzamos ellentétek a két versben: „itt hágy (szép tavaszom)” ↔ „itt van újra”; „sárga levél zörög” ↔ „lehulló levelének lágy neszét”; „nincs már symphonia” ↔ „lantomat megpenditem”.\n\n**Műfaj, hangnem:**\n\n- Berzsenyi: elégia, időszembesítő vers (a múlt és a jelen szembeállítása); rezignált, sztoikus, tompított hangnem; bölcseleti szentenciák;\n- Petőfi: dal, „ódai dal”, a létezés örömének dala; bensőséges, intim, derűs hangnem; közvetlen, élőbeszédszerű közlés.\n\n**Szerkezet:**\n\n- Berzsenyi: 1–3. versszak – az eltűnt értékek számbavétele (régen ↔ most); 4. – általános életbölcsesség az időről; 5–6. – a tétel a saját életére vonatkozik (ifjúság elmúlása); lineáris haladás: természeti → általános → személyes sík;\n- Petőfi: életképszerű vershelyzet (kiül a dombtetőre), középen ódai, gondolati rész, a végén visszatérés a dalhoz; a természet, a szerelem és a költészet (lant) egy atmoszférában.\n\n**Poétika:**\n\n- Berzsenyi: tagadások halmozása („nincs… nem… nincs”), antik időmértékes strófa, klasszicista-rokokó képek (liget, labirintus, lugas, Lolli);\n- Petőfi: megszemélyesítés (a föld álmos, alszik), az álom fogalomköre mint kulcsmotívum, dalszerű zeneiség, halk, lassú atmoszféra.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "21maj-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "21maj-I-sz-01": {
+  "summary": "Az 1. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "Mert ezekben a pillanatokban **megvalósult a nemzeti egység**: az emberek egyet gondoltak és egyet éreztek."
+   },
+   {
+    "label": "b)",
+    "points": 2,
+    "text": "Két elem, 1-1 pont: **függetlenséget**; a **demokratikus államforma** megvalósítását; „Haza és haladás”; „szabadság és tulajdon”."
+   }
+  ]
+ },
+ "21maj-I-sz-02": {
+  "summary": "A 2. bekezdés Jókai-idézetei alapján, saját szavakkal.",
+  "parts": [
+   {
+    "label": "két példa",
+    "points": 2,
+    "text": "1-1 pont, pl.: a legkülönbözőbb társadalmi rétegek tagjai álltak a zászlók alá (gyermek és aggastyán, úri fiú és parasztfiú, ügyvéd és földesúr, szerzetes és költő); nem számított kor, származás, foglalkozás; aki tudta, anyagilag is támogatta a nemzeti hadsereget (a földműves otthagyta az ekét, a diák az iskolát)."
+   }
+  ]
+ },
+ "21maj-I-sz-03": {
+  "summary": "A cím és a zárómondat, illetve a 3. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**Keretes szerkesztés** (a cím kérdésére a zárómondat felel) / ismétlés / kérdés–felelet alakzat."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "*üres szónoklat* ↔ *magvas* (buzdító) *beszéd*."
+   }
+  ]
+ },
+ "21maj-I-sz-04": {
+  "summary": "Két „kakukktojás” van: Szeberényi Lajos és Kossuth Lajos neve nem kerül a táblázatba. A vezetéknév is elég, de csak helyesen írva.",
+  "parts": [
+   {
+    "label": "Irodalmi nevelés",
+    "points": 1,
+    "text": "**Babits** Mihály."
+   },
+   {
+    "label": "Emléksorok 1848–49-ből",
+    "points": 1,
+    "text": "**Jókai** Mór."
+   },
+   {
+    "label": "Státusférfiak és szónokok könyve",
+    "points": 1,
+    "text": "**Szalay** László."
+   },
+   {
+    "label": "Jókai Mór élete és kora",
+    "points": 1,
+    "text": "**Mikszáth** Kálmán."
+   }
+  ]
+ },
+ "21maj-I-sz-05": {
+  "summary": "Kossuth 1848. július 11-i beszéde a 8. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "Mert **szakembereket**, az országgyűlési képviselőket kellett meggyőznie."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "A hosszú, adatokban gazdag beszédet **papír nélkül** mondta el."
+   },
+   {
+    "label": "c)",
+    "points": 4,
+    "text": "Négy érv, 1-1 pont: veszélyben a haza; a horvát helyzet; a szerb lázadás; az al-dunai tartományok állapota; a boszniai határvidék; a viszony Ausztriával; a külföld segítségének hiánya."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "A hallgatóság reakciója: a zárójeles megjegyzés („Szűnni nem akaró lelkesedés, helyeslés és éljenzés.”), illetve hogy az országgyűlés „egy emberként” határozott."
+   }
+  ]
+ },
+ "21maj-I-sz-06": {
+  "summary": "Elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**Igaz** – a retorika tanítása szerint a cél a rögtönzés, ebben mérhető a szónok felkészültsége."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**Hamis**."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "**Igaz** – Petőfi sok verse a retorika szabályai szerint felépített szónoklat."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "**Hamis** – a szöveg szerint szónokká nevelni is lehet (a szónok tanulással lesz nagy)."
+   },
+   {
+    "label": "e)",
+    "points": 1,
+    "text": "**Hamis** – nem Kossuth választási beszédein tanítják a szónoklat szerkezetét."
+   }
+  ]
+ },
+ "21maj-I-sz-07": {
+  "summary": "A 11. bekezdés alapján, saját szavakkal.",
+  "parts": [
+   {
+    "label": "tartalom",
+    "points": 1,
+    "text": "A reformkori iskolai hagyomány (a **chria**-gyakorlat) él tovább: a diákoknak egy tételre, szállóigére kell beszédet írniuk és előadniuk."
+   },
+   {
+    "label": "nyelvi minőség",
+    "points": 1,
+    "text": "Igényes, saját megfogalmazású mondat(ok)ért."
+   }
+  ]
+ },
+ "21maj-I-sz-08": {
+  "summary": "A 10–12. bekezdés alapján; legfeljebb 4 pont.",
+  "parts": [
+   {
+    "label": "négy indok",
+    "points": 4,
+    "text": "1-1 pont, pl.: a kor szónokai tanult, nagy műveltségű emberek voltak; tudtak latinul, olvasták az antik retorikákat (Cicero, Quintilianus); az antik eszmény szerint fontos volt a haza szeretete és a nyelv művelése; ismerték a korabeli külföldi szónokokat és szakirodalmat (pl. Hugh Blair); a reformkori gimnáziumokban szónoki gyakorlatokat tartottak; 1848-ban a retorikai szituáció minden feltétele adott volt."
+   }
+  ]
+ },
+ "21maj-I-sz-09": {
+  "summary": "A minta szerint szócikk: címszó, majd tömör, egymástól eltérő közlések. Mindkét szócikknél legfeljebb 2 tartalmi pont + 1 pont a nyelvi megvalósításért.",
+  "parts": [
+   {
+    "label": "a) Rögtönzés – tartalom",
+    "points": 2,
+    "text": "Két érdemi közlés, pl.: szinonimája az improvizáció; előkészület nélkül, az adott helyzetben elmondott beszéd; feszes érvelés, lendületes stílus jellemzi; egyes retorikai tanítások szerint maga a cél; ebben mérhető a szónok felkészültsége és tehetsége."
+   },
+   {
+    "label": "a) nyelvi minőség",
+    "points": 1,
+    "text": "Szócikkszerű, tömör, pontos megfogalmazás."
+   },
+   {
+    "label": "b) Retorikai szituáció – tartalom",
+    "points": 2,
+    "text": "Két érdemi közlés, pl.: a beszéd létrejöttének feltétele; olyan helyzet, amely egy ügy miatt megszólalásra késztet; ahogy a válasz a kérdésre, úgy felel a szónoklat a helyzetre; összetevői: a megszüntetendő szükség (tökéletlenség), a cselekvésre képes és érdekelt hallgatóság, a szónok belső késztetése; tőle függ a beszéd fajtája és felépítése."
+   },
+   {
+    "label": "b) nyelvi minőség",
+    "points": 1,
+    "text": "Szócikkszerű, tömör, pontos megfogalmazás."
+   }
+  ]
+ },
+ "21maj-I-sz-10": {
+  "summary": "A 14. bekezdés alapján; a nyelvi pont csak akkor jár, ha mindkét tanács felszólító mondat.",
+  "parts": [
+   {
+    "label": "két tanács",
+    "points": 2,
+    "text": "1-1 pont, pl.: *Beszéljen értelmesen, tartalmasan!*; *Vállaljon felelősséget a szavaiért!*; *Tisztelje a hallgatóságot!*"
+   },
+   {
+    "label": "nyelvi minőség",
+    "points": 1,
+    "text": "Igényes, felszólító módú mondatok."
+   }
+  ]
+ },
+ "21maj-I-sz-11": {
+  "summary": "Két, a szövegben is megfigyelhető műfaji jellemző, 1-1 pont.",
+  "parts": [
+   {
+    "label": "két jellemző",
+    "points": 2,
+    "text": "Pl.: a közösséget érintő tudományos, de népszerű téma; a közönség által ismert hivatkozások; sok információ; példákkal alátámasztott állítások; kevés szakszó, magyarázattal; tagolt szöveg; a köznyelvi normának megfelelő nyelvhasználat."
+   }
+  ]
+ },
+ "21maj-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Egyetért-e azzal az interjúrészlettel, amely szerint egyáltalán nem menőbb videójátékozni, mint társasozni? 3–5 érv, hivatkozás a felvezető szövegre és saját élményre.\n\n**Tipp:** a feladat egyértelmű állásfoglalást kér: az első bekezdésben mondd ki, egyetértesz-e az interjúalannyal.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) 3–5, egymástól jól elkülönülő érv;\nb) utal a felvezető szövegre;\nc) személyes tapasztalatra is hivatkozik, és az álláspontja egyértelmű.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**A társasjáték mellett:**\n\n- kizökkent a rutinból, minden korosztálynak szórakozás;\n- fejleszti a logikát, a figyelmet, a kreativitást;\n- közvetlen, személyes kapcsolatokat épít, csapatszellemre nevel;\n- szabálykövetésre, türelemre tanít;\n- a kooperatív játékok az együttműködést, a közös stratégiát fejlesztik; a társasjáték-klubok divatosak.\n\n**A videójáték mellett:**\n\n- jobban leköti a figyelmet, a társas hosszú és egyhangú lehet;\n- sok újdonságot mutat, tájékozottabbá, nyitottabbá tesz;\n- sok játék szórakoztatva tanít, problémamegoldást és logikát fejleszt;\n- a közös hobbi elfogadó közösséget ad;\n- az idegen nyelvű játékok, nemzetközi csapatok a nyelvtudást fejlesztik."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "21maj-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Kérvény a diákönkormányzat képviselőjeként az igazgatónak (Kiss István, 1234 Tüskevár, Rozmaring utca 1.) iskolai természetjáró szakkör indításáról, a felvezető szöveg legalább két közlésével és egy saját tartalmi elemmel.\n\n**Tipp:** a kérvényben a kérés legyen az első bekezdésben, utána jöjjenek az érvek.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) legalább két közlést felhasznál a felvezető szövegből (pl. a rendszeres túrázással 65%-ban kézben tartjuk az egészségünket; a mozgás minden szervrendszerre jótékony; fejlődik az erőnlét, az állóképesség, az immunrendszer, az ügyesség, az akarat);\nb) legalább egy saját, a témához illő tartalmi elemmel bővít.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- a kérés pontos megfogalmazása (szakkör indítása, gyakoriság, vezető tanár, résztvevők);\n- érvek a felvezető szövegből, saját szavakkal (hosszú szó szerinti idézet nem számít érvnek);\n- saját elem, pl. közösségépítés, kikapcsolódás a képernyő elől, környezeti nevelés, a környék természeti értékei;\n- köszönet és a válasz kérése."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: címzés; hivatalos megszólítás; elköszönő formula; dátum és aláírás (teljes név, cím). Ha 2 elem hiányzik, 1 pont levonás; ha 3, 2 pont levonás; ha mind hiányzik, a szerkezetre nem jár pont (a szöveg nem tekinthető kérvénynek). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "21maj-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a kétféle olvasatot (valóság vagy álom) ne döntsd el erővel: mutasd meg, melyik szövegrész melyiket erősíti.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. elemzi a történetformálás sajátos elbeszélői megoldásait;\n2. bemutatja, milyen eszközökkel ábrázolja a narrátor a főszereplő személyiségváltozását;\n3. kitér a novella címe és szövege közötti kapcsolatra.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Elbeszélői megoldások:**\n\n- két olvasat: valószerű falusi életkép (Pali megjavul, megkéri Erzsit, aztán a kocsmában elbukik) és álomkép (talán el sem jutott Gózonba, csak részegen álmodta);\n- az elbeszélő a kijózanodás előtt zár, nem ad bizonyítékot – a kihagyás, elhallgatás miatt a végéről visszaolvasva újra kell értelmezni a művet;\n- csak Palit látjuk belülről (szabad függő beszéd), külső nézőpontot egyedül Mák Gergely mondata ad („No, te ugyan szépen mentél el Gózonba”);\n- A jó palócok kötet darabja: visszatérő helyszínek és szereplők (Bede Erzsi), élőbeszédszerű elbeszélés.\n\n**Metaforaháló:**\n\n- határkő a nyitómondatban: sorsforduló;\n- négylevelű lóhere: a szerencse, a remény, a bátorság forrása – a kocsmában elveszti (Réki Maris összetapossa), vele a boldogság esélyét is;\n- Erzsi „Sicc, te cudar!” mondata a macskának: áthallás, a kikosarazás előrevetítése;\n- a piros jegykendő a megjavult legény, az ágyon talált kendő a szerelmet elmulató korhely jele; a babos kendő eltűnése (Réki Marisnak adta).\n\n**Személyiségváltozás:**\n\n- 1. szorongó, de megjavult legény (Mák Gergely: „Embernek ismerlek”) – a lóhere reményt ad; az elbeszélő közel áll hozzá;\n- 2. a kocsmában újra korhely – egyenes beszéd, az elbeszélő eltávolodik;\n- 3. kijózanodó összeomlás: a lóhere elvesztését hibáztatja, a saját felelősségét nem látja be;\n- a természeti képek (haragos-zöld fű, lehajtott fejű kökörcsin, sötét nádas) Pali lelkiállapotát tükrözik.\n\n**A cím:**\n\n- ironikus: Pali „szerencséje” a lóhere, amelyre a sorsát bízza – a cím a babonás hitet és a saját felelősség elhárítását leplezi le;\n- a szerencse elvesztése valójában az önmagával vívott küzdelem elvesztése.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "21maj-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a két mérleget állítsd párhuzamba: Aranynál vegyes, Tóth Árpádnál negatív az egyenleg – ebből levezethető a beszédmódok különbsége is.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. összehasonlítja a két létösszegző vers központi motívumait és a létösszegzések értékszerkezetét;\n2. értelmezi a lírai alanyok beszédmódjának különbségét;\n3. kitér a poétikai sajátosságok jelentésformáló szerepére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Létösszegzés, motívumok:**\n\n- mindkét vers az utazás- (vándor-) toposzból bontja ki az élet mérlegét;\n- Arany (Epilogus = zárszó): az élet és a költői pálya mérlege; az egyszerű, de szép életút (virág-metafora); a cím, a hírnév, az irigyek – érdemtelennek érzett elismerés; a be nem teljesült vágyak (független alkotás, nyugodt családi élet, munkás öregség); a zárlat: szárnyaszegett, rab madár;\n- Tóth Árpád: csak a saját életútját értékeli; a vadon-metafora küzdelmes, a kenyér-szimbólum nélkülöző életet jelez; a fájdalommal szerzett bölcsesség és a ritka öröm (a gyopár) nem ellensúlyozza a reménytelenséget – negatív egyenleg, rezignáció.\n\n**Beszédmód:**\n\n- Arany: E/1., monologikus, vallomásos; elfogadó, önironikus („Nem pöröltem”), élőbeszédszerű („Gyalog bizon’…”); elégikus; a nyitósor ismétlése meditatív; a zárókérdés csalódottságot jelez;\n- Tóth Árpád: megszólítja az allegorikus, nagybetűs Életet – képzelt párbeszéd, számonkérő, perlekedő hang; indulatszó („Hej”), költői kérdések, felszólítás („Jobb, hagyjuk abba már!”).\n\n**Poétika:**\n\n- Arany: allegóriává bővített utazástoposz; ellentétek (gyalog / omnibusz – fényes tengely, cifra bak); halmozások, alliteráció („Kérve, kellve, kevesebbet”), figura etymologica („Kértem kérve”); népdalszerű nyolcasok, a csonka harmadik sor megtöri a lendületet – a dalforma és az elégikus tartalom feszültsége;\n- Tóth Árpád: metaforák (vadon, kenyér, gyopár), indulati mondatmodalitás, elégikus hangnem.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "21okt-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "21okt-I-sz-01": {
+  "summary": "Az 1. bekezdés alapján; minden helytálló közlés 1 pont.",
+  "parts": [
+   {
+    "label": "az ábra kitöltése",
+    "points": 4,
+    "text": "Három fő ok: a könyv **tartalma**; **fizikai jellemzői**; az **illata**. A fizikai jellemzők részletezése: elbűvölő címlap, vászon- vagy bőrkötés; jó tipográfia; kellemes tapintású papír."
+   }
+  ]
+ },
+ "21okt-I-sz-02": {
+  "summary": "A 2. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "két indok",
+    "points": 2,
+    "text": "1-1 pont: a lapokból álló könyv **könnyebben olvasható** volt, mint a tekercs; **hatékonyabban tárolható**."
+   }
+  ]
+ },
+ "21okt-I-sz-03": {
+  "summary": "Mindkét mondatot a 2. bekezdésre kell alapozni; helytálló indoklásonként 1 pont.",
+  "parts": [
+   {
+    "label": "Igen, mert…",
+    "points": 1,
+    "text": "…1450 előttről nem került elő sem nyomdagép, sem azzal készült szöveg, így a bizonyítható feltaláló Gutenberg."
+   },
+   {
+    "label": "Nem, mert…",
+    "points": 1,
+    "text": "…tudunk róla, hogy a kínai Bi Sheng már 1045-ben készített (porcelán) nyomtatót és könyveket – csak ezek még nem kerültek elő. Ezért fogalmaz a szöveg úgy, hogy a feltalálást Gutenbergnek *tulajdonítják*."
+   }
+  ]
+ },
+ "21okt-I-sz-04": {
+  "summary": "A 3. bekezdés alapján; mindkét válasz egész mondat legyen (tartalom 1 + nyelvi megformálás 1 pont).",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 2,
+    "text": "A pszichológusok azt a folyamatot nevezik Proust-jelenségnek, amikor egy **illat múltbeli emlékeket idéz fel** (a szaglás szorosan kötődik az emlékezethez)."
+   },
+   {
+    "label": "b)",
+    "points": 2,
+    "text": "Mert Proust *Az eltűnt idő nyomában* című regényében leírta, hogyan idézte fel a főszereplőben a **teába mártott sütemény** illata és íze a gyermekkori emlékeit."
+   }
+  ]
+ },
+ "21okt-I-sz-05": {
+  "summary": "A 4. bekezdés alapján; soronként 1 pont. Csak az érzékterület pontos neve fogadható el.",
+  "parts": [
+   {
+    "label": "szaglás",
+    "points": 1,
+    "text": "„tárgyak, amik illatukkal vonzanak”"
+   },
+   {
+    "label": "látás",
+    "points": 1,
+    "text": "„szemünk a szövegek látványára, valamint az ábrák dekódolására szolgál”"
+   },
+   {
+    "label": "tapintás",
+    "points": 1,
+    "text": "„kézbe veszünk egy könyvet, és oldalait lapozgatjuk” / a nem látók a Braille-rendszert használják"
+   },
+   {
+    "label": "hallás",
+    "points": 1,
+    "text": "„a hang, amit az oldalak lapozgatásával érzékelünk, zenét jelenthet füleinknek”"
+   }
+  ]
+ },
+ "21okt-I-sz-06": {
+  "summary": "A 2., 7., 8. és 9. bekezdés alapján; elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "1. állítás",
+    "points": 1,
+    "text": "**Hamis** – a legrégibb parfüméria kb. 4000 éves, a papiruszkönyvek kb. 4500 évesek, tehát a parfüméria a fiatalabb."
+   },
+   {
+    "label": "2. állítás",
+    "points": 1,
+    "text": "**Igaz** – McLuhan 1962-es könyve óriási sikerű bestseller lett."
+   },
+   {
+    "label": "3. állítás",
+    "points": 1,
+    "text": "**Igaz** – a digitális eljárással nyomtatott oldalak száma meghaladja a 100 milliót."
+   },
+   {
+    "label": "4. állítás",
+    "points": 1,
+    "text": "**Hamis** – a látogatók által említett illatok csak *nagyjából* feleltek meg a vegyületeknek."
+   }
+  ]
+ },
+ "21okt-I-sz-07": {
+  "summary": "Az 5–7. bekezdés alapján; helytálló közlésenként 1 pont.",
+  "parts": [
+   {
+    "label": "két kapcsolódás",
+    "points": 2,
+    "text": "Pl.: a könyvek gyártásához kémiai eljárásokat használnak; a könyvek szerves anyagokból (papír, festék, ragasztó) készülnek, amelyeket a kémia vizsgál; a régi könyvek illata a papír összetevőinek kémiai bomlásából származik; kémiai módszerekkel azonosították az illatot adó illékony szerves vegyületeket."
+   }
+  ]
+ },
+ "21okt-I-sz-08": {
+  "summary": "Az 5–6. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "Az új könyveket eltérő papírkezelési és ragasztási módszerekkel, más nyomdafestékkel készítik."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "A régi könyvek több **lignint** tartalmaznak, és más adalékanyagaik bomlanak el bennük."
+   }
+  ]
+ },
+ "21okt-I-sz-09": {
+  "summary": "Soronként 1 pont: tudományterület + példa a szövegből. A parfümgyártás nem tudományterület.",
+  "parts": [
+   {
+    "label": "három sor",
+    "points": 3,
+    "text": "Pl.: **biológia** – szaglószervi gumó, limbikus rendszer; **történelem** – a Kr. e. 2400-ból való egyiptomi könyvek; **pszichológia** – emlékezeti hatások, Proust-jelenség; **régészet** – a 2004-es ciprusi ásatás; **informatika** – digitális eljárás, laptop. Más terület (pl. kultúrtörténet, gépészet) is jó szövegbeli példával."
+   }
+  ]
+ },
+ "21okt-I-sz-10": {
+  "summary": "Csak egy tagmondatot kell alkotni, a megadott kötőszó logikai viszonya szerint; csak tartalmilag és nyelvileg hibátlan mondatért jár pont.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "…*nemcsak* a papírjukból és annak összetevőiből, *hanem* a bennük lévő adalékanyagok **kémiai bomlásából** is származik (kapcsolatos viszony)."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "…*amelyek* nagyjából **megegyeztek a látogatók által megnevezett illatokkal**."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "A parfümgyártás ipari méreteket öltött, *hiszen* **megszülettek a kémiai úton előállított parfümök** (magyarázó viszony)."
+   }
+  ]
+ },
+ "21okt-I-sz-11": {
+  "summary": "A 8–9. bekezdés alapján, szempontonként egy példa, 1-1 pont.",
+  "parts": [
+   {
+    "label": "a) tényszerűség",
+    "points": 1,
+    "text": "Pl.: Tapputi a Kr. e. II. évezredben élt Mezopotámiában; a 4000 éves ciprusi parfümériát 2004-ben tárták fel; a parfümök a XI–XIII. században érkeztek Európába."
+   },
+   {
+    "label": "b) szakszavak",
+    "points": 1,
+    "text": "Pl.: *desztillálás*, *lepárlás*, *leszűrés*, *technológia*."
+   },
+   {
+    "label": "c) idegen szó magyarázattal",
+    "points": 1,
+    "text": "A *parfüm* szó a latin *per fumum* (füstön keresztül) kifejezésből ered."
+   },
+   {
+    "label": "d) érzékletes kifejezés",
+    "points": 1,
+    "text": "Pl.: *meghúzták a vészharangot*; *rabul ejti* (az olvasókat); a találmány „*karrierje*”."
+   }
+  ]
+ },
+ "21okt-I-sz-12": {
+  "summary": "A 9. bekezdés és a 2. lábjegyzet alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 2,
+    "text": "**Hasonlóság:** mindkettő az olvasáshoz, a könyvekhez kötődő illat. **Különbség:** a Paper Passion a papírkönyvek illatát, a MyBook a vadonatúj laptop (digitális olvasás) illatát idézi. 1-1 pont."
+   },
+   {
+    "label": "b) megjelenési idő",
+    "points": 2,
+    "text": "A 2010 és 2020 közötti sáv, évszámmal **2012 és 2018 között** (2013–2017 is elfogadható). Ha valaki mindkét módon felel, csak két helyes válaszra jár pont."
+   },
+   {
+    "label": "b) indoklás",
+    "points": 2,
+    "text": "1-1 pont: Ray Bradbury (†2012) már nem érhette meg, tehát a halála után jelent meg; a cikk 2018-ban jelent meg, és múlt időben beszél róla, tehát legkésőbb ekkor."
+   }
+  ]
+ },
+ "21okt-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Végleg leáldozott-e a papírtérképek ideje? Mit használ ismeretlen helyen a tájékozódáshoz? 3–5 érv, hivatkozás az interjúra és személyes élményre.\n\n**Tipp:** köztes álláspont is teljes értékű (pl. „városban navigáció, túrán papírtérkép”), ha következetesen végigviszed.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) 3–5 világos, egymástól elkülönülő érv (köztes álláspont is lehet);\nb) az álláspont egyértelmű és ellentmondásmentes (webes térkép vagy papírtérkép), az érvek mérlegelése;\nc) utal a felvezető szövegre, és legalább egy személyes élményt hoz.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**A webes térkép, navigáció mellett:**\n\n- a GPS a nap 24 órájában, bárhol működik;\n- ingyenes, szabadon nagyítható, mozgatható térképek;\n- nem kell hozzá tájolási, földrajzi tudás;\n- jelzi a dugót, útlezárást, balesetet; a közösségi alapú alkalmazások (pl. Waze) valós idejű forgalmi adatot adnak;\n- kihangosítva vezetés közben biztonságosabb.\n\n**A papírtérkép mellett:**\n\n- az ember által szerkesztett térkép átláthatóbb, van „stílusa” (az interjú szerint a generált webes térkép ebben gyengébb);\n- túrázáshoz a papír turistatérképet nem múlta felül semmi;\n- akkor is működik, ha nincs térerő vagy lemerült a telefon;\n- a kinyomtatott webes térkép használhatatlan; nincs univerzális térkép, mindegyik a saját céljára jó;\n- fejleszti a tájékozódási készséget."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "21okt-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Panaszlevél az önkormányzati képviselőnek (Páfrány Pál, Polgármesteri Hivatal, 1234 Vadvirágfalva, Fő utca 1.) a szomszédos, gondozatlan magántelek miatt: a helyzet, a sikertelen kapcsolatfelvétel bemutatása és segítségkérés, 2–3 új elemmel.\n\n**Tipp:** a panaszlevél legyen határozott, de udvarias: tényeket közölj, ne indulatokat.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) pontos, egyértelmű információk (akár kitalált, de konkrét dátumok, cím vagy helyrajzi szám, a többletmunka, az allergiás tünetek);\nb) bemutatja a helyzetet, és utal a tulajdonossal való sikertelen kapcsolatfelvételre;\nc) 2–3 új, életszerű elemmel egészíti ki a problémát.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- új elemek, pl.: csúnya, elhanyagolt látvány; az ingatlan értékének csökkenése eladáskor; az allergia gyógyszerköltsége; kártevők, tűzveszély száraz gazban;\n- mikor és hogyan próbálta elérni a tulajdonost (levél, telefon, személyesen);\n- konkrét kérés: a tulajdonos felszólítása, helyszíni szemle, a helyi rendelet alkalmazása."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: címzett (fejlécen), feladó (fejlécen), tárgy (fejlécen), formális megszólítás, tagolt szöveg, dátum, elköszönő formula, aláírás. Ha 2–3 elem hiányzik, 1 pont levonás; ha 4–6, 2 pont levonás; ha 7–8, a szerkezetre nem jár pont (a szöveg nem tekinthető panaszlevélnek). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "21okt-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a szemüveg jelentését fokozatosan bontsd ki: tárgy → öregedés jele → a halandóság felismerésének eszköze.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. bemutatja a narrátort és a történethez való viszonyát;\n2. elemzi a központi, címadó motívum jelentésbővülését és szerepét a főszereplő megismerési folyamatában;\n3. megvizsgálja a mű szerkezeti-stilisztikai sajátosságait.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**A narrátor:**\n\n- E/3. személyű, kívülálló, de mindent tud hőse fájdalmáról, gondolatairól; két szereplő: a névtelen főhős és az orvos, aki elindítja az „önolvasást”;\n- a névtelen főszereplő közel áll a szerzői énhez (Hajnali részegség: átvirrasztott éjszaka, cigaretta, kozmikus távlat; Esti Kornél tükörmotívuma, dantei nyitány: „Negyvenéves múlt”) – de nem önéletrajz;\n- kettős viszony: a felszínen hétköznapi történet (szemfájás, klinika, „presbyopia”, szemüveg-vásárlás), mögötte szembenézés a halandósággal – a metonimikus történetvezetés metaforikussá válik.\n\n**A szemüveg motívuma:**\n\n- égő szem → önvizsgálat a tükörben → a szem mint a megismerés eszköze; a teljes önmegismerés lehetetlensége (a szem nem láthatja önmagát);\n- aggkori messzelátás: a fiataloknak nincs távlatuk, az idősödő ember a holdig, a bolygókig lát – a bölcsesség jelképe;\n- a szem a lélek tükre: romlása a lélek védekezése („Nem akar látni, minekelőtte örökre becsukódik”);\n- szójáték: a szem be-, majd megüvegesedik – öregség és halál; a T/1. („Mi mindent meg nem érünk…”) a közös emberi sorsot mondja ki;\n- tükör és olvasás: a tükörben az apjára hasonlít; az esti olvasás szemüveggel újra jó – de a jó látás a világtól való eltávolodás felismerése.\n\n**Szerkezet, stílus:**\n\n- tér és idő nincs pontosan megjelölve (város, villamos, klinika); fél nap a délutántól estig – az élet második felének metaforája;\n- rövid cselekményidő, nagy gondolati távlat; a tudományos (diagnózis) és a művészi (nyelvi asszociációk: szem – üveg – teleszkóp – távlat) megismerés segíti egymást;\n- jelenetekből épül, sok a kihagyás; a zárlat nem tragikus, hanem elégikus, sztoikus; utazás-toposz: a városi út és a lélek „csillagközi” útja.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "21okt-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a két vers párhuzamos kezdete (alvó feleség, ősz) jó kiindulópont; a különbség a zárlatban van: Petőfinél forradalmi látomás, Radnótinál halálsejtelem.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. összeveti a két vers lírai alanyának magatartását és szerelemfelfogását;\n2. értelmezi az ellentétek szerepét;\n3. kitér a poétikai jellemzők jelentésformáló szerepére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Magatartás, szerelemfelfogás:**\n\n- mindkét vers idilli életképpel indul: az alvó feleség a lírai alany mellett / karjában (Petőfi: szobában a pamlagon; Radnóti: a tölgy alatt);\n- Petőfi: egyik kezében a felesége, a másikban „imakönyve”, a szabadságharcok története; a szerelem biztonsága és a szabadságért való harc vágya összetartozik; a gondolatmenet a szolganép elítélésétől a véres jövő-látomásig fokozódik;\n- a refrén („Keblemre hajtva fejecskéjét, alszik / Kis feleségem…”) minden kitörés után visszahozza az idillt; becéző kicsinyítők; a beteljesült házastársi szerelem;\n- Radnóti: őrzi Fanni álmát, „veszekszik” a hulló makkal, a lombbal; Fanni felébred, szépsége szentképi („mint szentkép keze”), csendre inti – a szerelem békít, összetart; a zárlat: a hatnapos eső, a november „fekete szallagként” köti rájuk az elmúlást (T/1.: a sorsközösség).\n\n**Ellentétek:**\n\n- Petőfi: bent (védett szoba) ↔ kint (bús őszi szél); csendes alvás ↔ viharzó lélek; magánélet ↔ közélet; szolganép ↔ szabadságszeretők; élet ↔ halál; hiábavaló múltbeli áldozatok ↔ a jövő győzelme; őszi elmúlás ↔ a szerelem állandósága;\n- Radnóti: ősz (halál, végesség) ↔ a szerelem öröksége; fent (lomb, makk, eső) ↔ lent (a pár); az alvó, védelemre szoruló ↔ az ébren békítő Fanni (igei ↔ névszói stílus a 2. és 3. versszakban); a fenyegető külvilág ↔ a védett kötelék.\n\n**Poétika:**\n\n- Petőfi: refrénes szerkezet, fokozás a látomásig; hasonlat („mint a szép lyánytól virágot”), metaforák (üstököscsillag, vérpanoráma, mennydörgés-szív, villám); a szabadságról szóló rész terjedelmi túlsúlya;\n- Radnóti: megszemélyesítések (kacsintgató nap, dudoló darazsak, feleselő lomb); hangutánzás, alliteráció; szabadvers-szerű hosszú sorok; a záró hasonlat (fekete szalag) mint gyászszimbólum.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "22maj-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "22maj-I-sz-01": {
+  "summary": "A 3. és a 8. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 3,
+    "text": "Három elem, 1-1 pont: **szinonimák** (rokon értelmű szavak); **szókapcsolatok, szólások**; **antonimák** (ellentétes jelentésű szavak). Az, hogy „szavakat tartalmaz”, nem ér pontot."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**Értelmező szótári** szerepet is betölt: a rokon értelmű szavak magyarázzák a címszót."
+   }
+  ]
+ },
+ "22maj-I-sz-02": {
+  "summary": "A 2. bekezdés alapján; helyes elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "két cél",
+    "points": 2,
+    "text": "Pl.: szabatos, színes, helyes nyelvhasználat; a nemzeti önazonosság védelme a nyelv által; a szókincs számbavétele és őrzése; a nyelvhasználat szabályainak rögzítése."
+   }
+  ]
+ },
+ "22maj-I-sz-03": {
+  "summary": "A 3. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a) tartalom",
+    "points": 1,
+    "text": "Az újdonság: a szótár a szavak jelentésének **ellentéteit is feltünteti**."
+   },
+   {
+    "label": "a) nyelvi minőség",
+    "points": 1,
+    "text": "Csak akkor jár, ha a válasz **összetett mondat** (pl. „Újszerű szótár, mert…”)."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "Idézet, idézőjelben: „A magyar szótárirodalomból mind ez idáig **hiányzott** a magyar szókincs elemeinek **ellentétes jelentések szerinti feltérképezése**…”"
+   }
+  ]
+ },
+ "22maj-I-sz-04": {
+  "summary": "Elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "1. állítás",
+    "points": 1,
+    "text": "**Hamis** – a szerzők épp nem alkalmaztak utalásokat, hogy egyszerű legyen a használat."
+   },
+   {
+    "label": "2. állítás",
+    "points": 1,
+    "text": "**Igaz** – régebbi szövegek olvasásához is segít."
+   },
+   {
+    "label": "3. állítás",
+    "points": 1,
+    "text": "**Hamis** – nem minden szinonimasorhoz adnak meg ellentétet."
+   }
+  ]
+ },
+ "22maj-I-sz-05": {
+  "summary": "A 8. bekezdés alapján; helyes elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "három megoldás",
+    "points": 3,
+    "text": "A tartalom **világos elrendezése**; **visszafogott, de határozott tipográfia**; a szerzők **nem alkalmaztak utalásokat**."
+   }
+  ]
+ },
+ "22maj-I-sz-06": {
+  "summary": "Az 5. bekezdés alapján. Soronként 1 pont az első négy oszlop hibátlan kitöltéséért (3 pont) és 1-1 pont a jellemző információért (3 pont).",
+  "parts": [
+   {
+    "label": "Tótfalusi István",
+    "points": 2,
+    "text": "*Színes szinonimaszótár*, **1997**, Háttér Kiadó. Jellemző: kisebb szótár, gyűjtemény."
+   },
+   {
+    "label": "Póra Ferenc",
+    "points": 2,
+    "text": "*Magyar rokonértelmű szók és szólások kézikönyve*, **1907**, kiadó: nincs adat. Jellemző: 800 fogalomkör / egyetlen fogalomköri szótár / szóanyaga elavult."
+   },
+   {
+    "label": "Ruzsiczky Éva",
+    "points": 2,
+    "text": "*Szinonimaszótár diákoknak*, **1998**, Helikon Kiadó. Jellemző: átdolgozott változat, az 1978-as nagyszótár diákoknak szóló átdolgozása."
+   }
+  ]
+ },
+ "22maj-I-sz-07": {
+  "summary": "A 10. bekezdés és a *vidám* szócikk alapján; helyes elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "stílusminősítés",
+    "points": 1,
+    "text": "Pl. *vidor (rég)*, *jóvágású (táj)*, *feldobódott (szleng)*, *joviális (rég)* – a minősítés magában is elég."
+   },
+   {
+    "label": "vastag betűs címszó",
+    "points": 1,
+    "text": "*vidám*"
+   },
+   {
+    "label": "ellentétek",
+    "points": 1,
+    "text": "*SZOMORÚ*, *LEHANGOLT*, *DEPRIMÁLT* (kisbetűvel is jó, egy szó is elég)."
+   },
+   {
+    "label": "frazeológiai egység",
+    "points": 1,
+    "text": "*nyulat lehet fogatni vele*"
+   },
+   {
+    "label": "szófaj",
+    "points": 1,
+    "text": "*(mn)* – melléknév"
+   },
+   {
+    "label": "színezettebb szinonima",
+    "points": 1,
+    "text": "Bármelyik, ami nem a köznyelvi *jókedvű* vagy *derűs*, pl. *vidor*, *kedélyes*, *mókás*, *vicces*, *joviális*."
+   }
+  ]
+ },
+ "22maj-I-sz-08": {
+  "summary": "A 7–8. bekezdés alapján; csak E/1. személyű, helytálló válasz ér pontot.",
+  "parts": [
+   {
+    "label": "három eset",
+    "points": 3,
+    "text": "Pl.: *Akkor használnám, ha* egy szó szinonimáit keresem; ha eltérő hangulatú, használati körű szinonimát keresek; ha a legalkalmasabbat akarom kiválasztani; ha egy szó ellentétét keresem; ha egy kevéssé ismert szó jelentésére vagyok kíváncsi."
+   }
+  ]
+ },
+ "22maj-I-sz-09": {
+  "summary": "Minden helytálló válasz 1 pont; ha a jó mellett rossz is szerepel, nem jár pont.",
+  "parts": [
+   {
+    "label": "A szótár mennyiségi mutatói",
+    "points": 2,
+    "text": "**6.** bekezdés – *tartalmaz*"
+   },
+   {
+    "label": "A szótár készítésének korszerű eszközei",
+    "points": 2,
+    "text": "**4.** bekezdés – *felhasználták*"
+   },
+   {
+    "label": "A korábbi szótárak, szógyűjtemények",
+    "points": 2,
+    "text": "**5.** bekezdés – *dolgozták fel*"
+   }
+  ]
+ },
+ "22maj-I-sz-10": {
+  "summary": "Mindkét irányban: helytálló érvelés 1 pont + megfogalmazás 1 pont.",
+  "parts": [
+   {
+    "label": "Igen, mondhatjuk…",
+    "points": 2,
+    "text": "…mert a szótár alig több mint húszéves, 25 500 címszava és 80 600 szava ma is élő, használt szókincs; az azóta keletkezett új szavak száma ehhez képest csekély."
+   },
+   {
+    "label": "Nem, nem mondhatjuk…",
+    "points": 2,
+    "text": "…mert több mint húszéves, azóta sok új szó keletkezett, amelyet nem tartalmaz; a szókincs a nyelv leggyorsabban változó rétege, ezért nincs teljesen naprakész szótár."
+   }
+  ]
+ },
+ "22maj-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Szükséges-e a digitális korban a kötelező iskolai memoriterek megtanulása, ad-e hasznos tudást a szépirodalmi szövegek ismerete? 3–5 érv, a felvezető szöveg (Nagy László) és saját tapasztalat felhasználásával.\n\n**Tipp:** egy saját memoriter-élmény (pl. egy sor, ami eszedbe jutott egy fontos helyzetben) erős személyes érv lehet.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) 3–5 világos, egymástól elkülönülő érv;\nb) egyértelmű, ellentmondásmentes álláspont (köztes is lehet);\nc) utal a felvezető szövegre, és legalább egy személyes tapasztalatot hoz.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**A memoriterek mellett:**\n\n- fejlesztik a memóriát, ez más tantárgyak tanulását is segíti;\n- magas nyelvi minőségük javítja a nyelvhasználatot, bővíti a szókincset;\n- az irodalmi és általános műveltség része;\n- tartalmuk iránymutatást adhat élethelyzetekben, döntésekben;\n- a felvezető szöveg szerint „kincset” rejtenek: tartalmat és művészi élményt kapcsolnak össze;\n- egy jól idézett sor megerősítheti a saját álláspontot beszélgetésben, vitában.\n\n**Ellenük:**\n\n- bármikor elérhetők a világhálón, nem kell fejben tartani;\n- amit nem használunk, hamar elfelejtjük;\n- fáradságos, időigényes tanulás;\n- a gyakorlati életben ritkán használhatók közvetlenül;\n- a kijelölt szövegek nem mindig felelnek meg a diákok érdeklődésének."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "22maj-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Hozzászólás a diákparlamentben osztálya többségi álláspontját képviselve: ellenzi, hogy az igazgató egységes időpontra tegye az osztálykirándulásokat; 3–5 konkrétummal.\n\n**Tipp:** a hozzászólás szóban hangzik el: szólítsd meg a hallgatóságot, és köszönd meg a figyelmet a végén.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) a kijelölt témáról szól (ellenzi az egységes időpontot), legalább 3–4 konkrét mozzanattal;\nb) a felvetései reálisak, megvalósíthatók;\nc) a hozzászólás problémaérzékeny.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- a közös időpont sokaknak nem felel meg (verseny, edzés, családi program);\n- rugalmatlan; nehezebb egyszerre szállást, programot szervezni, főszezonban drágább;\n- a kísérő tanárok csak a saját osztályukkal mehetnek, a nem kiránduló tanárok órái is elmaradnak;\n- a végzősöknek a sok iskolai program mellett még nehezebb;\n- javaslat: az osztályok egy kijelölt időszakon belül maguk választhassanak."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: kapcsolódás a felvetett témához és a korábbi hozzászólókhoz; kapcsolattartó (fatikus) elemek a szövegben; a figyelem megköszönése. Ha 1 elem hiányzik, 1 pont levonás; ha 2, 2 pont levonás; ha mindhárom hiányzik, a szerkezetre nem jár pont (a szöveg nem tekinthető hozzászólásnak). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "22maj-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** az emlékképeket időrendben tárgyald, és mindegyiknél mondd meg, mit tud meg belőle az elbeszélő Idáról – így látszik a megismerési folyamat.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. elemzi, milyen elbeszélés-technikai eszközökkel mutatja be a narrátor az emlékezés folyamatát, és mire jut ebben a megismerési folyamatban;\n2. a kötet címét (*Cerberus*) is figyelembe véve értelmezi az elbeszélő és az elbeszélt történet kapcsolatát.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Idősíkok és emlékezés:**\n\n- a jelenben a csokoládé sztaniolja (mint Proust madeleine-je) indítja el az emlékezést a keresztanyára, Idára;\n- Ida alakja emlékfoszlányokból áll össze: szépsége, érthetetlen magánya, a családot szolgáló, közel száz évig élő nagynéni, a keresztlány kényeztetése;\n- a legkorábbi idősík: beszélgetés az ezüstgolyóról, amelyet a lányok titkos vágyukkal készítettek – ez az egyetlen ajándék, amelyet Ida visszavont;\n- Ida halála után az anya megrója: „Meglopni egy halott titkát…”; később közömbösen a falumúzeumnak adja a golyót;\n- a jelenben a tolvaj kettévágta a golyót, előkerül egy „L” betű – a titok megfejthetetlen, de a férj felismerteti Ida szerepét a családban.\n\n**Szerkezet:**\n\n- az emlékképek asszociatívan kapcsolódnak, az ezüstgolyó és Ida köti össze őket; a kihagyások drámaivá teszik;\n- az elbeszélő mégis szigorú időrendbe szedi őket – ez a racionális értelmezés kerete; a realista történet mögött mesei-mitikus motívumháló.\n\n**A kötetcím és a narrátor:**\n\n- E/1. személyű, szereplő-elbeszélő, saját családtörténet („keresztanyám”, „anyám”; „a Szabók mindig mindent kifürkésznek”);\n- Cerberus, a holtak birodalmának őre: az emlékezés alászállás a holtakhoz, Ida emlékként „feljön”; a kút a múlt mélységének képe;\n- Ida mint Hesztia: a családi tűzhely szerény őrzője, saját család nélkül; az „L” mint „el”: elvágyódás, szabadságvágy;\n- a felismerés: Ida áldozat volt (csak őt nem taníttatták, mindent rá bíztak, de nem voltak rá kíváncsiak); az emlékezés az elbeszélő önmegismerése – megérti, hogy egy halott titkának kifürkészése is agresszió;\n- a mitikus réteg a családtörténetet példázattá emeli.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "22maj-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a két vers mozgása ellentétes: Janus távolodik Váradtól, Juhász gondolatban visszatér – erre építheted az összevetést.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. mindkét versben kitér a beszédhelyzetre és bemutatja a szerkezeti jellemzőket;\n2. értelmezi a lírai alanyok Váradhoz és értékeihez fűződő viszonyát;\n3. bemutatja a poétikai eszközök szerepét.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Beszédhelyzet, szerkezet:**\n\n- Janus: konkrét vershelyzet – téli utazás Buda felé, visszatekintés Váradra; hét azonos szerkezetű versszak, két egység: 1–3. a kényszerű búcsú (időszembesítés), 4–7. a város értékeinek tételes számbavétele; a beszélő távolodik;\n- a refrén („Hajrá, fogyjon az út, társak, siessünk!”) a társak sürgetése és önmeggyőzés;\n- Juhász: gondolati, emlékező út – a beszélő képzeletben közeledik Váradhoz; öt azonos szerkezetű versszak, a megszólított Várad („Várad: a kicsi magyar élet…”), minden strófa egy-egy élménykör.\n\n**Viszony Váradhoz:**\n\n- Janus: pozitív, humanista értékrend; T/1. (közös utazás); a táj szépsége, a hőforrások, a könyvtár (mitológiai utalásokkal), az aranyozott királyszobrok, Szent László – isteni áldást kér rájuk; a Budára menés királyi parancs, a maradás vágya ellenében;\n- Juhász: pozitív, személyes, E/1. vallomás; a város mint a művészi kibontakozás és a tettvágy helye (Holnap, Ady, új versek), az Anna-szerelem, az őszi városkép, a kávéházi élet; áldást mond rá („Megáldalak én, bús keresztény!”).\n\n**Poétika:**\n\n- Janus: búcsúvers, elégikus hangvétel; rímtelen, trochaikus-daktilikus sorok (latinból fordítás!); a refrén nyomatékosít; ellentétek: Várad–Buda, tél–nyár, múlt–jelen, menni–maradni; szűkülő perspektíva a testi, szellemi és szakrális értékek felé;\n- Juhász: nyolcsoros, abababcc rímű, oktávát idéző strófák; szóismétlés („áldott”), halmozás, figura etymologica („késve késtem”), alliteráció („kék ködök közt”), soráthajlás – a múlt folytathatóságának vágya.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "22okt-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "22okt-I-sz-01": {
+  "summary": "A szöveg egészéből két részlet, amely az élőszóbeli elhangzásra utal; 1-1 pont.",
+  "parts": [
+   {
+    "label": "két részlet",
+    "points": 2,
+    "text": "Pl.: „Engedjék meg…”; „…pár szót szóljak…”; „Elhangzott…”; „Úgy is mondhatjuk…” (a közönség megszólítása, beszédre utaló igék)."
+   }
+  ]
+ },
+ "22okt-I-sz-02": {
+  "summary": "Mindhárom bekezdésből egy-egy idézet kell; az idézőjel hiánya központozási hiba.",
+  "parts": [
+   {
+    "label": "a) 1. bekezdés",
+    "points": 1,
+    "text": "„bár igazából azt sem tudjuk pontosan, mely állatról van szó”"
+   },
+   {
+    "label": "b) 2. bekezdés",
+    "points": 1,
+    "text": "„Egyes elképzelések szerint” / „talán… vagy… azonosítható”"
+   },
+   {
+    "label": "c) 3. bekezdés",
+    "points": 1,
+    "text": "„Teljes bizonyossággal nem dönthető el” / „esetleg” / „egyesek szerint” / „egyes kutatók szerint”"
+   }
+  ]
+ },
+ "22okt-I-sz-03": {
+  "summary": "A 3. és 7. bekezdés alapján; tudományterületenként 1 pont.",
+  "parts": [
+   {
+    "label": "három terület",
+    "points": 3,
+    "text": "Pl.: **mitológia**; **természettudomány** (zoológia, ornitológia); **régészet**; **történettudomány**; **művészettörténet**."
+   }
+  ]
+ },
+ "22okt-I-sz-04": {
+  "summary": "Jövevényszó: idegen nyelvből átvett, meghonosodott szó.",
+  "parts": [
+   {
+    "label": "indoklás",
+    "points": 1,
+    "text": "A *turul* szó **török eredetű**, tehát idegen nyelvből került a magyarba."
+   }
+  ]
+ },
+ "22okt-I-sz-05": {
+  "summary": "A 4–6. bekezdés alapján; az egyik névhez két műfaj tartozik.",
+  "parts": [
+   {
+    "label": "a) Álmos fejedelem",
+    "points": 1,
+    "text": "**legenda**"
+   },
+   {
+    "label": "b) Fehérlófia",
+    "points": 1,
+    "text": "**népmese**"
+   },
+   {
+    "label": "c) II. Rákóczi Ferenc",
+    "points": 2,
+    "text": "**monda** és **mese** (1-1 pont)."
+   }
+  ]
+ },
+ "22okt-I-sz-06": {
+  "summary": "A szövegbeli megfelelőt a mondatba illeszthető, helyesen toldalékolt alakban kell megadni (a d)-nél a nagybetű és az írásjel nem számít).",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "1896-os → **millenniumi** (turulmadarak)"
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "császári zsoldosokat → **labancokat**"
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "tisztelete → **kultusza**"
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "Utódai híres uralkodók lesznek. → **ágyékából dicső királyok származnak**"
+   }
+  ]
+ },
+ "22okt-I-sz-07": {
+  "summary": "A pont csak akkor jár, ha mindhárom nép szerepel, és más nem.",
+  "parts": [
+   {
+    "label": "három nép",
+    "points": 1,
+    "text": "**hunok**, **avarok**, **magyarok**"
+   }
+  ]
+ },
+ "22okt-I-sz-08": {
+  "summary": "Jelöletlen birtokos jelzős szerkezet: a birtokos jelző rag nélkül áll (pl. *Emese álma*, nem *Emesének az álma*).",
+  "parts": [
+   {
+    "label": "közös elem",
+    "points": 1,
+    "text": "**Emese álma**"
+   }
+  ]
+ },
+ "22okt-I-sz-09": {
+  "summary": "A 7–10. bekezdés alapján; minden helyesen kitöltött üres cella 1 pont, a tulajdonnevek helyesírására figyelni kell.",
+  "parts": [
+   {
+    "label": "régészeti leletek",
+    "points": 3,
+    "text": "Típus: **régészeti lelet** / díszítőmotívum használati tárgyon; Rakamaz – **hajfonatkorong**; **Nagyszentmiklós** – aranykincs, edény."
+   },
+   {
+    "label": "krónikák",
+    "points": 3,
+    "text": "Típus: **krónika** / kódex; Kézai Simon – **címer**, hadi jelvény; **Kálti Márk** / *Képes Krónika* – miniatúra, címer, pajzs, zászló."
+   },
+   {
+    "label": "pénzérme",
+    "points": 1,
+    "text": "Magyarország – **50 forintos**."
+   },
+   {
+    "label": "emlékművek",
+    "points": 2,
+    "text": "**Pusztaszer** – (nem turulszobor); Tatabánya – **turulszobor** / a bánhidai emlékmű."
+   }
+  ]
+ },
+ "22okt-I-sz-10": {
+  "summary": "A 8. bekezdés alapján; olyan tevékenység kell, amely a 9. feladat táblázatában nem szerepel.",
+  "parts": [
+   {
+    "label": "két tevékenység",
+    "points": 2,
+    "text": "**faragás**; **(népi) hímzés**."
+   }
+  ]
+ },
+ "22okt-I-sz-11": {
+  "summary": "Elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**Igaz** – legalább hét vadászmadár-nevünk török eredetű."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**Hamis** – 819 Álmos születésének éve (Anonymus nem ekkor írt)."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "**Hamis** – Álmos Ügyek (Ügek) és Emese fia; Szkítia a szöveg szerint földrajzi név."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "**Igaz** – a középkori ábrázolásokon a turul csőrében nincs kard."
+   },
+   {
+    "label": "e)",
+    "points": 1,
+    "text": "**Igaz** – Európa legnagyobb madárszobrát helyi kezdeményezésre állították."
+   }
+  ]
+ },
+ "22okt-I-sz-12": {
+  "summary": "A 3. és 10. bekezdés alapján: tartalom 1 + megfogalmazás 1 pont.",
+  "parts": [
+   {
+    "label": "különbség",
+    "points": 2,
+    "text": "A Természettudományi Múzeum preparált madarának **nincs kard** a csőrében / karmai között, Donáth Gyula bánhidai turulja viszont **kardot tart a karmai között**."
+   }
+  ]
+ },
+ "22okt-I-sz-13": {
+  "summary": "Mindhárom tulajdonsághoz egy-egy szövegbeli alátámasztás, 1-1 pont.",
+  "parts": [
+   {
+    "label": "ragadozó, égbetörő, győzhetetlen",
+    "points": 3,
+    "text": "Pl. **ragadozó:** karmaival a labancokat marcangolta; váratlanul lecsap; két kisebb madarat tart a karmaiban. **Égbetörő:** Isten küldötte, isteni madár; kiszabadítja a Napot; a magasba röpít. **Győzhetetlen:** a szorongatott helyzetből kimentette a fejedelmet."
+   }
+  ]
+ },
+ "22okt-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Szükséges-e a házi feladat? 3–5 érv, a felvezető kutatás legalább két gondolatával és saját tapasztalattal.\n\n**Tipp:** a kutatás életkorfüggő eredményét (alsó tagozat ↔ 7–12. osztály) jól beépítheted két külön érvként.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) felhasználja a felvezető szöveg legalább két gondolatát (szó szerinti, hosszú idézet nem számít);\nb) legalább három, egymástól elkülönülő érv;\nc) személyes tapasztalatra utal, és az álláspontja egyértelmű.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**A házi feladat mellett:**\n\n- a kutatás szerint 7–12. osztályban kimutathatóan javítja a teljesítményt;\n- sok tanár szerint erősíti a motivációt, az önfegyelmet, az önálló problémamegoldást;\n- ha a tudásszinthez és érdeklődéshez igazodik, élvezetes is lehet; a csoportos, online vagy digitális feladat a szociális készségeket is fejleszti;\n- az olvasás, szövegértés fejleszti az írást; a tantervi követelmények teljesítését is segíti.\n\n**Ellene:**\n\n- a kutatás szerint alsó tagozaton nem javítja a teljesítményt;\n- fizikai és lelki kimerültséget okozhat, elveszi a szabad játék, a család, a barátok idejét;\n- a túl sok, egyhangú feladat motiválatlanná tesz; sokan másolnak, vagy a szülő oldja meg;\n- a kipihenetlenség rontja az eredményeket, és nőhetnek a különbségek a diákok között."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "22okt-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Kézzel írt motivációs levél tanulmányi támogatásra (Jótékony János igazgató, Adakozó Alapítvány, 9876 Szolgálat, Pf. 123.): bemutatkozás, személyes motiváció, a legfeljebb 250 ezer forint felhasználásának terve, a felhívás legalább két elemével és egy saját elemmel.\n\n**Tipp:** a motivációs levél önmagad meggyőző bemutatása: kerüld a túlzást, de az eredményeidet konkrétan nevezd meg.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) legalább két elemet felhasznál a felhívásból (kiemelkedő eredmény, a cél: könyv, digitális eszköz, külföldi nyelvtanulás, hangszer, művészeti vagy sporttevékenység);\nb) legalább egy saját, a témához illő elemmel bővít.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- rövid bemutatkozás: évfolyam, iskola, a terület, ahol kiemelkedő (versenyeredmény, fellépés, sporteredmény);\n- miért fontos neked a támogatás (cél, terv, jövőkép);\n- konkrétan mire fordítanád az összeget, és ez hogyan segít a fejlődésben;\n- saját elem, pl. tanár, edző ajánlása, a megszerzett tudás továbbadása, iskolai közösségi haszon."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: a feladó és a címzett megjelenítése; a levél tárgya; hivatalos megszólítás; elköszönő formula; dátum, aláírás. Ha 2 elem hiányzik, 1 pont levonás; ha 3, 2 pont; ha 4, 3 pont levonás; ha mind hiányzik, a szerkezetre nem jár pont. Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "22okt-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a cím két szavát (öreg ↔ pillangó) állítsd szembe, és mutasd meg, hogyan győz a novellában a „pillangó”.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. kifejti a novella műfaji és szerkezeti sajátosságait;\n2. értelmezi a cím és a szöveg viszonyát;\n3. bemutatja a főszereplő sajátos humorérzékét és annak hatását a közösség életére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Műfaj, szerkezet:**\n\n- egyetlen fordulatra épülő, egyszálú cselekmény, váratlan, csattanós zárlat; a drámaiság, az anekdota és a jellemrajz felé is nyit;\n- drámai lehetőség: a teherautó „keresztülment” az unatkozó özvegy Nagy Mihályon – de Tamási elkerüli a tragédiát;\n- anekdotikus cselekményszervezés: az örökségre váró Jánossal való találkozás felébreszti az öreg tréfás kedvét, onnantól mindenki az ő „forgatókönyve” szerint játszik;\n- eltérés a műfaji hagyománytól: nem a főszereplő változik meg, hanem a számító örökös, János kap leckét;\n- műfajilag anekdotikus novella, paraszti életkép, illetve tréfás-humoros novella; a székely humor itt történetalakító erő.\n\n**A cím:**\n\n- jelképes: az „öreg” a test állapota, a „pillangó” a lélek könnyedsége, szabadsága, a múló szépség;\n- a választékos *pillangó* (a köznyelvi *lepke* helyett) kiemeli Nagy Mihályt a környezetéből, és átértelmezi az „öreg” szót;\n- a test öregszik, az özvegység és a tétlenség sem töri meg a lelket – öregen is teljes életet él.\n\n**Humor és közösség:**\n\n- fortélyos párbeszédek, sokat sejtető elbeszélői beszéd; a mindentudó elbeszélő beavatja az olvasót, a szerzői rokonszenv Nagy Mihályé;\n- az öreg ismeri a közösség lelkületét, mindenkivel (öregasszony, látogatók, János) a megfelelő hangot üti meg, de nem engedi eldurvulni a tréfát – humorral tanít, nem sért;\n- a humor a székely faluközösség éltető eleme: a végén mindenki együtt nevet a szójátékon és János kioktatásán;\n- tanulság: a mindennapok csodáját elő lehet idézni, az unalmat humorral, életkedvvel, góbésággal el lehet űzni.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "22okt-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a döntő különbség a jövőkép: Gyóninál a szerelem a halálban teljesedne be, Radnótinál a visszatérés reménye tartja életben a beszélőt.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. egybeveti a vershelyzet és a beszédmód összefüggéseit;\n2. jellemzi a lírai alanyok szerelemfelfogását;\n3. kitér a poétikai eszközök jelentésformáló szerepére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Vershelyzet, beszédmód:**\n\n- Gyóni: az első világháborús lengyelországi frontról (Przemyśl) szól a távoli kedveshez; E/1. és E/2., a cím szerint üzenet, levélforma (megszólítás, keltezés); közvetlen, vallomásos, elégikus – a halál közelében; látomásos: a vágyott otthoni sír és a fenyegető idegen halál képe; a zárlat: az utolsó üzenet sosem ér célba („soha, soha, kedves”);\n- Radnóti: a második világháborús szerbiai munkatáborból (Lager Heidenau, Zagubica fölött); E/1., E/2. és T/1.; a cím szerint levél, keltezéssel; vallomásos, elégikus, részben önelemző; múltidézés és jelenleírás kettőssége; bizonytalanság, költői kérdések („Az ősz is ittfelejt még?”).\n\n**Szerelemfelfogás:**\n\n- Gyóni: a szerelem a halálon túlmutató abszolút érték („halottak napját mosolyogva várnám”); a kedves közelsége megkönnyítené a halált; földi jövője már nincs;\n- Radnóti: a hitvesi szerelem létértelem, megtartó erő, cél – „mégis visszatérek”; a múlt idilljét varázsolja a jelen borzalmába („szemed kékjét csodáltam épp az égen”); a kedves a tájban, a képzeletben jelenik meg („valóság voltál, álom lettél újra”); a szerelemnek van jövője.\n\n**Poétika:**\n\n- Gyóni: négy rímtelen, hatsoros versszak és egy csonka egysoros zárás – a levél befejezetlensége; élőbeszédszerű, kevés kép; hasonlat, megszemélyesítés, jelzős szerkezetek („csonka szürke márvány”); anafora („Nem járhatsz majd ki…”), szótőismétlés, alliteráció, a halálvízió kakofóniája („Vén varjú kopog szikkadt koponyámon”);\n- Radnóti: képgazdag – hasonlat („szívós leszek, mint fán a kéreg”), megszemélyesítés („üvölt a csönd fülemben”), metafora; anafora („ha kell…”), figura etymologica („nyugalma nyugtat”), alliteráció; páros rímek bravúros összecsengései (parázson – varázslom, hullám – hull rám).\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "23maj-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "23maj-I-sz-01": {
+  "summary": "Az 1. bekezdés alapján; elemenként 1 pont.",
+  "parts": [
+   {
+    "label": "két elem",
+    "points": 2,
+    "text": "Pl.: a bikavér születésének helyét, idejét, eredeti készítési módját **homály fedi**; a fantázianév a vér színét és a bika vad erejét kapcsolja össze; a dicsőségért sokáig **vetekedett két város**, Eger és Szekszárd."
+   }
+  ]
+ },
+ "23maj-I-sz-02": {
+  "summary": "A 2. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "ok",
+    "points": 1,
+    "text": "Az egri és a szekszárdi borvidék **dűlőinek eltérő természeti adottságai** miatt (idézet is elfogadható)."
+   }
+  ]
+ },
+ "23maj-I-sz-03": {
+  "summary": "A 2. bekezdés alapján; legfeljebb 3 pont.",
+  "parts": [
+   {
+    "label": "három előny",
+    "points": 3,
+    "text": "1-1 pont, pl.: a fagy, a jégeső és a betegségek nem egyformán károsították a dűlőket; így nem ment tönkre az egész termés; nagyobb biztonsággal számíthattak sikerre; a különböző adottságú dűlők termését együtt feldolgozva jobb minőségű bort készíthettek."
+   }
+  ]
+ },
+ "23maj-I-sz-04": {
+  "summary": "A 3., 5–7. bekezdés alapján. A három példa (B, G, H) adott; a hat hiányzó betűjel mindegyike 1 pont, a sorrend tetszőleges.",
+  "parts": [
+   {
+    "label": "Egri bikavér",
+    "points": 2,
+    "text": "(B – példa), **F** (kékfrankos, médoc noir, oportó, néha cabernet), **I** (tüzes és illatos)."
+   },
+   {
+    "label": "Szekszárdi bikavér",
+    "points": 2,
+    "text": "**C** (gránátvörös), **A** (kadarka, kékfrankos, merlot), (G – példa)."
+   },
+   {
+    "label": "Mindkettőre jellemző",
+    "points": 2,
+    "text": "**E** (a 19. századig szinte csak kadarkából), (H – példa), **D** (a nagyüzemi termelésben a cabernet nagyobb aránya adta a tüzességet)."
+   }
+  ]
+ },
+ "23maj-I-sz-05": {
+  "summary": "Az 5. és 10. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "A törökök elől menekülő, illetve a török seregekkel érkező **rácok**."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "A **héjon erjesztéses** vörösbor-készítés."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "Az általuk hozott **kadarka** a 19. századig a bikavér szinte kizárólagos alapanyaga volt."
+   }
+  ]
+ },
+ "23maj-I-sz-06": {
+  "summary": "Elemenként 1 pont; a kifejezést a szövegből kell kikeresni, illetve a jelentést saját szavakkal megadni.",
+  "parts": [
+   {
+    "label": "házasítás",
+    "points": 1,
+    "text": "Kifejezés a megadott jelentéshez: **házasítás** (két vagy több bor összekeverése a minőség javítására)."
+   },
+   {
+    "label": "pálcát törni valami felett",
+    "points": 1,
+    "text": "Jelentés: elítélni valamit, rossz véleményt mondani róla."
+   },
+   {
+    "label": "hírnevét öregbítették",
+    "points": 1,
+    "text": "Jelentés: tekintélyét gyarapították, növelték."
+   },
+   {
+    "label": "a feledés homályába merült",
+    "points": 1,
+    "text": "Jelentés: elfelejtették, elhalványult."
+   },
+   {
+    "label": "szorgalmazzák",
+    "points": 1,
+    "text": "Jelentés: sürgetik, ajánlják, ösztönzik."
+   }
+  ]
+ },
+ "23maj-I-sz-07": {
+  "summary": "A bikavér elnevezés eredete.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "A **szekszárdiak** – egy **1061**-es oklevél már említi a Bika dűlőt."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "Mert a kutatások szerint a **török hódoltságig csak fehérbort** készítettek Magyarországon, tehát a legendabeli vár védői nem ihattak saját vörösbort."
+   }
+  ]
+ },
+ "23maj-I-sz-08": {
+  "summary": "A 11. bekezdés alapján.",
+  "parts": [
+   {
+    "label": "a) Garay János",
+    "points": 2,
+    "text": "Két elem, 1-1 pont: *Szegzárdi bordal* című versében leírta a bikavér nevet (**1846**); Szekszárd neki köszönheti a helyi óvörösre használt bikavér elnevezést."
+   },
+   {
+    "label": "b) Erdélyi János",
+    "points": 1,
+    "text": "Az általa szerkesztett *Magyar Közmondások Könyvében* a „Bikavér” címszónál: „Így nevezik az erős veresbort, például az egrit.”"
+   },
+   {
+    "label": "c) a kapcsolat",
+    "points": 1,
+    "text": "Közösen indították el a *Regélő Pesti Divatlapot*."
+   }
+  ]
+ },
+ "23maj-I-sz-09": {
+  "summary": "Mindenhová csak egy szám írható; soronként 1 pont.",
+  "parts": [
+   {
+    "label": "több fajta házasított bora",
+    "points": 1,
+    "text": "A **6.** bekezdés fejti ki."
+   },
+   {
+    "label": "Eger és Szekszárd vetélkedése",
+    "points": 1,
+    "text": "A **12.**, **13.** vagy **14.** bekezdés (bármelyik elfogadható)."
+   }
+  ]
+ },
+ "23maj-I-sz-10": {
+  "summary": "A 20. századra vonatkozó, a 14. bekezdés előtti részek alapján (a 14. bekezdés „elmúlt nyolc-tíz éve” már a 21. század, a cikk 2018-as). Elemenként 1 pont, legfeljebb 4.",
+  "parts": [
+   {
+    "label": "Eger",
+    "points": 2,
+    "text": "Pl.: a század első felében készítettek bikavért, a fejlődés a II. világháborúig töretlen volt; a szocializmusban exportmárkát faragtak belőle; világszerte ismert lett, de a nagyüzemi tömegtermelés miatt csak gyenge vagy közepes minőségű áruként."
+   },
+   {
+    "label": "Szekszárd",
+    "points": 2,
+    "text": "Pl.: a század első felében itt is készült bikavér; a háború után megfosztották a névhasználat jogától, a szekszárdi bikavért „száműzték” a szakkönyvekből és szótárakból; elvesztette hírnevét, feledésbe merült."
+   }
+  ]
+ },
+ "23maj-I-sz-11": {
+  "summary": "Helyes sorszámonként 1 pont.",
+  "parts": [
+   {
+    "label": "1.",
+    "points": 1,
+    "text": "Az alapítólevél először említi a Bika dűlőnevet (1061)."
+   },
+   {
+    "label": "2.",
+    "points": 1,
+    "text": "A vérszínű folyadékot asszonyok hordták a várfalon harcolóknak (a legenda szerint, az egri ostrom idején)."
+   },
+   {
+    "label": "3.",
+    "points": 1,
+    "text": "A fűszeres zamatú kadarka mellett más kék szőlők jelentősége is megnőtt."
+   },
+   {
+    "label": "4.",
+    "points": 1,
+    "text": "Az egri változat – közepes minőségű áruként – ismert márkává vált."
+   }
+  ]
+ },
+ "23maj-I-sz-12": {
+  "summary": "A hamis állítás csak helyes indoklással ér pontot; állításonként 1 pont.",
+  "parts": [
+   {
+    "label": "A",
+    "points": 1,
+    "text": "**Igaz** – a taposással szétzúzott kék szőlő héjából kioldódó festékanyag adja a sötét, szinte fekete színt."
+   },
+   {
+    "label": "B",
+    "points": 1,
+    "text": "**Hamis** – nem a cabernet, hanem a **kadarka** telepítését szorgalmazzák újra."
+   },
+   {
+    "label": "C",
+    "points": 1,
+    "text": "**Hamis** – a szócikk nem köti *kizárólag* Egerhez (az egrit csak példaként említi), bár más vidéket sem nevez meg."
+   },
+   {
+    "label": "D",
+    "points": 1,
+    "text": "**Hamis** – nem Garay a nagyotmondó, hanem az általa megteremtett **Háry János**."
+   }
+  ]
+ },
+ "23maj-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Egyetért-e a Bringázz a suliba! kampány előnyeiről szóló megállapításokkal? 3–5 érv, a felvezető szöveg legalább egy közlése és saját tapasztalat. Nem kell előnyöket és hátrányokat is írni.\n\n**Tipp:** a saját iskolába járásodról szóló konkrét tapasztalat (útvonal, tároló, időjárás) teszi hitelessé az érvelést.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) felhasználja a felvezető szöveg legalább egy gondolatát (szó szerinti átvétel nem számít);\nb) 3–5, egymástól jól elkülönülő érv;\nc) személyes tapasztalatra utal.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**Mellette:**\n\n- aktív, fenntartható közlekedés, valódi alternatíva az autóval szemben, kíméli a környezetet;\n- a közös élmény erősíti a helyi közösséget és a szülő–gyerek együttműködést;\n- egészséges: átmozgat, élénkíti a keringést, csökkenti a stresszt, sikerélményt ad;\n- olcsó a benzinhez és a bérlethez képest;\n- divatos, „menő”, szép kerékpárok vannak.\n\n**Ellene:**\n\n- kevés és rossz minőségű a kerékpárút, veszélyes; az autósok nem figyelnek a biciklisekre;\n- gyakoriak a konfliktusok gyalogosok, biciklisek és autósok között;\n- drága lehet a kerékpár; hosszabb távon időigényes, fárasztó;\n- a nagyvárosban szennyezett a levegő; sok iskolában nincs biztonságos tároló;\n- biciklizés közben nem lehet beszélgetni – a közösségépítő hatás kétséges."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "23maj-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Ajánlólevél a diákszövetség titkáraként az Öregdiákok Egyesülete elnökének (Tóth László elnök úr, 5555 Diákváros, Alapítvány u. 10.): Jelölt Jolán ajánlása a Kiváló tanuló és sportoló címre, az önéletrajz legalább három adatával és 2–3 saját indokkal.\n\n**Tipp:** az önéletrajz adatait ne felsorold, hanem indokként építsd be őket („mivel…”, „ezt bizonyítja…”).",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) utal a levél céljára és körülményeire (az egyesület hagyománya, a ballagáskor átadott cím, amelyre Jolánt ajánlja);\nb) legalább három, a díjat alátámasztó adatot használ az önéletrajzból (a személyes adatok és az iskolák neve nem számít);\nc) 2–3 új elemmel egészíti ki (pl. szorgalom, kitartás, megbízhatóság, segítőkészség, egyéb eredmények).\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- tanulmányi adatok: angol C2 és német B2 nyelvvizsga; Országos Történelmi Verseny 8. hely (2021); Regionális Történelmi Vetélkedő 4. hely (2019);\n- sportadatok: jótékonysági úszóverseny 3. hely (2020); Medence Kupa 7. hely (2018);\n- közösségi munka: nyári gyermektáborok szervezése, angol nyelvű idegenvezetés;\n- saját megfigyelés: segítőkész társ, megbízható a diákszövetségben, példakép a fiatalabbaknak."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: címzés (fejlécen), feladó, formális megszólítás, tagolt szöveg, dátum, elköszönő formula, aláírás. Ha 2 elem hiányzik, 1 pont levonás; ha 3–4, 2 pont levonás; ha 5 vagy több, a szerkezetre nem jár pont (a szöveg nem tekinthető hivatalos levélnek). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "23maj-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a kommunikáció hiányát ne csak leírd: mutasd meg, hogy ez maga az ellenállás formája.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. jellemzi a szereplők kommunikációját és a narráció sajátosságait;\n2. értelmezi az ördög szándékát és az ehhez kapcsolódó egyéni és közösségi cselekvéseket;\n3. kitér a mesei-mitikus elemek szerepére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Kommunikáció:**\n\n- Szűcs Lajos, a rácpácegresi kovács ösztönösen megérzi az ördögöt („Kénszagot érzek.”); az inas testbeszéddel, némán reagál;\n- a kovács hétköznapi udvariassággal köszön, az ördög nem köszön vissza, felröhög, hízelegve, kényeskedve hazudik („Maga az a híres kovács?”, „vasból kalapálta”) – manipulál;\n- a kovács lényegre törő, kitérő válaszokat ad; az ördög böffenve rendel, gúnyosan gyűri össze a forró patkót – a természetfeletti erő megfélemlít;\n- a felismerés után a kovács már csak az inasával beszél, a patkolás végét hideg tárgyilagossággal közli; a lába elé dobott pénzt szó nélkül veti az ördög után;\n- a valódi párbeszéd hiánya jelképes: a gonosszal nem lehet alkudozni.\n\n**Narráció:**\n\n- valós és fantasztikus események keverednek; a műhely tárgyai részletesek, az ördög megjelenése magyarázat nélküli;\n- népies szóhasználat („méhel”); nincs időpont – időtlen, példázatos történet;\n- a szereplőket tetteik és beszédük jellemzi, ritka minősítés („rusnya ördög és rusnya lova”); a végén kiszólás az olvasóhoz.\n\n**Az ördög szándéka és az emberi válasz:**\n\n- emberi álruhában, hétköznapi kéréssel (patkolás) jön, de rontást akar, a földi pokol megteremtését; eszközei: csalás, hízelgés, hazugság, megfélemlítés;\n- a patkolás metafora: a mestert (minden embert) a saját szolgálatába akarja állítani; a zárlat a bibliai Sátánnal azonosítja, aki az embert saját pusztítására akarja rávenni;\n- a kovács előbb kiszolgálná a vendéget, a felismerés után a gonosz legyőzésére fordítja tudását – a négy súlyos patkó a föld alá húzza a Sátánt;\n- a falu közösen, kicsi és nagy, férfi és nő felajánlja a vasát – a béke és a harmónia helyreállítása összefogással.\n\n**Mesei-mitikus elemek:**\n\n- Rácpácegres: a szerző valós szülőhelyére utaló, mégis fiktív tér – tündéri realizmus, a valóság és a fantasztikum keveredése;\n- a patás ördög mesei figura; a hatalmas vaspatkók és a föld alá süllyedés fantasztikus elemek;\n- balladás zárlat: a Sátán és lova ma is a mélyben küszködik a patkókkal – a példázat szakrális távlatot kap.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "23maj-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a két Csokonai-kép szinte ellentétes (mulató bohém ↔ magányos, küldetéses alkotó); ezt az ellentétet vezesd végig a beszédmód és a poétika elemzésén is.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. kitér a két vers lírai alanyának magatartására és beszédmódjára;\n2. bemutatja az alkotások Csokonai-képét;\n3. értelmezi a poétikai eszközök jelentésteremtő szerepét.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Magatartás, beszédmód:**\n\n- Petőfi: anekdotát mesél el időrendben, E/3.-ban, a szereplők párbeszédét szó szerint idézi; élőbeszédszerű („Hát a dologban ez volt az egész”), könnyed, derűs, ironikus, néha minősít („Kilódul”, „lóhalálában”);\n- Tóth Árpád: múltidéző nézőpont; impresszionista nyáresti leírással indul, majd önelemzésbe vált („Ó, rendes élet! gyerek! feleség!”); létösszegzés („Huszonhét esztendőm viszem batyumban”); sorspárhuzam Csokonaival; emelkedett, patetikus megszólítások („Csokonaim!”, „Ó, mester!”); a végén valódi invokáció – nem múzsához, hanem költőelődhöz fordul áldásért.\n\n**Csokonai-kép:**\n\n- Petőfi: borivó, derűs, bohém, társasági ember, aki egy lakodalomba tévedve megfeledkezik a nyitva hagyott csapról („ihatnám, pajtás!”);\n- Tóth Árpád: magányos, beteg, reménytelen költő, aki mégis türelemmel dolgozik nagy tervén, az *Árpádiász* honfoglalási eposzon; a költészet számára vigasz és küldetés („szegény / Magyar költő, bár félholtan is, költsön”); a lírai én saját honfoglalási művének mestere, példaképe.\n\n**Poétika:**\n\n- Petőfi: kevés költői kép, epikus jelleg; szó szerinti idézetek az élőbeszéd közvetlenségéért; minden strófát a „Csokonai Vitéz Mihály” refrén zár – nyomatékosít és humoros; térszimbolika: a pince a bor és a mámor, a fenti ház a keresgélő Csokonai „pokla”;\n- Tóth Árpád: képgazdag – költői jelzők („Ragyogó est!”), szinesztézia („ezüst vígság csattant”), metafora és szimbólum (a kerti lak mint „a holt Nyár koporsója”), hasonlat („mint sötét bölény”), megszemélyesítés, a vándortoposz metonímiája (batyu); összetett kép: „Vemhes az Idő új honfoglalással”; halmozás.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "23okt-I-sz-00": {
+  "summary": "A forrásszöveget nem kell megoldani: ezt kell figyelmesen elolvasni a szövegértési feladatok előtt. Érdemes a számozott bekezdéseket megjegyezni, mert a feladatok zárójelben gyakran ezekre hivatkoznak.",
+  "parts": []
+ },
+ "23okt-I-sz-01": {
+  "summary": "Műfaj és stílusréteg.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 2,
+    "text": "A műfaj: **interjú** (a riport nem fogadható el). Indoklás: a cím szerint Balázs Géza kérdezi Jánó Mihály művészettörténészt; kérdés–felelet formában, párbeszédben hangzanak el az információk. A teljes ponthoz a megnevezés és az indoklás is kell."
+   },
+   {
+    "label": "b)",
+    "points": 2,
+    "text": "A **publicisztikai** és a **tudományos(-ismeretterjesztő)** stílusréteg, 1-1 pont."
+   }
+  ]
+ },
+ "23okt-I-sz-02": {
+  "summary": "Az 1. interjúkérdésre adott válasz alapján.",
+  "parts": [
+   {
+    "label": "A) mi látható",
+    "points": 1,
+    "text": "A *Képes Krónika* egy oldala, miniatúrája (iniciáléja)."
+   },
+   {
+    "label": "A) idézet",
+    "points": 1,
+    "text": "„a herceg megment egy kun vitéz által elrabolt magyar leányt”"
+   },
+   {
+    "label": "B) mi látható",
+    "points": 1,
+    "text": "Egy templomi **freskó** (falkép), a falképsorozat egy darabja (Székelyderzs)."
+   },
+   {
+    "label": "B) idézet",
+    "points": 1,
+    "text": "Pl. „Szent László kerlési legendáját vagy históriáját a 14–15. században széles körben megfestették templomainkban…” vagy „A reformáció során ezeket jórészt lemeszelték, de a 19. századtól újra napvilágra kerültek.”"
+   }
+  ]
+ },
+ "23okt-I-sz-03": {
+  "summary": "Két érv teljes mondatban (1-1 pont) + 1 pont a nyelvi minőségért.",
+  "parts": [
+   {
+    "label": "két érv",
+    "points": 2,
+    "text": "Pl.: fő kutatási területe az erdélyi középkori falfestészet; követi és a világhálón közzéteszi a Szent László-freskók felbukkanását és restaurálását; több tanulmányt írt a Szent László-kultuszról."
+   },
+   {
+    "label": "nyelvi minőség",
+    "points": 1,
+    "text": "Teljes, nyelvileg helyes mondatok."
+   }
+  ]
+ },
+ "23okt-I-sz-04": {
+  "summary": "A pihenés-jelenet (Székelyderzs) falképe.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "A **4.** szövegrészlethez."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "Ez a freskóciklus **utolsó képe, záróképe**."
+   }
+  ]
+ },
+ "23okt-I-sz-05": {
+  "summary": "Szótípusok a hangalak és a jelentés kapcsolata szerint; elemenként 1 pont (a tanult jelölés is elfogadható).",
+  "parts": [
+   {
+    "label": "művészettörténész",
+    "points": 1,
+    "text": "**egyjelentésű** szó"
+   },
+   {
+    "label": "tegez",
+    "points": 1,
+    "text": "**azonos alakú** szó (homonima): nyíltartó tok – tegeződik (ige)"
+   },
+   {
+    "label": "korona",
+    "points": 1,
+    "text": "**többjelentésű** (poliszém) szó: uralkodói fejék, fa koronája, fogkorona…"
+   },
+   {
+    "label": "fogoly",
+    "points": 1,
+    "text": "**azonos alakú** szó (homonima): rab – madárfaj"
+   }
+  ]
+ },
+ "23okt-I-sz-06": {
+  "summary": "Elemenként 1 pont; ha egy helyre több megoldás kerül, nem jár pont.",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "**Igaz** – a legenda sokféle festészeti kifejezését és értékét vizsgálják."
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "**Hamis** – a freskókat a reformáció idején lemeszelték, csak a 19. századtól kerültek újra elő, tehát nem kutatják őket folyamatosan a 14–15. század óta."
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "**Hamis** – a szöveg szerint csak *többnyire* vannak jó állapotban."
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "**Igaz** – a később előkerült freskók módosítják László Gyula megállapításait."
+   }
+  ]
+ },
+ "23okt-I-sz-07": {
+  "summary": "A rokon értelmű szót a mondatbeli szerepnek megfelelő toldalékkal kell megadni (pl. *kultuszt*, nem *kultusz*).",
+  "parts": [
+   {
+    "label": "a)",
+    "points": 1,
+    "text": "falképeit → **freskóit**"
+   },
+   {
+    "label": "b)",
+    "points": 1,
+    "text": "tiszteletet → **kultuszt**"
+   },
+   {
+    "label": "c)",
+    "points": 1,
+    "text": "a nyílvesszőit tartalmazó tokját → **tegezét**"
+   },
+   {
+    "label": "d)",
+    "points": 1,
+    "text": "szakmai írásműve → **monográfiája**"
+   }
+  ]
+ },
+ "23okt-I-sz-08": {
+  "summary": "A hat üres cella mindegyike 1 pont.",
+  "parts": [
+   {
+    "label": "Nagy Géza",
+    "points": 2,
+    "text": "Név: **Nagy Géza** (régész, i. e. 4–3. sz.); tárgy: a **szkíta arany övcsat**."
+   },
+   {
+    "label": "László Gyula",
+    "points": 1,
+    "text": "Tárgy: a **Molnár Anna-ballada** és/vagy a középkori falképek."
+   },
+   {
+    "label": "Fettich Nándor",
+    "points": 1,
+    "text": "Név: **Fettich Nándor** (megidézett szakember, a „keleties kedveskedés”)."
+   },
+   {
+    "label": "Jánó Mihály",
+    "points": 2,
+    "text": "Név: **Jánó Mihály** (művészettörténész, középkor); tárgy: a **Szent László-freskók** / az erdélyi középkori falfestészet."
+   }
+  ]
+ },
+ "23okt-I-sz-09": {
+  "summary": "Saját szavakkal (szó szerinti idézet nem fogadható el): érvenként 1 pont tartalom + 1 pont nyelvhelyesség.",
+  "parts": [
+   {
+    "label": "1. érv",
+    "points": 2,
+    "text": "A jelenet párhuzamát mutató szkíta arany övcsatot egy szibériai harcosokról szóló kiállításon mutatták be Londonban – a motívum keleti, sztyeppei népeknél is megvolt."
+   },
+   {
+    "label": "2. érv",
+    "points": 2,
+    "text": "A lány mindkét ábrázoláson keleti szokás szerint, kedveskedve tisztogatja a vitéz haját."
+   }
+  ]
+ },
+ "23okt-I-sz-10": {
+  "summary": "A Molnár Anna-ballada részlete; szereplőnként 1 pont.",
+  "parts": [
+   {
+    "label": "két szereplő",
+    "points": 2,
+    "text": "**Molnár Anna** és az őt **elrabló vitéz**."
+   }
+  ]
+ },
+ "23okt-I-sz-11": {
+  "summary": "Három érdemi indok a szöveg alapján, 1-1 pont.",
+  "parts": [
+   {
+    "label": "három indok",
+    "points": 3,
+    "text": "Pl.: folyamatosan kerülnek elő új, eddig ismeretlen falképek; újabb és újabb értelmezési lehetőségek nyílnak; az új kutatások módosítják a korábbi eredményeket; a Szent László-kultusz ma is virágzik; ez a fő kutatási területe; a falképciklus egyedi érték a középkori európai művészetben."
+   }
+  ]
+ },
+ "23okt-I-szk-01": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Felülírhatja-e a technológia fejlődése a konyha évszázados szerepét, és lemondana-e a konyhájáról? 3–5 alátámasztott érv a felvezető elemzés (2030-ra olcsóbb lesz házhoz rendelni, mint főzni) alapján.\n\n**Tipp:** a két kérdést külön mondd ki: lehet, hogy szerinted a technológia átalakítja a konyhát, te mégsem mondanál le a sajátodról – ez is következetes álláspont.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) a feladat mindkét kérdésére válaszol (felülírja-e a technológia a konyha szerepét; lemondana-e a sajátjáról);\nb) 3–5, egymástól jól elkülönülő érv.\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Lehetséges érvek (ötletek):**\n\n**A konyha megtartása mellett:**\n\n- a családi élet színtere: közös főzés, beszélgetés, étkezés; a terített asztal az ünnepek és a hétköznapok része;\n- a családi hagyomány (receptek, étkészlet) őrzése, a család ízlésvilága; gyermeknevelés, gasztronómiai kultúra;\n- tudatos, egészséges étrend, ételérzékenységek figyelembevétele;\n- kikapcsolódás, az otthon melege és illata, a „szeretet nyelve” (házi sütemény, kenyér);\n- saját főzéssel takarékoskodni is lehet; a modern gépek amúgy is megkönnyítik a munkát.\n\n**Ellene:**\n\n- egyre kevesebb időt kell a konyhában tölteni, elveszíti a funkcióját;\n- közösen étkezni étteremben, munkahelyen is lehet, otthon csak tálalni kell;\n- nincs bevásárlás, kevesebb az energia- és a hulladék; nem kellenek drága gépek;\n- több idő jut szórakozásra, sportra, egymásra; felszabadul a (főként nőkre háruló) konyhai munka alól;\n- a kis lakásokban a konyha helyén szoba lehet; haladás a korral, a robotika előnyei."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "Felismerhető érvelő felépítés: bevezetés az álláspont kimondásával, az érvek külön bekezdésekben (állítás – indoklás – példa), összegző zárás. Logikus, arányos gondolatmenet, ismétlések nélkül; kötőszavak és utalószavak kapcsolják össze a részeket; terjedelem 120–200 szó."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A témához és a helyzethez illő, igényes köznyelvi regiszter; pontos szóhasználat; változatos, jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "23okt-I-szk-02": {
+  "summary": "Régi feladattípus: az I. feladatlapon az érvelés és a gyakorlati szövegalkotás közül **egyet** kellett megírni, 120–200 szóban, 10 pontért. A 60 szónál rövidebb szöveg 0 pont, a 60–120 szavas arányosan kevesebbet ér, a 300 szó fölötti a szerkezeti pontszámból veszít. Az alábbi szempontok és ötletek a hivatalos útmutató saját szavas összefoglalása; más, jól indokolt megoldás is teljes értékű.\n\n**A feladat lényege:** Hivatalos levél az osztály nevében az igazgatónak (Nagy Lajos, 1234 Diákváros, Iskola tér 1.; feladó: Kis Éva vagy Kis Pál osztálytitkár, 4321 Szépváros, Virág utca 3.): köszönet a hulladékgyűjtő verseny megnyeréséért kapott szabadnapért, beszámoló a tanulmányi kirándulásról.\n\n**Tipp:** a tárgysor („Tárgy: köszönet a szabadnapért”) könnyen kimarad, pedig külön szerkezeti elem.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 4,
+    "text": "A teljes 4 ponthoz ezek a feltételek kellenek:\n\na) utal a levél előzményeire (a verseny megnyerése, a szabadnap), és az osztály nevében udvariasan megköszöni;\nb) beszámol a kirándulásról, 2–3 programelemmel (emlékhely, múzeum, kiállítás, túra, közös sport – az étterem, kávézó, bevásárlóközpont nem elég);\nc) kitér a nap közösségformáló szerepére (jobb kapcsolatok, jó hangulat).\n\nMinden hiányzó feltétel 1 pont levonás.\n\n**Mit érdemes beleírni:**\n\n- a köszönet már az első bekezdésben;\n- a programok konkrétan: hol jártak, mit láttak, mit tanultak (pl. várlátogatás, múzeumi foglalkozás, erdei túra);\n- mit adott a nap az osztálynak: közös élmények, összetartás, új barátságok;\n- zárásként ismételt köszönet, esetleg a hagyomány folytatásának kérése."
+   },
+   {
+    "label": "Szerkezet",
+    "points": 3,
+    "text": "A műfaj formai elemei: címzett (fejlécen), feladó (fejlécen), tárgy (fejlécen), formális megszólítás, tagolt szöveg, dátum, elköszönő formula, aláírás. Ha 2–3 elem hiányzik, 1 pont levonás; ha 4–6, 2 pont levonás; ha 7–8, a szerkezetre nem jár pont (a szöveg nem tekinthető hivatalos levélnek). Emellett tagolt, logikus kifejtés kell, 120–200 szóban."
+   },
+   {
+    "label": "Nyelvi igényesség",
+    "points": 3,
+    "text": "A helyzethez és a címzetthez illő hangnem és megszólítás (hivatalos szövegben udvarias, tárgyszerű, de nem merev); pontos szóhasználat; jól szerkesztett mondatok; nincs nyelvhelyességi hiba."
+   }
+  ]
+ },
+ "23okt-II-01": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a lopás után olvasd újra a jellemzést: a dolgozat ereje az, ha megmutatod, hogyan értékelődnek át az első rész „tényszerű” adatai.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. elemzi az elbeszélésmód sajátosságait és a narrátori jellemrajz poétikai-retorikai megoldásait;\n2. értelmezi a lopásmotívum és az utolsó mondat dramaturgiai szerepét.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Elbeszélésmód, jellemrajz:**\n\n- négy tömb: 1. a két fiú jellemzése; 2. reakcióik az uszodai eseményekre; 3. a „mocskos tett”; 4. a reakciók a lopásra;\n- ellentétekre épülő jellemzés: Szomor úszóbajnok, csinos, gyors észjárású, gazdag (cigaretta, nagy ház) ↔ Cholnoky lassú, megfontolt, szegény – az egyiknek „fényűzés” az okossága, a másiknak „unalmas valóság”, ezzel keresi a zsebpénzét;\n- a tényszerű jellemzés maga is kétséges: a narrátor szerint „hamisabb képet fest róluk” – a nyelvi megragadhatóság problémája, a kései modernség jegye;\n- mélyebb jellemrajz tettekkel és gondolatokkal: Szomor kívülről – gavalléros, magamutogató, tolakodóan udvarol Gizinek; Cholnoky belülről, szabad függő beszéddel – bizonytalan, titkolja vonzódását Ili iránt; Ili lenézi a „gimnazista kölyköket”, Cholnokyt gyávának, de rokonszenvesebbnek látja;\n- a narrátor nem moralizál: a cinikus, a megalkuvó és a szánakozva hallgató alakját tényekkel mutatja be – felnőtt karakterek kamaszokban, hősök nélkül; a kis híd jelképesen két világot választ el.\n\n**Lopásmotívum, zárlat:**\n\n- jelen idejű, pár órás történet június 30-án az uszodában; a lopás a harmadik tömbben, késleltetve jön – „talán negyven másodperc”, profi hidegvérrel („Gyorsaság és nyugalom”);\n- csattanó: a címből tudjuk, hogy lesz tolvaj, de hogy a főszereplő Szomor lopja meg szegény barátja kéthavi keresetét, meghökkentő;\n- a tettet senki nem leplezi le: a narrátor, a szereplő és az olvasó közös tudása marad – nincs büntetés, bűnhődés, megbánás;\n- Cholnoky szégyenkezve tűr, Ili kívülálló sajnálkozó, Szomor ásítozik, lelkifurdalása elpárolog, „Csak az erőben hisz, csak a cselekvésben”;\n- az utolsó mondat: a morogva kivillantott egészséges fogak a jövőbeli „harapásokat”, a mindent megúszó cinizmust vetítik előre – az uszoda az a hely, ahol a gaztettet is „meg lehet úszni”.\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ },
+ "23okt-II-02": {
+  "summary": "Régi formátum: a II. feladatlapon a két feladat közül **egyet** kellett megírni, 400–800 szóban. Pontozás: tartalmi minőség 25, szövegszerkezet 5, nyelvi igényesség 10 pont (ma 500–800 szó és 30 + 5 + 5 pont). A helyesírást a teljes dolgozatra külön értékelik. A vázlat a hivatalos útmutató szempontjainak saját szavas összefoglalása; más, a szövegre épülő, indokolt értelmezés is elfogadható, és nem kell minden elemnek szerepelnie.\n\n**Tipp:** a fő különbség: Vörösmartynál egyoldalú önfeláldozás, Petőfinél kölcsönös, egymást kiegészítő átváltozás – ezt minden szempontnál érdemes visszahozni.",
+  "parts": [
+   {
+    "label": "Tartalmi minőség",
+    "points": 25,
+    "text": "A legmagasabb sávhoz a dolgozatnak ezeket kell teljesítenie:\n\n1. összehasonlítja a lírai alanyok szerelmi vágyódásának költői kifejeződését;\n2. bemutatja a költemények szerkezeti sajátosságait;\n3. kitér a poétikai eszközök jelentésformáló szerepére.\n\n**Lehetséges tartalmi elemek (vázlat):**\n\n**Szerelmi vágyódás:**\n\n- mindkettő udvarló vers, feltételes módban: mit vállalna a lírai én a viszontszerelemért;\n- Vörösmarty: minden strófát a „Szerelmedért” keretez; az 1. versszakban eszét, képzeletét, lelki épségét adná; a 2.-ban villámot, vészt tűrő fává, a 3.-ban bérc nyomta, földalatti tűzben némán szenvedő kővé változna; a zárlatban „eltépett” lelkét erényekkel ékesítené – a szenvedés helyett a nemesedés és az önátadás;\n- Petőfi: öt metamorfózis, és mindegyik a kedves átváltozását is feltételezi („De csak úgy, ha szeretőm…”): folyóvíz – halacska, erdő – kismadár, váromladék – repkény, kunyhó – tűz, felhő-zászló – az alkony pírja; az átváltozások egymást feltételezik, kölcsönös a szerelem.\n\n**Szerkezet:**\n\n- Vörösmarty: négy azonos szerkezetű versszak; keretes – az első és az utolsó strófa a lélekről szól, nincs benne átváltozás; a középső kettő természeti metamorfózis; a terek (bent, kint, fent, lent) minden dimenzióra kiterjesztik a vállalást;\n- Petőfi: öt azonos felépítésű versszak, belső egységek nélkül; a strófa első fele a lírai én, a második a kedves átváltozása; a három pont a vállalás végtelenségét jelzi; térbeli rend: a természetből (folyó, erdő) az emberi világba (rom, kunyhó), majd a felhőkkel a végtelen felé.\n\n**Poétika:**\n\n- Vörösmarty: szimmetrikusan nyúló, majd rövidülő sorok – a nekibuzdulás és az alábbhagyás ritmusa; halmozott névszók és igék a keretstrófákban; allegóriák (fa, kő), ellentétek (fent–lent), túlzás („Eltűrném villám s vész haragját”) – romantikus stílusjegyek;\n- Petőfi: metaforikus képrendszerek strófánként; ellentétek (bérc–völgy), túlzás („Fergetegekkel a / Harcot kiállanám”); népdalszerű, dalszerű forma, ismétlődő szerkezet; kicsinyítő, becéző képek (halacska, kismadár).\n\nSávok: **25–20** (minden szempontra kitér, kifejtett, indokolt állítások, biztos tárgyi tudás) – **19–15** (részben felel meg, néhol kifejtetlen, kisebb tévedések) – **14–10** (hiányos, kevés kifejtett állítás) – **9–5** (alig reflektál a szempontokra, felületes) – **4–0** (nem reflektál a feladatra, sok téves közlés)."
+   },
+   {
+    "label": "Szövegszerkezet",
+    "points": 5,
+    "text": "**5–4 pont:** tudatosan felépített gondolatmenet; arányos tagolás (bevezetés – kifejtés – befejezés, bekezdések); 400–800 szó.\n\n**3–2 pont:** csak részben rendezett gondolatmenet; aránytalan vagy hiányzó szerkezeti egységek.\n\n**1–0 pont:** követhetetlen gondolatmenet, súlyos tagolási hiányok; 400 szónál rövidebb szöveg."
+   },
+   {
+    "label": "Nyelvi igényesség (stílus, nyelvhelyesség)",
+    "points": 10,
+    "text": "**10–8 pont:** a műértelmezéshez illő regiszter; választékos, világos mondatok; pontos, gazdag (szak)szókincs; legfeljebb néhány apró bizonytalanság.\n\n**7–6 pont:** gördülékeny, átlátható megfogalmazás; néhány, az értelmet nem zavaró hiba.\n\n**5–3 pont:** töredékes vagy dagályos előadás; értelemzavaró mondatok, szóhasználati és nyelvhelyességi hibák.\n\n**2–0 pont:** igénytelen, pongyola nyelv; a megértést gátló hibák, szegényes szókincs."
+   }
+  ]
+ }
+}
