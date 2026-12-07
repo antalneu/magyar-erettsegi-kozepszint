@@ -18,7 +18,7 @@ Egyetlen kész HTML-oldal (`index.html`) a hozzá tartozó képekkel és PDF-ekk
 
 A lecke egyetlen oldal, mint a töri és az irodalom oldalon (közös LX-leckerendszer). Bal oldalon (telefonon a lap tetején, lenyitható sávban) a fejezettérkép; a fejezetek három szakaszba tartoznak:
 
-1. **Megértés:** Bevezetés, Fogalmak és képletek, Szemléltetés.
+1. **Megértés:** Bevezetés, Fogalmak és képletek, Áttekintő táblázat (ahol van), Szemléltetés.
 2. **Alkalmazás:** Mikor melyik módszer?, Módszer lépésről lépésre, Kidolgozott példák, Gyakori hibák.
 3. **Ismétlés:** Összefoglalás, Felidézés (kérdések fordítható válasszal és képletkártyák), Önellenőrzés (saját feladatok szintenként, hivatalos érettségi feladatok).
 
@@ -37,6 +37,8 @@ Azok a kártyák, amelyek egyik fogalomhoz sem tartoznak, a fejezet végére, a 
 - A `window.CARD_HOME` objektum a kártyák elhelyezését bírálja felül, ahol az automatikus párosítás (azonos képlet, azonos név, közös szavak) nem jó. A kulcsa `lecke:kártyaindex`, az értéke a fogalom indexe; a `-1` a „További képletek” részt jelenti, a `-2` pedig azt, hogy a kártya kimarad, mert egy másik kártya ugyanezt mondja.
 
 Az elv: egy képlet egy leckén belül csak egyszer jelenjen meg. Kivétel, ha a megismétlés a megértéshez kell, például egy kidolgozott példa lépéseiben.
+
+**Áttekintő táblázat:** 18 leckében egy-két egyszerű táblázat foglalja össze, amit egymás mellett érdemes látni. Például a kombinatorikában: melyik esetben számít a sorrend, lehet-e ismétlés, és milyen kulcsszavak utalnak erre a feladat szövegében. A többi téma: valószínűség (mikor adunk össze, mikor szorzunk), nevezetes eloszlások, számtani és mértani sorozat, függvénytranszformációk, alapfüggvények, nevezetes szögek és előjelek, statisztikai mutatók, diszkrimináns és megoldási módok, a relációjel megfordulása, a háromszög nevezetes pontjai, a szinusz- vagy a koszinusztétel választása, egyenesek helyzete, a derivált jelentése, számhalmazok zártsága, bizonyítási módok, gráfok, oszthatóság. Az adatok a `window.MTABLES` objektumban vannak. A cellákban a `+` „igen”, a `-` „nem” jelölést ad, utána magyarázat is állhat. A `sign` beállítású táblázat előjeleket (+/−), a `mark` beállítású „marad / megfordul” jelölést mutat. Telefonon a széles táblázat vízszintesen görgethető, az első oszlop helyben marad. A táblázatokban a képletek a gyors összevetés kedvéért szerepelnek; ez a „képlet csak egyszer” elv tudatos kivétele.
 
 **Szemléltetés:** interaktív ábrák csúszkákkal és választókkal; egy leckében több is lehet (*Szemléltetés 1/3* és így tovább). Négy újabb ábra kifejezetten egy-egy nehezebb fogalmat szemléltet:
 
