@@ -1,10 +1,10 @@
 {
  "id": "./",
- "name": "Érettségi – magyar és történelem",
+ "name": "Érettségi – magyar, történelem, matek",
  "short_name": "Érettségi",
  "lang": "hu",
  "dir": "ltr",
- "description": "Középszintű érettségi felkészítő: magyar nyelv és irodalom, történelem. Leckék, szóbeli tételek, gyakorlás – internet nélkül is.",
+ "description": "Érettségi felkészítő: magyar nyelv és irodalom, történelem (középszint), matematika (emelt szint). Leckék, szóbeli tételek, gyakorlás – internet nélkül is.",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
@@ -50,6 +50,17 @@
    "name": "Történelem",
    "short_name": "Töri",
    "url": "./tori/index.html",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Matematika (emelt szint)",
+   "short_name": "Matek",
+   "url": "./matek/index.html",
    "icons": [
     {
      "src": "icons/icon-192.png",
