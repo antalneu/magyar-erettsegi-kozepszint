@@ -40,7 +40,7 @@ try {
   const man = await cdp.send('Page.getAppManifest');
   ok(man.errors.length === 0 && /manifest\.webmanifest$/.test(man.url), 'a manifest hibátlan ' + JSON.stringify(man.errors));
   const core = await pg.evaluate(async () => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-core-')); return k ? (await (await caches.open(k)).keys()).length : 0; });
-  ok(core === 11, `mind a 11 alapfájl a tárban (${core})`);
+  ok(core === 12, `mind a 12 alapfájl a tárban (${core})`);
   await pg.waitForFunction(() => /Kész/.test(document.getElementById('app-status').textContent), null, { timeout: 15000 });
   ok(true, 'a kezdőoldal „Offline: Kész” állapotot mutat');
   if (SHOTS) await pg.locator('#app').screenshot({ path: path.join(SHOTS, 'telepites-asztali.png') });
@@ -55,7 +55,7 @@ try {
   ok(true, `az offline csomag (${n} kép/PDF) letöltődött`);
   // internet nélkül
   await ctx.setOffline(true);
-  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel']]) {
+  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {
     let good = true; try { await pg.goto(u); await pg.waitForSelector(sel, { timeout: 15000 }); } catch (e) { good = false; }
     ok(good, 'internet nélkül betölt: ' + what);
   }

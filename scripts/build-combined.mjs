@@ -1,27 +1,36 @@
-// Közös oldal: a magyar és a töri tanulóoldal egy címen.
-// Kimenet: build/combined/index.html (közös kezdőoldal) + magyar/ + tori/ (a két kész oldal, egymásra mutató linkekkel),
+// Közös oldal: a magyar és a töri (középszint) és az emelt matek tanulóoldal egy címen.
+// Kimenet: build/combined/index.html (közös kezdőoldal) + magyar/ + tori/ + matek/ (a három kész oldal, egymásra mutató linkekkel),
 // valamint a telepíthető app (PWA) fájljai: manifest.webmanifest, sw.js (offline működés), icons/, offline-assets.json.
 // Használat: node scripts/build.mjs && (cd ../tori-erettsegi && python3 scripts/build.py) && node scripts/build-combined.mjs [töri dist/site mappa]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
+import vm from 'node:vm';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => path.join(ROOT, ...a);
 const MSITE = P('build/site');
 const TSITE = path.resolve(process.argv[2] || path.join(ROOT, '..', 'tori-erettsegi', 'dist', 'site'));
+const ESITE = P('matek'); // az emelt matek oldal: egyetlen kész HTML + assets/erettsegi (img, pdf); lásd matek/README.md
 const OUT = P('build/combined');
-for (const [d, how] of [[MSITE, 'node scripts/build.mjs'], [TSITE, 'python3 scripts/build.py (a töri tárolóban)']]) {
+for (const [d, how] of [[MSITE, 'node scripts/build.mjs'], [TSITE, 'python3 scripts/build.py (a töri tárolóban)'], [ESITE, 'a matek/ mappa a tárolóban']]) {
   if (!fs.existsSync(path.join(d, 'index.html'))) { console.error(`Hiányzik: ${d}/index.html – előbb futtasd: ${how}`); process.exit(1); }
 }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(MSITE, path.join(OUT, 'magyar'), { recursive: true });
 fs.cpSync(TSITE, path.join(OUT, 'tori'), { recursive: true });
+fs.cpSync(ESITE, path.join(OUT, 'matek'), { recursive: true, filter: (f) => !/README\.md$/.test(f) });
 
-// a két oldal közös módba kapcsolása: a másik tantárgy és a kezdőoldal ugyanazon a címen
-const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling })};</script>`;
+// a három oldal közös módba kapcsolása: a többi tantárgy és a kezdőoldal ugyanazon a címen
+// (sibling: a régi, kéttantárgyas változat kedvéért marad; subjects: mindhárom tantárgy a váltóhoz, menühöz, lábléchez)
+const SUBJECTS = [
+  { k: 'm', short: 'Irodalom', title: 'Magyar nyelv és irodalom', href: '../magyar/index.html' },
+  { k: 't', short: 'Történelem', title: 'Történelem', href: '../tori/index.html' },
+  { k: 'e', short: 'Matek', title: 'Matematika (emelt szint)', href: '../matek/index.html' }
+];
+const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling, subjects: SUBJECTS })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
 if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
@@ -41,6 +50,7 @@ const inject = (file, sibling) => {
 };
 inject('magyar/index.html', '../tori/index.html');
 inject('tori/index.html', '../magyar/index.html');
+inject('matek/index.html', '../magyar/index.html');
 
 // a kezdőoldal adatai a két oldal beágyazott adataiból
 const appData = (f) => JSON.parse(fs.readFileSync(f, 'utf8').match(/<script[^>]*id="app-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
@@ -48,6 +58,23 @@ const MD = appData(path.join(MSITE, 'index.html'));
 const TD = appData(path.join(TSITE, 'index.html'));
 const mLessons = Object.fromEntries(MD.lessons.map(l => [l.id, l.title]));
 const tLessons = Object.fromEntries(TD.leckek.map(l => [l.id, l.cim]));
+// matek: az adatok window.* globálisokban vannak (TOPICS, LESSONS, EXAMS…) – az adatszkripteket elszigetelt környezetben futtatjuk
+const EHTML = fs.readFileSync(path.join(ESITE, 'index.html'), 'utf8');
+const ED = (() => {
+  const cut = EHTML.indexOf('Emelt matek tanulóoldal – egyoldalas alkalmazás');
+  if (cut < 0) throw new Error('matek/index.html: nem található a fő alkalmazás');
+  const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+  for (const m of EHTML.slice(0, cut).matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+    if (m[1].includes('ERETTSEGI_SWITCH')) continue; // a közös keret szkriptje a DOM-hoz nyúl
+    vm.runInContext(m[1], ctx, { timeout: 10000 });
+  }
+  for (const k of ['TOPICS', 'LESSONS', 'EXAMS']) if (!Array.isArray(ctx[k]) || !ctx[k].length) throw new Error('matek/index.html: hiányzó adat ' + k);
+  const exam = (EHTML.match(/const EXAM_DEFAULT = "(\d{4}-\d{2}-\d{2})"/) || [])[1];
+  if (!exam) throw new Error('matek/index.html: nincs EXAM_DEFAULT');
+  return { topics: ctx.TOPICS, lessons: ctx.LESSONS, exams: ctx.EXAMS, exam };
+})();
+const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
+const huDay = (s) => { const [y, m, d] = s.split('-').map(Number); const dt = new Date(y, m - 1, d); return `${y}. ${dt.toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })} (${dt.toLocaleDateString('hu-HU', { weekday: 'long' })})`; };
 const huDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }); };
 // a közös oldal nyilvános címe (GitHub Pages): beágyazott előnézetből ide mutat a telepítési útmutató
 const PUBLIC_URL = 'https://antalneu.github.io/magyar-erettsegi-kozepszint/';
@@ -59,10 +86,15 @@ const data = {
   t: { title: 'Történelem', short: 'Történelem', href: 'tori/index.html', total: TD.leckek.length, meta: `${TD.leckek.length} lecke · ${TD.tematika.temakorok.length} korszak · térképek, idővonal, próbaérettségi`, exam: TD.vizsga.irasbeli.datum, examLabel: TD.vizsga.irasbeli.cimke, lessons: tLessons },
   exams: [
     { subject: 'Magyar – írásbeli', label: MD.meta.examDateShort || huDate(MD.meta.examDate), date: MD.meta.examDate },
+    { subject: 'Matematika – emelt írásbeli', label: huDay(ED.exam) + ', 9:00', date: ED.exam },
     { subject: 'Történelem – írásbeli', label: TD.vizsga.irasbeli.cimke, date: TD.vizsga.irasbeli.datum },
+    // az emelt szintű szóbelik ideje a 2026/2027. tanév rendje szerint (a matek oldal A vizsga lapján is)
+    { subject: 'Emelt szóbeli (matek)', label: '2027. június 2–9.', date: '2027-06-02' },
     { subject: 'Szóbeli (középszint)', label: TD.vizsga.szobeli_kozep.cimke, date: TD.vizsga.szobeli_kozep.tol }
-  ]
+  ].sort((a, b) => a.date.localeCompare(b.date))
 };
+const exSets = ED.exams.length, exYears = [...new Set(ED.exams.map(e => String(e.date || e.id).match(/20\d\d/)?.[0]).filter(Boolean))].sort();
+data.e = { title: 'Matematika', short: 'Matek · emelt szint', href: 'matek/index.html', total: ED.lessons.length, meta: `${ED.lessons.length} lecke · ${ED.topics.length} témakör · ${exSets} hivatalos emelt feladatsor${exYears.length ? ` (${exYears[0]}–${exYears[exYears.length - 1]})` : ''} megoldással · képlettár`, exam: ED.exam, examLabel: huDay(ED.exam), lessons: eLessons };
 
 // betű: Geist (a kezdőoldal saját, kis stíluslapja)
 const RANGES = {
@@ -81,8 +113,8 @@ fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<
 // ---------- Telepíthető app (PWA) ----------
 fs.cpSync(P('assets/icons'), path.join(OUT, 'icons'), { recursive: true });
 const manifest = {
-  id: './', name: 'Érettségi – magyar és történelem', short_name: 'Érettségi', lang: 'hu', dir: 'ltr',
-  description: 'Középszintű érettségi felkészítő: magyar nyelv és irodalom, történelem. Leckék, szóbeli tételek, gyakorlás – internet nélkül is.',
+  id: './', name: 'Érettségi – magyar, történelem, matek', short_name: 'Érettségi', lang: 'hu', dir: 'ltr',
+  description: 'Érettségi felkészítő: magyar nyelv és irodalom, történelem (középszint), matematika (emelt szint). Leckék, szóbeli tételek, gyakorlás – internet nélkül is.',
   start_url: './index.html', scope: './', display: 'standalone', orientation: 'any',
   background_color: '#f8f4ee', theme_color: '#f8f4ee', categories: ['education'],
   icons: [
@@ -93,6 +125,7 @@ const manifest = {
   shortcuts: [
     { name: 'Magyar nyelv és irodalom', short_name: 'Magyar', url: './magyar/index.html', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
     { name: 'Történelem', short_name: 'Töri', url: './tori/index.html', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+    { name: 'Matematika (emelt szint)', short_name: 'Matek', url: './matek/index.html', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
     { name: 'Szóbeli tételek – történelem', short_name: 'Töri szóbeli', url: './tori/index.html#/szobeli', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
     { name: 'Szóbeli tételek – magyar', short_name: 'Magyar szóbeli', url: './magyar/index.html#/szobeli', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] }
   ]
@@ -101,10 +134,10 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest
 // offline fájllista: a képek és PDF-ek tartalomhash-sel (a service worker ebből tudja, mi változott)
 const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
 const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
-const CORE = ['index.html', 'magyar/index.html', 'tori/index.html', 'manifest.webmanifest', 'offline-assets.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const CORE = ['index.html', 'magyar/index.html', 'tori/index.html', 'matek/index.html', 'manifest.webmanifest', 'offline-assets.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
 const ASSETS = {}, files = [];
 for (const rel of walk(OUT).sort()) {
-  if (CORE.includes(rel) || rel === 'sw.js' || !/^(magyar|tori)\//.test(rel)) continue;
+  if (CORE.includes(rel) || rel === 'sw.js' || !/^(magyar|tori|matek)\//.test(rel)) continue;
   if (/\.html?$/.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
   const buf = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
 }
@@ -116,4 +149,4 @@ fs.writeFileSync(path.join(OUT, 'sw.js'), sw.replace('/*__VERSION__*/', VERSION)
 console.log(`PWA: sw.js ${VERSION}, ${CORE.length} alapfájl (${(CORE.reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1048576).toFixed(1)} MB), ${files.length} kép/PDF offline csomagban (${(files.reduce((a, f) => a + f[1], 0) / 1048576).toFixed(1)} MB)`);
 
 const count = (d) => { let n = 0; for (const e of fs.readdirSync(d, { withFileTypes: true })) n += e.isDirectory() ? count(path.join(d, e.name)) : 1; return n; };
-console.log(`build/combined: ${count(OUT)} fájl (kezdőoldal + magyar/ + tori/); töri forrás: ${TSITE}`);
+console.log(`build/combined: ${count(OUT)} fájl (kezdőoldal + magyar/ + tori/ + matek/); töri forrás: ${TSITE}`);

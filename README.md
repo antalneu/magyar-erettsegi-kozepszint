@@ -2,7 +2,7 @@
 
 Önálló, egyfájlos tanulóoldal a középszintű magyar nyelv és irodalom érettségire: tananyag témakörönként, gyakorlás, hivatalos érettségi feladatsorok (2020–2026, mind a 14 középszintű sor, feladatonként témakörhöz és leckéhez sorolva, kidolgozott megoldással; a 2020–2023-as sorokból csak a ma is létező feladattípusok: szövegértés és egy mű értelmezése), szóbeli tételek kidolgozva, ábrákkal.
 
-Élő változat (közös oldal a történelemmel, a `gh-pages` ágról): https://antalneu.github.io/magyar-erettsegi-kozepszint/ – a magyar rész: https://antalneu.github.io/magyar-erettsegi-kozepszint/magyar/
+Élő változat (közös oldal a történelemmel és az emelt matekkal, a `gh-pages` ágról): https://antalneu.github.io/magyar-erettsegi-kozepszint/ – a magyar rész: https://antalneu.github.io/magyar-erettsegi-kozepszint/magyar/, a matek: https://antalneu.github.io/magyar-erettsegi-kozepszint/matek/
 
 Önálló, egyfájlos változat: https://claude.ai/artifact/7J9gxriKE8w5U1qp6MNSWD
 
@@ -36,26 +36,26 @@ node scripts/build.mjs      # -> build/site/index.html és build/erettsegi-kozep
 
 A füstteszthez (`scripts/smoke.mjs`) Playwright és Chrome szükséges.
 
-## Közös oldal (magyar + töri egy címen)
+## Közös oldal (magyar + töri + emelt matek egy címen)
 
-A `portal/index.html` a két tantárgy közös kezdőoldala; a `scripts/build-combined.mjs` egy webhellyé fűzi össze a két kész oldalt:
+A `portal/index.html` a három tantárgy közös kezdőoldala; a `scripts/build-combined.mjs` egy webhellyé fűzi össze a három kész oldalt. A matek oldal (`matek/`, lásd `matek/README.md`) kész HTML, külön build nem kell hozzá:
 
 ```bash
 node scripts/build.mjs                                   # magyar -> build/site
 (cd ../tori-erettsegi && python3 scripts/build.py)       # töri -> ../tori-erettsegi/dist/site
-node scripts/build-combined.mjs [töri dist/site mappa]   # -> build/combined/{index.html, magyar/, tori/}
+node scripts/build-combined.mjs [töri dist/site mappa]   # -> build/combined/{index.html, magyar/, tori/, matek/}
 ```
 
-A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a címen a másik tantárgyra visz, az „érettségi” felirat a közös kezdőoldalra. A kezdőoldal mindkét tantárgy böngészőben tárolt haladását mutatja. Az önálló buildek változatlanok.
+A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a címen a többi tantárgyra visz, az „érettségi” felirat a közös kezdőoldalra. A build ehhez minden tantárgyi oldalba beírja a `window.__SITE__ = { home, sibling, subjects }` objektumot; a `subjects` a három tantárgy (`k`: `m` magyar, `t` töri, `e` matek; `short`, `title`, `href`), a `sibling` a régi, kéttantárgyas változat kedvéért maradt. A kezdőoldal mindhárom tantárgy böngészőben tárolt haladását mutatja (matek: `emm.status`, `emm.steps`, `emm.lastlesson`), a témabeállítás (`erettsegi:theme`) közös. Az önálló buildek változatlanok.
 
 ### Telepíthető app (PWA)
 
 A közös oldal telefonra telepíthető (ikon a kezdőképernyőn), és internet nélkül is működik. A `build-combined.mjs` ehhez a következőket állítja elő:
 
-- `manifest.webmanifest`: név, ikonok (`assets/icons/`), gyorsindítók a tantárgyakhoz és a szóbeli tételekhez;
-- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval. Telepítéskor a három HTML-oldal és az ikonok töltődnek le (kb. 10 MB). A képek és a PDF-ek megnyitáskor kerülnek a tárba, vagy egyszerre, a kezdőoldal „Képek és feladatlapok letöltése” gombjával. Ami egy új kiadásban megváltozott, az automatikusan cserélődik;
+- `manifest.webmanifest`: név, ikonok (`assets/icons/`), gyorsindítók a tantárgyakhoz (a matekhoz is) és a szóbeli tételekhez;
+- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval. Telepítéskor a négy HTML-oldal (kezdőoldal, magyar, töri, matek) és az ikonok töltődnek le (kb. 14 MB). A képek és a PDF-ek megnyitáskor kerülnek a tárba, vagy egyszerre, a kezdőoldal „Képek és feladatlapok letöltése” gombjával. Ami egy új kiadásban megváltozott, az automatikusan cserélődik;
 - `offline-assets.json`: a képek és PDF-ek listája méretekkel;
-- `portal/pwa.js`: mindhárom oldalba beágyazva regisztrálja a service workert, és új kiadásnál „Új változat érhető el – Frissítés” értesítést mutat.
+- `portal/pwa.js`: mind a négy oldalba beágyazva regisztrálja a service workert, és új kiadásnál „Új változat érhető el – Frissítés” értesítést mutat.
 
 A kezdőoldal „Telepítsd a telefonodra” része mutatja az offline állapotot, Androidon telepítés gombot ad, iPhone-on lépésenkénti útmutatót. Beágyazott előnézetben (ahol a service worker nem fut) a nyilvános webcímre irányít.
 

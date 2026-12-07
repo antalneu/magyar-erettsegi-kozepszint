@@ -630,9 +630,12 @@ function navHTML(cur) {
   }).join('') + '</nav>';
 }
 var TOPNAV = [['', 'Kezdőlap'], ['tananyag', 'Tananyag'], ['gyakorlas', 'Gyakorlás'], ['erettsegi', 'Feladatok'], ['szobeli', 'Szóbeli']];
-/* Közös oldal (mindkét tantárgy egy címen): a build window.__SITE__-ot ad át; önállóan a másik tantárgy külön linken van */
+/* Közös oldal (a tantárgyak egy címen): a build window.__SITE__-ot ad át (home, subjects); önállóan a másik tantárgy külön linken van */
 var SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
 var SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/SXfVD1Dqa9eX6ZyD7LSEJ4', title: 'Történelem', short: 'Töri', attrs: SITE ? '' : ' target="_blank" rel="noopener"', arrow: SITE ? '' : ' ↗' };
+// a többi tantárgy (váltó, menü, lábléc): a közös oldalon mindhárom, önállóan csak a történelem
+var OTHERS = SITE && Array.isArray(SITE.subjects) && SITE.subjects.length ? SITE.subjects.filter(function (x) { return x && x.k !== 'm' && x.href; }) : [{ k: 't', short: 'Történelem', title: 'Történelem', href: SIBLING.url }];
+var SUBJ_ALL = SITE && Array.isArray(SITE.subjects) && SITE.subjects.length ? SITE.subjects : [{ k: 'm', short: 'Irodalom' }, OTHERS[0]];
 (function () { if (!SITE || !SITE.home) return; var b = document.querySelector('.topbar .brand'); if (b) { b.setAttribute('href', SITE.home); b.setAttribute('aria-label', 'érettségi – minden tantárgy'); } })();
 function bottomNavHTML(cur) {
   var items = [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['erettsegi', 'Feladatok', IC.exam]];
@@ -685,7 +688,7 @@ function render() {
   var tn = $('#topnav'); if (tn) tn.innerHTML = TOPNAV.map(function (n) { return '<a href="#/' + n[0] + '"' + (navSec === n[0] ? ' aria-current="page"' : '') + '>' + esc(n[1]) + '</a>'; }).join('');
   $('#drawer .panel').innerHTML = '<div class="dr-head"><span class="dr-k">Magyar nyelv és irodalom · középszint</span><button class="iconbtn" data-act="closenav" aria-label="Menü bezárása">' + ICON.close + '</button></div>' + navHTML(navSec) +
     (SITE && SITE.home ? '<a class="dr-x dr-home" href="' + esc(SITE.home) + '"><span class="dr-xk">érettségi</span><span class="dr-xt">Minden tantárgy</span><span class="dr-xa" aria-hidden="true">' + SV('grid') + '</span></a>' : '') +
-    '<a class="dr-x" href="' + SIBLING.url + '"' + SIBLING.attrs + '><span class="dr-xk">Másik tantárgy</span><span class="dr-xt">' + esc(SIBLING.title) + '</span><span class="dr-xa" aria-hidden="true">' + SV('arrow') + '</span></a>';
+    OTHERS.map(function (x) { return '<a class="dr-x" href="' + esc(x.href) + '"' + SIBLING.attrs + '><span class="dr-xk">Másik tantárgy</span><span class="dr-xt">' + esc(x.title) + '</span><span class="dr-xa" aria-hidden="true">' + SV('arrow') + '</span></a>'; }).join('');
   closeNav(true);
   ['#modal', '#lightbox', '#searchpanel'].forEach(function (id) { var d = $(id); if (d && d.open) { try { d.close(); } catch (e) { d.removeAttribute('open'); } } });
   var key = r.parts.join('/'), full = location.hash;
@@ -720,7 +723,7 @@ function errorPage(msg) {
   return '<h1>Hoppá, ez nem sikerült</h1><div class="notice bad" role="alert">' + esc(msg) + '</div><p>Lehet, hogy hibás vagy elavult linket nyitottál meg.</p><div class="btnrow"><a class="btn" href="#/">Vissza a kezdőlapra</a><a class="btn secondary" href="#/tananyag">Tananyag</a><a class="btn ghost" href="#/kereses">Keresés</a></div>';
 }
 function footer() {
-  return '<div class="footer"><nav class="foot-links" aria-label="Lábléc">' + (SITE && SITE.home ? '<a href="' + esc(SITE.home) + '">Minden tantárgy</a>' : '') + '<a href="' + SIBLING.url + '"' + SIBLING.attrs + '>Történelem' + SIBLING.arrow + '</a><a href="#/kereses">Keresés</a><a href="#/haladas">Haladás mentése</a><a href="#/vizsga">Vizsgastratégia</a></nav><p>Középszintű magyar nyelv és irodalom érettségi felkészítő. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek. A haladásod csak ebben a böngészőben tárolódik.</p><p>Az adatok összeállítva: ' + esc(D.meta.built) + '.</p></div>';
+  return '<div class="footer"><nav class="foot-links" aria-label="Lábléc">' + (SITE && SITE.home ? '<a href="' + esc(SITE.home) + '">Minden tantárgy</a>' : '') + OTHERS.map(function (x) { return '<a href="' + esc(x.href) + '"' + SIBLING.attrs + '>' + esc(x.title) + SIBLING.arrow + '</a>'; }).join('') + '<a href="#/kereses">Keresés</a><a href="#/haladas">Haladás mentése</a><a href="#/vizsga">Vizsgastratégia</a></nav><p>Középszintű magyar nyelv és irodalom érettségi felkészítő. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek. A haladásod csak ebben a böngészőben tárolódik.</p><p>Az adatok összeállítva: ' + esc(D.meta.built) + '.</p></div>';
 }
 
 /* ---------- Haladás-számítás ---------- */
@@ -840,7 +843,13 @@ function memoQuotes() {
   });
   return out;
 }
-function subjectSwitch() { return '<nav class="switch" aria-label="Tantárgy"><span aria-current="page"><i class="sd" aria-hidden="true"></i>Irodalom</span><a href="' + SIBLING.url + '"' + SIBLING.attrs + '><i class="sd alt" aria-hidden="true"></i>Történelem</a></nav>'; }
+var SD_CLASS = { m: 'sd', t: 'sd alt', e: 'sd e' };
+function subjectSwitch() {
+  return '<nav class="switch" aria-label="Tantárgy">' + SUBJ_ALL.map(function (x) {
+    var dot = '<i class="' + (SD_CLASS[x.k] || 'sd') + '" aria-hidden="true"></i>';
+    return x.k === 'm' ? '<span aria-current="page">' + dot + 'Irodalom</span>' : '<a href="' + esc(x.href) + '"' + SIBLING.attrs + '>' + dot + esc(x.short || x.title) + '</a>';
+  }).join('') + '</nav>';
+}
 function stepDots(id) { var x = lxNext(id); return '<span class="sr-only">' + x.n + ' / ' + x.C.length + ' fejezet kész</span><ol class="dots" aria-hidden="true">' + x.C.map(function (c) { return '<li class="' + (x.n && x.next && c.id === x.next.id ? 'cur' : x.seen.indexOf(c.id) >= 0 ? 'on' : '') + '" title="' + esc(c.t) + '"></li>'; }).join('') + '</ol>'; }
 function stageCard(l, label) {
   var p = lessonProg(l.id), t = T[l.topic];

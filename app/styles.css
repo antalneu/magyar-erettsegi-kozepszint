@@ -1026,6 +1026,9 @@ main.enter>*{animation:enter .6s var(--ease) both}
 .switch a:hover{color:var(--ink)}
 .switch .sd{width:6px;height:6px;border-radius:50%;background:var(--mark)}
 .switch .sd.alt{background:#46708a}
+.switch .sd.e{background:#6a55b5}
+:root[data-theme="dark"] .switch .sd.e{background:#a898e6}
+.switch{flex-wrap:wrap}
 
 /* „színpad”: halvány árnyalatú panel a folytatással */
 .stage{position:relative;margin:56px auto 0;max-width:1180px!important;border-radius:var(--r-l);overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,var(--tint2) 0%,var(--tint) 55%,color-mix(in srgb,var(--tint) 70%,var(--bg2)) 100%);padding:clamp(40px,7vw,96px) var(--margin);display:grid;place-items:center;isolation:isolate}
@@ -1267,6 +1270,7 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .topsearch input[type=search]:hover{background:var(--dock-hover)!important}
 .topsearch .i{left:12px!important}
 .dr-home{background:var(--bg2);margin-bottom:-28px}
+.dr-x:not(.dr-home)+.dr-x{margin-top:12px}
 /* egységes ikonok a töri oldallal */
 .tile{padding:24px}
 .tile strong{display:flex;align-items:center;gap:10px}
