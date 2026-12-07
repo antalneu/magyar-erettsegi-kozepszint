@@ -11,15 +11,29 @@ Egyetlen kész HTML-oldal (`index.html`) a hozzá tartozó képekkel és PDF-ekk
 
 ## Adatok és tárolás
 
-- Az adatok `window.*` globálisokban vannak a lap `<script>` blokkjaiban: `TOPICS`, `REQS`, `LESSONS`, `ENRICH`, `FIX`, `EXAMS`, `EXAM_SOL`, `EXAM_PAGES`, `VISUALS` és mások. A képletszedést a beágyazott KaTeX végzi (`window.MathRender`). A betűk (Literata, Source Sans 3; SIL OFL 1.1) a lapba vannak ágyazva, így hálózat nélkül is működik.
+- Az adatok `window.*` globálisokban vannak a lap `<script>` blokkjaiban: `TOPICS`, `REQS`, `LESSONS`, `ENRICH`, `FIX`, `EXAMS`, `EXAM_SOL`, `EXAM_PAGES`, `VISUALS` és mások. A képletszedést a beágyazott KaTeX végzi (`window.MathRender`). A betű (Geist, SIL OFL 1.1; latin és latin-ext részhalmaz) a lapba van ágyazva, így hálózat nélkül is működik.
 - A haladás a böngészőben tárolódik, `emm.` előtaggal: `status`, `steps`, `laststep`, `prob`, `cards`, `run`, `lastlesson`, `ftab`, `plan`, `theme`. A közös kezdőoldal az `emm.status`, `emm.steps` és `emm.lastlesson` kulcsokból számolja a matek haladását. Egy lecke akkor kész, ha mind a 7 lépés megvan, vagy az állapota „Gyakorlom” vagy „Tudom”.
 
 ## Kapcsolat a közös oldallal
 
-A lap a tantárgyi prototípusból készült, a tartalma változatlan. A közös kerethez a következőket kapta:
+A lap a tantárgyi prototípusból készült. A tartalma és a működése változatlan, a kinézete viszont ugyanaz, mint a magyar és a töri oldalé:
 
-- teljes HTML-dokumentum fejjel, ikonnal és villanásmentes témabeállítással. A közös `erettsegi:theme` beállítást követi, a sötét/világos váltó ezt is írja;
-- a fejlécben „Érettségi /” link a közös kezdőoldalra;
-- a főoldal tetején tantárgyváltó (Irodalom · Történelem · Matek), a láblécben a többi tantárgy linkje. Mindkettő a `window.__SITE__.subjects` listából készül, amelyet a build ad át. Önállóan megnyitva a nyilvános közös oldalra mutatnak.
+- **Fejléc:** sötét kapszula logóval, „Matek” felirattal, fő menüponttal (Kezdőlap, Tananyag, Gyakorlás, Feladatok, Képlettár), keresővel, témaváltóval és menügombbal. Az aktív menüpontot narancs pötty jelzi.
+- **Navigáció:** teljes képernyős menü három csoporttal (Tanulás, Saját, Vizsga) és a többi tantárgy linkjével. Telefonon alsó gyorssáv is van.
+- **Felület:** Geist betű, fekete szöveg, kis nagybetűs gombok, a közös színpaletta jelentésekkel:
+  - krém: „ezt tudnod kell” és haladás;
+  - homok: tanulási célok, megjegyzések;
+  - égszínkék: magyarázat, tipp;
+  - lila: önellenőrzés;
+  - rózsa: tipikus hibák;
+  - acél: előfeltételek.
+- **Tantárgyszín:** a matek saját színe az ibolya (`--subj`). Ez adja a háttér derengését és az ábrák (`.viz`, `.xf`, `.ex-svg`) kiemelőszínét. A gombok és a linkek, mint a másik két tantárgynál, feketék (sötét módban fehérek).
+- **Kezdőlap:** a magyar főoldal felépítését követi:
+  - bevezető tantárgyváltóval;
+  - „Következő lecke” kártya;
+  - Tanulási terv, Haladás és Tananyag szakasz;
+  - Kézikönyv;
+  - „A vizsga” sáv.
+- **Sötét mód:** a közös `erettsegi:theme` beállítást követi; a váltó ezt is írja.
 
-A keret kódja a lapban a „Közös oldal” megjegyzésű `<style>` és `<script>` blokk, valamint a `pageHome` elején a `window.ERETTSEGI_SWITCH` hívás.
+A közös réteg a lapban két helyen van: a „régi 600/700-as vastagságok helyett 500” megjegyzéssel kezdődő `<style>` blokkban és az `ERETTSEGI_SWITCH` függvényt tartalmazó `<script>` blokkban, amely a fejléc, a menü és az alsó sáv kódja. A tantárgyváltó és a lábléc tantárgylinkjei a `window.__SITE__.subjects` listából készülnek, ezt a build adja át. Önállóan megnyitva a lap a nyilvános közös oldalra mutat. A régi stílusszabályok a közös réteg alatt maradtak, a közös réteg ezeket írja felül.
