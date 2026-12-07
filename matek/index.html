@@ -2234,6 +2234,25 @@ main > .page > *:nth-child(2){animation-delay:.03s}main > .page > *:nth-child(3)
 .lxc h3.lx-sub-h{margin-top:36px}
 .lx-recall + .lx-note{margin-top:14px}
 .lxc .checkhow > .hlx > :first-child{margin-top:0}
+/* fogalmak és képletek: érthetőbben / példa / jó tudni (égszínkék: magyarázat) */
+.lx-fk dd > .mathblock:first-child{margin-top:0}
+.cx{margin:.75rem 0 0;padding:.7rem .9rem .75rem;border-radius:var(--r-m);background:var(--p-sky-soft);display:grid;gap:.55rem;grid-template-columns:minmax(0,1fr)}
+.cx-r{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.2rem .8rem;align-items:baseline;font-size:.9375rem;line-height:1.55}
+.cx-l{font-size:.6875rem;letter-spacing:.07em;text-transform:uppercase;color:var(--p-sky)}
+.cx-t > p,.cx-t > .prose > p{margin:0}
+.cx-t > p + p{margin-top:.35rem}
+.cx-t .mathblock{margin:.35rem 0}
+.cx-j{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.cx-j li{position:relative;padding-left:1.05rem}
+.cx-j li::before{content:"";position:absolute;left:.15rem;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--p-sky)}
+.cx-ref{margin:0;font-size:.875rem}
+.lx-fk .memo-row{margin-top:.55rem}
+@media (max-width:560px){.cx-r{grid-template-columns:minmax(0,1fr);gap:.15rem}}
+/* összefoglaló: képletek fejből (ugrólinkek) */
+.lx-fxl{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lx-fxl a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);text-decoration:none;font-size:.875rem}
+.lx-fxl a:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.fblocks > div{min-width:0}
 
 </style>
 </head>
@@ -13933,6 +13952,133 @@ window.EXAM_PAGES = {
   };
   Object.keys(ADD).forEach(k => { const v = Array.isArray(V[k]) ? V[k][0] : V[k]; if (v) Object.assign(v, ADD[k]); });
 
+  /* ---- új szemléltetések: monotonitás és korlátosság, konvexitás, szórás, feltételes valószínűség ---- */
+  const MSEQ = {
+    a: { t: "aₙ = n/(n + 1)", tex: "a_n=\\frac n{n+1}", f: n => n / (n + 1), lo: 0.5, loA: true, hi: 1, hiA: false, mono: "szigorúan növekvő",
+      txt: "Szigorúan nő, ezért az <strong>első tag (0,5) alsó korlát</strong> – sőt a legnagyobb alsó korlát, és a sorozat fel is veszi. A tagok egyre közelebb kerülnek az 1-hez, de nem érik el: az 1 a legkisebb felső korlát. Monoton és korlátos, ezért konvergens (határértéke 1)." },
+    b: { t: "aₙ = 1 + 3/n", tex: "a_n=1+\\frac3n", f: n => 1 + 3 / n, lo: 1, loA: false, hi: 4, hiA: true, mono: "szigorúan csökkenő",
+      txt: "Szigorúan csökken, ezért az <strong>első tag (4) felső korlát</strong> – a legkisebb felső korlát. Alulról az 1 korlátozza, amelyet sosem ér el. Monoton és korlátos, ezért konvergens (határértéke 1)." },
+    c: { t: "aₙ = √n", tex: "a_n=\\sqrt n", f: n => Math.sqrt(n), lo: 1, loA: true, hi: null, mono: "szigorúan növekvő",
+      txt: "Szigorúan nő, így az <strong>első tag (1) alsó korlát</strong>. Felülről viszont nem korlátos: bármilyen K számot választasz, elég nagy n-re √n > K (n > K² esetén). Ezért nem is konvergens." },
+    d: { t: "aₙ = (−1)ⁿ/n", tex: "a_n=\\frac{(-1)^n}n", f: n => (n % 2 ? -1 : 1) / n, lo: -1, loA: true, hi: 0.5, hiA: true, mono: "nem monoton (váltakozó előjelű)",
+      txt: "Nem monoton, ezért az első tag csak az egyik korlát: az alsó korlát a₁ = −1, a felső a második tag, a₂ = 0,5. Korlátos, és a tagok a 0-hoz tartanak (konvergens), pedig nem monoton – a monotonitás nem feltétele a konvergenciának." },
+    e: { t: "aₙ = (−1)ⁿ", tex: "a_n=(-1)^n", f: n => n % 2 ? -1 : 1, lo: -1, loA: true, hi: 1, hiA: true, mono: "nem monoton",
+      txt: "Korlátos (−1 ≤ aₙ ≤ 1), mégsem konvergens: a tagok két érték között ugrálnak. A korlátosság szükséges, de nem elégséges feltétele a konvergenciának." }
+  };
+  const MONO = {
+    title: "monotonitás és korlátosság: hol vannak a korlátok, és mikor az első tag az egyik közülük",
+    note: "Monoton sorozatnál az első tag mindig az egyik korlát: növekvőnél a legnagyobb alsó korlát, csökkenőnél a legkisebb felső korlát. A másik korlátot külön kell megkeresni – és lehet, hogy nincs is (√n). Monoton és korlátos sorozat mindig konvergens.",
+    legend: [["dot", "v-pt-sel", "az első tag (a₁)"], ["line", "v-bd", "korlát, amelyet a sorozat fel is vesz"], ["line", "v-bd-open", "korlát, amelyet nem ér el"], ["box", "v-fill", "a sáv, amelyben minden tag benne van"]],
+    mount(el) {
+      mountWith(el, id => selectCtl(id, "s", "Sorozat", Object.keys(MSEQ).map(k => [k, MSEQ[k].t]), "a") + slider(id + "-n", "ábrázolt tagok száma", 6, 30, 1, 15), (get, out) => {
+        const S = MSEQ[get("s")], M = get("n"); out("n", String(M));
+        const vals = []; for (let n = 1; n <= M; n++) vals.push(S.f(n));
+        const top = S.hi === null ? Math.max(...vals) : Math.max(S.hi, ...vals), bot = Math.min(S.lo, ...vals), R = (top - bot) || 1;
+        const lo = bot - R * 0.22, hi = top + R * 0.13, b = box(0, M + 1, lo, hi, 560, 340), sx = M > 15 ? 5 : 1, sy = niceStep(hi - lo);
+        let s = "", tx = "";
+        if (S.hi !== null) s += '<rect class="v-fill" x="0" y="' + b.py(S.hi).toFixed(1) + '" width="' + b.w + '" height="' + (b.py(S.lo) - b.py(S.hi)).toFixed(1) + '"/>';
+        else s += '<rect class="v-fill" x="0" y="0" width="' + b.w + '" height="' + b.py(S.lo).toFixed(1) + '"/>';
+        /* saját tengely: a vízszintes feliratok mindig alul, hogy a pontok ne takarják őket; a feliratok a vonalak fölé kerülnek */
+        for (let x = sx; x <= M; x += sx) { s += '<line class="v-grid" x1="' + b.px(x).toFixed(1) + '" y1="0" x2="' + b.px(x).toFixed(1) + '" y2="' + b.h + '"/>'; tx += '<text class="v-lbl" x="' + b.px(x).toFixed(1) + '" y="' + (b.h - 6) + '" text-anchor="middle">' + x + "</text>"; }
+        for (let y = Math.ceil(lo / sy) * sy; y <= hi + 1e-9; y += sy) { const py = b.py(y); if (py < 26 || py > b.h - 24) continue; s += '<line class="v-grid" x1="0" y1="' + py.toFixed(1) + '" x2="' + b.w + '" y2="' + py.toFixed(1) + '"/>'; tx += '<text class="v-lbl" x="4" y="' + (py + 5).toFixed(1) + '">' + fmt(y) + "</text>"; }
+        if (lo < 0 && hi > 0) s += '<line class="v-axis" x1="0" y1="' + b.py(0).toFixed(1) + '" x2="' + b.w + '" y2="' + b.py(0).toFixed(1) + '"/>';
+        s += seg(b, 0, S.lo, M + 1, S.lo, S.loA ? "v-bd" : "v-bd-open");
+        if (S.hi !== null) s += seg(b, 0, S.hi, M + 1, S.hi, S.hiA ? "v-bd" : "v-bd-open");
+        s += tx + '<text class="v-lbl v-axname" x="' + (b.w - 6) + '" y="' + (b.h - 26) + '" text-anchor="end">n</text><text class="v-lbl v-axname" x="40" y="18">aₙ</text>';
+        s += '<text class="v-lbl" x="' + (b.w / 2) + '" y="' + (b.py(S.lo) + 19).toFixed(1) + '" text-anchor="middle">alsó korlát: ' + fmt(S.lo) + "</text>";
+        if (S.hi !== null) s += '<text class="v-lbl" x="' + (b.w / 2) + '" y="' + (b.py(S.hi) - 8).toFixed(1) + '" text-anchor="middle">felső korlát: ' + fmt(S.hi) + "</text>";
+        vals.forEach((v, i) => { s += pt(b, i + 1, v, i ? "v-pt" : "v-pt-sel", i ? 4 : 6.5); });
+        s += '<text class="v-lbl v-big" x="' + (b.px(1) + 12).toFixed(1) + '" y="' + (b.py(vals[0]) + 25).toFixed(1) + '">a₁</text>';
+        return [svgWrap(s, 560, 340, "A sorozat első " + M + " tagja és a korlátai"),
+          "<strong>" + K(S.tex) + "</strong>, " + S.mono + ". " + S.txt];
+      });
+    }
+  };
+  V["sorozatok"] = [MONO].concat(V["sorozatok"]);
+
+  const CVX = {
+    x2: { t: "f(x) = x²", f: x => x * x, d: [-3, 3], bx: [-3.3, 3.3, -1, 9.6] },
+    sqrt: { t: "f(x) = √x", f: x => Math.sqrt(x), d: [0, 9], bx: [-0.6, 9.6, -0.6, 3.6] },
+    exp: { t: "f(x) = 2ˣ", f: x => Math.pow(2, x), d: [-3, 3], bx: [-3.3, 3.3, -0.6, 8.6] },
+    cub: { t: "f(x) = x³ − 3x", f: x => x * x * x - 3 * x, d: [-2.3, 2.3], bx: [-2.6, 2.6, -6, 6] }
+  };
+  const CONVEX = {
+    title: "konvexitás: hol halad a két pontot összekötő húr a grafikonhoz képest",
+    note: "Konvex függvénynél bármely két pontot összekötő húr a grafikon fölött halad (a grafikon „tál” alakú), konkávnál alatta. Ha a húr metszi a grafikont, a két végpont között vált a görbület – ott inflexiós pont van.",
+    legend: [["line", "v-curve", "a függvény grafikonja"], ["line", "v-acc", "húr"], ["box", "v-fill", "a húr és a grafikon közötti rész"]],
+    mount(el) {
+      mountWith(el, id => selectCtl(id, "f", "Függvény", Object.keys(CVX).map(k => [k, CVX[k].t]), "x2") + slider(id + "-p", "a húr bal végpontja", 0, 1, 0.01, 0.12) + slider(id + "-q", "a húr jobb végpontja", 0, 1, 0.01, 0.8), (get, out) => {
+        const F = CVX[get("f")], at = t => F.d[0] + (F.d[1] - F.d[0]) * t;
+        let x1 = at(get("p")), x2 = at(get("q")); if (x1 > x2) { const t = x1; x1 = x2; x2 = t; }
+        out("p", "x₁ = " + fmt(at(get("p")), 2)); out("q", "x₂ = " + fmt(at(get("q")), 2));
+        const b = box(F.bx[0], F.bx[1], F.bx[2], F.bx[3], 540, 380), y1 = F.f(x1), y2 = F.f(x2);
+        const ch = x => y1 + (y2 - y1) * (x - x1) / (x2 - x1);
+        let s = axes(b, 1) + curve(b, F.f, "v-curve", F.d[0], F.d[1]), verdict;
+        if (x2 - x1 < 0.05) verdict = "A két végpont túl közel van egymáshoz – húzd szét őket.";
+        else {
+          let poly = "", up = true, down = true;
+          for (let i = 0; i <= 80; i++) { const x = x1 + (x2 - x1) * i / 80, df = ch(x) - F.f(x); if (df < -1e-9) up = false; if (df > 1e-9) down = false; poly += b.px(x).toFixed(1) + "," + b.py(F.f(x)).toFixed(1) + " "; }
+          s += '<polygon class="v-fill" points="' + poly + b.px(x1).toFixed(1) + "," + b.py(y1).toFixed(1) + '"/>' + seg(b, x1, y1, x2, y2, "v-acc") + pt(b, x1, y1) + pt(b, x2, y2);
+          verdict = up ? "A húr a grafikon <strong>fölött</strong> halad, tehát a függvény az [" + fmt(x1) + "; " + fmt(x2) + "] intervallumon <strong>konvex</strong>."
+            : down ? "A húr a grafikon <strong>alatt</strong> halad, tehát a függvény az [" + fmt(x1) + "; " + fmt(x2) + "] intervallumon <strong>konkáv</strong>."
+            : "A húr <strong>metszi</strong> a grafikont: az [" + fmt(x1) + "; " + fmt(x2) + "] intervallumon a függvény se nem konvex, se nem konkáv – közben vált a görbület (inflexiós pont).";
+        }
+        return [svgWrap(s, 540, 380, "A függvény grafikonja és egy húrja"), "<strong>" + F.t + "</strong>. " + verdict];
+      });
+    }
+  };
+  V["fuggveny-jellemzes"] = [].concat(V["fuggveny-jellemzes"], CONVEX);
+
+  const SDEV = {
+    a: { t: "kevés kiugró adat", d: [-3, 0, 0, 0, 0, 0, 0, 3] },
+    b: { t: "egyenletesen szétszórt", d: [-3, -2, -1, 0, 0, 1, 2, 3] },
+    c: { t: "két csoport a széleken", d: [-3, -3, -3, -3, 3, 3, 3, 3] }
+  };
+  const SIGMA = {
+    title: "a szórás az átlagtól mért eltérések négyzetes közepe: minél távolabb vannak az adatok az átlagtól, annál nagyobb",
+    note: "A három adatsor átlaga (6) és terjedelme is ugyanaz, a szórásuk mégis más: a szórás minden adat eltérését figyelembe veszi. Ha minden eltérést ugyanannyiszorosára nyújtasz, a szórás is ennyiszeresére nő – az átlag közben nem változik.",
+    legend: [["dot", "v-pt", "adat"], ["line", "v-acc", "eltérés az átlagtól"], ["line", "v-curve2", "átlag"], ["box", "v-fill", "átlag ± szórás"]],
+    mount(el) {
+      mountWith(el, id => selectCtl(id, "d", "Adatsor", Object.keys(SDEV).map(k => [k, SDEV[k].t]), "b") + slider(id + "-k", "az eltérések nyújtása", 0, 1.5, 0.25, 1), (get, out) => {
+        const D = SDEV[get("d")], k = get("k"); out("k", fmt(k) + "×");
+        const xs = D.d.map(v => 6 + k * v), n = xs.length, mean = xs.reduce((a, v) => a + v, 0) / n;
+        const dev = xs.map(v => v - mean), sq = dev.reduce((a, v) => a + v * v, 0), sig = Math.sqrt(sq / n), mad = dev.reduce((a, v) => a + Math.abs(v), 0) / n;
+        const b = box(0, n + 1, 0, 12, 560, 330);
+        let s = '<rect class="v-fill" x="0" y="' + b.py(mean + sig).toFixed(1) + '" width="' + b.w + '" height="' + (b.py(mean - sig) - b.py(mean + sig)).toFixed(1) + '"/>' + axes2(b, 1, 2, ["adat", "érték"]) + seg(b, 0, mean, n + 1, mean, "v-curve2");
+        xs.forEach((v, i) => { if (Math.abs(v - mean) > 1e-9) s += seg(b, i + 1, mean, i + 1, v, "v-acc"); s += pt(b, i + 1, v); });
+        const f = v => fmt(v, 2);
+        return [svgWrap(s, 560, 330, "Az adatok, az átlag és az eltérések"),
+          "Adatok: " + xs.map(v => f(v)).join("; ") + ". Átlag: <strong>" + f(mean) + "</strong>. Eltérések: " + dev.map(v => f(v)).join("; ") + " (összegük mindig 0). Négyzetük összege " + f(sq) + ", ennek " + n + "-ed része " + f(sq / n) + ", ebből gyököt vonva a szórás <strong>σ = " + f(sig) + "</strong>. Átlagos abszolút eltérés: " + f(mad) + " (legfeljebb akkora, mint a szórás)."];
+      });
+    }
+  };
+  V["stat-mutatok"] = [].concat(V["stat-mutatok"], SIGMA);
+
+  const COND = {
+    title: "feltételes valószínűség területtel: a feltétel leszűkíti az eseményteret",
+    note: "A négyzet területe 1 (a teljes eseménytér). $P(A\\mid B)$-nél csak a bal oldali, $B$-hez tartozó sávot nézzük: annak mekkora részét tölti ki $A$. A bal alsó, kiemelt téglalap területe a szorzási szabály: $P(AB)=P(B)\\cdot P(A\\mid B)$. Ha a két sávban ugyanolyan magas az $A$ rész, az $A$ független $B$-től.",
+    legend: [["box", "v-upper", "B (a feltétel)"], ["box", "v-bar", "A és B együtt"], ["box", "v-lower", "A, de nem B"]],
+    mount(el) {
+      mountWith(el, id => slider(id + "-b", "P(B)", 0.1, 0.9, 0.05, 0.4) + slider(id + "-x", "P(A | B)", 0, 1, 0.05, 0.75) + slider(id + "-y", "P(A | nem B)", 0, 1, 0.05, 0.25), (get, out) => {
+        const pB = get("b"), pAB = get("x"), pAn = get("y");
+        out("b", fmt(pB)); out("x", fmt(pAB)); out("y", fmt(pAn));
+        const S = 290, X0 = 128, Y0 = 22, wB = S * pB, r = (x, y, w, h, c) => '<rect class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + Math.max(0, w).toFixed(1) + '" height="' + Math.max(0, h).toFixed(1) + '"/>';
+        const t = (x, y, txt, cls, a) => '<text class="' + (cls || "v-lbl") + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (a || "middle") + '">' + txt + "</text>";
+        let s = r(X0, Y0, S, S, "v-set") + r(X0, Y0, wB, S, "v-upper");
+        s += r(X0, Y0 + S * (1 - pAB), wB, S * pAB, "v-bar") + r(X0 + wB, Y0 + S * (1 - pAn), S - wB, S * pAn, "v-lower");
+        s += '<line class="v-axis" x1="' + (X0 + wB).toFixed(1) + '" y1="' + Y0 + '" x2="' + (X0 + wB).toFixed(1) + '" y2="' + (Y0 + S) + '"/>';
+        s += t(X0 + wB / 2, Y0 + S + 22, "B", "v-lbl v-big") + t(X0 + wB + (S - wB) / 2, Y0 + S + 22, "nem B", "v-lbl");
+        s += t(X0 + wB / 2, Y0 + S + 40, "szélesség " + fmt(pB)) + t(X0 + wB + (S - wB) / 2, Y0 + S + 40, "szélesség " + fmt(1 - pB, 2));
+        const t2 = (x, y, a, l1, l2) => '<text class="v-lbl" x="' + x.toFixed(1) + '" y="' + (y - 5).toFixed(1) + '" text-anchor="' + a + '"><tspan x="' + x.toFixed(1) + '">' + l1 + '</tspan><tspan x="' + x.toFixed(1) + '" dy="1.25em">' + l2 + "</tspan></text>";
+        s += t2(X0 - 10, Y0 + S * (1 - pAB / 2), "end", "P(A | B)", "= " + fmt(pAB)) + t2(X0 + S + 10, Y0 + S * (1 - pAn / 2), "start", "P(A | nem B)", "= " + fmt(pAn));
+        const PAB = pB * pAB, PA = PAB + (1 - pB) * pAn, f = v => fmt(v, 3);
+        const bayes = PA > 0 ? " Visszafelé: " + K("P(B\\mid A)=\\dfrac{P(AB)}{P(A)}") + " = " + f(PAB / PA) + " – ez általában nem egyenlő P(A | B)-vel." : "";
+        return [svgWrap(s, 560, 360, "Területmodell: a négyzet a teljes eseménytér, a bal sáv a B esemény"),
+          K("P(AB)=P(B)\\cdot P(A\\mid B)") + " = " + fmt(pB) + " · " + fmt(pAB) + " = <strong>" + f(PAB) + "</strong> (a bal alsó, kiemelt téglalap területe). Az A esemény teljes valószínűsége a két A rész összege: P(A) = " + f(PAB) + " + " + f((1 - pB) * pAn) + " = <strong>" + f(PA) + "</strong>." + bayes + (Math.abs(pAB - pAn) < 1e-9 ? " Most P(A | B) = P(A | nem B), tehát <strong>A és B független</strong>." : "")];
+      });
+    }
+  };
+  V["valoszinuseg"] = [].concat(V["valoszinuseg"], COND);
   /* ---- jelmagyarázat: a V[id].legend elemei az ábra alá kerülnek ---- */
   // elem: [típus, CSS-osztály, felirat]; típus: "line" (vonal), "box" (kitöltött terület), "dot" (pont)
   function legendHTML(items) {
@@ -14047,6 +14193,1901 @@ window.EXAM_PAGES = {
   window.addEventListener("hashchange", function () { closeNav(true); sync(); });
   sync();
 })();
+</script>
+<script>
+window.CONCEPT_PLUS = {
+"halmazok": {
+"Halmaz, elem": {
+"m": "Egy halmazt kizárólag az elemei határoznak meg: a felsorolás sorrendje és az ismétlés nem számít, így $\\{1;2;3\\}=\\{3;1;2\\}=\\{1;1;2;3\\}$.",
+"p": "„A magas emberek” nem halmaz, mert nem dönthető el egyértelműen, ki magas; „a 180 cm-nél magasabb emberek” viszont már halmaz.",
+"j": [
+"Egy halmaz eleme lehet halmaz is: $\\{\\{1\\};2\\}$-nek két eleme van, az $\\{1\\}$ halmaz és a $2$.",
+"Az $\\in$ elemre vonatkozik, a $\\subseteq$ részhalmazra: $1\\in\\{1;2\\}$, de $\\{1\\}\\subseteq\\{1;2\\}$."
+]
+},
+"Megadási módok": {
+"m": "Végtelen halmazt nem lehet felsorolni, ezért tulajdonsággal adjuk meg. A $\\mid$ jelet így olvasd: „azok az …, amelyekre igaz, hogy …”.",
+"p": "$\\{x\\in\\mathbb{Z}\\mid -2\\le x<2\\}=\\{-2;-1;0;1\\}$ – a $-2$ benne van, a $2$ nincs."
+},
+"Halmazok egyenlősége, részhalmaz": {
+"m": "A $\\subseteq$ jel olyan, mint a $\\le$: az egyenlőséget is megengedi; a $\\subset$ olyan, mint a $<$. Két halmaz pontosan akkor egyenlő, ha kölcsönösen részhalmazai egymásnak ($A\\subseteq B$ és $B\\subseteq A$) – egyenlőséget gyakran így bizonyítunk.",
+"p": "$\\{1;2\\}\\subset\\{1;2;3\\}$, de $\\{1;4\\}\\not\\subseteq\\{1;2;3\\}$, mert a $4$ kimarad.",
+"j": [
+"Miért részhalmaza $\\emptyset$ minden halmaznak? Mert nincs olyan eleme, amely ne lenne benne $B$-ben – a feltétel „üresen” teljesül.",
+"Egy $n$ elemű halmaznak $2^n$ részhalmaza van: minden elemről külön eldöntöd, beleveszed-e."
+]
+},
+"Véges és végtelen halmaz": {
+"j": [
+"Végtelen halmazok „méretét” a számosság hasonlítja össze – kiderül, hogy nem minden végtelen halmaz egyforma nagy."
+],
+"ref": "szamossag"
+},
+"Komplementer": {
+"m": "A komplementer mindig „valamihez képest” értendő: ugyanannak a halmaznak más alaphalmazban más a komplementere.",
+"p": "$A$ = a páros számok. Ha $H=\\{1;2;\\dots;10\\}$, akkor $\\overline A=\\{1;3;5;7;9\\}$; ha $H=\\mathbb{N}$, akkor $\\overline A$ az összes páratlan természetes szám.",
+"j": [
+"$\\overline{\\overline A}=A$, $\\ A\\cup\\overline A=H$, $\\ A\\cap\\overline A=\\emptyset$."
+]
+},
+"Unió, metszet, különbség": {
+"m": "Gondolj két átfedő körre: az unió a két kör együtt, a metszet a közös rész (a „lencse”), a különbség az egyik kör a lencse nélkül.",
+"p": "$A=\\{1;2;3;4\\}$, $B=\\{3;4;5\\}$: $A\\cup B=\\{1;2;3;4;5\\}$, $A\\cap B=\\{3;4\\}$, $A\\setminus B=\\{1;2\\}$, $B\\setminus A=\\{5\\}$.",
+"j": [
+"Az unió és a metszet felcserélhető, a különbség nem: általában $A\\setminus B\\ne B\\setminus A$.",
+"$A\\cap B\\subseteq A\\subseteq A\\cup B$ mindig igaz.",
+"Disztributivitás: $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$, és ugyanez a két jelet felcserélve is."
+]
+},
+"Ponthalmazok a koordináta-rendszerben": {
+"p": "$\\{(x;y)\\mid y\\ge x \\text{ és } x\\le 2\\}$: az $y=x$ egyenes fölötti zárt félsík és az $x=2$ egyenestől balra eső zárt félsík közös része – egy végtelen „ék”.",
+"j": [
+"Próbapont: egy pont pontosan akkor eleme a halmaznak, ha a koordinátáit behelyettesítve a feltétel igaz – így gyorsan ellenőrizheted, jó oldalt satíroztál-e."
+]
+},
+"de Morgan-azonosságok (emelt)": {
+"m": "A komplementer „megfordítja” a műveletet: az unióból metszet, a metszetből unió lesz. Ugyanez a logikában: „nem igaz, hogy $A$ és $B$” ugyanaz, mint „nem $A$ vagy nem $B$”.",
+"j": [
+"Venn-diagramon ellenőrizheted: satírozd be külön a bal és a jobb oldalt – ugyanazt a tartományt kapod."
+],
+"ref": "logika"
+},
+"Logikai szita": {
+"m": "Ha egyszerűen összeadod az elemszámokat, a metszetben lévő elemeket kétszer számolod – ezért egyszer le kell vonni őket. Három halmaznál a hármas metszet elemeit háromszor adtad hozzá és a páronkénti metszetekkel háromszor vontad le, így egyszer sem számoltad – ezért vissza kell adni.",
+"j": [
+"Ha az a kérdés, hány elem nincs egyik halmazban sem: $|H|-|A\\cup B|$.",
+"Feladatban a hármas metszetből indulj, és a Venn-diagramot belülről kifelé töltsd ki."
+]
+}
+},
+"szamossag": {
+"Kölcsönösen egyértelmű megfeleltetés (bijekció)": {
+"m": "Nem kell megszámolni, elég párba állítani: ha egy teremben minden széken pontosan egy ember ül, és senki sem áll, akkor ugyanannyi ember van, mint szék – számolás nélkül is tudjuk.",
+"p": "$\\mathbb{N}^+$ és a pozitív páros számok: az $n\\mapsto 2n$ párosításban ($1\\leftrightarrow2$, $2\\leftrightarrow4$, $3\\leftrightarrow6$, …) mindkét oldal minden eleme pontosan egyszer szerepel, tehát egyenlő számosságúak – pedig a páros számok csak egy részhalmazt alkotnak.",
+"j": [
+"Végtelen halmaz lehet egyenlő számosságú egy valódi részhalmazával – véges halmaznál ez lehetetlen."
+]
+},
+"Megszámlálhatóan végtelen halmaz – definíció": {
+"m": "A bizonyítás mindig ugyanaz: adj meg egy sorrendet (listát), és mutasd meg, hogy minden elem előbb-utóbb sorra kerül, és egyik sem ismétlődik.",
+"j": [
+"Megszámlálhatóan végtelen halmaz minden végtelen részhalmaza is megszámlálhatóan végtelen.",
+"Két megszámlálható halmaz uniója is megszámlálható: felváltva veszed az elemeiket – így látszik, hogy $\\mathbb{Z}$ is az."
+]
+},
+"Nem megszámlálhatóan végtelen": {
+"m": "Cantor ötlete: tegyük fel, hogy a $]0;1[$ számai felsorolhatók. Írjuk egymás alá a tizedestört alakjukat, és készítsünk egy új számot, amelynek $n$-edik jegye eltér az $n$-edik szám $n$-edik jegyétől (pl. ha az a jegy $5$, írjunk $4$-et, különben $5$-öt). Ez a szám mindegyik listaelemtől különbözik legalább egy jegyben, mégis $]0;1[$-beli – tehát a lista nem lehetett teljes.",
+"j": [
+"Ez indirekt bizonyítás: a „van teljes lista” feltevésből jutunk ellentmondásra.",
+"Mivel $\\mathbb{Q}$ megszámlálható, de $\\mathbb{R}$ nem, az irracionális számok „sokkal többen vannak”, mint a racionálisak."
+]
+}
+},
+"logika": {
+"Állítás (kijelentés)": {
+"m": "Kérdés, felszólítás vagy véleményt kifejező mondat nem állítás. Nyitott mondatból kétféleképp lesz állítás: ha a változó helyére konkrét értéket írunk ($5>3$ igaz), vagy ha kvantort teszünk elé („minden $x$-re $x>3$” hamis)."
+},
+"Tagadás (negáció)": {
+"m": "A tagadás nem az „ellenkező véglet”: „minden hattyú fehér” tagadása nem „egy hattyú sem fehér”, hanem „van olyan hattyú, amelyik nem fehér”.",
+"p": "„$x>3$” tagadása „$x\\le3$” – a határ (a $3$) a tagadásba kerül át.",
+"j": [
+"Kétszeres tagadás: $\\neg\\neg A$ ugyanaz, mint $A$."
+]
+},
+"Konjunkció („és”)": {
+"j": [
+"„$2<x<5$” valójában konjunkció: $x>2$ és $x<5$; a megoldáshalmaz a két feltétel halmazának metszete."
+]
+},
+"Diszjunkció (megengedő „vagy”)": {
+"p": "„A $6$ osztható $2$-vel vagy $3$-mal” igaz – pedig mindkét tagja teljesül.",
+"j": [
+"„$x<1$ vagy $x>4$”: a két intervallum uniója (egyenlőtlenségek megoldásánál gyakori)."
+]
+},
+"Kizáró vagy": {
+"p": "„Levest vagy desszertet kérsz?” – a hétköznapi „vagy” sokszor kizáró; a matematikában ezt külön jelezzük: „vagy …, vagy …, de nem mindkettő”."
+},
+"Implikáció („ha … akkor …”)": {
+"m": "Gondolj egy ígéretre: „Ha esik, viszem az esernyőt.” Csak akkor szegtem meg, ha esik, és nincs nálam esernyő. Ha nem esik, akármit csinálok, nem hazudtam – ezért hamis feltételnél az implikáció igaz.",
+"j": [
+"$A\\Rightarrow B$ egyenértékű a kontrapozíciójával, $\\neg B\\Rightarrow\\neg A$-val (ha nincs nálam esernyő, akkor nem esik). A megfordítás ($B\\Rightarrow A$) viszont nem egyenértékű vele!",
+"$A\\Rightarrow B$ egyenértékű $\\neg A\\vee B$-vel."
+]
+},
+"Ekvivalencia („akkor és csak akkor”)": {
+"m": "Két irányú implikáció: $A\\Leftrightarrow B$ ugyanaz, mint $(A\\Rightarrow B)\\wedge(B\\Rightarrow A)$. Bizonyításnál ezért mindkét irányt külön kell igazolni.",
+"p": "„Egy egész szám pontosan akkor páros, ha a négyzete páros” – mindkét irány igaz."
+},
+"Kvantorok": {
+"p": "„Minden prím páratlan” tagadása: „van olyan prím, amelyik páros” – ez igaz (a $2$), tehát az eredeti állítás hamis.",
+"j": [
+"Egy „minden” állítás cáfolatához elég egyetlen ellenpélda; egy „van olyan” állítás igazolásához elég egyetlen példa.",
+"A kvantorok sorrendje számít: „minden számhoz van nála nagyobb” igaz, „van olyan szám, amely mindegyiknél nagyobb” hamis."
+]
+}
+},
+"bizonyitas": {
+"Definíció, tétel, bizonyítás": {
+"j": [
+"A definíciót nem bizonyítjuk (megállapodás), a tételt igen. „Definíció szerint” csak arra mondható, ami a definícióban áll."
+]
+},
+"Megfordítás": {
+"m": "A tétel és a megfordítása két külön állítás: az egyik igazságából semmi sem következik a másikra. Ha mindkettő igaz, egyetlen „akkor és csak akkor” tételként mondhatod ki.",
+"p": "„Ha egy szám 4-re végződik, akkor páros” igaz; a megfordítása („ha egy szám páros, akkor 4-re végződik”) hamis – ellenpélda: $6$."
+},
+"Szükséges és elégséges feltétel (emelt)": {
+"m": "Elégséges = „ennyi már elég hozzá”; szükséges = „enélkül biztosan nem megy”. Ha $6\\mid n$, akkor $3\\mid n$: a $6$-tal való oszthatóság elégséges a $3$-mal való oszthatósághoz, a $3$-mal való oszthatóság pedig szükséges a $6$-tal való oszthatósághoz (de nem elégséges: a $9$ osztható $3$-mal, $6$-tal nem).",
+"j": [
+"„Szükséges vagy elégséges feltétele-e $B$ az $A$-nak?” – írd fel mindkét irányú implikációt, és döntsd el, melyik igaz."
+]
+},
+"Direkt bizonyítás": {
+"p": "Két páratlan szám összege páros: $(2k+1)+(2m+1)=2(k+m+1)$."
+},
+"Indirekt bizonyítás": {
+"m": "Akkor érdemes, ha az állítás „nem létezik”, „nem lehet”, „végtelen sok” típusú – ilyenkor a tagadása egy kézzelfogható feltevést ad, amellyel számolni lehet.",
+"p": "$\\sqrt2$ irracionális: tegyük fel, hogy $\\sqrt2=\\frac pq$ egyszerűsíthetetlen tört. Ekkor $p^2=2q^2$, így $p$ páros, $p=2r$; ebből $q^2=2r^2$, tehát $q$ is páros – ellentmondás, hiszen a tört egyszerűsíthetetlen volt.",
+"j": [
+"Az első mondatot pontosan írd le: mit teszel fel (az állítás tagadását – kvantoros állításnál a tagadás szabályai szerint)."
+]
+},
+"Skatulyaelv": {
+"m": "A lényeg a skatulyák ügyes megválasztása: a „tárgyakat” és a „skatulyákat” a feladat ritkán mondja ki, neked kell kitalálni őket (maradékok, fokszámok, hónapok…).",
+"p": "13 ember közül biztosan van kettő, aki ugyanabban a hónapban született (13 tárgy, 12 skatulya). Bármely 6 egész szám között van kettő, amelyek különbsége osztható 5-tel (5-féle maradék lehet).",
+"j": [
+"Az elv csak azt mondja ki, hogy létezik ilyen skatulya – azt nem, hogy melyik az."
+]
+},
+"Teljes indukció": {
+"m": "Dominóelv: ha az első dominó eldől, és bármelyik dominó eldőlése magával rántja a következőt, akkor mind eldől. A kezdőlépés az első lökés, az indukciós lépés a dominók egymásra hatása.",
+"p": "$1+2+\\dots+n=\\frac{n(n+1)}2$. Kezdőlépés: $n=1$-re $1=1$. Lépés: ha $1+\\dots+k=\\frac{k(k+1)}2$, akkor $1+\\dots+k+(k+1)=\\frac{k(k+1)}2+(k+1)=\\frac{(k+1)(k+2)}2$, ami éppen az állítás $n=k+1$-re.",
+"j": [
+"A kezdőlépés nem hagyható el: az indukciós lépés hamis állításra is működhet (pl. „$n=n+1$”-ből „$n+1=n+2$” következik).",
+"Nem muszáj $1$-től kezdeni: ha az állítás $n\\ge4$-re szól, a kezdőlépés $n=4$."
+]
+}
+},
+"kombinatorika": {
+"Ismétlés nélküli permutáció": {
+"m": "Az első helyre $n$ elem közül választhatsz, a másodikra már csak $n-1$ közül, és így tovább – a lehetőségek összeszorzódnak (szorzási szabály).",
+"j": [
+"$0!=1$, mert $0$ elemet pontosan egyféleképpen lehet sorba rakni; ezzel a megállapodással a képletek $k=0$-ra és $k=n$-re is működnek.",
+"Kerek asztalnál (ha csak az számít, ki kinek a szomszédja) $(n-1)!$ az ültetések száma: egy embert rögzítünk, a többieket hozzá képest rakjuk sorba."
+]
+},
+"Ismétléses permutáció": {
+"m": "Tegyél úgy, mintha minden elem különböző lenne: ez $n!$ sorrend. Csakhogy egy egyforma csoport elemeit egymás között felcserélve ugyanazt a sorrendet kapod, tehát minden sorrendet $k_1!\\,k_2!\\cdots k_r!$-szor számoltál – ezért osztunk.",
+"j": [
+"Ilyen az is, amikor rácson csak jobbra és felfelé lépve jutsz el egyik sarokból a szemköztibe: 3 jobbra és 2 felfelé lépésnél $\\frac{5!}{3!\\,2!}=10$ útvonal van."
+]
+},
+"Ismétlés nélküli variáció": {
+"m": "Ugyanaz a szorzási szabály, mint a permutációnál, csak $k$ hely után megállsz: $n\\cdot(n-1)\\cdots(n-k+1)$ – ez éppen $k$ tényező.",
+"j": [
+"$k=n$ esetén permutációt kapsz: $V_n^n=n!$."
+]
+},
+"Ismétléses variáció": {
+"m": "Minden helyre egymástól függetlenül választasz $n$ lehetőség közül, és $k$ hely van: $n\\cdot n\\cdots n=n^k$.",
+"j": [
+"Az alap az, amiből választasz, a kitevő a helyek száma: $n$ betűből $k$ hosszú szó $n^k$-féle, nem $k^n$."
+]
+},
+"Ismétlés nélküli kombináció": {
+"m": "Válaszd ki a $k$ elemet sorrenddel ($V_n^k$-féleképpen), majd vedd figyelembe, hogy ugyanazt a $k$ elemet $k!$-féle sorrendben választhattad – így $\\binom nk=\\frac{V_n^k}{k!}$.",
+"j": [
+"Gyors számolás: $\\binom{10}3=\\frac{10\\cdot9\\cdot8}{3\\cdot2\\cdot1}=120$ – a számlálóban $k$ tényező lefelé, a nevezőben $k!$.",
+"Döntő kérdés: ha a kiválasztottak egyenrangúak (csapat, bizottság, lottószámok), kombináció; ha szerepük vagy sorrendjük van (elnök és titkár, helyezések), variáció."
+]
+},
+"Komplementer-módszer": {
+"p": "Hány 4 jegyű PIN-kódban van legalább egy 7-es? Összesen $10^4$ kód van, ebből $9^4$-ben nincs 7-es; tehát $10\\,000-6561=3439$.",
+"j": [
+"A „legalább egy”, „legalább kettő” típusú kérdéseknél gondolj először erre."
+]
+}
+},
+"binomialis-tetel": {
+"Binomiális tétel": {
+"m": "Ha $(a+b)^n$-t $n$ tényezős szorzatként bontod ki, minden tagot úgy kapsz, hogy mindegyik zárójelből vagy $a$-t, vagy $b$-t választasz. Az $a^{n-k}b^k$ tag annyiszor jön ki, ahányféleképpen kiválasztható az a $k$ zárójel, amelyből $b$-t veszel – ez $\\binom nk$.",
+"j": [
+"Minden tagban a kitevők összege $n$; $a$ kitevője lépésenként csökken, $b$-é nő. A kifejtésnek $n+1$ tagja van.",
+"$(a-b)^n$ esetén a tagok előjele váltakozik ($b$ helyére $-b$ kerül)."
+]
+},
+"A $(k+1)$-edik tag": {
+"p": "$(x+2)^6$ 3. tagja ($k=2$): $\\binom62x^4\\cdot2^2=15\\cdot4\\,x^4=60x^4$.",
+"j": [
+"Ha egy adott hatvány (pl. $x^4$) együtthatóját keresed, írd fel az általános tagot, és a kitevőből határozd meg $k$-t."
+]
+},
+"Pascal-háromszög": {
+"m": "Az $n$-edik sor számai éppen $(a+b)^n$ együtthatói: $1$; $1\\ 1$; $1\\ 2\\ 1$; $1\\ 3\\ 3\\ 1$; $1\\ 4\\ 6\\ 4\\ 1$; … Így kis $n$-re képlet nélkül is felírhatod a kifejtést."
+},
+"Tulajdonságok": {
+"m": "Mindegyik mögött kombinatorikai ok van. Szimmetria: $k$ elem kiválasztása ugyanaz, mint a kimaradó $n-k$ elem kiválasztása. Sorösszeg: egy $n$ elemű halmaznak $2^n$ részhalmaza van (minden elem benne van vagy nincs), és $\\binom nk$ közülük a $k$ eleműek. Összegzés: jelöljünk ki egy elemet az $n+1$ közül – a $k+1$ elemű részhalmazok vagy tartalmazzák ($\\binom nk$ ilyen van), vagy nem ($\\binom n{k+1}$).",
+"j": [
+"A sorösszeg a tétel $(1+1)^n=2^n$, a váltakozó összeg az $(1-1)^n=0$ esete."
+]
+}
+},
+"grafok": {
+"Gráf, pont, él, fokszám": {
+"p": "Egy osztály barátságai: a tanulók a pontok, két tanuló között él van, ha barátok; egy tanuló fokszáma a barátai száma.",
+"j": [
+"A gráfot nem a rajz határozza meg, hanem az, hogy mely pontok között van él – ugyanaz a gráf sokféleképpen lerajzolható."
+]
+},
+"Hurokél, többszörös él, egyszerű gráf": {
+"j": [
+"Egyszerű $n$ pontú gráfban egy pont fokszáma legfeljebb $n-1$."
+]
+},
+"Séta, körséta, út, kör": {
+"m": "A séta a legmegengedőbb (pont és él is ismétlődhet), az út a legszigorúbb (pont sem ismétlődhet). A kör „zárt út”: visszaérsz a kiindulópontba, de közben egyetlen pontot sem érintesz kétszer.",
+"p": "Az $A$–$B$–$C$–$A$–$D$ bejárás séta, de nem út ($A$ kétszer szerepel); az $A$–$B$–$C$–$D$ út; az $A$–$B$–$C$–$A$ kör."
+},
+"Összefüggő gráf": {
+"m": "Szemléletesen: a gráf „egy darabból áll”. Ha nem összefüggő, részekre (komponensekre) esik, amelyek között nincs él.",
+"j": [
+"Egy $n$ pontú összefüggő gráfnak legalább $n-1$ éle van."
+]
+},
+"Teljes gráf": {
+"m": "Minden pont mindegyik másikkal össze van kötve, tehát minden pont foka $n-1$. A fokszámok összege $n(n-1)$, és mivel így minden élt kétszer számoltunk, az élszám $\\frac{n(n-1)}2$.",
+"p": "Egy 10 fős társaságban mindenki mindenkivel kezet fog: $\\binom{10}2=45$ kézfogás."
+},
+"Fa": {
+"m": "A fa a „legtakarékosabb” összefüggő gráf: bármely élét elhagyva szétesik, bármely új élt hozzávéve kör keletkezik. Bármely két pontja között pontosan egy út vezet.",
+"j": [
+"Minden legalább 2 pontú fának van legalább két elsőfokú pontja (levele).",
+"Ha egy összefüggő gráfnak $n$ pontja és $n-1$ éle van, akkor fa."
+]
+},
+"Komplementer gráf": {
+"m": "Ha $G$-nek $n$ pontja és $e$ éle van, komplementerének $\\binom n2-e$ éle van, és egy $d$ fokú pont foka a komplementerben $n-1-d$.",
+"p": "Egy 5 pontú, 4 élű gráf komplementerének $10-4=6$ éle van."
+},
+"Izomorf gráfok": {
+"m": "Két izomorf gráf ugyanaz a gráf, csak másképp lerajzolva. Izomorfiához szükséges (de nem elégséges), hogy egyezzen a pontok és az élek száma, valamint a fokszámok sorozata.",
+"j": [
+"Ha a fokszámsorozat eltér, a gráfok biztosan nem izomorfak – ez a leggyorsabb cáfolat."
+]
+},
+"Fokszámösszeg tétele": {
+"m": "Minden élnek két vége van, és mindkét vég egy-egy pont fokszámába számít bele – így a fokszámok összeadásakor minden élt pontosan kétszer számolunk.",
+"j": [
+"Ezért nincs olyan gráf, amelynek fokszámai $3;3;2;1$: az összeg $9$, páratlan.",
+"Egyszerű gráfban mindig van két azonos fokú pont (skatulyaelv: a $0$ és az $n-1$ fok nem fordulhat elő egyszerre)."
+]
+}
+},
+"arany-szazalek": {
+"Műveleti azonosságok": {
+"p": "$25\\cdot37\\cdot4=(25\\cdot4)\\cdot37=3700$; $98\\cdot7=(100-2)\\cdot7=686$.",
+"j": [
+"A kivonás és az osztás nem felcserélhető és nem csoportosítható: $8-(3-1)\\ne(8-3)-1$."
+]
+},
+"Egyenes arányosság": {
+"m": "Ha az egyik mennyiség kétszeresére (háromszorosára…) nő, a másik is kétszeresére (háromszorosára…) nő. A $k$ azt mutatja meg, mennyi $y$ jut egységnyi $x$-re (pl. az egységár).",
+"j": [
+"Nem elég, hogy „mindkettő nő”: $y=x+5$ esetén mindkettő nő, mégsem egyenesen arányosak (a grafikon nem megy át az origón)."
+]
+},
+"Fordított arányosság": {
+"m": "Ha az egyik mennyiség kétszeresére nő, a másik a felére csökken. Tipikus helyzet: ugyanazt a munkát több munkás rövidebb idő alatt végzi el – itt $k$ az összes munka."
+},
+"Százalék": {
+"m": "A $p\\%$ azt jelenti: „az alap $p$ századrésze”. Mindig tisztázd, mihez viszonyítasz – az alap az a mennyiség, amely a $100\\%$.",
+"p": "Ha 24 fő a létszám $30\\%$-a, akkor az alap $A=\\frac{24}{0{,}3}=80$ fő.",
+"j": [
+"Egy szám $p\\%$-a ugyanannyi, mint $p$-nek a szám-százaléka: az $50$ $8\\%$-a $=$ a $8$ $50\\%$-a $=4$."
+]
+},
+"Változás szorzóval": {
+"m": "A szorzó azt mondja meg, hányszorosára változik a mennyiség: $20\\%$-os emelés után az eredeti $120\\%$-a lesz, ez $1{,}2$-szeres.",
+"p": "$20\\%$-os emelés, majd $20\\%$-os csökkentés: $1{,}2\\cdot0{,}8=0{,}96$, tehát összességében $4\\%$-os csökkenés – nem kapod vissza az eredeti árat!",
+"j": [
+"Visszafelé osztunk: ha az emelés utáni ár $6000$ Ft és az emelés $20\\%$ volt, az eredeti ár $\\frac{6000}{1{,}2}=5000$ Ft (és nem $6000\\cdot0{,}8$)."
+]
+},
+"Százalékpont": {
+"p": "Ha egy párt támogatottsága $20\\%$-ról $30\\%$-ra nő, az $10$ százalékpontos, de $50\\%$-os növekedés.",
+"j": [
+"A százalékpont kivonással, a százalékos változás osztással (a régi értékhez viszonyítva) jön ki."
+]
+}
+},
+"oszthatosag": {
+"Osztó, többszörös": {
+"m": "Az $a\\mid b$ egy állítás (igaz vagy hamis), nem művelet: $3\\mid12$ igaz, a $\\frac{12}3$ viszont egy szám.",
+"j": [
+"Minden egész osztója a $0$-nak ($0=0\\cdot a$), de a $0$ csak a $0$-nak osztója.",
+"Ha $a\\mid b$ és $a\\mid c$, akkor $a\\mid b+c$ és $a\\mid b-c$ – bizonyításoknál ezt használod a legtöbbször."
+]
+},
+"Prímszám, összetett szám": {
+"m": "Az $1$-et azért nem tekintjük prímnek, mert akkor a prímtényezős felbontás nem lenne egyértelmű: $6=2\\cdot3=1\\cdot2\\cdot3=1\\cdot1\\cdot2\\cdot3=\\dots$",
+"j": [
+"Elég a $\\sqrt n$-nél nem nagyobb prímekkel kipróbálni, hogy $n$ osztható-e velük: ha egyikkel sem, akkor $n$ prím. Pl. $97$ nem osztható $2$-vel, $3$-mal, $5$-tel, $7$-tel, tehát prím.",
+"A $2$ az egyetlen páros prím."
+]
+},
+"Számelmélet alaptétele (emelt)": {
+"m": "Az „egyértelmű” a lényeg: akárhogyan bontod tényezőkre, ugyanazokat a prímeket kapod ugyanannyiszor. Ezért lehet a prímtényezős alakból leolvasni az osztókat, az lnko-t és az lkkt-t.",
+"p": "$84=2^2\\cdot3\\cdot7$ – akár a $4\\cdot21$, akár a $6\\cdot14$ szorzatból indulsz."
+},
+"Legnagyobb közös osztó, legkisebb közös többszörös": {
+"m": "A közös osztóban egy prím csak annyiszor lehet, ahányszor mindkét számban megvan – ezért a kisebbik kitevő. A közös többszörösben minden prímnek annyiszor kell szerepelnie, hogy mindkét számot „lefedje” – ezért a nagyobbik kitevő.",
+"p": "$72=2^3\\cdot3^2$, $60=2^2\\cdot3\\cdot5$: $(72;60)=2^2\\cdot3=12$, $[72;60]=2^3\\cdot3^2\\cdot5=360$.",
+"j": [
+"Prímtényezők nélkül is megy: $(a;b)=(b;a-b)$, tehát a nagyobbikból a kisebbiket ismételten levonva (euklideszi algoritmus) is eljutsz az lnko-hoz."
+]
+},
+"Relatív prímek": {
+"m": "A relatív prím a két számra együtt vonatkozik, egyiknek sem kell prímnek lennie: $8=2^3$ és $15=3\\cdot5$ nem prímek, de nincs közös prímtényezőjük.",
+"j": [
+"Miért kell a relatív prím feltétel? $4\\mid12$ és $6\\mid12$, mégis $24\\nmid12$ – mert $4$ és $6$ nem relatív prímek. Ezért a $12$-vel való oszthatóságot $3\\cdot4$-re bontva vizsgáljuk, nem $2\\cdot6$-ra.",
+"Két szomszédos egész szám mindig relatív prím."
+]
+},
+"Oszthatósági szabályok": {
+"m": "Az ok a helyiértékekben van: a $10$ osztható $2$-vel és $5$-tel, ezért csak az utolsó jegy számít; a $100$ osztható $4$-gyel, ezért az utolsó két jegy. A $10$, $100$, $1000$, … mind $1$ maradékot ad $9$-cel (és $3$-mal) osztva, ezért a szám ugyanannyi maradékot ad, mint a számjegyösszege.",
+"j": [
+"A $9$-es szabály a maradékot is megadja: $5824$ jegyeinek összege $19$, ez $9$-cel osztva $1$ maradékot ad, tehát $5824$ is.",
+"$11$-gyel: a jegyek jobbról vett váltakozó összege ($+,-,+,\\dots$) osztható $11$-gyel. Pl. $918\\,082$: $2-8+0-8+1-9=-22$, tehát osztható."
+]
+},
+"Pozitív osztók száma (emelt)": {
+"j": [
+"Egy szám osztóinak száma pontosan akkor páratlan, ha négyzetszám: az osztók párba állíthatók ($d\\leftrightarrow\\frac nd$), és csak $\\sqrt n$-nek nincs párja."
+]
+}
+},
+"szamrendszerek": {
+"Helyiértékes írásmód": {
+"m": "A 10-es rendszerben megszoktad, hogy $10$ egyes $=1$ tízes. $n$ alapban $n$ darab egységből lesz egy következő helyiérték – ezért nem lehet $n$ vagy annál nagyobb számjegy.",
+"j": [
+"$10$-nél nagyobb alapnál betűket használunk: a 16-os rendszerben $A=10,\\dots,F=15$.",
+"$n$ alapban egy szám pontosan akkor osztható $n$-nel, ha az utolsó jegye $0$ – ahogy 10-esben a 10-zel."
+]
+},
+"Átváltás 10-esbe": {
+"j": [
+"Gyorsabban (Horner-módszer): balról haladva az eddigi eredményt szorozd $n$-nel, és add hozzá a következő jegyet. $2304_5$: $2\\to2\\cdot5+3=13\\to13\\cdot5+0=65\\to65\\cdot5+4=329$."
+]
+},
+"Átváltás $n$ alapúba": {
+"m": "Az első maradék az utolsó jegy (az egyesek helye), mert az első osztás azt mutatja meg, mennyi „marad ki” a teljes $n$-esekből – ezért kell alulról felfelé olvasni.",
+"p": "$45$ kettes számrendszerbe: $45:2=22$, maradék $1$; $22:2=11$, m. $0$; $11:2=5$, m. $1$; $5:2=2$, m. $1$; $2:2=1$, m. $0$; $1:2=0$, m. $1$. Alulról felfelé: $45=101101_2$."
+},
+"Összeadás, kivonás $n$ alapban": {
+"p": "$34_5+23_5$: egyesek: $4+3=7=1\\cdot5+2$ → leírod a $2$-t, viszel $1$-et; ötösök: $3+2+1=6=1\\cdot5+1$ → leírod az $1$-et, viszel $1$-et. Eredmény: $112_5$ (ellenőrzés: $19+13=32=25+5+2$)."
+}
+},
+"szamhalmazok": {
+"Számhalmazok": {
+"m": "Minden bővítés egy műveletet tesz korlátlanul elvégezhetővé: $\\mathbb{N}$-ben nem mindig lehet kivonni → $\\mathbb{Z}$; $\\mathbb{Z}$-ben nem mindig lehet osztani → $\\mathbb{Q}$; $\\mathbb{Q}$-ból hiányzik pl. $\\sqrt2$ és $\\pi$ → $\\mathbb{R}$.",
+"j": [
+"Egy szám több halmazba is beletartozik: a $-3$ egész, racionális és valós is."
+]
+},
+"Racionális szám": {
+"m": "Miért szakaszos a tizedestört? Írásbeli osztásnál $q$-val osztva csak $0,1,\\dots,q-1$ maradék lehet, ezért legfeljebb $q$ lépés után egy maradék megismétlődik – onnantól a jegyek is ismétlődnek.",
+"p": "$x=0{,}3636\\dots$ esetén $100x-x=36$, tehát $x=\\frac{36}{99}=\\frac4{11}$.",
+"j": [
+"Egy racionális számnak végtelen sok tört alakja van ($\\frac12=\\frac24=\\frac36$), de csak egy egyszerűsíthetetlen (pozitív nevezővel)."
+]
+},
+"Irracionális szám": {
+"j": [
+"Racionális és irracionális szám összege mindig irracionális: ha $r+i=s$ racionális lenne, akkor $i=s-r$ is az lenne."
+]
+},
+"Mikor irracionális $\\sqrt n$? (emelt)": {
+"p": "$\\sqrt{49}=7$ racionális; $\\sqrt{50}=5\\sqrt2$ irracionális, mert $50$ nem négyzetszám.",
+"j": [
+"A bizonyítás ugyanaz, mint $\\sqrt2$-nél, a prímtényezős felbontással: egy négyzetszámban minden prím kitevője páros."
+]
+},
+"Műveletekre zártság (emelt)": {
+"j": [
+"$\\mathbb{Z}$ zárt az összeadásra, a kivonásra és a szorzásra, de az osztásra nem ($1:2\\notin\\mathbb{Z}$)."
+]
+},
+"Intervallumok": {
+"m": "Számegyenesen a hozzátartozó végpontot tömör pöttyel, a kimaradót üres karikával jelöljük.",
+"j": [
+"A $\\infty$ nem szám, így nem lehet „benne” az intervallumban – ezért a végtelennél mindig nyílt a zárójel."
+]
+},
+"Abszolútérték": {
+"m": "Az abszolútérték „leveszi az előjelet”. A definíció $|a|=-a$ ága negatív $a$-ra pozitív számot ad: $|-5|=-(-5)=5$. Betűs kifejezésnél ezért mindig a belső kifejezés előjelét kell vizsgálni.",
+"p": "$|x-3|=2$: azok a számok, amelyek a $3$-tól $2$ távolságra vannak, tehát $x=1$ vagy $x=5$.",
+"j": [
+"$|ab|=|a|\\cdot|b|$, de összegre csak egyenlőtlenség igaz: $|a+b|\\le|a|+|b|$ (háromszög-egyenlőtlenség)."
+]
+},
+"Normálalak": {
+"m": "A kitevő megmondja, hány helyiértékkel kell a tizedesvesszőt jobbra (pozitív $k$) vagy balra (negatív $k$) tolni.",
+"j": [
+"Szorzásnál a mantisszák összeszorzódnak, a kitevők összeadódnak: $(3\\cdot10^4)\\cdot(5\\cdot10^{-7})=15\\cdot10^{-3}=1{,}5\\cdot10^{-2}$ – a végén igazítsd vissza normálalakra."
+]
+}
+},
+"hatvany-gyok": {
+"Pozitív egész kitevő": {
+"j": [
+"$(-2)^4=16$, de $-2^4=-16$: zárójel nélkül előbb hatványozunk, csak utána jön az előjel.",
+"Negatív szám páros kitevőjű hatványa pozitív, páratlan kitevőjűé negatív."
+]
+},
+"Permanencia elv (emelt)": {
+"m": "Miért $a^0=1$? Az $\\frac{a^n}{a^m}=a^{n-m}$ azonosságnak $m=n$-re is érvényesnek kell maradnia: $\\frac{a^n}{a^n}=1$, tehát $a^0$ csak $1$ lehet. Ugyanígy $\\frac{a^0}{a^n}=a^{-n}$ adja, hogy $a^{-n}=\\frac1{a^n}$, és $\\left(a^{\\frac1q}\\right)^q=a$ adja, hogy $a^{\\frac1q}=\\sqrt[q]a$.",
+"j": [
+"Törtkitevőnél azért kell $a>0$, mert pl. $(-8)^{\\frac13}=-2$ lenne, de $(-8)^{\\frac26}=\\sqrt[6]{64}=2$ – pedig $\\frac13=\\frac26$."
+]
+},
+"Hatványozás azonosságai": {
+"m": "Mindegyik a definícióból „kiszámolható”: $a^2\\cdot a^3=(a\\cdot a)\\cdot(a\\cdot a\\cdot a)=a^5$ – a tényezők száma összeadódik.",
+"j": [
+"Összegre nincs ilyen azonosság: $(a+b)^2\\ne a^2+b^2$ és $2^3+2^4\\ne2^7$.",
+"Közös alapra hozás: $4^x=2^{2x}$, $\\frac18=2^{-3}$, $\\sqrt2=2^{\\frac12}$."
+]
+},
+"$n$-edik gyök": {
+"m": "Páros gyökkitevőnél azért kell $a\\ge0$, mert minden valós szám páros hatványa nemnegatív; és mivel pozitív $a$-hoz két ilyen szám is tartozik ($\\pm$), a gyök ezek közül a nemnegatívat jelenti.",
+"p": "$\\sqrt[3]{-27}=-3$, mert $(-3)^3=-27$; $\\sqrt[4]{-16}$ nincs értelmezve; $\\sqrt9=3$ (és nem $\\pm3$).",
+"j": [
+"Az $x^2=9$ egyenletnek két megoldása van ($\\pm3$), a $\\sqrt9$ viszont egyetlen szám: $3$."
+]
+},
+"Négyzetgyök azonosságai": {
+"j": [
+"Összegre nem igaz: $\\sqrt{9+16}=5\\ne3+4$.",
+"Gyöktelenítés: $\\frac1{\\sqrt3}=\\frac{\\sqrt3}3$; $\\frac1{\\sqrt5-\\sqrt2}=\\frac{\\sqrt5+\\sqrt2}3$ – bővítés úgy, hogy $(\\sqrt5-\\sqrt2)(\\sqrt5+\\sqrt2)=3$ legyen a nevező.",
+"Bevitel a gyökjel alá és kihozatal: $3\\sqrt2=\\sqrt{18}$, $\\sqrt{75}=5\\sqrt3$."
+]
+},
+"Gyökvonás azonosságai (emelt)": {
+"m": "Legegyszerűbb, ha minden gyököt törtkitevőként írsz ($\\sqrt[n]a=a^{\\frac1n}$), és onnan a hatványozás azonosságai mindent elintéznek: $\\sqrt[k]{\\sqrt[n]a}=\\left(a^{\\frac1n}\\right)^{\\frac1k}=a^{\\frac1{nk}}$.",
+"p": "$\\sqrt[3]{4}\\cdot\\sqrt[6]{2}=2^{\\frac23}\\cdot2^{\\frac16}=2^{\\frac56}=\\sqrt[6]{32}$."
+},
+"Irracionális kitevő (emelt)": {
+"m": "Ugyanaz az ötlet, mint a tizedestörteknél: ha a kitevőt egyre pontosabban közelítjük, a hatványok is egyre közelebb kerülnek egy számhoz – ez lesz $2^{\\sqrt2}\\approx2{,}665$. Azért működik, mert $a>1$ esetén $a^x$ szigorúan nő, így az alsó közelítések hatványai alulról, a felsőké felülről szorítják közre az értéket."
+}
+},
+"logaritmus": {
+"Definíció": {
+"m": "A logaritmus egy kérdésre felel: „hányadik hatványra kell emelni $a$-t, hogy $b$-t kapjunk?” A logaritmus tehát mindig egy kitevő.",
+"p": "$\\log_3\\frac19=-2$, mert $3^{-2}=\\frac19$; $\\log_4 2=\\frac12$, mert $4^{\\frac12}=2$.",
+"j": [
+"Miért $a\\ne1$? Mert az $1$ minden hatványa $1$, így pl. $\\log_1 5$-höz nem lenne kitevő. Miért $b>0$? Mert $a^x$ mindig pozitív.",
+"Visszafelé is igaz: $\\log_a(a^x)=x$ – a logaritmus és a hatványozás „kioltja” egymást."
+]
+},
+"Jelölések": {
+"j": [
+"A számológépen általában csak $\\lg$ (log) és $\\ln$ gomb van – más alapú logaritmust áttéréssel számolsz."
+]
+},
+"Azonosságok (emelt)": {
+"m": "Mindegyik a hatványozás azonosságaiból jön, hiszen a logaritmus kitevő: szorzásnál a kitevők összeadódnak ($a^x\\cdot a^y=a^{x+y}$), ezért szorzat logaritmusa a logaritmusok összege.",
+"j": [
+"Összegre nincs azonosság: $\\log_a(x+y)\\ne\\log_ax+\\log_ay$.",
+"Páros kitevőnél vigyázz: ha $x$ negatív is lehet, akkor $\\log_a x^2=2\\log_a|x|$."
+]
+},
+"Áttérés más alapra (emelt)": {
+"j": [
+"Következmény: $\\log_ab=\\frac1{\\log_ba}$, pl. $\\log_8 2=\\frac1{\\log_2 8}=\\frac13$."
+]
+},
+"Speciális értékek": {
+"m": "Ezek közvetlenül a definícióból jönnek: $a^0=1$, ezért $\\log_a1=0$; $a^1=a$, ezért $\\log_aa=1$.",
+"j": [
+"Ha $a>1$: $0<b<1$ esetén $\\log_ab<0$, $b>1$ esetén $\\log_ab>0$."
+]
+}
+},
+"algebrai-kifejezesek": {
+"Polinom (emelt)": {
+"p": "$p(x)=-2x^3+x-5$: foka $3$, főegyütthatója $-2$, konstans tagja $-5$, az $x^2$-es tag együtthatója $0$.",
+"j": [
+"Ha $p(c)=0$, akkor $p(x)$ osztható $(x-c)$-vel – a gyökből tényezőt kapsz.",
+"Polinomok szorzatának foka a fokszámok összege."
+]
+},
+"Nevezetes azonosságok": {
+"m": "$(a+b)^2$ egy $a+b$ oldalú négyzet területe: két négyzetre ($a^2$ és $b^2$) és két $a\\times b$-s téglalapra bontható – innen a $2ab$ tag, amelyet a leggyakrabban kifelejtenek.",
+"j": [
+"Visszafelé is használd (szorzattá alakítás): $x^2-6x+9=(x-3)^2$, $9x^2-4=(3x-2)(3x+2)$.",
+"Fejszámolás: $49\\cdot51=(50-1)(50+1)=2499$."
+]
+},
+"További azonosságok": {
+"m": "Az $a^3\\pm b^3$ felbontásnál az első tényezőben ugyanaz az előjel áll, mint az eredetiben; a második tényező középső tagja ellentétes előjelű, és ez a tényező valós számokkal tovább nem bontható.",
+"j": [
+"Az $(a+b)^3$ együtthatói $1;3;3;1$ – a Pascal-háromszög 3. sora."
+]
+},
+"$a^n-b^n$ (emelt)": {
+"m": "Ha beszorzod, a második tényező tagjai párosával kiejtik egymást, és csak $a^n$ és $-b^n$ marad."
+},
+"$a^{2n+1}+b^{2n+1}$ (emelt)": {
+"j": [
+"Egész $a$, $b$ esetén $a+b\\mid a^{2n+1}+b^{2n+1}$: pl. $2^9+1=513$ osztható $2+1=3$-mal."
+]
+},
+"Algebrai tört": {
+"m": "Egyszerűsíteni csak szorzatból lehet, összegből nem: $\\frac{x+3}{x}\\ne3$, de $\\frac{x(x+3)}{x}=x+3$ ($x\\ne0$).",
+"p": "$\\frac{x^2-9}{x^2+3x}=\\frac{(x-3)(x+3)}{x(x+3)}=\\frac{x-3}x$, kikötés: $x\\ne0$ és $x\\ne-3$ – a kikötést mindig az eredeti nevezőből írd fel!"
+}
+},
+"egyenlet-alapok": {
+"Alaphalmaz, megoldáshalmaz": {
+"p": "$2x=3$ megoldáshalmaza $\\mathbb{Z}$-n üres, $\\mathbb{R}$-en $\\{1{,}5\\}$ – ugyanaz az egyenlet, más alaphalmaz, más eredmény."
+},
+"Értelmezési tartomány (ÉT)": {
+"p": "$\\sqrt{x-2}+\\frac1{x-5}=\\lg(8-x)$: $x\\ge2$, $x\\ne5$ és $x<8$, tehát az ÉT: $[2;5[\\,\\cup\\,]5;8[$."
+},
+"Ekvivalens átalakítás": {
+"m": "Mint egy mérleg: ha mindkét serpenyőbe ugyanazt teszed, vagy mindkettő tartalmát ugyanannyiszorosára változtatod, az egyensúly megmarad – és a lépés visszafelé is elvégezhető, ezért megoldást sem nyersz, sem vesztesz.",
+"j": [
+"Nullával szorozni nem ekvivalens: $0=0$ minden $x$-re igaz lenne."
+]
+},
+"Következményegyenlet": {
+"m": "Négyzetre emeléskor $A=B$-ből $A^2=B^2$ lesz, ami azt jelenti: $A=B$ vagy $A=-B$ – a második esetből jönnek a hamis gyökök.",
+"p": "$\\sqrt{x}=-2$-nek nincs megoldása, négyzetre emelve mégis $x=4$ jön ki – ez hamis gyök, mert $\\sqrt4=2\\ne-2$."
+},
+"Új ismeretlen": {
+"p": "A fenti egyenletben $t=2^x>0$ mellett $t^2-3t-4=0$, ebből $t=4$ vagy $t=-1$. A $t=-1$ nem lehet ($2^x>0$), így $2^x=4$, $x=2$.",
+"j": [
+"Mindig írd fel, milyen értéket vehet fel az új ismeretlen ($t=2^x>0$, $t=\\sin x\\in[-1;1]$, $t=x^2\\ge0$) – így azonnal kiszűröd a használhatatlan megoldásokat."
+]
+},
+"ÉK-vizsgálat": {
+"p": "$\\sqrt{x-1}+(x-1)^2=0$: mindkét tag nemnegatív, ezért mindkettő $0$, tehát $x=1$. A $\\sin x=2$ egyenletnek nincs megoldása, mert $|\\sin x|\\le1$."
+}
+},
+"linearis": {
+"Elsőfokú egyenlet": {
+"p": "$2(x-1)=2x-2$ azonosság (minden szám megoldás), $2x+1=2x+3$ ellentmondás (nincs megoldás) – rendezés után $0\\cdot x=0$, illetve $0\\cdot x=2$ marad."
+},
+"Behelyettesítő módszer": {
+"p": "$y=2x-1$ és $3x+y=9$: $3x+(2x-1)=9$, így $x=2$ és $y=3$.",
+"j": [
+"Akkor kényelmes, ha valamelyik ismeretlen együtthatója $1$ vagy $-1$."
+]
+},
+"Egyenlő együtthatók módszere": {
+"p": "$2x+3y=12$ és $5x-3y=9$: összeadva $7x=21$, így $x=3$ és $y=2$."
+},
+"Grafikus megoldás": {
+"m": "Egy egyenlet egy egyenes, amelynek minden pontja kielégíti az egyenletet; a rendszer megoldása az a pont, amely mindkét egyenletet kielégíti, vagyis mindkét egyenesen rajta van.",
+"j": [
+"Rendezd mindkettőt $y=mx+b$ alakra: egyenlő meredekség, különböző $b$ → párhuzamosak (nincs megoldás); egyenlő $m$ és $b$ → egybeesnek (végtelen sok megoldás)."
+]
+},
+"Paraméter (emelt)": {
+"p": "$(a-2)x=a^2-4$: ha $a\\ne2$, akkor $x=a+2$; ha $a=2$, akkor $0\\cdot x=0$, és minden $x$ megoldás.",
+"j": [
+"A veszélyes eset mindig az, amikor paraméteres kifejezéssel osztanál – azt az értéket külön vizsgáld."
+]
+}
+},
+"masodfoku": {
+"Általános alak": {
+"j": [
+"Ha $a=0$, az egyenlet elsőfokú – paraméteres feladatban ezt külön esetként kell vizsgálni.",
+"Hiányos alakok képlet nélkül: $x^2-5x=0\\Rightarrow x(x-5)=0$; $x^2-9=0\\Rightarrow x=\\pm3$."
+]
+},
+"Diszkrimináns": {
+"m": "A megoldóképletben $\\sqrt D$ áll: negatív számból nem vonhatsz gyököt (nincs valós gyök), $D=0$-nál a $\\pm$ ugyanazt adja (egy gyök), $D>0$-nál két különböző értéket. Grafikusan: a parabola $D>0$-nál két pontban metszi, $D=0$-nál érinti az $x$ tengelyt, $D<0$-nál nem éri el.",
+"j": [
+"Ha $a$ és $c$ ellentétes előjelű, akkor $D=b^2-4ac>0$ biztosan – két gyök van."
+]
+},
+"Megoldóképlet": {
+"m": "A képlet a teljes négyzetté alakítás általános eredménye: $ax^2+bx+c=0$-t $a$-val osztva és teljes négyzetté alakítva $\\left(x+\\frac b{2a}\\right)^2=\\frac{b^2-4ac}{4a^2}$ adódik, ebből gyököt vonva jön ki.",
+"j": [
+"$-\\frac b{2a}$ a két gyök átlaga – ez a parabola tengelye (a csúcspont első koordinátája)."
+]
+},
+"Gyöktényezős alak": {
+"m": "Egy szorzat pontosan akkor $0$, ha valamelyik tényezője $0$ – ezért olvashatók le belőle a gyökök. Visszafelé: ha ismered a gyököket, felírhatod az egyenletet.",
+"p": "Melyik egyenlet gyökei a $2$ és a $-5$? $(x-2)(x+5)=x^2+3x-10=0$.",
+"j": [
+"Egyszerűsítéshez is jó: $\\frac{x^2-5x+6}{x-2}=\\frac{(x-2)(x-3)}{x-2}=x-3$ ($x\\ne2$)."
+]
+},
+"Viète-formulák (emelt)": {
+"m": "A gyöktényezős alakot kibontva $a(x-x_1)(x-x_2)=ax^2-a(x_1+x_2)x+ax_1x_2$; ezt $ax^2+bx+c$-vel összevetve adódik mindkét képlet.",
+"j": [
+"A gyökök kiszámolása nélkül dönthetsz az előjelükről: ha $\\frac ca<0$, a gyökök ellentétes előjelűek."
+]
+},
+"Teljes négyzetté alakítás": {
+"m": "A cél, hogy $x$ csak egy helyen szerepeljen. $x^2+px$ éppen $\\left(x+\\frac p2\\right)^2$ kifejtésének eleje, csak a $\\frac{p^2}4$ hiányzik – ezt hozzáadjuk és le is vonjuk.",
+"p": "$x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$: a csúcspont $(3;-4)$, a legkisebb érték $-4$.",
+"j": [
+"Ha $x^2$ együtthatója nem $1$, előbb emeld ki: $2x^2+8x+1=2(x^2+4x)+1=2(x+2)^2-7$."
+]
+}
+},
+"magasabb-gyokos": {
+"Új ismeretlen bevezetése": {
+"j": [
+"Írd fel előre, milyen értéket vehet fel $t$: $t=x^2$ esetén $t\\ge0$, így a negatív $t$ megoldások nem adnak $x$-et."
+]
+},
+"Négyzetgyökös egyenlet": {
+"m": "A második feltétel ($g(x)\\ge0$) azért kell, mert négyzetre emeléskor a $\\sqrt{f(x)}=-g(x)$ egyenlet megoldásai is „bekerülnek”. Ha ezt előre kikötöd, a hamis gyököket azonnal kiszűrheted – ellenőrizni akkor is érdemes.",
+"j": [
+"Két gyökös tagnál: az egyiket különítsd el, emelj négyzetre, majd a megmaradó gyököt különítsd el, és emelj újra négyzetre."
+]
+},
+"Abszolútértékes egyenlet": {
+"m": "Az abszolútérték ott „vált”, ahol a belseje $0$ (töréspont). A töréspontok a számegyenest intervallumokra bontják, és mindegyiken elhagyható az abszolútérték-jel (előjelváltással vagy anélkül).",
+"j": [
+"$|f(x)|=c$: ha $c<0$, nincs megoldás; ha $c\\ge0$, akkor $f(x)=c$ vagy $f(x)=-c$.",
+"$|f(x)|=|g(x)|\\iff f(x)=g(x)$ vagy $f(x)=-g(x)$."
+]
+}
+},
+"exp-log-egyenletek": {
+"Azonos alap": {
+"m": "Mivel $a^x$ szigorúan monoton, különböző kitevőkhöz különböző értékek tartoznak – ezért ha két azonos alapú hatvány egyenlő, a kitevőknek is egyenlőknek kell lenniük.",
+"p": "$8^x=\\frac14$: $2^{3x}=2^{-2}$, tehát $3x=-2$, $x=-\\frac23$."
+},
+"Logaritmálás": {
+"j": [
+"Bármelyik alapú logaritmust veheted mindkét oldalon (a $\\lg$ a legkényelmesebb), de csak pozitív kifejezés logaritmusa értelmezett.",
+"Két különböző alap: $2^x=3^{x-1}$ → $x\\lg2=(x-1)\\lg3$ → $x=\\frac{\\lg3}{\\lg3-\\lg2}\\approx2{,}71$."
+]
+},
+"Logaritmusos egyenlet kikötései": {
+"p": "$\\lg x+\\lg(x-3)=1$: kikötés $x>3$. $\\lg\\big(x(x-3)\\big)=1$ → $x^2-3x-10=0$ → $x=5$ vagy $x=-2$; a $-2$ nem felel meg a kikötésnek, tehát $x=5$.",
+"j": [
+"Az azonosságok bővíthetik az értelmezési tartományt: $\\lg x+\\lg(x-3)$ csak $x>3$-ra értelmes, $\\lg\\big(x(x-3)\\big)$ már $x<0$-ra is – ezért a kikötést az eredeti egyenletből írd fel."
+]
+},
+"Exponenciális folyamat": {
+"m": "Egyenlő időközönként ugyanannyiszorosára változik a mennyiség (nem ugyanannyival, mint a lineáris növekedésnél). $q>1$: növekedés, $0<q<1$: csökkenés.",
+"j": [
+"Az ismeretlen időt logaritmussal számolod: évi $5\\%$-os növekedésnél mikor duplázódik? $1{,}05^t=2$, $t=\\frac{\\lg2}{\\lg1{,}05}\\approx14{,}2$ év."
+]
+}
+},
+"trig-egyenletek": {
+"$\\sin x=a$ ($|a|\\le1$)": {
+"m": "Egységkörön: az $y=a$ vízszintes egyenes két pontban metszi a kört – az egyik $\\alpha$, a másik ennek az $y$ tengelyre vett tükörképe, $\\pi-\\alpha$. Mindkettőhöz hozzáadjuk a teljes körbefordulásokat ($2k\\pi$).",
+"j": [
+"$|a|>1$ esetén nincs megoldás. $a=\\pm1$ vagy $a=0$ esetén a két ág összeolvad: $\\sin x=1\\Rightarrow x=\\frac\\pi2+2k\\pi$; $\\sin x=0\\Rightarrow x=k\\pi$."
+]
+},
+"$\\cos x=a$ ($|a|\\le1$)": {
+"m": "Egységkörön az $x=a$ függőleges egyenes metszi a kört; a két metszéspont egymás tükörképe az $x$ tengelyre, ezért a szögek $\\alpha$ és $-\\alpha$."
+},
+"$\\mathrm{tg}\\,x=a$": {
+"m": "A tangens minden valós értéket felvesz, ezért itt nincs feltétel $a$-ra. Az egységkörön a két megoldás egymással átellenes pont ($\\alpha$ és $\\alpha+\\pi$), ezért elég egy ág $k\\pi$ periódussal.",
+"j": [
+"Kikötés: $x\\ne\\frac\\pi2+k\\pi$, mert ott a tangens nincs értelmezve."
+]
+},
+"Hasznos azonosságok": {
+"m": "A cél: egyetlen szögfüggvényre (és egyetlen szögre) hozni az egyenletet. Ha $\\sin^2x$ és $\\cos x$ szerepel, írd át $\\sin^2x=1-\\cos^2x$-szel; ha $\\sin2x$ és $\\sin x$, bontsd ki $\\sin2x$-et, és emelj ki.",
+"p": "$\\sin2x=\\sin x$: $2\\sin x\\cos x-\\sin x=0$, $\\sin x\\,(2\\cos x-1)=0$, tehát $\\sin x=0$ vagy $\\cos x=\\frac12$.",
+"ref": "szogfuggvenyek"
+},
+"Nevezetes értékek": {
+"j": [
+"Memóriatrükk: $\\sin\\frac\\pi6$, $\\sin\\frac\\pi4$, $\\sin\\frac\\pi3$ rendre $\\frac{\\sqrt1}2$, $\\frac{\\sqrt2}2$, $\\frac{\\sqrt3}2$; a koszinusz ugyanez fordított sorrendben."
+],
+"ref": "szogfuggvenyek"
+}
+},
+"egyenlotlensegek": {
+"Mérlegelv egyenlőtlenségnél": {
+"m": "Miért fordul meg? $2<3$, de $(-1)$-gyel szorozva $-2>-3$: a negatív számmal szorzás a számegyenest a $0$-ra tükrözi, ezért a sorrend megfordul.",
+"j": [
+"Ismeretlent tartalmazó kifejezéssel ne szorozz, ha nem tudod az előjelét – vizsgálj eseteket, vagy rendezz $0$-ra és készíts előjeltáblázatot."
+]
+},
+"Másodfokú egyenlőtlenség": {
+"m": "Rajzolj vázlatot: a felfelé nyíló parabola ($a>0$) a két zérushely között a tengely alatt, azokon kívül fölötte van; a lefelé nyílónál ($a<0$) fordítva.",
+"p": "$-x^2+x+6\\ge0$: zérushelyek $-2$ és $3$, a parabola lefelé nyílik, tehát $-2\\le x\\le3$.",
+"j": [
+"Ha $D<0$ és $a>0$: $ax^2+bx+c>0$ minden $x$-re igaz, $ax^2+bx+c<0$ soha."
+]
+},
+"Törtes egyenlőtlenség": {
+"m": "Egy tört előjele csak a számláló és a nevező előjelétől függ: pozitív, ha egyeznek, negatív, ha eltérnek. Ezért nem kell beszorozni – elég a zérushelyeket megkeresni, és intervallumonként összevetni az előjeleket.",
+"p": "$\\frac{x-1}{x+2}\\le0$: a számláló zérushelye $1$, a nevezőé $-2$ (kizárt). Előjelek: $x<-2$: $+$; $-2<x<1$: $-$; $x>1$: $+$. Megoldás: $-2<x\\le1$.",
+"j": [
+"Előbb rendezz $0$-ra: $\\frac3x>1$ helyett $\\frac{3-x}x>0$."
+]
+},
+"Exponenciális / logaritmusos": {
+"p": "$\\log_{\\frac12}(x-1)>-2$: kikötés $x>1$; a függvény csökkenő, ezért a reláció fordul: $x-1<\\left(\\frac12\\right)^{-2}=4$, tehát $1<x<5$."
+},
+"Rendszer": {
+"p": "$x>-1$, $x\\le4$ és $x\\ne2$ együtt: $]-1;2[\\,\\cup\\,]2;4]$."
+}
+},
+"kozepertekek": {
+"Középértékek ($a,b>0$)": {
+"m": "Mindegyik közép a két szám közé esik, de mást őriz meg: a számtani az összeget ($a+b=A+A$), a mértani a szorzatot ($ab=G\\cdot G$), a négyzetes a négyzetösszeget, a harmonikus a reciprokok összegét.",
+"p": "Az $a\\times b$-s téglalappal egyenlő területű négyzet oldala a mértani közép ($G$), az egyenlő kerületűé a számtani közép ($A$). Mivel $A\\ge G$, az egyenlő kerületű négyzet területe legalább akkora, mint a téglalapé.",
+"j": [
+"Több számra is értelmezzük: $n$ pozitív szám mértani közepe $\\sqrt[n]{a_1a_2\\cdots a_n}$."
+]
+},
+"Nagyságrendi viszony": {
+"m": "A legfontosabb láncszem bizonyítása: $\\frac{a+b}2-\\sqrt{ab}=\\frac{(\\sqrt a-\\sqrt b)^2}2\\ge0$, és egyenlőség csak $\\sqrt a=\\sqrt b$, azaz $a=b$ esetén van."
+},
+"Alkalmazás szélsőértékre": {
+"p": "$40$ m kerítéssel bekerített téglalap: $a+b=20$ állandó, így $ab\\le\\left(\\frac{a+b}2\\right)^2=100$ – a legnagyobb terület $100\\ \\text{m}^2$, amikor $a=b=10$ m (négyzet).",
+"j": [
+"Mindig mondd ki, hogy az egyenlőség valóban elérhető (itt $a=b=10$ megengedett) – különben csak felső becslésed van, nem maximumod."
+]
+}
+},
+"fuggveny-fogalom": {
+"Függvény (pontos definíció)": {
+"m": "A definíció két dolgot kér. „Minden”: az $A$ egyetlen eleme sem maradhat érték nélkül. „Pontosan egy”: egyetlen elemhez sem tartozhat két érték. Az viszont megengedett, hogy két különböző $x$-hez ugyanaz az érték tartozzon.",
+"p": "Az „ember $\\mapsto$ születési éve” függvény (mindenkinek pontosan egy születési éve van); az „ember $\\mapsto$ testvére” nem az (lehet, hogy nincs testvére, vagy több is van).",
+"j": [
+"Grafikonon: egy görbe pontosan akkor függvény grafikonja, ha minden függőleges egyenes legfeljebb egyszer metszi. Az $x^2+y^2=1$ kör ezért nem függvény grafikonja."
+]
+},
+"Értelmezési tartomány, képhalmaz, értékkészlet": {
+"m": "A képhalmaz a „megengedett” értékek halmaza (a megadáskor jelöljük ki, gyakran $\\mathbb{R}$), az értékkészlet a ténylegesen felvett értékeké – ez kisebb is lehet.",
+"p": "$f\\colon\\mathbb{R}\\to\\mathbb{R}$, $x\\mapsto x^2+1$: a képhalmaz $\\mathbb{R}$, az értékkészlet $[1;\\infty[$.",
+"j": [
+"Ha a feladat nem adja meg az ÉT-t, a legbővebb halmazt vesszük, ahol a képlet értelmes (nevező $\\ne0$, páros gyök alatt $\\ge0$, logaritmusban $>0$)."
+]
+},
+"Helyettesítési érték": {
+"p": "$f(x)=x^2-3x$: $f(2)=4-6=-2$, $f(-1)=1+3=4$, $f(a+1)=(a+1)^2-3(a+1)=a^2-a-2$.",
+"j": [
+"Grafikonon $f(x_0)$ az $x_0$ fölötti (vagy alatti) grafikonpont második koordinátája."
+]
+},
+"Kölcsönösen egyértelmű (injektív) függvény": {
+"m": "Az értékből „visszakövetkeztethető” a hely: ha ismered $f(x)$-et, egyértelműen tudod $x$-et is. Ezért csak ilyen függvénynek van inverze.",
+"p": "Az $x\\mapsto2x+1$ kölcsönösen egyértelmű; az $x\\mapsto x^2$ nem, mert $f(-2)=f(2)=4$.",
+"j": [
+"Minden szigorúan monoton függvény kölcsönösen egyértelmű. Fordítva nem igaz: az $\\frac1x$ kölcsönösen egyértelmű, de az egész ÉT-jén nem monoton."
+]
+},
+"Műveletek függvényekkel (emelt)": {
+"p": "$f(x)=\\sqrt x$, $g(x)=x-2$: az $\\frac fg$ értelmezési tartománya $[0;\\infty[\\,\\setminus\\{2\\}$."
+},
+"Leszűkítés, kiterjesztés (emelt)": {
+"m": "Leszűkítéssel akkor élünk, ha egy függvény nem kölcsönösen egyértelmű, mégis inverzre van szükség: kiválasztunk egy darabot, ahol már az.",
+"j": [
+"Így születik a $\\sqrt x$ (az $x^2$ inverze a $[0;\\infty[$-en), és a trigonometrikus egyenletek „alapmegoldása” is egy leszűkített függvény inverzéből jön (pl. a $\\sin x$ a $\\left[-\\frac\\pi2;\\frac\\pi2\\right]$-en)."
+]
+},
+"Inverzfüggvény (emelt)": {
+"m": "Az inverz „visszacsinálja” a függvényt: ha $f$ az $x$-et $y$-ba viszi, akkor $f^{-1}$ az $y$-t viszi vissza $x$-be. Ezért az ÉT és az értékkészlet szerepet cserél.",
+"p": "$f(x)=2x+3$ inverze: $y=2x+3$-ból $x=\\frac{y-3}2$, tehát $f^{-1}(x)=\\frac{x-3}2$.",
+"j": [
+"Képlettel: fejezd ki $x$-et $y$-nal, majd cseréld fel a két betűt.",
+"Miért tükrözés az $y=x$ egyenesre? Ha $(a;b)$ rajta van $f$ grafikonján, akkor $(b;a)$ rajta van $f^{-1}$ grafikonján – és ez a két pont egymás tükörképe az $y=x$ egyenesre."
+]
+},
+"Összetett függvény (emelt)": {
+"m": "Gondolj egy gépsorra: $x$ először a $g$ gépbe megy, és a kijövő $g(x)$ megy tovább az $f$ gépbe. Ezért $g(x)$-nek benne kell lennie $f$ értelmezési tartományában.",
+"p": "$f(x)=\\sqrt x$, $g(x)=x-4$: $(f\\circ g)(x)=\\sqrt{x-4}$ (ÉT: $x\\ge4$), $(g\\circ f)(x)=\\sqrt x-4$ (ÉT: $x\\ge0$) – a kettő különbözik."
+}
+},
+"alapfuggvenyek": {
+"Lineáris: $ax+b$": {
+"p": "$y=-2x+3$: az $y$ tengelyt a $3$-nál metszi, jobbra egyet lépve kettőt lép le, zérushelye $x=1{,}5$.",
+"j": [
+"Két pontból a meredekség: $a=\\frac{y_2-y_1}{x_2-x_1}$."
+]
+},
+"Másodfokú: $ax^2+bx+c$": {
+"m": "Minden parabola az $x^2$ grafikonjából kapható eltolással és nyújtással – a csúcsos alak $a(x-u)^2+v$ ezt meg is mutatja: $u$-val jobbra, $v$-vel fel, $a$-szoros nyújtás.",
+"j": [
+"$|a|$ a „szélességet” adja: $|a|>1$ esetén keskenyebb, $|a|<1$ esetén szélesebb, mint az $x^2$ grafikonja.",
+"A zérushelyek (ha vannak) szimmetrikusan helyezkednek el a csúcs első koordinátája körül."
+]
+},
+"$\\sqrt x$": {
+"j": [
+"Grafikonja az $x^2$ jobb oldali felének tükörképe az $y=x$ egyenesre; konkáv, vagyis egyre lassabban nő."
+]
+},
+"$\\frac1x$ és $\\frac ax$": {
+"m": "„Mindkét ágon csökkenő, de nem monoton”: $-1<1$, és $\\frac1{-1}=-1<1=\\frac11$ – a két ág között tehát „nő”. A monotonitást mindig egy intervallumon vizsgáljuk, és a $0$ kettévágja az ÉT-t.",
+"j": [
+"Aszimptoták: az $x$ tengely ($y=0$) és az $y$ tengely ($x=0$); a grafikon egyiket sem éri el.",
+"$a<0$ esetén a grafikon a II. és IV. negyedben van, és mindkét ágon nő."
+]
+},
+"$x^n$ (emelt)": {
+"j": [
+"Mindegyik átmegy az $(1;1)$ ponton; páros $n$-re a $(-1;1)$, páratlanra a $(-1;-1)$ ponton is. $|x|<1$ esetén a nagyobb kitevő kisebb értéket ad ($x^4<x^2$), $|x|>1$ esetén nagyobbat."
+]
+},
+"$|x|$ (emelt)": {
+"j": [
+"$|x|=\\sqrt{x^2}$.",
+"A $0$-ban folytonos, de nem deriválható: a „V” csúcsában nincs egyértelmű érintő."
+]
+},
+"$a^x$ ($a>0$, $a\\ne1$)": {
+"m": "Egyenlő lépésekben ugyanannyiszorosára változik: ha $x$ $1$-gyel nő, az érték $a$-szorosára változik. Ezért nő „robbanásszerűen” ($a>1$), vagy fogy egyre lassabban ($0<a<1$).",
+"j": [
+"$\\left(\\frac1a\\right)^x=a^{-x}$, ezért $2^x$ és $\\left(\\frac12\\right)^x$ grafikonja egymás tükörképe az $y$ tengelyre."
+]
+},
+"$\\log_ax$ (emelt)": {
+"m": "Az $a^x$ grafikonjának tükörképe az $y=x$ egyenesre – ezért cserél szerepet az ÉT és az értékkészlet, a $(0;1)$ pontból $(1;0)$ lesz, a vízszintes aszimptotából pedig függőleges ($x=0$).",
+"j": [
+"Nagyon lassan nő: $\\lg x=3$-hoz $x=1000$, $\\lg x=6$-hoz már $x=10^6$ kell."
+]
+},
+"$\\sin x$, $\\cos x$ (emelt)": {
+"m": "Az egységkörön körbeforgó pont koordinátái: a $\\cos x$ az első, a $\\sin x$ a második koordináta. Egy teljes kör $2\\pi$ – ezért ennyi a periódus.",
+"j": [
+"A koszinusz grafikonja a szinuszé $\\frac\\pi2$-vel balra tolva: $\\cos x=\\sin\\left(x+\\frac\\pi2\\right)$."
+]
+},
+"$\\mathrm{tg}\\,x$ (emelt)": {
+"m": "$\\mathrm{tg}\\,x=\\frac{\\sin x}{\\cos x}$, ezért ott nincs értelmezve, ahol $\\cos x=0$ – éppen ezeken a helyeken vannak a függőleges aszimptoták."
+}
+},
+"transzformaciok": {
+"$f(x)+c$": {
+"m": "Minden függvényérték $c$-vel nagyobb lesz, így minden pont $c$-vel feljebb kerül (negatív $c$ esetén lejjebb)."
+},
+"$f(x+c)$": {
+"m": "Miért balra? Az $f(x+c)$ az $x$ helyen azt az értéket veszi fel, amit $f$ az $x+c$ helyen – vagyis mindent $c$-vel „korábban” ér el. Pl. $x^2$ csúcsa a $0$-ban van, $(x+3)^2$ csúcsa ott, ahol $x+3=0$, azaz $x=-3$-ban.",
+"j": [
+"Gyors szabály: a csúcs (vagy bármely jellemző pont) oda kerül, ahol a zárójel belseje az eredeti helyet adja."
+]
+},
+"$c\\cdot f(x)$": {
+"m": "Minden függvényérték $c$-szeresére változik, a zérushelyek viszont helyben maradnak (mert $c\\cdot0=0$).",
+"p": "$2\\sin x$ értékkészlete $[-2;2]$, zérushelyei ugyanott vannak, mint a $\\sin x$-éi."
+},
+"$|f(x)|$": {
+"m": "Ahol $f(x)\\ge0$, ott semmi sem változik; ahol $f(x)<0$, ott $|f(x)|=-f(x)$, ami az $x$ tengelyre vett tükrözés.",
+"j": [
+"Az $f(|x|)$ más: ott a jobb oldali rész ($x\\ge0$) marad, és a bal oldalra annak tükörképe kerül az $y$ tengelyre."
+]
+},
+"$f(ax)$ (emelt)": {
+"m": "Az $f(ax)$ ugyanazt az értéket, amelyet $f$ az $x$ helyen vesz fel, már az $\\frac xa$ helyen eléri – ezért $|a|>1$ esetén minden „hamarabb” történik, és a grafikon vízszintesen összenyomódik."
+},
+"Sorrend (emelt)": {
+"p": "$2(x-1)^2+3$ az $x^2$-ből: $1$-gyel jobbra, $2$-szeres nyújtás az $y$ tengely mentén, $3$-mal fel. A csúcs: $(1;3)$.",
+"j": [
+"Ha a belső kifejezés $ax+b$ alakú, előbb emeld ki $a$-t: $\\sin(2x-\\pi)=\\sin\\left(2\\left(x-\\frac\\pi2\\right)\\right)$ – tehát $\\frac\\pi2$-vel kell jobbra tolni, nem $\\pi$-vel."
+]
+}
+},
+"fuggveny-jellemzes": {
+"Monotonitás": {
+"m": "Szigorúan nő: ha jobbra lépsz, a grafikon mindig feljebb van. A monotonitás intervallumra vonatkozik, nem egy pontra: azt mondjuk, „a $]-\\infty;0]$ intervallumon csökken”.",
+"j": [
+"A (nem szigorúan) monoton növekedés a vízszintes szakaszt is megengedi: $x_1<x_2\\Rightarrow f(x_1)\\le f(x_2)$.",
+"Két növekvő függvény összege is növekvő; egy növekvő és egy csökkenő függvény összegéről általában semmi sem mondható."
+]
+},
+"Szélsőérték": {
+"m": "Különböztesd meg a szélsőérték helyét ($x_0$) és értékét ($f(x_0)$): „a függvénynek az $x_0=2$ helyen minimuma van, a minimum értéke $-1$”.",
+"p": "$f(x)=-(x-1)^2+5$ a $[-1;4]$ intervallumon: maximumhelye $x=1$, értéke $5$; minimuma a végpontban van: $f(4)=-4$ (mert $f(-1)=1$).",
+"j": [
+"Zárt intervallumon a legnagyobb és a legkisebb érték a végpontban is lehet – ezt mindig ellenőrizd.",
+"Egy belső pontban lévő abszolút szélsőérték egyben helyi is, de egy helyi maximum nem feltétlenül a legnagyobb érték."
+]
+},
+"Paritás (emelt)": {
+"m": "Páros: a grafikon bal fele a jobb fele tükörképe. Páratlan: a grafikont az origó körül $180^\\circ$-kal elforgatva önmagát kapjuk. A legtöbb függvény se nem páros, se nem páratlan!",
+"p": "$f(x)=x^2+x$: $f(-x)=x^2-x$, ami sem $f(x)$, sem $-f(x)$.",
+"j": [
+"Ha egy páratlan függvény a $0$-ban értelmezett, átmegy az origón: $f(0)=-f(0)$, tehát $f(0)=0$.",
+"A $\\sqrt x$ se nem páros, se nem páratlan, mert az ÉT-je nem szimmetrikus a $0$-ra."
+]
+},
+"Periodicitás (emelt)": {
+"m": "A grafikon egy $p$ szélességű darabja ismétlődik végtelen sokszor. Ha $p$ jó, akkor $2p$, $3p$, … is jó eltolás, ezért a legkisebbet nevezzük periódusnak.",
+"j": [
+"A konstans függvény minden $p>0$-ra teljesíti a feltételt, de nincs legkisebb ilyen $p$ – ezért nincs periódusa."
+]
+},
+"Korlátosság (emelt)": {
+"m": "Felülről korlátos: van egy vízszintes egyenes ($y=K$), amely fölé a grafikon sosem megy. Alulról korlátos: van egy ($y=k$), amely alá sosem megy. A korlát nem egyértelmű: ha $K$ felső korlát, minden nála nagyobb szám is az.",
+"p": "$x^2$ alulról korlátos ($0$ alsó korlát), felülről nem. $\\sin x$ korlátos: $-1\\le\\sin x\\le1$. $\\frac1{x^2+1}$ korlátos: $0<\\frac1{x^2+1}\\le1$.",
+"j": [
+"Ha egy függvénynek van minimuma, akkor alulról korlátos (a minimum egy alsó korlát). Fordítva nem: $2^x$ alulról korlátos ($0$), de minimuma nincs, mert a $0$-t sosem veszi fel.",
+"Ha $f$ egy $[a;b]$ intervallumon szigorúan nő, akkor ott $f(a)$ a legkisebb és $f(b)$ a legnagyobb értéke, tehát korlátos: $f(a)\\le f(x)\\le f(b)$. Csökkenő függvénynél fordítva.",
+"Zárt intervallumon folytonos függvény mindig korlátos, sőt felveszi a legnagyobb és a legkisebb értékét is (Weierstrass-tétel)."
+]
+},
+"Konvexitás (emelt)": {
+"m": "Konvex = „felfelé görbül”, mint egy tál; konkáv = „lefelé görbül”, mint egy domb. Konvex függvénynél a meredekség egyre nő, konkávnál egyre csökken.",
+"j": [
+"Deriválható függvénynél: $f''>0$ esetén konvex, $f''<0$ esetén konkáv; ahol a görbület vált, ott inflexiós pont van (pl. $x^3$ a $0$-ban)."
+],
+"ref": "fuggvenyvizsgalat"
+}
+},
+"sorozatok": {
+"Sorozat": {
+"m": "A sorozat egy „számozott lista”: $a_1$ az első tag, $a_2$ a második, és így tovább. Mivel függvény, ábrázolható is – de grafikonja nem összefüggő vonal, hanem az $n=1,2,3,\\dots$ helyek fölötti pontok sora.",
+"p": "A fenti rekurzív sorozat tagjai $1;3;7;15;\\dots$ – képlettel megadva $a_n=2^n-1$.",
+"j": [
+"Rekurzív megadásnál egy tag kiszámításához az összes előzőt ki kell számolni; a képlettel (explicit módon) megadott sorozat bármelyik tagja közvetlenül kiszámolható."
+]
+},
+"Monotonitás (emelt)": {
+"m": "Ugyanaz, mint a függvényeknél, de elég az egymás utáni tagokat összehasonlítani: ha minden tag nagyobb az előzőnél, akkor minden későbbi tag nagyobb minden korábbinál.",
+"p": "$a_n=\\frac n{n+1}$: $a_{n+1}-a_n=\\frac{n+1}{n+2}-\\frac n{n+1}=\\frac1{(n+1)(n+2)}>0$, tehát szigorúan növekvő.",
+"j": [
+"A váltakozó előjelű sorozat (pl. $(-1)^n$) nem monoton."
+]
+},
+"Korlátosság (emelt)": {
+"m": "Szemléletesen: a sorozat összes tagja egy sávba esik – van egy szám, amely fölé (felső korlát), és egy, amely alá (alsó korlát) egyik tag sem kerül. A sorozat korlátos, ha alulról és felülről is korlátos.",
+"p": "A monotonitásnál vizsgált sorozat ($\\frac12;\\frac23;\\frac34;\\dots$) szigorúan nő, ezért az első tag, $\\frac12$ alsó korlát; minden tag kisebb $1$-nél, tehát $1$ felső korlát. A sorozat korlátos: $\\frac12\\le a_n<1$.",
+"j": [
+"<strong>Növekvő sorozatnál az első tag alsó korlát</strong>, mert minden későbbi tag nagyobb nála ($a_1<a_2<a_3<\\dots$) – sőt ez a legnagyobb alsó korlát. <strong>Csökkenő sorozatnál az első tag felső korlát.</strong>",
+"Monoton sorozatnál tehát csak a „másik” korlátot kell keresni: növekvőnél a felsőt, csökkenőnél az alsót.",
+"A korlát nem egyértelmű: ha $K$ felső korlát, minden nála nagyobb szám is az. Gyakran a legkisebb felső korlátot (a pontos felső határt) keressük – a fenti példában ez az $1$, pedig egyik tag sem éri el.",
+"Minden konvergens sorozat korlátos: egy idő után a tagok a határérték közelében maradnak, előtte pedig csak véges sok tag van. Fordítva nem igaz: a $(-1)^n$ korlátos, de nem konvergens.",
+"Monoton és korlátos sorozat mindig konvergens: a növekvő, felülről korlátos sorozat a legkisebb felső korlátjához tart.",
+"Nem korlátos például az $a_n=n^2$ (felülről nem) és az $a_n=(-2)^n$ (egyik irányból sem)."
+]
+},
+"Konvergencia (emelt)": {
+"m": "Az $\\varepsilon$ a „tűrés”: akármilyen keskeny sávot rajzolsz az $A$ köré (szélessége $2\\varepsilon$), egy idő után – az $N$-edik tag után – az összes tag a sávban van. Minél kisebb az $\\varepsilon$, általában annál nagyobb $N$ kell.",
+"j": [
+"A küszöbindex nem egyértelmű: ha $N$ jó, minden nagyobb szám is jó – elég egyet megadni.",
+"A nem konvergens sorozat divergens: tarthat a $+\\infty$-hez ($a_n=n$), vagy „ugrálhat” ($(-1)^n$).",
+"Egy sorozatnak legfeljebb egy határértéke lehet."
+]
+},
+"Határérték-tételek (emelt)": {
+"m": "A tételek miatt nem kell minden sorozatot az $\\varepsilon$-os definícióval vizsgálni: a bonyolult sorozatot ismert, egyszerű sorozatokból (pl. $\\frac1n\\to0$) rakjuk össze.",
+"j": [
+"Csak akkor használhatók, ha a részek külön-külön konvergensek: az $\\frac nn$ számlálója és nevezője sem konvergens, ezért előbb át kell alakítani (itt egyszerűsíteni)."
+]
+},
+"Nevezetes határértékek": {
+"j": [
+"$|q|>1$ esetén $q^n$ nem konvergens; $q=1$ esetén $1$-hez tart; $q=-1$ esetén ugrál ($-1;1;-1;\\dots$).",
+"$\\frac1{n^k}\\to0$ minden pozitív $k$-ra."
+]
+}
+},
+"szamtani-mertani": {
+"Számtani sorozat": {
+"m": "Egyenletes lépésekben halad: a grafikonja egy egyenesre illeszkedő pontsor, mert $a_n$ az $n$ lineáris függvénye ($d$ meredekséggel).",
+"j": [
+"$d>0$: szigorúan nő; $d<0$: szigorúan csökken; $d=0$: állandó."
+]
+},
+"Általános tag – számtani": {
+"j": [
+"Két tetszőleges tag között: $a_n=a_k+(n-k)d$, pl. $a_{10}=a_4+6d$. Ha két tag ismert, ebből $d$ azonnal kijön."
+]
+},
+"Összeg – számtani": {
+"m": "Gauss ötlete: írd fel az összeget előre és visszafelé is, és add össze a két sort tagonként. Minden pár összege $a_1+a_n$, és $n$ pár van – ez $2S_n$, tehát $S_n=\\frac{a_1+a_n}2\\cdot n$.",
+"p": "$1+2+\\dots+100=\\frac{1+100}2\\cdot100=5050$.",
+"j": [
+"Szavakkal: az összeg = (első és utolsó tag átlaga) × (a tagok száma)."
+]
+},
+"Mértani sorozat": {
+"m": "A mértani sorozat lépésenként ugyanannyiszorosára változik, ahogy a számtani ugyanannyival. Ez az exponenciális növekedés „sorozat-változata”.",
+"j": [
+"$a_1>0$ és $q>1$: nő; $a_1>0$ és $0<q<1$: csökken; $q<0$: váltakozó előjelű, nem monoton."
+]
+},
+"Összeg – mértani": {
+"m": "Levezetés: $S_n=a_1+a_1q+\\dots+a_1q^{n-1}$, ezt $q$-val szorozva $qS_n=a_1q+\\dots+a_1q^n$. A két sort kivonva szinte minden tag kiesik: $qS_n-S_n=a_1q^n-a_1$, innen $S_n=a_1\\frac{q^n-1}{q-1}$.",
+"j": [
+"$q<1$ esetén a vele egyenlő $a_1\\frac{1-q^n}{1-q}$ alak kényelmesebb (pozitív számlálóval és nevezővel számolsz)."
+]
+},
+"Közép-tulajdonság": {
+"p": "Ha $x$, $12$, $18$ számtani sorozat, akkor $12=\\frac{x+18}2$, így $x=6$. Ha $4$, $y$, $25$ pozitív tagú mértani sorozat, akkor $y=\\sqrt{4\\cdot25}=10$.",
+"j": [
+"Nemcsak a közvetlen szomszédokra igaz: $a_n=\\frac{a_{n-k}+a_{n+k}}2$, illetve $a_n^2=a_{n-k}\\,a_{n+k}$."
+]
+}
+},
+"vegtelen-sor": {
+"Végtelen sor": {
+"m": "Végtelen sok számot nem lehet szó szerint összeadni – ezért az összeget határértékként értelmezzük: kiszámoljuk az első $n$ tag összegét ($S_n$), és megnézzük, mihez közelít, ha $n$ minden határon túl nő.",
+"p": "$0{,}9+0{,}09+0{,}009+\\dots$: $S_1=0{,}9$, $S_2=0{,}99$, $S_3=0{,}999$, … $\\to1$, tehát $0{,}999\\ldots=1$.",
+"j": [
+"Ha a tagok nem tartanak $0$-hoz, a sor biztosan nem konvergens. Fordítva nem igaz: $1+\\frac12+\\frac13+\\dots$ tagjai $0$-hoz tartanak, mégis végtelen az összeg."
+]
+},
+"Végtelen mértani sor összege": {
+"p": "Egy labdát $2$ m magasról ejtünk le, és mindig az előző magasság $\\frac34$-éig pattan vissza. A megtett út: $2+2\\cdot(1{,}5+1{,}125+\\dots)=2+2\\cdot\\frac{1{,}5}{1-0{,}75}=14$ m.",
+"j": [
+"Szakaszos tizedestört átírása: $0{,}\\overline{27}=0{,}27+0{,}0027+\\dots=\\frac{0{,}27}{1-0{,}01}=\\frac{27}{99}=\\frac3{11}$."
+]
+}
+},
+"penzugy": {
+"Kamatos kamat": {
+"m": "Minden évben az addigi teljes összeg (a korábbi kamatokkal együtt) kamatozik – a kamat is kamatozik, ezért az összeg mértani sorozat szerint nő, nem számtani szerint.",
+"p": "$100\\,000$ Ft évi $5\\%$-kal: egyszerű kamattal 10 év után $150\\,000$ Ft lenne, kamatos kamattal $100\\,000\\cdot1{,}05^{10}\\approx162\\,889$ Ft.",
+"j": [
+"Ha évente többször tőkésítenek (pl. havonta), a periódusonkénti kamatláb $\\frac p{12}\\,\\%$, a periódusok száma $12n$."
+]
+},
+"Gyűjtőjáradék": {
+"m": "Minden befizetés más ideig kamatozik: év eleji befizetésnél az első $n$ évig, az utolsó $1$ évig. A végösszeg ezért egy mértani sorozat összege: $aq+aq^2+\\dots+aq^n$.",
+"j": [
+"Az év eleji befizetés végösszege pontosan $q$-szorosa az év végiének, mert minden befizetés egy évvel tovább kamatozik."
+]
+},
+"Törlesztőrészlet": {
+"m": "Mindent ugyanarra az időpontra, a futamidő végére számolunk át: a hitel $n$ periódus alatt $Hq^n$-re nőne, a befizetett részletek pedig a kamataikkal együtt egy gyűjtőjáradékot alkotnak. A kettőnek egyeznie kell.",
+"j": [
+"Az összes visszafizetett pénz $n\\cdot r$; ebből $n\\cdot r-H$ a kamat."
+]
+},
+"THM, kockázat": {
+"p": "Ha egy megtakarítás évi $6\\%$-ot hoz, de az infláció $4\\%$, a reálérték csak kb. $\\frac{1{,}06}{1{,}04}\\approx1{,}019$-szeresére, azaz kb. $1{,}9\\%$-kal nő."
+}
+},
+"hatarertek": {
+"Végesben vett véges határérték": {
+"m": "A határérték azt írja le, hová „tart” a függvény a pont körül – hogy magában a pontban mi történik (vagy értelmezett-e ott egyáltalán), az nem számít.",
+"p": "$f(x)=\\frac{x^2-4}{x-2}$ a $2$-ben nem értelmezett, de $x\\ne2$-re $f(x)=x+2$, ezért $\\lim_{x\\to2}f(x)=4$. A grafikon egy egyenes, amelyből a $(2;4)$ pont „ki van lyukasztva”.",
+"j": [
+"$\\frac00$ alakú kifejezésnél alakíts szorzattá és egyszerűsíts – utána már behelyettesíthetsz."
+]
+},
+"Végtelenben vett véges határérték": {
+"j": [
+"Racionális törtfüggvénynél: ha a számláló és a nevező foka egyenlő, a határérték a főegyütthatók hányadosa; ha a nevezőé nagyobb, a határérték $0$."
+]
+},
+"Tágabb értelemben vett határérték": {
+"j": [
+"A $\\infty$ nem szám: a „$\\lim=\\infty$” azt jelenti, hogy nincs véges határérték, de a függvény egy jól meghatározott irányba „elszáll”."
+]
+},
+"Egyoldali határérték": {
+"p": "$\\frac1x$ a $0$-ban jobbról $+\\infty$-hez, balról $-\\infty$-hez tart – mivel a kettő különbözik, $\\lim_{x\\to0}\\frac1x$ nem létezik. Hasonlóan: $\\frac{|x|}x$ jobbról $1$-hez, balról $-1$-hez tart."
+},
+"Folytonosság": {
+"m": "Három feltétel, és mindhárom elromolhat: a függvény nincs értelmezve a pontban (lyuk); nincs határértéke (ugrás, mert a két egyoldali határérték eltér); vagy a határérték létezik, de nem egyenlő a függvényértékkel (a pont „el van mozdítva”).",
+"j": [
+"Az alapfüggvények az értelmezési tartományuk minden pontjában folytonosak; folytonos függvények összege, szorzata, hányadosa (ahol értelmezett) és kompozíciója is folytonos.",
+"Zárt intervallumon folytonos függvény $f(a)$ és $f(b)$ között minden értéket felvesz (Bolzano-tétel) – ha $f(a)$ és $f(b)$ ellentétes előjelű, van zérushely."
+]
+}
+},
+"derivalt": {
+"Differenciahányados": {
+"m": "Ugyanaz, mint az átlagsebesség: a változás osztva az eltelt idővel (vagy az $x$ változásával). Grafikonon a két pontot összekötő szelő meredeksége.",
+"p": "$f(x)=x^2$ az $[1;3]$ intervallumon: $\\frac{9-1}{3-1}=4$."
+},
+"Differenciálhányados (derivált)": {
+"m": "Ha a második pontot egyre közelebb visszük az elsőhöz, a szelő egyre jobban „rásimul” a görbére, és a határhelyzete az érintő. A derivált tehát egy pont körüli „pillanatnyi” meredekség.",
+"j": [
+"Ha $f$ deriválható $a$-ban, akkor ott folytonos is; fordítva nem igaz (az $|x|$ a $0$-ban).",
+"A deriváltfüggvény ($f'$) minden $x$-hez az ottani érintő meredekségét rendeli."
+]
+},
+"Deriválási szabályok": {
+"p": "$(3x^2-5x+7)'=6x-5$; $\\left(\\frac x{x+1}\\right)'=\\frac{1\\cdot(x+1)-x\\cdot1}{(x+1)^2}=\\frac1{(x+1)^2}$.",
+"j": [
+"A szorzat deriváltja nem a deriváltak szorzata: $(x\\cdot x)'=2x$, de $x'\\cdot x'=1$.",
+"A hányadosszabály számlálójában a sorrend számít (elöl $f'g$), a nevező a $g$ négyzete."
+]
+},
+"Összetett függvény": {
+"m": "Ha a belső függvény $g'$-szer olyan gyorsan változik, mint $x$, a külső pedig $f'$-ször olyan gyorsan, mint a belső, akkor az egész $f'\\cdot g'$-szer olyan gyorsan.",
+"p": "$\\left((2x+1)^5\\right)'=5(2x+1)^4\\cdot2=10(2x+1)^4$.",
+"j": [
+"Felismerés: ha egy alapfüggvényben $x$ helyén egy kifejezés áll, láncszabály kell – pl. $\\sin(3x)$, $\\sqrt{x^2+1}$, $(x^2-1)^3$."
+]
+},
+"Nevezetes deriváltak": {
+"j": [
+"Az $(x^n)'=nx^{n-1}$ törtkitevőre és negatív kitevőre is igaz: $(\\sqrt x)'=\\left(x^{\\frac12}\\right)'=\\frac1{2\\sqrt x}$, $\\left(\\frac1x\\right)'=(x^{-1})'=-\\frac1{x^2}$."
+]
+}
+},
+"fuggvenyvizsgalat": {
+"Érintő egyenlete": {
+"m": "Ez az egyenes pont-meredekség alakja: az érintő átmegy az $(a;f(a))$ ponton, és a meredeksége $f'(a)$.",
+"j": [
+"Lépések: 1) $f(a)$, 2) $f'(x)$ és $f'(a)$, 3) behelyettesítés. Vízszintes érintő ott van, ahol $f'(a)=0$."
+]
+},
+"Monotonitás": {
+"m": "Ha egy intervallumon minden érintő „felfelé” mutat (pozitív a meredeksége), a függvény ott nő.",
+"j": [
+"A monotonitási intervallumokhoz keresd meg $f'$ zérushelyeit, és vizsgáld $f'$ előjelét az általuk határolt intervallumokon (táblázat).",
+"Ha $f'\\ge0$ és csak elszigetelt pontokban $0$, a függvény még szigorúan nő: $x^3$ deriváltja a $0$-ban $0$, mégis mindenhol nő."
+]
+},
+"Szélsőérték": {
+"m": "Szélsőértéknél (belső pontban) az érintő vízszintes – ezért szükséges, hogy $f'(a)=0$. De nem elégséges: $x^3$-nál $f'(0)=0$, mégsincs szélsőérték, mert $f'$ nem vált előjelet (előtte is, utána is pozitív).",
+"p": "$f(x)=x^3-3x$: $f'(x)=3x^2-3=0\\Rightarrow x=\\pm1$. $f'$ előjele: $x<-1$: $+$; $-1<x<1$: $-$; $x>1$: $+$. Tehát $x=-1$-ben helyi maximum van ($f(-1)=2$), $x=1$-ben helyi minimum ($f(1)=-2$).",
+"j": [
+"Zárt intervallumon a végpontokat is meg kell vizsgálni."
+]
+},
+"Konvexitás, inflexió": {
+"m": "$f''$ az $f'$ deriváltja: ha $f''>0$, a meredekség nő, a görbe „felfelé kanyarodik” (konvex).",
+"j": [
+"Inflexiós pontban $f''(a)=0$ (ha létezik), de ez sem elégséges: $x^4$-nél $f''(0)=0$, mégis végig konvex."
+]
+}
+},
+"integral": {
+"Kétoldali közelítés": {
+"m": "A görbe vonalú alakzat területét téglalapokkal „szorítjuk közre”: az alsó összeg biztosan kevesebb, a felső biztosan több a valódi területnél. Finomabb felosztásnál a kettő közelebb kerül egymáshoz.",
+"p": "$f(x)=x^2$ a $[0;1]$-en, $n=2$: $s_2=\\frac12\\cdot0+\\frac12\\cdot\\frac14=\\frac18$, $S_2=\\frac12\\cdot\\frac14+\\frac12\\cdot1=\\frac58$. A pontos érték, $\\frac13$, valóban közéjük esik."
+},
+"Határozott integrál": {
+"p": "$\\int_0^{2\\pi}\\sin x\\,dx=0$, pedig a $\\sin x$ grafikonja és az $x$ tengely közötti terület a $[0;2\\pi]$-n $4$.",
+"j": [
+"Az integrál előjeles terület: ahol a grafikon az $x$ tengely alatt van, ott negatívan számít. Ha a valódi területet kérdezik, ezeket a részeket külön kell kiszámolni, abszolút értékben."
+]
+},
+"Tulajdonságok": {
+"j": [
+"Ha $a=b$, az integrál $0$; a határok felcserélése előjelet vált: $\\int_b^af=-\\int_a^bf$."
+]
+},
+"Primitív függvény": {
+"m": "A primitív függvény keresése a deriválás „visszafelé”: azt a függvényt keressük, amelynek a deriváltja az adott függvény. Mivel a konstans deriváltja $0$, a primitív függvény csak egy konstans erejéig egyértelmű.",
+"p": "$f(x)=3x^2$ primitív függvényei: $x^3$, $x^3+5$, $x^3-\\pi$, … – általában $x^3+C$.",
+"j": [
+"Mindig ellenőrizhetsz: deriváld a kapott függvényt, és az eredetit kell kapnod."
+]
+},
+"Integrálfüggvény": {
+"m": "$I(x)$ a görbe alatti terület $a$-tól $x$-ig. Ha $x$-et egy kicsit, $h$-val növeled, a terület körülbelül egy $h$ szélességű, $f(x)$ magasságú csíkkal nő – ezért a terület változási sebessége éppen $f(x)$."
+},
+"Newton–Leibniz-tétel": {
+"m": "A határozott integrálhoz (területhez) nem kell téglalapokkal közelíteni: elég egy primitív függvény két végpontbeli értékének különbsége. A $C$ konstans a kivonásnál kiesik, ezért bármelyik primitív függvény jó.",
+"p": "Az $y=x$ és az $y=x^2$ közötti terület: a metszéspontok $0$ és $1$, köztük $x\\ge x^2$, tehát $\\int_0^1(x-x^2)\\,dx=\\left[\\frac{x^2}2-\\frac{x^3}3\\right]_0^1=\\frac16$."
+},
+"Alap-primitív függvények": {
+"j": [
+"Lineáris belső függvénynél osztani kell a belső deriválttal: $\\int\\cos(2x)\\,dx=\\frac{\\sin2x}2+C$, $\\int(3x+1)^4\\,dx=\\frac{(3x+1)^5}{15}+C$.",
+"Az $n=-1$ eset azért kimarad, mert ott a nevező $0$ lenne: $\\int\\frac1x\\,dx=\\ln|x|+C$."
+]
+}
+},
+"terelemek": {
+"Alapfogalom, axióma": {
+"m": "Valahol el kell kezdeni: ha mindent korábbi fogalmakkal akarnánk definiálni, végtelen láncot kapnánk. Ezért néhány fogalmat (pont, egyenes, sík) alapnak fogadunk el, és a tulajdonságaikat axiómák rögzítik.",
+"j": [
+"Szóbelin a sorrend: alapfogalom → axióma → definíció → tétel → bizonyítás."
+]
+},
+"Szögek": {
+"p": "Két párhuzamos egyenest egy harmadik metsz: ha az egyik szög $70^\\circ$, akkor a vele egyállású szög és a váltószöge is $70^\\circ$, a mellékszöge $110^\\circ$.",
+"j": [
+"A pótszög $90^\\circ$-ra, a kiegészítő szög $180^\\circ$-ra egészít ki: a $35^\\circ$ pótszöge $55^\\circ$, kiegészítő szöge $145^\\circ$."
+]
+},
+"Távolság": {
+"m": "A távolság mindig a legrövidebb út, és ez a merőleges: a merőleges szakasz egy derékszögű háromszög befogója, bármely más szakasz az átfogó – az pedig hosszabb.",
+"j": [
+"Kör és vele közös pont nélküli egyenes távolsága: a középpont és az egyenes távolsága mínusz a sugár."
+]
+},
+"Hajlásszög": {
+"m": "A hajlásszög mindig $0^\\circ$ és $90^\\circ$ közé esik (a kisebbik szög). Egyenes és sík szögénél azért kell a vetület, mert az egyenes a sík különböző egyeneseivel különböző szögeket zár be – ezek közül a vetülettel bezárt a legkisebb.",
+"p": "A kocka testátlója és az alaplap: a testátló vetülete az alaplap átlója, így $\\mathrm{tg}\\,\\alpha=\\frac a{a\\sqrt2}=\\frac1{\\sqrt2}$, $\\alpha\\approx35{,}3^\\circ$.",
+"j": [
+"Párhuzamos egyenesek hajlásszöge $0^\\circ$; a síkra merőleges egyenes hajlásszöge $90^\\circ$."
+]
+},
+"Kitérő egyenesek (emelt)": {
+"p": "Kockában az alaplap egyik éle és a fedőlap egy rá merőleges, vele közös csúcs nélküli éle kitérő; hajlásszögük $90^\\circ$, távolságuk az élhossz.",
+"j": [
+"A távolságot a közös merőleges (normáltranszverzális) adja – szemléletesen a „legrövidebb híd” a két egyenes között."
+]
+},
+"Merőleges vetítés (emelt)": {
+"m": "A vetület „árnyék”: ha fentről merőlegesen világítunk, egy ferde szakasz árnyéka rövidebb nála. A szakasz, az árnyéka és a végpontból a síkra bocsátott merőleges derékszögű háromszöget alkot, amelyben a vetület a szög melletti befogó.",
+"j": [
+"Ha a szakasz párhuzamos a síkkal, a vetülete ugyanolyan hosszú ($\\cos0^\\circ=1$); ha merőleges rá, a vetülete egy pont ($\\cos90^\\circ=0$)."
+]
+}
+},
+"ponthalmazok": {
+"Kör, gömb": {
+"m": "A kör (a térben a gömb) pontosan azokból a pontokból áll, amelyek a középponttól $r$ távolságra vannak. A belső pontok távolsága kisebb $r$-nél, a külsőké nagyobb.",
+"j": [
+"Szerkesztési feladatban az „adott ponttól adott távolságra van” feltétel mindig kört ad."
+]
+},
+"Szakaszfelező merőleges": {
+"m": "Miért egyenes? Ha $P$ egyenlő távolságra van $A$-tól és $B$-től, akkor az $ABP$ háromszög egyenlő szárú, és a csúcsából húzott magasság felezi az alapot – tehát $P$ az $AB$ felezőpontjában állított merőlegesen van.",
+"j": [
+"A háromszög oldalfelező merőlegesei ezért egy pontban metszik egymást: ez a pont mindhárom csúcstól egyenlő távolságra van (a körülírt kör középpontja)."
+]
+},
+"Szögfelező": {
+"m": "Pont és szár távolsága a merőleges szakasz hossza. A szögfelező egy pontjából a két szárra bocsátott merőlegesek egyenlők, mert a két keletkező derékszögű háromszög egybevágó.",
+"j": [
+"A háromszög belső szögfelezőinek metszéspontja mindhárom oldaltól egyenlő távolságra van: ez a beírt kör középpontja."
+]
+},
+"Parabola (emelt)": {
+"m": "Minden pontja ugyanolyan messze van a fókusztól, mint a vezéregyenestől. A csúcs a fókusz és a vezéregyenes között félúton van, mindkettőtől $\\frac p2$ távolságra.",
+"j": [
+"A parabolatükör a tengellyel párhuzamosan érkező sugarakat a fókuszba veri vissza – innen a „fókusz” név."
+],
+"ref": "koord-kor-parabola"
+},
+"Ponthalmaz koordináta-rendszerben": {
+"p": "$x^2+y^2\\le4$ és $y\\ge0$ együtt: a $2$ sugarú, origó középpontú körlap felső fele.",
+"j": [
+"Az $|x|\\le1$ a $-1\\le x\\le1$ feltétel: két függőleges egyenes közötti sáv. Az $|x|+|y|\\le1$ egy csúcsára állított négyzet, csúcsai $(\\pm1;0)$ és $(0;\\pm1)$."
+]
+}
+},
+"egybevagosag": {
+"Geometriai transzformáció (emelt)": {
+"m": "A transzformáció egy szabály, amely a sík minden pontját valahová áthelyezi. Ugyanúgy függvény, mint az $f(x)=2x$, csak számok helyett pontokhoz rendel pontokat.",
+"j": [
+"Fixpont: amelyet a transzformáció helyben hagy (tükrözésnél a tengely pontjai, forgatásnál a középpont)."
+]
+},
+"Egybevágósági transzformáció": {
+"m": "Szemléletesen: az alakzatot „kivágjuk és máshová tesszük” (esetleg megfordítva) – sem a mérete, sem az alakja nem változik.",
+"j": [
+"Minden síkbeli egybevágósági transzformáció előáll legfeljebb három tengelyes tükrözés egymásutánjaként."
+]
+},
+"Definíciók (emelt)": {
+"j": [
+"A középpontos tükrözés ugyanaz, mint a $180^\\circ$-os forgatás a középpont körül.",
+"Két párhuzamos tengelyre való tükrözés egymásutánja eltolás: a tengelyekre merőlegesen, a távolságuk kétszeresével."
+]
+},
+"Irányítás": {
+"m": "Irányítás: a háromszög csúcsainak körüljárási iránya ($A\\to B\\to C$ az óramutatóval egyező vagy ellentétes). A tengelyes tükrözés ezt megfordítja, mint a tükörkép: a jobb kézből bal kéz lesz.",
+"j": [
+"Két irányításváltó transzformáció egymásutánja irányítástartó – ezért lesz két tükrözésből forgatás vagy eltolás."
+]
+},
+"Háromszögek egybevágósági alapesetei": {
+"m": "Az alapesetek azt mondják meg, mely adatok határozzák meg egyértelműen a háromszöget: ezekből az adatokból csak egyféle (egymással egybevágó) háromszög szerkeszthető.",
+"j": [
+"Miért kell a 4. esetben a „nagyobbikkal szemközti” szög? Ha a kisebbik oldallal szemközti szög adott, két különböző háromszög is lehet – ez a szinusztétel kétértelmű esete.",
+"Három szög egyenlősége nem elég, az csak hasonlóságot jelent."
+],
+"ref": "sin-cos-tetel"
+},
+"Síkidomok egybevágósága (emelt)": {
+"j": [
+"Sokszögeknél az oldalak egyenlősége önmagában nem elég: egy négyzet és egy ugyanakkora oldalú rombusz oldalai egyenlők, mégsem egybevágók – a szögeknek is egyezniük kell."
+]
+},
+"Szimmetria": {
+"p": "A négyzetnek 4 szimmetriatengelye van, középpontosan szimmetrikus, és $90^\\circ$-os forgatásra is önmagába megy; a szabályos háromszögnek 3 tengelye van, de középpontosan nem szimmetrikus.",
+"j": [
+"A szabályos $n$-szögnek $n$ szimmetriatengelye van; középpontosan szimmetrikus, ha $n$ páros."
+]
+},
+"Térbeli transzformációk (emelt)": {
+"j": [
+"A kockának 9 szimmetriasíkja van: 3 a lapokkal párhuzamos, 6 két szemközti élen átmenő."
+]
+}
+},
+"hasonlosag": {
+"Középpontos hasonlóság (emelt def.)": {
+"m": "Mint egy vetítő: a középpontból ($O$) induló félegyeneseken minden pont $|\\lambda|$-szor messzebb kerül. Negatív $\\lambda$ esetén a kép az $O$ túloldalára kerül.",
+"j": [
+"$\\lambda=-1$ a középpontos tükrözés, $\\lambda=1$ az identitás (minden pont helyben marad)."
+]
+},
+"Hasonlósági transzformáció (emelt def.)": {
+"m": "A hasonló alakzatok „ugyanolyan alakúak”, csak a méretük és a helyzetük lehet más: a középpontos hasonlóság a méretet, az egybevágóság a helyzetet állítja be.",
+"j": [
+"Bármely két kör, bármely két négyzet és bármely két szabályos háromszög hasonló; két téglalap viszont csak akkor, ha oldalaik aránya egyezik."
+]
+},
+"Tulajdonságok": {
+"j": [
+"Hasonló háromszögekben nemcsak az oldalak, hanem minden megfelelő szakasz (magasság, súlyvonal, beírt kör sugara) aránya $\\lambda$."
+]
+},
+"Hasonlósági alapesetek": {
+"p": "Ha egy háromszögben az egyik oldallal párhuzamos egyenest húzunk, a levágott kis háromszög hasonló az eredetihez: a két új szög egyállású szög, tehát egyenlő.",
+"j": [
+"A gyakorlatban a „két szög egyenlő” eset a leggyakoribb: keress közös szöget, csúcsszöget, váltó- vagy egyállású szögeket."
+]
+},
+"Terület- és térfogatarány": {
+"m": "A terület két irányban nyúlik ($\\lambda\\cdot\\lambda$), a térfogat háromban ($\\lambda\\cdot\\lambda\\cdot\\lambda$). Egy kétszeres élű kockát $2\\cdot2\\cdot2=8$ eredeti kocka tölt ki.",
+"j": [
+"Visszafelé: ha a térfogatarány $27$, a hasonlóság aránya $\\sqrt[3]{27}=3$, a felszíneké $9$."
+]
+},
+"Párhuzamos szelők tétele (emelt)": {
+"p": "Egy szög egyik szárán $OA=4$, $AB=6$, a másikon $OA'=6$; ha $AA'\\parallel BB'$, akkor $A'B'=9$, mert $\\frac46=\\frac69$.",
+"j": [
+"Vigyázz: a párhuzamos szakaszok aránya ($\\frac{AA'}{BB'}$) a csúcstól mért teljes szakaszok arányával ($\\frac{OA}{OB}$) egyenlő, nem a szár darabjainak arányával ($\\frac{OA}{AB}$)."
+]
+},
+"Belső szögfelező tétel (emelt)": {
+"m": "A szemközti oldal két darabja úgy aránylik egymáshoz, mint a két szomszédos oldal: a hosszabb oldal felőli darab a hosszabb.",
+"j": [
+"Bizonyítás területtel: az $ADC$ és $DBC$ háromszögnek közös a $C$-ből induló magassága, így területük aránya $\\frac{AD}{DB}$; ugyanakkor $\\frac12b\\cdot CD\\sin\\frac\\gamma2$ és $\\frac12a\\cdot CD\\sin\\frac\\gamma2$ a területük, tehát az arány $\\frac ba$ is."
+]
+}
+},
+"haromszogek": {
+"Csoportosítás": {
+"j": [
+"Az oldalakból is eldönthető: ha $c$ a legnagyobb oldal, akkor $a^2+b^2>c^2$ esetén hegyesszögű, $a^2+b^2=c^2$ esetén derékszögű, $a^2+b^2<c^2$ esetén tompaszögű."
+]
+},
+"Alapösszefüggések": {
+"m": "Háromszög-egyenlőtlenség szemléletesen: két pont között az egyenes út a legrövidebb – $A$-ból $B$-be közvetlenül rövidebb, mint $C$-n keresztül.",
+"p": "$3$, $4$ és $8$ hosszú szakaszokból nem lehet háromszöget szerkeszteni, mert $3+4<8$.",
+"j": [
+"Elég azt ellenőrizni, hogy a két kisebb oldal összege nagyobb-e a legnagyobbnál.",
+"A külső szög tétele a szögösszegből jön: $\\alpha+\\beta+\\gamma=180^\\circ$ és $\\gamma+\\gamma'=180^\\circ$, tehát $\\gamma'=\\alpha+\\beta$."
+]
+},
+"Oldalfelező merőlegesek – körülírt kör": {
+"m": "Az oldalfelező merőleges minden pontja a két végponttól egyenlő távolságra van; a metszéspont ezért mindhárom csúcstól egyenlő távolságra van – ez a körülírt kör középpontja, a távolság a sugár ($R$).",
+"j": [
+"Hegyesszögű háromszögben a középpont belül, derékszögűben az átfogón, tompaszögűben kívül van."
+]
+},
+"Belső szögfelezők – beírt kör": {
+"m": "A szögfelező minden pontja a két szártól egyenlő távolságra van; a metszéspont ezért mindhárom oldaltól egyenlő távolságra van – ez a beírt kör középpontja, a távolság a sugár ($r$).",
+"j": [
+"A beírt kör középpontja mindig a háromszög belsejében van."
+]
+},
+"Magasságpont": {
+"j": [
+"Hegyesszögű háromszögben belül, derékszögűben a derékszögű csúcsban, tompaszögűben kívül van (ott a magasságvonalak meghosszabbításai metszik egymást)."
+]
+},
+"Súlyvonalak – súlypont": {
+"m": "A súlypont a háromszög „egyensúlyi pontja”: ha kartonból kivágod, a súlypontban alátámasztva vízszintesen egyensúlyban marad. A $2:1$ arány azt jelenti, hogy a súlypont a súlyvonal oldal felőli harmadolópontja.",
+"p": "Ha egy súlyvonal $12$ cm, a súlypont a csúcstól $8$ cm-re, az oldal felezőpontjától $4$ cm-re van.",
+"j": [
+"A három súlyvonal a háromszöget hat egyenlő területű részre bontja."
+]
+},
+"Középvonal": {
+"m": "A középvonal által levágott kis háromszög az eredeti fele akkora mása (hasonlóság, $\\lambda=\\frac12$) – ezért párhuzamos a harmadik oldallal és fele akkora.",
+"j": [
+"A három középvonal az eredeti háromszöget négy egybevágó, az eredetihez hasonló háromszögre bontja."
+]
+},
+"Pitagorasz-tétel és megfordítása": {
+"m": "Szemléletesen: az átfogóra rajzolt négyzet területe egyenlő a két befogóra rajzolt négyzet területének összegével.",
+"p": "Érdemes felismerni a pitagoraszi számhármasokat: $3;4;5$, $5;12;13$, $8;15;17$ és ezek többszöröseit ($6;8;10$).",
+"j": [
+"A megfordítással dönthető el, hogy egy háromszög derékszögű-e: a $7;24;25$ oldalú derékszögű, mert $49+576=625$."
+]
+},
+"Magasságtétel, befogótétel (emelt)": {
+"m": "Mindkettő abból következik, hogy az átfogóhoz tartozó magasság a háromszöget két, az eredetihez hasonló kisebb derékszögű háromszögre bontja – a megfelelő oldalak arányából adódnak a képletek.",
+"j": [
+"A befogótételből a Pitagorasz-tétel is kijön: $a^2+b^2=cp+cq=c(p+q)=c^2$."
+]
+}
+},
+"negyszog-sokszog": {
+"Speciális négyszögek": {
+"m": "A négyszögek „családfája”: a négyzet a legspeciálisabb – egyszerre téglalap, rombusz, paralelogramma, deltoid és trapéz is. Ami egy tágabb csoportra igaz, az a szűkebbre is igaz.",
+"j": [
+"A rombusz olyan paralelogramma, amely deltoid is – ezért az átlói merőlegesek és felezik egymást.",
+"A definíció szerint a paralelogramma is trapéz, hiszen van két párhuzamos oldala."
+]
+},
+"Szögösszegek": {
+"m": "Egy csúcsból az összes átlót behúzva az $n$-szög $n-2$ háromszögre bomlik, és mindegyik szögösszege $180^\\circ$.",
+"j": [
+"Külső szögösszeg: ha körbesétálsz a sokszög kerületén, minden csúcsnál a külső szöggel fordulsz – a végére pontosan egy teljes fordulatot ($360^\\circ$) teszel."
+]
+},
+"Átlók száma": {
+"p": "Hány oldalú az a konvex sokszög, amelynek 20 átlója van? $\\frac{n(n-3)}2=20\\Rightarrow n^2-3n-40=0\\Rightarrow n=8$."
+},
+"Szabályos sokszög": {
+"p": "A szabályos hatszög belső szöge $\\frac{4\\cdot180^\\circ}6=120^\\circ$, külső szöge $\\frac{360^\\circ}6=60^\\circ$.",
+"j": [
+"A szabályos hatszög 6 szabályos háromszögre bontható, oldala egyenlő a körülírt kör sugarával."
+]
+},
+"Húrnégyszög (emelt)": {
+"m": "Miért $180^\\circ$? A két szemközti szög kerületi szög, és a hozzájuk tartozó két ív együtt a teljes kört adja: a középponti szögeik összege $360^\\circ$, a kerületi szögeké ennek a fele.",
+"j": [
+"Minden téglalap és minden egyenlő szárú trapéz húrnégyszög; a nem téglalap paralelogramma nem az."
+]
+},
+"Érintőnégyszög (emelt)": {
+"m": "Külső pontból húzott két érintőszakasz egyenlő, így minden csúcsból két egyenlő érintőszakasz indul. Az $a+c$ és a $b+d$ összeg is ugyanazt a négy érintőszakasz-hosszt tartalmazza, ezért egyenlők.",
+"j": [
+"Minden rombusz (így minden négyzet) és minden deltoid érintőnégyszög."
+]
+}
+},
+"kor-geometria": {
+"A kör részei": {
+"j": [
+"Körcikk: „pizzaszelet” (két sugár és egy ív határolja); körszelet: a húr által levágott rész (húr és ív határolja).",
+"Az átmérő a kör leghosszabb húrja."
+]
+},
+"Érintő": {
+"m": "Az érintőnek egyetlen közös pontja van a körrel. Ha nem lenne merőleges a sugárra, a középpontból rá bocsátott merőleges rövidebb lenne a sugárnál, és az egyenes két pontban metszené a kört.",
+"j": [
+"Külső pontból húzott érintőszakasz hossza Pitagorasz-tétellel $\\sqrt{d^2-r^2}$, ahol $d$ a pont és a középpont távolsága."
+]
+},
+"Radián (emelt)": {
+"m": "A radián a szöget „hosszban” méri: az egységkör kerülete $2\\pi$, ezért $360^\\circ=2\\pi$ rad. Így a szög és az ív kapcsolata a lehető legegyszerűbb: $i=r\\alpha$.",
+"j": [
+"Gyakori értékek: $30^\\circ=\\frac\\pi6$, $45^\\circ=\\frac\\pi4$, $60^\\circ=\\frac\\pi3$, $90^\\circ=\\frac\\pi2$."
+]
+},
+"Ív és körcikk": {
+"m": "Az ív és a körcikk egyenesen arányos a középponti szöggel: az $\\frac\\alpha{360^\\circ}$ arány megmondja, a teljes kör hányad részéről van szó.",
+"p": "Egy $60^\\circ$-os, $6$ cm sugarú körcikk íve $12\\pi\\cdot\\frac16=2\\pi\\approx6{,}28$ cm, területe $36\\pi\\cdot\\frac16=6\\pi\\approx18{,}85\\ \\text{cm}^2$."
+},
+"Kerületi és középponti szög tétele (emelt)": {
+"m": "Ha a középpont a kerületi szög szárai között van, húzd be a csúcson átmenő átmérőt: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Mindegyik külső szöge – a középponti szög egy-egy része – a kerületi szög megfelelő részének kétszerese.",
+"p": "Ha egy ívhez tartozó középponti szög $100^\\circ$, akkor minden hozzá tartozó kerületi szög $50^\\circ$."
+},
+"Kerületi szögek tétele (emelt)": {
+"j": [
+"Egy húr a kör két különböző ívén lévő pontokból általában különböző szögben látszik, és ez a két szög $180^\\circ$-ra egészíti ki egymást (ezért húrnégyszög a négyszög)."
+]
+},
+"Látókör (emelt)": {
+"m": "A kerületi szögek tételéből: egy körív minden pontjából az $AB$ húr ugyanakkora szögben látszik. Ezért az „$\\alpha$ szögben látszik” feltétel körívet ad – és az $AB$ egyenes másik oldalán ennek tükörképét.",
+"j": [
+"Szerkesztéskor a körív középpontja az $AB$ felezőmerőlegesén van, és a hozzá tartozó középponti szög $2\\alpha$."
+]
+},
+"Thalész-tétel és megfordítása": {
+"m": "Kösd össze a $C$ pontot a középponttal: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Az alapon fekvő szögeik egyenlők, a nagy háromszög szögösszegéből $2\\alpha+2\\beta=180^\\circ$, tehát a $C$-nél lévő szög $\\alpha+\\beta=90^\\circ$.",
+"j": [
+"A Thalész-tétel a kerületi és középponti szög tételének speciális esete: az átmérőhöz tartozó középponti szög $180^\\circ$, a kerületi szög ennek a fele.",
+"Alkalmazás: derékszög szerkesztése, illetve külső pontból érintő szerkesztése – az érintési pont azon a Thalész-körön van, amelynek átmérője a pontot a középponttal összekötő szakasz."
+]
+}
+},
+"vektorok": {
+"Vektor": {
+"m": "A vektor nem egy konkrét szakasz, hanem egy „eltolás”: mennyit és merre kell mozdulni. Ezért minden egyenlő hosszú, egyirányú irányított szakasz ugyanazt a vektort jelöli, bárhol van is.",
+"j": [
+"Egy pont helyvektora az origóból a pontba mutató vektor – koordinátái megegyeznek a pont koordinátáival."
+]
+},
+"Műveletek": {
+"m": "Összeadás: előbb az egyik eltolást végzed el, utána a másikat – az összeg a kettő együtt (háromszögszabály). Közös kezdőpontból felmérve az $\\vec a-\\vec b$ a $\\vec b$ végpontjából az $\\vec a$ végpontjába mutat.",
+"p": "$\\overrightarrow{AB}=\\vec b-\\vec a$, ahol $\\vec a$ és $\\vec b$ az $A$ és a $B$ pont helyvektora."
+},
+"Műveleti azonosságok (emelt)": {
+"j": [
+"Ezek miatt lehet a vektorokkal ugyanúgy számolni, mint a számokkal: zárójelet felbontani, kiemelni, rendezni."
+]
+},
+"Koordináták": {
+"p": "$\\vec a(3;-1)$, $\\vec b(-2;4)$: $\\vec a+\\vec b=(1;3)$, $2\\vec a-\\vec b=(8;-6)$, $|\\vec a|=\\sqrt{10}$.",
+"j": [
+"Az $\\vec i(1;0)$ és a $\\vec j(0;1)$ egységvektorok; az $\\vec a(a_1;a_2)$ azt jelenti: $a_1$-et lépünk jobbra és $a_2$-t fel."
+]
+},
+"Vektorfelbontás (emelt)": {
+"m": "A sík kétdimenziós: két nem párhuzamos irány már „kifeszíti”, vagyis bármely vektor elérhető úgy, hogy az egyik irányban $\\alpha$-t, a másikban $\\beta$-t lépünk. A koordináták is ilyen felbontást adnak, $\\vec i$ és $\\vec j$ szerint.",
+"p": "$\\vec c(5;1)$ felbontása $\\vec a(1;1)$ és $\\vec b(1;-1)$ szerint: $\\alpha+\\beta=5$ és $\\alpha-\\beta=1$, tehát $\\vec c=3\\vec a+2\\vec b$."
+},
+"Skaláris szorzat (emelt)": {
+"m": "A skaláris szorzat egy szám, amely azt méri, mennyire mutat a két vektor „egy irányba”: hegyesszögnél pozitív, derékszögnél $0$, tompaszögnél negatív.",
+"j": [
+"Szemléletesen: $\\vec a\\cdot\\vec b$ az $|\\vec a|$ és a $\\vec b$ vektor $\\vec a$ egyenesére eső (előjeles) vetületének szorzata.",
+"A $(\\vec a\\cdot\\vec b)\\vec c$ egy $\\vec c$ irányú vektor, az $\\vec a(\\vec b\\cdot\\vec c)$ pedig $\\vec a$ irányú – a zárójelek nem helyezhetők át."
+]
+},
+"Koordinátákból (emelt)": {
+"p": "$\\vec a(1;2)$ és $\\vec b(4;-2)$: $\\vec a\\cdot\\vec b=4-4=0$, tehát merőlegesek.",
+"j": [
+"Szög: $\\vec a(1;0)$ és $\\vec b(1;1)$ esetén $\\cos\\gamma=\\frac1{1\\cdot\\sqrt2}$, tehát $\\gamma=45^\\circ$."
+]
+},
+"$90^\\circ$-os elforgatott (emelt)": {
+"m": "Ellenőrzés skaláris szorzattal: $(a_1;a_2)\\cdot(-a_2;a_1)=-a_1a_2+a_2a_1=0$, tehát valóban merőleges, és a hossza is ugyanaz.",
+"j": [
+"Így kapod egy egyenes normálvektorát az irányvektorából (és fordítva)."
+],
+"ref": "koord-pont-egyenes"
+}
+},
+"szogfuggvenyek": {
+"Hegyesszögek": {
+"m": "Hasonló derékszögű háromszögekben az oldalarányok azonosak, ezért ezek az arányok csak a szögtől függenek – így tekinthetők a szög függvényének.",
+"p": "Egy $5$ m hosszú létra a talajjal $70^\\circ$-os szöget zár be: a falon $5\\sin70^\\circ\\approx4{,}70$ m magasra ér.",
+"j": [
+"Mivel a befogó rövidebb az átfogónál, hegyesszögre $0<\\sin\\alpha<1$ és $0<\\cos\\alpha<1$; a tangens bármilyen pozitív szám lehet."
+]
+},
+"Összefüggések": {
+"m": "A $\\sin^2\\alpha+\\cos^2\\alpha=1$ a Pitagorasz-tétel egységnyi átfogójú derékszögű háromszögben (vagy az egységkörön: a pont távolsága az origótól $1$).",
+"j": [
+"Egy szögfüggvényből a többi: ha $\\cos\\alpha=\\frac{12}{13}$ és $\\alpha$ hegyesszög, akkor $\\sin\\alpha=\\sqrt{1-\\frac{144}{169}}=\\frac5{13}$ és $\\mathrm{tg}\\,\\alpha=\\frac5{12}$."
+]
+},
+"Nevezetes szögek": {
+"m": "Két háromszögből olvashatók le: a szabályos háromszög felezésével kapott $30^\\circ$–$60^\\circ$–$90^\\circ$-os háromszögből (oldalai $1$, $\\sqrt3$, $2$) és az egyenlő szárú derékszögű háromszögből (oldalai $1$, $1$, $\\sqrt2$)."
+},
+"Általános definíció (emelt)": {
+"m": "A derékszögű háromszöges definíció csak hegyesszögre működik; az egységvektoros bármilyen szögre (tompaszögre, negatív szögre, $360^\\circ$-nál nagyobbra) értelmes, és hegyesszögre ugyanazt adja.",
+"p": "$\\sin210^\\circ=-\\frac12$ és $\\cos210^\\circ=-\\frac{\\sqrt3}2$: a $210^\\circ$-kal elforgatott egységvektor a III. negyedben van, a $30^\\circ$-os vektor tükörképe az origóra."
+},
+"Előjelek negyedenként": {
+"m": "Az előjel a forgatott egységvektor koordinátáinak előjele: a $\\cos$ az első (vízszintes), a $\\sin$ a második (függőleges) koordináta, a tangens a kettő hányadosa."
+},
+"Addíciós tételek (emelt)": {
+"j": [
+"Ezekből jön a többi azonosság: $\\beta=\\alpha$ helyettesítéssel a kétszeres szögek, $\\beta=90^\\circ$ vagy $180^\\circ$ helyettesítéssel a pót- és kiegészítő szögekre vonatkozó összefüggések.",
+"Gyakori hiba: $\\sin(\\alpha+\\beta)\\ne\\sin\\alpha+\\sin\\beta$ (pl. $\\sin90^\\circ=1$, de $\\sin45^\\circ+\\sin45^\\circ=\\sqrt2$)."
+]
+}
+},
+"sin-cos-tetel": {
+"Szinusztétel": {
+"m": "Szavakkal: a háromszög oldalai úgy aránylanak egymáshoz, mint a velük szemközti szögek szinuszai – nagyobb szöggel szemben nagyobb oldal van. A közös arány a körülírt kör átmérője.",
+"p": "$a=8$, $\\alpha=35^\\circ$, $\\beta=65^\\circ$: $b=\\frac{8\\sin65^\\circ}{\\sin35^\\circ}\\approx12{,}64$.",
+"j": [
+"Bizonyítás vázlata: a $C$-ből induló magasság kétféleképpen felírva $m=b\\sin\\alpha=a\\sin\\beta$, ebből $\\frac a{\\sin\\alpha}=\\frac b{\\sin\\beta}$."
+]
+},
+"Koszinusztétel": {
+"m": "Az általánosított Pitagorasz-tétel: a $-2ab\\cos\\gamma$ tag „javítja” a Pitagorasz-tételt, ha $\\gamma$ nem derékszög. Hegyesszögnél $c^2<a^2+b^2$, tompaszögnél $c^2>a^2+b^2$ (mert ott $\\cos\\gamma<0$).",
+"j": [
+"Döntési szabály: ha ismert egy oldal és a vele szemközti szög → szinusztétel; ha nincs ilyen pár (két oldal és a közbezárt szög, vagy három oldal) → koszinusztétel.",
+"Három oldalból a legnagyobb oldallal szemközti szöggel kezdd: a koszinusz előjele megmutatja, tompaszög-e – utána a többi szögnél már nincs kétértelműség."
+]
+},
+"Kétértelmű eset": {
+"m": "Az ok: a szinusz nem határozza meg egyértelműen a szöget, mert $\\sin\\alpha=\\sin(180^\\circ-\\alpha)$. Szerkesztéskor: a megadott oldal végpontja körüli kör két pontban is metszheti a szög másik szárát.",
+"p": "$a=6$, $b=8$, $\\alpha=40^\\circ$: $\\sin\\beta=\\frac{8\\sin40^\\circ}6\\approx0{,}857$, így $\\beta\\approx59^\\circ$ vagy $\\beta\\approx121^\\circ$. Mindkettő lehetséges ($40^\\circ+121^\\circ<180^\\circ$), tehát két különböző háromszög van.",
+"j": [
+"Ha a nagyobbik oldallal szemközti szög adott, nincs kétértelműség: a kisebbik oldallal szemközti szög csak hegyesszög lehet."
+]
+}
+},
+"koord-pont-egyenes": {
+"Távolság, felezőpont": {
+"m": "A távolság képlete a Pitagorasz-tétel: a koordináták különbségei egy derékszögű háromszög befogói, a távolság az átfogó. A felezőpont koordinátái a végpontok koordinátáinak átlagai.",
+"j": [
+"Ha a felezőpont és az egyik végpont ismert, a másik végpont koordinátánként $B=2F-A$."
+]
+},
+"Harmadolópont, súlypont (emelt)": {
+"j": [
+"Általános osztópont: az $AB$ szakaszt $A$ felől $m:n$ arányban osztó pont helyvektora $\\frac{n\\vec a+m\\vec b}{m+n}$ – a közelebbi végpont kapja a nagyobb súlyt."
+]
+},
+"Iránytényezős alak": {
+"m": "Az $m$ megmondja, mennyit lép fel (vagy le) az egyenes, ha egyet jobbra lépsz; a $b$ azt, hol metszi az $y$ tengelyt.",
+"p": "Az $A(1;2)$ és $B(3;8)$ ponton átmenő egyenes: $m=\\frac{8-2}{3-1}=3$, és $2=3\\cdot1+b$-ből $b=-1$, tehát $y=3x-1$.",
+"j": [
+"A függőleges egyenesnek ($x=c$) nincs meredeksége – ezért általánosabb a normálvektoros alak, amely ezt is leírja."
+]
+},
+"Normálvektoros alak (emelt)": {
+"m": "A normálvektor az egyenesre merőleges vektor, és az egyenletből azonnal leolvasható: az $Ax+By=C$ egyenes egyik normálvektora $(A;B)$.",
+"j": [
+"Egy pont akkor van az egyenesen, ha a koordinátáit behelyettesítve egyenlőséget kapsz."
+]
+},
+"Irányvektoros alak (emelt)": {
+"p": "$\\vec v(2;5)$ irányvektor és $P_0(1;-1)$: a normálvektor $(5;-2)$, az egyenlet $5x-2y=5\\cdot1-2\\cdot(-1)=7$.",
+"j": [
+"Két pontból az irányvektor: $\\overrightarrow{AB}$."
+]
+},
+"Párhuzamosság, merőlegesség": {
+"m": "Merőlegesnél a meredekségek egymás „negatív reciprokai”: ha az egyik egyenes $2$-t lép fel egy lépésre, a rá merőleges $\\frac12$-et lép le. Ok: az $(1;m)$ irányvektor $90^\\circ$-os elforgatottja $(-m;1)$, ennek meredeksége $-\\frac1m$.",
+"j": [
+"A függőleges és a vízszintes egyenes merőleges, de erre az $m_1m_2=-1$ nem alkalmazható (a függőlegesnek nincs meredeksége)."
+]
+},
+"Hajlásszög (emelt)": {
+"p": "$y=2x$ és $y=3x$: $\\mathrm{tg}\\,\\varphi=\\left|\\frac{3-2}{1+6}\\right|=\\frac17$, tehát $\\varphi\\approx8{,}1^\\circ$.",
+"j": [
+"Az abszolút érték azért kell, mert a hajlásszög a két szög közül a kisebbik ($0^\\circ$ és $90^\\circ$ közé esik)."
+]
+}
+},
+"koord-kor-parabola": {
+"A kör egyenlete": {
+"j": [
+"Egy pont a körön belül van, ha $(x-u)^2+(y-v)^2<r^2$, kívül, ha $(x-u)^2+(y-v)^2>r^2$.",
+"Origó középpontú kör: $x^2+y^2=r^2$."
+]
+},
+"Kör és másodfokú egyenlet (emelt)": {
+"p": "$x^2+y^2+4x-10y+20=0$: $(x+2)^2-4+(y-5)^2-25+20=0$, azaz $(x+2)^2+(y-5)^2=9$ – a középpont $(-2;5)$, a sugár $3$."
+},
+"Kör és egyenes (emelt)": {
+"p": "$x^2+y^2=25$ és $y=x+1$: $x^2+(x+1)^2=25\\Rightarrow x^2+x-12=0\\Rightarrow x=3$ vagy $x=-4$; a metszéspontok $(3;4)$ és $(-4;-3)$.",
+"j": [
+"Számolás nélkül is dönthetsz: ha a középpont és az egyenes távolsága kisebb $r$-nél, szelő; egyenlő vele, érintő; nagyobb, nincs közös pont."
+]
+},
+"Érintő (emelt)": {
+"p": "Az $x^2+y^2=25$ kör $P_0(3;4)$ pontjában a normálvektor $\\overrightarrow{CP_0}=(3;4)$, az érintő egyenlete $3x+4y=25$.",
+"j": [
+"Origó középpontú körnél általában: a $P_0(x_0;y_0)$ pontbeli érintő $x_0x+y_0y=r^2$."
+]
+},
+"Két kör (emelt)": {
+"m": "Képzeld el a két kört a középpontjaikat összekötő egyenes mentén: a sugarak összegét és különbségét kell a középpontok távolságával összevetni – mint két érme egymáshoz képesti helyzeténél."
+},
+"Parabola (emelt)": {
+"m": "Az $x^2=2py$ egyenletben minél nagyobb a $p$, annál laposabb a parabola, és annál messzebb van a fókusz a csúcstól.",
+"j": [
+"Az $y=ax^2$ parabolánál $a=\\frac1{2p}$, tehát a fókusz a $\\left(0;\\frac1{4a}\\right)$ pontban van."
+]
+}
+},
+"terulet": {
+"Háromszög": {
+"m": "Mindegyik ugyanazt a területet adja, csak más adatokból – a feladat adatai döntik el, melyiket használod. Oldal és magasság → $\\frac{am_a}2$; két oldal és a közbezárt szög → $\\frac{ab\\sin\\gamma}2$; három oldal → Hérón-képlet; beírt kör → $t=s\\cdot r$.",
+"j": [
+"Az $\\frac{ab\\sin\\gamma}2$ képletben $b\\sin\\gamma$ éppen az $a$ oldalhoz tartozó magasság.",
+"A $t=s\\cdot r$ oka: a beírt kör középpontját a csúcsokkal összekötve három háromszög keletkezik, mindegyik magassága $r$, így $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$."
+]
+},
+"Négyszögek": {
+"m": "Minden képlet téglalapra vagy háromszögekre vezethető vissza: a paralelogrammáról egy háromszöget levágva és áttolva téglalap lesz ($a\\cdot m_a$); két egybevágó trapézból paralelogramma rakható ($\\frac{a+c}2m$).",
+"j": [
+"Az $\\frac{ef}2$ képlet minden olyan négyszögre igaz, amelynek átlói merőlegesek (deltoid, rombusz, négyzet)."
+]
+},
+"Szabályos $n$-szög": {
+"p": "Az $a$ oldalú szabályos hatszög 6 szabályos háromszögből áll: $t=6\\cdot\\frac{\\sqrt3}4a^2=\\frac{3\\sqrt3}2a^2$."
+},
+"Kör és részei": {
+"m": "A körszelet a körcikkből úgy kapható, hogy levonjuk a két sugár és a húr alkotta háromszöget – az $\\frac{r^2\\sin\\alpha}2$ éppen ennek a területe (két oldal és a közbezárt szög képletével).",
+"j": [
+"$180^\\circ$-nál nagyobb középponti szögnél a háromszöget hozzá kell adni – mivel ekkor $\\sin\\alpha<0$, a képlet ezt automatikusan elvégzi."
+],
+"ref": "kor-geometria"
+}
+},
+"terfogat": {
+"Hasáb, henger": {
+"m": "A hasáb (és a henger) minden, az alaplappal párhuzamos metszete egybevágó az alaplappal – „egyforma rétegekből áll”, ezért a térfogata alapterület × magasság.",
+"j": [
+"A henger palástja kiterítve téglalap: egyik oldala a magasság, a másik az alapkör kerülete – ezért a területe $2r\\pi m$."
+]
+},
+"Gúla, kúp": {
+"m": "Az $\\frac13$ szemléletesen: egy kocka felbontható három egybevágó gúlára, amelyek közös csúcsa a kocka egyik csúcsa, alaplapjaik pedig az ezt a csúcsot nem tartalmazó három lap – mindegyik térfogata a kocka harmada.",
+"j": [
+"A kúp palástja kiterítve körcikk, amelynek sugara az alkotó ($a$), íve az alapkör kerülete ($2r\\pi$) – a területe ezért $\\frac{2r\\pi\\cdot a}2=r\\pi a$."
+]
+},
+"Gömb": {
+"j": [
+"Ha a sugár kétszeresére nő, a felszín $4$-szeresére, a térfogat $8$-szorosára nő.",
+"Arkhimédész észrevétele: a gömb térfogata a köré írt henger térfogatának ($r^2\\pi\\cdot2r=2r^3\\pi$) a $\\frac23$-a."
+]
+},
+"Csonkagúla": {
+"m": "A csonkagúla egy nagy gúla, amelyből levágtak egy kisebb, hozzá hasonló gúlát – a térfogata a kettő különbsége, a képlet ennek rendezett alakja.",
+"j": [
+"$t=0$ esetén (ha a fedőlap egyetlen pont) visszakapod a gúla térfogatát: $\\frac{T\\cdot m}3$."
+]
+},
+"Csonkakúp": {
+"j": [
+"$r=0$ esetén a kúp, $r=R$ esetén a henger térfogatát adja – így ellenőrizheted, jól emlékszel-e a képletre."
+]
+},
+"Testek részei": {
+"j": [
+"A kocka testátlója $a\\sqrt3$, a téglatesté $\\sqrt{a^2+b^2+c^2}$ (kétszer alkalmazott Pitagorasz-tétel)."
+]
+}
+},
+"stat-abrazolas": {
+"Gyakoriság, relatív gyakoriság": {
+"m": "A gyakoriság darabszám, a relatív gyakoriság arány – az utóbbi teszi összehasonlíthatóvá a különböző méretű adathalmazokat (pl. két eltérő létszámú osztály eredményeit).",
+"j": [
+"A relatív gyakoriságok összege mindig $1$ (azaz $100\\%$), a gyakoriságoké az adatok száma.",
+"Kumulált gyakoriság: az adott értéknél nem nagyobb adatok száma – ebből olvasható le a medián és a kvartilisek helye."
+]
+},
+"Osztályba sorolás": {
+"p": "Testmagasságok osztályai: $150$–$159$, $160$–$169$, $170$–$179$ cm; minden adat pontosan egy osztályba kerül. Hisztogramon az osztályok oszlopai hézag nélkül, egymás mellett állnak.",
+"j": [
+"Osztályba sorolás után az egyes adatok elvesznek: az átlagot ilyenkor az osztályközepekkel, súlyozott átlaggal becsüljük."
+]
+},
+"Diagramtípusok": {
+"m": "A diagram típusát a kérdés dönti el: arányt mutatni → kör; összehasonlítani → oszlop; időbeli változást → vonal; az eloszlás közepét és szóródását → sodrófa.",
+"p": "Sodrófa: a doboz a középső $50\\%$ adatot fogja közre (az alsó és a felső kvartilis között), a benne lévő vonal a medián, a „bajuszok” a minimumig és a maximumig érnek.",
+"j": [
+"Az alsó kvartilis a rendezett adatsor alsó felének, a felső kvartilis a felső felének a mediánja."
+]
+},
+"Véletlenszerű mintavétel": {
+"m": "A cél, hogy a minta „kicsiben” olyan legyen, mint a teljes sokaság. Ha bizonyos csoportok nagyobb eséllyel kerülnek be (torzított minta), a következtetés hamis lesz – akármilyen nagy is a minta.",
+"p": "Egy online szavazás nem véletlen minta: csak azok szavaznak, akik látják, és akiket érdekel a téma."
+},
+"Grafikus manipuláció": {
+"p": "Ha az oszlopdiagram függőleges tengelye $95$-nél kezdődik, a $96$-os és a $98$-as oszlop közti különbség háromszorosnak látszik, pedig csak kb. $2\\%$.",
+"j": [
+"Képes diagramnál, ha egy kép oldalait kétszeresére nagyítják, a területe négyszeres lesz – a szem a területet érzékeli, így a különbség eltúlzottnak tűnik."
+]
+}
+},
+"stat-mutatok": {
+"Átlag (számtani közép)": {
+"m": "Az átlag az az érték, amelyet minden adat felvenne, ha az összeget egyenlően osztanánk szét. Az átlagtól mért eltérések összege mindig $0$.",
+"j": [
+"Ha minden adathoz $c$-t adunk, az átlag $c$-vel nő; ha minden adatot $k$-val szorzunk, az átlag is $k$-szorosára változik.",
+"Egy kiugró érték erősen elhúzza az átlagot: az $1;2;3;4;100$ átlaga $22$."
+]
+},
+"Medián": {
+"p": "$3;7;1;9;4$ rendezve $1;3;4;7;9$, a medián $4$. A $2;5;8;10$ mediánja $\\frac{5+8}2=6{,}5$.",
+"j": [
+"A medián nem érzékeny a kiugró értékekre: az $1;2;3;4;100$ mediánja $3$.",
+"Az adatok legalább fele nem nagyobb a mediánnál, és legalább fele nem kisebb nála."
+]
+},
+"Módusz": {
+"p": "A $2;3;3;5;5;7$ adatsornak két módusza van: a $3$ és az $5$."
+},
+"Terjedelem": {
+"j": [
+"Csak a két szélső adattól függ, ezért egyetlen kiugró érték nagyon megnöveli – a szóródást pontosabban a szórás méri."
+]
+},
+"Szórás": {
+"m": "A szórás azt méri, átlagosan mennyire térnek el az adatok az átlagtól. A négyzetre emelés két okból kell: a pozitív és a negatív eltérések ne oltsák ki egymást, és a nagy eltérések jobban számítsanak. A gyökvonás a végén visszahozza az eredeti mértékegységet.",
+"p": "A $4;4;4;4$ szórása $0$ (nincs eltérés). Az $1;3;5;7$ átlaga $4$, eltérései $-3;-1;1;3$, így $\\sigma=\\sqrt{\\frac{9+1+1+9}4}=\\sqrt5\\approx2{,}24$.",
+"j": [
+"Ha minden adathoz $c$-t adunk, a szórás nem változik; ha minden adatot $k$-val szorzunk, a szórás $|k|$-szorosára változik.",
+"A szórás négyzete a variancia ($\\sigma^2$)."
+]
+},
+"Súlyozott átlag (emelt)": {
+"m": "Amelyik adatnak nagyobb a súlya, az többször „számít”: mintha minden $x_i$-t $w_i$-szer írtunk volna le, és ezek közönséges átlagát vennénk."
+},
+"Átlagos abszolút eltérés (emelt)": {
+"p": "Az $1;3;5;7$ átlaga $4$, az átlagtól mért átlagos abszolút eltérés $\\frac{3+1+1+3}4=2$ (a szórás ugyanitt $\\approx2{,}24$).",
+"j": [
+"Mindig legfeljebb akkora, mint a szórás: az egyik az eltérések számtani, a másik a négyzetes közepe – és $A\\le Q$."
+]
+},
+"Középérték választása (emelt)": {
+"p": "Egy cég 9 dolgozója havi $400$ ezer, a vezetője $4$ millió forintot keres: az átlag $760$ ezer, a medián $400$ ezer forint – a medián írja le jobban a tipikus fizetést."
+}
+},
+"valoszinuseg": {
+"Eseménytér, esemény": {
+"p": "Kockadobásnál $\\Omega=\\{1;2;3;4;5;6\\}$; a „páros számot dobunk” esemény a $\\{2;4;6\\}$ részhalmaz.",
+"j": [
+"Egy $n$ elemű eseménytérnek $2^n$ eseménye van (ennyi részhalmaza)."
+]
+},
+"Műveletek": {
+"m": "Az eseményekkel ugyanúgy számolunk, mint a halmazokkal: az összeg az unió, a szorzat a metszet – csak a jelölés más.",
+"p": "Kockadobásnál $A$ = páros, $B$ = $3$-nál nagyobb: $A+B=\\{2;4;5;6\\}$, $AB=\\{4;6\\}$, $\\overline A=\\{1;3;5\\}$.",
+"ref": "halmazok"
+},
+"Klasszikus modell": {
+"m": "A feltétel kulcsfontosságú: csak akkor oszthatunk, ha minden elemi esemény ugyanolyan valószínű. Két kocka összegénél a $2$ és a $7$ nem egyformán valószínű – ezért a $36$ rendezett pár az elemi esemény, nem a $11$-féle összeg.",
+"j": [
+"A kedvező és az összes eset megszámolása kombinatorikai feladat."
+],
+"ref": "kombinatorika"
+},
+"Alapszabályok": {
+"m": "A $P(A+B)$ képlet a logikai szita: a közös részt ($AB$) kétszer számolnánk, ezért egyszer levonjuk.",
+"p": "32 lapos magyar kártyából pirosat vagy ászt húzunk: $\\frac8{32}+\\frac4{32}-\\frac1{32}=\\frac{11}{32}$.",
+"j": [
+"„Legalább egy” típusú kérdésnél a komplementer a legegyszerűbb: annak esélye, hogy 4 dobásból legalább egy hatos, $1-\\left(\\frac56\\right)^4\\approx0{,}518$."
+]
+},
+"Relatív gyakoriság és valószínűség": {
+"m": "A valószínűség a relatív gyakoriság „hosszú távú” értéke: egy érmével 10 dobásból könnyen lehet 7 fej, de 10 000 dobásnál a fejek aránya már nagyon közel lesz a feléhez.",
+"j": [
+"A véletlennek nincs memóriája: ha ötször egymás után fej jött ki, a következő dobásnál is $\\frac12$ a fej valószínűsége."
+]
+},
+"Geometriai valószínűség": {
+"p": "Egy $1$ m oldalú négyzetbe véletlenszerűen pontot választunk: annak esélye, hogy a beírt körbe esik, $P=\\frac{0{,}5^2\\pi}{1}=\\frac\\pi4\\approx0{,}785$."
+},
+"Független események": {
+"m": "Független: az egyik bekövetkezése nem változtat a másik esélyén. Ilyen két külön kockadobás – de nem ilyen két visszatevés nélküli húzás.",
+"p": "Két kockával mindkettő hatos: $\\frac16\\cdot\\frac16=\\frac1{36}$.",
+"j": [
+"Ne keverd a kizáró eseményekkel: két pozitív valószínűségű, egymást kizáró esemény sosem független – ha az egyik bekövetkezik, a másik biztosan nem."
+]
+},
+"Feltételes valószínűség (emelt)": {
+"m": "A feltétel „leszűkíti az eseményteret”: ha tudjuk, hogy $B$ bekövetkezett, már csak $B$-n belül számolunk, és azt nézzük, $B$-nek mekkora része tartozik $A$-hoz is.",
+"p": "Kockadobás, $B$ = páros, $A$ = $4$-nél nagyobb: $P(A\\mid B)=\\frac{P(\\{6\\})}{P(\\{2;4;6\\})}=\\frac{1/6}{1/2}=\\frac13$ – a három páros szám közül egy nagyobb $4$-nél.",
+"j": [
+"Általában $P(A\\mid B)\\ne P(B\\mid A)$: annak esélye, hogy egy pozitív teszt mellett valaki beteg, egészen más, mint annak, hogy egy beteg tesztje pozitív.",
+"Átrendezve a szorzási szabályt kapjuk: $P(AB)=P(B)\\cdot P(A\\mid B)$ – visszatevés nélküli húzásoknál így szorozzuk egymás után a valószínűségeket."
+]
+},
+"Várható érték": {
+"m": "Nem feltétlenül felvehető érték: kockadobásnál $E=\\frac{1+2+\\dots+6}6=3{,}5$, pedig $3{,}5$-öt nem lehet dobni. Azt mutatja meg, mennyi az eredmények átlaga sok ismétlés után.",
+"p": "$100$ Ft-ért dobhatsz egy kockával, hatosnál $500$ Ft-ot kapsz. A nyereséged várható értéke $\\frac16\\cdot400+\\frac56\\cdot(-100)=-\\frac{100}6\\approx-16{,}7$ Ft – hosszú távon veszítesz."
+}
+},
+"eloszlasok": {
+"Binomiális eloszlás": {
+"m": "Három feltétel kell hozzá: rögzített számú ($n$) kísérlet, a kísérletek függetlenek, és a „siker” valószínűsége mindig ugyanaz ($p$). Ilyen a visszatevéses húzás vagy az ismételt kockadobás.",
+"p": "Egy kockával 5-ször dobunk; annak valószínűsége, hogy pontosan 2 hatos lesz: $\\binom52\\left(\\frac16\\right)^2\\left(\\frac56\\right)^3=10\\cdot\\frac{125}{7776}\\approx0{,}161$.",
+"j": [
+"A $k=0,1,\\dots,n$ értékek valószínűségeinek összege $1$ – ez éppen a binomiális tétel: $\\big(p+(1-p)\\big)^n=1$."
+],
+"ref": "binomialis-tetel"
+},
+"Hipergeometriai eloszlás": {
+"m": "A képlet a klasszikus valószínűség: az összes eset $\\binom Nn$ (ennyiféleképpen húzhatunk $n$ elemet), a kedvező esetekben a $k$ kedvezőt az $M$ kedvezőből, a maradék $n-k$-t a többi $N-M$ elemből választjuk.",
+"p": "Egy dobozban $10$ golyó van, ebből $4$ piros. Visszatevés nélkül $3$-at húzva pontosan $2$ piros: $\\frac{\\binom42\\binom61}{\\binom{10}3}=\\frac{6\\cdot6}{120}=0{,}3$.",
+"j": [
+"Ha $N$ sokkal nagyobb $n$-nél, a visszatevés alig számít, és a hipergeometriai eloszlás jól közelíthető a $p=\\frac MN$ paraméterű binomiálissal."
+]
+}
+}
+};
+window.CARD_HOME = {"halmazok:4": 2, "logika:0": 7, "logika:1": 7, "kombinatorika:3": 3, "kombinatorika:5": -2, "grafok:2": 5, "grafok:4": 2, "oszthatosag:4": 5, "szamhalmazok:3": 4, "algebrai-kifejezesek:0": 1, "algebrai-kifejezesek:3": 3, "algebrai-kifejezesek:4": 0, "linearis:0": 0, "linearis:1": 3, "magasabb-gyokos:0": 1, "magasabb-gyokos:1": 2, "magasabb-gyokos:2": 0, "exp-log-egyenletek:1": 1, "egyenlotlensegek:0": 1, "egyenlotlensegek:2": 3, "egyenlotlensegek:3": 0, "kozepertekek:0": 1, "fuggveny-fogalom:1": 6, "alapfuggvenyek:4": 8, "transzformaciok:1": 2, "fuggveny-jellemzes:2": 5, "sorozatok:0": 3, "sorozatok:1": 5, "sorozatok:2": 4, "penzugy:1": 1, "hatarertek:1": 1, "derivalt:3": 3, "fuggvenyvizsgalat:1": 2, "terelemek:2": 5, "ponthalmazok:0": 1, "ponthalmazok:1": 3, "ponthalmazok:2": 2, "egybevagosag:0": 4, "haromszogek:1": 8, "haromszogek:2": 8, "negyszog-sokszog:2": 4, "kor-geometria:1": 7, "kor-geometria:2": 2, "vektorok:4": 4, "szogfuggvenyek:2": 5, "szogfuggvenyek:3": 5, "koord-pont-egyenes:0": 0, "koord-pont-egyenes:1": 1, "koord-pont-egyenes:3": 5, "koord-pont-egyenes:4": 1, "terulet:0": 0, "terulet:1": 0, "terulet:2": 0, "terulet:3": 1, "terfogat:0": 1, "stat-abrazolas:0": 0, "stat-abrazolas:1": 2, "stat-abrazolas:3": 3, "valoszinuseg:0": 2, "eloszlasok:2": 0};
 </script>
 <script>
 /* A lecke lényege egy mondatban (a lecke fejlécében, kiemelt kulcsrésszel). A **…** rész sárga kiemelést kap. */
@@ -14698,10 +16739,8 @@ window.LENYEG = {
 
   function lxChaptersM(l) {
     const e = X(l), C = [], cs = l.cards || [];
-    const fc = cs.some((c, i) => NOTES[l.id + ":" + i]);
     C.push({ id: "bevezetes", ph: 0, step: "attekintes", t: "Bevezetés", sub: "Miről szól a lecke, és mit kell biztosan tudnod belőle?" });
-    C.push({ id: "fogalmak", ph: 0, step: "fogalmak", t: "Fogalmak", sub: "A pontos definíciók: erre épül minden számolás és bizonyítás." });
-    if (cs.length) C.push({ id: "kepletek", ph: 0, step: "fogalmak", t: "Képletek és tételek", sub: fc ? "Mit jelentenek a betűk, és hogyan használod a képletet egy számpéldán?" : "A lecke képletei és tételei egy helyen." });
+    C.push({ id: "fogalmak", ph: 0, step: "fogalmak", t: cs.length ? "Fogalmak és képletek" : "Fogalmak", sub: "A pontos meghatározás, utána érthetőbben, példával – minden képlet csak itt szerepel." });
     if (vizList(window.VISUALS && window.VISUALS[l.id]).length) C.push({ id: "szemleltetes", ph: 0, step: "fogalmak", t: "Szemléltetés", sub: "Ábrán könnyebb megérteni: figyeld meg, mi változik, és mi marad ugyanaz." });
     if ((e.choose || []).length) C.push({ id: "valasztas", ph: 1, step: "modszer", t: "Mikor melyik módszer?", sub: "Ha ezt látod a feladatban, ezt a módszert használd." });
     C.push({ id: "modszer", ph: 1, step: "modszer", t: "Módszer lépésről lépésre", sub: "A megoldás menete, sorrendben." });
@@ -14721,37 +16760,13 @@ window.LENYEG = {
     const xs = xLessonParts(l.id);
     return { xs, sets: new Set(xs.map(x => x.ex.id)).size, tasks: xByTask(xs).length, total: EXAMS.length };
   }
-  // egy fogalom rövid meghatározása: az első mondat, ha rövid (képlet közepén nem vágunk)
-  function lxShortDef(raw) {
-    const s = String(raw || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-    let d = 0;
-    for (let i = 0; i < s.length; i++) {
-      if (s[i] === "$") d ^= 1;
-      else if (!d && s[i] === "." && (i === s.length - 1 || s[i + 1] === " ") && !/(^|\s)(pl|kb|ill|stb|vö|Pl|ún)$/.test(s.slice(0, i))) return i < 130 ? s.slice(0, i + 1) : "";
-    }
-    return s.length <= 130 ? s : "";
-  }
   const LX_ARR = '<span class="row-a" aria-hidden="true">→</span>';
   const lxRow = (href, k, t, small, m, attr) => '<li><a class="row" href="' + href + '"' + (attr ? " " + attr : "") + '><span class="row-k">' + k + '</span><span class="row-t">' + t + (small ? "<small>" + small + "</small>" : "") + '</span><span class="row-m">' + (m || "") + LX_ARR + "</span></a></li>";
 
-  // „Ezt kell tudni”: képletek, módszerválasztás, fogalmak – egy pillantással
-  function lxKnowHTML(l) {
-    const e = X(l), cs = l.cards || [];
-    const li = (k, t) => '<li><b class="bv-k">' + k + "</b>" + (t ? ' <span class="bv-t">' + t + "</span>" : "") + "</li>";
-    const card = (cls, ic, title, items) => items.length ? '<section class="bv-card bv-' + cls + '" aria-label="' + title + '"><h4 class="bv-ch">' + ic + title + '</h4><ul class="bv-list">' + items.join("") + "</ul></section>" : "";
-    const kp = (KEY_CARDS[l.id] || [0, 1, 2]).filter(i => cs[i]).map(i => li(M(cs[i][0], "inline"), M(cs[i][1], "inline")));
-    const mm = (e.choose || []).slice(0, 3).map(r => {
-      const u = String(r[1]), c = u.indexOf(":"), head = c > 0 && c < 48 && u.slice(0, c).split("$").length % 2 === 1 ? u.slice(0, c) : u;
-      return '<li><span class="bv-t">' + M(r[0], "inline") + '</span><span class="arr" aria-hidden="true">→</span><b class="bv-k">' + M(head, "inline") + "</b></li>";
-    });
-    const fo = (l.concepts || []).slice(0, 5).map(c => { const d = lxShortDef(c[1]); return li(M(c[0], "inline"), d ? M(d, "inline") : ""); });
-    return card("ev", LXI.sigma, "Képletek", kp) + card("nv", LXI.route, "Mikor melyiket?", mm) + card("fo", LXI.book, "Fogalmak", fo);
-  }
   function lxIntroHTML(l, st) {
     const e = X(l), lr = e.learn || {};
     let h = '<div class="bv">';
     if (e.plain) h += '<div class="bv-lead hlx"><span class="lx-lbl">Először egyszerűen</span><div class="prose">' + linkOral(M(e.plain)) + "</div></div>";
-    h += '<h3 class="bv-h">Ezt kell tudni</h3><div class="bv-grid">' + lxKnowHTML(l) + "</div>";
     h += '<div class="bv-er"><span class="lx-lbl">Így kérdezik az érettségin</span>' + (lr.exam ? '<div class="prose"><p>' + linkOral(M(lr.exam, "inline")) + "</p></div>" : "") +
       '<p class="bv-stat">' + (st.tasks ? "A 2024–2026-os " + st.total + " feladatsorból " + st.sets + " tartalmazott ide tartozó feladatot (összesen " + st.tasks + "). " + '<a href="#/lecke/' + l.id + '/onellenorzes" data-scroll="xr-' + l.id + '">Megnézem őket →</a>' : "A 2024–2026-os feladatsorokban nem volt ide tartozó feladat.") + "</p></div>";
     if ((lr.aims || []).length) h += '<div class="lx-box line"><span class="lx-lbl">Mit fogsz megtanulni?</span><ul class="lx-aims">' + lr.aims.map(a => "<li>" + M(a, "inline") + "</li>").join("") + "</ul></div>";
@@ -14767,14 +16782,7 @@ window.LENYEG = {
     switch (c.id) {
       case "bevezetes": return lxIntroHTML(l, st);
       case "fogalmak":
-        return '<dl class="lx-defs hlx">' + (l.concepts || []).map(x => "<div><dt>" + M(x[0], "inline") + "</dt><dd>" + M(x[1]) + "</dd></div>").join("") + "</dl>" + notationHTML(l) +
-          '<p class="lx-note"><a href="#/lecke/' + id + '/felidezes" data-scroll="sec-felidezes">Ismételd kártyákkal a lecke képleteit →</a></p>';
-      case "kepletek": {
-        const all = cs.map((x, i) => [x, id + ":" + i]), fcs = all.filter(x => NOTES[x[1]]), rest = all.filter(x => !NOTES[x[1]]);
-        return (fcs.length ? '<div class="fblocks">' + fcs.map(x => formulaBlockHTML(x[0], x[1])).join("") + "</div>" : "") +
-          (rest.length ? '<dl class="lx-defs">' + rest.map(x => "<div><dt>" + M(x[0][0], "inline") + "</dt><dd>" + M(x[0][1], "card") + "</dd></div>").join("") + "</dl>" : "") +
-          '<p class="lx-note">Ezek a képletek kártyaként bekerülnek az <a href="#/ismetles">ismétlésbe</a>, amint elkezded a leckét. A <a href="#/kepletek">Képlettárban</a> azt is jelölheted, megtalálod-e őket a függvénytáblázatban.</p>';
-      }
+        return lxConceptsHTML(l) + (cs.length ? '<p class="lx-note">A képletek kártyaként bekerülnek az <a href="#/ismetles">ismétlésbe</a>, amint elkezded a leckét; a <a href="#/lecke/' + id + '/felidezes" data-scroll="sec-felidezes">Felidézés</a> fejezetben fejből is kipróbálhatod őket. A <a href="#/kepletek">Képlettárban</a> azt is jelölheted, megtalálod-e őket a függvénytáblázatban.</p>' : "");
       case "szemleltetes":
         return vizList(window.VISUALS && window.VISUALS[id]).map((v, i, a) => '<figure class="viz" data-viz="' + id + '" data-vi="' + i + '"><figcaption><strong>Szemléltetés' + (a.length > 1 ? " (" + (i + 1) + "/" + a.length + ")" : "") + ":</strong> " + esc(v.title) + '</figcaption><div class="viz-body"></div>' + (v.note ? '<div class="viz-note"><strong>Mit figyelj meg?</strong> ' + M(v.note, "inline") + "</div>" : "") + "</figure>").join("");
       case "valasztas":
@@ -14790,9 +16798,10 @@ window.LENYEG = {
         return '<div class="mistakes hlx"><ul' + ((l.mistakes || []).some(Array.isArray) ? ' class="mcards"' : "") + ">" + (l.mistakes || []).map(mistakeHTML).join("") + "</ul></div>" +
           '<div class="checkhow"><h3>Így ellenőrizd magad</h3><div class="hlx">' + M(l.check) + "</div></div>";
       case "osszefoglalas": {
-        const items = [...String(l.summary || "").matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m => m[1]);
+        const items = lxSummaryItems(l), ixs = lxFormulaIndex(l);
         const ln = (l.links || []).filter(x => BY_ID[x[0]]);
-        return (items.length ? '<ol class="lx-take hlx">' + items.map(x => "<li><span>" + M(x) + "</span></li>").join("") + "</ol>" : '<div class="prose hlx">' + M(l.summary) + "</div>") + sumTableHTML(l) +
+        return (items.length ? '<ol class="lx-take hlx">' + items.map(x => "<li><span>" + M(x) + "</span></li>").join("") + "</ol>" : "") +
+          (ixs.length ? '<div class="lx-fx"><h3 class="lx-sub-h">Tudod fejből ezeket a képleteket?</h3><p class="lx-note">Mondd ki magadban mindegyiket. Ha valamelyik nem megy, kattints rá: odaugrunk, ahol a leckében szerepel.</p><ul class="lx-fxl">' + ixs.map(x => '<li><a href="#/lecke/' + id + '/fogalmak" data-scroll="' + x[0] + '">' + M(x[1], "inline") + "</a></li>").join("") + "</ul></div>" : "") +
           (ln.length ? '<h3 class="lx-sub-h">Kapcsolódó leckék</h3><ul class="rows lx-links">' + ln.map(x => lxRow("#/lecke/" + x[0], BY_ID[x[0]].num, esc(BY_ID[x[0]].title), M(x[1], "inline"), planDone(BY_ID[x[0]]) ? "kész" : "")).join("") + "</ul>" : "");
       }
       case "felidezes": {
@@ -14802,7 +16811,7 @@ window.LENYEG = {
           return '<div class="lx-rc" data-q="' + k + '"><span class="lx-lbl">' + (i + 1) + '. kérdés</span><div class="lx-rc-f">' + M(q[0]) + "</div>" +
             '<div class="lx-rc-b" hidden>' + M(q[1]) + '<div class="lx-rc-a" style="margin-top:10px"><button type="button" class="btn small" data-act="rc-mark" data-v="ok">Tudtam</button><button type="button" class="btn small secondary" data-act="rc-mark" data-v="bad">Nem tudtam</button></div></div>' +
             '<div class="lx-rc-a"><button type="button" class="btn small ghost" data-act="rc-flip" aria-expanded="false">Válasz megmutatása</button><span class="lx-rc-st">' + (v ? '<span class="chip ' + v + '">' + (v === "ok" ? "tudtam" : "nem tudtam") + "</span>" : "") + "</span></div></div>";
-        }).join("") + '</div><p class="lx-note">Előbb mondd ki fejben (vagy írd le) a választ, csak utána fordítsd meg. Amit nem tudtál, nézd át újra a Fogalmak és a Képletek fejezetben.</p>' : "") +
+        }).join("") + '</div><p class="lx-note">Előbb mondd ki fejben (vagy írd le) a választ, csak utána fordítsd meg. Amit nem tudtál, nézd át újra a Fogalmak és képletek fejezetben.</p>' : "") +
           (cs.length ? '<h3 class="lx-cards-h">Képletkártyák</h3><p class="lx-note">Kattints a kártyára: elöl a kérdés, hátul a válasz. A kártyák bekerülnek az <a href="#/ismetles">ismétlésbe</a>, ahol a nehezebbek hamarabb jönnek vissza.</p><div class="cards">' + cs.map((x, i) => cardFlipHTML(x, id + ":" + i)).join("") + "</div>" : "");
       }
       case "onellenorzes": {
@@ -14822,6 +16831,95 @@ window.LENYEG = {
     }
     return "";
   }
+
+  /* ---------- egy képlet egyszer: a kártyák a fogalmakhoz kötve ----------
+     Minden képletkártya ahhoz a fogalomhoz kerül, amelynek a meghatározásában a képlet szerepel (vagy azonos a neve);
+     ott csak a kártya számpéldája és függvénytáblázat-jelzése jelenik meg, a képlet nem ismétlődik. Ami egyik fogalomhoz sem
+     tartozik, „További képletek és tételek” címmel egyszer szerepel. Kézi döntés: CARD_HOME (index: fogalom, -1: önálló, -2: kihagyva,
+     mert a lecke máshol már pontosan így tartalmazza). */
+  const CARD_HOME = window.CARD_HOME || {};
+  const lxSp = t => String(window.texToSpeech ? window.texToSpeech(t) : t).toLowerCase().replace(/\s+/g, " ").trim();
+  const lxMath = s => [...String(s || "").matchAll(/\$\$([\s\S]+?)\$\$|\$([^$]+)\$/g)].map(m => m[1] || m[2]);
+  const lxPlain = s => String(s || "").replace(/\$\$[\s\S]+?\$\$|\$[^$]+\$/g, " ").replace(/<[^>]+>/g, " ").toLowerCase().replace(/[^a-záéíóöőúüű0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+  const lxName = s => lxPlain(String(s || "").replace(/\((emelt|emelt def\.)\)/g, " "));
+  const lxWords = s => lxPlain(s).split(" ").filter(w => w.length >= 4);
+  const LX_HOME = {};
+  function lxCardHome(l) {
+    if (LX_HOME[l.id]) return LX_HOME[l.id];
+    const cs = l.cards || [], co = l.concepts || [];
+    const cSp = co.map(c => lxMath(c[0] + " " + c[1]).map(lxSp).join(" | "));
+    const cW = co.map(c => new Set(lxWords(c[0] + " " + c[1])));
+    const r = cs.map((k, i) => {
+      const o = CARD_HOME[l.id + ":" + i]; if (o !== undefined) return o;
+      const nm = lxName(k[0]), fs = lxMath(k[1]).map(lxSp).filter(x => x.length >= 6), w = lxWords(k[1]);
+      let best = -1, score = 0;
+      co.forEach((c, j) => {
+        let sc = 0;
+        if (fs.length && fs.every(f => cSp[j].includes(f))) sc = 3;
+        else if (nm && lxName(c[0]) === nm) sc = 2.5;
+        else if (!fs.length && w.length) { const hit = w.filter(x => cW[j].has(x)).length / w.length; if (hit >= 0.75) sc = 2 + hit / 10; }
+        if (sc > score) { score = sc; best = j; }
+      });
+      return best;
+    });
+    return (LX_HOME[l.id] = r);
+  }
+  // a fogalom bővebb magyarázata: érthetőbben, példa, jó tudni
+  function lxPlusHTML(p, noteEx) {
+    if (!p && !noteEx) return "";
+    p = p || {};
+    const row = (lab, html) => '<div class="cx-r"><span class="cx-l">' + lab + "</span>" + html + "</div>";
+    let h = "";
+    if (p.m) h += row("Érthetőbben", '<div class="cx-t">' + M(p.m) + "</div>");
+    const ex = [p.p, noteEx].filter(Boolean);
+    if (ex.length) h += row("Példa", '<div class="cx-t">' + ex.map(x => "<p>" + M(x, "inline") + "</p>").join("") + "</div>");
+    if (p.j && p.j.length) h += row("Jó tudni", '<ul class="cx-j">' + p.j.map(x => "<li>" + M(x, "inline") + "</li>").join("") + "</ul>");
+    if (p.ref && BY_ID[p.ref]) h += '<p class="cx-ref">Részletesen: <a href="#/lecke/' + p.ref + '">' + esc(BY_ID[p.ref].num + " " + BY_ID[p.ref].title) + " →</a></p>";
+    return h ? '<div class="cx">' + h + "</div>" : "";
+  }
+  function lxConceptsHTML(l) {
+    const cs = l.cards || [], co = l.concepts || [], home = lxCardHome(l), id = l.id;
+    const plus = (window.CONCEPT_PLUS || {})[id] || {};
+    const att = co.map(() => []); home.forEach((hm, i) => { if (hm >= 0 && att[hm]) att[hm].push(i); });
+    let h = '<dl class="lx-defs lx-fk hlx">' + co.map((c, j) => {
+      const keys = att[j].map(i => id + ":" + i);
+      const noteEx = keys.map(k => NOTES[k] && NOTES[k][1]).filter(Boolean)[0] || "";
+      const p = plus[c[0]];
+      return '<div id="fo-' + id + "-" + j + '"><dt>' + M(c[0], "inline") + "</dt><dd>" + M(c[1]) + lxPlusHTML(p, noteEx) + keys.map(k => memoTagHTML(k)).join("") + "</dd></div>";
+    }).join("") + "</dl>";
+    const own = home.map((hm, i) => hm === -1 ? i : -1).filter(i => i >= 0);
+    if (own.length) h += '<h3 class="lx-sub-h">' + (co.length ? "További képletek és tételek" : "Képletek és tételek") + '</h3><div class="fblocks hlx">' + own.map(i => '<div id="fk-' + id + "-" + i + '">' + formulaBlockHTML(cs[i], id + ":" + i) + "</div>").join("") + "</div>";
+    return h + lxNotationHTML(l);
+  }
+  // a lecke képletei (az összefoglalóhoz): név → hol szerepel
+  function lxFormulaIndex(l) {
+    const home = lxCardHome(l), id = l.id;
+    return (l.cards || []).map((c, i) => home[i] === -2 ? null : [home[i] >= 0 ? "fo-" + id + "-" + home[i] : "fk-" + id + "-" + i, c[0]]).filter(Boolean);
+  }
+  // minden képlet, ami a Fogalmak és képletek fejezetben megjelenik (felolvasott alakban)
+  function lxShownSpeech(l) {
+    const home = lxCardHome(l);
+    return (l.concepts || []).flatMap(c => lxMath(c[0] + " " + c[1])).concat((l.cards || []).filter((c, i) => home[i] !== -2).flatMap(c => lxMath(c[1]))).map(lxSp).join(" | ");
+  }
+  // összefoglaló: kimarad az a pont, amely csak a fent már szereplő képleteket ismétli
+  function lxSummaryItems(l) {
+    const items = [...String(l.summary || "").matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m => m[1]);
+    const shown = lxShownSpeech(l);
+    return items.filter(x => {
+      const fs = lxMath(x).map(lxSp).filter(f => f.length >= 4); if (!fs.length) return true;
+      const rest = lxPlain(x).split(" ").filter(w => w.length >= 3).length;
+      return !(fs.every(f => shown.includes(f)) && rest <= 5);
+    });
+  }
+  // jelölések: kimarad a sor, amely egy fent már szereplő képletet ismétel
+  function lxNotationHTML(l) {
+    const n = X(l).notation; if (!n || !n.length) return "";
+    const shown = (l.concepts || []).flatMap(c => lxMath(c[1])).concat((l.cards || []).flatMap(c => lxMath(c[1]))).map(lxSp).join(" | ");
+    const rows = n.filter(r => !lxMath(r[0] + " " + r[1]).some(f => /=/.test(f) && lxSp(f).length >= 6 && shown.includes(lxSp(f))));
+    if (!rows.length) return "";
+    return '<details class="sec notation"><summary><h3 class="sec-sum">Jelölések és változók <span class="sec-count">(' + rows.length + ')</span></h3></summary><dl class="notlist">' + rows.map(r => '<div class="nrow"><dt>' + M(r[0], "inline") + "</dt><dd>" + M(r[1], "inline") + "</dd></div>").join("") + "</dl></details>";
+  }
+
   function pageLesson(id) {
     const l = BY_ID[id];
     if (!l) return pageNotFound();
@@ -14888,6 +16986,7 @@ window.LENYEG = {
     });
     hlLesson(root, l);
     if (target) {
+      if (target === "kepletek") target = "fogalmak";
       const c = C.find(x => x.id === target) || C.find(x => x.step === (STEP_ALIAS[target] || target));
       if (c && c.id !== "bevezetes") { const tg = document.getElementById("sec-" + c.id); if (tg) setTimeout(() => lxGo(tg), 0); }
     }
