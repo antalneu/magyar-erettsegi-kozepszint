@@ -18,11 +18,32 @@ Egyetlen kész HTML-oldal (`index.html`) a hozzá tartozó képekkel és PDF-ekk
 
 A lecke egyetlen oldal, mint a töri és az irodalom oldalon (közös LX-leckerendszer). Bal oldalon (telefonon a lap tetején, lenyitható sávban) a fejezettérkép; a fejezetek három szakaszba tartoznak:
 
-1. **Megértés:** Bevezetés, Fogalmak, Képletek és tételek, Szemléltetés.
+1. **Megértés:** Bevezetés, Fogalmak és képletek, Szemléltetés.
 2. **Alkalmazás:** Mikor melyik módszer?, Módszer lépésről lépésre, Kidolgozott példák, Gyakori hibák.
 3. **Ismétlés:** Összefoglalás, Felidézés (kérdések fordítható válasszal és képletkártyák), Önellenőrzés (saját feladatok szintenként, hivatalos érettségi feladatok).
 
 A fej alatt egy mondatban a lecke lényege áll, a legfontosabb rész kiemelve (`window.LENYEG`, 52 mondat). A Bevezetés az „Először egyszerűen” magyarázattal kezd, utána jön az „Ezt kell tudni” rész: kulcsképletek, „mikor melyiket?” és a fő fogalmak. Ezután következik, hogyan kérdezik az érettségin (hány feladatsorban volt), mit fogsz megtanulni, az előfeltételek és a hivatalos követelmény.
+
+**Fogalmak és képletek:** egy fejezet, amelyben minden fogalom alatt ott vannak a hozzá tartozó kártyaképletek és tételek. A képletek tehát nem egy külön fejezetben ismétlődnek. A fogalmak többségénél (308 fogalomnál a 313-ból) a definíció alatt egy kiemelt doboz magyarázza tovább. A doboz részei:
+
+- *Érthetőbben:* a definíció hétköznapi nyelven;
+- *Példa:* egy kidolgozott eset;
+- *Jó tudni:* következmények és tipikus csapdák, például hogy szigorúan növekvő sorozatnál az első tag alsó korlát, csökkenőnél felső korlát;
+- *Részletesen:* ahol kell, hivatkozás arra a leckére, amely a témát bővebben tárgyalja.
+
+Azok a kártyák, amelyek egyik fogalomhoz sem tartoznak, a fejezet végére, a „További képletek és tételek” részbe kerülnek. A jelöléstáblázat és az összefoglalás kihagyja azokat a képleteket, amelyek a fejezetben már szerepeltek.
+
+- Az adatok a `window.CONCEPT_PLUS` objektumban vannak (leckénként, a fogalom pontos nevével).
+- A `window.CARD_HOME` objektum a kártyák elhelyezését bírálja felül, ahol az automatikus párosítás (azonos képlet, azonos név, közös szavak) nem jó. A kulcsa `lecke:kártyaindex`, az értéke a fogalom indexe; a `-1` a „További képletek” részt jelenti, a `-2` pedig azt, hogy a kártya kimarad, mert egy másik kártya ugyanezt mondja.
+
+Az elv: egy képlet egy leckén belül csak egyszer jelenjen meg. Kivétel, ha a megismétlés a megértéshez kell, például egy kidolgozott példa lépéseiben.
+
+**Szemléltetés:** interaktív ábrák csúszkákkal és választókkal; egy leckében több is lehet (*Szemléltetés 1/3* és így tovább). Négy újabb ábra kifejezetten egy-egy nehezebb fogalmat szemléltet:
+
+- *Monotonitás és korlátosság* (Sorozatok): öt sorozat a korlátaival. A teli vonal jelzi azt a korlátot, amelyet a sorozat el is ér, a szaggatott azt, amelyet nem. Az ábrán látszik, hogy monoton sorozatnál az első tag mindig az egyik korlát.
+- *Konvexitás húrral* (Függvények jellemzése): két pont között a húr a grafikon fölött vagy alatt halad, vagy metszi azt (inflexió).
+- *Szórás* (Statisztikai mutatók): három adatsor ugyanazzal az átlaggal és terjedelemmel, de más szórással. Látszanak az eltérések, és az átlag ± szórás sáv.
+- *Feltételes valószínűség területtel* (Valószínűség): területmodell a szorzási szabályhoz, a teljes valószínűséghez és a Bayes-tételhez.
 
 **Kiemelések:** ugyanaz a rendszer, mint a másik két tantárgynál; kategóriánként ki-be kapcsolható, az „Átfutás” a többi szöveget elhalványítja.
 
