@@ -160,6 +160,39 @@
   "theme": "Egy érzékeny, szorongó kisgyermek nézőpontjából megjelenített világ: vidéki kisváros, családi emlékek, betegség, halálfélelem.",
   "structure": "Rövid, hangulatfestő versek füzére; impresszionista képek (színek, hangok, illatok), a gyermeki nézőpontot a felnőtt emlékező tudat szűri.",
   "interp": "A ciklus szerepversei egy érzékeny, szorongó kisgyermek szemével láttatják a világot – a felnőtt költő visszaemlékező tudata azonban mindig jelen van. A vidéki kisváros apró tárgyai és benyomásai impresszionista képekben jelennek meg. A halálfélelem és az emlékezés a kötet két legfontosabb rétege.",
+  "era": "A Nyugat első nemzedékének korai főműve (1910); impresszionista és szecessziós hangulatlíra, a szerepvers modern példája.",
+  "motifs": [
+   "gyermekkor",
+   "halálfélelem",
+   "kisváros",
+   "betegség",
+   "emlékezés"
+  ],
+  "scenes": [
+   {
+    "t": "A gyermeki látásmódú képek",
+    "why": "Az apró tárgyak és benyomások impresszionista rögzítése."
+   },
+   {
+    "t": "A halálfélelem versei",
+    "why": "A gyermeki szorongás mögött a felnőtt tudata."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan látja a gyermek a halált és a betegséget?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Mit jelent a felnőtt költő számára a gyermekkor felidézése?"
+   }
+  ],
+  "connections": [
+   "Kosztolányi: Hajnali részegség – az élet csodája",
+   "Tóth Krisztina: Vonalkód – gyermeki nézőpont",
+   "Weöres Sándor: Psyché – szerepjáték"
+  ],
   "keys": [
    "szerepvers, gyermeki nézőpont",
    "impresszionizmus",
@@ -237,6 +270,39 @@
   "theme": "Egy vidéki (sárszegi) család élethazugsága: a szülők szeretik, de titkon tehernek érzik csúnya, magányos, vénlány lányukat, Pacsirtát; amikor egy hétre elutazik, rádöbbennek elfojtott vágyaikra.",
   "structure": "Rövid időtartam (egy hét) köré szerkesztett regény; a szülők felszabadult napjai és a lány visszatérése; lélektani ábrázolás, finom irónia.",
   "interp": "A regény a szeretet és a teher kettősségét mutatja meg: a szülők szeretik lányukat, de titkon szenvednek attól, hogy csúnya és magányos. Pacsirta egyheti távolléte felszínre hozza az élethazugságot, amelyben a család évek óta él. Kosztolányi a kisvárosi Sárszeg egyhangú világában az elfojtott vágyak és a reménytelenség lélektanát rajzolja meg.",
+  "era": "A Nyugat-korszak lélektani regénye (1924); a realista ábrázolás a lélektani elemzés (tudattalan, elfojtás) felé fordul.",
+  "motifs": [
+   "élethazugság",
+   "csúnyaság",
+   "kisváros (Sárszeg)",
+   "szülői szeretet és teher",
+   "egy hét"
+  ],
+  "scenes": [
+   {
+    "t": "Pacsirta elutazása",
+    "why": "A szülők egy hétre felszabadulnak, és rádöbbennek elfojtott vágyaikra."
+   },
+   {
+    "t": "Az apa vallomása",
+    "why": "A kimondott igazság: a lány teher, és ezt soha nem mondhatják ki."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Lehet-e egyszerre szeretni valakit és tehernek érezni?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen a kisvárosi élet egyhangúsága és kötöttsége?"
+   }
+  ],
+  "connections": [
+   "Kosztolányi: Édes Anna – lélektani regény",
+   "Ibsen: A vadkacsa – élethazugság",
+   "Háy János: A Gézagyerek – a családi teher"
+  ],
   "keys": [
    "élethazugság",
    "kisvárosi (Sárszeg) világ",
@@ -257,6 +323,47 @@
   "theme": "A mintacseléd Édes Anna egy éjszaka megöli gazdáit, Vizyéket: a gyilkosság okai a megalázottság, a szeretethiány, az elszigeteltség és az elfojtás; társadalom- és lélekrajz.",
   "structure": "Keret: a Tanácsköztársaság bukása (1919, Kun Béla menekülése) és az azt követő évek; Anna szolgálata Vizyéknél, Jancsi csábítása, az estély utáni gyilkosság, a tárgyalás (Moviszter doktor védőbeszéde).",
   "interp": "A gyilkosság nem egyetlen okra vezethető vissza: a megalázottság, a szeretethiány, az elszigeteltség és az elfojtás együtt robban ki Annából. Vizyné számára a cseléd tárgy, nem ember – az úr–cseléd viszony embertelensége a regény társadalmi rétege. Moviszter doktor az egyetlen, aki megérti, hogy Annát nem kezelték emberként; a mű így egyszerre lélektani és társadalmi regény.",
+  "era": "A Nyugat-korszak lélektani regénye (1926); a realista társadalomrajz a modern lélektan (a tudattalan) eredményeivel egészül ki. A Tanácsköztársaság bukása utáni Budapesten játszódik.",
+  "motifs": [
+   "cseléd és úrnő",
+   "gyilkosság",
+   "tudattalan",
+   "megalázás",
+   "szeretethiány"
+  ],
+  "scenes": [
+   {
+    "t": "Anna érkezése Vizyékhez",
+    "why": "A mintacseléd tökéletes, de tárgyként kezelik."
+   },
+   {
+    "t": "Jancsi és Anna viszonya",
+    "why": "A kihasználás és a magára hagyás."
+   },
+   {
+    "t": "Moviszter doktor szavai a tárgyaláson",
+    "why": "Az egyetlen, aki Annát emberként látja."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Mi vezette Annát a gyilkosságig, ha ő maga sem tudja megmondani?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan teszi embertelenné az úr–cseléd viszony mindkét felet?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Ki a felelős a tragédiáért?"
+   }
+  ],
+  "connections": [
+   "Kosztolányi: Pacsirta – lélektani regény",
+   "Ibsen: Babaház – társadalmi szerepek elnyomása",
+   "Fábri Zoltán filmje (1958) – adaptáció"
+  ],
   "keys": [
    "lélektani motiváció, tudattalan",
    "úr–cseléd viszony embertelensége",
@@ -277,6 +384,39 @@
   "theme": "Az író alteregójának, Esti Kornélnak kalandjai, utazásai, emlékei; az író szabadabb, kalandosabb, felelőtlenebb énje szólal meg.",
   "structure": "Önálló, de összefüggő fejezetek (novellák); az elsőben az író és hasonmása találkozik; játékos nyelvi bravúrok, irónia (pl. a bolgár kalauzzal folytatott beszélgetés).",
   "interp": "Esti Kornél az író alteregója, a szabadabb, kalandosabb és felelőtlenebb én, aki megengedheti magának, amit a polgári író nem. A novellák a játékot, a nyelv szépségét és az iróniát állítják középpontba. A hasonmás-motívum az emberi személyiség kettősségéről szól; a ciklus laza szerkezete a modern próza felé mutat.",
+  "era": "Kosztolányi kései novellaciklusa (1933); a modern próza felé mutató, ironikus, nyelvi játékra épülő mű.",
+  "motifs": [
+   "alteregó",
+   "utazás",
+   "kaland",
+   "nyelv és idegen nyelv",
+   "irónia"
+  ],
+  "scenes": [
+   {
+    "t": "Az első fejezet: Esti Kornél bemutatása",
+    "why": "Az író és hasonmása megállapodik a közös könyvről."
+   },
+   {
+    "t": "A nyelvi kalandok",
+    "why": "A nyelv megértése és meg nem értése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Mit jelent, hogy a személyiségnek több arca van?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Mi a nyelv szerepe az emberi kapcsolatokban?"
+   }
+  ],
+  "connections": [
+   "Krúdy: Szindbád – alteregó",
+   "Kosztolányi: Hajnali részegség – a létezés csodája",
+   "Karinthy: Így írtok ti – nyelvi játék"
+  ],
   "keys": [
    "alteregó, hasonmás",
    "játék és nyelv",

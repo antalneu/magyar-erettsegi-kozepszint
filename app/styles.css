@@ -2288,3 +2288,31 @@ mark.mk mark.mk{border-bottom-style:dotted}
   .wk-toc li{margin:0 0 4px}
   .wk-toc a{min-height:32px;align-items:center;font-size:.8438rem}
 }
+
+/* A mű oldalának követelmény-fejezetei: kulcsrészletek, kérdések, kapcsolódások, ellenőrzőlista */
+.wk-scenes{list-style:none;margin:8px 0 0;padding:0;counter-reset:sc;display:grid;gap:10px}
+.wk-scenes li{counter-increment:sc;display:grid;grid-template-columns:2rem 1fr;column-gap:10px;padding:12px 14px;border:1px solid var(--rule);border-radius:var(--r-l);background:var(--sheet)}
+.wk-scenes li::before{content:counter(sc);grid-row:1/span 2;font:600 .875rem/1.9rem var(--mono);text-align:center;width:2rem;height:2rem;border-radius:50%;background:var(--tint);color:var(--ink)}
+.wk-scenes b{font-weight:600;line-height:1.4}
+.wk-scenes span{color:var(--ink2);line-height:1.55;margin-top:2px}
+.wk-q{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.wk-q li{display:flex;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);line-height:1.55}
+.wk-q li:last-child{border-bottom:0}
+.wk-asp{flex:none;min-width:6.5rem;font-size:.75rem;font-weight:600;letter-spacing:.02em;text-transform:uppercase;padding:3px 9px;border-radius:var(--pill);background:var(--info-soft);color:var(--info);text-align:center}
+.wk-asp[data-asp="etikai"]{background:var(--bad-soft);color:var(--bad)}
+.wk-asp[data-asp="torteneti"]{background:var(--warn-soft);color:var(--warn)}
+.wk-asp[data-asp="lelektani"]{background:var(--p-lilac-soft,var(--accent-soft));color:var(--p-mauve,var(--ink))}
+.wk-asp[data-asp="tarsadalmi"]{background:var(--ok-soft);color:var(--ok)}
+.wk-conn{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.wk-conn li{padding:10px 14px;border-left:3px solid var(--rule2);background:var(--sunk);border-radius:0 var(--r-m) var(--r-m) 0;line-height:1.5}
+.wk-conn li b{font-weight:600}
+.wk-conn li span::before{content:" – ";color:var(--muted)}
+.wk-check{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--rule);border-radius:var(--r-l);overflow:hidden;background:var(--sheet)}
+.wk-check li+li{border-top:1px solid var(--rule)}
+.wk-check a{display:grid;grid-template-columns:1.5rem 1fr auto;gap:10px;align-items:center;padding:12px 14px;min-height:var(--tap);color:var(--ink);text-decoration:none}
+.wk-check a:hover{background:var(--ghost-hover)}
+.wk-ck{display:inline-flex;width:1.5rem;height:1.5rem;border-radius:50%;align-items:center;justify-content:center;background:var(--ok-soft);color:var(--ok)}
+.wk-ck .i{width:14px;height:14px}
+@media (max-width:560px){.wk-q li{flex-direction:column;gap:4px}.wk-asp{min-width:0}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wk-asp[data-asp="lelektani"]{background:var(--accent-soft);color:var(--ink2)}}
+:root[data-theme="dark"] .wk-asp[data-asp="lelektani"]{background:var(--accent-soft);color:var(--ink2)}

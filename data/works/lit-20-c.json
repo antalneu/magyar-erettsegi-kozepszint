@@ -8,6 +8,39 @@
   "theme": "A személyiség szabadsága és önvédelme a társadalom, a közösség és a szerelem kötöttségeivel szemben; az individualista filozófia (Stirner) hatása.",
   "structure": "Tárgyias, a prózához közelítő, logikusan érvelő versek; a lírai én gyakran párbeszédben áll a világgal vagy a társsal.",
   "interp": "A kötet a személyiség szabadságát állítja középpontba: az én önvédelmet keres a társadalom, a közösség, sőt a szerelem kötöttségeivel szemben. A tárgyias-gondolati líra szinte logikai pontossággal elemzi az ember helyzetét. Az individualizmus nem önzés, hanem a magány és a kiszolgáltatottság kimondása.",
+  "era": "A két világháború közötti magyar líra főműve (1932); a tárgyias-gondolati líra, a „harmadik Nyugat-nemzedék” egyik csúcsteljesítménye.",
+  "motifs": [
+   "én és világ",
+   "magány",
+   "szabadság",
+   "szerelem mint kötöttség",
+   "logikai érvelés"
+  ],
+  "scenes": [
+   {
+    "t": "Az individualista versek",
+    "why": "Az én önvédelme a társadalom kötöttségeivel szemben."
+   },
+   {
+    "t": "A szerelmes versek (pl. Semmiért egészen)",
+    "why": "A szerelem mint kizárólagos birtoklás vágya."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Mennyit követelhet magának az egyén a közösséggel és a szerelemmel szemben?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan fejezi ki a kötet a modern ember magányát?"
+   }
+  ],
+  "connections": [
+   "József Attila: Eszmélet – a korszak másik gondolati csúcsa",
+   "Szabó Lőrinc: A huszonhatodik év – szonettek",
+   "Babits gondolati lírája"
+  ],
   "keys": [
    "tárgyias-gondolati líra",
    "én és világ",
@@ -67,6 +100,39 @@
   "theme": "A dunántúli uradalmi cselédség zárt, kiszolgáltatott világa a szerző gyermekkori élményei alapján.",
   "structure": "Önéletrajzi elemekkel átszőtt, tényfeltáró próza; leírás, emlékezés és elemzés váltakozik.",
   "interp": "A szociográfia belülről, a cselédsorból kiemelkedett szerző emlékei alapján mutatja be a dunántúli uradalmi cselédek zárt világát. A hangnem tárgyszerű, de az elhallgatott nyomor feltárása erkölcsi vádirattá teszi. A mű a népi írók mozgalmának egyik alapműve.",
+  "era": "A népi írók mozgalmának szociográfiai alapműve (1936); a valóságfeltáró irodalom és a vallomásos próza határán.",
+  "motifs": [
+   "puszta",
+   "uradalmi cseléd",
+   "zártság",
+   "kiszolgáltatottság",
+   "kiemelkedés"
+  ],
+  "scenes": [
+   {
+    "t": "A pusztai élet leírása",
+    "why": "A cselédek világa belülről, tárgyszerű, mégis megrendítő részletekkel."
+   },
+   {
+    "t": "A szerző visszatekintése",
+    "why": "A kiemelkedett ember viszonya szülőföldjéhez."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen igazságtalanságokat tár fel a mű?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Milyen volt a két világháború közötti magyar vidék?"
+   }
+  ],
+  "connections": [
+   "Illyés: Egy mondat a zsarnokságról",
+   "Sütő András: Anyám könnyű álmot ígér – szociografikus próza",
+   "Móricz Zsigmond paraszti világa"
+  ],
   "keys": [
    "népi írók mozgalma",
    "szociográfia",
@@ -258,6 +324,39 @@
   "theme": "Játékos, zenei gyermekversek, amelyekben a ritmus és a hangzás maga a jelentés.",
   "structure": "Rövid, változatos ritmusú, dallamos versek; mondókák, mesés-képzeletbeli figurák.",
   "interp": "A gyermekversekben a ritmus és a hangzás maga a jelentés: a szöveg játék, mondóka, dal, amelyet a gyerek a testével is átél. Weöres a nyelv zenéjét szabadítja fel, ezért ezek a versek felnőttként olvasva is a költészet alapjait mutatják. A gyermekvers egyben kiút is volt az 1950-es évek kényszerhelyzetéből, amikor a költő felnőtt verseit nem adhatta ki.",
+  "era": "A 20. század második felének magyar gyermeklírája (1955); Weöres zenei, ritmikai kísérletei a gyermekvers műfajában teljesedtek ki, a kényszerű hallgatás éveiben.",
+  "motifs": [
+   "ritmus és dallam",
+   "játék",
+   "tündérvilág",
+   "természet",
+   "hangutánzás"
+  ],
+  "scenes": [
+   {
+    "t": "A címadó Bóbita",
+    "why": "A hangzás és a ritmus maga teremti meg a mesevilágot."
+   },
+   {
+    "t": "A mondókaszerű versek",
+    "why": "A gyermek testi ritmusérzékére épülő játékok."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Lehet-e egy vers értelme maga a hangzás?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Miért fordult sok költő az 1950-es években a gyermekvers és a fordítás felé?"
+   }
+  ],
+  "connections": [
+   "Weöres: Psyché – nyelvi virtuozitás",
+   "Kányádi Sándor gyermekversei",
+   "Varró Dániel: Túl a Maszat-hegyen – nyelvi játék"
+  ],
   "keys": [
    "gyermekvers",
    "zeneiség, ritmus",
@@ -278,6 +377,39 @@
   "theme": "Egy kitalált 19. századi költőnő élete és versei – a szerepjáték mint a költői szabadság és a nyelvi teljesség kifejezése.",
   "structure": "A kitalált költőnő verseiből és életének dokumentumaiból összeálló, korhű nyelvet imitáló kompozíció.",
   "interp": "A mű álarcos költészet: Weöres egy kitalált 19. századi költőnőt, Lónyay Erzsébetet teremt meg, életrajzával és verseivel együtt. A szerepjáték a költői szabadság kifejezése – a költő más korok nyelvén, más személyiségként is meg tud szólalni. A nyelvi virtuozitás a magyar költői hagyomány gazdagságát mutatja meg.",
+  "era": "A magyar posztmodern előfutára (1972); álarcos, szerepjátszó költészet, amely a 19. század eleji nyelvet és formákat eleveníti fel.",
+  "motifs": [
+   "álarc, szerep",
+   "költőnő",
+   "szerelem és szabadság",
+   "korabeli nyelv",
+   "élet és költészet"
+  ],
+  "scenes": [
+   {
+    "t": "Psyché versei",
+    "why": "A kitalált költőnő egy egész korszak hangján szólal meg."
+   },
+   {
+    "t": "Az életrajzi keret",
+    "why": "A fiktív életrajz és a dokumentumok játéka."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Mitől hiteles egy kitalált költő verse?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen helyzete volt a nőnek a 19. század eleji irodalmi életben?"
+   }
+  ],
+  "connections": [
+   "Weöres: Bóbita",
+   "Csokonai, Berzsenyi kora – az imitált nyelv forrása",
+   "Kosztolányi: A szegény kisgyermek panaszai – szerepvers"
+  ],
   "keys": [
    "álarcos költészet",
    "szerepvers",
@@ -335,6 +467,39 @@
   "theme": "A 20. századi ember abszurd helyzetei: háború, hatalom, bürokrácia, halál – groteszk látásmódban.",
   "structure": "Néhány soros vagy egy-két oldalas szövegek; gyakran hivatalos szövegtípusok (hirdetés, közlemény, levél) kifordítása; az olvasó feladata a megfejtés.",
   "interp": "Az egypercesek a lehető legkevesebb szóval egy egész abszurd helyzetet villantanak fel, és a hiányzó részeket az olvasóra bízzák. A groteszk látásmód a 20. század tapasztalatait – háború, diktatúra, bürokrácia – a hétköznapi élet nyelvén, gyakran csattanóval mutatja meg. Az olvasó társszerzővé válik: neki kell kimondania, mi a valódi tét.",
+  "era": "A 20. század második felének rövidprózája; a groteszk és az abszurd látásmód magyar csúcsteljesítménye. A műfaj újszerű: a végletes tömörség a modern, töredékes valóságtapasztalatot fejezi ki.",
+  "motifs": [
+   "abszurd helyzet",
+   "hatalom és bürokrácia",
+   "halál",
+   "háború",
+   "hétköznapi tárgyak"
+  ],
+  "scenes": [
+   {
+    "t": "A rövid szöveg csattanója",
+    "why": "A kihagyás és a fordulat az olvasót gondolkodásra kényszeríti."
+   },
+   {
+    "t": "A „használati utasítás” jellegű bevezető",
+    "why": "Örkény maga írja le, hogyan kell olvasni ezeket a szövegeket."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen abszurd helyzeteket teremt a hatalom és a bürokrácia?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Miért nevetünk és borzongunk egyszerre a groteszk szövegeken?"
+   }
+  ],
+  "connections": [
+   "Örkény: Tóték – groteszk dráma",
+   "Karinthy Frigyes humoros, abszurd prózája",
+   "Kafka: Az átváltozás – a képtelen esemény tárgyilagos előadása"
+  ],
   "keys": [
    "groteszk",
    "végletes tömörség",
@@ -357,6 +522,39 @@
   "theme": "A front közeledtekor egy halálos beteg idegen asszony fát vásárol egy faiskolában – halál és élet, mulandóság és megmaradás.",
   "structure": "Ellenpontozó szerkezet: a beteg, magányos látogató ↔ a gyermeket váró, életerős fiatal asszony; szűkszavú, tárgyilagos elbeszélés.",
   "interp": "A novella az ellenpontozásra épül: a front közeledtekor, egy halálos beteg asszony vásárol fát, amelynek gyümölcsét már nem láthatja. A fa a megmaradás, a jövőbe vetett bizalom jelképe, szemben az egyéni élet mulandóságával. A kihagyásos elbeszélés az olvasóra bízza a jelentés kibontását.",
+  "era": "Örkény novellája az 1960-as évek elejéről; a groteszk látásmód és a kihagyásos, ellenpontozó elbeszélés jellemzi.",
+  "motifs": [
+   "fa",
+   "háború, front",
+   "betegség és halál",
+   "jövő",
+   "faiskola"
+  ],
+  "scenes": [
+   {
+    "t": "A fa megvásárlása",
+    "why": "A halálos beteg asszony a jövőbe fektet: ellenpont a pusztulással."
+   },
+   {
+    "t": "A front közeledése",
+    "why": "A háttér pusztulása erősíti a gesztus jelentését."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Miért ültet fát valaki, aki tudja, hogy nem éri meg a gyümölcsét?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mit jelent a jövőért vállalt felelősség?"
+   }
+  ],
+  "connections": [
+   "Örkény: Egyperces novellák",
+   "Örkény: Tóték",
+   "A fa mint élet- és megmaradás-szimbólum a lírában"
+  ],
   "keys": [
    "ellenpontozás",
    "a fa mint a megmaradás jelképe",
@@ -377,6 +575,43 @@
   "theme": "Egy írónő és házvezetőnője, Szeredás Emerenc évtizedes kapcsolata; szeretet, tisztelet, bűntudat; szabad-e valakit akarata ellenére megmenteni?",
   "structure": "Első személyű, visszatekintő vallomás; a címadó zárt ajtó mint központi motívum.",
   "interp": "A regény vallomás és önvád: az elbeszélő írónő utólag gondolja végig Emerenccel való kapcsolatát és saját felelősségét. Az ajtó, amelyet Emerenc senki előtt nem nyit ki, a magánszféra és az emberi méltóság jelképe. A kérdés, hogy szabad-e valakit akarata ellenére megmenteni, nyitott marad – a jó szándék itt is sebet ejt.",
+  "era": "A 20. század második felének magyar regénye (1987); vallomásos, önvizsgáló próza, nemzetközi sikerrel.",
+  "motifs": [
+   "ajtó",
+   "magánszféra",
+   "segítség és erőszak",
+   "bűntudat",
+   "macska és állatok"
+  ],
+  "scenes": [
+   {
+    "t": "A zárt ajtó",
+    "why": "Emerenc senkit sem enged be: méltóság és titok."
+   },
+   {
+    "t": "A „megmentés”",
+    "why": "Az elbeszélő az asszony akarata ellenére segít, ezzel megalázza."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Szabad-e valakit akarata ellenére megmenteni?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan dolgozza fel az elbeszélő a bűntudatát?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan jelenik meg két különböző társadalmi helyzetű nő kapcsolata?"
+   }
+  ],
+  "connections": [
+   "Szabó Magda: Abigél",
+   "Kosztolányi: Édes Anna – úrnő és szolgáló",
+   "Márai: A gyertyák csonkig égnek – a múlt számvetése"
+  ],
   "keys": [
    "vallomás és önvád",
    "ajtó-motívum: magánszféra, méltóság",
@@ -397,6 +632,39 @@
   "theme": "Egy kamaszlány felnőtté válása egy zárt leánynevelő intézetben a második világháború idején; bizalom, titok, ellenállás.",
   "structure": "Fejlődésregény-szerű, lineáris cselekmény titokzatos szállal (Abigél kilétének rejtélye).",
   "interp": "A zárt leánynevelő intézet a háborús világ kicsinyített mása, ahol Ginának meg kell tanulnia, kiben bízhat. Felnőtté válása a bizalom, a titoktartás és az erkölcsi döntések próbája. Abigél, a titokzatos segítő alakja azt jelzi, hogy a jóság és az ellenállás rejtetten is működhet.",
+  "era": "A 20. század második felének ifjúsági regénye (1970); a második világháború idején, zárt leányintézetben játszódó nevelődési történet.",
+  "motifs": [
+   "zárt intézet",
+   "titok",
+   "bizalom",
+   "Abigél-szobor",
+   "háború"
+  ],
+  "scenes": [
+   {
+    "t": "Gina beilleszkedése",
+    "why": "A kiközösítés és a lassú befogadás."
+   },
+   {
+    "t": "Abigél kilétének kiderülése",
+    "why": "A rejtett jóság és ellenállás felismerése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Hogyan lehet tisztességesnek maradni háborús körülmények között?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan érik felnőtté Gina a megpróbáltatások során?"
+   }
+  ],
+  "connections": [
+   "Szabó Magda: Az ajtó",
+   "Molnár Ferenc: A Pál utcai fiúk – közösség és felnőtté válás",
+   "Tévésorozat (1978) – adaptáció"
+  ],
   "keys": [
    "felnőtté válás",
    "háború és erkölcs",
@@ -416,6 +684,43 @@
   "theme": "A pénz és az érvényesülés uralta párizsi társadalom; apai önfeláldozás és hálátlanság; egy fiatalember (Rastignac) beavatása a társasági életbe.",
   "structure": "Az *Emberi színjáték* része; visszatérő szereplők, mindentudó, kommentáló elbeszélő, részletező környezetrajz.",
   "interp": "A regény a pénz és az érvényesülés uralta párizsi társadalom rajza: Goriot apó mindenét feláldozza lányaiért, akik hálátlanul elhagyják. Rastignac, a fiatal vidéki diák a regény során beavatódik a társasági életbe, és megtanulja annak törvényeit. Balzac típusokat alkot, akik a társadalom működését testesítik meg.",
+  "era": "A francia realizmus alapműve (1835); az Emberi színjáték ciklus része, a társadalom típusokon keresztüli bemutatásával.",
+  "motifs": [
+   "pénz",
+   "apai szeretet",
+   "hálátlanság",
+   "panzió",
+   "érvényesülés"
+  ],
+  "scenes": [
+   {
+    "t": "A Vauquer-panzió leírása",
+    "why": "A környezet pontos rajza jellemzi a lakókat."
+   },
+   {
+    "t": "Goriot halála",
+    "why": "A lányok nem jönnek el; a hálátlanság csúcspontja."
+   },
+   {
+    "t": "Rastignac kihívása Párizsnak",
+    "why": "A fiatalember belép a pénz uralta világ harcába."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan teszi tönkre a pénz az emberi kapcsolatokat?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Meddig érdemes áldozatot hozni valakiért?"
+   }
+  ],
+  "connections": [
+   "Stendhal: Vörös és fekete – érvényesülés",
+   "Shakespeare: Lear király – hálátlan lányok",
+   "Mikszáth: A Noszty fiú esete – pénz és házasság"
+  ],
   "keys": [
    "realista társadalomrajz",
    "pénz és karrier",
@@ -436,6 +741,39 @@
   "theme": "Egy tehetséges, becsvágyó, alacsony sorból származó fiatalember felemelkedési kísérlete a restauráció Franciaországában.",
   "structure": "Julien Sorel útja: házitanító egy vidéki családnál → szeminárium → Párizs; a karrier tragikus bukással, kivégzéssel zárul.",
   "interp": "Julien Sorel a tehetség és a becsvágy útján akar felemelkedni, de alacsony származása miatt a restauráció zárt társadalma ellenállást mutat. A cím a két lehetséges pályát (hadsereg és egyház) jelzi. Stendhal pontos lélektani elemzéssel követi hőse belső vívódásait, és ezzel a romantika és a realizmus határán áll.",
+  "era": "A francia realizmus kezdete (1830); a romantika és a realizmus határán álló lélektani regény a restauráció koráról.",
+  "motifs": [
+   "becsvágy",
+   "vörös és fekete (katona és pap)",
+   "szerelem",
+   "képmutatás",
+   "Napóleon-kultusz"
+  ],
+  "scenes": [
+   {
+    "t": "Julien belépése a Rénal-házba",
+    "why": "A felemelkedés első lépése."
+   },
+   {
+    "t": "A per és Julien vége",
+    "why": "A társadalom ítélete a „betolakodó” felett."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Mennyire nyitott a restauráció társadalma a tehetséges, de szegény fiatalok előtt?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Mi hajtja Julient: becsvágy vagy szerelem?"
+   }
+  ],
+  "connections": [
+   "Balzac: Goriot apó – érvényesülés Párizsban",
+   "Flaubert: Bovaryné – illúzió és valóság",
+   "Napóleon kultusza a romantikában"
+  ],
   "keys": [
    "becsvágy és származás",
    "a cím: hadsereg (vörös) vagy egyház (fekete)",
@@ -456,6 +794,39 @@
   "theme": "A romantikus olvasmányokon nevelkedett vidéki asszony ábrándjai és a szürke polgári valóság ütközése (alcím: Vidéki erkölcsök).",
   "structure": "A házassággal kezdődik; Emma szerelmi kalandjai és eladósodása öngyilkossághoz vezetnek; személytelen elbeszélő.",
   "interp": "Emma Bovary romantikus olvasmányai alapján képzeli el az életet, és a szürke vidéki polgári valóság nem felel meg ábrándjainak. A bovaryzmus – az illúzió és a valóság szakadéka – a mű központi problémája. Flaubert személytelen elbeszélője nem ítélkezik, hanem tárgyilagosan mutatja be a hősnő tragédiáját.",
+  "era": "A francia realizmus csúcsa (1857); a személytelen elbeszélés és a pontos stílus mintája.",
+  "motifs": [
+   "olvasmányok",
+   "ábránd",
+   "vidéki unalom",
+   "házasságtörés",
+   "adósság"
+  ],
+  "scenes": [
+   {
+    "t": "Emma a bálban",
+    "why": "A fényűző világ felcsillanása, amely örökre elégedetlenné teszi."
+   },
+   {
+    "t": "Emma halála",
+    "why": "A kiábrándultság és az adósság vége."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan torzítják el az olvasmányok Emma valóságérzékét?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen lehetőségei vannak egy vidéki polgári asszonynak?"
+   }
+  ],
+  "connections": [
+   "Stendhal: Vörös és fekete",
+   "Kosztolányi: Pacsirta – vidéki élet, élethazugság",
+   "Ibsen: Babaház – a polgári házasság"
+  ],
   "keys": [
    "bovaryzmus",
    "személytelen elbeszélés",
@@ -476,6 +847,43 @@
   "theme": "Egy szegény kishivatalnok, Akakij Akakijevics tragédiája: új köpenyét ellopják, a hatóságok közönyösek, ő belebetegszik és meghal.",
   "structure": "Részletező realista elbeszélés groteszk-fantasztikus zárlattal (a köpönyegeket rabló kísértet).",
   "interp": "Akakij Akakijevics a kisember mintapéldája: jelentéktelen, magányos hivatalnok, akinek az új köpeny az élet értelmét jelenti. A köpeny ellopása és a hatóságok közönye tragédiához vezet – a bürokrácia embertelensége a mű társadalmi rétege. A groteszk befejezés a kisember utólagos „lázadásaként” is olvasható.",
+  "era": "Az orosz realizmus alapműve (1842); a kisember-ábrázolás mintája, groteszk elemekkel.",
+  "motifs": [
+   "köpönyeg",
+   "kishivatalnok",
+   "hideg Pétervár",
+   "hatalom közönye",
+   "kísértet"
+  ],
+  "scenes": [
+   {
+    "t": "Az új köpeny elkészülése",
+    "why": "A szegény hivatalnok egész élete egy tárgy körül forog."
+   },
+   {
+    "t": "A „jelentékeny személy”",
+    "why": "A hatalom kegyetlen közönye."
+   },
+   {
+    "t": "A kísértet",
+    "why": "A groteszk zárlat: a halott kisember „bosszúja”."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan bánik a bürokrácia a kisemberrel?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mi a közösség felelőssége a magányos, kiszolgáltatott emberért?"
+   }
+  ],
+  "connections": [
+   "Tolsztoj: Ivan Iljics halála – hivatalnoksors",
+   "Kafka: Az átváltozás – kiszolgáltatottság",
+   "Dosztojevszkij – a szegény ember alakja"
+  ],
   "keys": [
    "kisember",
    "bürokrácia",
@@ -497,6 +905,43 @@
   "theme": "A mintaszerű hivatalnok gyógyíthatatlan betegsége során felismeri, hogy élete a mások elvárásai szerint telt és üres volt; a halál elfogadása.",
   "structure": "A halál utáni képmutató gyászolók képével indul, majd visszatekint az életre; aprólékos lélektani ábrázolás, Geraszim mint ellenpont.",
   "interp": "Ivan Iljics élete a mások elvárásai szerint telt: mintaszerű hivatalnok volt, de belül üres. A betegség és a halál közelsége kényszeríti rá, hogy szembenézzen élete értelmetlenségével. A halál elfogadása a megvilágosodás pillanata – Tolsztoj lélektani realizmusa az élet értelmének kérdését teszi fel.",
+  "era": "Tolsztoj kései kisregénye (1886); a lélektani realizmus és az erkölcsi-vallásos útkeresés terméke.",
+  "motifs": [
+   "betegség",
+   "halál",
+   "hazugság",
+   "Geraszim, a szolga",
+   "fény"
+  ],
+  "scenes": [
+   {
+    "t": "A betegség kezdete",
+    "why": "Egy apró baleset indítja el a hanyatlást."
+   },
+   {
+    "t": "Geraszim gondoskodása",
+    "why": "Az egyetlen őszinte ember a hazugság közegében."
+   },
+   {
+    "t": "A halál pillanata",
+    "why": "A félelem fénnyé válik: megbékélés."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Mitől lesz egy élet értelmes vagy üres?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Miért gyötri Ivan Iljicset a környezete hazugsága?"
+   }
+  ],
+  "connections": [
+   "Gogol: A köpönyeg – hivatalnokvilág",
+   "Kosztolányi: Halotti beszéd – a halál és az egyszeri ember",
+   "Camus: Közöny – halál és elfogadás"
+  ],
   "keys": [
    "lélektani realizmus",
    "halál és az élet értelme",
@@ -518,6 +963,47 @@
   "theme": "Egy szegény pétervári diák, Raszkolnyikov egy elmélet nevében gyilkosságot követ el; a lelkiismeret gyötrelmei és Szonya szeretete a bűnbánat felé vezetik.",
   "structure": "A bűn elkövetése után a lélektani folyamat áll a középpontban; nyomozás és belső vívódás, bűnvallás, epilógus.",
   "interp": "Raszkolnyikov egy elmélet nevében gyilkol: a rendkívüli ember szerinte átléphet az erkölcsi határokon. A lelkiismeret azonban erősebb az elméletnél – a bűnhődés belül kezdődik, mielőtt a büntetés bekövetkezne. Szonya szeretete és hite vezeti a bűnbánat és a megváltás felé.",
+  "era": "Az orosz realizmus lélektani-filozófiai regénye (1866); a bűn és lelkiismeret mély lélektani elemzése.",
+  "motifs": [
+   "bűn",
+   "elmélet a rendkívüli emberről",
+   "lelkiismeret",
+   "Szonya és a Biblia",
+   "Szibéria"
+  ],
+  "scenes": [
+   {
+    "t": "A gyilkosság",
+    "why": "Az elmélet a gyakorlatban: a tett azonnal felborítja a lelkiismeretet."
+   },
+   {
+    "t": "Porfirij és Raszkolnyikov beszélgetései",
+    "why": "A lélektani párbaj."
+   },
+   {
+    "t": "Lázár feltámadásának olvasása",
+    "why": "Szonya hite a megváltás lehetőségét mutatja."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Átlépheti-e valaki az erkölcsi határt egy nagy eszme nevében?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan működik a lelkiismeret a bűn után?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Lehetséges-e megváltás szenvedés által?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: A néhai bárány – bűn és lelepleződés",
+   "Kosztolányi: Édes Anna – a gyilkosság lélektana",
+   "Camus: Közöny – gyilkosság és ítélet"
+  ],
   "keys": [
    "bűn és lelkiismeret",
    "lélektani-filozófiai regény",
@@ -537,6 +1023,39 @@
   "theme": "Az 1552-es egri ostrom: a kis létszámú védősereg Dobó István vezetésével visszaveri a török túlerőt; Bornemissza Gergely és Cecey Éva sorsa.",
   "structure": "Több részből álló, a hősök gyermekkorától az ostromig ívelő kalandos cselekmény; történelmi és kitalált szereplők.",
   "interp": "A történelmi regény a közösségi emlékezetet és a nemzeti identitást formálja: az 1552-es egri ostrom a kis közösség hősies helytállásának példája. A romantika (kaland, szerelem, hősiesség) és a realizmus (pontos korrajz) ötvözése teszi a művet ma is népszerűvé. Bornemissza Gergely felnövése egyben a hazaszeretet és a felelősség története.",
+  "era": "A magyar történelmi regény klasszikusa (1901); romantikus kaland és realista korrajz, nemzeti identitást formáló céllal.",
+  "motifs": [
+   "ostrom",
+   "hősiesség",
+   "gyűrű (a török amulett)",
+   "gyermekkor és felnőttség",
+   "csel"
+  ],
+  "scenes": [
+   {
+    "t": "Gergő és Vicuska gyerekkori kalandja",
+    "why": "A hős útja a gyermekkortól indul."
+   },
+   {
+    "t": "Az ostrom",
+    "why": "A kis létszámú védősereg összefogása."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Mit jelentett az egri győzelem 1552-ben?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mi a közösségért vállalt hősiesség értéke?"
+   }
+  ],
+  "connections": [
+   "Zrínyi: Szigeti veszedelem – török elleni harc",
+   "Herczeg: Az élet kapuja",
+   "Várkonyi Zoltán filmje (1968)"
+  ],
   "keys": [
    "történelmi regény",
    "közösségi emlékezet, identitásképzés",
@@ -557,6 +1076,35 @@
   "theme": "A hun korban, Attila udvarában játszódó történet egy rabszolgasorba került görög ifjú szemével; szerelem és lemondás.",
   "structure": "Első személyű, visszatekintő elbeszélés.",
   "interp": "Az első személyű elbeszélés a rabszolgasorba került görög ifjú, Zéta szemével mutatja be Attila udvarát. A szerelem és a lemondás lélektani története a hun kor egzotikus világában játszódik. Gárdonyi a történelmi háttér előtt az egyén belső világát állítja előtérbe.",
+  "era": "Gárdonyi történelmi regénye (1902); a hun kor egzotikus világa lélektani érdeklődéssel.",
+  "motifs": [
+   "Attila udvara",
+   "rabszolgasors",
+   "szerelem",
+   "lemondás",
+   "görög és hun világ"
+  ],
+  "scenes": [
+   {
+    "t": "Zéta beilleszkedése a hun udvarba",
+    "why": "A kultúrák találkozása egy idegen szemével."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan éli meg a viszonzatlan szerelmet a főhős?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Milyennek mutatja a regény a hun kort?"
+   }
+  ],
+  "connections": [
+   "Gárdonyi: Egri csillagok",
+   "Gárdonyi: Isten rabjai",
+   "Arany: Buda halála – a hun téma"
+  ],
   "keys": [
    "történelmi regény",
    "első személyű elbeszélés",
@@ -576,6 +1124,35 @@
   "theme": "Középkori kolostori élet az Árpád-korban; hit, lemondás, szolgálat.",
   "structure": "Egy szerzetes életútját követő, lírai hangvételű regény.",
   "interp": "A regény a középkori kolostori élet és a hit világát mutatja be. A szereplők a lemondás és a szolgálat útját választják, és a belső béke keresése válik fontossá. Gárdonyi lélektani érdeklődése itt a hit és az emberi vágyak összeütközésében mutatkozik meg.",
+  "era": "Gárdonyi történelmi regénye (1908); az Árpád-kori kolostori élet lélektani rajza.",
+  "motifs": [
+   "kolostor",
+   "hit",
+   "lemondás",
+   "szolgálat",
+   "Margit királylány"
+  ],
+  "scenes": [
+   {
+    "t": "A kolostori élet mindennapjai",
+    "why": "A hit és a szolgálat rendje."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Mit jelent a lemondás és a szolgálat a hívő ember életében?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan ütköznek a vágyak és a hit parancsai?"
+   }
+  ],
+  "connections": [
+   "Gárdonyi: A láthatatlan ember",
+   "Herczeg: Pogányok – Árpád-kor",
+   "Margit-legenda – középkori magyar irodalom"
+  ],
   "keys": [
    "történelmi regény",
    "hit és lemondás",

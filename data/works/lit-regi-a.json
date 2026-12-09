@@ -114,6 +114,36 @@
   "theme": "Szerelmi történet pásztori környezetben; Castelletti *Amarilli* című olasz művének átdolgozása, Júliának ajánlva.",
   "structure": "Dráma; nyomtatásban csak töredéke jelent meg, teljes kéziratos másolata 1958-ban került elő.",
   "interp": "A pásztorjáték az olasz minta átdolgozása, de Balassi a saját szerelmi költészetének világát, a Júlia-kultuszt is beleírja. A szerelem itt reneszánsz módon evilági, szenvedélyes érzés, amely próbatételeken keresztül teljesedik be. A mű a magyar nyelvű reneszánsz dráma egyik legkorábbi emléke.",
+  "era": "A magyar reneszánsz irodalom műve (16. század vége); olasz pásztorjáték átdolgozása, a reneszánsz szerelemfelfogás jegyében.",
+  "motifs": [
+   "pásztori világ",
+   "szerelem és próbatétel",
+   "Júlia",
+   "hűség",
+   "reneszánsz derű"
+  ],
+  "scenes": [
+   {
+    "t": "A szerelmesek próbatételei",
+    "why": "A szenvedélyes, evilági szerelem reneszánsz felfogása."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan ábrázolja a mű a szerelem szenvedélyét és kínjait?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Mit jelent egy olasz minta magyar átdolgozása a 16. században?"
+   }
+  ],
+  "connections": [
+   "Balassi: Júlia-versek – a szerelmi líra",
+   "Petrarca: Daloskönyv – a reneszánsz szerelmi költészet mintája",
+   "Shakespeare: Romeo és Júlia – reneszánsz szerelem"
+  ],
+  "theatre": "A 16. századi Magyarországon nem volt állandó színház; a darabot olvasásra vagy főúri udvari szórakoztatásra szánhatták – előadásáról nincs biztos adat.",
   "keys": [
    "reneszánsz szerelmi téma",
    "reneszánsz pásztorjáték",
@@ -133,6 +163,43 @@
   "theme": "A költő dédapjának, a szigetvári hősnek az 1566-os ostromban vállalt hősi halála; Isten büntetése és kegyelme, a mártírium és az erkölcsi győzelem.",
   "structure": "15 ének, Zrínyi-strófák (négy felező tizenkettes bokorrímmel); propozíció, invokáció Szűz Máriához, csodás elemek (angyalok, ördögök); epizódok: Deli Vid és Demirhám, Delimán és Kumilla.",
   "interp": "Az eposz barokk, teocentrikus világképre épül: Isten bünteti a bűnös magyarságot a törökkel, de a hős áldozata kegyelmet hoz. Zrínyi Miklós hősi halála mártírium, amely erkölcsi győzelem a vereségben. A költő az eposzi kellékeket keresztény értelemben formálja át, és a dédapja példáját a saját kora számára állítja mintául.",
+  "era": "A magyar barokk eposz főműve (1651); Tasso és Vergilius mintáját követi, a barokk teocentrikus világképet és a nemzeti sorskérdést egyesíti.",
+  "motifs": [
+   "ostrom",
+   "mártírium",
+   "isteni büntetés és kegyelem",
+   "hősi halál",
+   "angyalok és ördögök"
+  ],
+  "scenes": [
+   {
+    "t": "Az invokáció és az isteni terv",
+    "why": "Isten a bűnös magyarságot a törökkel bünteti, de Zrínyi áldozata kegyelmet hoz."
+   },
+   {
+    "t": "A kirohanás és Zrínyi halála",
+    "why": "A mártírhalál mint erkölcsi győzelem."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Hogyan kapcsolódik az eposz a 17. századi török elleni küzdelemhez?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Lehet-e győzelem a vereségben és a halálban?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Mit jelent a barokk teocentrikus világkép az eposzban?"
+   }
+  ],
+  "connections": [
+   "Homérosz, Vergilius – az eposzi hagyomány",
+   "Zrínyi: Az török áfium ellen való orvosság – a politikai program",
+   "Herczeg: Bizánc – ostrom és méltóságteljes bukás"
+  ],
   "keys": [
    "barokk teocentrikus világkép",
    "mártírium, erkölcsi győzelem",
@@ -154,6 +221,39 @@
   "theme": "A török elleni önálló magyar hadsereg és összefogás programja; Machiavelli hadtudományi gondolatait alkalmazza Magyarországra. Más címén: *Ne bántsd a magyart*.",
   "structure": "Érvelő prózai mű; kéziratban terjedt, nyomtatásban először 1705-ben jelent meg.",
   "interp": "A cím szerint a török „áfium” (méreg), amely ellen orvosság kell: ez az orvosság az önálló magyar hadsereg és a nemzeti összefogás. Zrínyi a nemzeti önvédelmet nem az idegen segítségre, hanem a saját erőre építi. A barokk retorika (figyelmeztetés, buzdítás, példák) a politikai cselekvésre szólít fel.",
+  "era": "A magyar barokk politikai prózájának fő műve (17. század közepe); a hadtudományi gondolkodás és a nemzeti önvédelem programja.",
+  "motifs": [
+   "áfium (méreg)",
+   "orvosság",
+   "önálló hadsereg",
+   "összefogás",
+   "Ne bántsd a magyart"
+  ],
+  "scenes": [
+   {
+    "t": "A cím metaforája",
+    "why": "A török a méreg, az összefogás és a saját hadsereg az orvosság."
+   },
+   {
+    "t": "A buzdító zárlat",
+    "why": "A barokk retorika cselekvésre szólít."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Miért nem bízhatott Zrínyi a Habsburg segítségben a török ellen?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Mit vár el a nemességtől a közösség védelmében?"
+   }
+  ],
+  "connections": [
+   "Zrínyi: Szigeti veszedelem – a költő Zrínyi",
+   "Machiavelli – a politikai gondolkodás forrása",
+   "Herczeg: Az élet kapuja – önerő és magára maradás"
+  ],
   "keys": [
    "nemzeti önvédelem",
    "politikai próza",
@@ -173,6 +273,39 @@
   "theme": "A Rákóczi-emigráció mindennapjai Törökországban, a honvágy, a hűség, a humor és az erkölcsi elmélkedés.",
   "structure": "207 levél egy kitalált nagynénihez („édes néném”, P. E. grófné); az első Gallipoliból (1717. október 10.), a többség Rodostóból kelt.",
   "interp": "A levelek egy kitalált „kedves néninek” szólnak, így a száműzetés magányában megteremtik a beszélgetés illúzióját. A honvágy, a fejedelem iránti hűség és az erkölcsi elmélkedés mellett a humor és az irónia segít elviselni a bujdosást. A csevegő, személyes hang a magyar szépprózai levél műfajának egyik csúcsa.",
+  "era": "A 18. századi magyar szépprózai levél csúcsa; a Rákóczi-emigráció élményéből születő, francia mintájú fiktív levélgyűjtemény.",
+  "motifs": [
+   "honvágy",
+   "bujdosás",
+   "fejedelem iránti hűség",
+   "irónia és humor",
+   "Rodostó"
+  ],
+  "scenes": [
+   {
+    "t": "A „kedves néni” megszólítása",
+    "why": "A fiktív címzett megteremti a beszélgetés illúzióját."
+   },
+   {
+    "t": "Rákóczi halála",
+    "why": "A fejedelem elvesztése a gyász és a hűség levele."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan segít a humor és az írás elviselni a száműzetést?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Milyen volt a Rákóczi-emigráció élete Törökországban?"
+   }
+  ],
+  "connections": [
+   "Herczeg: Pro libertate! – a Rákóczi-kor",
+   "Wass Albert: Adjátok vissza a hegyeimet! – honvágy",
+   "Kuruc kori költészet – a bujdosás motívuma"
+  ],
   "keys": [
    "fiktív levélforma",
    "honvágy és irónia",
@@ -193,6 +326,34 @@
   "theme": "Az Újszövetség teljes magyar fordítása, a reformáció anyanyelvűségi programja jegyében.",
   "structure": "Fordítás; a kötetben disztichonokban írt magyar vers is szerepel.",
   "interp": "A fordítás a reformáció anyanyelvűségi programját valósítja meg: Isten igéje magyarul is szóljon. Sylvester a magyar nyelv képességeit is bizonyítani akarta – ezért írta az első magyar disztichont. A mű az első Magyarországon nyomtatott magyar nyelvű könyv.",
+  "era": "A magyar reneszánsz és reformáció anyanyelvű kultúrájának korai emléke (1541); az első Magyarországon nyomtatott magyar nyelvű könyv.",
+  "motifs": [
+   "anyanyelv",
+   "Isten igéje",
+   "nyomtatás",
+   "disztichon"
+  ],
+  "scenes": [
+   {
+    "t": "Az első magyar disztichonok",
+    "why": "A magyar nyelv képes az antik időmértékes formára."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Miért volt forradalmi tett a Biblia anyanyelvre fordítása?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan változtatta meg a nyomtatás a műveltség terjedését?"
+   }
+  ],
+  "connections": [
+   "Károli Gáspár: Vizsolyi Biblia – a teljes fordítás",
+   "Heltai Gáspár: Száz fabula – a reformáció világi irodalma",
+   "Janus Pannonius – a latin nyelvű humanista költészet"
+  ],
   "keys": [
    "reformáció és anyanyelv",
    "magyar disztichon",
@@ -212,6 +373,48 @@
   "theme": "A teljes Biblia (Ó- és Újszövetség) első magyar protestáns fordítása.",
   "structure": "Ószövetség (a protestáns kánonban 39 könyv) és Újszövetség; Mantskovit Bálint vizsolyi nyomdájában készült.",
   "interp": "A fordítás a reformáció programját valósítja meg: mindenki a saját anyanyelvén olvashassa az Írást. Nyelve évszázadokig formálta a magyar irodalmi nyelvet, kifejezései közmondássá váltak. A bibliai műfajok (zsoltár, példázat, siratás) és toposzok magyarul ebből a szövegből jutottak el a későbbi költőkhöz.",
+  "era": "A reformáció anyanyelvűségi programjának fő eredménye Magyarországon: a teljes Biblia első, nyomtatott protestáns magyar fordítása (Vizsoly, 1590). Nyelve hosszú ideig a magyar irodalmi nyelv mintája volt.",
+  "motifs": [
+   "teremtés",
+   "bűnbeesés",
+   "özönvíz",
+   "kivonulás és ígéret földje",
+   "példázat",
+   "szenvedés és feltámadás"
+  ],
+  "scenes": [
+   {
+    "t": "Teremtéstörténet",
+    "why": "A világrend és az ember helye a teremtésben – számtalan irodalmi feldolgozás kiindulópontja."
+   },
+   {
+    "t": "Jónás könyve",
+    "why": "A küldetése elől menekülő próféta: Babits művének forrása."
+   },
+   {
+    "t": "A tékozló fiú példázata",
+    "why": "Bűn, megbánás és megbocsátás – a hazatérés motívuma."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Miért volt fontos a reformációnak, hogy az Írás anyanyelven szóljon?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan hatott a nyomtatott magyar Biblia a műveltségre és a nyelvre?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Milyen erkölcsi mintákat közvetítenek a bibliai példázatok?"
+   }
+  ],
+  "connections": [
+   "Sylvester János: Új testamentum (1541) – az előzmény",
+   "Babits: Jónás könyve – bibliai történet modern átírása",
+   "Madách: Az ember tragédiája – a bibliai keretszínek"
+  ],
   "keys": [
    "reformáció",
    "a magyar irodalmi nyelv formálása",
@@ -232,6 +435,34 @@
   "theme": "Aiszóposz meséinek átdolgozása; a tanulságok a korabeli magyar társadalom bűneit, visszásságait bírálják.",
   "structure": "Rövid állatmesék, mindegyik után részletes, a korabeli magyar viszonyokra alkalmazott tanulsággal.",
   "interp": "A fabulák Aiszóposz állatmeséit dolgozzák át, de a tanulságokat Heltai a korabeli magyar viszonyokra alkalmazza. A mesékhez fűzött hosszú magyarázatok a társadalom bűneit, a hatalmasok önkényét és az emberi gyarlóságokat bírálják. A tanító szándék és az élvezetes, magyaros próza együtt jellemzi a művet.",
+  "era": "A reformáció világi irodalmának fő műve (1566); a humanista tanító szándék és az élvezetes magyar próza ötvözete.",
+  "motifs": [
+   "állatmese",
+   "tanulság",
+   "hatalmasok önkénye",
+   "emberi gyarlóság"
+  ],
+  "scenes": [
+   {
+    "t": "Egy fabula és magyarázata",
+    "why": "Az állatmese tanulságát Heltai a magyar viszonyokra vonatkoztatja."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen társadalmi visszásságokat bírál Heltai?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mit tanít az állatmese az emberi viselkedésről?"
+   }
+  ],
+  "connections": [
+   "Aiszóposz meséi – a forrás",
+   "Fekete István: Vuk – állattörténet",
+   "Orwell: Állatfarm – állatmese és szatíra"
+  ],
   "keys": [
    "tanító célú próza",
    "társadalombírálat",
@@ -251,6 +482,36 @@
   "theme": "Szophoklész *Élektrá*jának átdolgozása: a zsarnok elleni bosszú és a jogos ellenállás kérdése.",
   "structure": "Dráma; az eredetitől eltérően a zsarnokot a színen ölik meg.",
   "interp": "Az antik tragédia átdolgozása a zsarnokság és a jogos ellenállás kérdését teszi fel: szabad-e bosszút állni a gonosz uralkodón? Bornemissza a görög témát a saját korának erkölcsi és vallási kérdéseire alkalmazza. A mű a magyar dráma egyik legkorábbi emléke.",
+  "era": "A magyar reneszánsz dráma korai emléke (1558); antik tragédia átdolgozása a reformáció szellemében.",
+  "motifs": [
+   "bosszú",
+   "zsarnok",
+   "jogos ellenállás",
+   "testvér",
+   "antik minta"
+  ],
+  "scenes": [
+   {
+    "t": "Elektra és Oresztész bosszúja",
+    "why": "A zsarnok elleni fellépés jogosságának kérdése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Jogos-e a zsarnok elleni erőszak?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Hogyan alkalmazza Bornemissza az antik témát a saját kora kérdéseire?"
+   }
+  ],
+  "connections": [
+   "Szophoklész: Élektra és Antigoné – a görög tragédia",
+   "Katona: Bánk bán – zsarnokság és ellenállás",
+   "Balassi: Szép magyar komédia – reneszánsz dráma"
+  ],
+  "theatre": "A 16. századi Magyarországon az iskolai színjátszás és az alkalmi előadások jelentették a színházat; a mű elsősorban olvasott-tanító drámaként maradt fenn.",
   "keys": [
    "antik minta magyar átdolgozása",
    "zsarnokság és ellenállás",
@@ -288,6 +549,35 @@
   "theme": "A katolikus hit igazságának bizonyítása a protestánsokkal szemben – az ellenreformáció fő magyar nyelvű műve.",
   "structure": "Terjedelmes, érvelő prózai mű barokk körmondatokkal.",
   "interp": "A hitvitázó értekezés a katolikus hit igazságát bizonyítja a protestánsokkal szemben – az ellenreformáció legfontosabb magyar nyelvű műve. Pázmány retorikus érvelése, erőteljes képei és gazdag nyelve a barokk próza mintájává tették. A vita célja a meggyőzés, ezért a szöveg logikus, érvelő felépítésű.",
+  "era": "A magyar barokk próza és az ellenreformáció fő műve (1613); a retorikus érvelés és a magyar nyelvű tudományos próza mintája.",
+  "motifs": [
+   "hitvita",
+   "igazság",
+   "érvelés",
+   "retorika",
+   "katolikus megújulás"
+  ],
+  "scenes": [
+   {
+    "t": "A vitázó érvelés",
+    "why": "Pázmány logikusan, erőteljes képekkel cáfolja ellenfeleit."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Mi volt az ellenreformáció célja Magyarországon?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Hogyan épül fel egy meggyőző érvelés?"
+   }
+  ],
+  "connections": [
+   "Zrínyi: Szigeti veszedelem – barokk világkép",
+   "Károli: Vizsolyi Biblia – a protestáns oldal",
+   "Az érvelés és retorika fogalmai (nyelvtan: retorika lecke)"
+  ],
   "keys": [
    "barokk próza",
    "ellenreformáció",
@@ -307,6 +597,47 @@
   "theme": "Akhilleusz haragja a tízéves trójai háború utolsó heteiben: Agamemnón elveszi Briszéiszt, Akhilleusz kivonul a harcból; Patroklosz halála után visszatér, megöli Hektórt, majd kiadja holttestét Priamosznak.",
   "structure": "24 ének, kb. 15 700 sor, hexameter; Hektór temetésével zárul.",
   "interp": "A mű nem a háború egészéről, hanem egyetlen indulat, Akhilleusz haragjának következményeiről szól. A hősi becsület (dicsőség, zsákmány, tisztelet) a legfőbb érték, de a gyász megmutatja ennek az árát: Patroklosz halála fordítja vissza Akhilleuszt a harcba. A záró jelenet, amikor Akhilleusz kiadja Hektór holttestét Priamosznak, a közös emberi szenvedés felismerése – a harag itt csillapodik le.",
+  "era": "Az európai irodalom egyik kezdőpontja: az archaikus görög hősi epika, amely szóbeli előadói hagyományból nőtt ki. Az eposz műfaji mintája (in medias res kezdés, invokáció, isteni beavatkozás, állandó jelzők, eposzi hasonlatok) innen öröklődik a későbbi korokra.",
+  "motifs": [
+   "harag",
+   "hősi becsület és dicsőség",
+   "barátság és gyász",
+   "istenek beavatkozása",
+   "a holttest sorsa"
+  ],
+  "scenes": [
+   {
+    "t": "A nyitány",
+    "why": "A segélykérés a harag témáját jelöli ki: a mű egy indulat következményeiről szól, nem a háború egészéről."
+   },
+   {
+    "t": "Hektór és Andromakhé búcsúja",
+    "why": "A harcos hős emberi, családi arca: a háború ára a családnak."
+   },
+   {
+    "t": "Priamosz Akhilleusznál",
+    "why": "Az ellenfelek közös gyásza; a harag feloldódása a könyörületben."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Meddig jogos a sértett becsület védelme, ha mások halálát okozza?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan változik Akhilleusz a gyász hatására a haragtól a könyörületig?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Milyen értékrendet mutat a hősi társadalom (zsákmány, rang, dicsőség)?"
+   }
+  ],
+  "connections": [
+   "Odüsszeia (Homérosz): a leleményes hős szemben a harcos hőssel",
+   "Zrínyi: Szigeti veszedelem – az eposzi kellékek keresztény átformálása",
+   "Vergilius: Aeneis – a római nemzeti eposz homéroszi mintára"
+  ],
   "keys": [
    "a haragvó hős",
    "hősi becsület és gyász",
@@ -326,6 +657,47 @@
   "theme": "Odüsszeusz tízéves hazatérése a trójai háború után Ithakára, ahol leszámol a felesége, Pénelopé kezére pályázó kérőkkel.",
   "structure": "24 ének, kb. 12 100 sor, hexameter; in medias res kezdés, 1–4. ének: Télemakheia, 9–12. ének: Odüsszeusz saját elbeszélése (Polüphémosz, Kirké, alvilág, szirének).",
   "interp": "Az Iliász harcos hőse helyett itt a leleményes, tűrő és alkalmazkodó ember áll a középpontban: Odüsszeusz ésszel és cselekkel jut túl a próbákon. A hazatérés (nosztosz) egyszerre földrajzi út és az otthon, a család, az önazonosság visszaszerzése. Pénelopé hűsége az ellenpont: amíg ő kitart, van hová hazatérni.",
+  "era": "Archaikus görög eposz, az Iliász párdarabja. A hazatérés-történet (nosztosz) és a kalandos utazás mintája lett az európai irodalomban; a kerettel és visszaemlékezéssel tagolt elbeszélés az összetett epikai szerkezet korai példája.",
+  "motifs": [
+   "hazatérés",
+   "út és vándorlás",
+   "cselvetés, lelemény",
+   "hűség és várakozás",
+   "alászállás az alvilágba"
+  ],
+  "scenes": [
+   {
+    "t": "Odüsszeusz a küklopsznál („Senki”)",
+    "why": "Az ész és a lelemény győz az erő felett."
+   },
+   {
+    "t": "Alászállás az alvilágba",
+    "why": "A halottakkal való találkozás: a múlt és a halandóság szembesítése."
+   },
+   {
+    "t": "A kérők megölése, felismerés",
+    "why": "Az otthon és a rend helyreállítása; Pénelopé próbája."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Igazolható-e a csel és a hazugság, ha a hazatérést szolgálja?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Mit jelent a hűség a hosszú várakozásban (Pénelopé, Télemakhosz)?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan áll helyre a családi és közösségi rend a hős visszatérésével?"
+   }
+  ],
+  "connections": [
+   "Iliász (Homérosz): a két hőstípus összevetése",
+   "Babits: Jónás könyve – az utazás és küldetés motívuma",
+   "Joyce, illetve a modern „hazatérés”-regények továbbírják a mintát"
+  ],
   "keys": [
    "hazatérés (nosztosz)",
    "a leleményes, vándorló hős",
@@ -364,6 +736,47 @@
   "theme": "A trójai Aeneas útja Trója pusztulásától Itáliáig, ahol utódai megalapítják Rómát; Dido, a karthágói királynő tragikus szerelme.",
   "structure": "12 ének, hexameter; Róma nemzeti eposza Augustus korából.",
   "interp": "Aeneas nem egyéni dicsőségért küzd, hanem egy közösségi küldetést teljesít: Róma megalapításának előkészítését. A „pius” (kötelességtudó) hős a személyes boldogságról is lemond – Didót elhagyja, mert az istenek akarata Itáliába szólítja. Az eposz így a római állam és Augustus korának nemzeti mítosza, de a lemondás fájdalmát is érzékelteti.",
+  "era": "Az augustusi kor római eposza: tudatosan Homéroszt követi (az első hat ének az Odüsszeiát, a második hat az Iliászt idézi), de nemzeti és politikai küldetést ad neki – Róma és az uralkodóház eredetét.",
+  "motifs": [
+   "küldetés",
+   "kötelesség (pietas)",
+   "lemondás",
+   "menekülés és honalapítás",
+   "alvilág és jóslat"
+  ],
+  "scenes": [
+   {
+    "t": "Trója pusztulása",
+    "why": "A régi haza elvesztése indítja a küldetést."
+   },
+   {
+    "t": "Dido és Aeneas",
+    "why": "A szerelem és a kötelesség ütközése; Dido tragédiája."
+   },
+   {
+    "t": "Alvilágjárás",
+    "why": "Aeneas meglátja Róma jövendő nagyjait: a küldetés értelmet kap."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Szabad-e a közösségi küldetésért feláldozni a személyes boldogságot?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Hogyan szolgálja az eposz Augustus korának politikai céljait?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan ábrázolja a mű Dido szenvedését és elhagyatottságát?"
+   }
+  ],
+  "connections": [
+   "Homérosz eposzai: a minta és az átformálás",
+   "Dante: Isteni színjáték – Vergilius mint kalauz",
+   "Zrínyi: Szigeti veszedelem – nemzeti eposz és isteni terv"
+  ],
   "keys": [
    "a kötelességtudó hős (pius Aeneas)",
    "küldetés és lemondás",
@@ -419,6 +832,47 @@
   "theme": "Kb. 250 mítosz az átváltozásokról, a világ teremtésétől Julius Caesar istenüléséig (pl. Daidalosz és Ikarosz, Orpheusz és Eurüdiké, Narkisszosz).",
   "structure": "15 könyv, hexameter, folyamatos elbeszélésként összefűzött történetek.",
   "interp": "A mű összekötő elve maga az átváltozás: a világban semmi sem állandó, minden alakot ölthet és elveszíthet. A mítoszok gyakran a szenvedély, a gőg vagy a tiltás áthágásának következményeit mutatják meg (Ikarosz, Narkisszosz). Az európai irodalom és képzőművészet innen ismeri a legtöbb antik történetet, ezért motívumai újra meg újra visszatérnek.",
+  "era": "Az augustusi kor római költészetének kései műve: játékos, elegáns elbeszélő költemény, amely nem egyetlen hősre, hanem az átváltozás közös motívumára fűzi fel a mítoszokat. A reneszánsz és a barokk művészet egyik fő mitológiai forrása.",
+  "motifs": [
+   "átváltozás",
+   "szerelem és vágy",
+   "gőg és büntetés",
+   "művész és alkotás",
+   "repülés és zuhanás"
+  ],
+  "scenes": [
+   {
+    "t": "Daidalosz és Ikarosz",
+    "why": "A mérték és a határ áthágása: a túl magasra szálló ifjú bukása."
+   },
+   {
+    "t": "Orpheusz és Eurüdiké",
+    "why": "A művészet ereje a halál felett, és a tilalom megszegése."
+   },
+   {
+    "t": "Narkisszosz",
+    "why": "Az önimádat és az önmagába zárt ember tragédiája."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Mi a mérték és a gőg viszonya az Ikarosz-történetben?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Mit mond a Narkisszosz-mítosz az önszeretetről és a magányról?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Mit jelent, hogy a világban minden változik, semmi sem állandó?"
+   }
+  ],
+  "connections": [
+   "Az Ikarosz-motívum a festészetben (Bruegel: Ikarosz bukása) és a modern lírában",
+   "Radnóti: eclogái – antik formák a 20. századi magyar lírában",
+   "Homérosz eposzai – a görög mítoszok másik nagy forrása"
+  ],
   "keys": [
    "mítoszok tárháza",
    "átváltozás mint alapmotívum",

@@ -8,6 +8,48 @@
   "theme": "Timár Mihály hajóbiztos egy menekülő török főember elhallgatott kincséből meggazdagodik, feleségül veszi a pasa lányát, Timéát, de a szeretet nélküli házasságban boldogtalan. A Duna egy névtelen szigetén, Teréza mama és Noémi mellett találja meg az igazi szeretetet, és kettős életet kezd; végül a polgári világ halottnak hiszi, ő pedig végleg a szigetre vonul.",
   "structure": "Lineáris, fordulatos cselekmény (a Szent Borbála útja és elsüllyedése, a kincs, a felemelkedés, a kettős élet, a válság), két szembeállított térrel (Komárom – Senki szigete) és keretes zárlattal: az elbeszélő évtizedekkel később ellátogat a szigetre.",
   "interp": "Timár Mihály kettős élete a mű tengelye: a polgári világban gazdag és sikeres, de lelkiismeret-furdalás gyötri, a Senki szigetén viszont szeretetben és őszinteségben él. Az arany ember jelző kettős: kívülről mindenhez szerencséje van, belül azonban hazugság emészti. A sziget a pénz uralta civilizációval szembeállított idill, ahová a hős végül visszavonul.",
+  "era": "A magyar romantikus regény csúcsa a kiegyezés utáni korból; a romantikus eszmény és a kibontakozó lélektani realizmus találkozik benne. Jókai pályájának legtöbbet elemzett műve.",
+  "motifs": [
+   "arany és pénz",
+   "sziget (Senki szigete)",
+   "Duna",
+   "kettős élet",
+   "lelkiismeret",
+   "Midasz-motívum"
+  ],
+  "scenes": [
+   {
+    "t": "A Szent Borbála hajó útja és a kincs",
+    "why": "Timár egyetlen hallgatással gazdagodik meg: a bűn és a lelkiismeret kezdete."
+   },
+   {
+    "t": "Az első látogatás a szigeten",
+    "why": "Teréza és Noémi világa: idill a pénz uralta civilizáción kívül."
+   },
+   {
+    "t": "A Balaton jegén",
+    "why": "Timár válsága és eltűnése, a polgári élet elhagyása."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Bűnös-e Timár, ha vagyonát egy elhallgatott kincsre építi?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan gyötri a lelkiismeret a kettős életet élő hőst?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Mit állít szembe a regény a pénz világával?"
+   }
+  ],
+  "connections": [
+   "Jókai: Fekete gyémántok – pénz és tisztesség",
+   "Robinson-motívum és az utópikus sziget hagyománya",
+   "Mikszáth: Szent Péter esernyője – pénz és szeretet"
+  ],
   "keys": [
    "pénz és lelkiismeret",
    "Midasz-motívum: az „arany ember”",
@@ -31,6 +73,43 @@
   "theme": "A kőszívű Baradlay Kazimír halála előtt meghagyja fiainak, hogy a bécsi udvart szolgálják; anyjuk azonban az apai akarat ellenében a haza szolgálatára hívja őket. A három fiú (Ödön, Richárd, Jenő) sorsán keresztül a regény az 1848–49-es forradalom és szabadságharc prózai eposza.",
   "structure": "Több szálon futó cselekmény (a három testvér útja), amely Pest, Bécs és a harcterek között halad; a szálak a szabadságharc bukása után futnak össze.",
   "interp": "A regény a haza és az apai akarat közti választást a Baradlay-fiúk sorsán keresztül mutatja meg: mindhárman az anyjuk szavát követve a nemzet szolgálatába állnak. Az 1848–49-es szabadságharc prózai eposzaként a hősiességet, az áldozatvállalást és a hűséget ünnepli. Baradlayné alakja a nemzeti erkölcs megtestesítője.",
+  "era": "A romantikus történelmi regény a kiegyezés körüli évekből; az 1848–49-es szabadságharc prózai eposza, a nemzeti emlékezet formálója.",
+  "motifs": [
+   "apai akarat és anyai parancs",
+   "haza",
+   "testvérek",
+   "áldozat",
+   "Bécs és Pest"
+  ],
+  "scenes": [
+   {
+    "t": "Baradlay Kazimír végrendelete és az anya döntése",
+    "why": "A kőszívű apa akarata ellen az anya a haza szolgálatára hívja fiait."
+   },
+   {
+    "t": "Richárd és a szabadságharc csatái",
+    "why": "A hősiesség és a bajtársiasság eszménye."
+   },
+   {
+    "t": "Jenő áldozata",
+    "why": "A legfiatalabb fiú önfeláldozása a romantikus hősiesség csúcsa."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Mi erősebb kötelesség: az apa akarata vagy a haza szolgálata?"
+   },
+   {
+    "aspect": "történeti",
+    "q": "Hogyan emlékezik a regény az 1848–49-es szabadságharcra?"
+   }
+  ],
+  "connections": [
+   "Petőfi: Nemzeti dal, Szeptember végén – 1848 lírája",
+   "Herczeg: A hét sváb – szabadságharc-regény",
+   "Várkonyi Zoltán filmje (1965) – adaptáció"
+  ],
   "keys": [
    "haza és család",
    "anya és fiai: áldozatvállalás",
@@ -52,6 +131,39 @@
   "theme": "A reformkor előtti és reformkori magyar nemesség világa: a különc, dúsgazdag öreg Kárpáthy János és a külföldön tékozló, hazáját megvető rokon ellentéte; a régi nemesi életforma és az új, haladó eszmék találkozása. Folytatása a *Kárpáthy Zoltán* (1854).",
   "structure": "Anekdotikus epizódokból, életképekből építkező regény, éles jellemellentétekkel és romantikus fordulatokkal.",
   "interp": "A regény a reformkor előtti nemesi világ két arcát állítja szembe: a különc, de hazájához ragaszkodó Kárpáthy Jánost és a külföldön tékozló, hazáját megvető rokont. A régi életforma mulatságos és szeretetre méltó vonásai mellett a megújulás szükségessége is megjelenik. Jókai anekdotikus, színes elbeszélésmódja a nemzeti múlt felidézését szolgálja.",
+  "era": "Jókai egyik első nagy regénye az 1850-es évekből; a reformkor felé tartó nemesi világ romantikus-anekdotikus rajza.",
+  "motifs": [
+   "különc nábob",
+   "tékozlás",
+   "nemesi életforma",
+   "haladás",
+   "házasság"
+  ],
+  "scenes": [
+   {
+    "t": "Kárpáthy János tréfái és mulatozásai",
+    "why": "A régi nemesi életforma mulatságos és tragikus vonásai."
+   },
+   {
+    "t": "A megújulás jelei",
+    "why": "Az öreg nábob változása, a haladó eszmék felé fordulás."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Milyen volt a reformkor előtti magyar nemesség?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Mit állít szembe a mű a hazája iránt közönyös tékozló rokonnal?"
+   }
+  ],
+  "connections": [
+   "Jókai: Kárpáthy Zoltán – a folytatás",
+   "Herczeg: A Gyurkovics-lányok – a nemesség későbbi rajza",
+   "Mikszáth: Beszterce ostroma – a különc nemes"
+  ],
   "keys": [
    "a reformkor nemessége",
    "régi és új értékrend",
@@ -72,6 +184,39 @@
   "theme": "A kiegyezés utáni vállalkozások és spekulációk világa: a szén, a „fekete gyémánt” mint az ipari fejlődés kincse; a tudós, becsületes bányatulajdonos és a pénzvilág harca.",
   "structure": "Romantikus kalandregény-szerkezet ellentétes erkölcsű szereplőkkel, természettudományos és technikai kitérőkkel.",
   "interp": "A szén mint „fekete gyémánt” az ipari fejlődés és a nemzeti gazdagodás jelképe. A becsületes, tudós bányatulajdonos és a spekuláns pénzvilág harca a tisztességes munka és a gyors haszon ellentéte. Az eszményített hős a haladásba vetett jókais hit megtestesítője.",
+  "era": "Jókai kiegyezés utáni társadalmi regénye; a romantikus hős és a modern ipari-pénzügyi világ találkozása.",
+  "motifs": [
+   "szén mint fekete gyémánt",
+   "bánya",
+   "tudomány",
+   "spekuláció",
+   "tisztesség"
+  ],
+  "scenes": [
+   {
+    "t": "A bányavidék és a munka",
+    "why": "A szén mint a nemzeti haladás kincse."
+   },
+   {
+    "t": "A pénzvilág csapdái",
+    "why": "A becsületes hős és a spekulánsok harca."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Mi a különbség a tisztességes munka és a spekuláció között?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan változott a magyar társadalom a kiegyezés utáni gazdasági fejlődéssel?"
+   }
+  ],
+  "connections": [
+   "Jókai: Az arany ember – pénz és lelkiismeret",
+   "Balzac: Goriot apó – a pénz uralta társadalom",
+   "Jókai: A jövő század regénye – tudomány és haladás"
+  ],
   "keys": [
    "ipar és haladás",
    "tisztességes munka – spekuláció",
@@ -92,6 +237,39 @@
   "theme": "A szabadságharc utáni önkényuralom korában egy osztrák birtokos magyar földre kerül; a magyar környezet hatására fokozatosan megszelídül és „meghonosodik”. A nemzeti ellenállás és a megbékélés kérdése.",
   "structure": "Humoros, anekdotikus jelenetek és romantikus szerelmi szál az önkényuralom korának hátterén.",
   "interp": "Az önkényuralom korában játszódó regény a passzív ellenállás és a megbékélés kérdését vizsgálja. Az osztrák földesúr a magyar környezet hatására lassan „meghonosodik” – ez a humoros, anekdotikus történet bizakodó üzenete. A nemzeti ellenállás itt nem fegyveres harc, hanem kitartás és meggyőzés.",
+  "era": "Jókai önkényuralom kori társadalmi regénye az 1860-as évekből; anekdotikus humor és a nemzeti ellenállás témája.",
+  "motifs": [
+   "osztrák földesúr",
+   "passzív ellenállás",
+   "meghonosodás",
+   "anekdota",
+   "magyar vidék"
+  ],
+  "scenes": [
+   {
+    "t": "Az osztrák birtokos megérkezése",
+    "why": "Az idegen hatalom képviselője a magyar vidéken."
+   },
+   {
+    "t": "A lassú meghonosodás",
+    "why": "A humoros helyzetek a megbékélés felé vezetnek."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Mit jelentett a passzív ellenállás az önkényuralom idején?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan lesz valakiből egy közösség tagja?"
+   }
+  ],
+  "connections": [
+   "Jókai: A kőszívű ember fiai – a szabadságharc",
+   "Arany János nagykőrösi lírája – az elnyomás kora",
+   "Mikszáth anekdotikus elbeszélésmódja"
+  ],
   "keys": [
    "önkényuralom kora",
    "passzív ellenállás",
@@ -112,6 +290,35 @@
   "theme": "Jókai a jövőbe tekint: tudományos-technikai találmányok, háborúk és egy békés, igazságos világ víziója. A haladásba vetett hit és a nemzeti sors összekapcsolása.",
   "structure": "Nagy ívű, kalandos jövőregény politikai és tudományos fejtegetésekkel.",
   "interp": "Az utópia Jókai haladáshitét mutatja: a tudomány és a technika egy békésebb, igazságosabb világot teremthet. A jövőkép egyben a jelen bírálata is, mert azt mutatja, mi hiányzik a kortárs világból. A nemzeti sors és az emberiség jövője itt összekapcsolódik.",
+  "era": "A magyar utópisztikus és tudományos-fantasztikus irodalom korai darabja; Jókai haladáshitének összefoglalása.",
+  "motifs": [
+   "jövő",
+   "találmány",
+   "repülés",
+   "háború és béke",
+   "utópia"
+  ],
+  "scenes": [
+   {
+    "t": "A technikai találmányok",
+    "why": "A tudomány mint a béke és a haladás eszköze."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Hozhat-e a technika igazságosabb világot?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen bírálatot rejt a jövőkép a jelenről?"
+   }
+  ],
+  "connections": [
+   "Madách: Az ember tragédiája – falanszter-szín (a jövő másik képe)",
+   "Orwell: 1984 – az antiutópia",
+   "Jules Verne regényei – kortárs tudományos kaland"
+  ],
   "keys": [
    "utópia",
    "tudomány és technika",
@@ -132,6 +339,39 @@
   "theme": "A felvidéki szlovák (tót) hegyvidék szegény embereinek sorsa, babonái, szerelmei és tragédiái. Novellái: *Az arany kisasszony*, *Az a fekete folt*, *Lapaj, a híres dudás*, *Jasztrabék pusztulása*.",
   "structure": "Négy hosszabb elbeszélés; balladisztikus, sűrített előadás, népi hiedelemvilág, tájleírás.",
   "interp": "A kötet a felvidéki szlovák hegyvidék szegény embereit balladisztikus tömörséggel mutatja be. A hiedelmek, babonák és a kiszolgáltatottság határozza meg sorsukat, gyakran tragikusan. Mikszáth a nép világát belülről, rokonszenvvel és költői sűrítéssel ábrázolja.",
+  "era": "A 19. század végi magyar realista novellisztika kezdete Mikszáthnál; romantikus és balladás elemek keverednek a népi világ realista rajzával.",
+  "motifs": [
+   "hegyvidék",
+   "babona",
+   "szegénység",
+   "szerelem",
+   "tragikus sors"
+  ],
+  "scenes": [
+   {
+    "t": "Az a fekete folt",
+    "why": "A balladás tömörség és a kimondatlan tett."
+   },
+   {
+    "t": "Lapaj, a híres dudás",
+    "why": "A különc népi figura és a zene."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen kiszolgáltatottságban él a hegyi nép?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan határozza meg a hiedelem az emberek döntéseit?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: A jó palócok",
+   "Népballadák – a balladai homály",
+   "Arany János balladái"
+  ],
   "keys": [
    "áttörést hozó kötet",
    "tót (szlovák) népi világ",
@@ -152,6 +392,39 @@
   "theme": "A palóc vidék parasztjainak, mesterembereinek érzelmi világa: szerelem, becsület, babona, tragikus és humoros sorsok. Tizenöt elbeszélés, köztük *A néhai bárány*, *Bede Anna tartozása*, *Az a pogány Filcsik*, *Szegény Gélyi János lovai*.",
   "structure": "Rövid, egy-egy sorsra összpontosító novellák; anekdotikus és balladisztikus előadás, visszatérő helyszínek és alakok.",
   "interp": "A palóc novellák rövidek, csattanósak, és a balladák sűrítését, homályosságát idézik. A szereplők érzelmi világa – szerelem, becsület, babona – egyszerű, de mély. Mikszáth elbeszélője a nép nyelvén szól, rokonszenvvel és enyhe humorral, így a tragikus sorsok is emberközelivé válnak.",
+  "era": "Mikszáth áttörést hozó novelláskötete (1882); a romantikus anekdota és a realista népábrázolás ötvözete, balladisztikus szerkesztéssel.",
+  "motifs": [
+   "palóc falu",
+   "babona és hit",
+   "szerelem",
+   "becsület",
+   "csoda"
+  ],
+  "scenes": [
+   {
+    "t": "A néhai bárány",
+    "why": "A bűn csodás lelepleződése."
+   },
+   {
+    "t": "Bede Anna tartozása",
+    "why": "A népi becsület és a hivatal ütközése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan jelenik meg a falusi közösség erkölcse?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Mi a szerepe a babonának a szereplők gondolkodásában?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: A tót atyafiak",
+   "Népballadák",
+   "Móricz: Barbárok – balladai novella a 20. században"
+  ],
   "keys": [
    "palóc népi világ",
    "rövid, csattanós novellák",
@@ -172,6 +445,39 @@
   "theme": "Olej Tamás bacsa lányát, Anikát a fiatal herceg megkívánja, és a nyájért, esztenáért cserébe akarja megszerezni; a bacsa elutasítja. Anika mégis elmegy az úrral; az öreg felgyújtja az esztenát és eltűnik – helyén csak egy fekete folt marad.",
   "structure": "Balladisztikus szerkezet: sűrítés, kihagyás, a döntő eseményekre jelekből, utalásokból következtetünk; jelképes zárókép.",
   "interp": "A novella a kiszolgáltatottság és a becsület ütközése: a bacsa nem adja el a lányát, de a lány mégis elmegy az úrral. A tragédia balladai homállyal zárul – a felgyújtott esztena helyén maradt fekete folt jelzi a bacsa kétségbeesését és tettét. A sok kimondatlan dolog teszi a történetet erőteljessé.",
+  "era": "A tót atyafiak kötet balladisztikus novellája; a romantikus tragikum és a népi realizmus találkozása.",
+  "motifs": [
+   "esztena és nyáj",
+   "apa és lány",
+   "úr és szegény",
+   "tűz",
+   "fekete folt"
+  ],
+  "scenes": [
+   {
+    "t": "A herceg ajánlata",
+    "why": "Az úr a szegény ember lányát akarja megvásárolni."
+   },
+   {
+    "t": "A fekete folt",
+    "why": "A tűz nyoma: a kimondatlan tett és az apa kétségbeesése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Megvásárolható-e a becsület?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen hatalmi viszony van az úr és a pásztor között?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: A néhai bárány",
+   "Arany: Ágnes asszony – balladai homály",
+   "Népballadák"
+  ],
   "keys": [
    "kiszolgáltatottság és becsület",
    "balladai homály",
@@ -192,6 +498,35 @@
   "theme": "Áradás után eltűnik Baló Ágnes hozományos ládája és kishúga, Boriska báránykája. A gyanú Sós Pálra terelődik, de nem tudják rábizonyítani – míg az eskü pillanatában le nem csúszik róla az új köpönyeg, amelynek bélése a bárány bőréből készült.",
   "structure": "Népi elbeszélő (tájnyelvi színezetű) előadása; nyomozásszerű feszültség, váratlan, leleplező csattanó.",
   "interp": "A bűn lelepleződése a népi igazságérzet szerint történik: az eskü pillanatában csúszik le a köpönyeg, és a bárány bőréből készült bélés bizonyítja a tettet. A népi elbeszélő hangja hihetővé teszi a csodával határos véletlent. A novella a lelkiismeret és az isteni igazságszolgáltatás népi hitét mutatja meg.",
+  "era": "A jó palócok novellája; a népi elbeszélő hangja és a balladai sűrítés a realista novella sajátos változata.",
+  "motifs": [
+   "árvíz",
+   "bárány",
+   "eskü",
+   "köpönyeg",
+   "bűn és lelepleződés"
+  ],
+  "scenes": [
+   {
+    "t": "Az eskü jelenete",
+    "why": "A lecsúszó köpönyeg bélése leleplezi a bűnöst."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "Létezik-e igazságszolgáltatás a hivatalos rend mellett is?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan működik a bűntudat és a lelepleződéstől való félelem?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: Bede Anna tartozása",
+   "Arany: Ágnes asszony – bűn és lelkiismeret",
+   "Dosztojevszkij: Bűn és bűnhődés – a lelkiismeret kérdése"
+  ],
   "keys": [
    "népi elbeszélő",
    "bűn és lelepleződés",
@@ -212,6 +547,39 @@
   "theme": "Bede Annát orgazdaság miatt fél év börtönre ítélik; a végzésre húga, Erzsi jelentkezik, mert Anna meghalt, a család pedig le akarja róni a tartozást. A bíró kiderítette, hogy az ítélet téves volt, Anna ártatlan – amit a család mindig is tudott.",
   "structure": "Egyetlen jelenetre sűrített, drámai felépítés; a hivatal és a falusi család világának ütközése, megrendítő csattanó.",
   "interp": "A novella tragikus iróniára épül: a család a halott Anna büntetését is le akarja róni, holott az ítélet téves volt. A hivatal és a nép világa két külön nyelvet beszél – a falusiak becsülete és alázata megrendítő az igazságszolgáltatás tévedésével szemben. A történet egyszerre megható és társadalombíráló.",
+  "era": "A jó palócok novellája; a tragikus irónia és a népi világ realista ábrázolása.",
+  "motifs": [
+   "ítélet",
+   "tartozás",
+   "testvérek",
+   "hivatal",
+   "ártatlanság"
+  ],
+  "scenes": [
+   {
+    "t": "Erzsi jelentkezése a bíróságon",
+    "why": "A család a halott Anna büntetését is le akarja róni."
+   },
+   {
+    "t": "A bíró felismerése",
+    "why": "Az ítélet téves volt – a tragikus irónia csúcspontja."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen távolság van a hivatal és a nép világa között?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mit jelent a becsület a falusi család számára?"
+   }
+  ],
+  "connections": [
+   "Mikszáth: A néhai bárány",
+   "Kafka: A per – a hivatal és az ember",
+   "Népi becsületfelfogás a népballadákban"
+  ],
   "keys": [
    "tragikus irónia",
    "hivatal – nép ellentéte",
@@ -232,6 +600,43 @@
   "theme": "A glogovai szegény pap, Bélyi János kishúgát egy piros esernyő védi meg a vihartól, és a falu Szent Péter csodájának hiszi. Másik szálon a különc Gregorics Pál az esernyő nyelébe rejti fia, Wibra Gyuri örökségét; Gyuri az esernyő nyomába ered, Glogován beleszeret Veronkába. Az örökség elvész, de a szerelem győz.",
   "structure": "Öt részre tagolt, két szálon futó regény, amelyet az esernyő köt össze; a glogovai legenda után visszatekintés Besztercebányára, majd Gyuri nyomozása és a szálak összefutása.",
   "interp": "A regény két szála – a pap és húga, illetve Wibra Gyuri örökségkeresése – az esernyőben találkozik. Az esernyő a csoda és a valóság kettősségét hordozza: a falu csodának hiszi, a valóságban egy véletlen tárgy. Mikszáth ironikus, de szeretetteljes humorral mutatja be, hogy a hit és a szeretet a pénznél többet ér: Gyuri az örökséget elveszíti, a boldogságot Veronka mellett mégis megtalálja.",
+  "era": "Mikszáth érett regénye (1895); a romantikus mese és a realista társadalomrajz keveredik benne, az elbeszélő anekdotázó, ironikus hangja jellemzi.",
+  "motifs": [
+   "piros esernyő",
+   "csoda és valóság",
+   "örökség",
+   "szerelem",
+   "falusi legenda"
+  ],
+  "scenes": [
+   {
+    "t": "Az esernyő a csecsemő felett",
+    "why": "A véletlen eseményből falusi legenda születik."
+   },
+   {
+    "t": "Gregorics Pál végrendelete",
+    "why": "Az örökség rejtélye elindítja Gyuri keresését."
+   },
+   {
+    "t": "Gyuri és Veronka",
+    "why": "A szerelem fontosabb lesz az örökségnél."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan születik és él tovább egy falusi legenda?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mi ér többet: a pénz vagy a szeretet?"
+   }
+  ],
+  "connections": [
+   "Jókai: Az arany ember – pénz és boldogság",
+   "Mikszáth: A jó palócok – népi hit és babona",
+   "Mikszáth: A Noszty fiú esete – a pénz uralma"
+  ],
   "keys": [
    "hiedelem és valóság",
    "a véletlen mint gondviselés",
@@ -253,6 +658,35 @@
   "theme": "Gróf Pongrácz István, a „magyar Don Quijote”, a 19. század végén is középkori főúrként él, saját katonaságot tart, és valódi hadjáratot indít Beszterce városa ellen. A rögeszmés különc alakjában Mikszáth a túlhaladott nemesi világ anakronizmusát mutatja meg.",
   "structure": "Anekdotikus epizódok füzére; komikus és tragikus elemek keveredése.",
   "interp": "Pongrácz István, a „magyar Don Quijote” a középkorban él a 19. század végén – a különc alakjában a túlhaladott nemesi világ anakronizmusa válik láthatóvá. A humor mögött tragikum rejlik: a hős rögeszméje bezárja és elszigeteli. Mikszáth egyszerre neveti ki és sajnálja a régi világ utolsó képviselőjét.",
+  "era": "Mikszáth regénye (1896); a realista társadalombírálat a különc hős groteszk-humoros rajzában.",
+  "motifs": [
+   "különc hős",
+   "középkori várúr",
+   "anakronizmus",
+   "hadjárat",
+   "szerelem"
+  ],
+  "scenes": [
+   {
+    "t": "A hadjárat Beszterce ellen",
+    "why": "A rögeszmés gróf valódi háborút indít egy városért."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Mit mutat Pongrácz alakja a túlhaladott nemesi világról?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hol a határ a különcség és a rögeszme között?"
+   }
+  ],
+  "connections": [
+   "Cervantes: Don Quijote – a „magyar Don Quijote” mintája",
+   "Jókai: Egy magyar nábob – különc nemes",
+   "Mikszáth: A Noszty fiú esete"
+  ],
   "keys": [
    "különc hős",
    "„magyar Don Quijote”",
@@ -274,6 +708,39 @@
   "theme": "Az eladósodott dzsentricsalád fia, Noszty Feri egy gazdag polgárlány, Tóth Mari megszerzésével akar a pénzhez jutni; a család és a vármegye is segíti a tervet. Mikszáth ironikusan leplezi le a dzsentri pénzszerző házassági terveit és erkölcsi romlását.",
   "structure": "Társadalmi regény, anekdotikus jelenetekkel, ironikus elbeszélői kommentárokkal.",
   "interp": "A regény a dzsentri pénzszerző házassági terveit ironikusan leplezi le: a család és a vármegye összefog, hogy Noszty Feri megszerezze a gazdag Tóth Marit. Az anekdotikus hang mögött éles társadalombírálat áll – a régi úri világ erkölcsi romlása. A szerelem itt eszköz, a pénz a cél.",
+  "era": "Mikszáth kései regénye (1908); a realista dzsentribírálat iróniával és anekdotikus elbeszélésmóddal.",
+  "motifs": [
+   "eladósodott dzsentri",
+   "pénz és házasság",
+   "vármegye",
+   "gazdag polgárlány",
+   "szerelem mint eszköz"
+  ],
+  "scenes": [
+   {
+    "t": "A család és a vármegye terve",
+    "why": "Mindenki összefog, hogy Feri megszerezze a gazdag lányt."
+   },
+   {
+    "t": "Tóth Mari döntése",
+    "why": "A lelepleződés és a terv kudarca."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Hogyan működik a dzsentri összetartása a pénzszerzés érdekében?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mi a különbség a szerelmi és az érdekházasság között?"
+   }
+  ],
+  "connections": [
+   "Herczeg: A Gyurkovics-lányok – rokonszenvesebb dzsentri-rajz",
+   "Móricz: Úri muri – a dzsentri kritikája",
+   "Balzac: Goriot apó – pénz és érvényesülés"
+  ],
   "keys": [
    "dzsentribírálat",
    "pénz és házasság",
@@ -313,6 +780,43 @@
   "theme": "Az unatkozó pétervári dandy, Anyegin elutasítja Tatjána szerelmét, párbajban megöli barátját, Lenszkijt; évekkel később beleszeret a már férjes Tatjánába, aki hűséges marad férjéhez. A fölösleges ember első nagy alakja.",
   "structure": "Nyolc fejezet, 14 soros Anyegin-strófákban; ironikus, kitérőkkel teli elbeszélő.",
   "interp": "Anyegin a fölösleges ember első nagy alakja: tehetséges, de unatkozó, céltalan, és nem képes igazán szeretni. Tatjána levele és Anyegin elutasítása, majd a szerepcsere a mű végén az elszalasztott boldogság tragikumát mutatja. Puskin elbeszélője játékos kiszólásokkal kommentálja a történetet – ez a romantikus irónia.",
+  "era": "Az orosz romantika és a realizmus felé mutató verses regény (1825–1833); a romantikus irónia és a pontos társadalomrajz ötvözete.",
+  "motifs": [
+   "fölösleges ember",
+   "levél",
+   "párbaj",
+   "elszalasztott boldogság",
+   "szerepcsere"
+  ],
+  "scenes": [
+   {
+    "t": "Tatjána levele",
+    "why": "A szerelmi vallomás őszintesége."
+   },
+   {
+    "t": "A párbaj",
+    "why": "Anyegin megöli barátját, Lenszkijt – a hiábavaló tett."
+   },
+   {
+    "t": "A záró találkozás",
+    "why": "Tatjána visszautasítja Anyegint: a szerepek megfordulnak."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "lélektani",
+    "q": "Miért nem képes Anyegin időben szeretni?"
+   },
+   {
+    "aspect": "társadalmi",
+    "q": "Ki a „fölösleges ember”, és miért nem talál helyet a társadalomban?"
+   }
+  ],
+  "connections": [
+   "Byron: Childe Harold – a világfájdalmas hős",
+   "Petőfi: Az apostol – a romantikus hős másik útja",
+   "Csajkovszkij: Anyegin (opera) – adaptáció"
+  ],
   "keys": [
    "fölösleges ember",
    "Tatjána levele",
@@ -334,6 +838,39 @@
   "theme": "A középkori Párizsban a torz külsejű harangozó, Quasimodo, a szép cigánylány, Esmeralda, és a szenvedélytől megrontott főesperes, Claude Frollo tragédiája; a székesegyház mint a regény jelképes főszereplője.",
   "structure": "Nagy tablószerű regény; a középkori város és a katedrális leírásai, éles ellentétek (rút – szép, fenséges – groteszk), tragikus végkifejlet.",
   "interp": "A regény a groteszk és a fenséges romantikus ellentétére épül: a torz külsejű Quasimodo lelke tiszta, a tekintélyes Frollót a szenvedély rontja meg. A végzet és a szenvedély sodorja tragédiába a szereplőket. A katedrális a középkor és az elmúló idő jelképe, a regény valódi főszereplője.",
+  "era": "A francia romantika történelmi regénye (1831); a groteszk és a fenséges romantikus esztétikája, a középkor felfedezése.",
+  "motifs": [
+   "katedrális",
+   "harangozó",
+   "végzet (ANANKÉ)",
+   "szépség és torzság",
+   "szenvedély"
+  ],
+  "scenes": [
+   {
+    "t": "Quasimodo és Esmeralda",
+    "why": "A torz külső mögötti tiszta lélek."
+   },
+   {
+    "t": "Frollo szenvedélye",
+    "why": "A tudós pap bukása a vágy hatására."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "etikai",
+    "q": "A külső vagy a belső szépség számít?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Hogyan rontja meg a szenvedély Frollót?"
+   }
+  ],
+  "connections": [
+   "Victor Hugo: A nyomorultak",
+   "Jókai romantikus regényei",
+   "Musical- és filmadaptációk"
+  ],
   "keys": [
    "groteszk és fenséges",
    "végzet és szenvedély",
@@ -354,6 +891,39 @@
   "theme": "A volt fegyenc, Jean Valjean erkölcsi újjászületése; a szegénység, a társadalmi igazságtalanság és a könyörület regénye.",
   "structure": "Több kötetes, nagy ívű regény, történelmi és társadalmi kitérőkkel.",
   "interp": "Jean Valjean erkölcsi újjászületése a könyörület erejét mutatja: a püspök megbocsátása fordítja jóra az életét. A regény a szegénység és a társadalmi igazságtalanság rajza, amely a bűn társadalmi okait is keresi. A romantikus eszmény és a társadalmi regény határán álló mű a megváltás lehetőségéről szól.",
+  "era": "Hugo kései regénye (1862); a romantikus eszmény és a társadalmi regény határán, a szegénység és az igazságtalanság nagy körképe.",
+  "motifs": [
+   "fegyenc",
+   "gyertyatartók",
+   "üldözés (Javert)",
+   "barikád",
+   "könyörület"
+  ],
+  "scenes": [
+   {
+    "t": "A püspök és a gyertyatartók",
+    "why": "A megbocsátás fordítja jóra Valjean életét."
+   },
+   {
+    "t": "Javert vívódása",
+    "why": "A törvény és a könyörület összeütközése."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "társadalmi",
+    "q": "Milyen társadalmi okok vezetnek a bűnhöz?"
+   },
+   {
+    "aspect": "etikai",
+    "q": "Mi erősebb: a törvény betűje vagy a könyörület?"
+   }
+  ],
+  "connections": [
+   "Dosztojevszkij: Bűn és bűnhődés – bűn és megváltás",
+   "Jókai: Az arany ember – lelkiismeret",
+   "Musical-adaptáció"
+  ],
   "keys": [
    "bűn és megváltás",
    "társadalmi igazságtalanság",

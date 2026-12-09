@@ -55,6 +55,16 @@
     "[[w:ady-endre--a-magyar-ugaron]]: Ady a magyar tájat ellenkező előjellel, a pusztulás és elmaradottság jelképeként rajzolja meg.",
     "[[w:ady-endre--a-hortobagy-poetaja]]: a síkság mint a lélek tere – Adynál már a kitörés lehetetlenségének tája."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért volt újszerű a romantika korában a síkságot választani a fenséges hegyvidék helyett?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a szabadság képzete a táj leírásában?"
+    }
+   ],
    "exam": "Tájleíró költemény elemzésénél: a táj szerepe (díszlet vagy jelkép), a nézőpont mozgása, az ellentét. Összevetésre jól használható Ady Alföld-képével vagy a romantika hegyvidék-kultuszával."
   },
   "petofi-sandor--janos-vitez": {
@@ -114,6 +124,16 @@
     "[[w:arany-janos--toldi]]: szintén népies hős és felező tizenkettes, de Arany realisztikusabb, lélektanilag mélyebb.",
     "[[w:petofi-sandor--az-apostol]]: a János vitéz derűjével szemben a forradalmár tragikus sorsa – Petőfi pályájának két végpontja.",
     "[[ir-petofi]]: a népiesség programja."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a hűség Kukorica Jancsi útján, és mi a jutalma?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan emeli a mű a népi hőst és a népi nyelvet az irodalom rangjára?"
+    }
    ],
    "exam": "Elbeszélő költemény: műfaji jegyek (népmese + eposz), a hős jelleme, szerkezet. Gyakori összevetés a Toldival; tudd a versformát (felező tizenkettes, páros rím)."
   },
@@ -179,6 +199,16 @@
     "[[w:ady-endre--gog-es-magog]]: Ady is a megújító, küldetéses költő szerepét vállalja, de már a magány és a meg nem értettség tudatával.",
     "[[w:arany-janos--leteszem-a-lantot]]: a bukás után a közösségi költészet válsága."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen feladatot szán Petőfi a költőnek a társadalomban?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi a felelőssége annak, aki szóval vezeti a népet?"
+    }
+   ],
    "exam": "Ars poetica: a költőszerep (vátesz, próféta), a bibliai allegória, a szónoki eszközök. Összevetés Ady, József Attila vagy Babits költőszerepével gyakori feladat."
   },
   "petofi-sandor--a-tisza": {
@@ -238,6 +268,16 @@
     "[[w:petofi-sandor--nemzeti-dal]]: a vers előérzete egy évvel később a forradalomban valósul meg.",
     "[[w:juhasz-gyula--tiszai-csond]]: a Tisza mint lírai táj a 20. században, Juhásznál a szelíd mélabú képe."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan válik a csendes és az áradó folyó a nép erejének jelképévé?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen előérzetet hordoz a vers a forradalom előtti években?"
+    }
+   ],
    "exam": "Tájlíra: a táj jelképes jelentése, a kétrészes, ellentétes szerkezet, a hasonlatok. Kérdés lehet: hogyan válik a természeti kép közösségi üzenetté?"
   },
   "petofi-sandor--szeptember-vegen": {
@@ -289,6 +329,16 @@
     "[[w:petofi-sandor--minek-nevezzelek]]: Petőfi hitvesi lírájának himnikus, ünneplő darabja.",
     "[[w:radnoti-miklos--level-a-hitveshez]]: a hitvesi líra 20. századi csúcsa, a halál fenyegetésében.",
     "[[w:ady-endre--elbocsato-szep-uzenet]]: a szerelmi líra ellenpólusa – a szakítás vers."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fér meg egymás mellett a boldog jelen és a halál utáni féltékenység?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit mond a vers a szerelem és a mulandóság viszonyáról?"
+    }
    ],
    "exam": "Gyakori szövegértési és műelemző feladat: a „még – már” időszerkezet, a táj mint metafora, a szerelem és halál összekapcsolása. Tudd az életrajzi hátteret (Koltó, 1847, Szendrey Júlia)."
   },
@@ -350,6 +400,16 @@
     "[[w:jozsef-attila--oda]]: a szerelem mint kozmikus élmény a 20. században, a megnevezés és a test lírája.",
     "[[w:balassi-balint--hogy-juliara-talala]]: a kedves magasztalása Balassi reneszánsz szerelmi lírájában."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Miért nem elég a nyelv a legnagyobb érzés kifejezésére?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan mutatja meg a vers a szerelmi rajongást?"
+    }
+   ],
    "exam": "Hitvesi líra: a refrén szerepe, a fokozás, a metaforák. Jó összevetési pár Balassi Júlia-verseivel vagy József Attila Ódájával."
   },
   "petofi-sandor--nemzeti-dal": {
@@ -409,6 +469,16 @@
     "[[w:petofi-sandor--a-xix-szazad-koltoi]]: a programvers, amelyben a költő vezető szerepét megfogalmazta.",
     "[[w:vorosmarty-mihaly--szozat]]: a nemzeti sorskérdés másik nagy verse, de felhívás helyett hűségre intő, ünnepélyes óda.",
     "[[w:kolcsey-ferenc--himnusz]]: a nemzeti lét imája – az ima és a felszólító dal hangnemének különbsége."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen szerepet töltött be a vers 1848. március 15-én?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a szabadság és a rabság közötti döntés felelőssége?"
+    }
    ],
    "exam": "Közéleti líra: a szónoki eszközök (felszólítás, kérdés, ellentét, refrén), az idősíkok, a keletkezés körülményei (1848. március 13., március 15.). Összevetés a Himnusszal és a Szózattal gyakori."
   },
@@ -470,6 +540,16 @@
     "[[w:petofi-sandor--a-xix-szazad-koltoi]]: a költő–próféta küldetése, amely itt tragikus, magányos sorsban teljesedik ki.",
     "[[w:madach-imre--az-ember-tragediaja]]: az eszméért küzdő ember kudarca és kitartása."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Miért magányos és üldözött a nép felszabadításáért küzdő ember?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Igazolható-e az erőszak egy nemes cél érdekében?"
+    }
+   ],
    "exam": "Elbeszélő költemény: a keretes szerkezet, a hős jelleme és sorsa, a műfaj változása Petőfinél. Kérdés lehet a János vitéz és Az apostol hősének összevetése."
   },
   "arany-janos--toldi": {
@@ -529,6 +609,16 @@
     "[[w:petofi-sandor--janos-vitez]]: a népies hős másik nagy alakja; a meseszerű Jancsival szemben Toldi valószerűbb.",
     "[[w:zrinyi-miklos--szigeti-veszedelem]]: a magyar hősi epika barokk előzménye.",
     "[[ir-arany]]: Arany epikája és a balladák."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan dolgozza fel Miklós a megaláztatást és az igazságtalanságot?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi teszi igazán nemessé az embert: a születés vagy a tettek?"
+    }
    ],
    "exam": "Elbeszélő költemény: műfaj, forrás (Ilosvai), versforma (felező tizenkettes, nyolcsoros strófák), a hős jellemfejlődése. Gyakori összevetés a János vitézzel."
   },
@@ -594,6 +684,16 @@
     "[[w:arany-janos--epilogus]]: a késői létösszegzés, ahol a rezignáció már életmérleggé válik.",
     "[[w:vorosmarty-mihaly--eloszo]]: a szabadságharc bukásának másik nagy lírai feldolgozása."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan hatott a szabadságharc bukása és a barátok elvesztése a költőre?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Mit jelent a költő számára az elnémulás?"
+    }
+   ],
    "exam": "Ars poetica és elégia: a refrén szerepe, a múlt–jelen ellentét, a történelmi háttér (1850, a bukás után). Összevetés Petőfi programverseivel vagy Vörösmarty Előszójával."
   },
   "arany-janos--csaladi-kor": {
@@ -654,6 +754,16 @@
     "[[w:petofi-sandor--az-alfold]]: a népies életkép és tájleírás hagyománya.",
     "[[w:jozsef-attila--mama]]: a családi élet és a munka bensőséges képe a 20. század lírájában."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen értékeket képvisel a falusi család esti világa?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Mire utal a szabadságharc utáni időkben a vándor-honvéd alakja?"
+    }
+   ],
    "exam": "Életkép, idill: a képsor felépítése (kívülről befelé), a keretes szerkezet, a történelmi utalás (a vándor). Kérdés lehet: hogyan kapcsolódik össze a magánélet és a történelem?"
   },
   "arany-janos--agnes-asszony": {
@@ -710,6 +820,16 @@
     "[[w:arany-janos--a-walesi-bardok]]: a zsarnok bűnhődése szintén lelki, a lelkiismeret üldözi.",
     "[[ir-arany]]: Arany balladaköltészete."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan ábrázolja a ballada a bűntudat és az őrület folyamatát?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi a büntetés valódi formája: a börtön vagy a lelkiismeret?"
+    }
+   ],
    "exam": "Ballada: műfaji jegyek (epikum, líra, dráma), kihagyásos szerkezet, refrén, lélektani ábrázolás. A „folt” szimbóluma gyakori értelmezési kérdés."
   },
   "arany-janos--szondi-ket-aprodja": {
@@ -765,6 +885,16 @@
     "[[w:arany-janos--a-walesi-bardok]]: ugyanaz a téma – a költő megtagadja a zsarnok dicsőítését.",
     "[[w:tinodi-lantos-sebestyen--cronica]]: a végvári harcok históriás énekes megörökítése.",
     "[[w:vorosmarty-mihaly--szozat]]: a nemzethez való hűség parancsa."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Miért utasítják el az apródok a csábítást?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Hogyan olvasható a ballada a szabadságharc utáni helyzet allegóriájaként?"
+    }
    ],
    "exam": "Történelmi ballada: a kettős szólam, az áttételes jelentés (1856, Bach-korszak), a hűség motívuma. Jó összevetés A walesi bárdokkal."
   },
@@ -826,6 +956,16 @@
     "[[w:arany-janos--agnes-asszony]]: a bűnhődés mint lelki folyamat.",
     "[[w:illyes-gyula--egy-mondat-a-zsarnoksagrol]]: a zsarnokság mindenhatóságának 20. századi lírai ábrázolása."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a költői helytállás a zsarnoki hatalommal szemben?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi helyzetre utal a ballada a Bach-korszakban?"
+    }
+   ],
    "exam": "Ballada: áttételes jelentés és keletkezéstörténet (1857, Ferenc József látogatása; megjelenés 1863), drámai szerkezet, a bűnhődés motívuma."
   },
   "arany-janos--epilogus": {
@@ -881,6 +1021,16 @@
     "[[w:arany-janos--leteszem-a-lantot]]: a pálya korábbi válsága; az Epilógus már az egész élet mérlege.",
     "[[w:jozsef-attila--szuletesnapomra]]: más hangvételű, ironikus önösszegzés.",
     "[[w:kosztolanyi-dezso--boldog-szomoru-dal]]: az elért külső javak és a belső hiány ellentéte."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen érzésekkel tekint vissza a költő az életútjára?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit mond a vers a hírnév és a vágyott csöndes élet ellentétéről?"
+    }
    ],
    "exam": "Létösszegző vers: az életút-metafora, a vágy és a valóság ellentéte, az Őszikék helye a pályán. Összevethető más költők számvetéseivel."
   },
@@ -943,6 +1093,16 @@
     "[[w:arany-janos--epilogus]]: az Őszikék lírai összegzése ugyanabból az évből.",
     "[[ir-arany]]: a balladák két korszaka."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan jelenik meg a falusi közösség ítélete a balladában?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan sejteti a ballada a tragédiát a vidám keretben?"
+    }
+   ],
    "exam": "Ballada: a keretes szerkezet és a két idősík összefonódása, a közösségi elbeszélés szerepe, bűn és bűnhődés. Kérdés lehet a két balladakorszak különbsége."
   },
   "vorosmarty-mihaly--szozat": {
@@ -1002,6 +1162,16 @@
     "[[w:kolcsey-ferenc--himnusz]]: a nemzeti ima; a Szózat ezzel szemben az emberhez szól.",
     "[[w:berzsenyi-daniel--a-magyarokhoz]]: a nemzeti romlás és a múlt nagysága – a Szózat egyik előzménye.",
     "[[w:petofi-sandor--nemzeti-dal]]: a cselekvésre szólító forradalmi dal."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért volt fontos a reformkorban a nemzet megmaradásának kérdése?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a hazához való hűség kötelessége?"
+    }
    ],
    "exam": "Közéleti óda: szerkezet (keret, múlt–jelen–jövő), retorikai eszközök, nemzethalál-motívum. Nagyon gyakori a Himnusszal való összevetés (ima – szózat, Istenhez – emberhez)."
   },
@@ -1063,6 +1233,16 @@
     "[[w:madach-imre--az-ember-tragediaja]]: az emberi küzdelem értelmének drámai kérdése („Ember, küzdj…”).",
     "[[w:babits-mihaly--esti-kerdes]]: a lét értelmére vonatkozó kérdések a 20. században."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Van-e értelme a tudásnak és a könyveknek, ha a nyomor megmarad?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen igazságtalanságot lát a költő a társadalomban?"
+    }
+   ],
    "exam": "Gondolati líra: a gondolatmenet felépítése, a fordulat helye, a retorikai kérdések. Kérdés lehet: hogyan jut el a lírai én a kételyből a cselekvésig?"
   },
   "vorosmarty-mihaly--az-emberek": {
@@ -1118,6 +1298,16 @@
     "[[w:vorosmarty-mihaly--gondolatok-a-konyvtarban]]: a kétely, amely ott még feladattá fordul.",
     "[[w:vorosmarty-mihaly--eloszo]]: a szabadságharc bukása utáni apokaliptikus vízió.",
     "[[w:madach-imre--az-ember-tragediaja]]: az emberi történelem pesszimista és mégis küzdő értelmezése."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Változtathat-e az ember a saját bűnös természetén?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen kiábrándulás tükröződik a vers 1846-os keletkezésében?"
+    }
    ],
    "exam": "Gondolati líra: a refrén szerepe, a pesszimista világkép, az általánosító beszédmód. Összevetés a Gondolatok a könyvtárbannal vagy a késői Vörösmarty-versekkel."
   },
@@ -1175,6 +1365,16 @@
     "[[w:vorosmarty-mihaly--a-ven-cigany]]: Vörösmarty utolsó nagy verse, ahol a kétségbeesésből mégis reménykép születik.",
     "[[w:vorosmarty-mihaly--szozat]]: a reformkori hűség-parancs, amelynek reményei itt összeomlanak."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan jelenik meg a szabadságharc bukása a versben?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Van-e remény a pusztulás után?"
+    }
+   ],
    "exam": "Látomásos költemény: időszerkezet, a „vész” allegóriája, a történelmi háttér (1850–51, a bukás után). Összevetés Arany Letészem a lantot című versével."
   },
   "vorosmarty-mihaly--a-ven-cigany": {
@@ -1231,6 +1431,16 @@
     "[[w:babits-mihaly--jonas-konyve]]: a próféta-költő vállalt, kényszerű megszólalása a világ bűnei ellen.",
     "[[w:arany-janos--epilogus]]: egy másik öregkori, összegző hang – csendes rezignációval."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan jelenik meg a világ zűrzavara és a megújulás reménye?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelkiállapotból szól a költő a zenéhez?"
+    }
+   ],
    "exam": "Rapszódia: műfaji jegyek, a refrén és módosulása, a bibliai–mitológiai utalások, a zárlat reménye. Gyakori kérdés: mit jelképez a vén cigány alakja?"
   },
   "george-gordon-byron--childe-harold": {
@@ -1286,6 +1496,16 @@
     "[[w:alekszandr-puskin--anyegin]]: a byroni hős orosz változata (fölösleges ember).",
     "[[w:petofi-sandor--az-apostol]]: a magányos, lázadó romantikus hős.",
     "[[ir-romantika]]: az európai romantika jellemzői."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Mi a világfájdalom, és miért nem talál nyugalmat a hős?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit keres a romantikus hős az utazásban?"
+    }
    ],
    "exam": "Romantika: a byroni hős, a spenseri strófa, az utazás motívuma. Kérdés lehet a romantikus hőstípus jellemzése."
   },
@@ -1347,6 +1567,16 @@
     "[[w:babits-mihaly--a-lirikus-epilogja]]: ugyanannak a kötetnek a záróverse, a bezártság élménye.",
     "[[w:berzsenyi-daniel--osztalyreszem]]: a horatiusi „arany középszer” magyar megfogalmazása."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan áll szemben az örök változás elve a horatiusi nyugalommal?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Miért lehetett ez a vers a Nyugat-nemzedék programja?"
+    }
+   ],
    "exam": "Gondolati líra és intertextualitás: a horatiusi és a hérakleitoszi gondolat szembeállítása, az időmértékes forma. Kérdés lehet a klasszikus hagyomány szerepe Babitsnál."
   },
   "babits-mihaly--a-lirikus-epilogja": {
@@ -1402,6 +1632,16 @@
     "[[w:babits-mihaly--in-horatium]]: ugyanannak a kötetnek a nyitó korszakából, a változás vállalása.",
     "[[w:babits-mihaly--esti-kerdes]]: a lét értelmére vonatkozó filozófiai kérdések.",
     "[[w:ady-endre--gog-es-magog]]: a 20. század eleji költői önmeghatározás egészen más hangon."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Kiléphet-e az ember a saját énjének börtönéből?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan jelenik meg a magány és a megismerés vágya?"
+    }
    ],
    "exam": "Gondolati líra, ars poetica: a szonettforma szerepe, a bűvös kör metaforája, az alany–tárgy viszony. Gyakori kérdés a cím jelentése."
   },
@@ -1463,6 +1703,16 @@
     "[[w:jozsef-attila--eszmelet]]: a világ rendjének és értelmének kérdése a 20. század gondolati lírájában.",
     "[[w:babits-mihaly--a-lirikus-epilogja]]: a megismerés határai."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mi a célja a létezésnek? Miért van a világ?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan vezet a nyugodt esti hangulat a nagy kérdésekig?"
+    }
+   ],
    "exam": "Gondolati líra: a szerkezet (leírás → kérdések), a retorikai kérdések, a zárlat jelentése. Gyakori feladat: hogyan jut el a vers a látványtól a filozófiai kérdésig?"
   },
   "babits-mihaly--husvet-elott": {
@@ -1523,6 +1773,16 @@
     "[[w:ady-endre--emlekezes-egy-nyar-ejszakara]]: a háború kitörésének apokaliptikus emléke.",
     "[[w:radnoti-miklos--hetedik-ecloga]]: a háború és az ember a második világháború lírájában."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen helyzetben, mikor szólalt meg nyilvánosan a béke vágya?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi a költő felelőssége a háború idején?"
+    }
+   ],
    "exam": "Háborúellenes líra: a keletkezés (1916, Zeneakadémia), a béke-kiáltás szerkezete, az ellentétek. Összevetés Ady háborús verseivel gyakori."
   },
   "babits-mihaly--fortissimo": {
@@ -1578,6 +1838,16 @@
     "[[w:babits-mihaly--husvet-elott]]: a béke kiáltása egy évvel korábban.",
     "[[w:ady-endre--emlekezes-egy-nyar-ejszakara]]: a háború mint Istentől elhagyott világ.",
     "[[w:pilinszky-janos--apokrif]]: a 20. századi szenvedés és az Isten hallgatása."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Kit terhel a felelősség a háború szenvedéseiért?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Miért „alszik” Isten a versben?"
+    }
    ],
    "exam": "Háborúellenes és istenes líra: a cím jelentése, az istenkép, a keletkezéstörténet (elkobzás, istenkáromlási per). Jól összevethető a Húsvét előttel."
   },
@@ -1635,6 +1905,16 @@
     "[[w:babits-mihaly--jonas-konyve]]: a költő kényszerű, vállalt megszólalása a késői pályán.",
     "[[ir-jozsef-attila]]: József Attila költészetfelfogása – a költészet mint értelem és rend a 20. század válságában."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az emberi sors kiszolgáltatottsága?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan beszél a költő a saját sorsáról egy szerepen keresztül?"
+    }
+   ],
    "exam": "Ars poetica: a vers mint bogár, trombita és könny, a költői szerep változása, a központi hasonlat jelentése. Összevetés Vörösmarty A vén cigány című versével."
   },
   "babits-mihaly--jonas-konyve": {
@@ -1690,6 +1970,16 @@
     "[[w:babits-mihaly--jonas-imaja]]: a mű epilógusa, személyes ima.",
     "[[w:petofi-sandor--a-xix-szazad-koltoi]]: a költő–próféta szerep a romantikában.",
     "[[w:vorosmarty-mihaly--a-ven-cigany]]: a költő megszólalásának kényszere a világ bűneivel szemben."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Elmenekülhet-e az ember a feladata elől?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Hogyan utal a mű a 20. század harmincas éveinek fenyegetéseire?"
+    }
    ],
    "exam": "Elbeszélő költemény és bibliai parafrázis: szerkezet (négy rész), Jónás alakja, a „vétkesek közt cinkos, aki néma” jelentése, a keletkezés (betegség, kor). Gyakori kérdés a költőszerep."
   },
@@ -1747,6 +2037,16 @@
     "[[w:ady-endre--a-sion-hegy-alatt]]: az istenes líra Ady-féle változata.",
     "[[w:balassi-balint--adj-mar-csendesseget]]: a reneszánsz istenes ima."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mi a költő felelőssége a szóval szemben?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan kapcsolódik össze az ima és a betegség tapasztalata?"
+    }
+   ],
    "exam": "Istenes líra és ars poetica: az ima műfaja, a költőszerep, a Jónás könyvével való kapcsolat."
   },
   "kosztolanyi-dezso--boldog-szomoru-dal": {
@@ -1802,6 +2102,16 @@
     "[[w:arany-janos--epilogus]]: a megélt élet és a vágyak mérlege egy másik költőnél.",
     "[[w:kosztolanyi-dezso--hajnali-reszegseg]]: a hétköznapokból kitörő, a létet ünneplő élmény.",
     "[[w:kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai]]: a gyermekkor elveszett világa."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Miért nem tesz boldoggá a megszerzett anyagi biztonság?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit veszít el az ember a felnőtt élet kényelmében?"
+    }
    ],
    "exam": "Számvető vers: az oximoron, a felsorolás, a zárlat szójátéka. Kérdés lehet: mi a boldogság és mi a szomorúság forrása a versben?"
   },
@@ -1863,6 +2173,16 @@
     "[[w:kosztolanyi-dezso--boldog-szomoru-dal]]: a hétköznapi polgári lét és a lelki vágy ellentéte.",
     "[[w:babits-mihaly--esti-kerdes]]: az esti–éjszakai szemlélődésből születő gondolati líra."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan születik meg egy hétköznapi pillanatból a lét ünneplése?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Mit jelent a vers zárlatában a szép élet tudata?"
+    }
+   ],
    "exam": "Késői Kosztolányi-líra: a beszédhelyzet, a hangnem változása, a központi metafora (mennyei bál, vendégség). Gyakori kérdés a zárlat értelmezése."
   },
   "kosztolanyi-dezso--halotti-beszed": {
@@ -1923,6 +2243,16 @@
     "[[w:kosztolanyi-dezso--hajnali-reszegseg]]: ugyanannak az évnek a himnikus, létet ünneplő verse.",
     "[[w:pilinszky-janos--harbach-1944]]: a szenvedés és a halál 20. századi lírai ábrázolása."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mitől egyszeri és pótolhatatlan minden ember?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Miért egy hétköznapi emberről szól a gyászbeszéd?"
+    }
+   ],
    "exam": "Intertextualitás: a középkori Halotti beszéd megidézése, az egyszeriség gondolata, a forma (rövid sorok szerepe). Gyakori kérdés a két szöveg összevetése."
   },
   "jozsef-attila--tiszta-szivvel": {
@@ -1978,6 +2308,16 @@
     "[[w:jozsef-attila--szuletesnapomra]]: a késői vers ironikusan visszaemlékezik a Horger-ügyre.",
     "[[w:ady-endre--gog-es-magog]]: a kívülálló, lázadó költő önmeghatározása.",
     "[[w:petofi-sandor--az-apostol]]: a kitaszított, a társadalommal szembeforduló hős."
+   ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen társadalmi helyzetből szól a vers kitaszított beszélője?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen következményei voltak a versnek a költő egyetemi tanulmányaira?"
+    }
    ],
    "exam": "Szövegértés és műelemzés: a népdal- és betyárballada-hagyomány, a tagadó felsorolás, a „tiszta szív” paradoxona, a Horger-ügy. Gyakori rövid elemzési feladat."
   },
@@ -2038,6 +2378,16 @@
     "[[w:jozsef-attila--a-dunanal]]: a történelmi és közösségi felelősség késői, összegző megfogalmazása.",
     "[[w:ady-endre--a-magyar-ugaron]]: a magyar valóság komor, jelképes tájképe.",
     "[[w:jozsef-attila--eszmelet]]: a világ rendjének filozófiai átgondolása."
+   ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan ábrázolja a vers a külvárosi szegények életét?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan teremt a költő a valóság apró részleteiből kozmikus látomást?"
+    }
    ],
    "exam": "Tájlíra és közéleti líra: a külvárosi táj jelképes jelentése, a megszemélyesítés, a zárlat aposztrophéja. Kérdés lehet a nyomor ábrázolásának módja."
   },
@@ -2103,6 +2453,16 @@
     "[[w:radnoti-miklos--level-a-hitveshez]]: a szerelem mint kapaszkodó a 20. század lírájában.",
     "[[w:jozsef-attila--remenytelenul]]: ugyanannak az évnek a reménytelenséget kifejező verse."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan változik a szerelmi rajongás a vers során?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan kapcsolja össze a vers a testet és a világmindenséget?"
+    }
+   ],
    "exam": "Szerelmi óda: szerkezet (hat rész), hasonlatok és kozmikus metaforák, a test képei, a keletkezés (Lillafüred, 1933). Gyakori összevetés Petőfi vagy Radnóti szerelmi lírájával."
   },
   "jozsef-attila--remenytelenul": {
@@ -2154,6 +2514,16 @@
     "[[w:jozsef-attila--eszmelet]]: a világ és az én helyének filozófiai átgondolása.",
     "[[w:jozsef-attila--talan-eltunok-hirtelen]]: a késői önvizsgálat és elmúlástudat.",
     "[[w:babits-mihaly--a-lirikus-epilogja]]: az én magányának és bezártságának élménye."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan jelenik meg a reménytelenség lelkiállapota?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a „semmi ága” képe?"
+    }
    ],
    "exam": "Gondolati–hangulati líra: a „semmi ágán ül szivem” metafora, a tájszimbolika, az általánosítás. Nagyon gyakori rövid szövegértési, elemzési feladat."
   },
@@ -2219,6 +2589,16 @@
     "[[w:vorosmarty-mihaly--gondolatok-a-konyvtarban]]: a világ és az emberi küzdelem értelmének romantikus gondolati verse.",
     "[[w:jozsef-attila--a-dunanal]]: a történelmi és közösségi felelősség megfogalmazása."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Milyen törvények szerint működik a világ a költő szerint?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan jelenik meg a szabadság és a kötöttség a modern világban?"
+    }
+   ],
    "exam": "Gondolati líra: a szerkezet (12 rész), a kulcsfogalmak (rend, szabadság, törvény), a szentenciák. Kérdés lehet egy-egy versszak értelmezése vagy a „meglett ember” meghatározása."
   },
   "jozsef-attila--mama": {
@@ -2275,6 +2655,16 @@
     "[[w:arany-janos--csaladi-kor]]: a családi élet és a munka bensőséges képe a 19. században.",
     "[[w:kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai]]: a gyermekkor és az anya világa Kosztolányinál."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan dolgozza fel a költő az anya elvesztését?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan jelenik meg a munkásasszony nehéz élete?"
+    }
+   ],
    "exam": "Emlékező líra: az időszerkezet, a tárgyi részletek, a záró látomás. Gyakori rövid elemzési feladat az anya-motívummal József Attila életművében."
   },
   "jozsef-attila--a-dunanal": {
@@ -2326,6 +2716,16 @@
     "[[w:vorosmarty-mihaly--szozat]]: a nemzethez szóló hűség-parancs a romantikában.",
     "[[w:jozsef-attila--eszmelet]]: a világ rendjének és a szabadságnak a gondolati átgondolása.",
     "[[w:ady-endre--gog-es-magog]]: a kelet és nyugat közötti magyar identitás kérdése."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan vállalja a költő a múlt összes örökségét?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a múlt bevallása és a közös munka a jövőért?"
+    }
    ],
    "exam": "Közéleti és gondolati líra: a háromrészes szerkezet, a Duna-szimbólum, a múlt vállalásának gondolata. Gyakori összevetés Vörösmarty Szózatával vagy a nemzeti sors más költői megfogalmazásaival."
   },
@@ -2383,6 +2783,16 @@
     "[[w:arany-janos--epilogus]]: egy másik, rezignált életösszegzés.",
     "[[w:jozsef-attila--ime-hat-megleltem-hazamat]]: a költő utolsó verse, ugyanabból az évből."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen kritikát fogalmaz meg a vers az egyetemi kizárásról?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan oldja fel a költő a sérelmet az ironikus játékossággal?"
+    }
+   ],
    "exam": "Számvető vers: a játékos forma és a komoly tartalom feszültsége, az irónia, a Horger-ügy. Kérdés lehet az önösszegzés módja."
   },
   "juhasz-gyula--tiszai-csond": {
@@ -2439,6 +2849,16 @@
     "[[w:juhasz-gyula--magyar-taj-magyar-ecsettel]]: Juhász másik magyar tájképe, a búbánat színeivel.",
     "[[w:ady-endre--a-magyar-ugaron]]: a magyar táj mint a pusztulás és elmaradottság jelképe."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen hangulatot teremt a vers a csend és a táj képeivel?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit fejez ki az impresszionista tájkép a lírai én magányáról?"
+    }
+   ],
    "exam": "Tájlíra, hangulatlíra: a metaforák, az impresszionista képek, a zárlat jelentése. Összevetés Petőfi A Tisza című versével gyakori."
   },
   "juhasz-gyula--milyen-volt": {
@@ -2490,6 +2910,16 @@
     "[[w:juhasz-gyula--anna-orok]]: a késői Anna-vers, amely az emlék örökkévalóságát mondja ki.",
     "[[w:petofi-sandor--minek-nevezzelek]]: a kedves megnevezhetetlensége, a romantikus szerelmi líra.",
     "[[w:balassi-balint--hogy-juliara-talala]]: a kedves magasztalása a reneszánsz lírában."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan őrzi meg az emlékezés a szeretett nőt?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mi marad meg az emlékezetben egy elmúlt szerelemből?"
+    }
    ],
    "exam": "Szerelmi líra és emlékezés: az Anna-versek, a színszimbolika, az elhalványuló emlék motívuma."
   },
@@ -2543,6 +2973,16 @@
     "[[w:petofi-sandor--szeptember-vegen]]: az örök, halálon túli szerelem romantikus megfogalmazása.",
     "[[w:ady-endre--elbocsato-szep-uzenet]]: a szerelem lezárásának egészen más, gőgös hangja."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan változik a szerelem a beteljesületlenség hosszú évei alatt?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent, hogy Anna „örök” lett?"
+    }
+   ],
    "exam": "Szerelmi líra: a szerkezet (három versszak, fordulat), az anafora, a felsorolás, az imaformula. Gyakori rövid elemzési feladat."
   },
   "toth-arpad--esti-sugarkoszoru": {
@@ -2594,6 +3034,16 @@
     "[[w:toth-arpad--lelektol-lelekig]]: Tóth Árpád lírájának magány-élménye, amellyel a szerelem pillanata szembeáll.",
     "[[w:jozsef-attila--oda]]: a szerelem mint kozmikus, szakrális élmény a 20. századi lírában.",
     "[[w:petofi-sandor--minek-nevezzelek]]: a kedves magasztalása és a kimondhatatlanság."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a vers a pillanat boldogságát?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a szépség múlandósága a versben?"
+    }
    ],
    "exam": "Szerelmi líra: a szinesztézia, a bibliai csipkebokor-metafora, a szerkezet fordulata. Kérdés lehet az áhítat és a földi szerelem viszonya."
   },
@@ -2659,6 +3109,16 @@
     "[[w:vorosmarty-mihaly--az-emberek]]: az emberiség sorsának pesszimista látomása.",
     "[[w:toth-arpad--lelektol-lelekig]]: a magány és az elszigeteltség Tóth Árpádnál."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az öntudat terhe a természet ösztönös életéhez képest?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelkiállapotot fejez ki a költő a rekettyebokorhoz fordulva?"
+    }
+   ],
    "exam": "Elégia: a kibontott metaforák, a természet–ember ellentét, a záró vízió. Kérdés lehet az öntudat szerepe vagy a háborús háttér."
   },
   "toth-arpad--isten-olto-kese": {
@@ -2715,6 +3175,16 @@
     "[[w:ady-endre--a-sion-hegy-alatt]]: a vágyott, de elérhetetlen hit Adynál.",
     "[[w:balassi-balint--adj-mar-csendesseget]]: a szenvedő ember istenes imája a reneszánszban."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Lehet-e értelme a szenvedésnek?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan beszél a költő a betegségéről?"
+    }
+   ],
    "exam": "Istenes líra: a központi metafora (oltó-kés), a szenvedés értelmezése, az ima hangja. Rövid elemzési feladatként gyakori."
   },
   "juhasz-gyula--magyar-taj-magyar-ecsettel": {
@@ -2770,6 +3240,16 @@
     "[[w:juhasz-gyula--tiszai-csond]]: Juhász másik Tisza-parti hangulatképe.",
     "[[w:ady-endre--a-magyar-ugaron]]: a magyar táj mint a pusztulás jelképe Adynál.",
     "[[w:petofi-sandor--az-alfold]]: az alföldi táj romantikus, szabadságot jelképező képe."
+   ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen magyar valóságot mutat meg a tájkép?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen hangulatot teremt az alkonyi táj?"
+    }
    ],
    "exam": "Tájlíra: a szonettforma, a festői képek és színek, a zárósor jelentése. Gyakori összevetés más magyar tájversekkel."
   },
@@ -2831,6 +3311,16 @@
     "[[w:juhasz-gyula--magyar-taj-magyar-ecsettel]]: a szegényes táj megszépülése az alkonyi fényben.",
     "[[w:kosztolanyi-dezso--hajnali-reszegseg]]: a hajnali látvány mint létcsoda."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan jelenik meg a nagyvárosi ember a hajnali fényben?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a csoda és a hétköznapiság találkozása?"
+    }
+   ],
    "exam": "Nagyvárosi tájlíra: a szinesztézia, az ellentétek, a zárókép. Gyakori szövegértési–elemzési feladat a képalkotásról."
   },
   "toth-arpad--lelektol-lelekig": {
@@ -2886,6 +3376,16 @@
     "[[w:babits-mihaly--a-lirikus-epilogja]]: az én bezártsága, a világ megismerhetetlensége.",
     "[[w:jozsef-attila--remenytelenul]]: a csillagok és a magányos szív képe József Attilánál.",
     "[[w:toth-arpad--esti-sugarkoszoru]]: a szerelem ritka pillanata, amely áttöri a magányt."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Miért nem érhetnek el igazán egymáshoz az emberek?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit fejez ki a csillagok távolságának képe?"
+    }
    ],
    "exam": "Gondolati líra: a kozmikus metafora, a párhuzam (csillagok – emberek), a zárlat. Gyakori kérdés a cím jelentése."
   },
@@ -2943,6 +3443,16 @@
     "[[w:szabo-lorinc--tucsokzene]]: a lírai önéletrajz, az életút emlékei.",
     "[[w:kosztolanyi-dezso--hajnali-reszegseg]]: a létet ünneplő, hálás késői hang."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan menekít a zene a világ bajaiból?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az, hogy a szépség csak illúzió lehet?"
+    }
+   ],
    "exam": "Létösszegző vers: időszembesítés, a zene szerepe, a zárlat megbékélése. Összevetés Arany Epilógusával gyakori (esszéfeladatként is javasolt mű)."
   },
   "szabo-lorinc--a-huszonhatodik-ev": {
@@ -2999,6 +3509,16 @@
     "[[w:juhasz-gyula--anna-orok]]: az elveszett kedves örök jelenléte az emlékezetben.",
     "[[w:francesco-petrarca--daloskonyv]]: a szonettciklus mint szerelmi és gyászköltészet hagyománya."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan dolgozza fel a költő a gyászt és a bűntudatot?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a felelősség egy rejtett kapcsolatban?"
+    }
+   ],
    "exam": "Szerelmi és gyászköltészet: a szonettciklus formája, a rekviem-jelleg, az emlékezés. Összevetés Petrarca vagy Juhász Gyula szerelmi lírájával."
   },
   "illyes-gyula--egy-mondat-a-zsarnoksagrol": {
@@ -3054,6 +3574,16 @@
     "[[w:arany-janos--a-walesi-bardok]]: a zsarnokság és a költői helytállás 19. századi balladája.",
     "[[w:radnoti-miklos--nem-tudhatom]]: a diktatúra és háború korának hazafias lírája.",
     "[[w:orkeny-istvan--totek]]: a diktatórikus hatalom és a kiszolgáltatottság groteszk ábrázolása."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi tapasztalat áll a vers mögött, és mikor jelenhetett meg?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan hatol be a zsarnokság a magánélet minden területére?"
+    }
    ],
    "exam": "Közéleti líra: a forma és a tartalom összefüggése (egy mondat), az anafora és a felsorolás, a keletkezés és a megjelenés története (1950 / 1956)."
   },
@@ -3114,6 +3644,16 @@
     "[[w:vorosmarty-mihaly--szozat]]: a hazához való hűség romantikus parancsa.",
     "[[w:jozsef-attila--a-dunanal]]: a múlt és a közösség vállalása a 20. század lírájában.",
     "[[w:radnoti-miklos--hetedik-ecloga]]: a háborús fogság és a haza utáni vágy."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a haza szeretete a háború és az üldöztetés idején?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen helyzetben írta Radnóti a verset?"
+    }
    ],
    "exam": "Hazafias líra: a két nézőpont ellentéte, a felsorolás, a „bűn” vállalása, a zárlat. Gyakori összevetés a Szózattal vagy József Attila A Dunánál című versével."
   },
@@ -3179,6 +3719,16 @@
     "[[w:radnoti-miklos--level-a-hitveshez]]: ugyanannak a tábori időszaknak a szerelmes levélverse.",
     "[[w:radnoti-miklos--eroltetett-menet]]: a tábor felszámolása utáni halálmenet."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen körülmények között született a vers a munkatáborban?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan segít az álom és a költészet életben maradni?"
+    }
+   ],
    "exam": "Ecloga és háborús líra: a műfaj (Vergilius), a hexameter, az ellentét idill és láger között, a keletkezés (Bor, 1944). Gyakori kérdés a klasszikus forma szerepe."
   },
   "radnoti-miklos--level-a-hitveshez": {
@@ -3239,6 +3789,16 @@
     "[[w:petofi-sandor--szeptember-vegen]]: a hitvesi szerelem és a halál romantikus összekapcsolása.",
     "[[w:ady-endre--orizem-a-szemed]]: a szerelem mint menedék az első világháborúban."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan ad erőt a szerelem a lágerben?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a költészet szerepe a reménytelen helyzetben?"
+    }
+   ],
    "exam": "Hitvesi líra a háborúban: a beszédhelyzet (levél), a szerkezet, a hasonlatok, a Bori notesz története. Gyakori összevetés Petőfi vagy Ady szerelmi lírájával."
   },
   "radnoti-miklos--eroltetett-menet": {
@@ -3294,6 +3854,16 @@
     "[[w:radnoti-miklos--razglednicak]]: a halálmenet utolsó versei.",
     "[[w:radnoti-miklos--hetedik-ecloga]]: a tábori lét és az otthon utáni vágy.",
     "[[w:pilinszky-janos--harbach-1944]]: a menetelő, kifosztott foglyok képe Pilinszkynél."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Mi ad erőt a továbbmenéshez a halálmenetben?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent az emberség megőrzése a legnehezebb helyzetben?"
+    }
    ],
    "exam": "Háborús líra: a forma és a tartalom kapcsolata (sormetszet), az idill–valóság ellentét, a zárlat. Gyakori kérdés a cím és a forma összefüggése."
   },
@@ -3351,6 +3921,16 @@
     "[[w:pilinszky-janos--harbach-1944]]: a kifosztott, menetelő foglyok képe a háború utáni lírában.",
     "[[w:pilinszky-janos--ravensbrucki-passio]]: a lágerbeli halál ábrázolása."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Mit tanúsítanak a versek a holokauszt idején?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan válik a vers a halál dokumentumává?"
+    }
+   ],
    "exam": "Háborús és holokauszt-líra: a cím jelentése, a tömörödés, a negyedik razglednica, a Bori notesz története. Gyakori rövid elemzési feladat."
   },
   "pilinszky-janos--apokrif": {
@@ -3402,6 +3982,16 @@
     "[[w:pilinszky-janos--harbach-1944]]: a lágertapasztalat látomásos megfogalmazása.",
     "[[w:babits-mihaly--jonas-konyve]]: a bibliai történet mint a modern ember helyzetének tükre.",
     "[[w:ady-endre--a-sion-hegy-alatt]]: az istenkeresés és az elhagyatottság a századelőn."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan jelenik meg a világ apokaliptikus pusztulása és a hazatérés lehetetlensége?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Hogyan kapcsolódik a vers a második világháború tapasztalatához?"
+    }
    ],
    "exam": "Szakrális és modern líra: a bibliai utalások (apokalipszis, tékozló fiú), a szerkezet, a beszéd nehézségének motívuma. Gyakori kérdés a cím (apokrif = nem kanonikus szöveg) jelentése."
   },
@@ -3459,6 +4049,16 @@
     "[[w:radnoti-miklos--eroltetett-menet]]: a menetelő foglyok belülről, áldozatként megírt verse.",
     "[[w:radnoti-miklos--razglednicak]]: a halálmenet utolsó tanúságtétele."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Mit tanúsít a vers a második világháború szenvedéséről?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi a túlélő tanú felelőssége?"
+    }
+   ],
    "exam": "Háborús, holokauszt-líra: a cím szerepe, a tárgyias képek, a tanúság és a passió motívuma. Összevetés Radnóti verseivel gyakori."
   },
   "pilinszky-janos--negysoros": {
@@ -3514,6 +4114,16 @@
     "[[w:pilinszky-janos--apokrif]]: Pilinszky nagy ívű főműve ugyanazokkal a motívumokkal.",
     "[[w:pilinszky-janos--ravensbrucki-passio]]: a passió és a láger összekapcsolása.",
     "[[w:kazinczy-ferenc--tovisek-es-viragok]]: az epigramma műfajának magyar hagyománya."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit fejez ki a szenvedés tömör képe?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen magányt jelenít meg a négy sor?"
+    }
    ],
    "exam": "Rövid elemzés: a tömörség, a szakrális motívumok, a „plakátmagány” jelentése. Esszéfeladatként is javasolt mű; jól használható a modern magány témájához."
   },
@@ -3571,6 +4181,16 @@
     "[[w:nagy-laszlo--himnusz-minden-idoben]]: az értékmentés himnikus megfogalmazása.",
     "[[w:illyes-gyula--bartok]]: a művészet erkölcsi feladata a diktatúrában."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Ki őrzi meg és adja tovább az értékeket?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az értékőrzés egy széteső világban?"
+    }
+   ],
    "exam": "Ars poetica: a költői kérdések, az anafora, a „túlsó part” metaforája, a keletkezés (1957). Gyakori rövid elemzési feladat."
   },
   "nagy-laszlo--menyegzo": {
@@ -3626,6 +4246,16 @@
     "[[w:nagy-laszlo--ki-viszi-at-a-szerelmet]]: az értékőrzés ars poeticája.",
     "[[w:nagy-laszlo--himnusz-minden-idoben]]: a himnikus, litániaszerű forma.",
     "[[w:vorosmarty-mihaly--a-ven-cigany]]: a rapszodikus, látomásos képáradat hagyománya."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan kapcsolódik össze az élet ünnepe és a halál?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen közösségi rítusokat őriz meg a vers?"
+    }
    ],
    "exam": "Hosszúvers, látomás: a népköltészeti és mitikus elemek, a groteszk, az élet–halál ellentét."
   },
@@ -3683,6 +4313,16 @@
     "[[w:ady-endre--heja-nasz-az-avaron]]: a szerelem mint küzdelem a századelőn.",
     "[[w:szabo-lorinc--te-meg-a-vilag]]: a kötet, amelynek korszakához a vers tartozik."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Lehet-e a szerelem teljes önfeladás?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen magányt rejt a birtokló szerelem?"
+    }
+   ],
    "exam": "Szerelmi líra: az érvelő szerkezet, a paradoxon, a birtokló szerelem kritikája. Gyakori értelmezési kérdés: dicséret vagy önleleplezés?"
   },
   "szabo-lorinc--tucsokzene": {
@@ -3738,6 +4378,16 @@
     "[[w:szabo-lorinc--mozart-hallgatasa-kozben]]: a késői életösszegzés.",
     "[[w:kosztolanyi-dezso--a-szegeny-kisgyermek-panaszai]]: a gyermekkor lírai ciklusa.",
     "[[w:arany-janos--epilogus]]: a létösszegzés hagyománya."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan idézi fel a költő a gyermekkort?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az emlékezés a múló idővel szemben?"
+    }
    ],
    "exam": "Lírai önéletrajz: a ciklikus szerkezet, az emlékezés, a cím jelentése. Kérdés lehet a ciklus szerkezeti elve."
   },
@@ -3795,6 +4445,16 @@
     "[[w:babits-mihaly--cigany-a-siralomhazban]]: a költészet szerepe a válság korában.",
     "[[w:nagy-laszlo--ki-viszi-at-a-szerelmet]]: az értékőrzés költői feladata."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Miért kell a művészetnek a valóság disszonanciáját is kimondania?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi helyzetben szólal meg a vers Bartók zenéjéről?"
+    }
+   ],
    "exam": "Ars poetica és óda: a harmónia–disszonancia ellentét, a megszólítás, a történelmi háttér (1955). Kérdés lehet a művészet és igazság viszonya."
   },
   "nagy-laszlo--himnusz-minden-idoben": {
@@ -3850,6 +4510,16 @@
     "[[w:kolcsey-ferenc--himnusz]]: a nemzeti himnusz, az ima műfajának magyar példája.",
     "[[w:nagy-laszlo--ki-viszi-at-a-szerelmet]]: az értékek átmentésének ars poeticája.",
     "[[w:jozsef-attila--oda]]: a szerelem mint kozmikus élmény."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a szerelem megváltó ereje?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a vers a rajongó hangot?"
+    }
    ],
    "exam": "Himnusz: a műfaji jegyek, a litániaszerű szerkezet, a metaforák. Összevetés a hagyományos himnuszokkal."
   },
@@ -3907,6 +4577,16 @@
     "[[w:radnoti-miklos--razglednicak]]: a kivégzés belülről, áldozatként megírva.",
     "[[w:pilinszky-janos--negysoros]]: a passió motívumainak sűrítménye."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent az emberi méltóság a lágerben?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan kapcsolja össze a vers a fogoly sorsát a passióval?"
+    }
+   ],
    "exam": "Holokauszt-líra: a cím jelentése (láger + passió), a kimerevített pillanat, a tárgyiasság. Gyakori rövid elemzési feladat."
   },
   "weores-sandor--a-teljesseg-fele": {
@@ -3962,6 +4642,16 @@
     "[[w:weores-sandor--psyche]]: Weöres más hangú, szerepjátszó főműve.",
     "[[w:babits-mihaly--a-lirikus-epilogja]]: az én bezártságának élménye, amelyből Weöres kiutat keres.",
     "[[w:jozsef-attila--eszmelet]]: a világ rendjének gondolati átgondolása."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan juthat el az ember a teljességig?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Mit jelent a vágytalanság és a csend a lélek számára?"
+    }
    ],
    "exam": "Gondolati próza: a teljesség fogalma, az aforisztikus forma, a keleti filozófiai háttér."
   },
@@ -4023,6 +4713,16 @@
     "[[w:ady-endre--a-magyar-ugaron]]: az Új versek másik kulcsverse, a hazai elmaradottság képe.",
     "[[w:babits-mihaly--a-lirikus-epilogja]]: a 20. század eleji költő önmeghatározásának egészen más útja."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Miért ütközik az újító költő a konzervatív közönséggel?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Hogyan kapcsolja össze Ady a magyar múltat és az új európai költészetet?"
+    }
+   ],
    "exam": "Ars poetica: a szimbólumok (Góg és Magóg, Verecke, Dévény, Vazul) jelentése, a kelet–nyugat ellentét, a költőszerep. Gyakori összevetés Petőfi programverseivel."
   },
   "ady-endre--a-hortobagy-poetaja": {
@@ -4078,6 +4778,16 @@
     "[[w:ady-endre--a-magyar-ugaron]]: ugyanannak a ciklusnak a nyitóverse, a sivár ugar képe.",
     "[[w:petofi-sandor--az-alfold]]: a síkság mint szabadság – Ady ennek az ellenképét rajzolja meg.",
     "[[w:juhasz-gyula--magyar-taj-magyar-ecsettel]]: a magyar táj és a mélabús lélek a 20. században."
+   ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan fojtja el a környezet a tehetséget?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelki következményekkel jár a meg nem értettség?"
+    }
    ],
    "exam": "Szimbolikus vers: a csordás-poéta jelképes jelentése, a táj szerepe, a kontraszt. Összevetés Petőfi Alföld-képével gyakori."
   },
@@ -4135,6 +4845,16 @@
     "[[w:petofi-sandor--az-alfold]]: a magyar táj ellentétes, idealizált képe a 19. században.",
     "[[w:ady-endre--gog-es-magog]]: az Új versek programverse."
    ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen magyar valóságot bírál a vers az ugar képével?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Milyen kettősséget rejt az elhanyagolt, de termékeny föld képe?"
+    }
+   ],
    "exam": "Szimbolikus tájvers: az ugar jelentése, a táj megszemélyesítése, a zárókép. Gyakori feladat a magyar táj ábrázolásának összevetése (Petőfi, Ady, Juhász)."
   },
   "ady-endre--heja-nasz-az-avaron": {
@@ -4190,6 +4910,16 @@
     "[[w:ady-endre--elbocsato-szep-uzenet]]: a Léda-szerelem lezárása, a szakítás verse.",
     "[[w:petofi-sandor--szeptember-vegen]]: szerelem és halál összekapcsolása a romantikus hitvesi lírában.",
     "[[w:ady-endre--orizem-a-szemed]]: a Csinszka-szerelem, a menedék és az óvó szeretet ellentétes képe."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen szerelemfelfogást fejez ki a harcként ábrázolt nász?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a szerelem és a halál összekapcsolódása?"
+    }
    ],
    "exam": "Szerelmi líra: a szimbólumok (héja, ősz, nász), az új szerelemfelfogás, a Léda-versek jellemzői. Gyakori összevetés a Csinszka-versekkel vagy Petőfi hitvesi lírájával."
   },
@@ -4247,6 +4977,16 @@
     "[[w:ady-endre--orizem-a-szemed]]: az új, Csinszka iránti szerelem csendes, óvó hangja.",
     "[[w:catullus--odi-et-amo]]: a gyűlölet és szerelem kettőssége az antik lírában."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Igazságos-e a búcsú, amely a másikat megalázza?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan jelenik meg a sértett büszkeség a szakításban?"
+    }
+   ],
    "exam": "Szerelmi líra: a búcsúvers sajátos hangneme (irónia, gőg), a Léda-ciklus lezárása. Összevetés más szakításversekkel vagy a Csinszka-versekkel."
   },
   "ady-endre--a-sion-hegy-alatt": {
@@ -4302,6 +5042,16 @@
     "[[w:babits-mihaly--jonas-imaja]]: a kései, alázatos istenes vers.",
     "[[w:pilinszky-janos--apokrif]]: a 20. század második felének istenkereső, apokaliptikus lírája.",
     "[[w:balassi-balint--adj-mar-csendesseget]]: az istenes líra reneszánsz kezdetei."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a hit keresése és a hit elvesztése?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelkiállapotot fejez ki az Istennel való találkozás kudarca?"
+    }
    ],
    "exam": "Istenes líra: az istenkép, a látomás, a hit és kétely. Kérdés lehet Ady istenes verseinek sajátossága más korok istenes verseihez képest."
   },
@@ -4359,6 +5109,16 @@
     "[[w:ady-endre--emlekezes-egy-nyar-ejszakara]]: a háború okozta világvég-élmény ugyanebből a korszakból.",
     "[[w:radnoti-miklos--level-a-hitveshez]]: a szerelem mint kapaszkodó a háborúban."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Mit ad a szerelem az öregedő ember számára?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Hogyan jelenik meg a háború fenyegetése a háttérben?"
+    }
+   ],
    "exam": "Szerelmi líra: a Csinszka-versek jellemzői, a keretes szerkezet, az egyszerű nyelv. Gyakori összevetés a Léda-versekkel."
   },
   "ady-endre--emlekezes-egy-nyar-ejszakara": {
@@ -4415,6 +5175,16 @@
     "[[w:babits-mihaly--fortissimo]]: a háborús szenvedés miatti kiáltás az alvó Istenhez.",
     "[[w:ady-endre--orizem-a-szemed]]: a háborús világ közepette a szerelem menedéke."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan jelenik meg az első világháború kitörésének élménye?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a „felfordult világ” képe?"
+    }
+   ],
    "exam": "Háborúellenes líra: a refrén szerepe, a látomásos képek, a történelmi háttér (1914). Összevetés Babits háborúellenes verseivel."
   },
   "charles-baudelaire--kapcsolatok": {
@@ -4467,6 +5237,16 @@
     "[[w:arthur-rimbaud--maganhangzok]]: a szinesztézia és a szimbolizmus másik híres szonettje.",
     "[[w:toth-arpad--esti-sugarkoszoru]]: a szinesztézia a magyar Nyugat lírájában."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Milyen rejtett kapcsolatok vannak a természet jelenségei között?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan élhetők át a szinesztéziák?"
+    }
+   ],
    "exam": "Szimbolizmus: a szinesztézia, a szimbólum, a szonettforma. Gyakori kérdés a szimbolizmus jellemzőinek bemutatása e vers alapján."
   },
   "paul-verlaine--oszi-chanson": {
@@ -4518,6 +5298,16 @@
     "[[w:charles-baudelaire--kapcsolatok]]: a szimbolizmus programverse.",
     "[[w:toth-arpad--lelektol-lelekig]]: a fordító, Tóth Árpád saját melankolikus lírája.",
     "[[w:berzsenyi-daniel--a-kozelito-tel]]: az ősz mint az elmúlás jelképe."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen hangulatot teremt a vers zeneisége?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit fejez ki az ősz és az elmúlás képe?"
+    }
    ],
    "exam": "Szimbolizmus: a zeneiség, a hangulatlíra, a műfordítás kérdései. Kérdés lehet a forma és a hangulat kapcsolata."
   },
@@ -4575,6 +5365,16 @@
     "[[w:babits-mihaly--in-horatium]]: a tengerre termett lélek és a változás vállalása.",
     "[[w:charles-baudelaire--kapcsolatok]]: a szimbolizmus programverse."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a teljes szabadság és a határtalan látomás?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Miért vágyik vissza a hajó a végén a kis tócsához?"
+    }
+   ],
    "exam": "Szimbolizmus és modern líra: a szerepvers, a hajó allegóriája, a látomásos képek. Kérdés lehet a zárlat értelmezése."
   },
   "arthur-rimbaud--maganhangzok": {
@@ -4626,6 +5426,16 @@
     "[[w:charles-baudelaire--kapcsolatok]]: a szinesztézia programverse.",
     "[[w:arthur-rimbaud--a-reszeg-hajo]]: Rimbaud látomásos főműve.",
     "[[w:paul-verlaine--oszi-chanson]]: a szimbolista zeneiség."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan teremt a költő új kapcsolatokat a hangok és a színek között?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Mit jelent a látnok költő szerepe?"
+    }
    ],
    "exam": "Szimbolizmus: a szinesztézia, a szonett, a betűk és színek összekapcsolása. Gyakori összevetés Baudelaire Kapcsolatok című versével."
   },
@@ -4683,6 +5493,16 @@
     "[[w:vorosmarty-mihaly--szozat]]: a nemzeti hűség romantikus parancsa.",
     "[[w:dsida-jeno--nagycsutortok]]: Dsida szakrális, passiós lírája."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen helyzetbe került az erdélyi magyarság Trianon után?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a nemzeti összetartozás vállalása?"
+    }
+   ],
    "exam": "Határon túli magyar irodalom: a zsoltáros forma, a kisebbségi sors, a nemzeti összetartozás. Összevetés Reményik Sándor verseivel."
   },
   "aprily-lajos--tavasz-a-hazsongardi-temetoben": {
@@ -4738,6 +5558,16 @@
     "[[w:aprily-lajos--falusi-elegia]]: Áprily másik nagy elégiája.",
     "[[w:remenyik-sandor--eredj-ha-tudsz]]: a szülőföldhöz kötöttség erdélyi verse.",
     "[[w:kanyadi-sandor--halottak-napja-becsben]]: az emlékezés és a halottak verse a kortárs erdélyi lírában."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan győzi le az élet a halált a tavaszi temetőben?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen hangulatot teremt a halál és az újjászületés találkozása?"
+    }
    ],
    "exam": "Határon túli magyar irodalom és elégia: az élet–halál ellentét, a tájkép, a közösségi emlékezet."
   },
@@ -4795,6 +5625,16 @@
     "[[w:dsida-jeno--psalmus-hungaricus]]: a nemzeti összetartozás erdélyi vallomása.",
     "[[w:vorosmarty-mihaly--szozat]]: a nemzeti hűség parancsa."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért lett létkérdés a kisebbségben az anyanyelvű oktatás és a templom?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan tartja össze a közösséget a hit és az anyanyelv?"
+    }
+   ],
    "exam": "Határon túli magyar irodalom: a felszólító szerkezet, a szimbolikus páros (templom és iskola), a kisebbségi sors."
   },
   "remenyik-sandor--eredj-ha-tudsz": {
@@ -4850,6 +5690,16 @@
     "[[w:remenyik-sandor--templom-es-iskola]]: a megmaradás programja.",
     "[[w:aprily-lajos--tavasz-a-hazsongardi-temetoben]]: az erdélyi táj és emlékezet.",
     "[[w:radnoti-miklos--nem-tudhatom]]: a haza mint személyes kötődések összessége."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Kötelessége-e valakinek a szülőföldön maradni?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen belső vívódást mutat a maradás és az elmenés kérdése?"
+    }
    ],
    "exam": "Határon túli magyar irodalom: a maradás–elmenés dilemmája, a felszólító cím iróniája, a felsorolás."
   },
@@ -4907,6 +5757,16 @@
     "[[w:pilinszky-janos--apokrif]]: a 20. század szenvedése és Isten hallgatása.",
     "[[w:aprily-lajos--tavasz-a-hazsongardi-temetoben]]: a halottakra emlékezés erdélyi elégiája."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan dolgozza fel a vers a közép-európai történelem tragédiáit?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mi az emlékezés kötelessége a múlt áldozataival szemben?"
+    }
+   ],
    "exam": "Kortárs határon túli irodalom: a rekviem forma, a történelmi emlékezet, a hangnemváltások. Kérdés lehet az egyéni és közösségi gyász viszonya."
   },
   "janus-pannonius--pannonia-dicserete": {
@@ -4958,6 +5818,16 @@
     "[[w:janus-pannonius--egy-dunantuli-mandulafarol]]: a korán virágzó tehetség és a hideg hazai környezet.",
     "[[w:ady-endre--gog-es-magog]]: a kelet és nyugat között álló magyar költő önmeghatározása.",
     "[[w:kazinczy-ferenc--tovisek-es-viragok]]: az epigramma műfajának magyar hagyománya."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Mit jelent egy humanista költő számára a magyar föld és a költői hírnév?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan fejezi ki az epigramma a költői önérzetet?"
+    }
    ],
    "exam": "Reneszánsz, humanista líra: az epigramma műfaja, a disztichon, a humanista öntudat. Gyakori rövid elemzési feladat."
   },
@@ -5015,6 +5885,16 @@
     "[[w:ady-endre--a-hortobagy-poetaja]]: az elfojtott tehetség a mostoha magyar környezetben.",
     "[[w:janus-pannonius--bucsu-varadtol]]: Janus másik nagy elégiája."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelképez a túl korán virágzó mandulafa?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a költő a saját sorsát egy természeti képpel?"
+    }
+   ],
    "exam": "Humanista líra: a szimbólum (mandulafa), az ellentét, a művész és a környezet viszonya. Gyakori összevetés Ady A Hortobágy poétája című versével."
   },
   "janus-pannonius--bucsu-varadtol": {
@@ -5070,6 +5950,16 @@
     "[[w:janus-pannonius--pannonia-dicserete]]: a humanista öntudat epigrammája.",
     "[[w:janus-pannonius--egy-dunantuli-mandulafarol]]: a humanista költő helyzetének allegóriája.",
     "[[ir-regi-magyar]]: a magyar reneszánsz irodalom."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen érzésekkel búcsúzik a költő Váradtól?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen reneszánsz műveltségről árulkodnak a versben említett értékek?"
+    }
    ],
    "exam": "Humanista elégia: a megszólítások szerkezete, a reneszánsz kultúra dicsérete, a búcsú motívuma."
   },
@@ -5127,6 +6017,16 @@
     "[[w:zrinyi-miklos--szigeti-veszedelem]]: a török elleni harc barokk eposza.",
     "[[w:arany-janos--szondi-ket-aprodja]]: a végvári hősiesség 19. századi balladája."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen volt a végvári katonaélet a török korban?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Milyen vitézi erényeket ünnepel a vers?"
+    }
+   ],
    "exam": "Reneszánsz líra: a Balassi-strófa, a vitézi élet dicsérete, a retorikai kérdés. Gyakori kérdés a vitézi ének műfaja."
   },
   "balassi-balint--hogy-juliara-talala": {
@@ -5182,6 +6082,16 @@
     "[[w:francesco-petrarca--daloskonyv]]: a petrarkista szerelmi líra mintája.",
     "[[w:petofi-sandor--minek-nevezzelek]]: a kedves megnevezhetetlensége a romantikában.",
     "[[w:csokonai-vitez-mihaly--tartozkodo-kerelem]]: a szerelmi líra rokokó változata."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a vers a szerelmi rajongást?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan emeli a magasztalás a szeretett nőt az ideális szépség szintjére?"
+    }
    ],
    "exam": "Reneszánsz szerelmi líra: a halmozás, a petrarkizmus, a Júlia-ciklus. Gyakori összevetés Petőfi vagy Csokonai szerelmi verseivel."
   },
@@ -5239,6 +6149,16 @@
     "[[w:berzsenyi-daniel--fohaszkodas]]: a felvilágosodás kori istenes óda.",
     "[[w:ady-endre--a-sion-hegy-alatt]]: a modern istenkeresés."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelki békét keres a költő?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan kapcsolódik össze a bűnbánat és az isteni irgalom reménye?"
+    }
+   ],
    "exam": "Istenes líra: az ima műfaja, a bűnbánat, a reneszánsz istenes ének. Összevetés más korok istenes verseivel."
   },
   "tinodi-lantos-sebestyen--cronica": {
@@ -5294,6 +6214,16 @@
     "[[w:gardonyi-geza--egri-csillagok]]: Eger ostromának regényes feldolgozása, Tinódi is szereplője.",
     "[[w:arany-janos--szondi-ket-aprodja]]: Drégely ostromának 19. századi balladája.",
     "[[w:balassi-balint--egy-katonaenek]]: a végvári élet lírai dicsérete."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan őrzi meg a mű a végvári harcok emlékét?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen szerepe volt a lantos énekmondónak a hírek terjesztésében?"
+    }
    ],
    "exam": "Régi magyar irodalom: a históriás ének műfaja, a bokorrím, az akrosztichon, a végvári harcok. Kérdés lehet Tinódi és Balassi összevetése."
   },
@@ -5351,6 +6281,16 @@
     "[[w:berzsenyi-daniel--osztalyreszem]]: a szapphói strófa magyar klasszicista használata.",
     "[[ir-antik-biblia]]: az antik líra műfajai és formái."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a vers a reménytelen szerelem kínját?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Milyen viszonyban áll az ember és az istenség a versben?"
+    }
+   ],
    "exam": "Antik líra: a himnusz műfaja, a szapphói strófa, a személyes szerelmi líra kezdetei."
   },
   "vergilius--eclogak": {
@@ -5406,6 +6346,16 @@
     "[[w:radnoti-miklos--hetedik-ecloga]]: a vergiliusi műfaj 20. századi újraírása a lágerben.",
     "[[w:vergilius--aeneis]]: Vergilius nemzeti eposza.",
     "[[w:horatius--odak]]: a római klasszikus líra másik nagy gyűjteménye."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Hogyan jelenik meg a polgárháborús Róma és a földelkobzások valósága a pásztori idillben?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az aranykor eszménye?"
+    }
    ],
    "exam": "Antik líra: az ecloga műfaja, a hexameter, az idill–valóság ellentét. Gyakori összevetés Radnóti eclogáival."
   },
@@ -5463,6 +6413,16 @@
     "[[w:babits-mihaly--in-horatium]]: vita a horatiusi életbölcsességgel.",
     "[[w:berzsenyi-daniel--a-magyarokhoz]]: a klasszicista óda magyar példája."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan érdemes élni a mulandóság tudatában?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a mértékletesség (arany középszer) erénye?"
+    }
+   ],
    "exam": "Antik líra: az óda műfaja, a horatiusi szentenciák, az időmértékes strófák. Gyakori összevetés Berzsenyivel."
   },
   "catullus--odi-et-amo": {
@@ -5513,6 +6473,16 @@
     "[[w:szapho--aphroditehez]]: a szerelmi szenvedés antik lírai előzménye.",
     "[[w:ady-endre--elbocsato-szep-uzenet]]: a szerelem és a gyűlölet kettőssége a modern lírában.",
     "[[w:ady-endre--heja-nasz-az-avaron]]: a szerelem mint gyötrelmes küzdelem."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan férhet meg egyszerre gyűlölet és szeretet?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Miért nem tudja megmagyarázni a beszélő a saját érzéseit?"
+    }
    ],
    "exam": "Antik líra és epigramma: a paradoxon, a disztichon, a tömörség. Gyakori rövid elemzési feladat."
   },
@@ -5570,6 +6540,16 @@
     "[[w:janus-pannonius--pannonia-dicserete]]: Janus humanista öntudata.",
     "[[w:balassi-balint--egy-katonaenek]]: a vitézi élet dicsérete – a háború más megítélése."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a béke iránti vágy a háborús korban?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi helyzetben kér békét a költő?"
+    }
+   ],
    "exam": "Humanista líra: a himnusz műfaja, a paradoxon, a háborúellenesség."
   },
   "csokonai-vitez-mihaly--a-remenyhez": {
@@ -5626,6 +6606,16 @@
     "[[w:csokonai-vitez-mihaly--a-tihanyi-ekhohoz]]: a magányos, csalódott költő elvonulásának vágya.",
     "[[w:petofi-sandor--szeptember-vegen]]: szerelem és elmúlás a romantikában."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan változik a remény szerepe a lírai én életében?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit fejez ki a kert pusztulásának képe?"
+    }
+   ],
    "exam": "Felvilágosodás kori líra: rokokó és szentimentalizmus, a megszemélyesítés, az ellentét. Gyakori szövegértési és elemzési feladat a Lilla-ciklusból."
   },
   "csokonai-vitez-mihaly--tartozkodo-kerelem": {
@@ -5677,6 +6667,16 @@
     "[[w:csokonai-vitez-mihaly--a-remenyhez]]: ugyanannak a szerelemnek a fájdalmas vége.",
     "[[w:balassi-balint--hogy-juliara-talala]]: a kedves magasztalása a reneszánsz lírában.",
     "[[w:petofi-sandor--minek-nevezzelek]]: a szerelmi vallomás romantikus változata."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan vall szerelmet a beszélő szerényen és visszafogottan?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Milyen rokokó képek teremtik meg a vers játékos hangulatát?"
+    }
    ],
    "exam": "Rokokó líra: a műfaji–stílusjegyek (kicsinyítés, díszes képek, zeneiség), az ellentét. Összevetés más korok szerelmi lírájával."
   },
@@ -5733,6 +6733,16 @@
     "[[w:csokonai-vitez-mihaly--a-tihanyi-ekhohoz]]: a társadalomból a természetbe való menekülés vágya.",
     "[[w:vorosmarty-mihaly--gondolatok-a-konyvtarban]]: a társadalmi igazságtalanság és a kultúra értelmének kérdése.",
     "[[w:petofi-sandor--a-xix-szazad-koltoi]]: az egyenlőség programja a romantikában."
+   ],
+   "questions": [
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan bírálja a vers a magántulajdont és az egyenlőtlenséget?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a természet és a civilizáció ellentéte?"
+    }
    ],
    "exam": "Felvilágosodás és szentimentalizmus: a szerkezet (leírás → elmélkedés), Rousseau hatása, az ellentét. Gyakori kérdés a természet és a társadalom viszonya."
   },
@@ -5794,6 +6804,16 @@
     "[[w:csokonai-vitez-mihaly--az-estve]]: a természet és a társadalom ellentéte.",
     "[[w:berzsenyi-daniel--osztalyreszem]]: a félrevonult, szerény élet eszménye."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Miért vonul el az ember a társadalomból a természetbe?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen csalódások vezetik a beszélőt a magányba?"
+    }
+   ],
    "exam": "Szentimentalizmus: a megszólítás, a panasz, a természetbe menekülés motívuma. Kérdés lehet a lírai én és a társadalom viszonya."
   },
   "csokonai-vitez-mihaly--konstancinapoly": {
@@ -5849,6 +6869,16 @@
     "[[w:csokonai-vitez-mihaly--az-estve]]: a felvilágosult társadalomkritika másik darabja.",
     "[[w:voltaire--candide]]: a felvilágosodás vallás- és társadalomkritikája a világirodalomban.",
     "[[w:kazinczy-ferenc--tovisek-es-viragok]]: a felvilágosodás kori irodalmi viták és szatíra."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan bírálja a vers a babonát és a vakhitet?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen felvilágosodás kori eszmék jelennek meg a versben?"
+    }
    ],
    "exam": "Felvilágosodás: a szatíra és az irónia, a leírás és a kritika viszonya, a stílusok keveredése Csokonainál."
   },
@@ -5906,6 +6936,16 @@
     "[[w:petofi-sandor--az-alfold]]: a népiesség kiteljesedése Petőfinél.",
     "[[w:csokonai-vitez-mihaly--a-remenyhez]]: Csokonai lírájának komoly, elégikus oldala."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan teremt humort a kulacsnak szóló szerelmi vallomás?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan játszik a vers a szerelmi líra hagyományával?"
+    }
+   ],
    "exam": "Népies líra és humor: a paródia, a megszemélyesítés, Csokonai stílusainak sokfélesége."
   },
   "kazinczy-ferenc--tovisek-es-viragok": {
@@ -5961,6 +7001,16 @@
     "[[w:kolcsey-ferenc--huszt]]: az epigramma műfajának klasszikus magyar darabja.",
     "[[w:janus-pannonius--pannonia-dicserete]]: a magyar epigramma reneszánsz kezdetei.",
     "[[ir-csokonai]]: a felvilágosodás kori irodalom és a nyelvújítás."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért volt fontos a nyelvújítás a nemzet fejlődéséhez?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan vitatkozik Kazinczy az epigrammákban a kor irodalmi életével?"
+    }
    ],
    "exam": "Felvilágosodás és nyelvújítás: az epigramma műfaja, a disztichon, a nyelvújítási harc. Kérdés lehet a cím jelentése."
   },
@@ -6023,6 +7073,16 @@
     "[[w:horatius--odak]]: a római óda, a klasszicista minta.",
     "Berzsenyi második, azonos című ódája (1807, „Forr a világ bús tengere, ó magyar!”) a napóleoni háborúk viharában már bizakodóbb: „Nem sokaság, hanem / Lélek s szabad nép tesz csuda dolgokat.”"
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mi okozza egy nemzet erkölcsi romlását?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi példákra hivatkozik a vers?"
+    }
+   ],
    "exam": "Klasszicista óda: az alkaioszi strófa, a múlt–jelen ellentét, a „tiszta erkölcs” gondolata. Gyakori összevetés a Himnusszal és a Szózattal."
   },
   "berzsenyi-daniel--a-kozelito-tel": {
@@ -6078,6 +7138,16 @@
     "[[w:berzsenyi-daniel--osztalyreszem]]: a szerény, visszavonult élet eszménye.",
     "[[w:petofi-sandor--szeptember-vegen]]: az évszakok mint az élet szakaszai a romantikában.",
     "[[w:berzsenyi-daniel--levelttoredek-baratnemhoz]]: a magány és az elmúlás késői elégiája."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan fejezi ki az évszakváltás az ifjúság elmúlását?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen lelkiállapotot teremt a hervadó táj?"
+    }
    ],
    "exam": "Elégia: az évszakszimbolika, az időmértékes forma, a természet–ember ellentét. Gyakori összevetés Petőfi Szeptember végén című versével."
   },
@@ -6135,6 +7205,16 @@
     "[[w:babits-mihaly--in-horatium]]: a horatiusi eszménnyel vitatkozó 20. századi vers.",
     "[[w:berzsenyi-daniel--a-kozelito-tel]]: Berzsenyi elégikus, elmúlástudatos hangja."
    ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent a megelégedés a kevéssel?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan jelenik meg a horatiusi arany középszer eszménye?"
+    }
+   ],
    "exam": "Klasszicista óda: a szapphói strófa, a hajózás-metafora, az arany középszer eszménye. Gyakori összevetés Horatiusszal vagy Babits In Horatiumával."
   },
   "berzsenyi-daniel--fohaszkodas": {
@@ -6190,6 +7270,16 @@
     "[[w:balassi-balint--adj-mar-csendesseget]]: a reneszánsz istenes líra.",
     "[[w:ady-endre--a-sion-hegy-alatt]]: a 20. századi istenkeresés.",
     "[[w:kolcsey-ferenc--himnusz]]: az ima formájú nemzeti himnusz."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan ismerhető meg Isten a világ rendjéből?"
+    },
+    {
+     "aspect": "történeti",
+     "q": "Milyen felvilágosodás kori istenkép jelenik meg a versben?"
+    }
    ],
    "exam": "Istenes líra: a deista istenkép, a himnusz műfaja, a klasszicista forma. Összevetés más korok istenes verseivel."
   },
@@ -6251,6 +7341,16 @@
     "[[w:berzsenyi-daniel--a-magyarokhoz]]: a nemzeti romlás és a bűnök klasszicista ódája.",
     "[[w:petofi-sandor--nemzeti-dal]]: a forradalmi, cselekvésre szólító nemzeti dal."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Milyen történelmi csapásokat idéz fel a vers?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Hogyan kapcsolja össze a vers a bűnt és a bűnhődést?"
+    }
+   ],
    "exam": "Nemzeti líra: műfaj (himnusz, ima), szerkezet (keret, múlt–jelen), a bűn–bűnhődés gondolata, az alcím jelentése. Nagyon gyakori összevetés a Szózattal."
   },
   "kolcsey-ferenc--huszt": {
@@ -6302,6 +7402,16 @@
     "[[w:kolcsey-ferenc--parainesis]]: Kölcsey intelme unokaöccséhez a hazafias erényekről.",
     "[[w:kolcsey-ferenc--himnusz]]: a nemzeti múlt imája – a Huszt már a cselekvés felé fordul.",
     "[[w:kazinczy-ferenc--tovisek-es-viragok]]: az epigramma műfajának magyar hagyománya."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Mit tanít a vers a múlt és a jelen viszonyáról?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent, hogy a múlt siratása helyett cselekedni kell?"
+    }
    ],
    "exam": "Epigramma: a disztichon, a romantikus kép és a klasszikus forma, a zárósor tanítása. Gyakori rövid elemzési feladat."
   },
@@ -6359,6 +7469,16 @@
     "[[w:vorosmarty-mihaly--az-emberek]]: az emberiség sorsának pesszimista látomása.",
     "[[w:kolcsey-ferenc--zrinyi-masodik-eneke]]: Kölcsey késői, sötét nemzeti látomása."
    ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Van-e értelme a hírnévnek és a nagy tetteknek?"
+    },
+    {
+     "aspect": "lélektani",
+     "q": "Milyen kiábrándultság szól a vers ironikus hangjából?"
+    }
+   ],
    "exam": "Gondolati líra: a bibliai utalás, az irónia, a pesszimista világkép. Kérdés lehet a Himnusszal való ellentmondás."
   },
   "kolcsey-ferenc--zrinyi-masodik-eneke": {
@@ -6415,6 +7535,16 @@
     "[[w:vorosmarty-mihaly--szozat]]: a nemzethalál-vízió és a hűség parancsa.",
     "[[w:berzsenyi-daniel--a-magyarokhoz]]: a nemzeti romlás klasszicista ódája."
    ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért foglalkoztatta Kölcseyt a nemzethalál gondolata?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit mond a vers a nemzet sorsáról és ítéletéről?"
+    }
+   ],
    "exam": "Nemzeti líra: a dialogikus forma, a nemzethalál-motívum, a reformkori háttér."
   },
   "dante-alighieri--isteni-szinjatek": {
@@ -6466,6 +7596,16 @@
     "[[w:vergilius--aeneis]]: Vergilius, Dante vezetője és mestere.",
     "[[w:francesco-petrarca--daloskonyv]]: az olasz reneszánsz szerelmi lírája.",
     "[[w:madach-imre--az-ember-tragediaja]]: az emberiség útja egy nagy ívű, szellemi utazásban."
+   ],
+   "questions": [
+    {
+     "aspect": "etikai",
+     "q": "Hogyan jelenik meg a bűn és a büntetés rendje a túlvilágon?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a lélek útja a sötétségtől a fényig?"
+    }
    ],
    "exam": "Középkori és reneszánsz irodalom: a szerkezet (3 rész, 100 ének), a tercina, az allegória, a számszimbolika. Gyakori kérdés a Pokol felépítése."
   },
@@ -6523,6 +7663,16 @@
     "[[w:szabo-lorinc--a-huszonhatodik-ev]]: a szonettciklus mint gyászköltészet a 20. században.",
     "[[w:dante-alighieri--isteni-szinjatek]]: Beatrice, a középkori idealizált kedves."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a költő a szerelem ellentmondásos érzéseit?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Miben új a reneszánsz szerelemfelfogás a középkorihoz képest?"
+    }
+   ],
    "exam": "Reneszánsz líra: a szonett, a petrarkizmus, Laura alakja, a gyűjtemény szerkezete. Gyakori összevetés Balassi szerelmi lírájával."
   },
   "francois-villon--nagy-testamentum": {
@@ -6578,6 +7728,16 @@
     "[[w:kolcsey-ferenc--vanitatum-vanitas]]: a hiábavalóság és elmúlás motívuma.",
     "[[w:dante-alighieri--isteni-szinjatek]]: a középkori bűn- és túlvilágkép.",
     "[[w:jozsef-attila--szuletesnapomra]]: az önironikus életösszegzés a 20. században."
+   ],
+   "questions": [
+    {
+     "aspect": "gondolati",
+     "q": "Hogyan beszél a költő a halálról és a mulandóságról?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Milyen társadalmi szereplőket gúnyol ki a végrendelet formája?"
+    }
    ],
    "exam": "Középkori líra: a ballada és a végrendelet-paródia, az ubi sunt-motívum, az irónia. Kérdés lehet az elmúlás ábrázolása."
   },
@@ -6635,6 +7795,16 @@
     "[[w:csokonai-vitez-mihaly--a-tihanyi-ekhohoz]]: a magányos költő panasza.",
     "[[w:berzsenyi-daniel--osztalyreszem]]: a visszavonult élet derűs változata."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen magányt és kiábrándultságot fejez ki a vers?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az emlékezés a múló idő tapasztalatában?"
+    }
+   ],
    "exam": "Elégia és episztola: a levélforma, a magány és az emlékezés motívuma."
   },
   "kolcsey-ferenc--zrinyi-dala": {
@@ -6686,6 +7856,16 @@
     "[[w:kolcsey-ferenc--zrinyi-masodik-eneke]]: a folytatás, a nemzethalál-vízióval.",
     "[[w:zrinyi-miklos--szigeti-veszedelem]]: Zrínyi Miklós eposza a szigetvári hősről.",
     "[[w:kolcsey-ferenc--himnusz]]: a nemzeti sors imája."
+   ],
+   "questions": [
+    {
+     "aspect": "történeti",
+     "q": "Miért aggódik a vers a nemzet jövőjéért?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent a vándor és a hon párbeszéde?"
+    }
    ],
    "exam": "Nemzeti líra: a párbeszédes forma, Zrínyi alakja, a múlt–jelen ellentét."
   },
@@ -6743,6 +7923,16 @@
     "[[w:jozsef-attila--mama]]: a szeretet hiánya és a bűntudat az anya-versekben.",
     "[[w:jozsef-attila--remenytelenul]]: a reménytelenség csendesebb hangja."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan néz szembe a költő a saját hibáival?"
+    },
+    {
+     "aspect": "etikai",
+     "q": "Mit jelent az őszinte önvád?"
+    }
+   ],
    "exam": "Késői József Attila-líra: az önmegszólítás, az önvád, a karó–virág ellentét. Rövid elemzési feladatban gyakori."
   },
   "jozsef-attila--talan-eltunok-hirtelen": {
@@ -6799,6 +7989,16 @@
     "[[w:jozsef-attila--ime-hat-megleltem-hazamat]]: a költő utolsó verse.",
     "[[w:arany-janos--epilogus]]: a megélt élet csendes mérlege."
    ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Milyen érzéssel tekint a költő az elpazarolt életre?"
+    },
+    {
+     "aspect": "gondolati",
+     "q": "Mit jelent az eltűnés gondolata?"
+    }
+   ],
    "exam": "Késői líra: a hasonlat, a tárgyilagos hang, az elmúlástudat. Összevethető más költők számvető verseivel."
   },
   "jozsef-attila--ime-hat-megleltem-hazamat": {
@@ -6854,6 +8054,16 @@
     "[[w:jozsef-attila--talan-eltunok-hirtelen]]: az eltűnés és a halál előérzete.",
     "[[w:jozsef-attila--szuletesnapomra]]: ugyanannak az évnek a játékos önösszegzése.",
     "[[w:petofi-sandor--az-alfold]]: a sír és a szülőföld motívuma a romantikában."
+   ],
+   "questions": [
+    {
+     "aspect": "lélektani",
+     "q": "Hogyan fejezi ki a vers az élet lezárásának gondolatát?"
+    },
+    {
+     "aspect": "társadalmi",
+     "q": "Hogyan jelenik meg a magány és a közösségből való kirekesztettség?"
+    }
    ],
    "exam": "Búcsúvers, számvetés: a haza–sír paradoxona, az évszakok szimbolikája, a keletkezés (Balatonszárszó, 1937). Gyakori kérdés a zárlat értelmezése."
   }

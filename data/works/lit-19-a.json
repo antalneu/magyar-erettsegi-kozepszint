@@ -311,6 +311,35 @@
   "theme": "A honfoglalás: Árpád győzelme Zalán fölött; a dicső múlt a tétlen jelen tükre.",
   "structure": "Eposzi kellékek, invokációval induló, időmértékes hexameteres mű.",
   "interp": "A nemzeti eposz a honfoglalás dicső múltját idézi fel, de a cél a jelen felrázása: a hősi múlt a tétlen jelen tükre. A romantikus eposz hexameterben szól, és a nemzeti önbecsülés erősítését szolgálja. A múlt és a jelen ellentéte Vörösmarty költészetének visszatérő gondolata.",
+  "era": "A magyar romantika nemzeti eposza (1825); a reformkor nemzeti öntudatát szolgáló honfoglalás-eposz hexameterben.",
+  "motifs": [
+   "honfoglalás",
+   "dicső múlt",
+   "tétlen jelen",
+   "Árpád",
+   "harc"
+  ],
+  "scenes": [
+   {
+    "t": "Az előhang",
+    "why": "A múlt dicsősége szembeállítva a jelen tétlenségével."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "történeti",
+    "q": "Miért volt fontos a reformkorban a honfoglalás felidézése?"
+   },
+   {
+    "aspect": "gondolati",
+    "q": "Hogyan szolgálja a múlt a jelen céljait?"
+   }
+  ],
+  "connections": [
+   "Vörösmarty: Szózat – a nemzeti sors",
+   "Zrínyi: Szigeti veszedelem – nemzeti eposz",
+   "Arany: Toldi – a nemzeti epika folytatása"
+  ],
   "keys": [
    "nemzeti múlt",
    "romantikus eposz",
@@ -331,6 +360,40 @@
   "theme": "A boldogság keresése: a pénz, a hatalom és a tudás útja kiábrándít, a boldogság a szerelemben található meg.",
   "structure": "Öt felvonás; hármas út és a három vándor; komikus párhuzam (Balga–Ilma); az Éj monológja.",
   "interp": "A filozofikus mese a boldogság kereséséről szól: a Kalmár (pénz), a Fejedelem (hatalom) és a Tudós (tudás) útja egyaránt kiábrándító. A boldogság a földi szerelemben található meg, amit Csongor és Tünde egymásra találása mutat. Az Éj monológja kozmikus távlatot ad: minden mulandó, ezért a szerelem pillanata a legfőbb érték.",
+  "era": "A magyar romantika drámai költeménye (1830); népmese, filozofikus gondolatok és romantikus irónia ötvözete.",
+  "motifs": [
+   "hármas út",
+   "Kalmár, Fejedelem, Tudós",
+   "Éj",
+   "almafa",
+   "boldogságkeresés"
+  ],
+  "scenes": [
+   {
+    "t": "A hármas út",
+    "why": "A három vándor három életcélt képvisel."
+   },
+   {
+    "t": "Az Éj monológja",
+    "why": "A kozmikus távlat: minden mulandó, csak a pillanat értéke marad."
+   }
+  ],
+  "questions": [
+   {
+    "aspect": "gondolati",
+    "q": "Hol található a boldogság: a pénzben, a hatalomban, a tudásban vagy a szerelemben?"
+   },
+   {
+    "aspect": "lélektani",
+    "q": "Miért hagyja el Csongor a keresés közben a valódi célt?"
+   }
+  ],
+  "connections": [
+   "Madách: Az ember tragédiája – a boldogság és értelem keresése",
+   "Népmesei motívumok (aranyalma, tündér)",
+   "Vörösmarty: Gondolatok a könyvtárban"
+  ],
+  "theatre": "A darabot Vörösmarty életében nem állították színpadra; a 19. század második felében került színre, és a magyar színház klasszikus mesedrámája lett.",
   "keys": [
    "filozofikus mese",
    "Kalmár – Fejedelem – Tudós",

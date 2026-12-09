@@ -83,8 +83,10 @@ FONTOS: a `check.tasks` sorrendjét a lecke elkészülte után ne rendezd át (a
 ```
 `data/works/<owner>.json`:
 ```json
-[{"id":"petofi-sandor--janos-vitez","author":"petofi-sandor","title":"János vitéz","published":"1845","genre":"elbeszélő költemény","theme":"…","structure":"…","interp":"a mű értelmezése 2–4 mondatban (kötelező, ha nincs hozzá analyses.json-elemzés)","keys":["értelmezési kulcs", "…"],"lessons":["ir-petofi"],"source":"https://…"}]
+[{"id":"petofi-sandor--janos-vitez","author":"petofi-sandor","title":"János vitéz","published":"1845","genre":"elbeszélő költemény","theme":"…","structure":"…","interp":"a mű értelmezése 2–4 mondatban (kötelező, ha nincs hozzá analyses.json-elemzés)","era":"korstílus/irányzat és a mű helye az életműben, korszakban","motifs":["motívum","…"],"scenes":[{"t":"kulcsrészlet/jelenet","why":"miért fontos"}],"questions":[{"aspect":"etikai|történeti|lélektani|társadalmi|gondolati","q":"kérdés"}],"connections":["Szerző: Mű – a kapcsolat"],"theatre":"drámánál: színház és dráma a mű korában","keys":["értelmezési kulcs", "…"],"lessons":["ir-petofi"],"source":"https://…"}]
 ```
+**A 2024-es középszintű követelmény szerinti mezők** (minden leckebeli műnél, amelynek nincs `analyses.json`-elemzése; a validátor hibaként ellenőrzi): `era` (legalább 40 karakter), `motifs` (≥3), `scenes` (≥1 `{t, why}` – „Műrészletek értelmezése”), `questions` (≥2, a vonatkozás: etikai, történeti, lélektani, társadalmi vagy gondolati), `connections` (≥2; ha a cím egy adatbázisbeli műé, a mű oldala linkeli), drámánál `theatre` („Színház és dráma az adott mű korában”). Versnél a `questions` az `analyses.json`-ba kerül.
+
 A szerző–mű adatokat (évszám, műfaj) hiteles forrásból ellenőrizd. Ha nem biztos: hagyd ki vagy írd az `unverified` listába.
 
 ## 4. `data/rubrics.json` (szövegalkotás-ügynök)
@@ -178,7 +180,7 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 ```
 Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden sora annyi cellából áll, ahány oszlopa a fejlécnek van (az első cella sorfejléc). A lecke „A tananyag” fejezeteként jelenik meg a Bevezetés után; a fogalomlista ilyenkor „Fogalmak röviden” címet kap. A szöveg bekerül a lecke keresési szövegébe.
 
-**Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → **A mű(vek)** → A versek szövege. A művek fejezete csak felsorol (cím, év, műfaj); minden sor a mű elemzés-oldalára visz (`#/szerzok/mu/<id>`). A `literature.interpretation` közös szempontjai és a `literature.motifs` egyszerzős leckében a szerző fejezetébe („Az életmű fő szempontjai”), különben a kor fejezetébe kerülnek. A **mű oldala** számozott fejezetekben és bal oldali tartalomjegyzékkel: A mű röviden (adatlap, téma, szerkezet) → A vers szövege (ha egy lecke közli) → Elemzés (versnél az `analyses.json`) vagy Értelmezés (a mű `interp` mezője + a lecke `workNotes` kiegészítése) → Értelmezési kulcsok → Szereplők és kapcsolatok → Fogalmazás. A régi `…/temak`, `…/ertelmezes`, `…/szereplok` mélylink a művek fejezetére visz.
+**Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → **A mű(vek)** → A versek szövege. A művek fejezete csak felsorol (cím, év, műfaj); minden sor a mű elemzés-oldalára visz (`#/szerzok/mu/<id>`). A `literature.interpretation` közös szempontjai és a `literature.motifs` egyszerzős leckében a szerző fejezetébe („Az életmű fő szempontjai”), különben a kor fejezetébe kerülnek. A **mű oldala** számozott fejezetekben és bal oldali tartalomjegyzékkel: A mű röviden (adatlap, téma, szerkezet) → A vers szövege (ha egy lecke közli) → Elemzés (versnél az `analyses.json`) vagy Értelmezés (a mű `interp` mezője + a lecke `workNotes` kiegészítése) → Motívumok és értelmezési kulcsok → Kulcsrészletek → Memoriter (ha a lecke memoriter-kiemelése ehhez a műhöz tartozik) → Felvetett kérdések (vonatkozás szerint) → Kapcsolódások → Színház a mű korában (drámák) → Szereplők és kapcsolatok → Mit kérhet az érettségi? (a középszintű követelmény szempontjai, mindegyik a saját fejezetére visz) → Fogalmazás. A „Korstílus és a mű helye” (`era`) „A mű röviden” fejezetben áll. A régi `…/temak`, `…/ertelmezes`, `…/szereplok` mélylink a művek fejezetére visz.
 
 ## 11. Szereplők és kapcsolataik: `data/characters.json`
 ```json
@@ -219,6 +221,7 @@ Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden 
   "motifs": ["motívum", "…"],
   "interpretation": "értelmezés, 3–5 mondat",
   "connections": ["[[w:mu-id]]: miért kapcsolódik", "…"],
+  "questions": [{"aspect": "etikai|történeti|lélektani|társadalmi|gondolati", "q": "a vers által felvetett kérdés"}, "… (legalább 2)"],
   "exam": "hogyan jöhet elő az érettségin (feladattípus, összevetés, kulcsfogalmak)"
 }}}
 ```

@@ -65,6 +65,12 @@ Hiányzik az a rész, ahol az anyagot **elmagyarázzuk**: hogyan épül fel a re
 
 **Harmadik kör (2026. dec.):** a leckében a művek fejezete („A művek”) már csak felsorol: cím, év, műfaj, „Elemzés →”. Az elemzés teljes egészében a mű saját oldalára került (`#/szerzok/mu/<id>`), a lecke felépítésével: számozott fejezetek, bal oldali tartalomjegyzék, vissza a leckéhez gomb. A szerző fejezetében és a portrén a „Kiemelt művek” is csak lista. A szereplőábra és a vers melletti elemzési vázlat a mű oldalán van, a leckében a vers alatt csak „A vers elemzése →” link áll.
 
+**Negyedik kör (2026. dec.) – a 2024-es vizsgakövetelmény szerint:** a középszint minden műtől ezt kéri: korstílus, téma, műfaj, kompozíció, motívumok, jelentésrétegek, világlátás; műrészletek értelmezése; memoriterek; a felvetett kérdések etikai, történeti, lélektani vagy társadalmi vonatkozása (világirodalomnál gondolati is); kapcsolatok más művekkel, a mű helye az életműben és a korban; drámánál a színház és dráma a mű korában. Ezért:
+1. Minden nem-vers műhöz új mezők a `data/works/*.json`-ban: `era`, `motifs`, `scenes`, `questions`, `connections`, drámánál `theatre` (lásd SCHEMA.md 3.).
+2. Minden vers elemzése (`analyses.json`) legalább két vonatkozással jelölt `questions` kérdést kap.
+3. A mű oldala ezeket külön, számozott fejezetekben mutatja, a végén „Mit kérhet az érettségi?” ellenőrzőlistával, amely a követelmény szempontjait a megfelelő fejezetre linkeli.
+4. A validátor a leckebeli műveknél hibaként jelzi a hiányzó mezőket.
+
 ### 3.2 Nyelvtan: magyarázó fejezet („A tananyag”)
 
 1. **Új adatmező:** `explanation` a `data/lessons/ny-*.json` fájlokban. Ez szakaszok listája:

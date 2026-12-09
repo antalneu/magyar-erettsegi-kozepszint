@@ -80,6 +80,16 @@ for (const cl of curr.lessons) {
   if (cl.topic.startsWith('ir') || cl.id.startsWith('ir-')) { need(c.literature && c.literature.context, 'irodalmi lecke: literature.context hiányzik'); /* az értelmezés művenként: a vers elemzéséből vagy a mű interp mezőjéből; a lecke interpretation-je csak a közös szempontok, opcionális */
     { const ANW = (rj('data/analyses.json', { works: {} }) || { works: {} }).works || {}, lw = c.literature?.works || [], wn = c.literature?.workNotes || {};
       lw.forEach(x => { const wo = works.find(y => y.id === x); if (wo && !(ANW[x] && ANW[x].interpretation) && !(typeof wo.interp === 'string' && wo.interp.length >= 120)) E(`${w}: a(z) ${x} műnek nincs értelmezése (analyses.json vagy works[].interp, legalább 120 karakter)`); });
+      /* a 2024-es követelmény szerinti műadatok: korstílus és hely, motívumok, kulcsrészletek, felvetett kérdések, kapcsolódások, drámáknál a korabeli színház */
+      lw.forEach(x => { const wo = works.find(y => y.id === x); if (!wo) return; const ASP = ['etikai', 'történeti', 'lélektani', 'társadalmi', 'gondolati'];
+        const qs = ANW[x] ? ANW[x].questions : wo.questions;
+        if (!Array.isArray(qs) || qs.length < 2 || !qs.every(q => q && ASP.includes(q.aspect) && typeof q.q === 'string' && q.q.length >= 15)) E(`${w}: a(z) ${x} műnél legalább 2 felvetett kérdés kell, érvényes vonatkozással (${ASP.join(', ')})`);
+        if (ANW[x]) return;
+        if (typeof wo.era !== 'string' || wo.era.length < 40) E(`${w}: a(z) ${x} műnél hiányzik a korstílus és a mű helye (era, legalább 40 karakter)`);
+        if (!Array.isArray(wo.motifs) || wo.motifs.length < 3) E(`${w}: a(z) ${x} műnél legalább 3 motívum kell (motifs)`);
+        if (!Array.isArray(wo.scenes) || !wo.scenes.length || !wo.scenes.every(c => c && c.t && c.why)) E(`${w}: a(z) ${x} műnél legalább 1 kulcsrészlet kell ({t, why})`);
+        if (!Array.isArray(wo.connections) || wo.connections.length < 2) E(`${w}: a(z) ${x} műnél legalább 2 kapcsolódás kell (connections)`);
+        if (/dráma|tragédia|komédia|színmű|vígjáték|tragikomédia/i.test(wo.genre || '') && !(typeof wo.theatre === 'string' && wo.theatre.length >= 40)) E(`${w}: a(z) ${x} drámánál hiányzik a „Színház a mű korában” (theatre)`); });
       if (wn && typeof wn !== 'object') E(`${w}: literature.workNotes objektum legyen`);
       Object.entries(wn).forEach(([k, v]) => { if (!lw.includes(k)) E(`${w}: workNotes ismeretlen mű ${k} (a lecke works listájában nincs)`); if (typeof v !== 'string' || v.length < 40) E(`${w}: workNotes ${k} túl rövid`); }); } (c.literature?.authors || []).forEach(a => { if (!AID.has(a)) (partial ? Wn : E)(`${w}: ismeretlen szerző ${a}`); }); (c.literature?.works || []).forEach(x => { if (!WID.has(x)) (partial ? Wn : E)(`${w}: ismeretlen mű ${x}`); }); }
   (c.fullTexts || []).forEach((ft, i) => { if (!ft.title || !ft.author || !ft.text || !/^https?:\/\//.test(ft.source || '')) E(`${w}: fullTexts #${i} hiányos (title, author, text, source URL)`); if (!(Number(ft.authorDied) <= 1955)) E(`${w}: fullTexts #${i} – nem igazoltan közkincs (authorDied ≤ 1955 kell)`); if (ft.translator && !(Number(ft.translatorDied) <= 1955)) E(`${w}: fullTexts #${i} – a fordító nem igazoltan közkincs`); });
