@@ -2254,7 +2254,6 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .lx-xe li{margin:4px 0;line-height:1.5}
 .lx-xtip{margin:12px 0 0;padding:10px 14px;border-radius:var(--r-m);background:var(--tint);font-size:.9375rem;line-height:1.5}
 /* ---------- A művek listája a leckében + a mű elemzés-oldala ---------- */
-.lx-wgen{margin:28px 0 0}
 .lx-wl{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
 .lx-wl li{border-bottom:1px solid var(--line)}
 .lx-wl-a{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t go" "m go";gap:2px 16px;align-items:center;padding:13px 4px;color:var(--ink);text-decoration:none;border-radius:8px;transition:background .15s}

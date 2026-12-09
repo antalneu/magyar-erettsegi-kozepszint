@@ -71,6 +71,8 @@ Hiányzik az a rész, ahol az anyagot **elmagyarázzuk**: hogyan épül fel a re
 3. A mű oldala ezeket külön, számozott fejezetekben mutatja, a végén „Mit kérhet az érettségi?” ellenőrzőlistával, amely a követelmény szempontjait a megfelelő fejezetre linkeli.
 4. A validátor a leckebeli műveknél hibaként jelzi a hiányzó mezőket.
 
+**Ötödik kör (2026. dec.):** „Az életmű fő szempontjai” (illetve többszerzős leckében „Ami a műveket összeköti”) blokk mindenhonnan kikerült; a lecke a szerzőt és a művek listáját mutatja, az értelmezés a művek oldalán van.
+
 ### 3.2 Nyelvtan: magyarázó fejezet („A tananyag”)
 
 1. **Új adatmező:** `explanation` a `data/lessons/ny-*.json` fájlokban. Ez szakaszok listája:
