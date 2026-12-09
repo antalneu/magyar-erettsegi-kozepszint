@@ -48,27 +48,20 @@ Hiányzik az a rész, ahol az anyagot **elmagyarázzuk**: hogyan épül fel a re
 
 ## 3. Mit kell elérni
 
-### 3.1 Irodalom: Értelmezés + Témák és motívumok = egy fejezet
+### 3.1 Irodalom: az értelmezés a művek elemzésében
 
-1. **Egy fejezet legyen „Értelmezés: témák és motívumok” címmel** (`id: 'ertelmezes'`). Tartalma, ebben a sorrendben:
-   - az értelmezés fő szempontjai (a meglévő `interpretation`, szerkezett megjelenítéssel);
-   - „A művek témái egy pillantásra” táblázat;
-   - a motívumok;
-   - végül a memoriter idézetek.
-2. **Új sorrend az I. szakaszban:**
-   - Kor és irányzat
-   - A szerző
-   - A művek
-   - A versek szövege
-   - Szereplők és kapcsolatok
-   - Értelmezés: témák és motívumok
+*(Második kör, 2026. dec.: az első körben létrehozott külön „Értelmezés: témák és motívumok” fejezet is megszűnt, az értelmezés az egyes művekhez került.)*
 
-   Így a lecke a tényektől (kor, szerző, mű) a szövegen és a szereplőkön át jut el a szintézisig.
-3. A szöveg elején álló általános fejsort („**Fő értelmezési szempontok:**”, „**Értelmezési szempontok:**”) a megjelenítés hagyja el, mert a fejezetcím már kimondja. A konkrét fejsorok maradnak („**Berzsenyi – fő szempontok:**”).
-4. **Régi hivatkozások ne törjenek el:** a `#/tananyag/<lecke>/temak` útvonal az új fejezetre vigyen. A haladásban a „temak” fejezet kész jelölése számítson bele az újba.
-5. Ha egy leckében nincs `interpretation`, de vannak témák vagy motívumok, a fejezet „Témák és motívumok” címmel akkor is megjelenjen.
+1. **Minden mű a saját kártyáján kapja meg az értelmezését**, a „Téma” és a „Szerkezet” után, az „Értelmezési kulcsok” előtt. Forrás, ebben a sorrendben:
+   - versnél a részletes elemzés (`data/analyses.json` → `interpretation`);
+   - minden más műnél (próza, dráma, kötet, népköltészet) a mű új `interp` mezője (`data/works/*.json`): 2–4 mondat, saját szavakkal, ellenőrizhető tényekre építve.
+2. **A lecke művenkénti blokkjai a művekhez költöznek** (`literature.workNotes`: mű-azonosító → markdown). Ilyen volt a drámai, a határon túli, a kortárs és a modern világirodalmi lecke értelmezése, a romantika „Kiemelkedő művek röviden” listája, *Az arany ember* és a *Szent Péter esernyője* részletes blokkja. A blokkban lévő „Értelmezési kulcsok” lista a kártya kulcs-címkéi közé olvad, ismétlés nélkül.
+3. **A `literature.interpretation` csak a közös szempontokat tartja meg** (költői szerep, forma, korszakjegyek, szerzőnkénti áttekintés). Ez és a motívumok a művek fejezetének elejére kerülnek „Ami a műveket összeköti” címmel. Ha egy leckének nincs közös szempontja, a mező elmaradhat.
+4. **A fejezet címe** „A művek és értelmezésük” (egy műnél „A mű és értelmezése”). A memoriter idézetek a fejezet végére kerülnek. „A művek témái egy pillantásra” táblázat megszűnik, mert a téma minden kártyán ott van.
+5. **Régi hivatkozások:** `…/temak` és `…/ertelmezes` a művek fejezetére visz.
+6. **A mű adatlapja** (`#/szerzok/mu/<id>`) is mutassa az `interp` mezőt és a lecke kiegészítését, ha a műnek nincs versszerű részletes elemzése.
 
-**Elfogadás:** egyetlen irodalmi leckében sincs külön „Témák és motívumok” és külön „Értelmezés” fejezet. A fejezettérkép, a számozás, a haladás és a mélylinkek működnek.
+**Elfogadás:** egyetlen irodalmi leckében sincs külön értelmezési fejezet. Minden leckebeli mű kártyáján van értelmezés; a validátor ezt hibaként ellenőrzi. Közös szempont nem ismétlődik a műveknél, és műre vonatkozó blokk nem marad a közös részben.
 
 ### 3.2 Nyelvtan: magyarázó fejezet („A tananyag”)
 
@@ -117,7 +110,7 @@ Hiányzik az a rész, ahol az anyagot **elmagyarázzuk**: hogyan épül fel a re
 1. Magyar: `node scripts/validate.mjs --strict`, `node scripts/check-learn.mjs`, `node scripts/build.mjs`, `node scripts/smoke.mjs`. Mindegyik 0 hibával fusson.
 2. Töri: `python3 scripts/build.py`, `python3 scripts/validate.py`, `python3 scripts/smoke.py`. Mindegyik 0 hibával fusson.
 3. Képernyőkép legalább egy irodalmi, egy nyelvi és egy töri leckéről, 1280 és 390 px szélességben, világos és sötét módban.
-4. Mélylink-próba: `…/temak`, `…/ertelmezes`, `…/magyarazat`, töriben `…/reszletek` és `…/korszak`.
+4. Mélylink-próba: `…/temak` és `…/ertelmezes` (→ művek fejezete), `…/magyarazat`, töriben `…/reszletek` és `…/korszak`.
 
 ## 6. Közzététel
 

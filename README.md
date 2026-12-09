@@ -8,7 +8,7 @@
 
 ## Mi van benne?
 
-- **Tananyag**: leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckékben az értelmezés, a témák és a motívumok egy fejezetben állnak; a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
+- **Tananyag**: leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckékben minden mű a saját elemzésében kapja meg az értelmezését (a fejezet elején a közös szempontok és a motívumok); a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
 - **Gyakorlás**: kvíz, kártyák, memoriter, szövegalkotási műhely, önértékelő lapok.
 - **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.

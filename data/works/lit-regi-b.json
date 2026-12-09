@@ -82,6 +82,7 @@
   "genre": "komikus eposz",
   "theme": "Egy farsangi bál „háborúja”: a férjhez menni vágyó vénkisasszonyok (Dorottya és társai) harca; a nemesi társaság divatmajmolásának gúnyolása.",
   "structure": "Négy részre tagolt, eposzi kellékekkel (invokáció, seregszemle, csodás elemek, csata) dolgozó verses mű.",
+  "interp": "A komikus eposz a nagy eposz kellékeit (segélykérés, csatajelenet, isteni beavatkozás) egy farsangi bál apró ügyére alkalmazza – ebből születik a humor. A gúny célpontja a nemesség divatmajmolása és üressége, de Csokonai a vénkisasszonyokat sem csak kineveti: a mű a férjhez menés kényszerét is láttatja. Felvilágosult társadalombírálat derűs formában.",
   "keys": [
    "eposzparódia",
    "társadalombírálat",
@@ -303,6 +304,7 @@
   "genre": "intelem (értekező próza)",
   "theme": "Erkölcsi útmutatás unokaöccsének: a haza és az emberiség szolgálata, az erény; a hírnév hajszolásának hiúsága.",
   "structure": "Tematikus fejezetekre tagolt, megszólító, tanító próza.",
+  "interp": "Kölcsey a nevelés műfajában fogalmazza meg a reformkor erkölcsi programját: a haza szolgálata nem szűk nemzeti önzés, hanem az emberiség szolgálatának része. Az erény önzetlen, cselekvő jóság, amely nem a hírnevet keresi. A szöveg egyben Kölcsey saját életpéldájának összegzése is.",
   "keys": [
    "hazaszeretet és emberiség",
    "erény",
@@ -359,6 +361,7 @@
   "genre": "novellagyűjtemény",
   "theme": "Szerelem, szerencse (Fortuna), ész és ravaszság; az evilági élet sokszínűsége.",
   "structure": "Keretes szerkezet: 7 fiatal nő és 3 fiatal férfi a pestis elől vidéki villába menekül; tíz nap alatt 100 novella; minden nap egy „király” vagy „királynő” szabja meg a témát.",
+  "interp": "A kerettörténet szerint a pestis elől menekülő fiatalok mesélnek egymásnak – a halál közelségével szemben az élet öröme áll. A novellák reneszánsz emberképet mutatnak: az ész, a ravaszság, a szerelem és a Szerencse (Fortuna) irányítja a sorsot. Federigo sólyma a nemes lelkű, önfeláldozó szerelem példája.",
   "keys": [
    "novella műfaja",
    "kerettörténet",
@@ -397,6 +400,7 @@
   "genre": "regény",
   "theme": "A lovagregényektől megzavarodott nemes kóbor lovagként indul útnak; képzelet és valóság, eszmény és józanság ütközése.",
   "structure": "Két részből álló, epizódokra épülő kalandregény; főszereplők: Don Quijote és fegyverhordozója, Sancho Panza.",
+  "interp": "A lovagregények paródiájaként indul, de túlnő rajta: Don Quijote a képzelet és a valóság, az eszmény és a józanság ütközésének tragikomikus alakja. Sancho Panza gyakorlatias józansága az ellenpontja. Az eszményeiért nevetségessé váló hős egyszerre komikus és megható, ezért tartják az első modern regénynek.",
   "keys": [
    "lovagregény-paródia",
    "első modern regény",
@@ -416,6 +420,7 @@
   "genre": "filozófiai regény (kisregény), szatíra",
   "theme": "A „lehetséges világok legjobbika” optimista tanának cáfolata a hős szerencsétlenségeinek sorozatával.",
   "structure": "Kalandos, pikareszk utazás; szereplők: Candide, Pangloss mester, Kunigunda; zárlat: „műveljük kertünket”.",
+  "interp": "A filozófiai regény az optimizmus tanát – „minden a lehető legjobb világban történik” – szatirikusan cáfolja. Candide szerencsétlenségeinek sora (háború, földrengés, kegyetlenség) a valóság igazi arcát mutatja. A záró tanulság szerint „művelni kell kertünket”: a hasznos munka többet ér az elvont elméleteknél.",
   "keys": [
    "felvilágosodás",
    "szatíra, irónia",
@@ -435,6 +440,7 @@
   "genre": "levélregény",
   "theme": "Az érzékeny fiatalember reménytelen szerelme a jegyes Charlotte iránt, amely öngyilkossághoz vezet.",
   "structure": "Werther levelei (főként barátjához, Wilhelmhez), a végén egy „kiadó” közlésével.",
+  "interp": "A levélregény a szentimentalizmus műve: az érzékeny, magányos Werther saját érzéseit vallja meg leveleiben. A reménytelen szerelem és a világgal való összeütközés öngyilkossághoz vezet. Az érzelemkultusz és a társadalmi korlátok elleni lázadás a Sturm und Drang és a romantika előzménye.",
   "keys": [
    "szentimentalizmus",
    "Sturm und Drang",

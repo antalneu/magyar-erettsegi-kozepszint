@@ -7,6 +7,7 @@
   "genre": "regény – humoros társadalmi regény",
   "theme": "Egy vidéki úri (dzsentri) család anyja sorra férjhez adja eladósorban lévő lányait; az udvarlás és házasságszerzés mulatságos történetei.",
   "structure": "Egy-egy lány sorsát elbeszélő, önálló történetként is olvasható fejezetek; az elbeszélő előre jelzi, hogy minden lány férjhez megy, így a feszültség a „hogyan?” kérdéséből fakad.",
+  "interp": "A humoros regény rokonszenvvel, de szelíd iróniával mutatja be a vidéki úri családot és a férjhez adás körüli bonyodalmakat. Az anekdotikus elbeszélésmód könnyed, szórakoztató, mégis pontos képet ad a korabeli társasági életről. Igényes szórakoztató irodalom, amely sikerét az elevenségének köszönheti.",
   "keys": [
    "anekdotikus elbeszélésmód",
    "a dzsentri rokonszenvező, humoros rajza",
@@ -26,6 +27,7 @@
   "genre": "történelmi regény",
   "theme": "A pogány besenyők és a keresztény magyarság ütközése a korai Árpád-korban; Kelet és Nyugat szembenállása.",
   "structure": "Középpontjában Seruzád besenyő fejedelemasszony alakja áll; fő helyszíne a Kazán-szoros vidéke.",
+  "interp": "A regény a pogány besenyők és a keresztény magyarság ütközésén keresztül a Kelet és Nyugat közti magyar sorskérdést vizsgálja. A kereszténység felvétele az európai közösséghez tartozást jelenti, de a régi világ elvesztése is fájdalmas. Herczeg a történelmi múltat a nemzeti önismeret szolgálatába állítja.",
   "keys": [
    "Kelet és Nyugat ütközése mint „különleges magyar probléma”",
    "pogányság és kereszténység",
@@ -44,6 +46,7 @@
   "genre": "dráma – történelmi tragédia",
   "theme": "Konstantinápoly 1453-as török ostromának utolsó napja: a birodalom a külső túlerő mellett a belső széthúzás, önzés és árulás miatt bukik el.",
   "structure": "A tragédia egyetlen sorsdöntő napra sűríti az eseményeket; szereplői többek között XI. Konstantin császár, Iréne császárné, Giustiniani genovai zsoldosvezér, Ahmed kán török követ.",
+  "interp": "A tragédia történelmi példázat: Bizánc nem elsősorban a török túlerő, hanem a belső széthúzás, az önzés és az árulás miatt bukik el. A magára maradt, tisztességes uralkodó helytállása az erkölcsi méltóság végső megőrzése. A mű a nemzeti összefogás fontosságára figyelmeztet.",
   "keys": [
    "történelmi példázat: egy nemzet belülről pusztul el",
    "a magára maradt, tisztességes uralkodó",
@@ -63,6 +66,7 @@
   "genre": "történelmi regény",
   "theme": "Versec környéki sváb fiatalok (Graf Jani és hat társa) az 1848–49-es szabadságharcban a magyar ügy mellett harcolnak.",
   "structure": "Az 1848–49-es események a Bánságban, Versec környékén; a cím a hét főszereplőre utal.",
+  "interp": "A regény azt mutatja meg, hogy a közös hazához való hűség nem a származáson múlik: a sváb fiatalok a magyar szabadságért harcolnak. Az 1848–49-es szabadságharc emlékezete így a nemzetiségek összetartozásának története is. Herczeg szülőföldje, a Délvidék sokszínű világa a mű háttere.",
   "keys": [
    "a nemzetiségek hűsége a közös hazához",
    "1848–49 emlékezete",
@@ -81,6 +85,7 @@
   "genre": "színmű – társasági (szalon)vígjáték",
   "theme": "Az előkelő társaság világában játszódó, szellemes párbeszédekre épülő vígjáték.",
   "structure": "Társasági vígjáték; nemzetközi sikerét jelzi a belőle készült német film (*Der Blaufuchs*, 1938).",
+  "interp": "A szalonvígjáték az előkelő társaság világában játszódik, és a szellemes, csillogó párbeszédekre épül. A cselekmény a társasági viselkedés, a látszat és a szerelmi játszmák finom elemzése. Herczeg színpadi mesterségbeli tudása a feszes szerkezetben és a pontos jellemrajzban mutatkozik meg.",
   "keys": [
    "szalonvígjáték",
    "szellemes párbeszéd",
@@ -99,6 +104,7 @@
   "genre": "történelmi regény",
   "theme": "Bakócz Tamás esztergomi érsek 1513-ban pápa akar lenni, hogy a török elleni keresztény szövetséggel megmentse Magyarországot; a konklávé azonban a Medici bíborost (X. Leó) választja. A magyarság magára maradásának tragédiája.",
   "structure": "Helyszín: a reneszánsz Róma, 1512–1513. Két szál: Vértesi Tamás (Bakócz keresztfia) szerelme a kémkedő kurtizán, Fiametta iránt, és Bakócz pápaválasztási küzdelme. Zárlat: a csalódott Bakócz keresztes hadat tervez, vezéréül Dózsa Györgyöt nevezi meg.",
+  "interp": "Bakócz Tamás kudarca a magyarság magára maradásának jelképe: a pápaválasztáson a hatalmi érdekek győznek, és az ország elveszíti a török elleni összefogás esélyét. A cím szerint a magyarság az „élet kapujában” ül, de belépni nem engedik. A regény a nagy egyéni tehetség és a történelem könyörtelensége közti tragikus feszültségről szól.",
   "keys": [
    "a cím: a magyarság az „Élet Kapujában” ül, amelyet csak Szent Péter kulcsai (a pápaság) nyithatnának meg",
    "magánélet és történelem tükröződése (árulás, kémkedés)",
@@ -118,6 +124,7 @@
   "genre": "történelmi regény (két kötet)",
   "theme": "II. Rákóczi Ferenc korához kapcsolódó, a nemzeti szabadság eszményét középpontba állító történelmi regény (a cím jelentése: „A szabadságért!”, a Rákóczi-szabadságharc jelszava).",
   "structure": "Kétkötetes regény; részletes cselekményét a lecke nem tárgyalja.",
+  "interp": "A cím a Rákóczi-szabadságharc jelszava, és a regény középpontjában is a nemzeti szabadság eszménye áll. A történelmi regény identitásképző szerepet tölt be: a múlt hőseinek helytállása a jelen olvasójának ad példát. A szabadságért vállalt áldozat és a bukás méltósága a mű fő gondolata.",
   "keys": [
    "identitásképző történelmi regény",
    "a szabadság eszménye",
@@ -248,6 +255,7 @@
   "genre": "irodalmi karikatúrák – stílusparódiák",
   "theme": "Kortárs és klasszikus magyar (és világirodalmi) írók stílusának, témáinak felnagyító, mulatságos utánzása.",
   "structure": "Önálló paródiák gyűjteménye, amely későbbi kiadásokban bővült.",
+  "interp": "A paródia a stílus elemzése humoros formában: Karinthy felnagyítja az írók jellegzetes fordulatait, témáit és modorát. Aki érti a paródiát, az ismeri a parodizált szerzőt is – ezért a kötet az irodalmi műveltség próbája. A nevetés mögött kritikai éleslátás áll.",
   "keys": [
    "a paródia mint stíluselemzés",
    "irodalmi műveltség próbája",
@@ -266,6 +274,7 @@
   "genre": "humoros elbeszélések (karcolatok)",
   "theme": "A gimnáziumi diákélet jelenetei egy kamasz fiú szemszögéből: felelés, dolgozatírás, bizonyítványosztás, diákcsínyek.",
   "structure": "Önálló, első személyű elbeszélések, amelyeket a közös hős és helyszín (az iskola) kapcsol össze.",
+  "interp": "A karcolatok a diákélet jeleneteit egy kamasz fiú szemszögéből mutatják be, de a felnőtt elbeszélő humorral és nosztalgiával tekint vissza. A felelés, a bizonyítványosztás izgalma egyetemes élmény, ezért a mű ma is érvényes. A gyermeki lélek pontos rajza mögött az iskola tekintélyrendszerének finom bírálata is ott van.",
   "keys": [
    "a gyermeki-kamasz lélek ábrázolása",
    "humor és nosztalgia",
@@ -284,6 +293,7 @@
   "genre": "novella",
   "theme": "Egy fiatal zeneszerző megmagyarázhatatlan rossz előérzete egy olasz fagylaltárus láttán – amely a világháborúban tragikusan beteljesedik.",
   "structure": "Két, számmal elválasztott rész, 13 év kihagyással: I. 1914, Városliget, a zeneszerző B. és az elbeszélő; II. a háború után, Padova, a volt fagylaltárus elbeszélése → csattanószerű felismerés.",
+  "interp": "A novella az ösztönös, művészi megérzés és a racionális megismerés ellentétére épül: a zeneszerző előérzete megmagyarázhatatlan, mégis igaznak bizonyul. Az egyén sorsát a történelem, a háború söpri el. A kihagyás és a csattanó az olvasóra bízza az összefüggések felismerését.",
   "keys": [
    "egyén és történelem",
    "ösztönös (művészi) és tudományos megismerés",
@@ -303,6 +313,7 @@
   "genre": "novella",
   "theme": "Egy szegény anya és kisfia szappanra való hét krajcárt keres a házban; a játékos keresgélés és nevetés végül tragédiába fordul.",
   "structure": "Időrendi elbeszélés a gyermek emlékező nézőpontjából; a krajcárok egyenkénti előkerülése adja a ritmust, a koldus jelenete a fordulópont, a zárlat tragikus.",
+  "interp": "A novella a derű és a tragikum kontrasztjára épül: a szegény anya és fia játékként, nevetve keresik a hét krajcárt, mintha a nyomor csak tréfa volna. A nevetés a szeretet és a méltóság kifejezése, de a végén köhögésbe, vérbe fordul, és a játék tragédiává válik. Móricz a nyomort szentimentalizmus nélkül, mégis mélyen megrendítően mutatja be.",
   "keys": [
    "nyomor és szeretet",
    "derű és tragikum kontrasztja",
@@ -321,6 +332,7 @@
   "genre": "novella – balladisztikus novella",
   "theme": "A pusztán két juhász megöli Bodri juhászt, kisfiát és kutyáit, hogy megszerezze a nyáját; az asszony keresése és a vizsgálat leleplezi a gyilkosokat. A pusztai ember erkölcsi világa és a „barbárság” kérdése.",
   "structure": "Három fejezet: a gyilkosság – az asszony keresése – a vizsgálat és az ítélet; tömör, kihagyásos elbeszélés, szűkszavú párbeszédek.",
+  "interp": "A balladisztikus novella tömör, kihagyásos előadásban mutatja be a pusztai ember világát, ahol a gyilkosság szinte szó nélkül történik. A „barbárság” kérdése kétirányú: a juhászok kegyetlenek, de a vizsgálóbíró módszere sem mentes az erőszaktól. A magány és a pusztai életforma zártsága teszi lehetővé a tettet és a hallgatást.",
   "keys": [
    "balladai tömörség, kihagyás",
    "magány, pusztai életforma (2026. október)",
@@ -340,6 +352,7 @@
   "genre": "regény",
   "theme": "Szakhmáry Zoltán, a tettrekész, gazdálkodását megújítani akaró dzsentri a tétlen, mulatozó úri környezet és saját indulatai között felőrlődik.",
   "structure": "A vidéki dzsentri világban játszódó, drámai fordulatokkal teli regény; szereplői: Szakhmáry Zoltán, Rhédey Eszter, Rozika, Lekenczey Muki.",
+  "interp": "Szakhmáry Zoltán tehetséges és tettrekész, de a tétlen, mulatozó dzsentri környezet és saját indulatai felőrlik. A mulatozás itt önpusztítás: a hős a megújulás vágyát nem tudja valóra váltani. A regény a dzsentri életforma kritikája és a tehetség elpazarlásának tragédiája.",
   "keys": [
    "a dzsentri életforma kritikája",
    "a tehetség elpazarlása",
@@ -358,6 +371,7 @@
   "genre": "elbeszélések, novellafüzér",
   "theme": "Szindbád, Krúdy alteregója, újra meg újra útra kel, hogy régi szerelmeit, ifjúsága helyszíneit felkeresse; az utazás valójában emlékezés, a múlt visszahozhatatlanságának melankolikus élménye.",
   "structure": "Laza novellafüzér; a jelen egy-egy benyomása indítja az emlékezést; belső idő, asszociatív szerkesztés, lírai, hosszú mondatok.",
+  "interp": "Szindbád utazásai valójában emlékezések: a régi szerelmek, helyszínek felkeresése a múlt visszahozhatatlanságának élményét hozza. A lírai, hangulatfestő próza az időt nem egyenes vonalúnak, hanem az emlékekben áramlónak mutatja. A melankólia és az irónia együtt adja Krúdy sajátos hangját.",
   "keys": [
    "alteregó",
    "emlékezés, belső idő",
@@ -377,6 +391,7 @@
   "genre": "regény",
   "theme": "A századfordulós Budapest hangulatos, álomszerű rajza; középpontjában Krúdy másik alteregója, Rezeda Kázmér áll.",
   "structure": "Laza, hangulatokra épülő szerkezet; folytatása az *Őszi utazások a vörös postakocsin* (1917).",
+  "interp": "A regény a századfordulós Budapest hangulatos, álomszerű rajza, amelyben a cselekmény helyett a hangulat a fontos. Rezeda Kázmér, az alteregó, a régi Pest világát járja be, ahol a valóság és az álom összefolyik. A lírai próza a múló idő és a letűnt világ iránti nosztalgiát fejezi ki.",
   "keys": [
    "Rezeda Kázmér mint alteregó",
    "a régi Pest hangulata",
@@ -395,6 +410,7 @@
   "genre": "önéletrajzi regény",
   "theme": "A kassai polgári gyermekkor, a család, majd a külföldi évek felidézése; a polgári életforma és értékrend megörökítése és elemzése.",
   "structure": "Két kötet; vallomásos, önelemző, értekező elbeszélő.",
+  "interp": "Az önéletrajzi regény a kassai polgári életforma és értékrend megörökítése: a fegyelem, a munka, a tisztesség és a műveltség világa. Márai egyszerre emlékezik és elemez – a polgárság értékeit és belső ellentmondásait is látja. Az önéletrajz és a fikció határán álló mű egy letűnő életforma búcsúztatója.",
   "keys": [
    "polgári értékrend",
    "önéletrajz és fikció",
@@ -413,6 +429,7 @@
   "genre": "regény (monologikus regény)",
   "theme": "Egy idős tábornok és egykori legjobb barátja évtizedek után egyetlen éjszakára találkozik; a beszélgetés barátságról, hűségről, árulásról és a múlt titkairól szól.",
   "structure": "Kevés külső cselekmény; a súlypont egy éjszakai beszélgetés, illetve a tábornok monológja.",
+  "interp": "A regény szinte egyetlen beszélgetés: a tábornok évtizedekig várt arra, hogy feltegye kérdéseit egykori barátjának. A barátság, a hűség és az árulás kérdései a polgári-arisztokrata becsület kódexében fogalmazódnak meg. A legfontosabb kérdések kimondatlanok maradnak – a csend és a fegyelem a regény lényegéhez tartozik.",
   "keys": [
    "barátság és árulás",
    "a polgári-arisztokrata becsület kódexe",
@@ -432,6 +449,7 @@
   "genre": "novella",
   "theme": "Egy temetés után az özvegy a fiatal papnak megmutatja haldokló férje utolsó céduláját („A választ!”), és elmondja, hogyan maradt egy fontos kérdés évtizedekig kimondatlanul közöttük.",
   "structure": "Keretes szerkezet: a pap nézőpontjából látott jelen (tor, az özvegy) → az özvegy elbeszélése a múltról → nyitott, kérdő zárlat.",
+  "interp": "A novella a kimondatlanságról szól: egy fontos kérdés évtizedekig rejtve marad a házastársak között, és csak a halál előtt, egy cédulán kér rá választ a férj. A polgári szemérem és fegyelem megóv a fájdalomtól, de el is választ. A cédula az elmulasztott őszinteség jelképe.",
   "keys": [
    "kimondatlanság, nem nyelvi kommunikáció",
    "polgári szemérem és fegyelem",

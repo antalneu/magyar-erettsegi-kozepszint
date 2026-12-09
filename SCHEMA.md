@@ -53,7 +53,8 @@ kisbetűs, ékezet nélküli kebab-case. Lecke: `ir-...` (irodalom), `ny-...` (n
   "literature": {
     "context": "markdown – korszak, kontextus",
     "career": "markdown – szerzői pálya (szerzői leckéknél)",
-    "interpretation": "markdown – értelmezési szempontok",
+    "interpretation": "markdown – opcionális: a több művet érintő, közös értelmezési szempontok (a művek fejezetének elején)",
+    "workNotes": {"mu-id": "markdown – opcionális: a lecke kiegészítése egy műhöz (cselekmény, felépítés, idézet, **Értelmezési kulcsok:** lista); a mű kártyáján az értelmezés alatt jelenik meg, a kulcslista a kulcs-címkék közé olvad"},
     "motifs": ["…"],
     "connections": "markdown – hatás, kapcsolódás más művekhez",
     "authors": ["szerzo-id"],
@@ -82,7 +83,7 @@ FONTOS: a `check.tasks` sorrendjét a lecke elkészülte után ne rendezd át (a
 ```
 `data/works/<owner>.json`:
 ```json
-[{"id":"petofi-sandor--janos-vitez","author":"petofi-sandor","title":"János vitéz","published":"1845","genre":"elbeszélő költemény","theme":"…","structure":"…","keys":["értelmezési kulcs", "…"],"lessons":["ir-petofi"],"source":"https://…"}]
+[{"id":"petofi-sandor--janos-vitez","author":"petofi-sandor","title":"János vitéz","published":"1845","genre":"elbeszélő költemény","theme":"…","structure":"…","interp":"a mű értelmezése 2–4 mondatban (kötelező, ha nincs hozzá analyses.json-elemzés)","keys":["értelmezési kulcs", "…"],"lessons":["ir-petofi"],"source":"https://…"}]
 ```
 A szerző–mű adatokat (évszám, műfaj) hiteles forrásból ellenőrizd. Ha nem biztos: hagyd ki vagy írd az `unverified` listába.
 
@@ -177,7 +178,7 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 ```
 Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden sora annyi cellából áll, ahány oszlopa a fejlécnek van (az első cella sorfejléc). A lecke „A tananyag” fejezeteként jelenik meg a Bevezetés után; a fogalomlista ilyenkor „Fogalmak röviden” címet kap. A szöveg bekerül a lecke keresési szövegébe.
 
-**Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → A mű(vek) → A versek szövege → Szereplők és kapcsolatok → **Értelmezés: témák és motívumok** (a `literature.interpretation`, a művek témái, a `literature.motifs` és a memoriter kiemelések egy fejezetben). A régi `…/temak` mélylink erre a fejezetre visz. Részletek: `EGYSEGES-TANANYAG-PROMPT.md`.
+**Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → **A mű(vek) és értelmezésük** → A versek szövege → Szereplők és kapcsolatok. Külön értelmezési fejezet nincs: a művek fejezete elején „Ami a műveket összeköti” (a `literature.interpretation` közös szempontjai és a `literature.motifs`), utána minden mű kártyáján Téma → Szerkezet → **Értelmezés** (a vers `analyses.json`-elemzésének `interpretation`-je, különben a mű `interp` mezője, alatta a lecke `workNotes` kiegészítése) → Értelmezési kulcsok; a fejezet végén a memoriter idézetek. A régi `…/temak` és `…/ertelmezes` mélylink a művek fejezetére visz. A validátor hibát jelez, ha egy irodalmi lecke művének nincs értelmezése.
 
 ## 11. Szereplők és kapcsolataik: `data/characters.json`
 ```json

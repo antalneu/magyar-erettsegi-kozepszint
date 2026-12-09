@@ -7,6 +7,7 @@
   "genre": "verseskötet",
   "theme": "A személyiség szabadsága és önvédelme a társadalom, a közösség és a szerelem kötöttségeivel szemben; az individualista filozófia (Stirner) hatása.",
   "structure": "Tárgyias, a prózához közelítő, logikusan érvelő versek; a lírai én gyakran párbeszédben áll a világgal vagy a társsal.",
+  "interp": "A kötet a személyiség szabadságát állítja középpontba: az én önvédelmet keres a társadalom, a közösség, sőt a szerelem kötöttségeivel szemben. A tárgyias-gondolati líra szinte logikai pontossággal elemzi az ember helyzetét. Az individualizmus nem önzés, hanem a magány és a kiszolgáltatottság kimondása.",
   "keys": [
    "tárgyias-gondolati líra",
    "én és világ",
@@ -65,6 +66,7 @@
   "genre": "szociográfia",
   "theme": "A dunántúli uradalmi cselédség zárt, kiszolgáltatott világa a szerző gyermekkori élményei alapján.",
   "structure": "Önéletrajzi elemekkel átszőtt, tényfeltáró próza; leírás, emlékezés és elemzés váltakozik.",
+  "interp": "A szociográfia belülről, a cselédsorból kiemelkedett szerző emlékei alapján mutatja be a dunántúli uradalmi cselédek zárt világát. A hangnem tárgyszerű, de az elhallgatott nyomor feltárása erkölcsi vádirattá teszi. A mű a népi írók mozgalmának egyik alapműve.",
   "keys": [
    "népi írók mozgalma",
    "szociográfia",
@@ -255,6 +257,7 @@
   "genre": "verseskötet (gyermekversek)",
   "theme": "Játékos, zenei gyermekversek, amelyekben a ritmus és a hangzás maga a jelentés.",
   "structure": "Rövid, változatos ritmusú, dallamos versek; mondókák, mesés-képzeletbeli figurák.",
+  "interp": "A gyermekversekben a ritmus és a hangzás maga a jelentés: a szöveg játék, mondóka, dal, amelyet a gyerek a testével is átél. Weöres a nyelv zenéjét szabadítja fel, ezért ezek a versek felnőttként olvasva is a költészet alapjait mutatják. A gyermekvers egyben kiút is volt az 1950-es évek kényszerhelyzetéből, amikor a költő felnőtt verseit nem adhatta ki.",
   "keys": [
    "gyermekvers",
    "zeneiség, ritmus",
@@ -274,6 +277,7 @@
   "genre": "verses-prózai szerepjáték (verses regény)",
   "theme": "Egy kitalált 19. századi költőnő élete és versei – a szerepjáték mint a költői szabadság és a nyelvi teljesség kifejezése.",
   "structure": "A kitalált költőnő verseiből és életének dokumentumaiból összeálló, korhű nyelvet imitáló kompozíció.",
+  "interp": "A mű álarcos költészet: Weöres egy kitalált 19. századi költőnőt, Lónyay Erzsébetet teremt meg, életrajzával és verseivel együtt. A szerepjáték a költői szabadság kifejezése – a költő más korok nyelvén, más személyiségként is meg tud szólalni. A nyelvi virtuozitás a magyar költői hagyomány gazdagságát mutatja meg.",
   "keys": [
    "álarcos költészet",
    "szerepvers",
@@ -330,6 +334,7 @@
   "genre": "rövidpróza-gyűjtemény (egyperces novellák)",
   "theme": "A 20. századi ember abszurd helyzetei: háború, hatalom, bürokrácia, halál – groteszk látásmódban.",
   "structure": "Néhány soros vagy egy-két oldalas szövegek; gyakran hivatalos szövegtípusok (hirdetés, közlemény, levél) kifordítása; az olvasó feladata a megfejtés.",
+  "interp": "Az egypercesek a lehető legkevesebb szóval egy egész abszurd helyzetet villantanak fel, és a hiányzó részeket az olvasóra bízzák. A groteszk látásmód a 20. század tapasztalatait – háború, diktatúra, bürokrácia – a hétköznapi élet nyelvén, gyakran csattanóval mutatja meg. Az olvasó társszerzővé válik: neki kell kimondania, mi a valódi tét.",
   "keys": [
    "groteszk",
    "végletes tömörség",
@@ -351,6 +356,7 @@
   "genre": "novella",
   "theme": "A front közeledtekor egy halálos beteg idegen asszony fát vásárol egy faiskolában – halál és élet, mulandóság és megmaradás.",
   "structure": "Ellenpontozó szerkezet: a beteg, magányos látogató ↔ a gyermeket váró, életerős fiatal asszony; szűkszavú, tárgyilagos elbeszélés.",
+  "interp": "A novella az ellenpontozásra épül: a front közeledtekor, egy halálos beteg asszony vásárol fát, amelynek gyümölcsét már nem láthatja. A fa a megmaradás, a jövőbe vetett bizalom jelképe, szemben az egyéni élet mulandóságával. A kihagyásos elbeszélés az olvasóra bízza a jelentés kibontását.",
   "keys": [
    "ellenpontozás",
    "a fa mint a megmaradás jelképe",
@@ -370,6 +376,7 @@
   "genre": "regény",
   "theme": "Egy írónő és házvezetőnője, Szeredás Emerenc évtizedes kapcsolata; szeretet, tisztelet, bűntudat; szabad-e valakit akarata ellenére megmenteni?",
   "structure": "Első személyű, visszatekintő vallomás; a címadó zárt ajtó mint központi motívum.",
+  "interp": "A regény vallomás és önvád: az elbeszélő írónő utólag gondolja végig Emerenccel való kapcsolatát és saját felelősségét. Az ajtó, amelyet Emerenc senki előtt nem nyit ki, a magánszféra és az emberi méltóság jelképe. A kérdés, hogy szabad-e valakit akarata ellenére megmenteni, nyitott marad – a jó szándék itt is sebet ejt.",
   "keys": [
    "vallomás és önvád",
    "ajtó-motívum: magánszféra, méltóság",
@@ -389,6 +396,7 @@
   "genre": "regény (ifjúsági regény)",
   "theme": "Egy kamaszlány felnőtté válása egy zárt leánynevelő intézetben a második világháború idején; bizalom, titok, ellenállás.",
   "structure": "Fejlődésregény-szerű, lineáris cselekmény titokzatos szállal (Abigél kilétének rejtélye).",
+  "interp": "A zárt leánynevelő intézet a háborús világ kicsinyített mása, ahol Ginának meg kell tanulnia, kiben bízhat. Felnőtté válása a bizalom, a titoktartás és az erkölcsi döntések próbája. Abigél, a titokzatos segítő alakja azt jelzi, hogy a jóság és az ellenállás rejtetten is működhet.",
   "keys": [
    "felnőtté válás",
    "háború és erkölcs",
@@ -407,6 +415,7 @@
   "genre": "regény",
   "theme": "A pénz és az érvényesülés uralta párizsi társadalom; apai önfeláldozás és hálátlanság; egy fiatalember (Rastignac) beavatása a társasági életbe.",
   "structure": "Az *Emberi színjáték* része; visszatérő szereplők, mindentudó, kommentáló elbeszélő, részletező környezetrajz.",
+  "interp": "A regény a pénz és az érvényesülés uralta párizsi társadalom rajza: Goriot apó mindenét feláldozza lányaiért, akik hálátlanul elhagyják. Rastignac, a fiatal vidéki diák a regény során beavatódik a társasági életbe, és megtanulja annak törvényeit. Balzac típusokat alkot, akik a társadalom működését testesítik meg.",
   "keys": [
    "realista társadalomrajz",
    "pénz és karrier",
@@ -426,6 +435,7 @@
   "genre": "regény",
   "theme": "Egy tehetséges, becsvágyó, alacsony sorból származó fiatalember felemelkedési kísérlete a restauráció Franciaországában.",
   "structure": "Julien Sorel útja: házitanító egy vidéki családnál → szeminárium → Párizs; a karrier tragikus bukással, kivégzéssel zárul.",
+  "interp": "Julien Sorel a tehetség és a becsvágy útján akar felemelkedni, de alacsony származása miatt a restauráció zárt társadalma ellenállást mutat. A cím a két lehetséges pályát (hadsereg és egyház) jelzi. Stendhal pontos lélektani elemzéssel követi hőse belső vívódásait, és ezzel a romantika és a realizmus határán áll.",
   "keys": [
    "becsvágy és származás",
    "a cím: hadsereg (vörös) vagy egyház (fekete)",
@@ -445,6 +455,7 @@
   "genre": "regény",
   "theme": "A romantikus olvasmányokon nevelkedett vidéki asszony ábrándjai és a szürke polgári valóság ütközése (alcím: Vidéki erkölcsök).",
   "structure": "A házassággal kezdődik; Emma szerelmi kalandjai és eladósodása öngyilkossághoz vezetnek; személytelen elbeszélő.",
+  "interp": "Emma Bovary romantikus olvasmányai alapján képzeli el az életet, és a szürke vidéki polgári valóság nem felel meg ábrándjainak. A bovaryzmus – az illúzió és a valóság szakadéka – a mű központi problémája. Flaubert személytelen elbeszélője nem ítélkezik, hanem tárgyilagosan mutatja be a hősnő tragédiáját.",
   "keys": [
    "bovaryzmus",
    "személytelen elbeszélés",
@@ -464,6 +475,7 @@
   "genre": "elbeszélés (novella)",
   "theme": "Egy szegény kishivatalnok, Akakij Akakijevics tragédiája: új köpenyét ellopják, a hatóságok közönyösek, ő belebetegszik és meghal.",
   "structure": "Részletező realista elbeszélés groteszk-fantasztikus zárlattal (a köpönyegeket rabló kísértet).",
+  "interp": "Akakij Akakijevics a kisember mintapéldája: jelentéktelen, magányos hivatalnok, akinek az új köpeny az élet értelmét jelenti. A köpeny ellopása és a hatóságok közönye tragédiához vezet – a bürokrácia embertelensége a mű társadalmi rétege. A groteszk befejezés a kisember utólagos „lázadásaként” is olvasható.",
   "keys": [
    "kisember",
    "bürokrácia",
@@ -484,6 +496,7 @@
   "genre": "kisregény",
   "theme": "A mintaszerű hivatalnok gyógyíthatatlan betegsége során felismeri, hogy élete a mások elvárásai szerint telt és üres volt; a halál elfogadása.",
   "structure": "A halál utáni képmutató gyászolók képével indul, majd visszatekint az életre; aprólékos lélektani ábrázolás, Geraszim mint ellenpont.",
+  "interp": "Ivan Iljics élete a mások elvárásai szerint telt: mintaszerű hivatalnok volt, de belül üres. A betegség és a halál közelsége kényszeríti rá, hogy szembenézzen élete értelmetlenségével. A halál elfogadása a megvilágosodás pillanata – Tolsztoj lélektani realizmusa az élet értelmének kérdését teszi fel.",
   "keys": [
    "lélektani realizmus",
    "halál és az élet értelme",
@@ -504,6 +517,7 @@
   "genre": "regény",
   "theme": "Egy szegény pétervári diák, Raszkolnyikov egy elmélet nevében gyilkosságot követ el; a lelkiismeret gyötrelmei és Szonya szeretete a bűnbánat felé vezetik.",
   "structure": "A bűn elkövetése után a lélektani folyamat áll a középpontban; nyomozás és belső vívódás, bűnvallás, epilógus.",
+  "interp": "Raszkolnyikov egy elmélet nevében gyilkol: a rendkívüli ember szerinte átléphet az erkölcsi határokon. A lelkiismeret azonban erősebb az elméletnél – a bűnhődés belül kezdődik, mielőtt a büntetés bekövetkezne. Szonya szeretete és hite vezeti a bűnbánat és a megváltás felé.",
   "keys": [
    "bűn és lelkiismeret",
    "lélektani-filozófiai regény",
@@ -522,6 +536,7 @@
   "genre": "történelmi regény",
   "theme": "Az 1552-es egri ostrom: a kis létszámú védősereg Dobó István vezetésével visszaveri a török túlerőt; Bornemissza Gergely és Cecey Éva sorsa.",
   "structure": "Több részből álló, a hősök gyermekkorától az ostromig ívelő kalandos cselekmény; történelmi és kitalált szereplők.",
+  "interp": "A történelmi regény a közösségi emlékezetet és a nemzeti identitást formálja: az 1552-es egri ostrom a kis közösség hősies helytállásának példája. A romantika (kaland, szerelem, hősiesség) és a realizmus (pontos korrajz) ötvözése teszi a művet ma is népszerűvé. Bornemissza Gergely felnövése egyben a hazaszeretet és a felelősség története.",
   "keys": [
    "történelmi regény",
    "közösségi emlékezet, identitásképzés",
@@ -541,6 +556,7 @@
   "genre": "történelmi regény",
   "theme": "A hun korban, Attila udvarában játszódó történet egy rabszolgasorba került görög ifjú szemével; szerelem és lemondás.",
   "structure": "Első személyű, visszatekintő elbeszélés.",
+  "interp": "Az első személyű elbeszélés a rabszolgasorba került görög ifjú, Zéta szemével mutatja be Attila udvarát. A szerelem és a lemondás lélektani története a hun kor egzotikus világában játszódik. Gárdonyi a történelmi háttér előtt az egyén belső világát állítja előtérbe.",
   "keys": [
    "történelmi regény",
    "első személyű elbeszélés",
@@ -559,6 +575,7 @@
   "genre": "történelmi regény",
   "theme": "Középkori kolostori élet az Árpád-korban; hit, lemondás, szolgálat.",
   "structure": "Egy szerzetes életútját követő, lírai hangvételű regény.",
+  "interp": "A regény a középkori kolostori élet és a hit világát mutatja be. A szereplők a lemondás és a szolgálat útját választják, és a belső béke keresése válik fontossá. Gárdonyi lélektani érdeklődése itt a hit és az emberi vágyak összeütközésében mutatkozik meg.",
   "keys": [
    "történelmi regény",
    "hit és lemondás",

@@ -113,6 +113,7 @@
   "genre": "komédia (pásztorjáték)",
   "theme": "Szerelmi történet pásztori környezetben; Castelletti *Amarilli* című olasz művének átdolgozása, Júliának ajánlva.",
   "structure": "Dráma; nyomtatásban csak töredéke jelent meg, teljes kéziratos másolata 1958-ban került elő.",
+  "interp": "A pásztorjáték az olasz minta átdolgozása, de Balassi a saját szerelmi költészetének világát, a Júlia-kultuszt is beleírja. A szerelem itt reneszánsz módon evilági, szenvedélyes érzés, amely próbatételeken keresztül teljesedik be. A mű a magyar nyelvű reneszánsz dráma egyik legkorábbi emléke.",
   "keys": [
    "reneszánsz szerelmi téma",
    "reneszánsz pásztorjáték",
@@ -131,6 +132,7 @@
   "genre": "eposz",
   "theme": "A költő dédapjának, a szigetvári hősnek az 1566-os ostromban vállalt hősi halála; Isten büntetése és kegyelme, a mártírium és az erkölcsi győzelem.",
   "structure": "15 ének, Zrínyi-strófák (négy felező tizenkettes bokorrímmel); propozíció, invokáció Szűz Máriához, csodás elemek (angyalok, ördögök); epizódok: Deli Vid és Demirhám, Delimán és Kumilla.",
+  "interp": "Az eposz barokk, teocentrikus világképre épül: Isten bünteti a bűnös magyarságot a törökkel, de a hős áldozata kegyelmet hoz. Zrínyi Miklós hősi halála mártírium, amely erkölcsi győzelem a vereségben. A költő az eposzi kellékeket keresztény értelemben formálja át, és a dédapja példáját a saját kora számára állítja mintául.",
   "keys": [
    "barokk teocentrikus világkép",
    "mártírium, erkölcsi győzelem",
@@ -151,6 +153,7 @@
   "genre": "politikai értekezés (próza)",
   "theme": "A török elleni önálló magyar hadsereg és összefogás programja; Machiavelli hadtudományi gondolatait alkalmazza Magyarországra. Más címén: *Ne bántsd a magyart*.",
   "structure": "Érvelő prózai mű; kéziratban terjedt, nyomtatásban először 1705-ben jelent meg.",
+  "interp": "A cím szerint a török „áfium” (méreg), amely ellen orvosság kell: ez az orvosság az önálló magyar hadsereg és a nemzeti összefogás. Zrínyi a nemzeti önvédelmet nem az idegen segítségre, hanem a saját erőre építi. A barokk retorika (figyelmeztetés, buzdítás, példák) a politikai cselekvésre szólít fel.",
   "keys": [
    "nemzeti önvédelem",
    "politikai próza",
@@ -169,6 +172,7 @@
   "genre": "fiktív levélgyűjtemény (szépprózai levél)",
   "theme": "A Rákóczi-emigráció mindennapjai Törökországban, a honvágy, a hűség, a humor és az erkölcsi elmélkedés.",
   "structure": "207 levél egy kitalált nagynénihez („édes néném”, P. E. grófné); az első Gallipoliból (1717. október 10.), a többség Rodostóból kelt.",
+  "interp": "A levelek egy kitalált „kedves néninek” szólnak, így a száműzetés magányában megteremtik a beszélgetés illúzióját. A honvágy, a fejedelem iránti hűség és az erkölcsi elmélkedés mellett a humor és az irónia segít elviselni a bujdosást. A csevegő, személyes hang a magyar szépprózai levél műfajának egyik csúcsa.",
   "keys": [
    "fiktív levélforma",
    "honvágy és irónia",
@@ -188,6 +192,7 @@
   "genre": "bibliafordítás",
   "theme": "Az Újszövetség teljes magyar fordítása, a reformáció anyanyelvűségi programja jegyében.",
   "structure": "Fordítás; a kötetben disztichonokban írt magyar vers is szerepel.",
+  "interp": "A fordítás a reformáció anyanyelvűségi programját valósítja meg: Isten igéje magyarul is szóljon. Sylvester a magyar nyelv képességeit is bizonyítani akarta – ezért írta az első magyar disztichont. A mű az első Magyarországon nyomtatott magyar nyelvű könyv.",
   "keys": [
    "reformáció és anyanyelv",
    "magyar disztichon",
@@ -206,6 +211,7 @@
   "genre": "bibliafordítás",
   "theme": "A teljes Biblia (Ó- és Újszövetség) első magyar protestáns fordítása.",
   "structure": "Ószövetség (a protestáns kánonban 39 könyv) és Újszövetség; Mantskovit Bálint vizsolyi nyomdájában készült.",
+  "interp": "A fordítás a reformáció programját valósítja meg: mindenki a saját anyanyelvén olvashassa az Írást. Nyelve évszázadokig formálta a magyar irodalmi nyelvet, kifejezései közmondássá váltak. A bibliai műfajok (zsoltár, példázat, siratás) és toposzok magyarul ebből a szövegből jutottak el a későbbi költőkhöz.",
   "keys": [
    "reformáció",
    "a magyar irodalmi nyelv formálása",
@@ -225,6 +231,7 @@
   "genre": "fabula (állatmese) gyűjtemény",
   "theme": "Aiszóposz meséinek átdolgozása; a tanulságok a korabeli magyar társadalom bűneit, visszásságait bírálják.",
   "structure": "Rövid állatmesék, mindegyik után részletes, a korabeli magyar viszonyokra alkalmazott tanulsággal.",
+  "interp": "A fabulák Aiszóposz állatmeséit dolgozzák át, de a tanulságokat Heltai a korabeli magyar viszonyokra alkalmazza. A mesékhez fűzött hosszú magyarázatok a társadalom bűneit, a hatalmasok önkényét és az emberi gyarlóságokat bírálják. A tanító szándék és az élvezetes, magyaros próza együtt jellemzi a művet.",
   "keys": [
    "tanító célú próza",
    "társadalombírálat",
@@ -243,6 +250,7 @@
   "genre": "tragédia (átdolgozás)",
   "theme": "Szophoklész *Élektrá*jának átdolgozása: a zsarnok elleni bosszú és a jogos ellenállás kérdése.",
   "structure": "Dráma; az eredetitől eltérően a zsarnokot a színen ölik meg.",
+  "interp": "Az antik tragédia átdolgozása a zsarnokság és a jogos ellenállás kérdését teszi fel: szabad-e bosszút állni a gonosz uralkodón? Bornemissza a görög témát a saját korának erkölcsi és vallási kérdéseire alkalmazza. A mű a magyar dráma egyik legkorábbi emléke.",
   "keys": [
    "antik minta magyar átdolgozása",
    "zsarnokság és ellenállás",
@@ -279,6 +287,7 @@
   "genre": "hitvitázó értekezés (próza)",
   "theme": "A katolikus hit igazságának bizonyítása a protestánsokkal szemben – az ellenreformáció fő magyar nyelvű műve.",
   "structure": "Terjedelmes, érvelő prózai mű barokk körmondatokkal.",
+  "interp": "A hitvitázó értekezés a katolikus hit igazságát bizonyítja a protestánsokkal szemben – az ellenreformáció legfontosabb magyar nyelvű műve. Pázmány retorikus érvelése, erőteljes képei és gazdag nyelve a barokk próza mintájává tették. A vita célja a meggyőzés, ezért a szöveg logikus, érvelő felépítésű.",
   "keys": [
    "barokk próza",
    "ellenreformáció",
@@ -297,6 +306,7 @@
   "genre": "eposz",
   "theme": "Akhilleusz haragja a tízéves trójai háború utolsó heteiben: Agamemnón elveszi Briszéiszt, Akhilleusz kivonul a harcból; Patroklosz halála után visszatér, megöli Hektórt, majd kiadja holttestét Priamosznak.",
   "structure": "24 ének, kb. 15 700 sor, hexameter; Hektór temetésével zárul.",
+  "interp": "A mű nem a háború egészéről, hanem egyetlen indulat, Akhilleusz haragjának következményeiről szól. A hősi becsület (dicsőség, zsákmány, tisztelet) a legfőbb érték, de a gyász megmutatja ennek az árát: Patroklosz halála fordítja vissza Akhilleuszt a harcba. A záró jelenet, amikor Akhilleusz kiadja Hektór holttestét Priamosznak, a közös emberi szenvedés felismerése – a harag itt csillapodik le.",
   "keys": [
    "a haragvó hős",
    "hősi becsület és gyász",
@@ -315,6 +325,7 @@
   "genre": "eposz",
   "theme": "Odüsszeusz tízéves hazatérése a trójai háború után Ithakára, ahol leszámol a felesége, Pénelopé kezére pályázó kérőkkel.",
   "structure": "24 ének, kb. 12 100 sor, hexameter; in medias res kezdés, 1–4. ének: Télemakheia, 9–12. ének: Odüsszeusz saját elbeszélése (Polüphémosz, Kirké, alvilág, szirének).",
+  "interp": "Az Iliász harcos hőse helyett itt a leleményes, tűrő és alkalmazkodó ember áll a középpontban: Odüsszeusz ésszel és cselekkel jut túl a próbákon. A hazatérés (nosztosz) egyszerre földrajzi út és az otthon, a család, az önazonosság visszaszerzése. Pénelopé hűsége az ellenpont: amíg ő kitart, van hová hazatérni.",
   "keys": [
    "hazatérés (nosztosz)",
    "a leleményes, vándorló hős",
@@ -352,6 +363,7 @@
   "genre": "eposz",
   "theme": "A trójai Aeneas útja Trója pusztulásától Itáliáig, ahol utódai megalapítják Rómát; Dido, a karthágói királynő tragikus szerelme.",
   "structure": "12 ének, hexameter; Róma nemzeti eposza Augustus korából.",
+  "interp": "Aeneas nem egyéni dicsőségért küzd, hanem egy közösségi küldetést teljesít: Róma megalapításának előkészítését. A „pius” (kötelességtudó) hős a személyes boldogságról is lemond – Didót elhagyja, mert az istenek akarata Itáliába szólítja. Az eposz így a római állam és Augustus korának nemzeti mítosza, de a lemondás fájdalmát is érzékelteti.",
   "keys": [
    "a kötelességtudó hős (pius Aeneas)",
    "küldetés és lemondás",
@@ -406,6 +418,7 @@
   "genre": "elbeszélő költemény (mitológiai eposz)",
   "theme": "Kb. 250 mítosz az átváltozásokról, a világ teremtésétől Julius Caesar istenüléséig (pl. Daidalosz és Ikarosz, Orpheusz és Eurüdiké, Narkisszosz).",
   "structure": "15 könyv, hexameter, folyamatos elbeszélésként összefűzött történetek.",
+  "interp": "A mű összekötő elve maga az átváltozás: a világban semmi sem állandó, minden alakot ölthet és elveszíthet. A mítoszok gyakran a szenvedély, a gőg vagy a tiltás áthágásának következményeit mutatják meg (Ikarosz, Narkisszosz). Az európai irodalom és képzőművészet innen ismeri a legtöbb antik történetet, ezért motívumai újra meg újra visszatérnek.",
   "keys": [
    "mítoszok tárháza",
    "átváltozás mint alapmotívum",

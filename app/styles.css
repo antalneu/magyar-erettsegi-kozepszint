@@ -2253,3 +2253,12 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .lx-xe ul{margin:6px 0 0;padding-left:1.1em}
 .lx-xe li{margin:4px 0;line-height:1.5}
 .lx-xtip{margin:12px 0 0;padding:10px 14px;border-radius:var(--r-m);background:var(--tint);font-size:.9375rem;line-height:1.5}
+/* ---------- Művek és értelmezésük: közös szempontok + művenkénti értelmezés ---------- */
+.lx-wgen{margin:0 0 8px}
+.lx-wgen>h3:first-child{margin-top:0}
+.lx-wi{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.lx-wi .prose{font-size:.9688rem;line-height:1.6}
+.lx-wi .prose>:first-child{margin-top:6px}
+.lx-wn{margin:10px 0 0;font-size:.9375rem}
+.lx-wn h4.lx-steps-h{margin:14px 0 6px;font-size:.8125rem;font-weight:600;letter-spacing:.02em;color:var(--muted)}
+.lx-wn blockquote{margin:10px 0}

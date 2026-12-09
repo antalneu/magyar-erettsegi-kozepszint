@@ -159,6 +159,7 @@
   "genre": "verseskötet (versciklus) – szerepversek",
   "theme": "Egy érzékeny, szorongó kisgyermek nézőpontjából megjelenített világ: vidéki kisváros, családi emlékek, betegség, halálfélelem.",
   "structure": "Rövid, hangulatfestő versek füzére; impresszionista képek (színek, hangok, illatok), a gyermeki nézőpontot a felnőtt emlékező tudat szűri.",
+  "interp": "A ciklus szerepversei egy érzékeny, szorongó kisgyermek szemével láttatják a világot – a felnőtt költő visszaemlékező tudata azonban mindig jelen van. A vidéki kisváros apró tárgyai és benyomásai impresszionista képekben jelennek meg. A halálfélelem és az emlékezés a kötet két legfontosabb rétege.",
   "keys": [
    "szerepvers, gyermeki nézőpont",
    "impresszionizmus",
@@ -235,6 +236,7 @@
   "genre": "regény (lélektani regény)",
   "theme": "Egy vidéki (sárszegi) család élethazugsága: a szülők szeretik, de titkon tehernek érzik csúnya, magányos, vénlány lányukat, Pacsirtát; amikor egy hétre elutazik, rádöbbennek elfojtott vágyaikra.",
   "structure": "Rövid időtartam (egy hét) köré szerkesztett regény; a szülők felszabadult napjai és a lány visszatérése; lélektani ábrázolás, finom irónia.",
+  "interp": "A regény a szeretet és a teher kettősségét mutatja meg: a szülők szeretik lányukat, de titkon szenvednek attól, hogy csúnya és magányos. Pacsirta egyheti távolléte felszínre hozza az élethazugságot, amelyben a család évek óta él. Kosztolányi a kisvárosi Sárszeg egyhangú világában az elfojtott vágyak és a reménytelenség lélektanát rajzolja meg.",
   "keys": [
    "élethazugság",
    "kisvárosi (Sárszeg) világ",
@@ -254,6 +256,7 @@
   "genre": "regény (lélektani regény)",
   "theme": "A mintacseléd Édes Anna egy éjszaka megöli gazdáit, Vizyéket: a gyilkosság okai a megalázottság, a szeretethiány, az elszigeteltség és az elfojtás; társadalom- és lélekrajz.",
   "structure": "Keret: a Tanácsköztársaság bukása (1919, Kun Béla menekülése) és az azt követő évek; Anna szolgálata Vizyéknél, Jancsi csábítása, az estély utáni gyilkosság, a tárgyalás (Moviszter doktor védőbeszéde).",
+  "interp": "A gyilkosság nem egyetlen okra vezethető vissza: a megalázottság, a szeretethiány, az elszigeteltség és az elfojtás együtt robban ki Annából. Vizyné számára a cseléd tárgy, nem ember – az úr–cseléd viszony embertelensége a regény társadalmi rétege. Moviszter doktor az egyetlen, aki megérti, hogy Annát nem kezelték emberként; a mű így egyszerre lélektani és társadalmi regény.",
   "keys": [
    "lélektani motiváció, tudattalan",
    "úr–cseléd viszony embertelensége",
@@ -273,6 +276,7 @@
   "genre": "novellafüzér (novellaciklus)",
   "theme": "Az író alteregójának, Esti Kornélnak kalandjai, utazásai, emlékei; az író szabadabb, kalandosabb, felelőtlenebb énje szólal meg.",
   "structure": "Önálló, de összefüggő fejezetek (novellák); az elsőben az író és hasonmása találkozik; játékos nyelvi bravúrok, irónia (pl. a bolgár kalauzzal folytatott beszélgetés).",
+  "interp": "Esti Kornél az író alteregója, a szabadabb, kalandosabb és felelőtlenebb én, aki megengedheti magának, amit a polgári író nem. A novellák a játékot, a nyelv szépségét és az iróniát állítják középpontba. A hasonmás-motívum az emberi személyiség kettősségéről szól; a ciklus laza szerkezete a modern próza felé mutat.",
   "keys": [
    "alteregó, hasonmás",
    "játék és nyelv",
