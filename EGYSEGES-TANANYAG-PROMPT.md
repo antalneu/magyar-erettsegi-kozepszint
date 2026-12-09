@@ -63,6 +63,8 @@ Hiányzik az a rész, ahol az anyagot **elmagyarázzuk**: hogyan épül fel a re
 
 **Elfogadás:** egyetlen irodalmi leckében sincs külön értelmezési fejezet. Minden leckebeli mű kártyáján van értelmezés; a validátor ezt hibaként ellenőrzi. Közös szempont nem ismétlődik a műveknél, és műre vonatkozó blokk nem marad a közös részben.
 
+**Harmadik kör (2026. dec.):** a leckében a művek fejezete („A művek”) már csak felsorol: cím, év, műfaj, „Elemzés →”. Az elemzés teljes egészében a mű saját oldalára került (`#/szerzok/mu/<id>`), a lecke felépítésével: számozott fejezetek, bal oldali tartalomjegyzék, vissza a leckéhez gomb. A szerző fejezetében és a portrén a „Kiemelt művek” is csak lista. A szereplőábra és a vers melletti elemzési vázlat a mű oldalán van, a leckében a vers alatt csak „A vers elemzése →” link áll.
+
 ### 3.2 Nyelvtan: magyarázó fejezet („A tananyag”)
 
 1. **Új adatmező:** `explanation` a `data/lessons/ny-*.json` fájlokban. Ez szakaszok listája:
