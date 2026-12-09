@@ -55,6 +55,16 @@ for (const cl of curr.lessons) {
   need(c.title && c.overview && c.overview.goal && c.overview.examUse, 'hiányzó title/overview');
   need((c.concepts || []).length >= 4, 'kevesebb mint 4 fogalom');
   need(typeof c.method === 'string' && c.method.length > 80, 'rövid/hiányzó módszer');
+  if (cl.id.startsWith('ny-') || c.explanation) { // nyelvi leckék magyarázó fejezete
+    const xs = c.explanation || [];
+    need(Array.isArray(xs) && xs.length >= 4, 'magyarázat (explanation): legalább 4 szakasz');
+    (Array.isArray(xs) ? xs : []).forEach((x, i) => {
+      if (!x.title || typeof x.text !== 'string' || x.text.length < 200) E(`${w}: explanation #${i} – cím és legalább 200 karakteres szöveg kell`);
+      if (x.table) { const n = (x.table.head || []).length; if (!n || !(x.table.rows || []).length || x.table.rows.some(r => !Array.isArray(r) || r.length !== n)) E(`${w}: explanation #${i} – a táblázat sorai nem egyeznek a fejléccel`); }
+      if (x.examples && (!Array.isArray(x.examples) || x.examples.some(e => typeof e !== 'string' || !e))) E(`${w}: explanation #${i} – hibás példalista`);
+    });
+    if (Array.isArray(xs) && xs.filter(x => x.table).length < 2) E(`${w}: explanation – legalább 2 rendszerező táblázat kell`);
+  }
   need((c.examples || []).length >= 2 && c.examples.every(e => e.title && e.task && e.solution), 'példák hiányosak (≥2)');
   need((c.mistakes || []).length >= 3 && c.mistakes.every(m => m.mistake && m.fix), 'gyakori hibák (≥3)');
   need((c.summary || []).length >= 4, 'összefoglalás (≥4)');

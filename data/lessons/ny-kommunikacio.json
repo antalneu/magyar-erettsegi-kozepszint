@@ -7,6 +7,173 @@
     "examUse": "**Írásbeli, I. feladatlap (szövegértés):** az első feladat gyakran a teljes szövegre kérdez rá. Volt már, hogy ezt kellett megadni:\n\n- az **elsődleges kommunikációs funkciót** (felhívó – tájékoztató – kapcsolatteremtő, 2024. október);\n- a szöveg **műfaját** (interjú – esszé – riport, 2024. október; interjú vagy riport, 2025. május);\n- **a kommunikáció irányát**: dialogikus vagy monologikus a szöveg (2025. május);\n- az **interjú három műfaji jellegzetességét** a szöveg példáival (2026. május).\n\n**II. feladatlap:** 2024 októberében a műértelmező feladat (Márai Sándor: *A válasz*) kifejezetten a szereplők **nyelvi és nem nyelvi kommunikációjának** értelmezését kérte – a gesztusok, a hallgatás, az udvariassági formák elemzése tehát irodalmi elemzésben is pontot ér.\n\n**Szóbeli:** a Kommunikáció témakörből a tételsorban 2–4 nyelvi tétel szerepel (pl. a kommunikáció tényezői és funkciói, nem nyelvi kommunikáció, tömegkommunikáció és reklám).",
     "prereq": []
   },
+  "explanation": [
+    {
+      "title": "A kommunikáció modellje: hat tényező, hat funkció",
+      "text": "Minden közlés ugyanabból a hat tényezőből áll: valaki (**adó**) valakinek (**vevő**) valamilyen jelrendszerrel (**kód**) valamilyen közegen át (**csatorna**) egy **üzenetet** küld, amely valamire, a **valóságra** vonatkozik. Roman Jakobson modelljében mindegyik tényezőhöz egy **funkció** tartozik: az a funkció lesz elsődleges, amelyik tényezőre a közlés leginkább irányul.\n\nEgy közlésben több funkció is jelen lehet, de az érettségin általában az **elsődlegeset** kell megtalálni. Ehhez azt kérdezd: mire figyel ez a mondat leginkább? A tényekre (tájékoztató), a beszélő érzéseire (kifejező), a címzettre, hogy tegyen valamit (felhívó), magára a kapcsolatra (kapcsolatfenntartó), a nyelvre (metanyelvi), vagy a közlés formájára (esztétikai)?",
+      "table": {
+        "caption": "Tényezők és funkciók",
+        "head": [
+          "Tényező",
+          "Funkció",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "valóság (kontextus)",
+            "tájékoztató (referenciális)",
+            "*A vonat 8-kor indul.*"
+          ],
+          [
+            "adó",
+            "kifejező, érzelemkifejező (emotív)",
+            "*De jó, hogy itt vagy!*"
+          ],
+          [
+            "vevő",
+            "felhívó (konatív)",
+            "*Gyere ide!*"
+          ],
+          [
+            "csatorna",
+            "kapcsolatteremtő, -fenntartó (fatikus)",
+            "*Halló, hallasz?*"
+          ],
+          [
+            "kód",
+            "metanyelvi",
+            "*A „himnusz” szót kisbetűvel írjuk.*"
+          ],
+          [
+            "üzenet",
+            "esztétikai (poétikai)",
+            "rím, ritmus, szójáték, szlogen"
+          ]
+        ]
+      },
+      "tip": "a funkció kiválasztásakor keresd meg, melyik tényező van a középpontban: a valóság, a beszélő, a hallgató, a kapcsolat, a nyelv vagy maga a forma."
+    },
+    {
+      "title": "Amit nem mondunk ki: beszédaktus és társalgási szabályok",
+      "text": "A mondat formája és a beszélő szándéka nem mindig esik egybe. A *Be tudnád csukni az ablakot?* formailag kérdés, valójában kérés. A *Hideg van itt.* kijelentés, de lehet burkolt kérés is. Ezt a különbséget írja le a **beszédaktus** fogalma: amikor beszélünk, cselekszünk is (kérünk, ígérünk, figyelmeztetünk). **Közvetlen** a beszédaktus, ha a forma és a szándék egybeesik, **közvetett**, ha eltér. A közvetett forma gyakran udvariasabb.\n\nA beszélgetésben azt is feltételezzük, hogy a másik **együttműködik** velünk. Paul Grice négy szabályt (maximát) írt le. Ha valaki nyilvánvalóan megszeg egyet, nem tartjuk hibának: rejtett jelentést keresünk mögötte. Ha arra a kérdésre, *Milyen volt a film?*, azt feleled, *Hát, a pattogatott kukorica finom volt*, a hallgató megérti, hogy a film nem tetszett.",
+      "table": {
+        "caption": "A társalgási maximák és megszegésük",
+        "head": [
+          "Maxima",
+          "Mit kér?",
+          "Megszegés, rejtett jelentés"
+        ],
+        "rows": [
+          [
+            "mennyiség",
+            "annyi információt adj, amennyi kell",
+            "*Hány éves vagy?* – *Elég.* (nem akarja megmondani)"
+          ],
+          [
+            "minőség",
+            "igazat mondj, aminek van alapja",
+            "*Na, ez aztán remek ötlet volt.* (irónia: épp az ellenkezőjét gondolja)"
+          ],
+          [
+            "relevancia (viszony)",
+            "a tárgyhoz tartozzon, amit mondasz",
+            "*Milyen volt a film?* – *A kukorica finom volt.*"
+          ],
+          [
+            "mód",
+            "világosan, rendezetten fogalmazz",
+            "szándékosan homályos válasz, hogy ne kelljen dönteni"
+          ]
+        ]
+      },
+      "tip": "ha egy válasz furcsán nem illik a kérdéshez, keresd meg, melyik maximát szegi meg, és mondd ki, mi a rejtett jelentése."
+    },
+    {
+      "title": "Nem nyelvi jelek és térközszabályozás",
+      "text": "A szóbeli kommunikációban a szavak mellett folyamatosan küldünk **nem nyelvi jeleket** is: arcjáték, tekintet, gesztus, testtartás, távolság, érintés, öltözet, hallgatás. Ezek kiegészíthetik, megerősíthetik, helyettesíthetik vagy éppen **ellentmondhatnak** a szavainknak. Ha a szó és a testbeszéd ellentmond egymásnak (*Persze, örülök* – keresztbe tett karral, elfordulva), a hallgató többnyire a testbeszédnek hisz.\n\nA **térközszabályozás** (proxemika) azt írja le, mekkora távolságot tartunk a másiktól. Edward T. Hall négy zónát különített el. A zónák kultúránként eltérnek, de egy-egy közösségen belül erős szabályok: ha valaki indokolatlanul belép a személyes terünkbe, kellemetlenül érezzük magunkat.",
+      "table": {
+        "caption": "Hall négy távolsági zónája (hozzávetőleges értékek)",
+        "head": [
+          "Zóna",
+          "Távolság",
+          "Kivel, milyen helyzetben?"
+        ],
+        "rows": [
+          [
+            "intim",
+            "kb. 45 cm-ig",
+            "családtagok, pár, közeli barátok"
+          ],
+          [
+            "személyes",
+            "kb. 45–120 cm",
+            "barátok, ismerősök beszélgetése"
+          ],
+          [
+            "társasági",
+            "kb. 1,2–3,7 m",
+            "hivatalos ügyintézés, munkatársak"
+          ],
+          [
+            "nyilvános",
+            "kb. 3,7 m-től",
+            "előadás, beszéd nagyobb közönség előtt"
+          ]
+        ]
+      },
+      "tip": "egy jelenet elemzésekor a nem nyelvi jeleket mindig a szavakhoz mérd: megerősítik, kiegészítik vagy ellentmondanak nekik?"
+    },
+    {
+      "title": "Tömegkommunikáció: tény, vélemény, műfaj",
+      "text": "A tömegkommunikációban intézményes adó (szerkesztőség, médiaszolgáltató) szól egy nagy, szétszórt, ismeretlen közönséghez, és a visszajelzés késleltetett vagy korlátozott. Ezért a befogadónak különösen fontos, hogy **elválassza a tényt a véleménytől**. A tény ellenőrizhető, igaz vagy hamis lehet. A vélemény értékelés, amellyel egyet lehet érteni vagy vitatkozni. A vélemény árulkodó jelei az értékelő melléknevek, a felsőfok, a bizonytalanság kifejezései (*szerintem, valószínűleg*).\n\nA sajtóműfajokat két csoportba sorolhatod: a **tájékoztató** műfajok (hír, tudósítás, riport, interjú) elsősorban tényeket közölnek, a **véleményközlő** műfajok (kommentár, jegyzet, glossza, kritika) értékelnek. A **reklám** külön eset: elsődleges funkciója felhívó, cselekvésre akar késztetni.",
+      "table": {
+        "caption": "Sajtóműfajok",
+        "head": [
+          "Műfaj",
+          "Csoport",
+          "Mit csinál?"
+        ],
+        "rows": [
+          [
+            "hír",
+            "tájékoztató",
+            "röviden közli, mi történt (ki, mit, hol, mikor)"
+          ],
+          [
+            "tudósítás",
+            "tájékoztató",
+            "egy eseményről számol be, a helyszínről"
+          ],
+          [
+            "riport",
+            "tájékoztató",
+            "személyes tapasztalatból, szereplők megszólaltatásával mutat be egy témát"
+          ],
+          [
+            "interjú",
+            "tájékoztató",
+            "kérdés–felelet egy személlyel"
+          ],
+          [
+            "kommentár",
+            "véleményközlő",
+            "egy hírt értelmez, állást foglal"
+          ],
+          [
+            "glossza",
+            "véleményközlő",
+            "rövid, ironikus, csattanós vélemény egy jelenségről"
+          ],
+          [
+            "kritika",
+            "véleményközlő",
+            "műalkotást, előadást értékel"
+          ]
+        ]
+      },
+      "tip": "egy állításnál kérdezd meg: ellenőrizhető-e? Ha igen, tény (akkor is, ha hamis); ha értékel, vélemény."
+    }
+  ],
   "concepts": [
     {
       "term": "kommunikáció",

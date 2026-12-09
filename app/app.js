@@ -1589,6 +1589,16 @@ function lxStruct(src, mode) {
   });
   return out;
 }
+/* nyelvi leckék magyarázó fejezete (l.explanation): szakaszonként szöveg, rendszerező táblázat, példák, döntési tipp */
+function lxExplain(xs) {
+  return '<div class="lx-xp">' + xs.map(function (x, i) {
+    var t = x.table, h = '<div class="lx-xs"><h3><span class="lx-xn" aria-hidden="true">' + (i + 1) + '</span>' + inline(x.title) + '</h3><div class="prose hlx">' + md(x.text) + '</div>';
+    if (t && (t.rows || []).length) h += '<figure class="lx-xt">' + (t.caption ? '<figcaption>' + inline(t.caption) + '</figcaption>' : '') + '<div class="tablewrap"><table>' + ((t.head || []).length ? '<thead><tr>' + t.head.map(function (c) { return '<th scope="col">' + inline(c) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>' + t.rows.map(function (r) { return '<tr>' + r.map(function (c, j) { return j ? '<td>' + inline(c) + '</td>' : '<th scope="row">' + inline(c) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></figure>';
+    if ((x.examples || []).length) h += '<div class="lx-xe"><span class="lx-lbl">Példák</span><ul>' + x.examples.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul></div>';
+    if (x.tip) h += '<p class="lx-xtip"><b>Így döntesz:</b> ' + inline(x.tip) + '</p>';
+    return h + '</div>';
+  }).join('') + '</div>';
+}
 function lxRecall(l) {
   var cs = lessonCards(l); if (!cs.length) return '';
   return '<div class="lx-recall">' + cs.map(function (c) { var s = S.cards[c.id]; return '<div class="lx-rc" data-cid="' + esc(c.id) + '"><span class="lx-lbl">' + esc(LX_KIND[c.kind] || 'Kártya') + '</span><div class="lx-rc-f">' + inline(c.front) + '</div><div class="lx-rc-b" hidden>' + inline(c.back) + '</div><div class="lx-rc-a"><button type="button" class="btn secondary small" data-act="rcflip">Megfordítás</button>' + (s ? '<span class="lx-rc-s">' + s.box + '. doboz</span>' : '') + '</div></div>'; }).join('') +
@@ -1602,11 +1612,14 @@ function lxChapters(l) {
     if (au.length || (lxCareer(l) || { blocks: [] }).blocks.length) C.push({ id: 'szerzo', ph: 0, step: 0, t: au.length > 1 ? 'A szerzők' : 'A szerző', sub: au.length > 1 ? 'Kik ők, mikor éltek, és mit érdemes tudni róluk?' : 'Életút és pályaszakaszok: ami a művek megértéséhez kell.' });
     if (ws.length) C.push({ id: 'muvek', ph: 0, step: 0, t: ws.length > 1 ? 'A művek' : 'A mű', sub: 'Művenként: keletkezés, műfaj, téma, szerkezet és értelmezési kulcsok.' });
     if ((l.fullTexts || []).length) C.push({ id: 'versek', ph: 0, step: 0, t: l.fullTexts.length > 1 ? 'A versek szövege' : 'A mű szövege', sub: 'Teljes, közkincs szöveg. Olvasd el, mielőtt az értelmezést nézed.' });
-    if ((lit.motifs || []).length || ws.some(function (w) { return w.theme; })) C.push({ id: 'temak', ph: 0, step: 0, t: 'Témák és motívumok', sub: 'Visszatérő képek és gondolatok, amelyekre a dolgozatban építhetsz.' });
     if (ws.some(function (w) { return charsOf(w.id); })) C.push({ id: 'szereplok', ph: 0, step: 0, t: 'Szereplők és kapcsolatok', sub: 'Ki kicsoda, és hogyan kapcsolódnak egymáshoz? A konfliktusok egy ábrán.' });
-    if (lit.interpretation) C.push({ id: 'ertelmezes', ph: 0, step: 0, t: 'Értelmezés', sub: 'A fő értelmezési szempontok, amelyekkel egy művet vagy életművet bemutatsz.' });
+    var hasTh = (lit.motifs || []).length || ws.some(function (w) { return w.theme; });
+    /* az értelmezés, a témák és a motívumok egy fejezet: a lecke szintézise a tények (kor, szerző, mű, szöveg, szereplők) után */
+    if (lit.interpretation || hasTh) C.push({ id: 'ertelmezes', ph: 0, step: 0, t: lit.interpretation ? 'Értelmezés: témák és motívumok' : 'Témák és motívumok', sub: lit.interpretation ? 'A fő értelmezési szempontok, a művek témái, a visszatérő motívumok és a megtanulandó idézetek egy helyen.' : 'Visszatérő képek és gondolatok, amelyekre a dolgozatban építhetsz.' });
   }
-  C.push({ id: 'fogalmak', ph: 0, step: 1, t: lit ? 'Fogalmak és eszközök' : 'Fogalmak', sub: lit ? 'A szakkifejezések, amelyekkel pontosan írhatsz a művekről.' : 'A szakkifejezések pontos jelentése: erre épül a lecke.' });
+  var xp = (l.explanation || []).length;
+  if (xp) C.push({ id: 'magyarazat', ph: 0, step: 1, t: 'A tananyag', sub: 'Az anyag összefüggően: hogyan épül fel a rendszer, hogyan döntesz a hasonló esetek között, és mit érdemes táblázatban fejben tartani.' });
+  C.push({ id: 'fogalmak', ph: 0, step: 1, t: lit ? 'Fogalmak és eszközök' : xp ? 'Fogalmak röviden' : 'Fogalmak', sub: lit ? 'A szakkifejezések, amelyekkel pontosan írhatsz a művekről.' : xp ? 'A szakkifejezések egy-két mondatban: ismétléshez és visszakereséshez.' : 'A szakkifejezések pontos jelentése: erre épül a lecke.' });
   C.push({ id: 'modszer', ph: 1, step: 2, t: lit ? 'Elemzés lépésről lépésre' : 'Hogyan dolgozz vele', sub: lit ? 'Így fogj hozzá egy műhöz írásban és szóban.' : 'A módszer lépései, sorrendben.' });
   C.push({ id: 'peldak', ph: 1, step: 3, t: 'Kidolgozott példák', sub: 'Előbb nézd meg a mintát, aztán próbáld meg te.' });
   if ((l.samples || []).length) C.push({ id: 'dolgozatok', ph: 1, step: 3, t: 'Mintadolgozatok', sub: 'Teljes minták, bekezdésenként jelölt szerkezettel.' });
@@ -1618,8 +1631,8 @@ function lxChapters(l) {
   return C;
 }
 function lxPhases(l) {
-  return l.literature ? [['Megértés', 'Kor, szerző, művek, témák, értelmezés'], ['Alkalmazás', 'Elemzési módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Kapcsolódások, összefoglalás, felidézés, önellenőrzés']]
-    : [['Megértés', 'A lecke célja és fogalmai'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Összefoglalás, felidézés, önellenőrzés']];
+  return l.literature ? [['Megértés', 'Kor, szerző, művek, szereplők, értelmezés'], ['Alkalmazás', 'Elemzési módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Kapcsolódások, összefoglalás, felidézés, önellenőrzés']]
+    : [['Megértés', 'A lecke célja, a tananyag és a fogalmak'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Összefoglalás, felidézés, önellenőrzés']];
 }
 /* melyik fejezetben jelenjen meg egy kiemelés (callout) */
 function lxCallTarget(l, C, x) {
@@ -1642,12 +1655,14 @@ function lxBody(l, c, C) {
       return k + '<div class="hlx">' + (au.length === 1 ? lxAuthorProfile(au[0]) : lxLife(au) + lxPeople(au)) + '</div>' + (lit.career ? (au.length > 1 ? '<h3>Pályakép</h3>' : '<h3>Életút időrendben</h3>') + lxCareerBlock(l, au.length === 1) : '') + lxPortraits(au);
     case 'muvek': return k + '<div class="hlx">' + lxWorksBlock(ws) + '</div>';
     case 'versek': return k + poemsBlock(l);
-    case 'temak':
-      var th = ws.filter(function (w) { return w.theme; });
-      return k + ((lit.motifs || []).length ? '<span class="lx-lbl">Motívumok</span><ul class="lx-chips big">' + lit.motifs.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '') +
-        (th.length ? '<h3>A művek témái egy pillantásra</h3><ul class="lx-themes hlx">' + th.map(function (w) { return '<li><span>' + (au.length > 1 && A[w.author] ? esc(A[w.author].name) + ': ' : '') + '<a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></span><span>' + inline(w.theme) + '</span></li>'; }).join('') + '</ul>' : '');
     case 'szereplok': return k + netBlock(ws);
-    case 'ertelmezes': return '<div class="hlx">' + lxStruct(lit.interpretation, 'leads') + '</div>' + (k ? '<h3>Idézetek, amelyeket érdemes tudni</h3>' + k : '');
+    case 'ertelmezes':
+      var th = ws.filter(function (w) { return w.theme; }), it = String(lit.interpretation || '').replace(/^\s*\*\*(?:Fő )?értelmezési szempontok:?\*\*\s*\n+/i, '');
+      return (it ? '<div class="hlx">' + lxStruct(it, 'leads') + '</div>' : '') +
+        (th.length ? '<h3>A művek témái egy pillantásra</h3><ul class="lx-themes hlx">' + th.map(function (w) { return '<li><span>' + (au.length > 1 && A[w.author] ? esc(A[w.author].name) + ': ' : '') + '<a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a></span><span>' + inline(w.theme) + '</span></li>'; }).join('') + '</ul>' : '') +
+        ((lit.motifs || []).length ? '<h3>Visszatérő motívumok</h3><ul class="lx-chips big">' + lit.motifs.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '') +
+        (k ? '<h3>Idézetek, amelyeket érdemes tudni</h3>' + k : '');
+    case 'magyarazat': return k + lxExplain(l.explanation);
     case 'fogalmak': return k + '<dl class="lx-defs hlx">' + (l.concepts || []).map(function (x, i) { return '<div class="concept" id="fog-' + i + '" data-term="' + esc(norm(x.term)) + '"><dt>' + inline(x.term) + '</dt><dd>' + inline(x.def) + '</dd></div>'; }).join('') + '</dl>';
     case 'modszer': return k + '<div class="hlx">' + lxStruct(l.method, 'steps') + '</div>' + (wr && wr.template && wr.template.length ? '<h3>Szerkezeti sablon</h3><ol class="lx-steps">' + wr.template.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ol>' : '');
     case 'peldak': return k + '<div class="hlx">' + lessonStep(l, 3, true) + '</div>';
@@ -1662,12 +1677,13 @@ function lxBody(l, c, C) {
   }
   return k;
 }
-function lxSeen(id) { return (LS.ch && LS.ch[id]) || []; }
+function lxSeen(id) { var a = (LS.ch && LS.ch[id]) || []; return a.indexOf('temak') >= 0 && a.indexOf('ertelmezes') < 0 ? a.concat('ertelmezes') : a; } /* a régi „Témák és motívumok” fejezet az Értelmezésbe olvadt */
 function viewLesson(id, stepSlug, q) {
   var l = has(L, id) ? L[id] : null; if (!l) throw nf('Nincs ilyen lecke: „' + id + '”.');
   var C = lxChapters(l), PH = lxPhases(l), ids = C.map(function (c) { return c.id; });
   var target = stepSlug && stepSlug !== 'egyben' ? stepSlug : '';
   if (target === 'palya') target = ids.indexOf('szerzo') >= 0 ? 'szerzo' : ids.indexOf('kor') >= 0 ? 'kor' : 'palya';
+  if (target === 'temak' && ids.indexOf('ertelmezes') >= 0) target = 'ertelmezes';
   var jumpOff = target === 'erettsegi'; if (jumpOff) target = '';
   if (target && ids.indexOf(target) < 0) throw nf('Nincs ilyen rész ebben a leckében.');
   markStep(id, 0);

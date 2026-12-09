@@ -9,6 +9,250 @@
       "ny-hangtan"
     ]
   },
+  "explanation": [
+    {
+      "title": "Hogyan épül fel egy szóalak?",
+      "text": "A szóalak úgy épül, mint egy sor egymásra rakott elem: elöl a **szótő**, utána a **képzők**, aztán a **jelek**, a végén a **rag**. A sorrend kötött, ezért ellenőrzésre is használhatod. Ha egy elemzésben a rag után még képzőt vagy jelet találsz, valamit rosszul azonosítottál.\n\nA három toldalékfajta a **feladata** szerint különbözik. A képző **új szót** hoz létre: más lesz a jelentés, gyakran a szófaj is (*ír → író*). A jel ugyanannak a szónak egy **változatát** adja: más idő, mód, szám, fok vagy birtokos (*író → írók*). A rag a szó **viszonyát** jelöli a mondat többi részéhez, például tárgy vagy határozó lesz belőle (*írókat*).\n\nEgy szóban lehet több képző és több jel, de rag legfeljebb egy. A **kötőhangzó** (*ház-a-k*, *kert-e-t*) a kiejtést könnyíti, nem önálló szóelem; a toldalék részének tekintheted.",
+      "table": {
+        "caption": "Szóalakok felbontva",
+        "head": [
+          "Szóalak",
+          "Tő",
+          "Képző(k)",
+          "Jel(ek)",
+          "Rag"
+        ],
+        "rows": [
+          [
+            "*barátságosabban*",
+            "*barát*",
+            "*-ság, -os*",
+            "*-abb* (középfok)",
+            "*-an* (módhatározó)"
+          ],
+          [
+            "*házaimban*",
+            "*ház*",
+            "–",
+            "*-i* (birtoktöbbesítő jel), *-m* (birtokos személyjel, E/1)",
+            "*-ban*"
+          ],
+          [
+            "*olvasnátok*",
+            "*olvas*",
+            "–",
+            "*-ná* (feltételes mód)",
+            "*-tok* (személyrag, T/2)"
+          ],
+          [
+            "*tanulók*",
+            "*tanul*",
+            "*-ó* (folyamatos melléknévi igenév képzője)",
+            "*-k* (többes szám)",
+            "–"
+          ],
+          [
+            "*írhattam*",
+            "*ír*",
+            "*-hat* (ható ige képzője)",
+            "*-t* (múlt idő)",
+            "*-am* (személyrag, E/1)"
+          ]
+        ]
+      },
+      "examples": [
+        "*ház-a-i-m-ban*: az *-a-* kötőhangzó, az *-i* azt jelzi, hogy több birtok van, az *-m*, hogy a birtokos „én” vagyok.",
+        "A *-hat/-het* képző: új ige jön létre (*ír → írhat*), ezért nem jel."
+      ],
+      "tip": "minden toldaléknál kérdezd meg: új szó lett belőle (képző), ugyanannak a szónak egy változata (jel), vagy a mondatbeli szerepét jelöli (rag)?"
+    },
+    {
+      "title": "Az azonos hangalakú toldalékok szétválasztása",
+      "text": "Az érettségi szóelemző feladatainak nagy része arra épül, hogy **ugyanaz a hangsor többféle toldalék lehet**. A *-t* lehet tárgyrag, a múlt idő jele vagy igenévképző; a *-k* lehet többes szám jele vagy igei személyrag; az *-i* lehet melléknévképző vagy birtoktöbbesítő jel. Ezeket csak a **szó egészéből** és a **mondatbeli szerepéből** tudod szétválasztani.\n\nA döntéshez két kérdés elég. Először: **milyen szófajú a tő**, igéhez vagy névszóhoz kapcsolódik a toldalék? Az igei személyrag csak igén állhat, a többes szám jele névszón. Másodszor: **mi a szóalak szerepe a mondatban**? Ha állítmány, igei jelet vagy ragot keresel; ha egy főnév előtt áll jelzőként, igenevet vagy melléknevet; ha *kit? mit?* kérdésre felel, tárgyragot.",
+      "table": {
+        "caption": "Egy hangsor, többféle szerep",
+        "head": [
+          "Toldalék",
+          "Szerep",
+          "Példa",
+          "Hogyan ismered fel?"
+        ],
+        "rows": [
+          [
+            "*-t*",
+            "tárgyrag",
+            "*Almát eszem.*",
+            "névszón áll, *kit? mit?* kérdésre felel"
+          ],
+          [
+            "*-t*",
+            "múlt idő jele",
+            "*Az író elutazott.*",
+            "igén áll, utána állhat személyrag (*látt-am*)"
+          ],
+          [
+            "*-t*",
+            "befejezett melléknévi igenév képzője",
+            "*a megírt levél*",
+            "főnév előtt jelzőként áll"
+          ],
+          [
+            "*-k*",
+            "többes szám jele",
+            "*házak, írók*",
+            "névszón áll"
+          ],
+          [
+            "*-k*",
+            "igei személyrag (E/1)",
+            "*látok, írok*",
+            "igén áll, az alany „én”"
+          ],
+          [
+            "*-i*",
+            "melléknévképző",
+            "*budai, tavaszi*",
+            "melléknév lesz belőle: *milyen?*"
+          ],
+          [
+            "*-i*",
+            "birtoktöbbesítő jel",
+            "*házai, könyvei*",
+            "több birtokot jelöl, birtokos személyjel mellett"
+          ]
+        ]
+      },
+      "examples": [
+        "*A látott film jó volt.* – a *látott* melléknévi igenév (jelző); *Láttam a filmet.* – a *láttam* ige (állítmány).",
+        "*Annáé a könyv.* – az *-é* birtokjel: a birtokot helyettesíti (Anna könyve)."
+      ],
+      "tip": "egy *-t* végű szónál először azt nézd meg, ige vagy névszó-e a tő, aztán azt, hogy állítmány, jelző vagy tárgy-e a mondatban."
+    },
+    {
+      "title": "A szófaji rendszer: hogyan rakod össze?",
+      "text": "A szófajokat három nagy csoportba soroljuk aszerint, hogy van-e önálló jelentésük, és lehetnek-e mondatrészek. Az **alapszófajok** (ige, főnév, melléknév, számnév, határozószó) önálló jelentésűek, és mondatrészek lehetnek. Közéjük tartoznak az **igenevek**, amelyek az ige és a névszók határán állnak, és a **névmások**, amelyek más szófajú szavakat helyettesítenek. A **viszonyszók** (névelő, névutó, kötőszó, segédige, igekötő, tagadószó) nem mondatrészek: nyelvtani kapcsolatot fejeznek ki. A **mondatszók** (indulatszó, hangutánzó mondatszó, interakciós mondatszó) önmagukban mondatértékűek.\n\nA szófajt mindig **három szempont együtt** dönti el: mit jelent a szó, milyen toldalékot kaphat, és milyen szerepe van a mondatban. Ez azért fontos, mert egy szó a szövegben **szófajt válthat**: *a szegények* (melléknévből főnév), *Az író beszélt* (igenévből főnév). Az érettségin mindig a mondatbeli szófajt kérdezik, nem azt, ami a szótárban áll.",
+      "table": {
+        "caption": "Az alapszófajok és az igenevek kérdésekkel",
+        "head": [
+          "Szófaj",
+          "Mit fejez ki?",
+          "Kérdés",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "ige",
+            "cselekvés, történés, létezés, állapot",
+            "*mit csinál? mi történik?*",
+            "*olvas, esik, van*"
+          ],
+          [
+            "főnév",
+            "élőlény, tárgy, fogalom neve",
+            "*ki? mi?*",
+            "*diák, asztal, szabadság*"
+          ],
+          [
+            "melléknév",
+            "tulajdonság",
+            "*milyen? melyik?*",
+            "*kék, okos, budai*"
+          ],
+          [
+            "számnév",
+            "mennyiség, sorrend",
+            "*hány? mennyi? hányadik?*",
+            "*három, sok, harmadik*"
+          ],
+          [
+            "határozószó",
+            "körülmény (ragtalan szó)",
+            "*hol? mikor? hogyan?*",
+            "*itt, tegnap, gyorsan*"
+          ],
+          [
+            "főnévi igenév",
+            "cselekvés főnévszerűen",
+            "*mit? mi?* (*-ni* képző)",
+            "*olvasni, írnom*"
+          ],
+          [
+            "melléknévi igenév",
+            "cselekvés tulajdonságként",
+            "*milyen?*",
+            "*olvasó, olvasott, olvasandó*"
+          ],
+          [
+            "határozói igenév",
+            "cselekvés körülményként",
+            "*hogyan? milyen állapotban?*",
+            "*olvasva, mondván*"
+          ]
+        ]
+      },
+      "examples": [
+        "*a tegnapi nap* – a *tegnapi* melléknév: a *tegnap* határozószóból lett az *-i* képzővel.",
+        "*Az egy alma, nem kettő.* – itt az *egy* számnév; *Egy alma maradt.* – itt hangsúlytalan, határozatlan névelő."
+      ],
+      "tip": "a szót ne önmagában nézd: olvasd el a mondatot, kérdezz rá, és ha a szó jelzőként áll főnév előtt, gondolj a melléknévi igenévre is."
+    },
+    {
+      "title": "A névmások rendszere",
+      "text": "A névmás **helyettesít**: főnevet, melléknevet, számnevet vagy határozószót. A rendszere könnyebben megjegyezhető, ha észreveszed, hogy a névmásfajták **párhuzamos sorokat** alkotnak. Ugyanaz a kérdő névmás (*ki? milyen? hol?*) előtagokkal mutató, vonatkozó, határozatlan és általános névmássá válik: *ki → az → aki → valaki → mindenki*.\n\nKülön csoportot alkotnak a személyhez kötött névmások: a **személyes** (*én, te, ő*), a **birtokos** (*enyém, tiéd*), a **visszaható** (*magam, magad*) és a **kölcsönös** (*egymás*). Az érettségin gyakran kérik a mutató és az általános névmás kikeresését. A mutató névmás egy közeli vagy távoli dologra mutat (*ez, az, ilyen, olyan, itt, ott, akkor*), az általános névmás mindenkire vagy senkire vonatkozik (*mindenki, senki, bármi, semmi*).",
+      "table": {
+        "caption": "Párhuzamos névmássorok",
+        "head": [
+          "Kérdő",
+          "Mutató",
+          "Vonatkozó",
+          "Határozatlan",
+          "Általános"
+        ],
+        "rows": [
+          [
+            "*ki?*",
+            "*az*",
+            "*aki*",
+            "*valaki*",
+            "*mindenki, senki, bárki*"
+          ],
+          [
+            "*mi?*",
+            "*az, ez*",
+            "*ami, amely*",
+            "*valami*",
+            "*minden, semmi, bármi*"
+          ],
+          [
+            "*milyen?*",
+            "*olyan, ilyen*",
+            "*amilyen*",
+            "*valamilyen*",
+            "*bármilyen, semmilyen*"
+          ],
+          [
+            "*hol?*",
+            "*ott, itt*",
+            "*ahol*",
+            "*valahol*",
+            "*mindenhol, sehol, bárhol*"
+          ],
+          [
+            "*mikor?*",
+            "*akkor, ekkor*",
+            "*amikor*",
+            "*valamikor*",
+            "*mindig, soha, bármikor*"
+          ]
+        ]
+      },
+      "examples": [
+        "*Mindenki ott volt.* – *mindenki*: általános névmás; *ott*: mutató névmás.",
+        "*Az a könyv, amelyet kerestél.* – *az*: mutató névmás (utalószó); *amelyet*: vonatkozó névmás, a mellékmondatot köti a főmondathoz."
+      ],
+      "tip": "névmást keresel? Kérdezd meg, mit helyettesít a szó, aztán nézd meg az előtagját: *a-* vonatkozó, *vala-* határozatlan, *minden-, se-, bár-* általános."
+    }
+  ],
   "concepts": [
     {
       "term": "szóelem (morféma)",

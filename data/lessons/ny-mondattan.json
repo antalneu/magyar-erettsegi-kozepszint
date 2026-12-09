@@ -9,6 +9,319 @@
       "ny-alaktan-szofajok"
     ]
   },
+  "explanation": [
+    {
+      "title": "A mondat építőkövei: szószerkezetek",
+      "text": "A mondat nem szavak sora, hanem **egymásba épülő kapcsolatok** hálója. A középpontban az **állítmány** áll. Hozzá kapcsolódik az alany, és az állítmányt bővítik a tárgyak és a határozók. A névszói mondatrészeket pedig a jelzők bővítik. Minden ilyen kapcsolat egy **szószerkezet**.\n\nAz alárendelő szerkezetben mindig van egy **alaptag** és egy **bővítmény**. A bővítményt az alaptagról kérdezve találod meg (*Mit olvas? → verset*). A szerkezet nevét a bővítmény mondatrészi szerepe adja: ha a bővítmény tárgy, tárgyas szerkezet; ha jelző, jelzős szerkezet.\n\nEgy mondatrész **több szóból** is állhat. A viszonyszó (névelő, névutó) nem önálló tag, hanem ahhoz a szóhoz tartozik, amellyel együtt áll: *a ház előtt* egyetlen helyhatározó. Ezért ha szószerkezetet kérnek, mindig **két önálló szót** írj le, a bővítményt és az alaptagot.",
+      "table": {
+        "caption": "A szószerkezetek fajtái",
+        "head": [
+          "Szerkezet",
+          "Alaptag",
+          "A bővítmény kérdése",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "hozzárendelő (alany + állítmány)",
+            "állítmány",
+            "*ki? mi?*",
+            "*A diák olvas.*"
+          ],
+          [
+            "tárgyas",
+            "ige vagy igenév",
+            "*kit? mit?*",
+            "*verset olvas*"
+          ],
+          [
+            "határozós",
+            "ige, igenév vagy melléknév",
+            "*hol? mikor? hogyan? miért?* stb.",
+            "*versben szerepel*, *nagyon szép*"
+          ],
+          [
+            "minőségjelzős",
+            "főnév",
+            "*milyen? melyik?*",
+            "*régi vers*"
+          ],
+          [
+            "mennyiségjelzős",
+            "főnév",
+            "*hány? mennyi?*",
+            "*három vers*"
+          ],
+          [
+            "birtokos jelzős",
+            "főnév (a birtok)",
+            "*kinek a…? minek a…?*",
+            "*a költő verse*"
+          ],
+          [
+            "értelmező jelzős",
+            "főnév",
+            "ugyanaz a kérdés és rag, mint a jelzett szóé",
+            "*Arany, a balladaíró*"
+          ],
+          [
+            "mellérendelő",
+            "nincs: a tagok egyenrangúak",
+            "–",
+            "*Petőfi és Arany*"
+          ]
+        ]
+      },
+      "tip": "a szószerkezet nevét mindig a bővítmény adja: keresd meg a kért bővítményt a kérdésével, aztán írd mellé azt a szót, amelyiket bővíti."
+    },
+    {
+      "title": "A határozók rendszere",
+      "text": "A határozó az állítmány (vagy más ige, igenév, melléknév) **körülményét** fejezi ki. Sok fajtája van, de mindegyiket a kérdése azonosítja, ezért a kérdéseket kell biztosan tudnod. A határozót kifejezheti ragos névszó (*a kertben*), névutós névszó (*a ház előtt*), határozószó (*tegnap, gyorsan*) és határozói igenév (*futva*).\n\nNéhány határozópár könnyen összekeveredik. Az **ok** a cselekvés előzménye, ami kiváltja (*félelmében elbújt*). A **cél** a cselekvés után következik, azt mondja meg, mit akar elérni (*kenyérért ment*). Az **eszköz** az, amivel a cselekvést végezzük (*tollal ír*), a **társ** az, akivel együtt (*a barátjával sétál*). A **részes határozó** azt jelöli, akinek vagy aminek a javára, kárára történik valami (*virágot ad az anyjának*). Ne keverd a birtokos jelzővel (*az anyjának a virága*): az egy főnév bővítménye, nem az igéé.",
+      "table": {
+        "caption": "A leggyakoribb határozók",
+        "head": [
+          "Határozó",
+          "Kérdés",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "hely",
+            "*hol? honnan? hová?*",
+            "*a kertben ül, a házból jön*"
+          ],
+          [
+            "idő",
+            "*mikor? mióta? meddig?*",
+            "*tegnap érkezett, estig dolgozik*"
+          ],
+          [
+            "mód",
+            "*hogyan? miképpen?*",
+            "*gyorsan fut, csendben ül*"
+          ],
+          [
+            "ok",
+            "*miért? mi okból?*",
+            "*örömében sírt*"
+          ],
+          [
+            "cél",
+            "*miért? mi célból?*",
+            "*vízért ment*"
+          ],
+          [
+            "eszköz",
+            "*mivel? mi által?*",
+            "*tollal ír*"
+          ],
+          [
+            "társ",
+            "*kivel? mivel együtt?*",
+            "*a húgával érkezett*"
+          ],
+          [
+            "állapot",
+            "*milyen állapotban?*",
+            "*betegen is bement*"
+          ],
+          [
+            "eredet",
+            "*miből? kiből (lett)?*",
+            "*fából készült*"
+          ],
+          [
+            "eredmény",
+            "*mivé? kivé (lett)?*",
+            "*jéggé fagyott, orvossá vált*"
+          ],
+          [
+            "részes",
+            "*kinek? minek (a számára)?*",
+            "*levelet ír a barátjának*"
+          ],
+          [
+            "fok-mérték",
+            "*mennyire? milyen mértékben?*",
+            "*nagyon fáradt*"
+          ]
+        ]
+      },
+      "tip": "ha a *miért?* kérdésre felel, nézd meg, előtte vagy utána van-e a cselekvéshez képest: ami kiváltja, az ok, amit el akar érni, az cél."
+    },
+    {
+      "title": "Az egyszerű mondat fajtái",
+      "text": "Az egyszerű mondatot két szempontból írjuk le. **Szerkezete** szerint lehet tőmondat (csak alany és állítmány: *A hó esik.*) vagy bővített mondat, teljes vagy hiányos (*Holnap?* – a hiányzó részeket a helyzetből értjük). A **beszélő szándéka** szerint ötféle mondatot különböztetünk meg, ezt mutatja a táblázat.\n\nA kérdő mondatoknál két fajta van. Az **eldöntendő** kérdésre igennel vagy nemmel lehet felelni, és nincs benne kérdőszó (*Jössz holnap?*). A **kiegészítendő** kérdés kérdőszóval kér információt (*Mikor jössz?*). A kettő a hanglejtésben is különbözik: az eldöntendő kérdés dallama a végén emelkedik, majd esik, a kiegészítendőé a kérdőszón a legmagasabb, és onnan ereszkedik.",
+      "table": {
+        "caption": "Mondatfajták a beszélő szándéka szerint",
+        "head": [
+          "Mondatfajta",
+          "Mit akar a beszélő?",
+          "Példa",
+          "Írásjel"
+        ],
+        "rows": [
+          [
+            "kijelentő",
+            "közöl valamit",
+            "*Esik az eső.*",
+            "pont"
+          ],
+          [
+            "kérdő (eldöntendő)",
+            "igen/nem választ vár",
+            "*Jössz holnap?*",
+            "kérdőjel"
+          ],
+          [
+            "kérdő (kiegészítendő)",
+            "kérdőszóval információt kér",
+            "*Mikor jössz?*",
+            "kérdőjel"
+          ],
+          [
+            "felkiáltó",
+            "érzelmet fejez ki",
+            "*De szép ez a kert!*",
+            "felkiáltójel"
+          ],
+          [
+            "felszólító",
+            "cselekvésre késztet",
+            "*Gyere ide!*",
+            "felkiáltójel (nyomaték nélkül pont is)"
+          ],
+          [
+            "óhajtó",
+            "vágyat, kívánságot fejez ki",
+            "*Bárcsak itt lennél!*",
+            "felkiáltójel"
+          ]
+        ]
+      },
+      "tip": "kérdő mondatnál keresd a kérdőszót: ha van, kiegészítendő, ha nincs, eldöntendő."
+    },
+    {
+      "title": "Az alárendelő összetett mondat: az utalószó-próba",
+      "text": "Az alárendelő összetett mondatban a mellékmondat a főmondat **egyik mondatrészét fejti ki** bővebben. A mellékmondat fajtáját ezért a kifejtett mondatrész adja: ha a mellékmondat a főmondat tárgyát mondja el, tárgyi mellékmondat; ha az idejét, időhatározói.\n\nA főmondatban gyakran ott van az **utalószó** (*az, azt, ott, akkor, azért, úgy*), amely előre jelzi a mellékmondatot. Ha nincs kiírva, gondold oda: *Tudom, hogy igazad van. → Azt tudom, hogy…* Az utalószóra kérdezve megkapod a mellékmondat fajtáját. A mellékmondatot kötőszó (*hogy, mert, ha, mint*) vagy vonatkozó névmás (*aki, ami, amely, ahol, amikor*) vezeti be.\n\nA mellékmondat a főmondat **előtt** is állhat (*Ha esik, otthon maradunk.*). A főmondat az, amelyikben az utalószó áll vagy állhatna, és amelyik a mondat fő közlését hordozza.",
+      "table": {
+        "caption": "Mellékmondatfajták utalószóval",
+        "head": [
+          "Mellékmondat",
+          "Utalószó",
+          "Kérdés",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "alanyi",
+            "*az*",
+            "*ki? mi?*",
+            "*Az a jó, hogy nyár van.*"
+          ],
+          [
+            "tárgyi",
+            "*azt*",
+            "*kit? mit?*",
+            "*Azt kérdezte, hol laksz.*"
+          ],
+          [
+            "állítmányi",
+            "*az, olyan*",
+            "*ki? mi? milyen?* (az állítmányra)",
+            "*Ő az, akit kerestél.*"
+          ],
+          [
+            "helyhatározói",
+            "*ott, oda, onnan*",
+            "*hol? hová? honnan?*",
+            "*Ott várlak, ahol megbeszéltük.*"
+          ],
+          [
+            "időhatározói",
+            "*akkor*",
+            "*mikor?*",
+            "*Akkor indulunk, amikor megjössz.*"
+          ],
+          [
+            "okhatározói",
+            "*azért*",
+            "*miért? mi okból?*",
+            "*Azért késett, mert dugó volt.*"
+          ],
+          [
+            "célhatározói",
+            "*azért*",
+            "*mi célból?*",
+            "*Azért jött, hogy segítsen.*"
+          ],
+          [
+            "feltételes határozói",
+            "*akkor*",
+            "*milyen feltétellel?*",
+            "*Ha esik, akkor otthon maradunk.*"
+          ],
+          [
+            "jelzői",
+            "*az* + főnév",
+            "*melyik? milyen?*",
+            "*Az a könyv, amelyet olvasok, izgalmas.*"
+          ]
+        ]
+      },
+      "examples": [
+        "*Azért tanul, mert érettségizik.* – okhatározói: a tanulás oka már megvan.",
+        "*Azért tanul, hogy jól érettségizzen.* – célhatározói: a *hogy* után felszólító módú ige áll, a cél még csak elérendő."
+      ],
+      "tip": "ha az utalószó *azért*, nézd a kötőszót és az igemódot: *mert* + kijelentő mód okot jelöl, *hogy* + felszólító mód célt."
+    },
+    {
+      "title": "A mellérendelő összetett mondat és a szerkezeti vázlat",
+      "text": "A mellérendelő összetett mondat tagmondatai **egyenrangúak**: egyik sem bővítménye a másiknak, mindegyik önálló mondatként is megállna. A fajtáját a két tagmondat **logikai viszonya** adja, amelyet többnyire kötőszó jelez. Ugyanezt a viszonyt kell felismerned akkor is, ha két önálló mondat kapcsolatáról kérdeznek.\n\nA **szerkezeti vázlat** (ágrajz) a tagmondatok viszonyát rajzolja le. Először számozd meg a tagmondatokat (ahány állítmány, annyi tagmondat). Az alárendelt mellékmondat a főmondat **alá** kerül, a fajtája ráírva. A mellérendelt tagmondat a társa **mellé** kerül, a viszony megnevezésével. Például: *Megkérdeztem, mikor indul a vonat, de senki sem tudta.* Az 1. tagmondat (*Megkérdeztem*) a főmondat, alá kerül a 2. (*mikor indul a vonat*: tárgyi), mellé a 3. (*de senki sem tudta*: ellentétes).",
+      "table": {
+        "caption": "A mellérendelés fajtái",
+        "head": [
+          "Viszony",
+          "Mit jelent?",
+          "Jellemző kötőszó",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "kapcsolatos",
+            "a két közlés összeadódik",
+            "*és, s, is, sőt, meg*",
+            "*Esett az eső, és fújt a szél.*"
+          ],
+          [
+            "ellentétes",
+            "a második szembeáll az elsővel",
+            "*de, azonban, hanem, viszont*",
+            "*Esett, de elmentünk.*"
+          ],
+          [
+            "választó",
+            "a kettő közül az egyik érvényes",
+            "*vagy, akár… akár*",
+            "*Eljössz, vagy itthon maradsz?*"
+          ],
+          [
+            "következtető",
+            "a második az első következménye",
+            "*tehát, ezért, így*",
+            "*Esett, ezért otthon maradtunk.*"
+          ],
+          [
+            "magyarázó",
+            "a második indokolja vagy kifejti az elsőt",
+            "*ugyanis, hiszen, azaz*",
+            "*Otthon maradtunk, ugyanis esett.*"
+          ]
+        ]
+      },
+      "tip": "próbáld meg a kötőszót kicserélni: ha *ezért*-tel is igaz marad, következtető; ha *ugyanis*-sal, magyarázó."
+    }
+  ],
   "concepts": [
     {
       "term": "szószerkezet (szintagma)",

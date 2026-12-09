@@ -9,6 +9,222 @@
       "ny-hangtan"
     ]
   },
+  "explanation": [
+    {
+      "title": "A négy elv együtt: melyik dönt?",
+      "text": "A helyesírás négy elve nem négy külön szabály, hanem **együtt** működik. Az egyszerű, egyelemű szavakat a **kiejtés** szerint írjuk (*tör – tőr*). Amint egy szó több elemből áll, a **szóelemző** elv lép előre: a tőt és a toldalékot eredeti alakjában írjuk, akkor is, ha kiejtve összeolvadnak (*barátság*, nem *baráccság*). A **hagyomány** egy szűk kört véd: az *ly* betűt, a régi családneveket. Az **egyszerűsítés** pedig a hosszú, többjegyű betűk írását teszi könnyebbé (*asszonnyal*, nem *asszonynyal*).\n\nHa bizonytalan vagy egy szó írásában, **bontsd szóelemekre**. A legtöbb hiba abból adódik, hogy valaki a kiejtést írja le ott, ahol a szóelemző elv dönt (*mongya* a *mondja* helyett, *egésség* az *egészség* helyett).",
+      "table": {
+        "caption": "Melyik elv magyarázza?",
+        "head": [
+          "Írásmód",
+          "Elv",
+          "Miért így?"
+        ],
+        "rows": [
+          [
+            "*kör – kőr*",
+            "kiejtés szerinti",
+            "a hang hosszúságát jelöljük, mert jelentést különböztet meg"
+          ],
+          [
+            "*barátság, látja, egészség*",
+            "szóelemző",
+            "a tő és a toldalék megtartja eredeti alakját"
+          ],
+          [
+            "*kézzel, vízzé*",
+            "kiejtés szerinti (a rag alakja)",
+            "a *-val/-vel, -vá/-vé* *v*-je hasonul, és ezt leírjuk"
+          ],
+          [
+            "*gólya, Széchenyi, Kossuth*",
+            "hagyomány szerinti",
+            "az *ly* és a régi családnevek írása a hagyományt követi"
+          ],
+          [
+            "*asszonnyal, loccsan, tollal*",
+            "egyszerűsítő",
+            "többjegyű betűnél csak az első jegyet kettőzzük; három azonos betűből kettőt írunk"
+          ]
+        ]
+      },
+      "tip": "bizonytalan vagy? Keresd meg a szótövet és a toldalékot, és írd le mindkettőt eredeti alakjában."
+    },
+    {
+      "title": "A j-hang: j vagy ly?",
+      "text": "A [j] hangot két betű jelöli, és hogy melyiket írjuk, azt a **hagyomány** dönti el, nem a kiejtés. Ezért az *ly*-os szavakat meg kell tanulni. Van azonban néhány biztos kapaszkodó.\n\n**Toldalékban mindig j áll**: a birtokos személyjelben (*kertje, tolja*), a felszólító mód jelében (*rajzolj, fújj*). Az *ly* csak a szótőben fordul elő, és toldalékolva is megmarad (*hely – helyet – helyén*). Az *ly*-os szavak gyakran családokat alkotnak (*folyik, folyó, folyam, folyamat*), így egy tőből sokat megjegyezhetsz. Sok madárnévben is *ly* áll (*gólya, bagoly, sólyom, sirály, karvaly*), de nem mindegyikben (*varjú, héja, papagáj*).",
+      "table": {
+        "caption": "Gyakori ly-os és j-s szavak",
+        "head": [
+          "ly",
+          "j"
+        ],
+        "rows": [
+          [
+            "*gólya, sirály, bagoly, sólyom*",
+            "*papagáj, varjú, héja, fürj*"
+          ],
+          [
+            "*hely, mély, homály, pehely*",
+            "*fej, haj, zaj, báj*"
+          ],
+          [
+            "*osztály, akadály, szabály, király*",
+            "*tolvaj, sóhaj, karaj, moraj*"
+          ],
+          [
+            "*olyan, ilyen, mily, mosoly*",
+            "*ujj, bója, kajak, sújt*"
+          ],
+          [
+            "*folyik, golyó, lyuk, gally*",
+            "toldalékban mindig: *kertje, tolja, rajzolj*"
+          ]
+        ]
+      },
+      "tip": "ha a [j] toldalékban van, mindig *j*. Ha a tőben, gondolj egy rokon szóra, amelynek az írását biztosan tudod (*folyó → folyik*)."
+    },
+    {
+      "title": "Egybe vagy külön?",
+      "text": "Az egybe- és különírás mögött egy kérdés áll: **egy fogalmat** jelöl-e a kapcsolat, vagy két szó szabad kapcsolata? A szóösszetétel egy fogalom, ezért egybeírjuk (*vasútállomás*). A szókapcsolatban mindkét szó megtartja a saját jelentését, ezért külön írjuk (*szép idő*). A legjobb próba a **jelentésváltozás**: a *nagyapa* nem nagy termetű apa, a *gyorsvonat* nem akármilyen gyors vonat, hanem vonatfajta. Ilyenkor egybeírunk.\n\nKülön szabályok vonatkoznak az **igekötőre** és a **tagadószóra**. Az igekötő az ige előtt egybeírandó, de ha az ige után kerül vagy közbe segédige lép, külön írjuk. A tagadószó (*nem, ne, sem*) külön áll. A nagyon hosszú összetételeket a **szótagszámlálás** szabálya tagolja: a hat szótagnál hosszabb, legalább háromtagú összetétel fő határára kötőjel kerül.",
+      "table": {
+        "caption": "Egybe, külön vagy kötőjellel?",
+        "head": [
+          "Eset",
+          "Írás",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "Igekötő az ige előtt",
+            "egybe",
+            "*lemegy, elolvas*"
+          ],
+          [
+            "Igekötő az ige után vagy segédigével",
+            "külön",
+            "*menj le*, *le fog menni*"
+          ],
+          [
+            "Ismételt igekötő",
+            "kötőjel",
+            "*meg-megáll, ki-kinéz*"
+          ],
+          [
+            "Tagadószó",
+            "külön",
+            "*nem tudom, ne menj*"
+          ],
+          [
+            "Jelentésváltozással létrejött kapcsolat",
+            "egybe",
+            "*nagyapa, gyorsvonat*"
+          ],
+          [
+            "Szabad szókapcsolat",
+            "külön",
+            "*nagy ház, gyors autó*"
+          ],
+          [
+            "Hat szótagnál hosszabb, legalább háromtagú összetétel",
+            "kötőjel a fő határon",
+            "*labdarúgó-világbajnokság*"
+          ]
+        ]
+      },
+      "tip": "kérdezd meg: egy fogalmat jelöl, vagy bármelyik másik melléknevet a helyére tehetnéd? Ha egy fogalom, egybeírod."
+    },
+    {
+      "title": "Tulajdonnevek és toldalékaik",
+      "text": "A tulajdonnevet nagy kezdőbetűvel írjuk, a belőle képzett melléknevet viszont **kisbetűvel** (*Balaton → balatoni*). A többelemű nevek *-i* képzős alakja attól függ, hogyan írjuk magát a nevet. A kötőjeles földrajzi név kisbetűs és kötőjeles marad (*Kis-Balaton → kis-balatoni*). A különírt, nagybetűs elemekből álló név megtartja a nagybetűket, és kötőjellel kapja a képzőt (*New York → New York-i*).\n\nA családnevek írását a toldalékolás **nem változtatja meg**. Ha a toldalék *v*-je hasonul, a hasonult hangot a név végéhez igazítva írjuk (*Kossuthtal, Móriczcal*). Ha a név kettőzött betűre végződik, és a toldalék harmadik azonos betűt hozna, kötőjelet teszünk (*Kiss-sel, Papp-pal*). A **címekben** csak az első szó és a benne lévő tulajdonnév nagybetűs (*Az ember tragédiája*), a lap- és folyóiratcímekben minden szó (*Magyar Nemzet*).",
+      "table": {
+        "caption": "Tulajdonnév + toldalék",
+        "head": [
+          "Név",
+          "Toldalékos alak",
+          "Szabály"
+        ],
+        "rows": [
+          [
+            "*Balaton*",
+            "*balatoni*",
+            "egyelemű név + *-i*: kisbetű, egybeírás"
+          ],
+          [
+            "*Kis-Balaton*",
+            "*kis-balatoni*",
+            "kötőjeles földrajzi név + *-i*: kisbetű, a kötőjel marad"
+          ],
+          [
+            "*New York*",
+            "*New York-i*",
+            "különírt nagybetűs elemek + *-i*: nagybetűk és kötőjel"
+          ],
+          [
+            "*Kossuth, Móricz*",
+            "*Kossuthtal, Móriczcal*",
+            "a régi írásmódú név változatlan; a hasonult hangot a név utolsó betűjéhez igazítjuk"
+          ],
+          [
+            "*Kiss, Papp*",
+            "*Kiss-sel, Papp-pal*",
+            "három azonos betű helyett kötőjel"
+          ]
+        ]
+      },
+      "tip": "toldalékolásnál a nevet sosem írod át: előbb leírod változatlanul, aztán hozzáteszed a toldalékot."
+    },
+    {
+      "title": "Központozás: írásjelek a mondatban",
+      "text": "A vessző legfontosabb helye a **tagmondatok határa**. Ahány állítmány van egy mondatban, annyi tagmondat, és ezek közé általában vessző kerül, akár áll ott kötőszó, akár nem (*Tudom, hogy igazad van.*). Az *és, s, meg, vagy* előtt is általában vessző áll, ha tagmondatokat köt össze, de nem áll, ha csak két mondatrészt (*Petőfi és Arany*).\n\nNéhány összetett kötőszó tagjai közé **nem** teszünk vesszőt (*anélkül hogy, ahelyett hogy*). A vessző választja el a megszólítást, az értelmező jelzőt és a kötőszó nélküli felsorolás tagjait. A gondolatjel (–) közbevetést és párbeszédet jelöl, a kötőjel (-) rövidebb, és szavakat kapcsol össze (*meg-megáll*). Az érettségin a központozási hibákért legfeljebb 4 hibapont jár, de a vesszőhibák gyorsan összegyűlnek.",
+      "table": {
+        "caption": "Gyakori írásjel-helyzetek",
+        "head": [
+          "Helyzet",
+          "Írásjel",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "Tagmondatok határa",
+            "vessző",
+            "*Azt mondta, hogy késik.*"
+          ],
+          [
+            "Két mondatrész *és*-sel",
+            "nincs vessző",
+            "*Petőfi és Arany barátok voltak.*"
+          ],
+          [
+            "Felsorolás kötőszó nélkül",
+            "vessző",
+            "*alma, körte, szilva*"
+          ],
+          [
+            "Értelmező jelző",
+            "vessző (mindkét oldalon, ha a mondat folytatódik)",
+            "*Arany, a balladaíró, Nagyszalontán született.*"
+          ],
+          [
+            "Megszólítás",
+            "vessző",
+            "*Gyere, Anna!*"
+          ],
+          [
+            "Összetett kötőszó",
+            "a tagjai közé nem kerül vessző",
+            "*Elment, anélkül hogy köszönt volna.*"
+          ],
+          [
+            "Közbevetés",
+            "gondolatjel vagy vessző",
+            "*Ő – ezt mindenki tudta – nem jött el.*"
+          ]
+        ]
+      },
+      "tip": "a dolgozat végén számold meg mondatonként az állítmányokat: ahány állítmány, annyi tagmondat, és a határukon írásjelnek kell állnia."
+    }
+  ],
   "concepts": [
     {
       "term": "a helyesírás négy alapelve",

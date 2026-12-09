@@ -169,6 +169,16 @@ A „Minta” és „Kapcsolódik” dobozokat az alkalmazás a meglévő `sampl
 Témakör (curriculum.json topics[]): `"intro": "3–5 mondat: mit tanulsz, miért fontos az érettségin, melyik feladattípusban jön elő"`.
 Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["lecke-id"]}]` időrendben (évszám nélkül; az időrendet a szerzők ellenőrzött születési évei adják).
 
+**Nyelvi leckék magyarázó fejezete (2026. dec.)** – `ny-` leckében kötelező, máshol opcionális:
+```json
+"explanation": [{"title": "…", "text": "markdown, 2–5 bekezdés (≥200 karakter)",
+  "table": {"caption": "…", "head": ["…", "…"], "rows": [["…", "…"]]},
+  "examples": ["*példa* – mit mutat"], "tip": "egy mondat: így döntesz"}]
+```
+Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden sora annyi cellából áll, ahány oszlopa a fejlécnek van (az első cella sorfejléc). A lecke „A tananyag” fejezeteként jelenik meg a Bevezetés után; a fogalomlista ilyenkor „Fogalmak röviden” címet kap. A szöveg bekerül a lecke keresési szövegébe.
+
+**Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → A mű(vek) → A versek szövege → Szereplők és kapcsolatok → **Értelmezés: témák és motívumok** (a `literature.interpretation`, a művek témái, a `literature.motifs` és a memoriter kiemelések egy fejezetben). A régi `…/temak` mélylink erre a fejezetre visz. Részletek: `EGYSEGES-TANANYAG-PROMPT.md`.
+
 ## 11. Szereplők és kapcsolataik: `data/characters.json`
 ```json
 {"works": {"<mű-id>": {"p": [["azonosító", "Név", "szerep egy mondatban", "Rövid név (csak a főhősnél, nem kötelező)"]], "l": [["honnan", "hová", "csalad|szerelem|konfliktus|szovetseg|hatalom|egyeb", "rövid felirat"]]}}}

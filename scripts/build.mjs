@@ -32,7 +32,7 @@ for (const cl of curr.lessons) {
   // keresési szöveg
   const txt = [];
   const walk = v => { if (typeof v === 'string') txt.push(v); else if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === 'object') Object.values(v).forEach(walk); };
-  walk([c.overview, c.method, c.examples, c.mistakes, c.summary, c.literature, c.writing]);
+  walk([c.overview, c.explanation, c.method, c.examples, c.mistakes, c.summary, c.literature, c.writing]);
   merged._text = txt.join(' ').replace(/\[\[[^\]]*\]\]|[*>#]/g, ' ').replace(/\s+/g, ' ').slice(0, 20000);
   lessons.push(merged);
 }

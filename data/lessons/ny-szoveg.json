@@ -9,6 +9,177 @@
       "ny-kommunikacio"
     ]
   },
+  "explanation": [
+    {
+      "title": "Mitől lesz szöveg a mondatok sora?",
+      "text": "Néhány egymás után írt mondat még nem szöveg. Akkor lesz azzá, ha **egy téma köré szerveződik**, a mondatai **összekapcsolódnak**, és a szöveg egészként **betölt egy feladatot** a kommunikációs helyzetben (tájékoztat, meggyőz, szórakoztat). A mondatokat szöveggé kapcsoló erőt **kohéziónak** hívjuk.\n\nA kohéziót kétféle eszköz teremti meg. A **grammatikai** kapcsolóelemek nyelvtani eszközök: névmások, névelők, kötőszavak, az igeidő és a személy egysége. A **jelentésbeli** kapcsolóelemek a szavak jelentésére épülnek: kulcsszó, ismétlés, szinonima, körülírás, fölé- és alárendelt fogalmak. Az érettségin gyakran kérik, hogy keress és nevezz meg ilyen eszközt egy szövegben.",
+      "table": {
+        "caption": "Kapcsolóelemek",
+        "head": [
+          "Fajta",
+          "Eszköz",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "grammatikai",
+            "névmási visszautalás",
+            "*Kölcsey 1823-ban írta a verset. **Ő** akkor…*"
+          ],
+          [
+            "grammatikai",
+            "előreutalás",
+            "***Ezt** jegyezd meg: …*"
+          ],
+          [
+            "grammatikai",
+            "névelőváltás (új → ismert)",
+            "***egy** könyv… **a** könyv*"
+          ],
+          [
+            "grammatikai",
+            "kötőszó",
+            "*Ezért…, Ugyanakkor…, Végül…*"
+          ],
+          [
+            "jelentésbeli",
+            "ismétlés, kulcsszó",
+            "a szöveg témáját hordozó, visszatérő szó"
+          ],
+          [
+            "jelentésbeli",
+            "szinonima, körülírás",
+            "*Kölcsey – a költő – a Himnusz szerzője*"
+          ],
+          [
+            "jelentésbeli",
+            "fölé- és alárendelt fogalom",
+            "*virág – rózsa*, *jármű – autó*"
+          ]
+        ]
+      },
+      "tip": "kapcsolóelemet keresel? Nézd meg, hogyan nevezi meg a szöveg újra ugyanazt a dolgot a második, harmadik mondatban."
+    },
+    {
+      "title": "Téma és réma: hogyan halad előre a szöveg?",
+      "text": "Minden mondatban van egy **ismert** rész, amiről beszélünk (**téma**), és egy **új** közlés, amit mondunk róla (**réma**). *A könyvtárat (téma) tavaly újították fel (réma).* A szöveg úgy halad előre, hogy az ismertből indul, és mindig új információt tesz hozzá.\n\nKét gyakori haladási mintát érdemes ismerni. A **láncszerű** haladásban az előző mondat rémájából lesz a következő témája: *A könyvtárban van egy olvasóterem. Az olvasóterem ablakai a parkra néznek.* Az **állandó témájú** haladásban ugyanarról a témáról mondunk egymás után újabb dolgokat: *Petőfi 1823-ban született. Kiskőrösön látta meg a napvilágot. Pályája elején vándorszínész is volt.* Ha egy mondatnak nincs ismert eleme, a szöveg szétesik: az olvasó nem tudja, hogyan kapcsolódik az előzőhöz.",
+      "table": {
+        "caption": "Logikai viszonyok a mondatok között",
+        "head": [
+          "Viszony",
+          "Jelzőszavak",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "ok–okozat (következtetés)",
+            "*ezért, így, tehát, emiatt*",
+            "*Esett. Ezért elhalasztották a meccset.*"
+          ],
+          [
+            "magyarázat, indoklás",
+            "*ugyanis, hiszen, mert*",
+            "*Elhalasztották a meccset. Ugyanis esett.*"
+          ],
+          [
+            "ellentét",
+            "*de, azonban, viszont, ezzel szemben*",
+            "*Sokan jöttek. A terem azonban kicsi volt.*"
+          ],
+          [
+            "kiegészítés, bővítés",
+            "*és, továbbá, ráadásul, sőt*",
+            "*Olcsó. Ráadásul gyors is.*"
+          ],
+          [
+            "időbeli egymásután",
+            "*először, aztán, végül*",
+            "*Először elolvastam. Aztán jegyzeteltem.*"
+          ],
+          [
+            "példa, szemléltetés",
+            "*például, így*",
+            "*Sok költő írt erről. Például Petőfi.*"
+          ],
+          [
+            "összegzés",
+            "*összefoglalva, tehát, végül is*",
+            "*Összefoglalva: a terv jó, de drága.*"
+          ]
+        ]
+      },
+      "tip": "két mondat viszonyát úgy találod meg, hogy kötőszót teszel közéjük: amelyik kötőszóval értelmes marad, az a viszony."
+    },
+    {
+      "title": "A szöveg szerkezete: bekezdés, tételmondat, cím",
+      "text": "A szöveg két szinten épül fel. A **mikroszerkezet** a kis egységeké: mondat, mondatcsoport, bekezdés. A **makroszerkezet** a nagy egységeké: bevezetés, tárgyalás, befejezés, hosszabb szövegben fejezetek, alcímes szakaszok. A jó szövegben a két szint összhangban van: minden bekezdés egy részgondolatot fejt ki, és a bekezdések sorrendje követi a gondolatmenetet.\n\nA bekezdés fő gondolatát a **tételmondat** mondja ki. Legtöbbször a bekezdés elején áll, de lehet a közepén vagy a végén is, összegzésként. A többi mondat kifejti, indokolja, példával támasztja alá. A **cím** megnevezi a témát, felkelti a figyelmet, és értelmezési irányt ad. Lehet tárgyszerű, összegző (tematikus), vagy figyelemfelkeltő, szójátékos (rematikus).",
+      "table": {
+        "caption": "A szöveg szerkezeti szintjei",
+        "head": [
+          "Szint",
+          "Egységek",
+          "Mire figyelj?"
+        ],
+        "rows": [
+          [
+            "mikroszerkezet",
+            "mondat → mondatcsoport → bekezdés",
+            "egy bekezdés = egy részgondolat, tételmondattal"
+          ],
+          [
+            "makroszerkezet",
+            "bevezetés → tárgyalás → befejezés",
+            "a részek aránya és logikus sorrendje"
+          ],
+          [
+            "cím",
+            "tematikus vagy rematikus",
+            "megnevezi a témát, irányt ad az értelmezésnek"
+          ]
+        ]
+      },
+      "examples": [
+        "Tematikus cím: *A papírgyártás története*",
+        "Rematikus, figyelemfelkeltő cím: *Átkok a könyvlapokon*"
+      ],
+      "tip": "egy bekezdés tételmondatát úgy találod meg, hogy megkeresed azt a mondatot, amelyet a többi magyaráz vagy alátámaszt."
+    },
+    {
+      "title": "Szövegtípusok és szövegköziség",
+      "text": "A szövegeket többféle szempontból csoportosíthatjuk. A **közlésmód** szerint egy szöveg lehet elbeszélő (időrendben haladó történés), leíró (egy tárgy, hely, személy bemutatása), érvelő (állítás és indoklás) vagy magyarázó (egy jelenség megértetése). A **nyelvhasználati színtér** szerint lehet mindennapi (magánéleti), közéleti, hivatalos, tudományos, publicisztikai vagy szépirodalmi. A valóságos szövegek gyakran keverik a közlésmódokat: egy útleírásban is lehet elbeszélés és érvelés.\n\nA **szövegköziség** (intertextualitás) azt jelenti, hogy egy szöveg felidéz, beépít vagy átformál egy korábbit. Formái a jelölt idézettől az utaláson (allúzió) át a parafrázisig és a paródiáig terjednek. Felismeréséhez az kell, hogy ismerd a felidézett szöveget, ezért az érettségin többnyire ismert művekre (Himnusz, Szózat, Nemzeti dal, közismert versek) történik utalás.",
+      "table": {
+        "caption": "A szövegköziség formái",
+        "head": [
+          "Forma",
+          "Mit csinál?",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "idézet",
+            "szó szerint, jelölten átvesz egy részt",
+            "mottó egy vers elején"
+          ],
+          [
+            "utalás (allúzió)",
+            "csak felidézi a korábbi szöveget, jelölés nélkül",
+            "*Isten, áldd meg…* kezdetű reklámszöveg"
+          ],
+          [
+            "parafrázis",
+            "a korábbi szöveg gondolatát új formában mondja el",
+            "egy ismert vers átírása mai helyzetre"
+          ],
+          [
+            "paródia",
+            "a korábbi szöveg jellegzetességeit nevetségessé túlozza",
+            "egy ünnepélyes vers tréfás változata"
+          ]
+        ]
+      },
+      "tip": "szövegtípusnál mindig két jegyet nevezz meg: a közlésmódot és a színteret, mindkettőt egy-egy példával a szövegből."
+    }
+  ],
   "concepts": [
     {
       "term": "szöveg",

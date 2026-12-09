@@ -9,6 +9,176 @@
       "ny-szoveg"
     ]
   },
+  "explanation": [
+    {
+      "title": "A stílus: választás a lehetőségek közül",
+      "text": "Ugyanazt a tartalmat többféleképpen mondhatod el, és ahogyan elmondod, az maga is jelent valamit. A **stílus** ennek a választásnak a módja és eredménye. Nincs önmagában jó vagy rossz stílus, csak **helyzethez illő** (adekvát) és helyzethez nem illő. Ha egy kérvényben szleng szó áll, vagy egy baráti üzenet hivatalos fordulatokkal szól, az **stílustörés**, kivéve, ha szándékos, és a humor vagy a gúny eszköze.\n\nA stílus elemzésekor három dolgot nézel: **ki beszél kihez**, **milyen helyzetben**, és **mit akar elérni**. Ezekhez mérve döntöd el, hogy egy szó vagy fordulat illik-e a szövegbe, és milyen hatást kelt. A táblázat egyetlen tartalom (valaki meghalt) különböző stílusú megfogalmazásait mutatja.",
+      "table": {
+        "caption": "Egy tartalom, több stílus",
+        "head": [
+          "Stílusárnyalat",
+          "Megfogalmazás",
+          "Hol illik?"
+        ],
+        "rows": [
+          [
+            "semleges",
+            "*meghalt*",
+            "hír, tájékoztatás, hétköznapi közlés"
+          ],
+          [
+            "választékos",
+            "*elhunyt*",
+            "gyászjelentés, hivatalos közlés"
+          ],
+          [
+            "emelkedett, ünnepélyes",
+            "*örök nyugalomra tért*",
+            "gyászbeszéd, emlékirat"
+          ],
+          [
+            "bizalmas, durva",
+            "*elpatkolt*",
+            "csak tréfásan, szűk körben; egyébként sértő"
+          ]
+        ]
+      },
+      "examples": [
+        "*étkezik – eszik – kajál*: ugyanaz a cselekvés választékos, semleges és bizalmas változatban",
+        "*Tisztelt Igazgató Úr!* – *Szia, Tomi!*: a megszólítás azonnal jelzi a beszédhelyzetet"
+      ],
+      "tip": "stílust akkor értékelsz jól, ha mindig a helyzethez méred: ki, kinek, hol, milyen céllal."
+    },
+    {
+      "title": "Állandó és alkalmi stílusérték",
+      "text": "A szavak hangulata két forrásból jöhet. Az **állandó stílusérték** a szóhoz tapad, a szövegtől függetlenül is érezhető: a *srác* mindig bizalmas, a *vala* mindig régies, a *hölgy* mindig választékos. Az értelmező szótár ezt **minősítéssel** jelzi (*biz, rég, vál, táj*).\n\nAz **alkalmi stílusérték** csak az adott szövegkörnyezetben jön létre. A *csicsereg* a madárról szólva semleges, egy kislányról kedveskedő, egy főnök „csicsergő” hangjáról gúnyos. A szépirodalom és a publicisztika különösen gyakran él ezzel: a semleges szót olyan helyre teszi, ahol új hangulatot kap.",
+      "table": {
+        "caption": "A kétféle stílusérték összevetése",
+        "head": [
+          "Szempont",
+          "Állandó stílusérték",
+          "Alkalmi stílusérték"
+        ],
+        "rows": [
+          [
+            "Honnan jön?",
+            "a szóból, a nyelvi rendszerből",
+            "a szövegkörnyezetből"
+          ],
+          [
+            "Hol látod?",
+            "a szótár minősítésében (*vál, biz, rég*)",
+            "csak az adott mondatban, szövegben"
+          ],
+          [
+            "Példa",
+            "*srác* (bizalmas), *vala* (régies)",
+            "*csicsergett* gúnyos értelemben"
+          ],
+          [
+            "Mit írsz az elemzésben?",
+            "megnevezed a stílusminőséget",
+            "megmutatod, mitől kapja a hatását az adott helyen"
+          ]
+        ]
+      },
+      "tip": "ha a szó hangulata kiemelve, egyedül is érződik, állandó; ha csak az adott mondatban, alkalmi."
+    },
+    {
+      "title": "Hangalak és jelentés viszonyai",
+      "text": "A szó **hangalak** és **jelentés** kapcsolata. Ez a kapcsolat többféle lehet, és az érettségi gyakran éppen azt kérdezi, melyikről van szó. Egy hangalakhoz tartozhat egy jelentés (egyjelentésű szó), több összefüggő jelentés (többjelentésű szó) vagy több össze nem függő jelentés (azonos alakú szó). Fordítva: egy jelentéshez tartozhat több hangalak (rokon értelmű szavak).\n\nA legnehezebb a **többjelentésű** és az **azonos alakú** szó szétválasztása. A többjelentésű szó jelentései egy alapjelentésből ágaztak el, ezért van köztük értelmes kapcsolat (*a fej* testrész, *a szög feje* a tetején van, *az osztály feje* a vezetője). Az azonos alakú szavak jelentései véletlenül estek egybe (*vár* mint várakozik és *vár* mint erődítmény), és gyakran a szófajuk is különbözik.",
+      "table": {
+        "caption": "Hangalak és jelentés",
+        "head": [
+          "Viszony",
+          "Hangalak",
+          "Jelentés",
+          "Példa"
+        ],
+        "rows": [
+          [
+            "egyjelentésű szó",
+            "egy",
+            "egy",
+            "*oxigén, szinekdoché*"
+          ],
+          [
+            "többjelentésű szó",
+            "egy",
+            "több, összefüggő",
+            "*fej, levél, toll*"
+          ],
+          [
+            "azonos alakú szó (homonima)",
+            "egy",
+            "több, össze nem függő",
+            "*vár, ég, sír*"
+          ],
+          [
+            "rokon értelmű szavak (szinonimák)",
+            "több",
+            "azonos vagy hasonló",
+            "*ház – otthon – lakás*"
+          ],
+          [
+            "hasonló alakú szavak (paronimák)",
+            "hasonló",
+            "eltérő",
+            "*helység – helyiség*"
+          ],
+          [
+            "ellentétes jelentésű szavak",
+            "eltérő",
+            "ellentétes",
+            "*meleg – hideg*"
+          ]
+        ]
+      },
+      "examples": [
+        "*toll*: a madártoll és az íróeszköz összefügg (régen madártollal írtak), ezért többjelentésű.",
+        "*vár*: a *várakozik* jelentésű ige és az erődítmény jelentésű főnév nem függ össze, ezért azonos alakú szó; toldalékolva el is válnak: *várok* (ige) – *várak* (főnév)."
+      ],
+      "tip": "keress kapcsolatot a jelentések között: ha el tudod magyarázni, hogyan lett az egyikből a másik, többjelentésű szó; ha nem, azonos alakú."
+    },
+    {
+      "title": "A stílusréteg felismerése a szövegben",
+      "text": "A stílusréteg meghatározásakor a szöveg **nyelvi jegyeiből** következtetsz arra, milyen színtéren és milyen céllal született. Egyetlen jegy ritkán elég: a szakszó előfordulhat egy újságcikkben is, a szókép egy szónoki beszédben is. Ezért mindig **több jegyet** gyűjts, és ezekkel indokold a választásodat.\n\nAz érettségin gyakori, hogy egy rövid szövegrészletről kell megállapítani a stílusréteget, és egy-két nyelvi jeggyel igazolni. A táblázat azt mutatja, melyik jegy melyik réteg felé mutat.",
+      "table": {
+        "caption": "Nyelvi jegyek és stílusrétegek",
+        "head": [
+          "Amit a szövegben látsz",
+          "Ahová mutat"
+        ],
+        "rows": [
+          [
+            "*Tisztelettel kérem…*, hivatkozási szám, tárgy, paragrafusjel, személytelen fogalmazás",
+            "hivatalos"
+          ],
+          [
+            "megszólítás, érvek, retorikai kérdés, ünnepélyes fordulatok",
+            "közéleti (szónoki)"
+          ],
+          [
+            "szakszavak, definíciók, hivatkozások, ábrák, névszói szerkezetek",
+            "tudományos, szakmai, ismeretterjesztő"
+          ],
+          [
+            "figyelemfelkeltő cím, aktuális esemény, vélemény, érzelmi töltés",
+            "publicisztikai"
+          ],
+          [
+            "hiányos mondatok, töltelékszók (*hát, izé*), bizalmas szavak",
+            "társalgási"
+          ],
+          [
+            "szóképek, ritmus, többértelműség, egyéni nyelvi megoldások",
+            "szépirodalmi"
+          ]
+        ]
+      },
+      "tip": "a válaszodban nevezd meg a réteget, és írj mellé legalább két nyelvi jegyet idézettel a szövegből."
+    }
+  ],
   "concepts": [
     {
       "term": "stílus",
