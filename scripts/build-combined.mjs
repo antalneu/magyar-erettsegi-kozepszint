@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
 import vm from 'node:vm';
+import { writeStaticPages } from './static-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => path.join(ROOT, ...a);
@@ -105,7 +106,7 @@ const ED = (() => {
   }
   for (const k of ['TOPICS', 'LESSONS', 'EXAMS']) if (!Array.isArray(ctx[k]) || !ctx[k].length) throw new Error('matek/src: hiányzó adat ' + k);
   if (!exam) throw new Error('matek/src: nincs EXAM_DEFAULT');
-  return { topics: ctx.TOPICS, lessons: ctx.LESSONS, exams: ctx.EXAMS, exam };
+  return { topics: ctx.TOPICS, lessons: ctx.LESSONS, exams: ctx.EXAMS, exam, lenyeg: ctx.LENYEG || {}, katex: ctx.katex };
 })();
 const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
 const huDay = (s) => { const [y, m, d] = s.split('-').map(Number); const dt = new Date(y, m - 1, d); return `${y}. ${dt.toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })} (${dt.toLocaleDateString('hu-HU', { weekday: 'long' })})`; };
@@ -144,6 +145,11 @@ const safeJSON = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const portal = fs.readFileSync(P('portal/index.html'), 'utf8').replace('/*__FONTS__*/', () => fonts).replace('/*__DATA__*/', () => safeJSON(data));
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
+// ---------- Statikus, kereshető leckeoldalak + sitemap.xml, robots.txt ----------
+const katexCss = fs.readdirSync(path.join(OUT, 'matek', 'js')).find(f => /^katex-css\.[0-9a-f]+\.css$/.test(f));
+const sp = writeStaticPages({ OUT, PUB: PUBLIC_URL, MD, TD, ED, katex: ED.katex, katexCss: katexCss ? 'js/' + katexCss : '' });
+console.log(`Statikus leckeoldalak: ${sp.pages} (sitemap: ${sp.sitemap} cím)`);
+
 // ---------- Telepíthető app (PWA) ----------
 fs.cpSync(P('assets/icons'), path.join(OUT, 'icons'), { recursive: true });
 const manifest = {
@@ -174,11 +180,12 @@ const APP_FILE = /^(magyar|tori|matek)\/(index\.html|data\/[^/]+\.json|fonts\/[^
 const APPS = { magyar: [], tori: [], matek: [] }, appBytes = { magyar: 0, tori: 0, matek: 0 };
 const FILES = {}, ASSETS = {}, files = [];
 for (const rel of walk(OUT).sort()) {
-  if (rel === 'sw.js' || rel === 'offline-assets.json') continue;
+  if (rel === 'sw.js' || rel === 'offline-assets.json' || rel === 'sitemap.xml' || rel === 'robots.txt') continue;
   if (PORTAL.includes(rel)) { FILES[rel] = sha(fs.readFileSync(path.join(OUT, rel))); continue; }
   if (!/^(magyar|tori|matek)\//.test(rel)) continue;
   const buf = fs.readFileSync(path.join(OUT, rel)), subj = rel.split('/')[0];
   if (APP_FILE.test(rel)) { FILES[rel] = sha(buf); APPS[subj].push(rel); appBytes[subj] += buf.length; continue; }
+  if (/^(magyar|tori|matek)\/lecke\/[a-z0-9-]+\.html$/.test(rel)) continue;   // statikus leckeoldalak: a keresőknek, nem kerülnek az offline tárba
   if (/\.html?$/.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
   ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
 }
