@@ -10,6 +10,8 @@
 <script>/* téma villanás nélkül */(function(){try{var s=JSON.parse(localStorage.getItem('mner1:state')||'{}');var t=localStorage.getItem('erettsegi:theme');if(!/^(auto|light|dark)$/.test(t||''))t=(s.settings||{}).theme||'auto';var d=t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
 <style>/*__FONTS__*/
 /*__CSS__*/</style>
+<!--ERS-CSS-->
+<!--PRELOAD-->
 </head>
 <body>
 <a class="skip" href="#main" onclick="event.preventDefault();var m=document.getElementById('main');var h=m.querySelector('h1');(h||m).setAttribute('tabindex','-1');(h||m).focus();">Ugrás a tartalomra</a>
@@ -37,6 +39,8 @@
 <div class="toast" id="toast" hidden></div>
 <div class="sr-only" aria-live="polite" id="live"></div>
 <script type="application/json" id="app-data">/*__DATA__*/</script>
+<!--CHUNKS-->
+<!--ERS-JS-->
 <script>/*__JS__*/</script>
 <!--__EMBED__-->
 </body>

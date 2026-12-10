@@ -116,7 +116,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .spec div{display:grid;grid-template-columns:minmax(96px,.35fr) minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line2)}
 .spec dt{font-size:.8125rem;color:var(--muted)}
 .spec dd{margin:0;font-size:.9375rem}
-.spec span{font-size:.8125rem;color:var(--muted);white-space:nowrap}
+.spec dd.sp{font-size:.8125rem;color:var(--muted);white-space:nowrap}
 @media (max-width:560px){.spec div{grid-template-columns:minmax(0,1fr) auto}.spec dt{grid-column:1/-1}}
 .band{position:relative;margin-top:72px;padding-bottom:72px;isolation:isolate}
 .band::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--bg2);z-index:-1}
@@ -278,11 +278,12 @@ summary::after{transition:transform .32s var(--ease)}
       '<p class="cont">' + (s.last ? 'Folytasd: <b>' + esc(s.last) + '</b>' : s.done ? s.doing + ' lecke folyamatban' : 'Még nem kezdted el') + '</p>' + gyLine(s.gy) +
       '<div class="go"><small>' + (l != null && l >= 0 ? 'Írásbeli ' + l + ' nap múlva' : esc(s.d.examLabel)) + '</small><span class="btn">' + (s.done || s.doing ? 'Folytatás' : 'Megnyitás') + '</span></div></div></a>';
   }).join('');
-  document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><span>' + (l != null && l >= 0 ? l + ' nap' : '') + '</span></div>'; }).join('');
-  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><span>' + pct(s.done, s.d.total) + '%</span></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><span>' + pct(s.gy.ok, s.gy.n) + '%</span></div>' : ''); }).join('');
+  document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><dd class="sp">' + (l != null && l >= 0 ? l + ' nap' : '') + '</dd></div>'; }).join('');
+  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><dd class="sp">' + pct(s.done, s.d.total) + '%</dd></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><dd class="sp">' + pct(s.gy.ok, s.gy.n) + '%</dd></div>' : ''); }).join('');
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
 })();
-/* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben) */
+/* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben).
+   Tantárgyanként: a service worker csak a megnyitott tantárgyak fájljait teszi el; itt egyenként előre is letölthetők a képekkel és feladatlapokkal együtt. */
 (function () {
   'use strict';
   var sec = document.getElementById('app'); if (!sec) return;
@@ -294,65 +295,94 @@ summary::after{transition:transform .32s var(--ease)}
   var standalone = function () { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; };
   var swOk = 'serviceWorker' in navigator && 'caches' in window && /^https?:$/.test(location.protocol);
   var mb = function (b) { return (b / 1048576).toLocaleString('hu-HU', { maximumFractionDigits: b < 10485760 ? 1 : 0 }) + ' MB'; };
-  var list = null, have = 0, haveB = 0, busy = false, done = 0, coreReady = false, installed = false;
-  function row(dt, dd, sp) { return '<div><dt>' + dt + '</dt><dd>' + dd + '</dd><span>' + (sp || '') + '</span></div>'; }
+  var SUBJ = [['magyar', 'Magyar'], ['tori', 'Történelem'], ['matek', 'Matek']];
+  var list = null, st = null, have = {}, busy = '', done = 0, todo = 0, installed = false, msg = '';
+  function row(dt, dd, sp) { return '<div><dt>' + dt + '</dt><dd>' + dd + '</dd>' + (sp ? '<dd class="sp">' + sp + '</dd>' : '') + '</div>'; }
+  function swCall(m) {
+    return navigator.serviceWorker.ready.then(function (r) {
+      return new Promise(function (res, rej) {
+        var ch = new MessageChannel(), t = setTimeout(function () { rej(new Error('Nem válaszol a háttérfolyamat.')); }, m.warm ? 300000 : 8000);
+        ch.port1.onmessage = function (e) { clearTimeout(t); if (e.data && e.data.error) rej(new Error(e.data.error)); else res(e.data); };
+        (navigator.serviceWorker.controller || r.active).postMessage(m, [ch.port2]);
+      });
+    });
+  }
+  var assetsOf = function (k) { return list ? list.files.filter(function (f) { return f[0].indexOf(k + '/') === 0; }) : []; };
+  var bytes = function (fs) { return fs.reduce(function (a, f) { return a + f[1]; }, 0); };
+  function subjState(k) {
+    var a = st && st.apps && st.apps[k], fs = assetsOf(k), h = have[k] || { n: 0, b: 0 };
+    var appOk = !!(a && a.total && a.have === a.total), assetOk = h.n >= fs.length;
+    var appB = list && list.apps && list.apps[k] ? list.apps[k].bytes : 0;
+    return { appOk: appOk, assetOk: assetOk, ok: appOk && assetOk, part: a && a.have > 0 && !appOk, need: (appOk ? 0 : appB) + bytes(fs) - h.b, fs: fs, h: h };
+  }
   function draw() {
-    var st = standalone() || installed, P = window.__PWA || {}, off = !swOk || P.err || framed;
-    var appTxt = st ? 'Telepítve, a kezdőképernyőről indul' : P.prompt ? 'Telepíthető erre az eszközre' : ios ? 'Telepíthető a Safari Megosztás menüjéből' : 'Böngészőben fut';
-    var offTxt = off ? 'Ebben a megnyitási módban nem érhető el' : coreReady ? 'Kész: a leckék, tételek és feladatok internet nélkül is működnek' : 'Előkészítés… (az első megnyitáskor kb. 14 MB töltődik le)';
-    var assetTxt = !list ? '–' : busy ? 'Letöltés: ' + done + ' / ' + list.files.length + ' fájl' : have + ' / ' + list.files.length + ' fájl a készüléken (' + mb(haveB) + ' / ' + mb(list.total) + ')';
-    $('app-status').innerHTML = row('Alkalmazás', appTxt) + row('Offline', offTxt) + (off ? '' : row('Képek, feladatlapok', assetTxt));
+    var stl = standalone() || installed, P = window.__PWA || {}, off = !swOk || P.err || framed;
+    var appTxt = stl ? 'Telepítve, a kezdőképernyőről indul' : P.prompt ? 'Telepíthető erre az eszközre' : ios ? 'Telepíthető a Safari Megosztás menüjéből' : 'Böngészőben fut';
+    var rows = row('Alkalmazás', appTxt);
+    if (off) rows += row('Offline', 'Ebben a megnyitási módban nem érhető el');
+    else if (!st) rows += row('Offline', 'Előkészítés…');
+    else SUBJ.forEach(function (x) {
+      var s = subjState(x[0]);
+      rows += row(x[1] + ' offline', s.ok ? 'Kész: internet nélkül is működik, képekkel és feladatlapokkal'
+        : s.appOk ? 'A tananyag kész; képek, feladatlapok: ' + s.h.n + ' / ' + s.fs.length
+        : s.part ? 'Részben letöltve (' + st.apps[x[0]].have + ' / ' + st.apps[x[0]].total + ' fájl)' : 'Még nincs letöltve – az első megnyitáskor magától eltárolódik',
+        s.ok ? '' : mb(Math.max(0, s.need)));
+    });
+    $('app-status').innerHTML = rows;
     var act = '';
-    if (P.prompt && !st) act += '<button type="button" class="btn" id="app-install">Telepítés</button>';
-    if (!off && list && have < list.files.length) act += '<button type="button" class="btn' + (P.prompt && !st ? ' alt' : '') + '" id="app-dl"' + (busy || !coreReady ? ' disabled' : '') + '>' + (busy ? 'Letöltés folyamatban…' : 'Képek és feladatlapok letöltése (' + mb(list.total - haveB) + ')') + '</button>';
+    if (P.prompt && !stl) act += '<button type="button" class="btn" id="app-install">Telepítés</button>';
+    if (!off && st && list) SUBJ.forEach(function (x) {
+      var s = subjState(x[0]); if (s.ok) return;
+      act += '<button type="button" class="btn alt" data-dl="' + x[0] + '"' + (busy ? ' disabled' : '') + '>' + (busy === x[0] ? 'Letöltés: ' + done + ' / ' + todo + '…' : x[1] + ' letöltése (' + mb(Math.max(0, s.need)) + ')') + '</button>';
+    });
     $('app-act').innerHTML = act; $('app-act').hidden = !act;
     var how = '';
     if (off && PUB && !onPub) how = '<b>Telepítéshez</b> nyisd meg a közös oldal webcímét a telefonod böngészőjében: <a href="' + PUB + '" target="_blank" rel="noopener">' + PUB.replace(/^https:\/\//, '').replace(/\/$/, '') + '</a>. Ott ikonként a kezdőképernyőre teheted, és internet nélkül is működik.';
-    else if (!st && !P.prompt) {
+    else if (!stl && !P.prompt) {
       if (ios) how = '<b>iPhone, iPad:</b><ol><li>Nyisd meg ezt az oldalt a <b>Safariban</b>.</li><li>Koppints a <b>Megosztás</b> gombra (négyzet felfelé mutató nyíllal).</li><li>Válaszd a <b>Főképernyőhöz adás</b> sort, majd a <b>Hozzáadás</b> gombot.</li></ol>';
       else if (android) how = '<b>Android:</b><ol><li>Nyisd meg ezt az oldalt a <b>Chrome</b>-ban.</li><li>Koppints a jobb felső <b>⋮</b> menüre.</li><li>Válaszd az <b>Alkalmazás telepítése</b> vagy a <b>Hozzáadás a kezdőképernyőhöz</b> sort.</li></ol>';
       else how = '<b>Számítógépen:</b> Chrome-ban vagy Edge-ben a címsor jobb szélén lévő telepítés ikonnal (képernyő lefelé nyíllal) önálló ablakként is megnyithatod.';
     }
     $('app-howto').innerHTML = how; $('app-howto').hidden = !how;
-    $('app-note').innerHTML = ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb a tantárgy <b>Haladás</b> oldalán készíts mentőkódot, és azt töltsd vissza a telepített appban.'
-      : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át. Ha új változat érkezik, egy értesítésen frissítheted.';
-    if (!off && list && have < list.files.length) $('app-note').innerHTML += ' A képek és feladatlapok megnyitáskor maguktól is eltárolódnak; a gombbal mind egyszerre letöltheted (Wi-Fi-n érdemes).';
+    $('app-note').innerHTML = (msg ? '<b>' + msg + '</b> ' : '') + (ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb készíts mentést (lent, „Mentés és visszaállítás”), és azt töltsd vissza a telepített appban.'
+      : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Csak a megnyitott tantárgyak töltődnek le; új kiadásnál csak a megváltozott fájlok érkeznek újra.');
     var bi = $('app-install'); if (bi) bi.onclick = function () { var pr = (window.__PWA || {}).prompt; if (!pr) return; pr.prompt(); pr.userChoice.then(function (c) { if (c && c.outcome === 'accepted') installed = true; window.__PWA.prompt = null; draw(); }).catch(function () {}); };
-    var bd = $('app-dl'); if (bd) bd.onclick = download;
+    Array.prototype.forEach.call(document.querySelectorAll('#app-act [data-dl]'), function (b) { b.onclick = function () { download(b.getAttribute('data-dl')); }; });
   }
   function count() {
     if (!swOk || !list) return Promise.resolve();
     return caches.open('erettsegi-assets').then(function (c) { return c.keys(); }).then(function (ks) {
       var got = {}; ks.forEach(function (r) { got[r.url] = 1; });
-      have = 0; haveB = 0; list.files.forEach(function (f) { if (got[new URL(f[0], location.href).href]) { have++; haveB += f[1]; } });
+      have = {}; SUBJ.forEach(function (x) { var h = { n: 0, b: 0 }; assetsOf(x[0]).forEach(function (f) { if (got[new URL(f[0], location.href).href]) { h.n++; h.b += f[1]; } }); have[x[0]] = h; });
     }).catch(function () {});
   }
-  function checkCore() {
-    if (!swOk) return Promise.resolve();
-    return caches.keys().then(function (ks) { var k = ks.filter(function (x) { return x.indexOf('erettsegi-core-') === 0; })[0]; return k ? caches.open(k).then(function (c) { return c.keys(); }).then(function (r) { coreReady = r.length >= 3 && !!navigator.serviceWorker.controller; }) : null; }).catch(function () {});
-  }
-  function download() {
-    if (busy || !list) return; busy = true; done = 0; draw();
-    var bar = $('app-prog'); bar.hidden = false;
+  function refresh() { if (!swOk || !navigator.serviceWorker.controller) return Promise.resolve(); return swCall({ status: true }).then(function (r) { st = r; }, function () {}).then(count); }
+  function download(k) {
+    if (busy || !list) return; busy = k; msg = ''; var fs = assetsOf(k); done = 0; todo = fs.length + 1; draw();
+    var bar = $('app-prog'); bar.hidden = false; bar.firstChild.style.width = '0%';
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
-    caches.open('erettsegi-assets').then(function (c) {
-      var q = list.files.slice(), fails = 0;
-      function next() {
-        var f = q.shift(); if (!f) return Promise.resolve();
-        var u = new URL(f[0], location.href).href;
-        return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (r.status === 200) return c.put(u, r); fails++; }); }).catch(function () { fails++; })
-          .then(function () { done++; bar.firstChild.style.width = Math.round(done * 100 / list.files.length) + '%'; if (done % 5 === 0 || done === list.files.length) draw(); return next(); });
-      }
-      return Promise.all([next(), next(), next(), next()]).then(function () { return fails; });
-    }).then(function (fails) {
-      busy = false; bar.hidden = true; return count().then(function () { draw(); if (fails) $('app-note').innerHTML = '<b>' + fails + ' fájl nem töltődött le</b> (nincs internet?). Próbáld újra a gombbal.'; });
-    }).catch(function () { busy = false; bar.hidden = true; draw(); });
+    var fails = 0, step = function () { done++; bar.firstChild.style.width = Math.round(done * 100 / todo) + '%'; if (done % 5 === 0 || done === todo) draw(); };
+    swCall({ warm: k }).then(function (r) { st = r; fails += r.fails || 0; }, function () { fails++; }).then(function () {
+      step();
+      return caches.open('erettsegi-assets').then(function (c) {
+        var q = fs.slice();
+        function next() {
+          var f = q.shift(); if (!f) return Promise.resolve();
+          var u = new URL(f[0], location.href).href;
+          return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (r.status === 200) return c.put(u, r); fails++; }); }).catch(function () { fails++; }).then(function () { step(); return next(); });
+        }
+        return Promise.all([next(), next(), next(), next()]);
+      });
+    }).then(function () {
+      busy = ''; bar.hidden = true;
+      return refresh().then(function () { msg = fails ? fails + ' fájl nem töltődött le (nincs internet?). Próbáld újra a gombbal.' : ''; draw(); });
+    }).catch(function () { busy = ''; bar.hidden = true; msg = 'A letöltés megszakadt. Próbáld újra.'; draw(); });
   }
   draw();
-  document.addEventListener('pwa:change', function (e) { if (e.detail === 'installed') installed = true; checkCore().then(count).then(draw); });
+  document.addEventListener('pwa:change', function (e) { if (e.detail === 'installed') installed = true; refresh().then(draw); });
   if (swOk) {
-    navigator.serviceWorker.addEventListener('controllerchange', function () { checkCore().then(draw); });
-    fetch('offline-assets.json').then(function (r) { return r.json(); }).then(function (j) { if (j && Array.isArray(j.files)) list = j; return checkCore().then(count); }).then(draw).catch(function () { draw(); });
+    navigator.serviceWorker.addEventListener('controllerchange', function () { refresh().then(draw); });
+    fetch('offline-assets.json').then(function (r) { return r.json(); }).then(function (j) { if (j && Array.isArray(j.files)) list = j; return refresh(); }).then(draw).catch(function () { draw(); });
   }
 })();
 </script>

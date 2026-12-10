@@ -1,7 +1,8 @@
 // Közös oldal: a magyar és a töri (középszint) és az emelt matek tanulóoldal egy címen.
 // Kimenet: build/combined/index.html (közös kezdőoldal) + magyar/ + tori/ + matek/ (a három kész oldal, egymásra mutató linkekkel),
-// valamint a telepíthető app (PWA) fájljai: manifest.webmanifest, sw.js (offline működés), icons/, offline-assets.json.
-// Használat: node scripts/build.mjs && (cd ../tori-erettsegi && python3 scripts/build.py) && node scripts/build-combined.mjs [töri dist/site mappa]
+// shared/ (a közös ERS-modul egyetlen, tartalomhash-es példánya), valamint a telepíthető app (PWA) fájljai:
+// manifest.webmanifest, sw.js (offline működés tantárgyanként), icons/, offline-assets.json.
+// Használat: node scripts/build.mjs && node scripts/build-matek.mjs && (cd ../tori-erettsegi && python3 scripts/build.py) && node scripts/build-combined.mjs [töri dist/site mappa]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,16 +13,41 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => path.join(ROOT, ...a);
 const MSITE = P('build/site');
 const TSITE = path.resolve(process.argv[2] || path.join(ROOT, '..', 'tori-erettsegi', 'dist', 'site'));
-const ESITE = P('matek'); // az emelt matek oldal: egyetlen kész HTML + assets/erettsegi (img, pdf); lásd matek/README.md
+const ESITE = P('build/matek'); // az emelt matek oldal: scripts/build-matek.mjs kimenete (index.html + js/ + assets/erettsegi); lásd matek/README.md
 const OUT = P('build/combined');
-for (const [d, how] of [[MSITE, 'node scripts/build.mjs'], [TSITE, 'python3 scripts/build.py (a töri tárolóban)'], [ESITE, 'a matek/ mappa a tárolóban']]) {
+for (const [d, how] of [[MSITE, 'node scripts/build.mjs'], [TSITE, 'python3 scripts/build.py (a töri tárolóban)'], [ESITE, 'node scripts/build-matek.mjs']]) {
   if (!fs.existsSync(path.join(d, 'index.html'))) { console.error(`Hiányzik: ${d}/index.html – előbb futtasd: ${how}`); process.exit(1); }
 }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(MSITE, path.join(OUT, 'magyar'), { recursive: true });
 fs.cpSync(TSITE, path.join(OUT, 'tori'), { recursive: true });
-fs.cpSync(ESITE, path.join(OUT, 'matek'), { recursive: true, filter: (f) => !/README\.md$/.test(f) });
+fs.cpSync(ESITE, path.join(OUT, 'matek'), { recursive: true });
+
+// ---------- Közös modul (ERS): egyetlen példány ----------
+// A töri tároló src/shared/ mappája a magyar tároló shared/ mappájának másolata; eltérésnél a build leáll (nincs elágazó változat).
+const ERS_SRC = { js: fs.readFileSync(P('shared/ers-core.js'), 'utf8'), css: fs.readFileSync(P('shared/ers-core.css'), 'utf8') };
+const TROOT = path.resolve(TSITE, '..', '..');
+for (const ext of ['js', 'css']) {
+  const tf = path.join(TROOT, 'src', 'shared', 'ers-core.' + ext);
+  if (fs.existsSync(tf) && fs.readFileSync(tf, 'utf8') !== ERS_SRC[ext]) throw new Error(`A közös modul két példánya eltér: ${tf} ≠ shared/ers-core.${ext} – másold át: cp shared/ers-core.* ../tori-erettsegi/src/shared/`);
+}
+const sha10 = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 10);
+const ERS_FILES = { js: `shared/ers-core.${sha10(ERS_SRC.js)}.js`, css: `shared/ers-core.${sha10(ERS_SRC.css)}.css` };
+fs.mkdirSync(path.join(OUT, 'shared'), { recursive: true });
+fs.writeFileSync(path.join(OUT, ERS_FILES.js), ERS_SRC.js); fs.writeFileSync(path.join(OUT, ERS_FILES.css), ERS_SRC.css);
+// a tantárgyi lapokba ágyazott példány helyére hivatkozás (gyorsítótárazható; a sorrend és a szinkron futás megmarad)
+const externERS = (file) => {
+  const f = path.join(OUT, file); let html = fs.readFileSync(f, 'utf8');
+  const mc = html.match(/<style id="ers-css">([\s\S]*?)<\/style>/), mj = html.match(/<script id="ers-js">([\s\S]*?)<\/script>/);
+  if (!mc || !mj) throw new Error('Nincs beágyazott közös modul: ' + file);
+  if (mc[1] !== ERS_SRC.css || mj[1].replace(/<\\\/script/gi, '</script') !== ERS_SRC.js) throw new Error('A lapba ágyazott közös modul eltér a shared/ forrástól: ' + file + ' (futtasd újra a tantárgy buildjét)');
+  html = html.replace(mc[0], () => `<link rel="stylesheet" href="../${ERS_FILES.css}">`).replace(mj[0], () => `<script src="../${ERS_FILES.js}"></script>`);
+  fs.writeFileSync(f, html);
+};
+externERS('magyar/index.html');
+externERS('tori/index.html');
+if (fs.readFileSync(path.join(OUT, 'matek/index.html'), 'utf8').includes('id="ers-js"')) externERS('matek/index.html');
 
 // a három oldal közös módba kapcsolása: a többi tantárgy és a kezdőoldal ugyanazon a címen
 // (sibling: a régi, kéttantárgyas változat kedvéért marad; subjects: mindhárom tantárgy a váltóhoz, menühöz, lábléchez)
@@ -53,24 +79,32 @@ inject('tori/index.html', '../magyar/index.html');
 inject('matek/index.html', '../magyar/index.html');
 
 // a kezdőoldal adatai a két oldal beágyazott adataiból
-const appData = (f) => JSON.parse(fs.readFileSync(f, 'utf8').match(/<script[^>]*id="app-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
-const MD = appData(path.join(MSITE, 'index.html'));
-const TD = appData(path.join(TSITE, 'index.html'));
+// a lap a kis core adatot tartalmazza; a tananyag a data/tanulas.<hash>.json darabban van
+const appData = (site) => {
+  const html = fs.readFileSync(path.join(site, 'index.html'), 'utf8');
+  const d = JSON.parse(html.match(/<script[^>]*id="app-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
+  const m = html.match(/<script[^>]*id="app-chunks"[^>]*>([\s\S]*?)<\/script>/);
+  if (m) { const urls = JSON.parse(m[1]); Object.assign(d, JSON.parse(fs.readFileSync(path.join(site, urls.tanulas), 'utf8'))); }
+  return d;
+};
+const MD = appData(MSITE);
+const TD = appData(TSITE);
 const mLessons = Object.fromEntries(MD.lessons.map(l => [l.id, l.title]));
 const tLessons = Object.fromEntries(TD.leckek.map(l => [l.id, l.cim]));
-// matek: az adatok window.* globálisokban vannak (TOPICS, LESSONS, EXAMS…) – az adatszkripteket elszigetelt környezetben futtatjuk
-const EHTML = fs.readFileSync(path.join(ESITE, 'index.html'), 'utf8');
+// matek: az adatok window.* globálisokban vannak (TOPICS, LESSONS, EXAMS…) – a forrás (matek/src) adatszkriptjeit elszigetelt környezetben futtatjuk
 const ED = (() => {
-  const cut = EHTML.indexOf('Emelt matek tanulóoldal – egyoldalas alkalmazás');
-  if (cut < 0) throw new Error('matek/index.html: nem található a fő alkalmazás');
+  const SRC = P('matek/src'), parts = JSON.parse(fs.readFileSync(path.join(SRC, 'parts.json'), 'utf8'));
   const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
-  for (const m of EHTML.slice(0, cut).matchAll(/<script>([\s\S]*?)<\/script>/g)) {
-    if (m[1].includes('ERETTSEGI_SWITCH')) continue; // a közös keret szkriptje a DOM-hoz nyúl
-    vm.runInContext(m[1], ctx, { timeout: 10000 });
+  let exam = null;
+  for (const p of parts) {
+    if (p.tag !== 'script') continue;
+    const body = fs.readFileSync(path.join(SRC, 'parts', p.file), 'utf8');
+    if (body.includes('Emelt matek tanulóoldal – egyoldalas alkalmazás')) { exam = (body.match(/const EXAM_DEFAULT = "(\d{4}-\d{2}-\d{2})"/) || [])[1]; break; }
+    if (body.includes('ERETTSEGI_SWITCH') || p.group === 'boot') continue; // a közös keret és a téma-szkript a DOM-hoz nyúl
+    vm.runInContext(body, ctx, { timeout: 10000, filename: p.file });
   }
-  for (const k of ['TOPICS', 'LESSONS', 'EXAMS']) if (!Array.isArray(ctx[k]) || !ctx[k].length) throw new Error('matek/index.html: hiányzó adat ' + k);
-  const exam = (EHTML.match(/const EXAM_DEFAULT = "(\d{4}-\d{2}-\d{2})"/) || [])[1];
-  if (!exam) throw new Error('matek/index.html: nincs EXAM_DEFAULT');
+  for (const k of ['TOPICS', 'LESSONS', 'EXAMS']) if (!Array.isArray(ctx[k]) || !ctx[k].length) throw new Error('matek/src: hiányzó adat ' + k);
+  if (!exam) throw new Error('matek/src: nincs EXAM_DEFAULT');
   return { topics: ctx.TOPICS, lessons: ctx.LESSONS, exams: ctx.EXAMS, exam };
 })();
 const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
@@ -131,22 +165,35 @@ const manifest = {
   ]
 };
 fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest, null, 1));
-// offline fájllista: a képek és PDF-ek tartalomhash-sel (a service worker ebből tudja, mi változott)
+// Offline: a közös oldal fájljai telepítéskor; a tantárgyak fájljai (lap, adatdarabok, betűk, szkriptek) csak a megnyitott tantárgyakból;
+// a képek és PDF-ek megnyitáskor vagy a kezdőoldal tantárgyankénti letöltés gombjával. Minden fájl tartalomhash-sel (a service worker ebből tudja, mi változott).
 const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
 const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
-const CORE = ['index.html', 'magyar/index.html', 'tori/index.html', 'matek/index.html', 'manifest.webmanifest', 'offline-assets.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
-const ASSETS = {}, files = [];
+const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const APP_FILE = /^(magyar|tori|matek)\/(index\.html|data\/[^/]+\.json|fonts\/[^/]+\.woff2|js\/[^/]+\.(js|css))$/;
+const APPS = { magyar: [], tori: [], matek: [] }, appBytes = { magyar: 0, tori: 0, matek: 0 };
+const FILES = {}, ASSETS = {}, files = [];
 for (const rel of walk(OUT).sort()) {
-  if (CORE.includes(rel) || rel === 'sw.js' || !/^(magyar|tori|matek)\//.test(rel)) continue;
+  if (rel === 'sw.js' || rel === 'offline-assets.json') continue;
+  if (PORTAL.includes(rel)) { FILES[rel] = sha(fs.readFileSync(path.join(OUT, rel))); continue; }
+  if (!/^(magyar|tori|matek)\//.test(rel)) continue;
+  const buf = fs.readFileSync(path.join(OUT, rel)), subj = rel.split('/')[0];
+  if (APP_FILE.test(rel)) { FILES[rel] = sha(buf); APPS[subj].push(rel); appBytes[subj] += buf.length; continue; }
   if (/\.html?$/.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
-  const buf = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
+  ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
 }
-fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files }));
-const VERSION = sha(Buffer.concat(CORE.map(f => fs.readFileSync(path.join(OUT, f))).concat(Buffer.from(JSON.stringify(ASSETS)))));
+for (const k of Object.keys(APPS)) if (!APPS[k].includes(k + '/index.html')) throw new Error('Hiányzó tantárgyi lap: ' + k);
+fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files, apps: Object.fromEntries(Object.keys(APPS).map(k => [k, { files: APPS[k].length, bytes: appBytes[k] }])) }));
+FILES['offline-assets.json'] = sha(fs.readFileSync(path.join(OUT, 'offline-assets.json')));
+const VERSION = sha(Buffer.from(JSON.stringify([FILES, ASSETS])));
 const sw = fs.readFileSync(P('portal/sw.js'), 'utf8');
-for (const k of ['/*__VERSION__*/', '/*__CORE__*/[]', '/*__ASSETS__*/{}']) if (!sw.includes(k)) throw new Error('portal/sw.js: hiányzó helyőrző ' + k);
-fs.writeFileSync(path.join(OUT, 'sw.js'), sw.replace('/*__VERSION__*/', VERSION).replace('/*__CORE__*/[]', () => JSON.stringify(CORE)).replace('/*__ASSETS__*/{}', () => JSON.stringify(ASSETS)));
-console.log(`PWA: sw.js ${VERSION}, ${CORE.length} alapfájl (${(CORE.reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1048576).toFixed(1)} MB), ${files.length} kép/PDF offline csomagban (${(files.reduce((a, f) => a + f[1], 0) / 1048576).toFixed(1)} MB)`);
+const PH = { '/*__VERSION__*/': VERSION, '/*__PORTAL__*/[]': JSON.stringify(PORTAL), '/*__APPS__*/{}': JSON.stringify(APPS), '/*__FILES__*/{}': JSON.stringify(FILES), '/*__ASSETS__*/{}': JSON.stringify(ASSETS) };
+let swOut = sw;
+for (const [k, v] of Object.entries(PH)) { if (!sw.includes(k)) throw new Error('portal/sw.js: hiányzó helyőrző ' + k); swOut = swOut.replace(k, () => v); }
+fs.writeFileSync(path.join(OUT, 'sw.js'), swOut);
+const MB = (n) => (n / 1048576).toFixed(1) + ' MB';
+console.log(`PWA: sw.js ${VERSION}; telepítéskor ${PORTAL.length} fájl (${MB(PORTAL.reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0))}); tantárgyanként megnyitáskor: ` +
+  Object.keys(APPS).map(k => `${k} ${APPS[k].length} fájl (${MB(appBytes[k])})`).join(', ') + `; ${files.length} kép/PDF igény szerint (${MB(files.reduce((a, f) => a + f[1], 0))})`);
 
 const count = (d) => { let n = 0; for (const e of fs.readdirSync(d, { withFileTypes: true })) n += e.isDirectory() ? count(path.join(d, e.name)) : 1; return n; };
-console.log(`build/combined: ${count(OUT)} fájl (kezdőoldal + magyar/ + tori/ + matek/); töri forrás: ${TSITE}`);
+console.log(`build/combined: ${count(OUT)} fájl (kezdőoldal + shared/ + magyar/ + tori/ + matek/); töri forrás: ${TSITE}`);

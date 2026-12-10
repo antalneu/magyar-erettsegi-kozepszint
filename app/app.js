@@ -3,9 +3,36 @@
 'use strict';
 
 /* ---------- Adatok ---------- */
-var D;
-try { D = JSON.parse(document.getElementById('app-data').textContent); }
-catch (e) { document.getElementById('main').innerHTML = '<h1>Hiba</h1><p>Az oldal adatai sérültek, nem tölthetők be.</p>'; return; }
+/* A lap egy kis „core” adatot kap (app-data); a tananyag indításkor, a hivatalos feladatok szövege és megoldása,
+   a versek elemzése és a szóbeli tételek kidolgozása az első használatkor töltődik (ERS.data, data/<darab>.<hash>.json).
+   Az egyfájlos, internet nélküli változatban minden darab a lapba van ágyazva. */
+function fatal(msg) {
+  var m = document.getElementById('main'); m.removeAttribute('aria-busy');
+  m.innerHTML = '<h1>Hiba</h1><p>' + msg + '</p><p><button type="button" class="btn" onclick="location.reload()">Újratöltés</button></p>';
+}
+var D0;
+try { D0 = JSON.parse(document.getElementById('app-data').textContent); }
+catch (e) { fatal('Az oldal adatai sérültek, nem tölthetők be.'); return; }
+if (!window.ERS || !ERS.data) { fatal('Az oldal közös modulja (ERS) hiányzik. Frissítsd az oldalt.'); return; }
+/* Darab beolvasztása: a feladat- és tételobjektumok ugyanazok maradnak (OT, OFF.tasks ezekre mutat), csak kiegészülnek. */
+function mergeChunk(name, obj) {
+  if (name === 'tanulas') { D0.lessons = obj.lessons; D0.cards = obj.cards; D0.glossary = obj.glossary; }
+  else if (name === 'official') (D0.official.tasks || []).forEach(function (t) { if (obj[t.id]) Object.assign(t, obj[t.id]); });
+  else if (name === 'elemzes') D0.analyses = obj;
+  else if (name === 'oral') ['nyelv', 'irodalom'].forEach(function (k) { (D0.oral[k] || []).forEach(function (o) { var x = obj[k + ':' + o.n]; if (x) Object.assign(o, x); }); });
+}
+ERS.data.init(mergeChunk);
+document.getElementById('main').setAttribute('aria-busy', 'true');
+ERS.data.need(['tanulas']).then(function () { boot(D0); }, function (e) {
+  fatal(location.protocol === 'file:' ? 'A tananyag külön fájlban van, ami fájlként megnyitva nem tölthető be. Használd az egyfájlos, internet nélküli változatot (erettsegi-kozep-offline.html).'
+    : 'A tananyag nem töltődött be (' + String(e && e.message || 'hálózati hiba').replace(/[<>&]/g, '') + '). Ellenőrizd az internetkapcsolatot, majd töltsd újra az oldalt.');
+});
+/* Darab-igény a nézetekben: ha még nincs betöltve, a render() betölti, majd újrarajzol. */
+function needData(names) { var e = new Error('betöltés'); e.needData = names; return e; }
+function requireData(names) { var miss = names.filter(function (n) { return !ERS.data.has(n); }); if (miss.length) throw needData(miss); }
+
+function boot(D) {
+document.getElementById('main').removeAttribute('aria-busy');
 function EMB() { return window.__EMBED__ || null; } // egyfájlos változatban: beágyazott képek/PDF-ek (lustán töltődik)
 
 var PREFIX = 'mner1:';
@@ -676,9 +703,12 @@ function render() {
     var res = fn(r.parts.slice(1), r.q);
     html = res.html; title = res.title;
   } catch (e) {
-    if (!e || !e.notFound) { try { console.warn(e); } catch (x) {} }
-    html = errorPage(e && e.notFound ? e.message : 'Váratlan hiba történt az oldal megjelenítésekor.');
-    title = 'Hiba';
+    if (e && e.needData) { html = '<div class="ers-loading" role="status"><span class="ers-spin" aria-hidden="true"></span> Betöltés…</div>'; title = 'Betöltés'; loadThenRender(e.needData); }
+    else {
+      if (!e || !e.notFound) { try { console.warn(e); } catch (x) {} }
+      html = errorPage(e && e.notFound ? e.message : 'Váratlan hiba történt az oldal megjelenítésekor.');
+      title = 'Hiba';
+    }
   }
   main.innerHTML = html + footer();
   document.title = title + ' – Magyar érettségi (középszint)';
@@ -706,6 +736,23 @@ function render() {
   setupReveal();
 }
 var afterRender = null;
+/* Hiányzó adatrész: betöltés jelzéssel (aria-busy), majd ugyanarra a címre újrarajzolás (fókusz a címre);
+   hálózati hibánál üzenet és „Újra” gomb. A már betöltött részek internet nélkül is működnek. */
+function loadThenRender(names) {
+  var at = location.hash, main = $('#main');
+  main.setAttribute('aria-busy', 'true');
+  ERS.data.need(names).then(function () {
+    main.removeAttribute('aria-busy');
+    if (location.hash === at) { lastRoute = '\u0000'; render(); }
+  }, function (err) {
+    main.removeAttribute('aria-busy');
+    if (location.hash !== at) return;
+    main.innerHTML = '<h1 tabindex="-1">Ez a rész most nem tölthető be</h1><p>' + (navigator.onLine === false ? 'Nincs internetkapcsolat, és ez a rész még nincs elmentve a böngészőben.' : 'A szükséges adatfájl nem érkezett meg (' + esc(err && err.message || 'hálózati hiba') + ').') +
+      ' A már megnyitott részek internet nélkül is működnek.</p><div class="btnrow"><button type="button" class="btn" id="need-retry">Újra</button><a class="btn ghost" href="#/">Kezdőlap</a></div>';
+    $('#need-retry').addEventListener('click', function () { render(); });
+    $('#need-retry').focus();
+  });
+}
 /* Görgetésre előtűnő szakaszok (csak ha a mozgás engedélyezett; alapállapotban minden látszik) */
 var REVEAL_IO = null;
 function setupReveal() {
@@ -1899,6 +1946,7 @@ function offRow(t) {
 var FILTER_OPEN = false;
 var PTS_FILTERS = { '1': [1, 1], '2': [2, 2], '3': [3, 3], '4-6': [4, 6], '7+': [7, 999] };
 function viewErettsegi(p, q) {
+  requireData(['official']);   /* feladatszöveg, megoldás, képek */
   if (p.length) return viewOffTask(p[0]);
   var notice = '', f = { era: q.era || '', topic: q.topic || '', lesson: q.lesson || '', set: q.set || '', part: q.part || '', status: q.status || '', pts: q.pts || '', q: q.q || '', csop: q.csop === 'sor' || q.csop === 'tipus' ? q.csop : '', szk: q.szk || '' };
   var ERA = M(); (D.eras || []).forEach(function (e) { ERA[e.id] = e; });
@@ -2079,6 +2127,7 @@ function whyAdvice(t, why) {
 
 /* ---------- Szóbeli ---------- */
 function viewSzobeli(p, q) {
+  requireData(['oral']);   /* tételek kidolgozása */
   var O = D.oral || { nyelv: [], irodalom: [] };
   if (p.length) {
     var kind = p[0], arr = (kind === 'nyelv' || kind === 'irodalom') ? O[kind] : null;
@@ -2291,6 +2340,7 @@ function wkCheck(w, S, an) {
 }
 /* egy mű elemzése: a lecke felépítésével, számozott fejezetekben */
 function viewWork(id) {
+  requireData(['elemzes']);   /* versek részletes elemzése */
   var w = has(W, id) ? W[id] : null; if (!w) throw nf('Nincs ilyen mű az adatbázisban.');
   var a = A[w.author], an = analysisOf(w.id), sp = noteSplit(workNote(w.id), w.keys), ft = workText(w.id), ch = charsOf(w.id);
   var ls = (w.lessons || []).filter(function (x) { return has(L, x); }), wes = essaysFor({ work: w.id }), wwc = mhWords('w-' + w.id), wk = fgKind(w);
@@ -2504,6 +2554,7 @@ var MUHELY = [
 ];
 function wordCount(t) { return String(t || '').trim().split(/\s+/).filter(Boolean).length; }
 function viewMuhely(q) {
+  requireData(['official']);   /* a hivatalos feladat utasítása */
   allEssays(); mhMigrate(); q = q || {};
   var want = null;
   if (q.feladat && has(OT, q.feladat) && OT[q.feladat].part === 'II') want = 't-' + q.feladat.toLowerCase();   // „Megírom a műhelyben” a feladatoldalról
@@ -2723,6 +2774,7 @@ function viewFgGuide(k) {
   return { title: G.cim, html: '<div class="hlx fg-hl">' + h + '</div>' };
 }
 function viewMinta(id) {
+  requireData(['official']);   /* a hivatalos feladat utasítása */
   var e = ESSID[id]; if (!e) throw nf('Nincs ilyen mintadolgozat.');
   var G = FG.guides[e.tipus] || { cim: 'Fogalmazás' }, t = e.task && OT[e.task], on = mkOn();
   var h = fgCrumbs('<a href="#/gyakorlas/fogalmazas/' + esc(e.tipus) + '">' + esc(G.cim) + '</a>');
@@ -2963,7 +3015,7 @@ function buildIndex() {
   D.topics.forEach(function (t) { IDX.push({ t: 'Témakör', tid: t.id, title: t.title, href: '#/tananyag/tema/' + t.id, s: norm(t.title + ' ' + (t.intro || '')), w: 3, tp: areaTitle(t.area) }); });
   (D.authors || []).forEach(function (a) { var l0 = (a.lessons || []).filter(function (x) { return has(L, x); })[0]; IDX.push({ t: 'Szerző', aid: a.id, title: a.name, href: '#/szerzok/' + a.id, s: norm(a.name + ' ' + (a.summary || '')), w: 3, tp: l0 ? L[l0].title : '' }); });
   (D.works || []).forEach(function (w) { IDX.push({ t: 'Mű', wid: w.id, title: w.title + (A[w.author] ? ' (' + A[w.author].name + ')' : ''), href: '#/szerzok/mu/' + w.id, s: norm(w.title + ' ' + (A[w.author] ? A[w.author].name : '') + ' ' + w.genre + ' ' + w.theme), w: 3, tp: w.genre || '' }); });
-  OFF.tasks.forEach(function (t) { IDX.push({ t: 'Érettségi feladat', title: t.title, href: '#/erettsegi/' + t.id, s: norm(t.title + ' ' + t.searchText), w: 1, tp: (SETS[t.set] || {}).label || '' }); });
+  OFF.tasks.forEach(function (t) { IDX.push({ t: 'Érettségi feladat', title: t.title, href: '#/erettsegi/' + t.id, s: norm(t.title + ' ' + (t.searchText || '')), w: 1, tp: (SETS[t.set] || {}).label || '' }); });
   ['nyelv', 'irodalom'].forEach(function (k) { ((D.oral || {})[k] || []).forEach(function (o) { IDX.push({ t: 'Szóbeli tétel', title: o.n + '. ' + o.title, href: '#/szobeli/' + k + '/' + o.n, s: norm(o.title + ' ' + (o.outline || []).join(' ')), w: 2, tp: k === 'nyelv' ? 'Magyar nyelv' : 'Irodalom' }); }); });
   allEssays().forEach(function (e) { IDX.push({ t: 'Mintadolgozat', title: fgPlain(e.cim), href: '#/gyakorlas/fogalmazas/minta/' + e.id, s: norm(fgPlain(e.cim) + ' ' + (e.works || []).map(function (x) { var w = W[x]; return w ? w.title + ' ' + (A[w.author] ? A[w.author].name : '') : ''; }).join(' ') + ' ' + (FG.guides[e.tipus] || {}).cim + ' mintadolgozat fogalmazas'), w: 2, tp: (FG.guides[e.tipus] || {}).cim || '' }); });
   FG_ORDER.forEach(function (k) { var G = FG.guides[k]; IDX.push({ t: 'Útmutató', title: G.cim + ': hogyan írd meg?', href: '#/gyakorlas/fogalmazas/' + k, s: norm(G.cim + ' ' + G.alcim + ' ' + G.rovid + ' fogalmazas utmutato hogyan irjak'), w: 3, tp: G.alcim }); });
@@ -2978,7 +3030,12 @@ function searchIdx(qq, limit) {
 }
 /* Élő keresés (fejléc + mobil panel) */
 var sugState = { list: null, input: null, items: [], sel: -1 };
+var sugLoading = false;
 function renderSuggest(input, box) {
+  if (!sugLoading && !ERS.data.ready(['official', 'oral'])) {
+    sugLoading = true;
+    ERS.data.need(['official', 'oral']).then(function () { IDX = null; if (sugState.input === input && input.value.trim()) renderSuggest(input, box); }, function () { sugLoading = false; });
+  }
   var q = input.value, res = searchIdx(q, 8);
   sugState = { list: box, input: input, items: res, sel: -1 };
   if (!q.trim()) { box.innerHTML = ''; box.hidden = box.id === 'topsuggest'; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
@@ -3031,6 +3088,7 @@ function searchTopicCard(res) {
   return '<div class="card topic-card"><p class="small muted">' + sub + '</p><h2>' + esc(it.title) + '</h2><div class="btnrow">' + b.join('') + '</div></div>';
 }
 function viewKereses(p, q) {
+  requireData(['official', 'oral']);   /* a kereső a feladatok és tételvázlatok szövegében is keres */
   var qq = q.q || '', words = norm(qq).split(' ').filter(Boolean);
   var h = '<h1>Keresés</h1><p class="lead">Leckék, fogalmak, szerzők, művek, érettségi feladatok, mintadolgozatok és szóbeli tételek között.</p><form id="searchform" class="card" role="search"><div class="field"><label for="s-q">Keresett szó (ékezet nélkül is működik)</label><input type="search" id="s-q" name="q" value="' + esc(qq) + '" autocomplete="off"></div><div class="btnrow"><button class="btn" type="submit">Keresés</button></div></form>';
   if (!words.length) return { title: 'Keresés', html: h + '<p class="muted">Írj be egy szót, például: „metafora”, „Petofi”, „ervelés”.</p>' };
@@ -3289,4 +3347,5 @@ window.addEventListener('hashchange', render);
 window.__onEmbed = function () { if (parseHash().parts[0] === 'erettsegi') render(); };
 window.addEventListener('error', function (e) { try { toast('Hiba történt. Ha az oldal nem működik, töltsd újra.'); } catch (x) {} });
 render();
+} /* boot */
 })();

@@ -17,6 +17,10 @@ const F = m => { fails.push(m); }, N = m => notes.push(m);
 // adat a route-listához
 const html = fs.readFileSync(path.join(SITE, 'index.html'), 'utf8');
 const D = JSON.parse(html.match(/<script type="application\/json" id="app-data">([\s\S]*?)<\/script>/)[1]);
+// a lap csak a core adatot tartalmazza; a tananyag külön darab (data/tanulas.<hash>.json)
+const CHUNKS = JSON.parse(html.match(/<script type="application\/json" id="app-chunks">([\s\S]*?)<\/script>/)[1]);
+Object.assign(D, JSON.parse(fs.readFileSync(path.join(SITE, CHUNKS.tanulas), 'utf8')));
+{ const off = JSON.parse(fs.readFileSync(path.join(SITE, CHUNKS.official), 'utf8')); D.official.tasks.forEach(t => Object.assign(t, off[t.id] || {})); }
 const L0 = D.lessons.slice().sort((a, b) => a.order - b.order)[0];
 const T0 = D.official.tasks.find(t => t.points > 0) || D.official.tasks[0];
 const base = ['#/', '#/tananyag', '#/tananyag?terulet=nyelv', '#/tananyag/tema/ir-t1', '#/tananyag/tema/ny-t4', '#/tananyag/korszakok', '#/gyakorlas/kartyak?tema=ir-t1', '#/tananyag/ny-stilus', `#/tananyag/${L0.id}`, `#/tananyag/${L0.id}/onellenorzes`, '#/gyakorlas', '#/gyakorlas/kartyak', '#/gyakorlas/diagnozis', '#/gyakorlas/kviz', '#/gyakorlas/onertekeles',

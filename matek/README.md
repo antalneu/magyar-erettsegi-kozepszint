@@ -1,6 +1,16 @@
 # Emelt szintű matematika – a közös oldal matek része
 
-Egyetlen kész HTML-oldal (`index.html`) a hozzá tartozó képekkel és PDF-ekkel (`assets/erettsegi/img`, `assets/erettsegi/pdf`). Külön build nem kell hozzá; a `scripts/build-combined.mjs` másolja a közös oldal `matek/` mappájába.
+A forrás a `src/` mappában van, a kész oldalt a `scripts/build-matek.mjs` állítja elő a `build/matek/` mappába (a képek és PDF-ek: `assets/erettsegi/img`, `assets/erettsegi/pdf`). A `scripts/build-combined.mjs` innen másolja a közös oldal `matek/` mappájába.
+
+## Forrás és build
+
+- `src/shell.html`: a lap váza; a `<!--@part NN-név-->` helyőrzők helyére kerülnek a részek.
+- `src/parts.json`: a részek sorrendje (`file`), a blokk fajtája (`tag`: `script` vagy `style`) és a csoport (`group`): `boot`, `css`, `katex-css`, `katex-js`, `data`, `exams`, `app`.
+- `src/parts/*.js|css`: a részek. A fontosabbak: `07–40` adatok (leckék, bővítések, javítások), `41–55` hivatalos feladatsorok és megoldások, `58-visuals.js` (interaktív ábrák), `59-frame.js` (közös keret), `60-mtables.js`, `61-concept-plus.js`, `62-lenyeg.js`, `63-app.js` (az alkalmazás).
+- `node scripts/build-matek.mjs`: a `katex-css`, `katex-js`, `data`, `exams` és `app` csoport külön, tartalomhash-es fájlba kerül (`build/matek/js/<csoport>.<hash>.js|css`, `<script defer>`), így a böngésző és a service worker külön gyorsítótárazza, és új kiadásnál csak a megváltozott fájl töltődik le újra. A sorrend a lapon megmarad (a `defer` szkriptek a dokumentum sorrendjében futnak).
+- `node scripts/build-matek.mjs --inline`: minden a lapba ágyazva, egyetlen fájl (internet nélkül, fájlként is megnyitható).
+
+A korábbi, a scratchpadon kívül tartott patch-szkriptek (`matek_lx.py`, `lenyeg.js`, `fogalom_plus.js`, `tablak.js`, `viz_plus.js`) eredménye már benne van a `src/parts/` fájlokban; ezeket közvetlenül kell szerkeszteni.
 
 ## Tartalom
 
@@ -11,7 +21,7 @@ Egyetlen kész HTML-oldal (`index.html`) a hozzá tartozó képekkel és PDF-ekk
 
 ## Adatok és tárolás
 
-- Az adatok `window.*` globálisokban vannak a lap `<script>` blokkjaiban: `TOPICS`, `REQS`, `LESSONS`, `ENRICH`, `FIX`, `EXAMS`, `EXAM_SOL`, `EXAM_PAGES`, `VISUALS` és mások. A képletszedést a beágyazott KaTeX végzi (`window.MathRender`). A betű (Geist, SIL OFL 1.1; latin és latin-ext részhalmaz) a lapba van ágyazva, így hálózat nélkül is működik.
+- Az adatok `window.*` globálisokban vannak a lap `<script>` blokkjaiban: `TOPICS`, `REQS`, `LESSONS`, `ENRICH`, `FIX`, `EXAMS`, `EXAM_SOL`, `EXAM_PAGES`, `VISUALS` és mások. A képletszedést a beágyazott KaTeX végzi (`window.MathRender`). A betű (Geist, SIL OFL 1.1; latin és latin-ext részhalmaz) a lapba van ágyazva (`src/parts/01-fonts-geist.css`).
 - A haladás a böngészőben tárolódik, `emm.` előtaggal: `status`, `steps`, `laststep`, `prob`, `cards`, `run`, `lastlesson`, `ftab`, `plan`, `xprob`, `ch` (leckénként az elolvasott fejezetek), `quick` (a felidéző kérdésekre adott „tudtam/nem tudtam”), `hl` (kikapcsolt kiemelési kategóriák), `theme`. A közös kezdőoldal az `emm.status`, `emm.steps` és `emm.lastlesson` kulcsokból számolja a matek haladását. Egy lecke akkor kész, ha mind a 7 lépés megvan, vagy az állapota „Gyakorlom” vagy „Tudom”.
 
 ## A lecke felépítése

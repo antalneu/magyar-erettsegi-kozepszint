@@ -1,0 +1,322 @@
+[
+ {
+  "file": "00-theme-boot.js",
+  "tag": "script",
+  "group": "boot"
+ },
+ {
+  "file": "01-fonts-geist.css",
+  "tag": "style",
+  "group": "css"
+ },
+ {
+  "file": "02-katex.css",
+  "tag": "style",
+  "group": "katex-css"
+ },
+ {
+  "file": "03-layout.css",
+  "tag": "style",
+  "group": "css"
+ },
+ {
+  "file": "04-weights.css",
+  "tag": "style",
+  "group": "css"
+ },
+ {
+  "file": "05-lx.css",
+  "tag": "style",
+  "group": "css"
+ },
+ {
+  "file": "06-katex.js",
+  "tag": "script",
+  "group": "katex-js"
+ },
+ {
+  "file": "07-reqs.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "08-lessons-init.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "09-lessons-1.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "10-lessons-2.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "11-lessons-3.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "12-lessons-4.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "13-lessons-5.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "14-lessons-6.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "15-lessons-7.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "16-enrich-init.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "17-enrich-1.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "18-enrich-2.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "19-enrich-3.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "20-enrich-4.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "21-enrich-5.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "22-enrich-6.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "23-enrich-7.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "24-enrich-8.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "25-enrich-9.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "26-enrich-10.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "27-enrich-11.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "28-enrich-12.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "29-enrich-13.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "30-enrich-14.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "31-cardinfo.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "32-fejbol.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "33-oral.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "34-fix-init.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "35-fix-1.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "36-fix-2.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "37-fix-3.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "38-fix-4.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "39-fix-5.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "40-answers.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "41-exams-init.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "42-exam-24maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "43-exam-24okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "44-exam-25maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "45-exam-25okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "46-exam-26maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "47-exam-26okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "48-sol-24maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "49-sol-24okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "50-sol-25maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "51-sol-25okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "52-sol-26maj.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "53-sol-26okt.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "54-exam-pages.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "55-exam-figures.js",
+  "tag": "script",
+  "group": "exams"
+ },
+ {
+  "file": "56-speech.js",
+  "tag": "script",
+  "group": "app"
+ },
+ {
+  "file": "57-math-render.js",
+  "tag": "script",
+  "group": "app"
+ },
+ {
+  "file": "58-visuals.js",
+  "tag": "script",
+  "group": "app"
+ },
+ {
+  "file": "59-frame.js",
+  "tag": "script",
+  "group": "app"
+ },
+ {
+  "file": "60-mtables.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "61-concept-plus.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "62-lenyeg.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
+  "file": "63-app.js",
+  "tag": "script",
+  "group": "app"
+ }
+]

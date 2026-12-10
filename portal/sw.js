@@ -1,34 +1,99 @@
-/* Érettségi – offline működés (service worker). A scripts/build-combined.mjs tölti ki a három helyőrzőt:
-   VERSION: a kiadás azonosítója; CORE: az alkalmazás fájljai (telepítéskor mind letöltődik);
+/* Érettségi – offline működés (service worker). A scripts/build-combined.mjs tölti ki a helyőrzőket:
+   VERSION: a kiadás azonosítója;
+   PORTAL: a közös oldal fájljai (kezdőoldal, közös modul, ikonok) – telepítéskor mind letöltődik;
+   APPS: tantárgy → a tantárgy saját fájljai (lap, adatdarabok, betűk, szkriptek) – csak akkor töltődnek le,
+         ha a tantárgyat megnyitották (a lap {warm: 'tori'} üzenetet küld), vagy a kezdőoldalon letöltötték;
+   FILES: útvonal → tartalomhash (PORTAL + APPS); új kiadásnál csak a megváltozott fájlok jönnek újra, és csak a használt tantárgyakból;
    ASSETS: képek és PDF-ek (útvonal → tartalomhash), ezek megnyitáskor vagy az „offline csomag” letöltésekor kerülnek a tárba. */
 'use strict';
 var VERSION = '/*__VERSION__*/';
-var CORE = /*__CORE__*/[];
+var PORTAL = /*__PORTAL__*/[];
+var APPS = /*__APPS__*/{};
+var FILES = /*__FILES__*/{};
 var ASSETS = /*__ASSETS__*/{};
-var CORE_CACHE = 'erettsegi-core-' + VERSION, ASSET_CACHE = 'erettsegi-assets';
+var FILE_CACHE = 'erettsegi-files-' + VERSION, ASSET_CACHE = 'erettsegi-assets', META_CACHE = 'erettsegi-meta';
 var BASE = new URL('./', self.location).href, BASEPATH = new URL(BASE).pathname;
 var abs = function (p) { return new URL(p, BASE).href; };
+var json = function (o) { return new Response(JSON.stringify(o), { headers: { 'content-type': 'application/json' } }); };
+
+/* melyik tantárgyakat használja ez az eszköz (ezek frissülnek kiadáskor) */
+function getWarm() {
+  return caches.open(META_CACHE).then(function (c) { return c.match(abs('__warm__.json')); })
+    .then(function (r) { return r ? r.json() : []; }).then(function (a) { return Array.isArray(a) ? a.filter(function (s) { return APPS[s]; }) : []; }).catch(function () { return []; });
+}
+function addWarm(s) {
+  return getWarm().then(function (a) { if (a.indexOf(s) < 0) a.push(s); return caches.open(META_CACHE).then(function (c) { return c.put(abs('__warm__.json'), json(a)); }); });
+}
+/* az előző kiadás tára: ami azóta nem változott, onnan másolódik (nincs újra letöltés) */
+async function prevCache() {
+  var keys = (await caches.keys()).filter(function (k) { return k.indexOf('erettsegi-files-') === 0 && k !== FILE_CACHE; });
+  for (var i = keys.length - 1; i >= 0; i--) {
+    var c = await caches.open(keys[i]), r = await c.match(abs('__files__.json'));
+    if (r) { try { return { cache: c, files: await r.json() }; } catch (e) {} }
+  }
+  return null;
+}
+/* fájlok a kiadás tárába: ami már bent van, marad; ami az előzőben változatlan, átmásolódik; a többi letöltődik */
+async function fill(paths, strict) {
+  var c = await caches.open(FILE_CACHE), prev = await prevCache(), q = paths.slice(), fails = 0;
+  await c.put(abs('__files__.json'), json(FILES));
+  async function one(p) {
+    var u = abs(p);
+    if (await c.match(u)) return;
+    if (prev && prev.files[p] === FILES[p]) { var hit = await prev.cache.match(u); if (hit) { await c.put(u, hit); return; } }
+    var res = await fetch(new Request(u, { cache: 'reload', credentials: 'same-origin' }));
+    if (res.status !== 200) throw new Error(p + ': HTTP ' + res.status);
+    await c.put(u, res);
+  }
+  async function worker() { var p; while ((p = q.shift())) { try { await one(p); } catch (e) { if (strict) throw e; fails++; } } }
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  return fails;
+}
+async function status() {
+  var c = await caches.open(FILE_CACHE), got = {};
+  (await c.keys()).forEach(function (r) { got[r.url] = 1; });
+  var apps = {};
+  Object.keys(APPS).forEach(function (s) { apps[s] = { have: APPS[s].filter(function (p) { return got[abs(p)]; }).length, total: APPS[s].length }; });
+  return { version: VERSION, warm: await getWarm(), apps: apps, portal: PORTAL.every(function (p) { return got[abs(p)]; }) };
+}
 
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(CORE_CACHE).then(function (c) { return c.addAll(CORE.map(function (p) { return new Request(abs(p), { cache: 'reload' }); })); }));
+  e.waitUntil(getWarm().then(function (warm) {
+    var want = PORTAL.slice();
+    warm.forEach(function (s) { APPS[s].forEach(function (p) { if (want.indexOf(p) < 0) want.push(p); }); });
+    return fill(want, true);
+  }));
 });
 
 self.addEventListener('activate', function (e) {
   e.waitUntil((async function () {
     var keys = await caches.keys();
-    await Promise.all(keys.filter(function (k) { return k.indexOf('erettsegi-core-') === 0 && k !== CORE_CACHE; }).map(function (k) { return caches.delete(k); }));
+    /* régi kiadások tára (és a korábbi, mindent előtöltő változat tára) */
+    await Promise.all(keys.filter(function (k) { return (k.indexOf('erettsegi-files-') === 0 && k !== FILE_CACHE) || k.indexOf('erettsegi-core-') === 0; }).map(function (k) { return caches.delete(k); }));
     /* képek, PDF-ek: ami megváltozott vagy kikerült a kiadásból, az törlődik a tárból */
     var c = await caches.open(ASSET_CACHE), meta = abs('__assets__.json'), old = {};
     try { var r = await c.match(meta); if (r) old = await r.json(); } catch (er) { old = {}; }
     var stale = Object.keys(old).filter(function (p) { return old[p] !== ASSETS[p]; });
     (await c.keys()).forEach(function (req) { var p = req.url.indexOf(BASE) === 0 ? decodeURI(req.url.slice(BASE.length)) : ''; if (p && p !== '__assets__.json' && !ASSETS[p] && stale.indexOf(p) < 0) stale.push(p); });
     await Promise.all(stale.map(function (p) { return c.delete(abs(p)); }));
-    await c.put(meta, new Response(JSON.stringify(ASSETS), { headers: { 'content-type': 'application/json' } }));
+    await c.put(meta, json(ASSETS));
     await self.clients.claim();
   })());
 });
 
-self.addEventListener('message', function (e) { if (e.data === 'skipWaiting') self.skipWaiting(); });
+self.addEventListener('message', function (e) {
+  var d = e.data, port = e.ports && e.ports[0];
+  var reply = function (o) { if (port) port.postMessage(o); };
+  if (d === 'skipWaiting') { self.skipWaiting(); return; }
+  if (!d || typeof d !== 'object') return;
+  if (d.warm && APPS[d.warm]) {
+    /* a tantárgy megnyitva (vagy a kezdőoldalon letöltve): a teljes tantárgy internet nélkül is elérhető lesz */
+    e.waitUntil(addWarm(d.warm).then(function () { return fill(APPS[d.warm], false); })
+      .then(function (fails) { return status().then(function (st) { st.fails = fails; reply(st); }); }, function (err) { reply({ error: String(err && err.message || err) }); }));
+  } else if (d.status) {
+    e.waitUntil(status().then(reply, function () { reply({ error: 'status' }); }));
+  }
+});
 
 self.addEventListener('fetch', function (e) {
   var req = e.request;
@@ -46,11 +111,14 @@ self.addEventListener('fetch', function (e) {
     }));
     return;
   }
-  if (req.mode === 'navigate' || CORE.indexOf(path) >= 0) {
-    /* az alkalmazás fájljai: mindig a telepített kiadásból (azonnal és internet nélkül is betölt); az új kiadás a háttérben érkezik */
-    e.respondWith(caches.open(CORE_CACHE).then(function (c) {
+  if (req.mode === 'navigate' || FILES[path]) {
+    /* az alkalmazás fájljai: a telepített kiadásból (azonnal és internet nélkül is betölt); ami még nincs a tárban, letöltődik és eltevődik */
+    e.respondWith(caches.open(FILE_CACHE).then(function (c) {
       return c.match(abs(path)).then(function (hit) {
-        return hit || fetch(req).catch(function () { return req.mode === 'navigate' ? c.match(abs('index.html')) : Response.error(); });
+        return hit || fetch(req).then(function (res) {
+          if (res.status === 200 && FILES[path] && !res.redirected) c.put(abs(path), res.clone());
+          return res;
+        }).catch(function () { return req.mode === 'navigate' ? c.match(abs('index.html')).then(function (r) { return r || Response.error(); }) : Response.error(); });
       });
     }));
   }

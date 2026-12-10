@@ -1,5 +1,6 @@
 // A telepíthető app (PWA) próbája a közös oldalon: alútvonalon kiszolgálva (mint a GitHub Pages), service worker,
-// telepíthetőség (Chrome), internet nélküli betöltés, offline csomag, frissítés-értesítés, beágyazott mód, iPhone-útmutató.
+// telepíthetőség (Chrome), tantárgyankénti előtöltés (csak a megnyitott tantárgy), internet nélküli betöltés, tantárgyi offline csomag,
+// frissítés-értesítés (csak a megváltozott fájlok jönnek újra), beágyazott mód, iPhone-útmutató.
 // Használat: node scripts/build-combined.mjs && node scripts/check-pwa.mjs [--shots]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,13 +13,14 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'build/combined'), SUB = '/magyar-erettsegi-kozepszint/', SHOTS = process.argv.includes('--shots') ? path.join(ROOT, 'build/pwa-shots') : '';
 if (!fs.existsSync(path.join(SITE, 'sw.js'))) { console.error('Hiányzik a build/combined/sw.js – előbb: node scripts/build-combined.mjs'); process.exit(1); }
 if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.pdf': 'application/pdf' };
-let swOverride = null;
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.pdf': 'application/pdf' };
+let swOverride = null, hits = [];
 const srv = http.createServer((req, res) => {
   const u = decodeURIComponent(req.url.split('?')[0]);
   if (u === '/frame.html') { res.writeHead(200, { 'content-type': TYPES['.html'] }); return res.end(`<!doctype html><iframe src="${SUB}index.html" style="width:400px;height:3000px;border:0"></iframe>`); }
   if (!u.startsWith(SUB)) { res.writeHead(404); return res.end(); }
   let rel = u.slice(SUB.length); if (rel === '' || rel.endsWith('/')) rel += 'index.html';
+  hits.push(rel);
   if (rel === 'sw.js' && swOverride) { res.writeHead(200, { 'content-type': TYPES['.js'], 'cache-control': 'no-cache' }); return res.end(swOverride); }
   const f = path.join(SITE, rel);
   if (!f.startsWith(SITE)) { res.writeHead(403); return res.end(); }
@@ -39,42 +41,58 @@ try {
   ok(inst.installabilityErrors.length === 0, 'Chrome szerint telepíthető ' + JSON.stringify(inst.installabilityErrors));
   const man = await cdp.send('Page.getAppManifest');
   ok(man.errors.length === 0 && /manifest\.webmanifest$/.test(man.url), 'a manifest hibátlan ' + JSON.stringify(man.errors));
-  const core = await pg.evaluate(async () => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-core-')); return k ? (await (await caches.open(k)).keys()).length : 0; });
-  ok(core === 12, `mind a 12 alapfájl a tárban (${core})`);
-  await pg.waitForFunction(() => /Kész/.test(document.getElementById('app-status').textContent), null, { timeout: 15000 });
-  ok(true, 'a kezdőoldal „Offline: Kész” állapotot mutat');
+  const cached = () => pg.evaluate(async () => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); if (!k) return null; const base = new URL('./', navigator.serviceWorker.controller.scriptURL).href; return { k, files: (await (await caches.open(k)).keys()).map(r => decodeURI(r.url.replace(base, ''))) }; });
+  const SUBS = ['magyar', 'tori', 'matek'];
+  let c0 = await cached();
+  ok(c0 && c0.files.filter(f => f !== '__files__.json').length === 11 && !c0.files.some(f => /^(magyar|tori|matek)\//.test(f)), `telepítéskor csak a kezdőoldal 11 fájlja töltődik le, tantárgy nem (${c0 && c0.files.length})`);
+  // tantárgy megnyitása: csak annak a fájljai kerülnek a tárba
+  const apps = JSON.parse(fs.readFileSync(path.join(SITE, 'sw.js'), 'utf8').match(/var APPS = (\{.*?\});/)[1]);
+  await pg.goto(base + 'tori/index.html#/'); await pg.waitForSelector('main h1');
+  await pg.waitForFunction(async (n) => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); return (await (await caches.open(k)).keys()).filter(r => /\/tori\//.test(r.url)).length >= n; }, apps.tori.length, { timeout: 60000, polling: 500 });
+  c0 = await cached();
+  ok(apps.tori.every(f => c0.files.includes(f)) && !c0.files.some(f => /^(magyar|matek)\//.test(f)), `a töri megnyitása után a töri ${apps.tori.length} fájlja a tárban, a többi tantárgyé nem`);
+  await pg.goto(base); await pg.waitForFunction(() => /Történelem offline.*Kész|Történelem offline.*tananyag kész/.test(document.getElementById('app-status').textContent), null, { timeout: 15000 });
+  ok(/Magyar offline.*nincs letöltve/i.test(await pg.textContent('#app-status')), 'a kezdőoldal tantárgyanként mutatja az offline állapotot');
   if (SHOTS) await pg.locator('#app').screenshot({ path: path.join(SHOTS, 'telepites-asztali.png') });
   // a kezdőoldal a szóbeli összegzést is mutatja
   await pg.evaluate(() => localStorage.setItem('erettsegi:gy:tori', JSON.stringify({ v: 1, ts: Date.now(), n: 20, ok: 4, mid: 3, no: 2, none: 11, top: [] })));
   await pg.reload(); await pg.waitForSelector('#subjects .subj.t .gyl');
   ok(/4\s*megy/.test(await pg.textContent('#subjects .subj.t .gyl')) && /20 tétel megy/.test(await pg.textContent('#progress')), 'a kezdőoldalon látszik a töri szóbeli összegzése');
-  // offline csomag
-  const n = await pg.evaluate(async () => (await (await fetch('offline-assets.json')).json()).files.length);
-  await pg.click('#app-dl');
-  await pg.waitForFunction(k => !document.getElementById('app-dl') && new RegExp(k + ' / ' + k + ' fájl a').test(document.getElementById('app-status').textContent), n, { timeout: 240000 });
-  ok(true, `az offline csomag (${n} kép/PDF) letöltődött`);
+  ok(await pg.evaluate(() => [...document.querySelectorAll('dl.spec > div')].every(d => [...d.children].every(c => c.tagName === 'DT' || c.tagName === 'DD'))), 'a <dl> sorai csak dt/dd elemeket tartalmaznak');
+  // tantárgyi offline csomag a kezdőoldalról (magyar: tananyag + képek, feladatlapok)
+  const mAssets = await pg.evaluate(async () => (await (await fetch('offline-assets.json')).json()).files.filter(f => f[0].startsWith('magyar/')).length);
+  await pg.waitForSelector('#app-act [data-dl="magyar"]'); await pg.click('#app-act [data-dl="magyar"]');
+  await pg.waitForFunction(() => !document.querySelector('#app-act [data-dl="magyar"]') && /Magyar offline\s*Kész/.test(document.getElementById('app-status').textContent), null, { timeout: 240000 });
+  ok(true, `a magyar offline csomag (${apps.magyar.length} fájl + ${mAssets} kép/PDF) letöltődött`);
+  await pg.goto(base + 'matek/index.html#/'); await pg.waitForSelector('main h1');
+  await pg.waitForFunction(async (n) => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); return (await (await caches.open(k)).keys()).filter(r => /\/matek\//.test(r.url)).length >= n; }, apps.matek.length, { timeout: 60000, polling: 500 });
   // internet nélkül
   await ctx.setOffline(true);
-  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {
+  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'magyar/index.html#/erettsegi', 'main h1', 'magyar érettségi feladatok (lusta darab)'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel (lusta darab)'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'tori/index.html#/terkepek/trianon', '.map-figure svg', 'töri térkép (lusta darab)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {
     let good = true; try { await pg.goto(u); await pg.waitForSelector(sel, { timeout: 15000 }); } catch (e) { good = false; }
     ok(good, 'internet nélkül betölt: ' + what);
   }
-  const img = await pg.evaluate(async () => { const j = await (await fetch('../offline-assets.json')).json(); const f = j.files.find(x => /\.webp$/.test(x[0])), g = j.files.find(x => /\.pdf$/.test(x[0])); const r1 = await fetch('../' + f[0]), r2 = await fetch('../' + g[0]); return [r1.status, r2.status, (await r1.blob()).size === f[1]]; });
+  const img = await pg.evaluate(async () => { const j = await (await fetch('../offline-assets.json')).json(); const f = j.files.find(x => /^magyar\/.*\.webp$/.test(x[0])), g = j.files.find(x => /^magyar\/.*\.pdf$/.test(x[0])); const r1 = await fetch('../' + f[0]), r2 = await fetch('../' + g[0]); return [r1.status, r2.status, (await r1.blob()).size === f[1]]; });
   ok(img[0] === 200 && img[1] === 200 && img[2], 'internet nélkül: kép és PDF a tárból ' + JSON.stringify(img));
   await pg.goto(base + 'tori/index.html#/szobeli'); await pg.waitForSelector('main .gy-map');
   await ctx.setOffline(false);
-  // frissítés: új sw.js a szerveren → értesítés → Frissítés → az új változat vezérel
+  // frissítés: új sw.js a szerveren → értesítés → Frissítés → az új változat vezérel; a változatlan fájlok nem töltődnek le újra
   swOverride = fs.readFileSync(path.join(SITE, 'sw.js'), 'utf8').replace(/var VERSION = '[^']+'/, "var VERSION = 'teszt-uj'");
+  hits = [];
   await pg.evaluate(() => window.__PWA.reg.update());
   await pg.waitForSelector('#pwa-upd', { timeout: 30000 });
   ok(true, 'új változatnál megjelenik az értesítés');
+  const refetched = hits.filter(h => h !== 'sw.js');
+  ok(refetched.length === 0, `frissítéskor a változatlan fájlok nem jöttek le újra (${refetched.length}: ${refetched.slice(0, 4).join(', ')})`);
   if (SHOTS) await pg.locator('#pwa-upd').screenshot({ path: path.join(SHOTS, 'frissites.png') });
   await Promise.all([pg.waitForNavigation({ timeout: 30000 }), pg.click('#pwa-upd button')]);
   await pg.waitForSelector('main h1');
   const keys = await pg.evaluate(() => caches.keys());
-  ok(keys.includes('erettsegi-core-teszt-uj') && keys.filter(k => k.startsWith('erettsegi-core-')).length === 1, 'frissítés után csak az új alapcsomag marad ' + JSON.stringify(keys));
-  const left = await pg.evaluate(async () => (await (await caches.open('erettsegi-assets')).keys()).length);
-  ok(left === n + 1, `a változatlan képek/PDF-ek a frissítés után is megmaradtak (${left - 1})`);
+  ok(keys.includes('erettsegi-files-teszt-uj') && keys.filter(k => k.startsWith('erettsegi-files-')).length === 1, 'frissítés után csak az új kiadás tára marad ' + JSON.stringify(keys));
+  const c1 = await cached();
+  ok(SUBS.every(k => apps[k].every(f => c1.files.includes(f))), 'az új kiadás tárában mindhárom használt tantárgy fájljai megvannak');
+  const left = await pg.evaluate(async () => (await (await caches.open('erettsegi-assets')).keys()).filter(r => /\/magyar\//.test(r.url)).length);
+  ok(left === mAssets, `a változatlan képek/PDF-ek a frissítés után is megmaradtak (${left})`);
   ok(!errs.filter(e => !/ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e)).length, 'nincs JS-hiba ' + errs.slice(0, 3).join(' | '));
   await ctx.close();
   // beágyazva (pl. előnézet keretben): nincs „Előkészítés…”, a webcímre mutat

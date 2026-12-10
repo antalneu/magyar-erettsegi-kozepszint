@@ -1,0 +1,73 @@
+
+/* Válaszmondatok a közepes és nehéz feladatok teljes megoldásához (a tanári felülvizsgálat 2. észrevétele):
+   ahol a megoldás amúgy teljes, csak a szöveges válasz hiányzott, a megoldás végére kerül egy „Válasz:” mondat.
+   Kulcs: a feladat végleges sorszáma; a megoldás szövege nem változik, csak kiegészül. */
+(function () {
+const R = String.raw;
+const ans = (id, i, text) => { const f = window.FIX[id] = window.FIX[id] || {}; f.p = f.p || {}; f.p[i] = Object.assign(f.p[i] || {}, { ans: text }); };
+ans("halmazok", 1, R`10 tanuló nem tanul egyik nyelvet sem.`);
+ans("halmazok", 2, R`a két oldal ugyanazokat a tartományokat tartalmazza, tehát $\overline{A\cap B}=\overline A\cup\overline B$.`);
+ans("halmazok", 3, R`$P\in H$, $Q\notin H$, $R\notin H$.`);
+ans("halmazok", 5, R`67 szám nem osztható sem 4-gyel, sem 6-tal.`);
+ans("szamossag", 1, R`a 3-mal osztva 1 maradékot adó pozitív egészek halmaza megszámlálhatóan végtelen.`);
+ans("szamossag", 3, R`a negatív egészek halmaza megszámlálhatóan végtelen.`);
+ans("logika", 1, R`„Az osztály minden diákjának van legalább egy nem ötös dolgozata.”`);
+ans("logika", 2, R`az $x\in A\Rightarrow x\in B$ állítás igaz, a megfordítása hamis.`);
+ans("logika", 4, R`a tagadás: „Van olyan valós $x$, amelyre $x^2\le0$.” – ez igaz, tehát az eredeti állítás hamis.`);
+ans("bizonyitas", 1, R`$n^3-n$ minden pozitív egész $n$-re osztható 6-tal.`);
+ans("bizonyitas", 2, R`a 30 fős osztályban van legalább 3 tanuló, aki ugyanabban a hónapban született.`);
+ans("bizonyitas", 4, R`az 5 pont között mindig van kettő, amelyek távolsága legfeljebb $\sqrt2$.`);
+ans("kombinatorika", 2, R`156 ilyen szám képezhető.`);
+ans("kombinatorika", 4, R`$43\,200$-féleképpen állhatnak sorba.`);
+ans("binomialis-tetel", 3, R`$x^4$ együtthatója $112$.`);
+ans("grafok", 4, R`a fában 2 harmadfokú pont van.`);
+ans("oszthatosag", 1, R`csak a 4 állhat az $x$ helyén (a szám 5244).`);
+ans("oszthatosag", 3, R`$n$-nek 30 pozitív osztója van, ezek közül 6 négyzetszám.`);
+ans("szamrendszerek", 3, R`$6543_7-2666_7=3544_7$ (10-esben $2334-1028=1306$).`);
+ans("szamhalmazok", 3, R`a megoldáshalmaz a $]-1;5[$ nyílt intervallum.`);
+ans("hatvany-gyok", 4, R`a kifejezés értéke $2^{19/2}$.`);
+ans("algebrai-kifejezesek", 3, R`a kifejezés értéke 1, ha $a\ne0$, $a\ne b$ és $a\ne-b$.`);
+ans("egyenlet-alapok", 3, R`a megoldások $x=2$ és $x=-1$.`);
+ans("linearis", 1, R`$m=-4$ esetén nincs megoldása a rendszernek ($m=4$-re végtelen sok van).`);
+ans("linearis", 3, R`$p\ne3$ esetén $x=p+3$; $p=3$ esetén minden valós szám megoldás.`);
+ans("masodfoku", 1, R`az első rendszer megoldásai $(3;4)$ és $(4;3)$, a másodiké $(4;3)$ és $(-3;-4)$.`);
+ans("masodfoku", 3, R`például $2x^2-x-6=0$.`);
+ans("magasabb-gyokos", 4, R`a megoldások $x=4$ és $x=1$.`);
+ans("exp-log-egyenletek", 1, R`az autó értéke a 7. év végén lesz először 3 millió Ft alatt.`);
+ans("trig-egyenletek", 3, R`a $[0;2\pi]$ intervallumon a megoldások $\frac{5\pi}6$ és $\frac{7\pi}6$.`);
+ans("egyenlotlensegek", 4, R`$x\le5$, azaz $x\in\,]-\infty;5]$.`);
+ans("alapfuggvenyek", 3, R`az egyenlet egyetlen megoldása $x=1$.`);
+ans("transzformaciok", 3, R`a zérushelyek $x=1$ és $x=3$, a minimum $-1$ az $x=2$ helyen.`);
+ans("fuggveny-jellemzes", 3, R`$f$ páratlan, és minden valós $x$-re $|f(x)|\le\frac12$.`);
+ans("szamtani-mertani", 3, R`a 100 a sorozat 36. tagja, az első 36 tag összege 1710.`);
+ans("vegtelen-sor", 3, R`$0{,}\dot4\dot5=\frac5{11}$.`);
+ans("penzugy", 3, R`évenkénti jóváírással 12 év alatt duplázódik meg az összeg.`);
+ans("hatarertek", 3, R`a határérték a végtelenben 2; az aszimptoták $y=2$, $x=0$ és $x=1$.`);
+ans("derivalt", 1, R`$f'(x)=-\sin2x$, $g'(x)=\frac1{\cos^2x}$.`);
+ans("derivalt", 3, R`(a) $f'(x)=6x(x^2+1)^2$; (b) $g'(x)=\frac32\sqrt x$.`);
+ans("fuggvenyvizsgalat", 3, R`az érintő az $(1;4)$ és a $(3;0)$ pontban vízszintes; $(1;4)$ helyi maximum, $(3;0)$ helyi minimum.`);
+ans("integral", 3, R`$F(x)=2x^3-2x^2+5$.`);
+ans("terelemek", 3, R`az oldallap és az alaplap hajlásszöge kb. $41{,}41^\circ$.`);
+ans("ponthalmazok", 3, R`a ponthalmaz félkörgyűrű, területe $4\pi\approx12{,}57$ területegység.`);
+ans("egybevagosag", 3, R`az origó körüli $+90^\circ$-os forgatás.`);
+ans("hasonlosag", 3, R`a nagyobbik test térfogata $540\ \text{cm}^3$.`);
+ans("haromszogek", 3, R`a befogók 15 cm és 20 cm, a magasság 12 cm, a terület $150\ \text{cm}^2$.`);
+ans("negyszog-sokszog", 3, R`a sokszög 13 oldalú, egy külső szöge kb. $27{,}69^\circ$.`);
+ans("kor-geometria", 1, R`a háromszög szögei $30^\circ$, $60^\circ$ és $90^\circ$.`);
+ans("kor-geometria", 3, R`a közös külső érintőszakasz $4\sqrt6\approx9{,}80$ cm, a közös belső 6 cm hosszú.`);
+ans("vektorok", 3, R`a negyedik csúcs $D(3;6)$, és az átlók felezőpontja közös, $(4{,}5;4{,}5)$.`);
+ans("szogfuggvenyek", 3, R`$\sin\alpha=\frac2{\sqrt5}\approx0{,}894$, $\cos\alpha=\frac1{\sqrt5}\approx0{,}447$, $\sin2\alpha=\frac45$.`);
+ans("sin-cos-tetel", 3, R`a két hajó kb. $24{,}59$ km-re lesz egymástól.`);
+ans("koord-pont-egyenes", 1, R`a keresett egyenes $2x+y=2$; a két egyenes metszéspontja $M(0{,}8;0{,}4)$, és $P$ távolsága az $AB$ egyenestől $\frac9{\sqrt5}\approx4{,}02$.`);
+ans("koord-pont-egyenes", 2, R`a háromszög magasságpontja $M(2;2)$.`);
+ans("koord-pont-egyenes", 4, R`$a=-6$ esetén párhuzamosak, $a=\frac23$ esetén merőlegesek.`);
+ans("koord-kor-parabola", 3, R`a kör egyenlete $(x-1)^2+(y-5)^2=25$.`);
+ans("terulet", 3, R`a közbezárt szög $30^\circ$ vagy $150^\circ$.`);
+ans("terfogat", 3, R`az alapkör sugara 3 cm, a magasság $6\sqrt2\approx8{,}49$ cm, a térfogat $18\sqrt2\,\pi\approx79{,}97\ \text{cm}^3$.`);
+ans("stat-abrazolas", 1, R`minimum 4, alsó kvartilis $7{,}5$, medián 15, felső kvartilis 21, maximum 42.`);
+ans("stat-abrazolas", 3, R`minimum 2, alsó kvartilis $3{,}5$, medián $5{,}5$, felső kvartilis 8, maximum 12; az interkvartilis terjedelem $4{,}5$.`);
+ans("stat-mutatok", 3, R`az új tanuló 5-ös jegyet hozott.`);
+ans("valoszinuseg", 4, R`a kör eltalálásának valószínűsége $\frac{16\pi}{100}\approx0{,}503$.`);
+ans("eloszlasok", 3, R`a legalább 6 jó válasz valószínűsége $\frac{277}{65\,536}\approx0{,}0042$; tippeléssel átlagosan 2 jó válasz várható.`);
+})();
+
