@@ -225,14 +225,16 @@ summary::after{transition:transform .32s var(--ease)}
     <p class="app-note" id="app-note"></p>
   </div></section>
   <section class="split" aria-labelledby="exh"><div class="split-l"><h2 id="exh">Vizsgák</h2><p>A 2026/2027. tanév rendje szerinti időpontok.</p></div><div class="split-r"><dl class="spec" id="exams"></dl></div></section>
-  <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindhárom tantárgy haladása ebben a böngészőben tárolódik; mentést a tantárgyak Haladás oldalán készíthetsz.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
+  <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindhárom tantárgy haladása ebben a böngészőben tárolódik. Lent egyetlen fájlba mentheted mindet.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
+  <section class="split" aria-labelledby="bkh" id="mentes"><div class="split-l"><h2 id="bkh">Mentés és visszaállítás</h2><p>Egy mentőfájl mindhárom tantárgy haladásával, az ismétlési ütemezéssel és a beállításokkal. Másik böngészőben vagy eszközön innen töltheted vissza.</p></div><div class="split-r"><div id="ers-bk"><p class="app-note">A mentéshez szükséges rész nem töltődött be. Frissítsd az oldalt; internet nélkül a tantárgyak Haladás oldalán is menthetsz.</p></div></div></section>
   <section class="split" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">
     <details><summary>Hogyan váltok a tantárgyak között?</summary><p>A tantárgyak kezdőlapján fent található kapcsolóval, a menüben vagy a láblécben a többi tantárgy linkjével. A fejléc „érettségi” feliratára kattintva visszajutsz ide.</p></details>
-    <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben, tantárgyanként külön. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át.</p></details>
+    <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben. Másik eszközre a fenti „Mentés és visszaállítás” résszel viheted át: egy fájl mindhárom tantárgyat tartalmazza. Felhős szinkron nincs, mert az oldal fiók és szerver nélkül működik; a fájlt te tárolod, ahol szeretnéd.</p></details>
     <details><summary>Honnan valók a hivatalos feladatok?</summary><p>Az Oktatási Hivatal legutóbbi írásbeli feladatsoraiból (magyarból és történelemből középszintű, matekból emelt szintű), eredeti feladatlapokkal és javítási-értékelési útmutatókkal, hivatkozással.</p></details>
   </div></section>
 </main>
 <footer><nav aria-label="Lábléc"><a href="magyar/index.html">Magyar nyelv és irodalom</a><a href="tori/index.html">Történelem</a><a href="matek/index.html">Matematika (emelt szint)</a></nav><p>Érettségi felkészítő: magyar és történelem középszinten, matematika emelt szinten. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.</p><p id="built"></p></footer>
+<!--ERS-->
 <script type="application/json" id="site-data">/*__DATA__*/</script>
 <script>
 (function () {
@@ -281,6 +283,8 @@ summary::after{transition:transform .32s var(--ease)}
   document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><dd class="sp">' + (l != null && l >= 0 ? l + ' nap' : '') + '</dd></div>'; }).join('');
   document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><dd class="sp">' + pct(s.done, s.d.total) + '%</dd></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><dd class="sp">' + pct(s.gy.ok, s.gy.n) + '%</dd></div>' : ''); }).join('');
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
+  /* közös mentés és visszaállítás (ERS.backup): letöltés, ellenőrzött visszatöltés tantárgyanként, emlékeztető */
+  if (window.ERS && ERS.backup) { ERS.backup.panel(document.getElementById('ers-bk')); ERS.backup.reminder(); }
 })();
 /* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben).
    Tantárgyanként: a service worker csak a megnyitott tantárgyak fájljait teszi el; itt egyenként előre is letölthetők a képekkel és feladatlapokkal együtt. */

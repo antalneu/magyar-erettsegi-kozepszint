@@ -41,12 +41,19 @@ async function fill(paths, strict) {
     var u = abs(p);
     if (await c.match(u)) return;
     if (prev && prev.files[p] === FILES[p]) { var hit = await prev.cache.match(u); if (hit) { await c.put(u, hit); return; } }
-    var res = await fetch(new Request(u, { cache: 'reload', credentials: 'same-origin' }));
-    if (res.status !== 200) throw new Error(p + ': HTTP ' + res.status);
-    await c.put(u, res);
+    /* időkorlát: egy elakadt kérés ne állítsa meg a többit (utána a második kör még egyszer megpróbálja) */
+    var ac = typeof AbortController === 'function' ? new AbortController() : null, tm = ac ? setTimeout(function () { ac.abort(); }, 30000) : 0;
+    try {
+      var res = await fetch(new Request(u, { cache: 'reload', credentials: 'same-origin', signal: ac ? ac.signal : undefined }));
+      if (res.status !== 200) throw new Error(p + ': HTTP ' + res.status);
+      await c.put(u, res);
+    } finally { clearTimeout(tm); }
   }
-  async function worker() { var p; while ((p = q.shift())) { try { await one(p); } catch (e) { if (strict) throw e; fails++; } } }
+  var again = [];
+  async function worker() { var p; while ((p = q.shift())) { try { await one(p); } catch (e) { if (strict) throw e; again.push(p); } } }
   await Promise.all([worker(), worker(), worker(), worker()]);
+  /* ami elsőre nem sikerült (pl. megszakadt kapcsolat), még egyszer, egyenként */
+  for (var i = 0; i < again.length; i++) { try { await one(again[i]); } catch (e) { fails++; } }
   return fails;
 }
 async function status() {

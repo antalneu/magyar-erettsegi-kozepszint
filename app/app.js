@@ -41,7 +41,6 @@ var STEP_NAMES = ['Áttekintés', 'Fogalmak', 'Módszer', 'Kidolgozott példák'
 var STEP_SLUGS = ['attekintes', 'fogalmak', 'modszer', 'peldak', 'hibak', 'osszefoglalas', 'onellenorzes'];
 var LEVELS = { alap: 'Alap', kozepes: 'Közepes', erettsegi: 'Érettségi szint' };
 var PARTS = { 'I-szovegertes': 'I. – Szövegértési-nyelvi', 'I-irodalmi': 'I. – Irodalmi feladatlap', 'II': 'II. – Szövegalkotás' };
-var BOX_DAYS = [0, 1, 3, 7, 14];
 
 function M() { return Object.create(null); }
 function has(o, k) { return o != null && Object.prototype.hasOwnProperty.call(o, k); }
@@ -534,7 +533,7 @@ hlWire(HL_KEY);
 /* ---------- Tárolás ---------- */
 var storageOK = true, memStore = {};
 function lsGet(k) { try { return window.localStorage.getItem(k); } catch (e) { storageOK = false; return memStore[k] || null; } }
-function lsSet(k, v) { try { window.localStorage.setItem(k, v); return true; } catch (e) { storageOK = false; memStore[k] = v; return false; } }
+function lsSet(k, v) { try { window.localStorage.setItem(k, v); if (k === STATE_KEY || k === LEARN_KEY || k === DRAFT_KEY) ERS.touch('m'); return true; } catch (e) { storageOK = false; memStore[k] = v; return false; } }
 (function testStorage() { try { var t = PREFIX + 'test'; localStorage.setItem(t, '1'); localStorage.removeItem(t); } catch (e) { storageOK = false; } })();
 
 function emptyState() { return { v: 1, lessons: {}, tasks: {}, quick: {}, official: {}, cards: {}, rubric: {}, settings: { theme: 'auto', daysPerWeek: 5, howtoHidden: false }, last: null }; }
@@ -623,6 +622,11 @@ var S, startupNotice = '';
   }
 })();
 function save() { if (!lsSet(STATE_KEY, JSON.stringify(S))) showStorageWarning(); }
+/* közös ütemező (ERS.srs): 1, 3, 8, 21, 45 nap, a vizsga dátumához igazítva; a tárolás formátuma változatlan ({ box 1–5, due ms }) */
+function srsOpt() { return { today: ERS.util.today(), exam: ERS.exams.m || D.meta.examDate }; }
+function srsSet(id, r) { S.cards[id] = { box: r.box, due: r.dueMs }; save(); return r; }
+function srsGrade(id, g) { var c = S.cards[id]; return srsSet(id, ERS.srs.next(c && c.box >= 1 ? c : null, g, srsOpt())); }
+var GRADE_BTNS = function (act, cls) { return '<button type="button" class="btn bad' + cls + '" data-act="' + act + '" data-v="0">Nem tudtam</button><button type="button" class="btn secondary' + cls + '" data-act="' + act + '" data-v="1">Bizonytalan</button><button type="button" class="btn ok' + cls + '" data-act="' + act + '" data-v="2">Tudtam</button>'; };
 
 /* ---------- Téma ---------- */
 var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -2459,11 +2463,15 @@ function viewCards(q) {
   var due = dueCards(kind, tema); if (onlyDue) due = due.filter(function (c) { return S.cards[c.id]; });
   var skey = kind + '|' + tema + '|' + onlyDue;
   var counts = [0, 0, 0, 0, 0, 0]; allCards().forEach(function (c) { if (kind && c.kind !== kind) return; if (tema && !(has(L, c.lesson) && L[c.lesson].topic === tema)) return; var s = S.cards[c.id]; if (c.kind === 'kerdes' && !s) return; counts[s ? s.box : 0]++; });
-  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Ismétlőkártyák</h1><p class="lead">Fogalmak, szerző–mű párok, korszakok és a leckékben elrontott kérdések, elosztott ismétléssel (Leitner-módszer).</p><p class="small muted">Ha tudtad a választ, a kártya egy dobozzal feljebb lép, és később jön újra (1., 3., 7., 14. nap). Ha nem tudtad, visszakerül az 1. dobozba.</p>';
+  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Ismétlőkártyák</h1><p class="lead">Fogalmak, szerző–mű párok, korszakok és a leckékben elrontott kérdések, elosztott ismétléssel (Leitner-módszer).</p><p class="small muted">' + esc(ERS.srs.scheduleText(srsOpt().exam)) + '</p>';
   h += '<div class="boxes" aria-label="Dobozok"><div><b>' + counts[0] + '</b>új</div>' + [1, 2, 3, 4, 5].map(function (b) { return '<div><b>' + counts[b] + '</b>' + b + '. doboz</div>'; }).join('') + '</div>';
+  var ovItems = [], tByTitle = {};
+  allCards().forEach(function (c) { var s = S.cards[c.id]; if (!s || (kind && c.kind !== kind)) return; var tp = has(L, c.lesson) && has(T, L[c.lesson].topic) ? T[L[c.lesson].topic] : null; if (tema && (!tp || tp.id !== tema)) return; if (tp) tByTitle[tp.title] = tp.id; ovItems.push({ due: s.due, box: s.box, topic: tp ? tp.title : '' }); });
+  h += ERS.srs.panelHTML(ERS.srs.overview(ovItems), { weakHref: function (t) { return '#/gyakorlas/kartyak?tema=' + encodeURIComponent(tByTitle[t] || '') + (kind ? '&tipus=' + kind : ''); } });
+  if (cardSession && cardSession.last && cardSession.key === skey) h += '<p class="small muted" role="status">' + esc(cardSession.last) + '</p>';
   h += '<form id="cardfilter" class="filters" style="margin-top:12px">' + sel('tipus', 'Kártyatípus', [['', 'Mind'], ['fogalom', 'Fogalmak'], ['szerzo-mu', 'Szerző–mű'], ['korszak', 'Korszakok'], ['kerdes', 'Elrontott kérdések']], kind) + sel('tema', 'Témakör', [['', 'Minden témakör']].concat(D.topics.map(function (t) { return [t.id, t.title]; })), tema) + '</form>';
   if (cardSession && cardSession.done && cardSession.key === skey) {
-    h += '<div class="card roundend" role="status"><h2 style="margin-top:0">Kör vége</h2><p>' + cardSession.total + ' kártyából elsőre <strong>' + cardSession.known + '</strong> ment. Amit nem tudtál, holnap újra előjön.</p><div class="btnrow"><a class="btn" href="#/">Vissza a Mai feladathoz</a><button class="btn ghost" data-act="cardagain">Még egy kör</button></div></div>';
+    h += '<div class="card roundend" role="status"><h2 style="margin-top:0">Kör vége</h2><p>' + cardSession.total + ' kártyából elsőre <strong>' + cardSession.known + '</strong> ment. Amit nem tudtál, a kör végén még egyszer átnézted; holnaptól újra sorra kerül.</p><div class="btnrow"><a class="btn" href="#/">Vissza a Mai feladathoz</a><button class="btn ghost" data-act="cardagain">Még egy kör</button></div></div>';
     return { title: 'Ismétlőkártyák', html: h };
   }
   if (!due.length) { h += '<div class="notice ok">Most nincs esedékes kártya ebben a típusban. Gyere vissza holnap, vagy próbáld ki a <a href="#/gyakorlas/kviz">vegyes kvízt</a>.</div><div class="btnrow"><a class="btn" href="#/">Vissza a Mai feladathoz</a></div>'; return { title: 'Ismétlőkártyák', html: h }; }
@@ -2473,7 +2481,7 @@ function viewCards(q) {
   if (!c) { cardSession = null; return viewCards(q); }
   h += '<p class="muted small">Ebben a körben hátra van: ' + cardSession.queue.length + '</p>';
   h += '<div class="card flash" aria-live="polite"><div class="small muted">' + esc({ fogalom: 'Fogalom', 'szerzo-mu': 'Szerző–mű', korszak: 'Korszak', kerdes: 'Elrontott kérdés' }[c.kind] || '') + ' · ' + refLink(c.lesson) + '</div><div>' + inline(c.front) + '</div>' + (cardSession.shown ? '<div class="back">' + inline(c.back) + '</div>' : '') + '</div>';
-  h += '<div class="btnrow">' + (cardSession.shown ? '<button class="btn ok" data-act="cardans" data-v="1">Tudtam</button><button class="btn bad" data-act="cardans" data-v="0">Nem tudtam</button>' : '<button class="btn" data-act="cardflip">Megfordítás</button>') + '</div>';
+  h += '<div class="btnrow">' + (cardSession.shown ? GRADE_BTNS('cardans', '') : '<button class="btn" data-act="cardflip">Megfordítás</button>') + '</div>';
   return { title: 'Ismétlőkártyák', html: h };
 }
 function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -2895,7 +2903,9 @@ function viewHaladas() {
     h += '<tr><th scope="row"><a href="#/tananyag/tema/' + esc(t.id) + '">' + esc(t.title) + '</a></th><td data-label="Szint"><span class="badge ' + lb[1] + '">' + lb[0] + '</span></td><td data-label="Leckék">' + s.done + '/' + s.n + ' kész' + (function () { var tn = T[t.id].lessons.filter(function (x) { return has(L, x) && lessonStatus(x) === 'tanulom'; }).length; return tn ? ', ' + tn + ' tanulás alatt' : ''; })() + '</td><td data-label="Kérdések">' + (x.mm.qN ? pct(x.mm.qOk, x.mm.qN) + '% helyes (' + x.mm.qOk + '/' + x.mm.qN + ')' : 'még nincs') + '</td><td data-label="Érettségi feladatok">' + (s.oOk + s.oFail ? s.oOk + ' sikerült, ' + s.oFail + ' nem' : 'még nincs') + ' <span class="muted">(' + s.oN + ' van)</span></td></tr>';
   });
   h += '</tbody></table></div>';
-  h += '<h2>Mentés és visszatöltés</h2><div class="card"><p>A haladásod csak ebben a böngészőben van. Ments időnként, és így másik eszközön is folytathatod.</p><div class="btnrow"><button class="btn" data-act="export-file">Mentés JSON-fájlba</button><button class="btn secondary" data-act="export-code">Mentés kódként (másolás)</button></div><p class="small muted">Ha a fájlletöltés nem indul el (például beágyazott nézetben), használd a kódot.</p>';
+  h += '<h2>Mentés és visszatöltés</h2><div class="card"><h3 style="margin-top:0">Közös mentőfájl (mindhárom tantárgy)</h3><div id="ers-bk"></div></div>';
+  afterRender = function () { var bk = $('#ers-bk'); if (bk) ERS.backup.panel(bk); };
+  h += '<h3>Csak a magyar</h3><div class="card"><p>Ha csak ezt a tantárgyat akarod átvinni: a régi formátumú mentés és a másolható kód továbbra is működik.</p><div class="btnrow"><button class="btn" data-act="export-file">Mentés JSON-fájlba</button><button class="btn secondary" data-act="export-code">Mentés kódként (másolás)</button></div><p class="small muted">Ha a fájlletöltés nem indul el (például beágyazott nézetben), használd a kódot.</p>';
   h += '<div class="field"><label for="codebox">Mentési kód</label><textarea id="codebox" spellcheck="false" placeholder="Ide kerül a kód, vagy ide illeszd be a visszatöltéshez"></textarea></div>';
   h += '<div class="btnrow"><button class="btn secondary" data-act="import-code">Visszatöltés kódból</button><input type="file" id="importfile" accept="application/json,.json" class="sr-only" data-act="import-file"><label class="btn secondary" for="importfile" style="cursor:pointer">Visszatöltés fájlból</label></div></div>';
   h += '<h2>Beállítások</h2><div class="card"><div class="btnrow"><button class="btn ghost" data-act="theme">Téma váltása (most: ' + esc({ auto: 'rendszer szerint', light: 'világos', dark: 'sötét' }[S.settings.theme]) + ')</button><button class="btn bad" data-act="reset">Teljes haladás törlése</button></div></div>';
@@ -3175,13 +3185,12 @@ document.addEventListener('click', function (e) {
     case 'lxmap': var mp = el.closest('.lx-map'), op = !mp.classList.contains('open'); mp.classList.toggle('open', op); el.setAttribute('aria-expanded', String(op)); break;
     case 'rcflip':
       var rc = el.closest('.lx-rc'); rc.classList.add('open'); $('.lx-rc-b', rc).hidden = false;
-      $('.lx-rc-a', rc).innerHTML = '<button type="button" class="btn ok small" data-act="rcans" data-v="1">Tudtam</button><button type="button" class="btn bad small" data-act="rcans" data-v="0">Nem tudtam</button>';
-      $('.lx-rc-a .btn', rc).focus(); break;
+      $('.lx-rc-a', rc).innerHTML = GRADE_BTNS('rcans', ' small');
+      $('.lx-rc-a .btn.ok', rc).focus(); break;
     case 'rcans':
-      var rc2 = el.closest('.lx-rc'), cid2 = rc2.getAttribute('data-cid'), kn = el.getAttribute('data-v') === '1', cs2 = S.cards[cid2] || { box: 0, due: 0 };
-      var nb2 = kn ? Math.min(5, Math.max(1, cs2.box || 0) + 1) : 1, dd2 = BOX_DAYS[nb2 - 1];
-      S.cards[cid2] = { box: nb2, due: today0().getTime() + dd2 * 864e5 }; save();
-      $('.lx-rc-a', rc2).innerHTML = '<span class="lx-rc-s" role="status">' + (kn ? 'Tudtad. ' : 'Semmi gond. ') + nb2 + '. doboz, ' + (dd2 === 0 ? 'ma még újra előjön' : dd2 === 1 ? 'holnap jön újra' : dd2 + ' nap múlva jön újra') + '.</span>';
+      var rc2 = el.closest('.lx-rc'), cid2 = rc2.getAttribute('data-cid'), g2 = +el.getAttribute('data-v');
+      var r2 = srsGrade(cid2, g2);
+      $('.lx-rc-a', rc2).innerHTML = '<span class="lx-rc-s" role="status">' + ['Semmi gond. ', 'Rendben, hamarabb előjön. ', 'Tudtad. '][g2] + r2.box + '. doboz, ' + ERS.srs.describe(r2.interval) + '.</span>';
       rc2.setAttribute('tabindex', '-1'); rc2.focus(); break;
     case 'lessondone':
     case 'lstatus':
@@ -3203,7 +3212,7 @@ document.addEventListener('click', function (e) {
       fb.innerHTML = '<p class="notice ' + (ok ? 'ok' : 'bad') + '"><strong>' + (ok ? 'Helyes!' : 'Nem ez a jó válasz. A helyes: „' + esc(rightTxt) + '”.') + '</strong> ' + $('template.explain', fs).innerHTML + '</p>';
       if (fs.getAttribute('data-sq')) {
         var sk = fs.getAttribute('data-key'); LS.sq[sk] = ok; saveLearn();
-        if (!ok) { S.cards['sq:' + sk] = { box: 1, due: today0().getTime() + 864e5 }; save(); fb.insertAdjacentHTML('beforeend', '<p class="small muted">Ez a kérdés holnap újra előjön az ismétlőkártyák között.</p>'); }
+        if (!ok) { srsSet('sq:' + sk, ERS.srs.next(null, 1, srsOpt())); fb.insertAdjacentHTML('beforeend', '<p class="small muted">Ez a kérdés holnap újra előjön az ismétlőkártyák között.</p>'); }
       } else { S.quick[fs.getAttribute('data-key')] = ok; save(); }
       fs.setAttribute('data-res', ok ? '1' : '0');
       var qp = el.closest('#quizpage');
@@ -3241,12 +3250,13 @@ document.addEventListener('click', function (e) {
     case 'timerreset': stopTimer(); TIMER.running = false; TIMER.left = PHASES[TIMER.phase][1]; render(); var tb2 = $('[data-act="timertoggle"]'); if (tb2) tb2.focus(); break;
     case 'timerphase': stopTimer(); TIMER.running = false; TIMER.phase = el.getAttribute('data-v'); TIMER.left = PHASES[TIMER.phase][1]; render(); var pb2 = $('[data-act="timerphase"][data-v="' + TIMER.phase + '"]'); if (pb2) pb2.focus(); break;
     case 'zoom': openLightbox(el.getAttribute('data-src'), $('img', el) && $('img', el).alt); break;
-    case 'cardflip': cardSession.shown = true; render(); var cb = $('[data-act="cardans"]'); if (cb) cb.focus(); break;
+    case 'cardflip': cardSession.shown = true; render(); var cb = $('[data-act="cardans"].ok'); if (cb) cb.focus(); break;
     case 'cardans':
-      var cid = cardSession.queue.shift(), known = el.getAttribute('data-v') === '1', cs = S.cards[cid] || { box: 0, due: 0 };
-      var nb = known ? Math.min(5, Math.max(1, cs.box || 0) + 1) : 1;
-      S.cards[cid] = { box: nb, due: today0().getTime() + BOX_DAYS[nb - 1] * 864e5 }; save();
-      if (!known) { cardSession.queue.push(cid); cardSession.missed[cid] = 1; } else if (!cardSession.missed[cid]) cardSession.known++;
+      var cid = cardSession.queue.shift(), gv = +el.getAttribute('data-v'), again = !!cardSession.missed[cid];
+      /* a kör végi második próbálkozás nem lépteti a kártyát: holnap újra előjön */
+      var rr = again ? srsSet(cid, ERS.srs.next(null, 1, srsOpt())) : srsGrade(cid, gv);
+      if (gv === 0 && !again) { cardSession.queue.push(cid); cardSession.missed[cid] = 1; } else if (gv === 2 && !again) cardSession.known++;
+      cardSession.last = (gv === 2 ? 'Tudtad' : gv === 1 ? 'Bizonytalan voltál' : 'Nem tudtad') + ' – ' + rr.box + '. doboz, ' + (gv === 0 && !again ? 'a kör végén még egyszer előjön' : ERS.srs.describe(rr.interval)) + '.';
       cardSession.shown = false; if (!cardSession.queue.length) cardSession.done = true; render(); if (cardSession && cardSession.done) { var rb = $('.roundend .btn'); if (rb) rb.focus(); } var fl = $('[data-act="cardflip"]'); if (fl) fl.focus(); break;
     case 'newquiz': quizSet = null; render(); break;
     case 'cardagain': cardSession = null; render(); break;
@@ -3346,6 +3356,16 @@ if (!storageOK) showStorageWarning();
 window.addEventListener('hashchange', render);
 window.__onEmbed = function () { if (parseHash().parts[0] === 'erettsegi') render(); };
 window.addEventListener('error', function (e) { try { toast('Hiba történt. Ha az oldal nem működik, töltsd újra.'); } catch (x) {} });
+ERS.setExam('m', ERS.exams.m || D.meta.examDate);
+/* másik fül (pl. a közös Ismétlés) írt: újraolvasás, hogy a következő mentés ne írja felül; az áttekintő oldalak frissülnek */
+ERS.sync.watch([PREFIX], function (k) {
+  if (k === STATE_KEY) { try { var p = JSON.parse(lsGet(STATE_KEY) || 'null'); if (p && validState(p)) S = sanitize(p); } catch (e) { /* hibás érték: marad a mostani */ } }
+  else if (k === LEARN_KEY) { try { LS = sanitizeLearn(JSON.parse(lsGet(LEARN_KEY) || 'null')); } catch (e) { /* marad */ } }
+  else return;
+  var sec = parseHash().parts[0] || '', ae = document.activeElement, typing = ae && (ae.tagName === 'TEXTAREA' || (ae.tagName === 'INPUT' && ae.type !== 'checkbox' && ae.type !== 'radio'));
+  if (!typing && ['', 'haladas', 'terv'].indexOf(sec) >= 0) render();
+});
 render();
+ERS.backup.reminder();
 } /* boot */
 })();

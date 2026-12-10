@@ -36,11 +36,6 @@ try {
   await pg.goto(base);
   await pg.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, null, { timeout: 60000 });
   ok(true, 'a service worker átvette az oldalt');
-  const cdp = await ctx.newCDPSession(pg);
-  const inst = await cdp.send('Page.getInstallabilityErrors');
-  ok(inst.installabilityErrors.length === 0, 'Chrome szerint telepíthető ' + JSON.stringify(inst.installabilityErrors));
-  const man = await cdp.send('Page.getAppManifest');
-  ok(man.errors.length === 0 && /manifest\.webmanifest$/.test(man.url), 'a manifest hibátlan ' + JSON.stringify(man.errors));
   const cached = () => pg.evaluate(async () => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); if (!k) return null; const base = new URL('./', navigator.serviceWorker.controller.scriptURL).href; return { k, files: (await (await caches.open(k)).keys()).map(r => decodeURI(r.url.replace(base, ''))) }; });
   const SUBS = ['magyar', 'tori', 'matek'];
   let c0 = await cached();
@@ -48,9 +43,19 @@ try {
   // tantárgy megnyitása: csak annak a fájljai kerülnek a tárba
   const apps = JSON.parse(fs.readFileSync(path.join(SITE, 'sw.js'), 'utf8').match(/var APPS = (\{.*?\});/)[1]);
   await pg.goto(base + 'tori/index.html#/'); await pg.waitForSelector('main h1');
-  await pg.waitForFunction(async (n) => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); return (await (await caches.open(k)).keys()).filter(r => /\/tori\//.test(r.url)).length >= n; }, apps.tori.length, { timeout: 60000, polling: 500 });
+  // a teljes töri-lista megérkezéséig várunk (a lap maga is tölt töri-fájlokat, ezért a darabszám nem elég);
+  // a várakozás Node-oldali ciklus: a waitForFunction az aszinkron (Promise-t adó) feltételt azonnal igaznak venné
+  const until = async (fn, ms) => { const t = Date.now() + ms; while (Date.now() < t) { if (await fn()) return true; await new Promise(r => setTimeout(r, 300)); } return false; };
+  await until(async () => { const c = await cached(); return c && apps.tori.every(f => c.files.includes(f)); }, 60000);
   c0 = await cached();
-  ok(apps.tori.every(f => c0.files.includes(f)) && !c0.files.some(f => /^(magyar|matek)\//.test(f)), `a töri megnyitása után a töri ${apps.tori.length} fájlja a tárban, a többi tantárgyé nem`);
+  ok(apps.tori.every(f => c0.files.includes(f)) && !c0.files.some(f => /^(magyar|matek)\//.test(f)), `a töri megnyitása után a töri ${apps.tori.length} fájlja a tárban, a többi tantárgyé nem` + (apps.tori.every(f => c0.files.includes(f)) ? '' : ' – hiányzik: ' + apps.tori.filter(f => !c0.files.includes(f)).join(', ')));
+  // telepíthetőség (Chrome, CDP) a kezdőoldalon
+  await pg.goto(base); await pg.waitForSelector('#subjects .subj');
+  const cdp = await ctx.newCDPSession(pg);
+  const inst = await cdp.send('Page.getInstallabilityErrors');
+  ok(inst.installabilityErrors.length === 0, 'Chrome szerint telepíthető ' + JSON.stringify(inst.installabilityErrors));
+  const man = await cdp.send('Page.getAppManifest');
+  ok(man.errors.length === 0 && /manifest\.webmanifest$/.test(man.url), 'a manifest hibátlan ' + JSON.stringify(man.errors));
   await pg.goto(base); await pg.waitForFunction(() => /Történelem offline.*Kész|Történelem offline.*tananyag kész/.test(document.getElementById('app-status').textContent), null, { timeout: 15000 });
   ok(/Magyar offline.*nincs letöltve/i.test(await pg.textContent('#app-status')), 'a kezdőoldal tantárgyanként mutatja az offline állapotot');
   if (SHOTS) await pg.locator('#app').screenshot({ path: path.join(SHOTS, 'telepites-asztali.png') });
@@ -65,7 +70,7 @@ try {
   await pg.waitForFunction(() => !document.querySelector('#app-act [data-dl="magyar"]') && /Magyar offline\s*Kész/.test(document.getElementById('app-status').textContent), null, { timeout: 240000 });
   ok(true, `a magyar offline csomag (${apps.magyar.length} fájl + ${mAssets} kép/PDF) letöltődött`);
   await pg.goto(base + 'matek/index.html#/'); await pg.waitForSelector('main h1');
-  await pg.waitForFunction(async (n) => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); return (await (await caches.open(k)).keys()).filter(r => /\/matek\//.test(r.url)).length >= n; }, apps.matek.length, { timeout: 60000, polling: 500 });
+  ok(await until(async () => { const c = await cached(); return c && apps.matek.every(f => c.files.includes(f)); }, 60000), `a matek megnyitása után a matek ${apps.matek.length} fájlja a tárban`);
   // internet nélkül
   await ctx.setOffline(true);
   for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'magyar/index.html#/erettsegi', 'main h1', 'magyar érettségi feladatok (lusta darab)'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel (lusta darab)'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'tori/index.html#/terkepek/trianon', '.map-figure svg', 'töri térkép (lusta darab)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {

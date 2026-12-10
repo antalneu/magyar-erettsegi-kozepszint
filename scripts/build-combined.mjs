@@ -57,7 +57,9 @@ const SUBJECTS = [
   { k: 't', short: 'Történelem', title: 'Történelem', href: '../tori/index.html' },
   { k: 'e', short: 'Matek', title: 'Matematika (emelt szint)', href: '../matek/index.html' }
 ];
-const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling, subjects: SUBJECTS })};</script>`;
+// exams: a három írásbeli napja (az ismétlés ütemezője ehhez igazít; ERS.exams) – a tantárgyak adataiból, lent számolva
+let EXAMS = null;
+const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling, subjects: SUBJECTS, exams: EXAMS })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
 if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
@@ -75,9 +77,6 @@ const inject = (file, sibling) => {
   if (!html.includes('<head>')) throw new Error('Nincs <head>: ' + file);
   fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling) + '\n' + pwaHead('../')));
 };
-inject('magyar/index.html', '../tori/index.html');
-inject('tori/index.html', '../magyar/index.html');
-inject('matek/index.html', '../magyar/index.html');
 
 // a kezdőoldal adatai a két oldal beágyazott adataiból
 // a lap a kis core adatot tartalmazza; a tananyag a data/tanulas.<hash>.json darabban van
@@ -109,6 +108,11 @@ const ED = (() => {
   return { topics: ctx.TOPICS, lessons: ctx.LESSONS, exams: ctx.EXAMS, exam, lenyeg: ctx.LENYEG || {}, katex: ctx.katex };
 })();
 const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
+EXAMS = { m: MD.meta.examDate, t: TD.vizsga.irasbeli.datum, e: ED.exam };
+for (const [k, v] of Object.entries(EXAMS)) if (!/^\d{4}-\d{2}-\d{2}$/.test(v || '')) throw new Error('Hibás vizsgadátum: ' + k + ' = ' + v);
+inject('magyar/index.html', '../tori/index.html');
+inject('tori/index.html', '../magyar/index.html');
+inject('matek/index.html', '../magyar/index.html');
 const huDay = (s) => { const [y, m, d] = s.split('-').map(Number); const dt = new Date(y, m - 1, d); return `${y}. ${dt.toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })} (${dt.toLocaleDateString('hu-HU', { weekday: 'long' })})`; };
 const huDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }); };
 // a közös oldal nyilvános címe (GitHub Pages): beágyazott előnézetből ide mutat a telepítési útmutató
@@ -142,7 +146,10 @@ for (const sub of ['latin', 'latin-ext']) {
   fonts += `@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
 }
 const safeJSON = o => JSON.stringify(o).replace(/</g, '\\u003c');
-const portal = fs.readFileSync(P('portal/index.html'), 'utf8').replace('/*__FONTS__*/', () => fonts).replace('/*__DATA__*/', () => safeJSON(data));
+const portalSrc = fs.readFileSync(P('portal/index.html'), 'utf8');
+if (!portalSrc.includes('<!--ERS-->')) throw new Error('portal/index.html: hiányzik az <!--ERS--> jelölő');
+const portal = portalSrc.replace('/*__FONTS__*/', () => fonts).replace('/*__DATA__*/', () => safeJSON(data))
+  .replace('<!--ERS-->', () => `<script>window.__SITE__=${JSON.stringify({ exams: EXAMS })};</script>\n<link rel="stylesheet" href="${ERS_FILES.css}">\n<script src="${ERS_FILES.js}"></script>`);
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
 // ---------- Statikus, kereshető leckeoldalak + sitemap.xml, robots.txt ----------

@@ -2,7 +2,9 @@
 // A parts.json sorrendje a lap szkript- és stílusblokkjainak sorrendje; a "group" mező mondja meg, mi kerülhet külön fájlba.
 // Használat: node scripts/build-matek.mjs [--inline]
 //   alapértelmezés: a nagy blokkok (KaTeX, adatok, hivatalos feladatsorok, alkalmazás) külön, tartalomhash-es fájlokba kerülnek
-//   --inline: minden a lapba ágyazva (egyfájlos változat, a régi kimenettel bájtra azonos)
+//   --inline: minden a lapba ágyazva (egyfájlos változat)
+// A közös modul (shared/ers-core.js|css) mindkét módban a lapba kerül (<style id="ers-css">, <script id="ers-js">), a deferred szkriptek elé;
+// a közös oldalon a build-combined.mjs cseréli egyetlen közös, cache-elhető fájlra.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -50,6 +52,10 @@ if (inline) {
     i = j;
   }
 }
+const ersCSS = fs.readFileSync(P('shared/ers-core.css'), 'utf8'), ersJS = fs.readFileSync(P('shared/ers-core.js'), 'utf8');
+if (!shell.includes('<!--ERS-CSS-->') || !shell.includes('<!--ERS-JS-->')) throw new Error('A shell.html-ből hiányzik az <!--ERS-CSS--> vagy az <!--ERS-JS--> jelölő');
+shell = shell.replace('<!--ERS-CSS-->', () => `<style id="ers-css">${ersCSS}</style>`)
+  .replace('<!--ERS-JS-->', () => `<script id="ers-js">${ersJS.replace(/<\/script/gi, '<\\/script')}</script>`);
 if (/<!--@part /.test(shell)) throw new Error('Feloldatlan rész a shell.html-ben');
 fs.writeFileSync(path.join(OUT, 'index.html'), shell);
 const kb = (n) => (n / 1024).toFixed(0) + ' KB';

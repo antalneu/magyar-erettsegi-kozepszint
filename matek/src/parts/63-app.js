@@ -82,7 +82,8 @@
   ];
   const STEP_ALIAS = { kell: "attekintes", kartyak: "osszegzes", onellenorzes: "gyakorlas", osszefoglalo: "osszegzes", kapcsolatok: "osszegzes" };
   const RUN_LEN = 5;
-  const BOX_DAYS = [0, 1, 3, 7, 16, 35]; // Leitner-dobozok: hány nap múlva jön vissza a kártya
+  // Leitner-dobozok: a közös ütemező (ERS.srs) időközei – 1, 3, 8, 21, 45 nap, a vizsga dátumához igazítva
+  const BOX_DAYS = ERS.srs.BOX_DAYS;
   const DAY = 86400000;
   const app = document.getElementById("app");
   const sidebar = document.getElementById("sidebar");
@@ -90,7 +91,7 @@
   /* ---------- tárolás ---------- */
   const store = {
     get(key, fallback) { try { const v = localStorage.getItem("emm." + key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; } },
-    set(key, val) { try { localStorage.setItem("emm." + key, JSON.stringify(val)); } catch (e) { /* tárolás nem érhető el – a lap ettől még működik */ } }
+    set(key, val) { try { localStorage.setItem("emm." + key, JSON.stringify(val)); ERS.touch("e"); } catch (e) { /* tárolás nem érhető el – a lap ettől még működik */ } }
   };
   // a tárolt értékek típusát is ellenőrizzük: egy kézzel átírt vagy régi érték ne döntse össze az oldalt
   const isObj = v => v && typeof v === "object" && !Array.isArray(v);
@@ -1163,7 +1164,9 @@
     const top0 = params.get("tema") || "", top = topicOf(top0) ? top0 : "";
     if (!review || review.top !== top || prevRoute !== "ismetles") buildReview(top);
     let h = '<div class="page">' + crumbs([["Képlettár", "#/kepletek"], ["Ismétlés"]]);
-    h += '<section class="prose"><h1>Kártyaismétlés</h1><p class="lead">' + (top ? esc(topicOf(top).num + ". " + topicOf(top).short) : "Minden témakör") + ". Próbáld fejből felidézni a választ, aztán értékeld, mennyire ment.</p></section>";
+    h += '<section class="prose"><h1>Kártyaismétlés</h1><p class="lead">' + (top ? esc(topicOf(top).num + ". " + topicOf(top).short) : "Minden témakör") + ". Próbáld fejből felidézni a választ, aztán értékeld, mennyire ment.</p><p class=\"muted small\">" + esc(ERS.srs.scheduleText(srsOpt().exam)) + "</p></section>";
+    h += srsPanel(CARDS.filter(x => !top || x.lesson.topic === top));
+    if (review.last) h += '<p class="ui muted" role="status">' + esc(review.last) + "</p>";
     if (!review.queue.length) {
       const all = CARDS.filter(x => (!top || x.lesson.topic === top) && cards[x.key]);
       const next = all.map(x => cards[x.key].due).sort((a, b) => a - b)[0];
@@ -1176,18 +1179,29 @@
     h += '<p class="ui muted">Hátravan: ' + review.queue.length + " kártya · " + (st ? "doboz: " + st.box + "/5" : "új kártya") + " · " + lessonLink(x.lesson, "osszegzes") + "</p>";
     h += '<div class="review-card"><div class="rc-front">' + M(x.c[0], "inline") + "</div>" + (review.shown ? '<div class="rc-back">' + M(x.c[1], "card") + noteHTML(x.key) + "</div>" : "") + "</div>";
     h += review.shown
-      ? '<div class="btnrow review-grade"><button type="button" class="btn ghost" data-act="grade" data-g="0">Nem tudtam <span class="muted small">(hamarosan újra)</span></button><button type="button" class="btn ghost" data-act="grade" data-g="1">Nehéz volt <span class="muted small">(holnap)</span></button><button type="button" class="btn" data-act="grade" data-g="2">Tudtam <span class="small">(' + BOX_DAYS[Math.min(5, (st ? st.box : 0) + 1)] + " nap múlva)</span></button></div>"
+      ? '<div class="btnrow review-grade"><button type="button" class="btn ghost" data-act="grade" data-g="0">Nem tudtam <span class="muted small">(hamarosan újra)</span></button><button type="button" class="btn ghost" data-act="grade" data-g="1">Bizonytalan <span class="muted small">(' + gradePreview(x.key, 1) + ')</span></button><button type="button" class="btn" data-act="grade" data-g="2">Tudtam <span class="small">(' + gradePreview(x.key, 2) + ")</span></button></div>"
       : '<div class="btnrow"><button type="button" class="btn" data-act="show-answer">Mutasd a választ</button></div>';
     return { html: h + "</div>", topic: top || null };
   }
+  const srsOpt = () => ({ exam: (plan && plan.exam) || ERS.exams.e || EXAM_DEFAULT });
+  const srsPrev = key => (cards[key] && cards[key].box >= 1 ? cards[key] : null);
+  function gradePreview(key, g) { const r = review && review.missed && review.missed[key] ? ERS.srs.next(null, 1, srsOpt()) : ERS.srs.next(srsPrev(key), g, srsOpt()); return ERS.srs.describe(r.interval).replace(" jön újra", ""); }
   function gradeCard(g) {
     const key = review.queue.shift();
-    const st = cards[key] || { box: 0, due: 0 };
-    if (g === 0) { st.box = 1; st.due = Date.now() + 10 * 60000; review.queue.splice(Math.min(3, review.queue.length), 0, key); review.again++; }
-    else if (g === 1) { st.box = Math.max(1, st.box); st.due = Date.now() + DAY; review.done++; }
-    else { st.box = Math.min(5, st.box + 1); st.due = Date.now() + BOX_DAYS[st.box] * DAY; review.done++; review.known++; }
-    cards[key] = st; store.set("cards", cards);
+    if (!review.missed) review.missed = {};
+    /* a kör végi újrapróbálkozás nem lépteti a kártyát: holnap újra előjön */
+    const r = review.missed[key] && g > 0 ? ERS.srs.next(null, 1, srsOpt()) : ERS.srs.next(srsPrev(key), g, srsOpt());
+    cards[key] = { box: r.box, due: r.againMs }; store.set("cards", cards);
+    if (g === 0) { review.missed[key] = 1; review.queue.splice(Math.min(3, review.queue.length), 0, key); review.again++; }
+    else { review.done++; if (g === 2 && !review.missed[key]) review.known++; }
+    review.last = (g === 2 ? "Tudtad" : g === 1 ? "Bizonytalan voltál" : "Nem tudtad") + " – " + r.box + ". doboz, " + (g === 0 ? "hamarosan újra előjön" : ERS.srs.describe(r.interval)) + ".";
     review.shown = false;
+  }
+  /* áttekintés a közös ütemezővel: lejárt, ma, 1–3 nap, később, a következő 7 nap, nehéz témák */
+  function srsPanel(list, label) {
+    const items = list.filter(x => cards[x.key]).map(x => { const t = topicOf(x.lesson.topic); return { due: cards[x.key].due, box: cards[x.key].box, topic: t ? t.num + ". " + t.short : "" }; });
+    const byLbl = {}; TOPICS.forEach(t => { byLbl[t.num + ". " + t.short] = t.id; });
+    return ERS.srs.panelHTML(ERS.srs.overview(items), { label: label, weakHref: lbl => "#/ismetles?tema=" + encodeURIComponent(byLbl[lbl] || "") });
   }
 
   /* ---------- keresés ---------- */
@@ -1401,7 +1415,9 @@
         "</tbody></table></div></section>";
     }).join("");
     const cnt = progressCounts();
-    h += '<section class="prose" aria-labelledby="save-h"><h2 class="section-title" id="save-h">Mentés és visszatöltés</h2><p>A haladásod csak ebben a böngészőben van. Ha gépet vagy böngészőt váltasz, vagy törlöd a böngészési adatokat, előtte mentsd el. A mentés egy kis JSON-fájl (vagy egy szövegként másolható mentési kód), amelyet később itt visszatölthetsz.</p>' +
+    h += '<section class="block" aria-labelledby="srs-h"><h2 class="section-title" id="srs-h">Kártyaismétlés</h2>' + srsPanel(CARDS) + '<p><a href="#/ismetles">Ismétlés most</a></p></section>';
+    h += '<section class="prose" aria-labelledby="ers-bk-h"><h2 class="section-title" id="ers-bk-h">Közös mentőfájl (mindhárom tantárgy)</h2><div id="ers-bk"></div></section>';
+    h += '<section class="prose" aria-labelledby="save-h"><h2 class="section-title" id="save-h">Csak a matek: mentés és visszatöltés</h2><p>A haladásod csak ebben a böngészőben van. Ha gépet vagy böngészőt váltasz, vagy törlöd a böngészési adatokat, előtte mentsd el. A mentés egy kis JSON-fájl (vagy egy szövegként másolható mentési kód), amelyet később itt visszatölthetsz.</p>' +
       '<p class="small muted">Most mentve lenne: ' + cnt.lessons + " lecke állapota, " + cnt.probs + " feladat eredménye, " + cnt.cards + " kártya ismétlési adata.</p>" +
       '<div class="btnrow"><button class="btn" type="button" data-act="export-file">Mentés fájlba</button><button class="btn ghost" type="button" data-act="export-code" aria-expanded="false" aria-controls="export-box">Mentési kód mutatása</button></div>' +
       '<div id="export-box" hidden><label for="export-text">Mentési kód – jelöld ki és másold egy biztonságos helyre</label><textarea id="export-text" rows="5" readonly></textarea><div class="btnrow"><button class="btn ghost small" type="button" data-act="export-copy">Másolás a vágólapra</button></div></div>' +
@@ -1725,6 +1741,7 @@
     const shell = document.querySelector(".shell"); if (shell) shell.classList.toggle("no-sidebar", !side);
     if (!side) sidebar.innerHTML = ""; else renderSidebar(topic, lesson);
     if (parts[0] === "kovetelmenyek") applyReqFilter();
+    if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); }
     // ábrák csatolása
     app.querySelectorAll && app.querySelectorAll("[data-viz]").forEach(fig => { const v = vizList(window.VISUALS && window.VISUALS[fig.dataset.viz])[Number(fig.dataset.vi) || 0]; if (v) { try { v.mount(fig.querySelector(".viz-body")); } catch (e) { /* az ábra nélkül is olvasható */ } } });
     // vizsgaszerű menet órája
@@ -2007,6 +2024,16 @@
   document.addEventListener("focusin", e => { if (e.target.matches && e.target.matches(typingSel)) document.body.classList.add("typing"); });
   document.addEventListener("focusout", e => { if (e.target.matches && e.target.matches(typingSel)) document.body.classList.remove("typing"); });
   window.addEventListener("hashchange", route);
+  ERS.setExam("e", ERS.exams.e || EXAM_DEFAULT);
+  /* másik fül (pl. a közös Ismétlés) írt: újraolvasás, hogy a következő mentés ne írja felül; az áttekintő oldalak frissülnek */
+  ERS.sync.watch(["emm."], () => {
+    status = objGet("status"); steps = objGet("steps"); lastStep = objGet("laststep"); prob = objGet("prob"); cards = objGet("cards");
+    ftab = objGet("ftab"); xprob = objGet("xprob"); chs = objGet("ch"); quick = objGet("quick");
+    plan = store.get("plan", null); if (plan !== null && !planOk(plan)) plan = null;
+    const ae = document.activeElement, typing = ae && ae.matches && ae.matches(typingSel);
+    if (!typing && ["", "haladas", "terv", "kepletek"].includes(curRoute)) route();
+  });
   route();
+  ERS.backup.reminder();
 })();
 
