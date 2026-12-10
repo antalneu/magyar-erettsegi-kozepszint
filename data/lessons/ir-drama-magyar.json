@@ -13,7 +13,7 @@
   "concepts": [
     {
       "term": "nemzeti dráma",
-      "def": "Olyan dráma, amely egy nemzet sorskérdéseit (idegen uralom, hatalom és nép viszonya, közösségi felelősség) történelmi témán keresztül fogalmazza meg. A magyar irodalomban a Bánk bán a nemzeti dráma mintája."
+      "def": "Olyan dráma, amely egy nemzet sorskérdéseit (idegen uralom, hatalom és nép viszonya, közösségi felelősség) történelmi témán keresztül fogalmazza meg."
     },
     {
       "term": "drámai költemény (emberiségköltemény)",
@@ -29,7 +29,7 @@
     },
     {
       "term": "groteszk",
-      "def": "Olyan ábrázolásmód, amely összeférhetetlen elemeket (komikus és tragikus, mulatságos és félelmetes, hétköznapi és abszurd) kapcsol össze; a nevetés megakad, a néző egyszerre nevet és borzad. Örkény Tóték című drámájának fő minősége."
+      "def": "Olyan ábrázolásmód, amely összeférhetetlen elemeket (komikus és tragikus, mulatságos és félelmetes, hétköznapi és abszurd) kapcsol össze; a nevetés megakad, a néző egyszerre nevet és borzad."
     },
     {
       "term": "abszurd elemek",
@@ -97,12 +97,7 @@
     }
   ],
   "summary": [
-    "Katona József a Bánk bánt az Erdélyi Múzeum drámapályázatára írta (1814–1815), 1819-ben átdolgozta; a cenzúra csak a nyomtatást engedélyezte, az ősbemutató 1833-ban Kassán volt.",
-    "A Bánk bán magánéleti (Melinda megbecstelenítése) és közéleti (idegen udvar, népnyomor) szála a királyné megölésében ér össze; Bánk tragédiája, hogy tettével semmit sem old meg.",
-    "Madách Imre Az ember tragédiáját 1859–1860-ban írta; Arany János véleményezte, a Kisfaludy Társaság adta ki; a Nemzeti Színház 1883-ban mutatta be Paulay Ede rendezésében.",
     "A Tragédia 15 színből áll: a bibliai keretben Ádám álmában járja be a történelmet, eszméi sorra kiürülnek, de az ébredés után a küzdés parancsa érvényes.",
-    "Örkény István a groteszk mestere: a Tóték (kisregény 1964, dráma 1967) a megalázó alkalmazkodás és a lázadás tragikomédiája a háború idején.",
-    "A 20. századi magyar dráma gyakran parabola: Sütő András Egy lócsiszár virágvasárnapja (1974) egy történelmi igazságkereső sorsán át beszél hatalomról és jogról.",
     "Drámaelemzéskor mindig: kor és színház → műfaj → szereplők viszonyrendszere → konfliktus → szerkezet → részlet → a mű mai kérdése."
   ],
   "check": {

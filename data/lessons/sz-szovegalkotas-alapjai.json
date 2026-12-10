@@ -63,7 +63,7 @@
   },
   {
    "term": "Érvelő bekezdés (ÁPM-szerkezet)",
-   "def": "Állítás – Példa (szöveghely, rövid idézet) – Magyarázat (mit bizonyít a példa, hogyan kapcsolódik a tézishez). A tárgyalási bekezdések alapegysége."
+   "def": "Állítás – Példa (szöveghely, rövid idézet) – Magyarázat (mit bizonyít a példa, hogyan kapcsolódik a tézishez)."
   },
   {
    "term": "Szövegszerkezet (5 pont)",
@@ -131,13 +131,6 @@
   }
  ],
  "summary": [
-  "A II. feladatlap 150 perces, 40 pontos: két feladat közül egyet választasz, és jelölöd a választást.",
-  "A pontozás: tartalmi minőség 30, szövegszerkezet 5, nyelvi igényesség 5 pont; a helyesírás (−8) és az íráskép (−2) a teljes dolgozatból von le.",
-  "A javító sávokban értékel; a legjobb tartalmi sávhoz a feladat minden szempontjára érdemben válaszolni kell.",
-  "A jó dolgozatnak tézise van, a tárgyalás bekezdései állítás–példa–magyarázat szerkezetűek.",
-  "Az elvárt terjedelem 500–800 szó; a rövidebb és a jelentősen hosszabb szöveg is pontot veszít.",
-  "Ha nem a feladat témájáról írsz, a tartalom, a szerkezet és a nyelvi minőség is 0 pont.",
-  "Nincs egyetlen helyes megoldás: minden helytálló, a szövegre épülő értelmezés elfogadható, a véleményed eltérhet az általánostól.",
   "Az utolsó 15–20 perc az ellenőrzésé: szempontok, szerkezet, helyesírás – ebben a sorrendben."
  ],
  "check": {

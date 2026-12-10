@@ -51,7 +51,7 @@
   },
   {
    "term": "Beszédhelyzet",
-   "def": "Ki beszél, kihez (megszólított vagy általános hallgatóság), milyen helyzetben, időben és térben. Ebből derül ki a vers alapállása: emlékezés, vallomás, töprengés, számvetés, felszólítás."
+   "def": "Ki beszél, kihez (megszólított vagy általános hallgatóság), milyen helyzetben, időben és térben."
   },
   {
    "term": "Beszédmód",
@@ -132,11 +132,7 @@
  ],
  "summary": [
   "A versértelmező dolgozat pontjait a feladat számozott szempontjaira adott, szövegből igazolt válaszok hozzák.",
-  "Először a beszédhelyzetet tisztázd: ki beszél, kihez, milyen helyzetben és idősíkban.",
-  "A vers szerkezetét a változás felől nézd: fordulópont, idősíkok, zárlat.",
   "A motívum jelentése a versen belül alakulhat – ha a feladat olvasatokat kér, a változást mutasd be.",
-  "A poétikai eszközt mindig funkcióval együtt nevezd meg: idézet + kapcsolat + jelentés/hatás.",
-  "A lírai én nem azonos automatikusan a költővel; a szerző ismerete nem elvárás.",
   "A tézis összefogja a dolgozatot: a bevezetés végén fogalmazod meg, a befejezés visszatér rá.",
   "A „lehetséges tartalmi elemek” nem kötelező lista; minden helytálló, szövegre épülő értelmezés pontot ér."
  ],

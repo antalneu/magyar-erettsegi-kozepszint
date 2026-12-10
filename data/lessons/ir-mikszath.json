@@ -17,7 +17,7 @@
     },
     {
       "term": "anekdotikus elbeszélésmód",
-      "def": "Az elbeszélő úgy adja elő a történetet, mintha egy társaságban mesélné: élőszerű, csevegő hang, kitérők, apró epizódok láncolata, poénra kihegyezett jelenetek. Mikszáth regényei is anekdoták füzéréből épülnek."
+      "def": "Az elbeszélő úgy adja elő a történetet, mintha egy társaságban mesélné: élőszerű, csevegő hang, kitérők, apró epizódok láncolata, poénra kihegyezett jelenetek."
     },
     {
       "term": "kerülgető (digresszív) elbeszélés",
@@ -37,7 +37,7 @@
     },
     {
       "term": "dzsentri",
-      "def": "A 19. század második felében elszegényedő, de rangjához, úri életmódjához és kiváltságaihoz ragaszkodó közép- és kisnemesség. Mikszáth kései regényei (*Gavallérok*, *Új Zrínyiász*, *A Noszty fiú esete Tóth Marival*) bírálják."
+      "def": "A 19. század második felében elszegényedő, de rangjához, úri életmódjához és kiváltságaihoz ragaszkodó közép- és kisnemesség."
     },
     {
       "term": "hiedelem és valóság",
@@ -93,14 +93,8 @@
     }
   ],
   "summary": [
-    "Mikszáth Kálmán 1847. január 16-án született Szklabonyán, a palóc vidéken, kisnemesi családban; 1910. május 28-án halt meg Budapesten.",
     "Hosszú, sikertelen kezdés után a *Szegedi Napló* munkatársaként vált ismertté (1878-tól), országos sikert *A tót atyafiak* (1881) és *A jó palócok* (1882) hozott.",
-    "Felesége Mauks Ilona: 1873-ban titokban házasodtak össze, a nyomor miatt (Mikszáth kezdeményezésére) elváltak, majd 1882-ben újra összeházasodtak.",
-    "1887-től országgyűlési képviselő; politikai karcolatai, anekdotái is ismertek voltak.",
-    "Elbeszélésmódja anekdotikus, kerülgető, kiszólásokkal teli; az elbeszélő ironikus, de megértő.",
-    "Novellái gyakran balladisztikusak (tragikus sors, sűrítés, hiedelemvilág).",
-    "A *Szent Péter esernyője* (1895) két szálat köt össze az esernyő révén; a csoda és a valóság, a pénz és a szerelem ellentétét humorral oldja fel.",
-    "Kései regényei (*Új Zrínyiász*, *Különös házasság*, *A Noszty fiú esete Tóth Marival*) a dzsentri és a korrupt hatalom kritikái – Mikszáth a romantika és a realizmus határán áll."
+    "Felesége Mauks Ilona: 1873-ban titokban házasodtak össze, a nyomor miatt (Mikszáth kezdeményezésére) elváltak, majd 1882-ben újra összeházasodtak."
   ],
   "check": {
     "quick": [

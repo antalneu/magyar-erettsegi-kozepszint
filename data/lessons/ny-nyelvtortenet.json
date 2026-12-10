@@ -187,7 +187,7 @@
     },
     {
       "term": "uráli nyelvcsalád, finnugor és ugor ág",
-      "def": "A magyar az uráli nyelvcsaládba tartozik; ennek nagyobb része a finnugor ág (ide tartozik pl. a finn, az észt, a számi), a szamojéd nyelvek külön ágat alkotnak. Legközelebbi rokonaink az **obi-ugor** nyelvek: a **manysi (vogul)** és a **hanti (osztják)** – velük alkotjuk az ugor csoportot."
+      "def": "A magyar az uráli nyelvcsaládba tartozik; ennek nagyobb része a finnugor ág (ide tartozik pl. a finn, az észt, a számi), a szamojéd nyelvek külön ágat alkotnak."
     },
     {
       "term": "nyelvtörténeti korszakok",
@@ -195,7 +195,7 @@
     },
     {
       "term": "szórvány, glossza, szövegemlék",
-      "def": "**Szórvány:** idegen (többnyire latin) nyelvű szövegben elszórtan előforduló magyar szó, főleg hely- és személynév (pl. a Tihanyi alapítólevél magyar szavai). **Glossza:** lapszélre vagy sorok közé írt magyar magyarázó szó, jegyzet. **Szövegemlék:** összefüggő magyar nyelvű szöveg (pl. Halotti beszéd és könyörgés)."
+      "def": "**Szórvány:** idegen (többnyire latin) nyelvű szövegben elszórtan előforduló magyar szó, főleg hely- és személynév (pl. a Tihanyi alapítólevél magyar szavai)."
     },
     {
       "term": "Tihanyi alapítólevél (1055)",
@@ -215,11 +215,11 @@
     },
     {
       "term": "nyelvújítás",
-      "def": "A 18. század végén – 19. század elején zajló mozgalom, amely a magyart alkalmassá tette a tudomány, az irodalom, a közélet nyelvének: több ezer új szót alkottak, és felújították, egységesítették a nyelvet. Tágabb értelemben az 1770-es évektől (Bessenyei György fellépésétől) a Magyar Nyelvőr megindulásáig (1872) tart, a szűkebb mozgalom kb. 1790–1820 között zajlott; vezéralakja **Kazinczy Ferenc**. A **neológusok** az újítást támogatták, az **ortológusok** a hagyományos nyelvhasználatot védték."
+      "def": "A 18. század végén – 19. század elején zajló mozgalom, amely a magyart alkalmassá tette a tudomány, az irodalom, a közélet nyelvének: több ezer új szót alkottak, és felújították, egységesítették a nyelvet. Tágabb értelemben az 1770-es évektől (Bessenyei György fellépésétől) a Magyar Nyelvőr megindulásáig (1872) tart, a szűkebb mozgalom kb. 1790–1820 között zajlott; vezéralakja **Kazinczy Ferenc**."
     },
     {
       "term": "Mondolat (1813) és Felelet a Mondolatra (1815)",
-      "def": "A **Mondolat** az ortológusok gúnyirata, amely a torznak tartott új szavakat gyűjtötte össze (címlapján Kazinczy karikatúrájával). Erre válaszolt **Kölcsey Ferenc és Szemere Pál** a **Felelet a Mondolatra** című írással, amely a nyelvújítók álláspontját védte."
+      "def": "A **Mondolat** az ortológusok gúnyirata, amely a torznak tartott új szavakat gyűjtötte össze (címlapján Kazinczy karikatúrájával)."
     }
   ],
   "method": "**Hogyan dolgozz egy nyelvtörténeti szöveggel vagy szólistával (szóbeli tétel, írásbeli szómagyarázat)?**\n\n1. **Helyezd el az időben.** Mikor keletkezett a szöveg, melyik nyelvtörténeti korszakba tartozik (ómagyar: 896–1526, középmagyar: 1526–1772, újmagyar: 1772–1920)? Kézírásos vagy nyomtatott?\n   - Legkorábbi fennmaradt magyar nyelvű könyvünk a kézírásos **Jókai-kódex**: szövege a 14. század végéről való, a fennmaradt másolat az 1440-es évek körül készült.\n   - A **könyvnyomtatás** a középmagyar korban terjedt el: első nyomtatott magyar könyvünk 1533-ban Krakkóban jelent meg, Sylvester János Új testamentuma 1541-ben, a Károli Gáspár vezette fordítás, a Vizsolyi Biblia 1590-ben.\n2. **Határozd meg a nyelvemlék típusát.** Szórvány (magyar szavak idegen nyelvű szövegben), glossza (magyarázó szó a lapszélen) vagy szövegemlék (összefüggő magyar szöveg)?\n3. **Keress változást és állandóságot.** Vesd össze a régi alakot a maival: mely szavak érthetők ma is (*por, hamu, vagyunk*), melyek avultak el vagy változtak meg (*isa* ’bizony, íme’; *szümtükkel* ’szemetekkel’)? Hangalak, toldalék vagy jelentés változott?\n4. **Sorold rétegbe a szavakat.** Kérdezd meg: (a) ősi örökség-e (alapszókincs: testrész, rokonság, természet, számnév)? (b) a magyarban keletkezett-e (hangutánzó, képzett, összetett szó)? (c) átvétel-e? Ha átvétel:\n   - régen jött, és már nem érezzük idegennek → jövevényszó;\n   - sok nyelvben megvan → nemzetközi műveltségszó;\n   - ma is idegenszerű → idegen szó.\n5. **Nyelvújítás kori szónál nevezd meg a szóalkotási módot.** Képzés (*történelem, tengerész*), összetétel (*folyóirat, szemüveg*), elvonás (*vizsgál → vizsga*), csonkítás (*címer → cím*), összevonás (*híg anyag → higany*), régi szó felújítása (*fegyelem*), nyelvjárási szó átvétele (*burgonya, hullám*). Ehhez lásd még: [[ny-alaktan-szofajok]].\n6. **Ismeretlen idegen szó jelentését a szövegkörnyezetből** következtesd ki (az írásbelin ez a feladat!), és fogalmazd meg rokon értelmű magyar szóval.\n7. **Szóbelin építsd fel a feleletet:** fogalom – időrend – példák – jelentőség (miért fontos ma is, pl. a nyelvújítás nélkül nem lenne magyar tudományos nyelv).",
@@ -263,14 +263,7 @@
     }
   ],
   "summary": [
-    "A nyelv folyamatosan változik; leggyorsabban a szókészlet, leglassabban a nyelvtani rendszer.",
-    "A magyar az uráli nyelvcsalád finnugor ágába, azon belül az ugor csoportba tartozik; legközelebbi rokonai a manysi (vogul) és a hanti (osztják).",
-    "A rokonság bizonyítéka a szabályos hangmegfelelés és a nyelvtani egyezés; úttörő munkák: Sajnovics János (1770) és Gyarmathi Sámuel (1799).",
-    "Korszakok: ősmagyar (a honfoglalásig), ómagyar (896–1526), középmagyar (1526–1772), újmagyar (1772–1920), legújabb magyar (1920-tól).",
-    "Fő nyelvemlékek: Tihanyi alapítólevél (1055, szórványok), Halotti beszéd és könyörgés (1192–1195, első szövegemlék), Ómagyar Mária-siralom (kb. 1300, első vers).",
-    "A szókészlet rétegei: ősi örökség, belső keletkezésű szavak, jövevényszók, nemzetközi műveltségszók, idegen szavak.",
-    "A nyelvújítás (kb. 1790–1820 a fő szakasza) Kazinczy vezetésével a magyart a tudomány és az irodalom nyelvévé tette; a neológus–ortológus vita jelképe a Mondolat (1813) és a Felelet a Mondolatra (1815).",
-    "Nyelvújítási szóalkotási módok: képzés, összetétel, elvonás, csonkítás, összevonás, régi és nyelvjárási szavak felújítása."
+    "A rokonság bizonyítéka a szabályos hangmegfelelés és a nyelvtani egyezés; úttörő munkák: Sajnovics János (1770) és Gyarmathi Sámuel (1799)."
   ],
   "check": {
     "quick": [

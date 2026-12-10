@@ -256,11 +256,11 @@
   "concepts": [
     {
       "term": "szóelem (morféma)",
-      "def": "A nyelv **legkisebb jelentéssel vagy nyelvtani szereppel bíró** egysége. Fajtái: **szótő** (a szó jelentésének hordozója: *kert*) és **toldalékok** (*-ész, -ek, -ben*). A szóalak felépítése: **szótő + képző(k) + jel(ek) + rag** – ebben a sorrendben. A rag után – ritka kivételektől eltekintve – már nem állhat másik toldalék."
+      "def": "A nyelv **legkisebb jelentéssel vagy nyelvtani szereppel bíró** egysége. Fajtái: **szótő** (a szó jelentésének hordozója: *kert*) és **toldalékok** (*-ész, -ek, -ben*). A rag után – ritka kivételektől eltekintve – már nem állhat másik toldalék."
     },
     {
       "term": "szótő és tőváltozatok",
-      "def": "A szótő lehet **egyalakú** (*ház – házak, kert – kertek*) vagy **többalakú**, amikor toldalékoláskor megváltozik: *alma – almát* (tővégi magánhangzó nyúlik), *bokor – bokrot* (magánhangzó kiesik), *kéz – kezet* (magánhangzó rövidül), *ló – lovat*, *tó – tavak* (*v*-s tő). Az összetett szónak több töve van (*Német-ország*). A hangtani háttérről: [[ny-hangtan]]."
+      "def": "A szótő lehet **egyalakú** (*ház – házak, kert – kertek*) vagy **többalakú**, amikor toldalékoláskor megváltozik: *alma – almát* (tővégi magánhangzó nyúlik), *bokor – bokrot* (magánhangzó kiesik), *kéz – kezet* (magánhangzó rövidül), *ló – lovat*, *tó – tavak* (*v*-s tő). A hangtani háttérről: [[ny-hangtan]]."
     },
     {
       "term": "képző",
@@ -284,19 +284,19 @@
     },
     {
       "term": "igenevek",
-      "def": "Az ige és a névszók határán álló szófajok: igei tulajdonságuk, hogy bővíthetők tárggyal, határozóval (*könyvet olvasni*), névszói, hogy jelzők vagy határozók lehetnek. **Főnévi igenév:** *-ni* (*olvasni*; személyragos: *olvasnom*). **Melléknévi igenév:** folyamatos *-ó/-ő* (*olvasó diák*), befejezett *-t/-tt* (*olvasott könyv, nyomtatott lap*), beálló *-andó/-endő* (*olvasandó mű*). **Határozói igenév:** *-va/-ve, -ván/-vén* (*olvasva, mondván*)."
+      "def": "Az ige és a névszók határán álló szófajok: igei tulajdonságuk, hogy bővíthetők tárggyal, határozóval (*könyvet olvasni*), névszói, hogy jelzők vagy határozók lehetnek. **Határozói igenév:** *-va/-ve, -ván/-vén* (*olvasva, mondván*)."
     },
     {
       "term": "névmások",
-      "def": "Más szófajú szavakat helyettesítenek. Jelentésük szerint: **személyes** (*én, te, ő*), **birtokos** (*enyém, tiéd*), **visszaható** (*magam, magad*), **kölcsönös** (*egymás*), **mutató** (*ez, az, ilyen, olyan, itt, ott, akkor*), **kérdő** (*ki? mi? milyen? hol?*), **vonatkozó** (*aki, ami, amely, ahol*), **határozatlan** (*valaki, valami, néhány*), **általános** (*mindenki, minden, senki, semmi, bárki*). Az érettségin gyakran kérik a mutató és az általános névmást."
+      "def": "Más szófajú szavakat helyettesítenek. Jelentésük szerint: **személyes** (*én, te, ő*), **birtokos** (*enyém, tiéd*), **visszaható** (*magam, magad*), **kölcsönös** (*egymás*), **mutató** (*ez, az, ilyen, olyan, itt, ott, akkor*), **kérdő** (*ki? mi? milyen? hol?*), **vonatkozó** (*aki, ami, amely, ahol*), **határozatlan** (*valaki, valami, néhány*), **általános** (*mindenki, minden, senki, semmi, bárki*)."
     },
     {
       "term": "a szófaj megállapítása",
-      "def": "Három szempontot vizsgálj együtt: **jelentés** (mit fejez ki? cselekvést, létezést – ige; élőlényt, tárgyat, fogalmat – főnév; tulajdonságot – melléknév; mennyiséget – számnév; körülményt – határozószó), **alak** (milyen toldalékot vehet fel?), **mondatbeli szerep** (lehet-e mondatrész, minek a bővítménye?). A szófaj a szövegben is változhat: *a szegények* (melléknév főnevesülése), *Az író beszélt* (folyamatos melléknévi igenévből lett főnév)."
+      "def": "Három szempontot vizsgálj együtt: **jelentés** (mit fejez ki? cselekvést, létezést – ige; élőlényt, tárgyat, fogalmat – főnév; tulajdonságot – melléknév; mennyiséget – számnév; körülményt – határozószó), **alak** (milyen toldalékot vehet fel?), **mondatbeli szerep** (lehet-e mondatrész, minek a bővítménye?)."
     },
     {
       "term": "egyalakú, de többféle toldalék",
-      "def": "Ugyanaz a hangsor más-más szóelem lehet: **-t** = tárgyrag (*almát*), a múlt idő jele (*látott*), befejezett melléknévi igenév képzője (*a látott film*); **-k** = többes szám jele (*házak*) vagy igei személyrag (*látok*); **-i** = melléknévképző (*budai*) vagy birtoktöbbesítő jel (*házai*); **-é** = birtokjel (*Annáé*). Mindig a szóalak egészéből és a mondatbeli szerepből dönts!"
+      "def": "Ugyanaz a hangsor más-más szóelem lehet: **-t** = tárgyrag (*almát*), a múlt idő jele (*látott*), befejezett melléknévi igenév képzője (*a látott film*); **-k** = többes szám jele (*házak*) vagy igei személyrag (*látok*); **-i** = melléknévképző (*budai*) vagy birtoktöbbesítő jel (*házai*); **-é** = birtokjel (*Annáé*)."
     }
   ],
   "method": "**Szóelemzés – lépésről lépésre**\n\n1. **Keresd meg a szótövet:** vágd le a toldalékokat jobbról balra, amíg önálló jelentésű szót kapsz (*barátságosabban* → *barát*). Összetett szónál jelöld mindkét tövet (*Német + ország*).\n2. **Haladj balról jobbra a toldalékokon**, és mindegyikről kérdezd meg:\n   - Új szót hoz létre, változik a jelentés vagy a szófaj? → **képző** (*barát → barátság → barátságos*).\n   - Csak árnyalja a jelentést (mód, idő, szám, birtokos, fok)? → **jel** (*-abb*: középfok).\n   - A mondatbeli viszonyt jelöli, és a szó végén áll? → **rag** (*-an*: módhatározó rag).\n3. **Írd le jelölve:** *barát* (tő) + *-ság* (képző) + *-os* (képző) + *-abb* (jel) + *-an* (rag). A kötőhangzót (*ház-a-k*) a toldalék részének tekintheted.\n4. **Ellenőrizd a sorrendet:** képző – jel – rag. Ha rag után még toldalékot találtál, valamit rosszul azonosítottál.\n\n**Szófaj-meghatározás – a gyakori érettségi kérdésekre szabva**\n\n1. **Olvasd el a teljes mondatot**, mert a szófaj a szerepből derül ki.\n2. **Kérdezz rá a szóra:** ki? mi? → főnév; milyen? melyik? → melléknév; hány? hányadik? → számnév; mit csinál? mi történik? → ige; hol? mikor? hogyan? (ragtalanul) → határozószó.\n3. **Igenév vagy ige?** Ha a szó jelzőként egy főnév előtt áll, **melléknévi igenév** (*a tisztelt író, a nyomtatott könyv*); ha a mondat állítmánya és múlt időt fejez ki, **ige** (*Az író megőszült.*). A *-t/-tt* végű alak tehát lehet mindkettő!\n4. **Névmás?** Helyettesíti-e más szófajú szót? Ha igen, határozd meg a fajtáját (*mindenki* – általános, *az* + főnév nélkül vagy *azt, ott* – mutató).\n5. **Névelő vagy névmás?** Az *a, az, egy* főnév előtt, hangsúlytalanul névelő (*az ablak*); önállóan, mondatrészként mutató névmás (*Az nem igaz.*), az *egy* pedig számnév is lehet (*egy alma, nem kettő*).\n6. **Az érettségi rovatba** egy szót írj, a szövegből betűhíven kimásolva; ha összetett elemet kérnek (pl. *szótő + feltételes mód jele + igei személyrag*), olyan szót keress, amelyben **pontosan** ezek az elemek vannak, más nincs (*látnánk*: lát + ná + nk).",
@@ -344,13 +344,6 @@
     }
   ],
   "summary": [
-    "A szóalak felépítése: szótő + képző + jel + rag; a sorrend kötött, a rag a szó végén áll.",
-    "A képző új szót hoz létre, a jel árnyalja a jelentést (mód, idő, szám, birtokos, fok), a rag a mondatbeli viszonyt fejezi ki.",
-    "A fő szóalkotási módok a szóösszetétel (alárendelő és mellérendelő, ikerszó) és a szóképzés; ritkábbak a szórövidülés, a mozaikszó, a szóelvonás és a szóösszevonás.",
-    "A szófaji rendszer három csoportja: alapszófajok (ige, főnév, melléknév, számnév, határozószó, igenevek, névmások), viszonyszók (névelő, névutó, kötőszó, segédige, igekötő, tagadószó), mondatszók (indulatszó, hangutánzó és interakciós mondatszók, módosítószó – rendszertől függően).",
-    "Az igenevek: főnévi (-ni), melléknévi – folyamatos (-ó/-ő), befejezett (-t/-tt), beálló (-andó/-endő) –, határozói (-va/-ve, -ván/-vén).",
-    "A névmások fajtái: személyes, birtokos, visszaható, kölcsönös, mutató, kérdő, vonatkozó, határozatlan, általános.",
-    "A szófajt mindig a mondatbeli szerepből határozd meg: ugyanaz a -t/-tt végű szó lehet ige és melléknévi igenév is.",
     "Az érettségin a kért elemre egyetlen, a szövegből betűhíven kimásolt szót írj, amely pontosan a kért szóelemeket tartalmazza."
   ],
   "check": {

@@ -67,7 +67,7 @@
   },
   {
    "term": "Jellemzés (direkt és indirekt)",
-   "def": "Direkt jellemzés: az elbeszélő vagy egy szereplő kimondja a tulajdonságot. Indirekt: a tettekből, beszédmódból, gesztusokból, külsőből, környezetből következtetünk. Az érettségin az indirekt jellemzés kimutatása ér többet."
+   "def": "Direkt jellemzés: az elbeszélő vagy egy szereplő kimondja a tulajdonságot. Indirekt: a tettekből, beszédmódból, gesztusokból, külsőből, környezetből következtetünk."
   },
   {
    "term": "Nyelvi és nem nyelvi kommunikáció",
@@ -83,7 +83,7 @@
   },
   {
    "term": "Ballada",
-   "def": "Lírai, epikai és drámai elemeket ötvöző, rövid verses műfaj: tragikus történet, sűrített, gyakran kihagyásos (szaggatott) elbeszélés, párbeszédes jelenetek, ismétlések. Az elbeszélői szólam és a szerkezet vizsgálata epikai módszerrel történik."
+   "def": "Lírai, epikai és drámai elemeket ötvöző, rövid verses műfaj: tragikus történet, sűrített, gyakran kihagyásos (szaggatott) elbeszélés, párbeszédes jelenetek, ismétlések."
   },
   {
    "term": "Általános érvényű üzenet",
@@ -135,14 +135,7 @@
   }
  ],
  "summary": [
-  "Epikai szövegnél az elbeszélő, a nézőpont, a szerkezet, az időkezelés, a szereplők és a motívumok vizsgálata adja az értelmezés gerincét.",
-  "Az elbeszélő nem azonos a szerzővel; jellemezd személyét, nézőpontját és hangját.",
-  "A cselekményt csak bizonyítéknak használd: minden bekezdés értelmező állítással induljon.",
-  "A szereplőket indirekt jellemzéssel – tettek, beszéd, gesztus, hallgatás – mutasd be.",
-  "A fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér.",
-  "Drámarészletnél a replikák, a szerzői utasítások és a konfliktus a kulcs; a teljes mű ismerete nem elvárás.",
-  "Balladánál az elbeszélői szólam, a sűrített, kihagyásos szerkezet és a párbeszédek szerepét vizsgáld.",
-  "A befejezésben a megfigyelésekből levezetett, általános érvényű jelentésig és saját véleményig juss el."
+  "A fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér."
  ],
  "check": {
   "quick": [

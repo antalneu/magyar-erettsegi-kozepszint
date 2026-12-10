@@ -21,7 +21,7 @@
     },
     {
       "term": "gondolati líra",
-      "def": "Elvont kérdéseket (lét, rend, szabadság, idő, történelem) feldolgozó vers. József Attila nagy gondolati versei: *Eszmélet*, *A Dunánál*, *Óda*."
+      "def": "Elvont kérdéseket (lét, rend, szabadság, idő, történelem) feldolgozó vers."
     },
     {
       "term": "óda",
@@ -33,7 +33,7 @@
     },
     {
       "term": "önmegszólító vers",
-      "def": "A beszélő egyes szám második személyben fordul önmagához – a belső vívódás, önvizsgálat eszköze. József Attila kései verseiben gyakori."
+      "def": "A beszélő egyes szám második személyben fordul önmagához – a belső vívódás, önvizsgálat eszköze."
     },
     {
       "term": "létösszegző (kései) versek",
@@ -97,14 +97,9 @@
     }
   ],
   "summary": [
-    "József Attila (Budapest, 1905 – Balatonszárszó, 1937) a 20. századi magyar líra egyik legnagyobb alakja; születésnapja, április 11. a magyar költészet napja.",
-    "Szegénységben nőtt fel: apja elhagyta a családot, Öcsödön nevelőszülőknél élt, anyja 1919-ben meghalt.",
-    "A *Tiszta szívvel* (1925) lázadó verse miatt Horger Antal kizárta a tanári pályáról; tanult Bécsben és Párizsban is.",
     "Az 1930-as évek elején a tájlíra és a szociális líra egyesül verseiben (*Külvárosi éj*, 1932); közben a kommunista mozgalomhoz is csatlakozott, majd eltávolodott tőle.",
     "Nagy gondolati versei: *Óda* (1933, kozmikus szerelmi vers), *Eszmélet* (1933–34), *A Dunánál* (1936, közösségi óda).",
-    "Az anya-motívum az életmű egyik középpontja (*Mama*, 1934; *Kései sirató*, 1935).",
-    "1936-ban a *Szép Szó* folyóirat szerkesztője lett; ekkor jelent meg utolsó kötete, a *Nagyon fáj*.",
-    "Kései verseiben (1937) a magány, a bűntudat és a halál közelsége mellett a humanista hitvallás is megszólal (*Születésnapomra*, *Thomas Mann üdvözlése*)."
+    "1936-ban a *Szép Szó* folyóirat szerkesztője lett; ekkor jelent meg utolsó kötete, a *Nagyon fáj*."
   ],
   "check": {
     "quick": [

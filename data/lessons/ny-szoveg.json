@@ -199,27 +199,27 @@
     },
     {
       "term": "téma és réma",
-      "def": "A mondat **témája** az ismert, már szóba került elem (amiről beszélünk), **rémája** az új közlés (amit mondunk róla): *A könyvtárat (téma) tavaly újították fel (réma).* Az előző mondat rémájából gyakran a következő mondat témája lesz – ez a **tématartás és témaváltás** viszi előre a szöveget. Ha minden mondat új témával indul, a szöveg szétesik."
+      "def": "A mondat **témája** az ismert, már szóba került elem (amiről beszélünk), **rémája** az új közlés (amit mondunk róla): *A könyvtárat (téma) tavaly újították fel (réma).* Az előző mondat rémájából gyakran a következő mondat témája lesz – ez a **tématartás és témaváltás** viszi előre a szöveget."
     },
     {
       "term": "tételmondat és bekezdés",
-      "def": "A **bekezdés** a szöveg tartalmilag és formailag elkülönülő egysége (új sor, behúzás), egy részgondolatot fejt ki. Fő gondolatát a **tételmondat** mondja ki – leggyakrabban a bekezdés elején, de állhat középen vagy a végén (összegzésként) is; a többi mondat **kifejti, indokolja, példával támasztja alá**. Gyakori érettségi helyzet: a **bevezető bekezdés** általános megállapításait a szöveg későbbi részei konkrét példákkal bontják ki."
+      "def": "A **bekezdés** a szöveg tartalmilag és formailag elkülönülő egysége (új sor, behúzás), egy részgondolatot fejt ki. Gyakori érettségi helyzet: a **bevezető bekezdés** általános megállapításait a szöveg későbbi részei konkrét példákkal bontják ki."
     },
     {
       "term": "szövegszerkezet: mikro- és makroszerkezet",
-      "def": "**Mikroszerkezet:** mondat → mondatcsoport (mondattömb) → bekezdés. **Makroszerkezet:** a nagyobb egységek – **bevezetés, tárgyalás, befejezés**; hosszabb szövegben **szakasz** (fejezet, alcímmel jelölt rész). A szerkezeti egységek között a **logikai viszony** lehet ok–okozati, időrendi, ellentétes, általános–konkrét, probléma–megoldás. A szöveg **mérete** (terjedelme) a műfajhoz igazodik: a hír rövid, a tanulmány hosszú."
+      "def": "**Mikroszerkezet:** mondat → mondatcsoport (mondattömb) → bekezdés. A szerkezeti egységek között a **logikai viszony** lehet ok–okozati, időrendi, ellentétes, általános–konkrét, probléma–megoldás. A szöveg **mérete** (terjedelme) a műfajhoz igazodik: a hír rövid, a tanulmány hosszú."
     },
     {
       "term": "a cím szerepe",
-      "def": "A cím **megnevezi a témát**, **figyelmet kelt** és **értelmezési irányt ad**. Lehet **tematikus** (tárgyszerű, összegző: *A papírgyártás története*) vagy **rematikus/figyelemfelkeltő** (*Átkok a könyvlapokon*), szójátékos, kérdő. Érettségin gyakori kérés az **összegző cím** megadott szószámmal: ilyenkor a cím a szövegrész egészét fedje le, ne egy részletét, és tartsd be a formai megkötéseket (szószám, tulajdonnév tilalma)."
+      "def": "A cím **megnevezi a témát**, **figyelmet kelt** és **értelmezési irányt ad**. Érettségin gyakori kérés az **összegző cím** megadott szószámmal: ilyenkor a cím a szövegrész egészét fedje le, ne egy részletét, és tartsd be a formai megkötéseket (szószám, tulajdonnév tilalma)."
     },
     {
       "term": "szövegtípusok",
-      "def": "**Közlésmód szerint:** elbeszélő (időrendben haladó történés), leíró (tárgy, hely, személy jellemzése), érvelő (állítás + indoklás), magyarázó/értelmező; a közlésformák szerint tájékoztató, érvelő, meggyőző, vitázó. **Nyelvhasználati színtér szerint:** mindennapi (magánéleti), közéleti és hivatalos, tudományos (és ismeretterjesztő), publicisztikai, szépirodalmi. **Megjelenés szerint:** szóbeli – írott; hagyományos – digitális; **folyamatos** (mondatokból, bekezdésekből álló: cikk, levél, regény) – **nem folyamatos** (táblázat, grafikon, menetrend, űrlap, térkép) – **kevert** (pl. weboldal). **Közlésirány szerint:** dialogikus (párbeszédes) – monologikus."
+      "def": "**Közlésmód szerint:** elbeszélő (időrendben haladó történés), leíró (tárgy, hely, személy jellemzése), érvelő (állítás + indoklás), magyarázó/értelmező; a közlésformák szerint tájékoztató, érvelő, meggyőző, vitázó. **Megjelenés szerint:** szóbeli – írott; hagyományos – digitális; **folyamatos** (mondatokból, bekezdésekből álló: cikk, levél, regény) – **nem folyamatos** (táblázat, grafikon, menetrend, űrlap, térkép) – **kevert** (pl. weboldal). **Közlésirány szerint:** dialogikus (párbeszédes) – monologikus."
     },
     {
       "term": "szóbeliség és írásbeliség; szövegfonetikai eszközök",
-      "def": "A **szóbeli** szöveg spontánabb, kevésbé szerkesztett, ismétlésekkel, hiányos mondatokkal, és a beszédhelyzet (nem nyelvi jelek) segíti a megértést. Kifejezőeszközei a **szövegfonetikai eszközök**: hangsúly, hanglejtés, hangerő, szünet, beszédtempó. Az **írott** szöveg tervezett, szerkesztett, javítható; ezeket az eszközöket az **írásjelek** pótolják. Pl. az **idézőjel** jelölhet szó szerinti idézetet, de azt is, hogy egy kifejezés **nem szó szerint, hanem átvitt vagy ironikus értelemben** értendő (*a pesti „száműzetés”*)."
+      "def": "A **szóbeli** szöveg spontánabb, kevésbé szerkesztett, ismétlésekkel, hiányos mondatokkal, és a beszédhelyzet (nem nyelvi jelek) segíti a megértést. Az **írott** szöveg tervezett, szerkesztett, javítható; ezeket az eszközöket az **írásjelek** pótolják. Pl. az **idézőjel** jelölhet szó szerinti idézetet, de azt is, hogy egy kifejezés **nem szó szerint, hanem átvitt vagy ironikus értelemben** értendő (*a pesti „száműzetés”*)."
     },
     {
       "term": "szövegköziség (intertextualitás)",
@@ -275,14 +275,8 @@
     }
   ],
   "summary": [
-    "A szöveg a mondatnál nagyobb, témájában egységes, lezárt, összefüggő és kommunikációs funkciót betöltő nyelvi egység; a címzett mindig formálja.",
-    "A kohéziót grammatikai (névmás, névelő, kötőszó, egyeztetés, igeidő) és jelentésbeli (kulcsszó, ismétlés, szinonima, fölé-/alárendelt fogalom, témaháló, cím) kapcsolóelemek teremtik meg.",
-    "A visszautalás (anafora) korábbi, az előreutalás (katafora) később következő elemre mutat; a téma–réma lánc viszi előre a gondolatmenetet.",
-    "A bekezdés egy részgondolatot fejt ki, ennek összegzője a tételmondat; a makroszerkezet bevezetésből, tárgyalásból és befejezésből áll.",
-    "A szövegek közlésmód (elbeszélő, leíró, érvelő), színtér (mindennapi, hivatalos, tudományos, publicisztikai, szépirodalmi) és megjelenés (szóbeli/írott, folyamatos/nem folyamatos, digitális/hagyományos) szerint csoportosíthatók.",
     "A szóbeli szöveg kifejezőeszközei a szövegfonetikai eszközök (hangsúly, hanglejtés, hangerő, szünet, tempó), az írottban ezeket az írásjelek pótolják.",
-    "Az intertextualitás formái: idézet, vendégszöveg, utalás, parafrázis, paródia, mottó, mém; a fogalom Julia Kristeva nevéhez kötődik (1960-as évek második fele).",
-    "Az önéletrajz, a motivációs levél és a hivatalos levél kötött szerkezetű gyakorlati szövegek: pontosság, tárgyszerűség és a címzetthez igazított hangnem a követelmény."
+    "Az intertextualitás formái: idézet, vendégszöveg, utalás, parafrázis, paródia, mottó, mém; a fogalom Julia Kristeva nevéhez kötődik (1960-as évek második fele)."
   ],
   "check": {
     "quick": [

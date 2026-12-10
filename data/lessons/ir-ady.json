@@ -25,7 +25,7 @@
     },
     {
       "term": "ars poetica",
-      "def": "Költői hitvallás: a költő szerepéről, feladatáról, a költészet céljáról szóló vers. Adynál: a *Góg és Magóg fia vagyok én…* és az *Új vizeken járok*."
+      "def": "Költői hitvallás: a költő szerepéről, feladatáról, a költészet céljáról szóló vers."
     },
     {
       "term": "Léda-versek",
@@ -97,14 +97,7 @@
     }
   ],
   "summary": [
-    "Ady Endre (1877–1919) a magyar szimbolizmus megteremtője; az *Új versek* (1906) a modern magyar líra kezdete.",
-    "Köteteit tudatosan szerkesztette: nyitóvers + ciklusok; a fő témakörök: ars poetica, magyarság, szerelem, Isten, pénz, élet-halál, később a háború.",
-    "Ars poeticáiban a lázadó, újító, prófétai költő szerepét vállalja (*Góg és Magóg fia vagyok én…*, *Új vizeken járok*).",
-    "Magyarság-verseiben az elmaradott ország és a tehetség elfojtása a fő téma (*A magyar Ugaron*, *A Hortobágy poétája*); a kritika mögött mély hazaszeretet áll.",
-    "A Léda-szerelem harc és pusztulás (*Héja-nász az avaron*), a szakítás verse az *Elbocsátó, szép üzenet*; a Csinszka-versekben a szerelem menedék (*Őrizem a szemed*).",
-    "Istenes verseiben (*A Sion-hegy alatt*) Isten-kereső, bizonytalan, gyermeki emlékekből táplálkozó viszony jelenik meg.",
-    "*A halottak élén* (1918) háborús verseiben a humánum megőrzése és a pusztulás látomása áll középpontban (*Emlékezés egy nyár-éjszakára*).",
-    "Nyelvére jellemző a szimbólum, a látomás, az archaizálás, a nagy kezdőbetűs fogalmak és az erős zeneiség."
+    "Magyarság-verseiben az elmaradott ország és a tehetség elfojtása a fő téma (*A magyar Ugaron*, *A Hortobágy poétája*); a kritika mögött mély hazaszeretet áll."
   ],
   "check": {
     "quick": [

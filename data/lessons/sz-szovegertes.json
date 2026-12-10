@@ -56,7 +56,7 @@
   },
   {
    "term": "Részletező (értelmező) olvasás",
-   "def": "Lassú, mondatról mondatra haladó olvasás a kijelölt részben: logikai kapcsolatok, utalások, rejtett (kikövetkeztethető) jelentések feltárása. Ezt az indokló, következtető, összevető kérdéseknél használod."
+   "def": "Lassú, mondatról mondatra haladó olvasás a kijelölt részben: logikai kapcsolatok, utalások, rejtett (kikövetkeztethető) jelentések feltárása."
   },
   {
    "term": "Szövegegység",
@@ -133,12 +133,6 @@
  ],
  "summary": [
   "Az I. feladatlap 90 perces: 40 pont szövegértés-nyelv, 20 pont irodalom; a szövegértésre kb. 60 percet szánj.",
-  "Az alapszöveg 800–1000 szavas ismeretterjesztő vagy publicisztikai írás; szöveggyűjtemény nem használható, helyesírási szótár igen.",
-  "Három olvasásmódot váltogass: átfutó (áttekintés), keresgélő (adott hely megtalálása), részletező (értelmezés).",
-  "A zárójeles szám megmondja, melyik szövegegységből kell válaszolnod; a máshonnan vett információ nem ér pontot.",
-  "Pontosan annyi elemet írj, amennyit a feladat kér: többlet esetén az első megadott számú válasz számít.",
-  "Fél pont nincs, a hiányzó válasz 0 pont – minden kérdésre írj valamit.",
-  "Az idézetet szó szerint és idézőjelben add meg; az indoklásban nevezd meg az okot.",
   "A válaszok helyesírását is javítják, és a hibák beszámítanak a −8 pontos levonásba."
  ],
  "check": {

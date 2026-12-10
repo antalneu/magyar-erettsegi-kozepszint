@@ -66,7 +66,7 @@
   },
   {
    "term": "Létösszegző (számvető) vers",
-   "def": "Verstípus, amelyben a beszélő visszatekint addigi életére, értelmezi és értékeli azt. Jellemző rá a múlt és a jelen szembesítése, gyakran az önmegszólítás, valamint évszak-, napszak-, utazás- vagy hajózásképek."
+   "def": "Verstípus, amelyben a beszélő visszatekint addigi életére, értelmezi és értékeli azt."
   },
   {
    "term": "Számvetés élethelyzete",
@@ -130,14 +130,7 @@
   }
  ],
  "summary": [
-  "Az életmű-feladatban egy téma vagy költőszerep változását követed végig, legalább három, különböző pályaszakaszból vett művön.",
-  "A verstípus-feladatban több különböző szerző művein mutatod meg egy típus közös jegyeit és egyedi változatait.",
-  "Életmű-feladatnál idővonallal, korszakolással kezdj; verstípusnál a típus meghatározásával.",
-  "Az életrajz csak a változás magyarázatára szolgál, nem a dolgozat tárgya.",
-  "A létösszegző vers lényege a visszatekintés, az időszembesítés és az életút értékelése.",
-  "A kért szempontokat (beszédmód, élethelyzet, képek) művenként érdemes teljesíteni.",
-  "A változást jelző átvezetések teszik láthatóvá a fejlődésvonalat.",
-  "Bizonytalan évszám helyett elég a pontos relatív időrend."
+  "A változást jelző átvezetések teszik láthatóvá a fejlődésvonalat."
  ],
  "check": {
   "quick": [

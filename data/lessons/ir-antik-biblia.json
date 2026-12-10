@@ -16,7 +16,7 @@
     },
     {
       "term": "eposz és eposzi kellékek",
-      "def": "Verses nagyepika, amely egy közösség sorsát meghatározó, kiemelkedő hős tetteiről szól, isteni beavatkozással. **Eposzi kellékek:** *invokáció* (segélykérés a Múzsától), *propozíció* (tárgymegjelölés), *in medias res* (a cselekmény közepébe vágó kezdés), *enumeráció* (seregszemle), *epitheton ornans* (állandó díszítő jelző), *eposzi hasonlat*, *csodás elemek* (istenek beavatkozása). Mintái Homérosz eposzai, a rómaiaknál Vergilius *Aeneis*e."
+      "def": "Verses nagyepika, amely egy közösség sorsát meghatározó, kiemelkedő hős tetteiről szól, isteni beavatkozással. **Eposzi kellékek:** *invokáció* (segélykérés a Múzsától), *propozíció* (tárgymegjelölés), *in medias res* (a cselekmény közepébe vágó kezdés), *enumeráció* (seregszemle), *epitheton ornans* (állandó díszítő jelző), *eposzi hasonlat*, *csodás elemek* (istenek beavatkozása)."
     },
     {
       "term": "homéroszi eposzok",
@@ -36,7 +36,7 @@
     },
     {
       "term": "Biblia",
-      "def": "A zsidó és a keresztény vallás szent iratainak gyűjteménye (a görög *biblia* = könyvek). Két része: az **Ószövetség** (a protestáns kánonban 39 könyv: Mózes öt könyve, történeti könyvek, bölcsességirodalom, prófétai könyvek) és az **Újszövetség** (27 könyv: négy evangélium, az Apostolok cselekedetei, levelek, a Jelenések könyve). Az első teljes magyar protestáns fordítás **Károli Gáspár** munkája: a **Vizsolyi Biblia** (1590)."
+      "def": "A zsidó és a keresztény vallás szent iratainak gyűjteménye (a görög *biblia* = könyvek). Két része: az **Ószövetség** (a protestáns kánonban 39 könyv: Mózes öt könyve, történeti könyvek, bölcsességirodalom, prófétai könyvek) és az **Újszövetség** (27 könyv: négy evangélium, az Apostolok cselekedetei, levelek, a Jelenések könyve)."
     },
     {
       "term": "bibliai műfajok",
@@ -96,13 +96,7 @@
     }
   ],
   "summary": [
-    "Az európai irodalom két alapja az antik görög–római irodalom és a Biblia: műfajaink, hőstípusaink és toposzaink nagy része innen ered.",
-    "Homérosz *Iliász*a és *Odüsszeiá*ja 24 énekes, hexameteres eposz; az előbbi Akhilleusz haragjáról, az utóbbi Odüsszeusz hazatéréséről szól.",
-    "Az eposzi kellékek: invokáció, propozíció, in medias res, enumeráció, állandó jelző, eposzi hasonlat, csodás elemek.",
-    "A római aranykor költői: Vergilius (*Aeneis*, *Eclogák*), Horatius (*Ódák*, carpe diem, arany középút), Ovidius (*Átváltozások*, száműzetés Tomiba); Catullus a személyes szerelmi líra mestere.",
-    "A Biblia két része az Ószövetség és az Újszövetség; az első teljes magyar protestáns fordítás Károli Gáspár Vizsolyi Bibliája (1590).",
     "A bibliai műfajok közül az irodalomban különösen fontos a zsoltár, a bölcsességirodalom, a prófétai könyv, az evangélium, a példázat és az apokalipszis.",
-    "Kulcsfontosságú toposzok: út és hazatérés, alászállás, bűn és bűnhődés, kert, sziget, hiábavalóság, carpe diem.",
     "A magyar irodalom folyamatosan újraírja ezeket az előképeket – Zrínyitől és Janus Pannoniustól Babits *Jónás könyvé*ig."
   ],
   "check": {

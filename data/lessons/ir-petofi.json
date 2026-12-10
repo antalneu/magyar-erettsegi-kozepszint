@@ -25,7 +25,7 @@
     },
     {
       "term": "hitvesi líra",
-      "def": "A házastárshoz írt szerelmes vers. Petőfi a magyar hitvesi költészet megteremtője: a Szendrey Júliához írt versek (*Szeptember végén*, *Minek nevezzelek?*) a házasságot a szerelem beteljesüléseként mutatják."
+      "def": "A házastárshoz írt szerelmes vers."
     },
     {
       "term": "ars poetica, programvers",
@@ -33,15 +33,15 @@
     },
     {
       "term": "látomásos (vátesz) költőszerep",
-      "def": "A romantikus költő mint próféta, a nép vezére és a jövő látnoka. Petőfinél a világszabadság eszméjéhez kapcsolódik (*Egy gondolat bánt engemet…*)."
+      "def": "A romantikus költő mint próféta, a nép vezére és a jövő látnoka."
     },
     {
       "term": "elbeszélő költemény",
-      "def": "Verses epikai mű, rövidebb és kevesebb szereplős, mint az eposz. Petőfitől: *János vitéz* (népies, meseszerű), *Az apostol* (tragikus, társadalmi). Arany *Toldi*ja is ide tartozik."
+      "def": "Verses epikai mű, rövidebb és kevesebb szereplős, mint az eposz. Arany *Toldi*ja is ide tartozik."
     },
     {
       "term": "komikus eposz",
-      "def": "Az eposz kellékeit (invokáció, seregszemle, csodás elemek, hősi harc) jelentéktelen, hétköznapi tárgyra alkalmazó, parodisztikus mű. Petőfinél: *A helység kalapácsa* (1844)."
+      "def": "Az eposz kellékeit (invokáció, seregszemle, csodás elemek, hősi harc) jelentéktelen, hétköznapi tárgyra alkalmazó, parodisztikus mű."
     },
     {
       "term": "Felhők-ciklus",
@@ -93,8 +93,6 @@
     }
   ],
   "summary": [
-    "Petőfi Sándor (1823–1849) a magyar romantika és népiesség legnagyobb lírikusa; pályája alig hét év alatt bontakozott ki.",
-    "A népiesség nála demokratikus program: a nép nyelve, formái és szemlélete az irodalom középpontjába kerül.",
     "Tájköltészete az Alföldet a szabadság és a szülőföld szimbólumává emelte (*Az Alföld*, *A Tisza*).",
     "A magyar hitvesi líra megteremtője: a Szendrey Júliához írt versek a szerelem beteljesülését és a hűséget mutatják (*Szeptember végén*, *Minek nevezzelek?*).",
     "*A XIX. század költői* (1847) programverse a költőt a nép vezetőjeként, „lángoszlopként” határozza meg.",

@@ -18,7 +18,7 @@
   },
   {
    "term": "epikai műfajok",
-   "def": "**Eposz:** verses nagyepika, kiemelkedő hős egy közösség sorsát eldöntő tetteiről, isteni beavatkozással és eposzi kellékekkel (invokáció, propozíció, *in medias res* kezdés, enumeráció, állandó jelző, eposzi hasonlat). **Elbeszélő költemény:** verses epika, de kötetlenebb, rendszerint csodás elemek és eposzi kellékek nélkül. **Regény:** prózai nagyepika, sok szereplővel, szövevényes cselekménnyel. **Novella:** rövid prózai mű, kevés szereplő, egy szál, gyakran váratlan fordulat. **Anekdota:** csattanós, rövid történet egy esetről. **Legenda:** szentek életéről szóló elbeszélés. **Fabula (állatmese):** állatszereplős, tanulsággal záruló rövid történet."
+   "def": "**Eposz:** verses nagyepika, kiemelkedő hős egy közösség sorsát eldöntő tetteiről, isteni beavatkozással és eposzi kellékekkel (invokáció, propozíció, *in medias res* kezdés, enumeráció, állandó jelző, eposzi hasonlat). **Regény:** prózai nagyepika, sok szereplővel, szövevényes cselekménnyel. **Novella:** rövid prózai mű, kevés szereplő, egy szál, gyakran váratlan fordulat. **Anekdota:** csattanós, rövid történet egy esetről. **Legenda:** szentek életéről szóló elbeszélés. **Fabula (állatmese):** állatszereplős, tanulsággal záruló rövid történet."
   },
   {
    "term": "drámai műfajok és átmeneti műfajok",
@@ -50,7 +50,7 @@
   },
   {
    "term": "strófaszerkezetek",
-   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Szapphói strófa:** három szapphói tizenegyes (– ∪ – – – ∪ ∪ – ∪ – –) és egy rövid **adoniszi sor** (– ∪ ∪ – –). **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
+   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
   },
   {
    "term": "poétikai alapfogalmak: lírai én, beszédhelyzet, motívum, toposz, kompozíció",
@@ -102,14 +102,8 @@
   }
  ],
  "summary": [
-  "A három műnem a líra, az epika és a dráma; a ballada vegyes műnemű (lírai, epikai és drámai jegyekkel).",
   "Az ars poetica téma, nem műfaj; a lírai műfajok közül a leggyakoribb kérdés a dal, az óda, az elégia és az epigramma.",
-  "Az eposz és az elbeszélő költemény különbsége az eposzi kellékekben és a csodás elemekben (isteni beavatkozásban) van.",
-  "Időmértékes verselésben a hosszú és rövid szótagok váltakozása adja a ritmust; hosszú a szótag, ha hosszú a magánhangzója, vagy két mássalhangzó követi.",
-  "Ütemhangsúlyos verselésben a szótagszám és az ütemek tagolása számít (felező nyolcas: 4 | 4, felező tizenkettes: 6 | 6).",
-  "A disztichon hexameter + pentameter; a szapphói strófa három tizenegyes és egy adoniszi sor.",
-  "A rímképlet betűkkel jelöli a rímrendet: aabb páros, abab kereszt, abba ölelkező, aaaa bokorrím; aba bcb tercina, aab ccb ddb Balassi-strófa.",
-  "A formát mindig a jelentéssel összekötve kell bemutatni: mit erősít, mit hangsúlyoz a választott versforma."
+  "A disztichon hexameter + pentameter; a szapphói strófa három tizenegyes és egy adoniszi sor."
  ],
  "check": {
   "quick": [

@@ -240,7 +240,7 @@
     },
     {
       "term": "írásban jelölt teljes hasonulás",
-      "def": "A **-val/-vel** és a **-vá/-vé** rag *v*-je mássalhangzóra végződő szóhoz kapcsolódva hasonul a tő végi mássalhangzóhoz, és ezt írásban is jelöljük: *bottal, kézzel, dátummal, vízzé, hanggal*. Ez az érettségi feladatlapok kedvelt kérdése („írásban jelölt teljes hasonulás”). Kettős mássalhangzóra végződő családnévnél kötőjelet írunk: *Kiss-sel, Papp-pal*; számjegy, betűszó után is: *4-gyel, DNS-sel*."
+      "def": "A **-val/-vel** és a **-vá/-vé** rag *v*-je mássalhangzóra végződő szóhoz kapcsolódva hasonul a tő végi mássalhangzóhoz, és ezt írásban is jelöljük: *bottal, kézzel, dátummal, vízzé, hanggal*. Kettős mássalhangzóra végződő családnévnél kötőjelet írunk: *Kiss-sel, Papp-pal*; számjegy, betűszó után is: *4-gyel, DNS-sel*."
     },
     {
       "term": "hagyomány szerinti írásmód",
@@ -252,7 +252,7 @@
     },
     {
       "term": "egybe- és különírás",
-      "def": "A szóösszetételt egybeírjuk (*vasútállomás, folyóirat*), a szókapcsolatot külön (*szép idő, nagy ház*). Az egybeírás jelentésváltozást jelez (*nagyapa* ≠ *nagy apa*). Az igekötő az ige előtt egybeírandó (*lemegy*), hátravetve vagy segédigével külön (*megy le, le fog menni*). A tagadószót külön írjuk (*nem tudom, nem igaz*). A hat szótagnál hosszabb, legalább háromtagú összetételek fő határán kötőjel áll (*labdarúgó-világbajnokság*)."
+      "def": "A szóösszetételt egybeírjuk (*vasútállomás, folyóirat*), a szókapcsolatot külön (*szép idő, nagy ház*). Az egybeírás jelentésváltozást jelez (*nagyapa* ≠ *nagy apa*). Az igekötő az ige előtt egybeírandó (*lemegy*), hátravetve vagy segédigével külön (*megy le, le fog menni*). A tagadószót külön írjuk (*nem tudom, nem igaz*)."
     },
     {
       "term": "kis és nagy kezdőbetű",
@@ -260,7 +260,7 @@
     },
     {
       "term": "központozás",
-      "def": "A tagmondatok határán általában vessző áll, kötőszóval vagy anélkül (*Tudom, hogy igazad van.*); kivétel pl. az *anélkül hogy* szerkezet. Idézetet idézőjel fog közre; idézeten belüli idézethez »lúdlábat« használunk. A gondolatjel (–) közbevetést, párbeszédet jelöl, a kötőjel (-) szavakat kapcsol (*egy-egy*) és elválaszt. Keltezés: *2027. május 3.*"
+      "def": "A tagmondatok határán általában vessző áll, kötőszóval vagy anélkül (*Tudom, hogy igazad van.*); kivétel pl. az *anélkül hogy* szerkezet. Idézetet idézőjel fog közre; idézeten belüli idézethez »lúdlábat« használunk. Keltezés: *2027. május 3.*"
     },
     {
       "term": "helyesírási hibapont és vizsgapont",
@@ -311,16 +311,7 @@
       "fix": "Az összetett szó egy fogalom → egybe (*szövegértés, verselemzés, nyelvújítás*); a jelzős szókapcsolat két külön fogalom → külön (*lírai én, szép vers*). Ha bizonytalan vagy: szótár."
     }
   ],
-  "summary": [
-    "A helyesírás négy alapelve: kiejtés szerinti, szóelemző, hagyomány szerinti és egyszerűsítő írásmód.",
-    "A szóelemzés miatt a legtöbb hasonulást (zöngésség szerinti, teljes, összeolvadás, rövidülés, kiesés) írásban nem jelöljük: népdal, egészség, látja, mondja.",
-    "Kivétel: a -val/-vel és -vá/-vé rag v-jének teljes hasonulását jelöljük (bottal, kézzel, vízzé) – ez az „írásban jelölt teljes hasonulás”.",
-    "Az egyszerűsítő írásmód szerint a többjegyű betűből csak az elsőt kettőzzük (asszonnyal), összetételek határán azonban nincs egyszerűsítés (jegygyűrű).",
-    "Az igekötő az ige előtt egybe-, hátravetve vagy segédigével különírandó; a tagadószót mindig külön írjuk.",
-    "Egyelemű tulajdonnévből képzett melléknév kisbetűs (balatoni), több elemű tulajdonnév -i-s alakja kötőjeles (New York-i); műcímben csak az első szó nagybetűs.",
-    "Tagmondathatáron vessző áll; az idézetet idézőjel fogja közre.",
-    "Az írásbelin a teljes dolgozat helyesírása legfeljebb −8, az íráskép legfeljebb −2 pontot jelenthet a 12. kiadás szerint."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

@@ -200,7 +200,7 @@
     },
     {
       "term": "metonímia",
-      "def": "**Névátvitel érintkezés (valóságos kapcsolat) alapján**: két fogalom térben, időben, anyagában vagy ok-okozatilag összefügg, ezért az egyik nevét a másikra használjuk. Típusai: **térbeli** (*a ház elcsendesedett* – a benne lakók), **időbeli** (*a század ünnepelte* – a kor emberei), **anyagbeli** (*vasat ragadott* – fegyvert), **ok–okozati**, **tartó–tartalom** (*megivott egy pohárral*), **szerző–mű** (*Jókait olvasok*), **intézmény helye – intézmény** (*a Parlament döntött*). A metaforával szemben itt **nincs hasonlóság**, csak összetartozás."
+      "def": "**Névátvitel érintkezés (valóságos kapcsolat) alapján**: két fogalom térben, időben, anyagában vagy ok-okozatilag összefügg, ezért az egyik nevét a másikra használjuk. Típusai: **térbeli** (*a ház elcsendesedett* – a benne lakók), **időbeli** (*a század ünnepelte* – a kor emberei), **anyagbeli** (*vasat ragadott* – fegyvert), **ok–okozati**, **tartó–tartalom** (*megivott egy pohárral*), **szerző–mű** (*Jókait olvasok*), **intézmény helye – intézmény** (*a Parlament döntött*)."
     },
     {
       "term": "szinekdoché",
@@ -216,7 +216,7 @@
     },
     {
       "term": "alakzatok (egyszerűbb típusok)",
-      "def": "**Ismétlésen alapulók:** *ismétlés* (szó, szószerkezet megismétlése), *anafora* (sor- vagy mondatkezdő ismétlés), *refrén* (versszakonként visszatérő sor), *alliteráció* (szókezdő hangok összecsengése: *bús, borongós, bánatos*), *párhuzam* (azonos mondatszerkezetek egymás után). **Bővítésen alapulók:** *halmozás* (azonos mondatrészek, rokon fogalmak felsorolása), *fokozás* (egyre erősebb jelentésű elemek sora: *fáj, sajog, éget*). **Szembeállítás:** *ellentét* (antitézis). **Elhagyás:** *kihagyás (ellipszis)*, *elhallgatás*. **Mondatformák:** *költői (szónoki) kérdés* – választ nem vár, állítást nyomatékosít; *felkiáltás, megszólítás*. **Szórend:** *inverzió* (a megszokott szórend felcserélése)."
+      "def": "**Ismétlésen alapulók:** *ismétlés* (szó, szószerkezet megismétlése), *anafora* (sor- vagy mondatkezdő ismétlés), *refrén* (versszakonként visszatérő sor), *alliteráció* (szókezdő hangok összecsengése: *bús, borongós, bánatos*), *párhuzam* (azonos mondatszerkezetek egymás után). **Bővítésen alapulók:** *halmozás* (azonos mondatrészek, rokon fogalmak felsorolása), *fokozás* (egyre erősebb jelentésű elemek sora: *fáj, sajog, éget*). **Szembeállítás:** *ellentét* (antitézis). **Mondatformák:** *költői (szónoki) kérdés* – választ nem vár, állítást nyomatékosít; *felkiáltás, megszólítás*. **Szórend:** *inverzió* (a megszokott szórend felcserélése)."
     },
     {
       "term": "hangszimbolika, hangutánzás, hangulatfestés",
@@ -272,14 +272,8 @@
     }
   ],
   "summary": [
-    "A szókép jelentésátvitelen alapul, az alakzat a szavak elrendezésén (ismétlés, felsorolás, szembeállítás, elhagyás, szórend).",
     "A hasonlat kitett viszonyítással (mint, akár, -ként) állít párhuzamot; a metafora hasonlóság alapján nevezi meg az egyik dolgot a másik nevével (teljes vagy egyszerű metafora).",
-    "A megszemélyesítés emberi tulajdonságot, a szinesztézia más érzékterület minőségét viszi át – mindkettő a metafora sajátos fajtája.",
-    "A metonímia érintkezésen (térbeli, időbeli, anyagbeli, ok-okozati, tartó–tartalom) alapul, a szinekdoché rész–egész vagy faj–nem cseréje.",
-    "Az allegória végigvitt, egyértelműen megfejthető képsor; a szimbólum nyitott, többértelmű jelkép, amely önmagát is jelenti.",
-    "Az egyszerűbb alakzatok: ismétlés, anafora, refrén, alliteráció, párhuzam, halmozás, fokozás, ellentét, kihagyás, költői kérdés, felkiáltás, inverzió.",
-    "A hangutánzó szó hangot idéz (csobog), a hangulatfestő szó mozgást, látványt fest (ballag); a magas és mély magánhangzók eltérő hangulatot keltenek.",
-    "A verbális stílus dinamikus, cselekményes, a nominális állapotszerű, leíró; a körmondat hosszú, feszültséget keltő és feloldó, ünnepélyes mondat."
+    "A hangutánzó szó hangot idéz (csobog), a hangulatfestő szó mozgást, látványt fest (ballag); a magas és mély magánhangzók eltérő hangulatot keltenek."
   ],
   "check": {
     "quick": [

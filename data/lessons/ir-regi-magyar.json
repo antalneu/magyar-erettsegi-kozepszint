@@ -13,7 +13,7 @@
   "concepts": [
     {
       "term": "humanizmus, reneszánsz",
-      "def": "A 14–16. századi európai szellemi mozgalom, amely az antik (görög–római) műveltséget és az ember földi értékeit állítja középpontba. Magyarországon Mátyás király udvarában virágzott; nyelve elsősorban a **latin**. Legnagyobb költője **Janus Pannonius**, aki az itáliai humanista iskolában tanult, és antik formákban (epigramma, elégia) írt."
+      "def": "A 14–16. századi európai szellemi mozgalom, amely az antik (görög–római) műveltséget és az ember földi értékeit állítja középpontba. Legnagyobb költője **Janus Pannonius**, aki az itáliai humanista iskolában tanult, és antik formákban (epigramma, elégia) írt."
     },
     {
       "term": "epigramma és elégia Janus Pannoniusnál",
@@ -37,7 +37,7 @@
     },
     {
       "term": "vitézi (végvári) költészet",
-      "def": "A török elleni végvári harcok életformáját ábrázoló, dicsőítő líra. Legismertebb darabja Balassi *Egy katonaének* című verse (latin alcíme: *In laudem confiniorum* – A végek dicséretére), amely a végvári élet szabadságát, a tavaszi táj szépségét és a vitézi hivatás dicsőségét énekli meg. Balassi három nagy témája: **istenes**, **szerelmes** és **vitézi** versek."
+      "def": "A török elleni végvári harcok életformáját ábrázoló, dicsőítő líra. Legismertebb darabja Balassi *Egy katonaének* című verse (latin alcíme: *In laudem confiniorum* – A végek dicséretére), amely a végvári élet szabadságát, a tavaszi táj szépségét és a vitézi hivatás dicsőségét énekli meg."
     },
     {
       "term": "reneszánsz szerelmi líra – a Júlia-ciklus",
@@ -104,16 +104,7 @@
       "fix": "Reneszánsz: földi élet, ember, szépség, harmónia (Balassi vitézi és szerelmi versei). Barokk: Isten mindenhatósága, bűn–büntetés, mártírium, mulandóság, pompa, ellentétek (Zrínyi, Pázmány)."
     }
   ],
-  "summary": [
-    "A magyarországi humanizmus legnagyobb költője Janus Pannonius (1434–1472), aki latinul írt epigrammákat és elégiákat (*Egy dunántúli mandulafáról*, 1466).",
-    "A reformáció az anyanyelvű írásbeliséget hozta: Sylvester *Új testamentum*a (1541), Károli Vizsolyi Bibliája (1590), Heltai *Száz fabulá*ja (1566), Bornemisza *Magyar Elektrá*ja (1558), Tinódi históriás énekei (*Cronica*, 1554).",
-    "Balassi Bálint (1554–1594) három nagy témája az istenes, a szerelmes és a vitézi költészet; nevéhez fűződik a Balassi-strófa (aab ccb ddb).",
-    "A Júlia-ciklus (1588–89) Losonczy Annához szól; az *Egy katonaének* a végvári élet reneszánsz dicsérete.",
-    "A barokk fő magyar alakjai Pázmány Péter (*Kalauz*, 1613) és Zrínyi Miklós (1620–1664).",
-    "A *Szigeti veszedelem* (1651) 15 énekes barokk eposz a költő dédapjának szigetvári hősi haláláról; formája a Zrínyi-strófa.",
-    "A kuruc költészet a Rákóczi-szabadságharc (1703–1711) névtelen, kéziratos lírája (*Rákóczi-nóta*, *Csinom Palkó*).",
-    "Mikes Kelemen (1690–1761) *Törökországi levelek* című, 207 fiktív levélből álló művében a száműzetés, a honvágy és a humor fonódik össze."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

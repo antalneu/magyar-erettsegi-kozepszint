@@ -197,11 +197,11 @@
     },
     {
       "term": "térközszabályozás (proxemika)",
-      "def": "Az, hogy mekkora távolságot tartunk a másiktól. Edward T. Hall amerikai antropológus négy zónát írt le: **intim** (kb. 45 cm-ig – családtagok, pár), **személyes** (kb. 45–120 cm – barátok, ismerősök), **társasági** (kb. 1,2–3,7 m – hivatalos ügyintézés, munkatársak), **nyilvános** (kb. 3,7 m fölött – előadás, beszéd). A távolságok kultúránként eltérnek; ha valaki indokolatlanul belép a személyes zónánkba, az kellemetlen, akár fenyegető is lehet."
+      "def": "Az, hogy mekkora távolságot tartunk a másiktól. Edward T. Hall amerikai antropológus négy zónát írt le: **intim** (kb. 45 cm-ig – családtagok, pár), **személyes** (kb. 45–120 cm – barátok, ismerősök), **társasági** (kb. 1,2–3,7 m – hivatalos ügyintézés, munkatársak), **nyilvános** (kb. 3,7 m fölött – előadás, beszéd)."
     },
     {
       "term": "beszédaktus",
-      "def": "John L. Austin brit filozófus felismerése: a megnyilatkozással **cselekszünk** is (ígérünk, kérünk, figyelmeztetünk, bocsánatot kérünk). **Közvetlen** beszédaktusban a forma és a szándék egybeesik (*Csukd be az ablakot!* – felszólítás), **közvetett** beszédaktusban eltér: *Be tudnád csukni az ablakot?* formailag kérdés, valójában kérés; *Hideg van itt.* formailag kijelentés, de lehet kérés is. A közvetett forma gyakran udvariasabb."
+      "def": "John L. Austin brit filozófus felismerése: a megnyilatkozással **cselekszünk** is (ígérünk, kérünk, figyelmeztetünk, bocsánatot kérünk)."
     },
     {
       "term": "együttműködési elv és társalgási maximák",
@@ -217,11 +217,11 @@
     },
     {
       "term": "a kommunikáció típusai és a tömegkommunikáció",
-      "def": "A résztvevők száma szerint: **személyes** (két ember), **csoportos** (osztály, család, csapat), **nyilvános** (egy beszélő, sok hallgató, pl. ünnepi beszéd), **tömegkommunikáció** (intézményes adó – sajtó, rádió, televízió, internetes portál – nagy, szétszórt, ismeretlen közönség; jellemzően egyirányú, a visszajelzés közvetett). A tömegkommunikáció funkciói: **tájékoztatás, véleményformálás, szórakoztatás, ismeretterjesztés, közösségteremtés**, és a reklámokon keresztül **gazdasági** szerep. Az internetes felületek (portálok, blogok, közösségi média) elmossák a határt a tömeg- és a személyes kommunikáció között – erről bővebben: [[ny-digitalis]]."
+      "def": "A résztvevők száma szerint: **személyes** (két ember), **csoportos** (osztály, család, csapat), **nyilvános** (egy beszélő, sok hallgató, pl. ünnepi beszéd), **tömegkommunikáció** (intézményes adó – sajtó, rádió, televízió, internetes portál – nagy, szétszórt, ismeretlen közönség; jellemzően egyirányú, a visszajelzés közvetett). Az internetes felületek (portálok, blogok, közösségi média) elmossák a határt a tömeg- és a személyes kommunikáció között – erről bővebben: [[ny-digitalis]]."
     },
     {
       "term": "tény és vélemény; tájékoztató és véleményközlő műfajok",
-      "def": "**Tény:** ellenőrizhető, igaz vagy hamis voltában eldönthető állítás (*A Himnuszt Kölcsey Ferenc írta.*). **Vélemény:** értékelés, állásfoglalás, amellyel lehet egyetérteni vagy vitatkozni (*A Himnusz a legszebb magyar vers.*); árulkodó jelei az értékelő melléknevek, a *szerintem, úgy gondolom, nyilvánvaló* típusú kifejezések. **Tájékoztató műfajok:** hír, tudósítás, riport, interjú, közlemény. **Véleményközlő műfajok:** vezércikk, kommentár, jegyzet, glossza, kritika (recenzió), nyílt levél, esszé. Az **interjú** kérdés–felelet szerkezetű párbeszéd egy szakértővel vagy közszereplővel, a **riport** a riporter helyszíni tapasztalatait, több szereplő megszólaltatását dolgozza fel."
+      "def": "**Tény:** ellenőrizhető, igaz vagy hamis voltában eldönthető állítás (*A Himnuszt Kölcsey Ferenc írta.*). **Vélemény:** értékelés, állásfoglalás, amellyel lehet egyetérteni vagy vitatkozni (*A Himnusz a legszebb magyar vers.*); árulkodó jelei az értékelő melléknevek, a *szerintem, úgy gondolom, nyilvánvaló* típusú kifejezések. Az **interjú** kérdés–felelet szerkezetű párbeszéd egy szakértővel vagy közszereplővel, a **riport** a riporter helyszíni tapasztalatait, több szereplő megszólaltatását dolgozza fel."
     },
     {
       "term": "a reklám működése",
@@ -274,12 +274,6 @@
   ],
   "summary": [
     "A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna, valóság (kontextus); a beszédhelyzet ezeken túl a helyet, időt és a résztvevők viszonyát is magában foglalja.",
-    "Minden tényezőhöz egy funkció tartozik: tájékoztató, kifejező, felhívó, kapcsolatteremtő, metanyelvi, esztétikai – egy szövegben több is lehet, de egy az elsődleges.",
-    "A nem nyelvi jelek (gesztus, mimika, tekintet, térköz, testtartás, külső megjelenés, csend) kiegészítik, helyettesítik vagy módosítják a szavakat.",
-    "Beszéddel cselekszünk is (beszédaktus); közvetett beszédaktusban a forma (kérdés, kijelentés) és a szándék (kérés) eltér.",
-    "Az együttműködési elv négy maximája: mennyiség, minőség, relevancia, mód; tudatos megszegésük rejtett jelentést hoz létre.",
-    "A tény ellenőrizhető, a vélemény értékelés; a hír, tudósítás, riport, interjú tájékoztató, a vezércikk, kommentár, jegyzet, glossza, kritika véleményközlő műfaj.",
-    "A tömegkommunikáció intézményes, egyirányú, nagy és ismeretlen közönséghez szól; funkciói: tájékoztatás, véleményformálás, szórakoztatás, ismeretterjesztés.",
     "A reklám elsődlegesen felhívó funkciójú: figyelmet kelt, érdeklődést és vágyat ébreszt, cselekvésre ösztönöz – gyakran rejtett, manipulatív eszközökkel."
   ],
   "check": {

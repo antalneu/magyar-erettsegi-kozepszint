@@ -182,7 +182,7 @@
     },
     {
       "term": "ethosz, pathosz, logosz",
-      "def": "A meggyőzés három forrása Arisztotelész nyomán. **Ethosz:** a szónok hitelessége, jelleme, felkészültsége – azért hiszünk neki, mert megbízhatónak látjuk. **Pathosz:** a hallgatóság érzelmeinek megmozgatása (együttérzés, felháborodás, lelkesedés). **Logosz:** a logikus érvelés, a tények és bizonyítékok ereje. A jó beszéd mindhármat használja; ha csak a pathosz működik, könnyen manipulációvá válik."
+      "def": "A meggyőzés három forrása Arisztotelész nyomán. A jó beszéd mindhármat használja; ha csak a pathosz működik, könnyen manipulációvá válik."
     },
     {
       "term": "a szónoki beszéd fajtái",
@@ -190,7 +190,7 @@
     },
     {
       "term": "a beszédkészítés öt szakasza",
-      "def": "1. **Anyaggyűjtés, a téma feltalálása (inventio):** mit mondjak? – a tétel megfogalmazása, érvek, példák, adatok gyűjtése, a közönség és a helyzet felmérése. 2. **Elrendezés (dispositio):** milyen sorrendben? – vázlat, a beszéd részei, az érvek sorrendje. 3. **Nyelvi megformálás (elocutio):** hogyan fogalmazzak? – stílus, szóválasztás, szóképek, alakzatok (ld. [[ny-stiluseszkozok]]). 4. **Emlékezetbe vésés (memoria):** a gondolatmenet megtanulása, kulcsszavas vázlat. 5. **Előadás (pronuntiatio / actio):** hangerő, tempó, hangsúly, szünet, testtartás, gesztusok, szemkontaktus."
+      "def": "1. **Anyaggyűjtés, a téma feltalálása (inventio):** mit mondjak? – a tétel megfogalmazása, érvek, példák, adatok gyűjtése, a közönség és a helyzet felmérése. 2. **Elrendezés (dispositio):** milyen sorrendben? – stílus, szóválasztás, szóképek, alakzatok (ld. [[ny-stiluseszkozok]]). 4. **Emlékezetbe vésés (memoria):** a gondolatmenet megtanulása, kulcsszavas vázlat. 5. **Előadás (pronuntiatio / actio):** hangerő, tempó, hangsúly, szünet, testtartás, gesztusok, szemkontaktus."
     },
     {
       "term": "a beszéd részei",
@@ -202,7 +202,7 @@
     },
     {
       "term": "érvtípusok",
-      "def": "**Logikai (észérv):** ok–okozati összefüggésre, következtetésre épül (*ha…, akkor…*). **Tényeken, adatokon alapuló érv:** statisztika, kutatási eredmény (forrással!). **Példa, tapasztalati érv:** konkrét eset, saját élmény. **Tekintélyi érv:** elismert szakértő, intézmény véleménye. **Analógia (hasonlóságon alapuló érv):** ami az egyik esetben igaz, a hasonlóban is az. **Definícióból eredő érv:** a fogalom meghatározásából következik. **Érzelmi érv:** az együttérzésre, félelemre, büszkeségre hat (pathosz). Az érettségin az érvelő szövegben **érvenként egy bekezdés** és érvenként **konkrét példa** a jó megoldás."
+      "def": "**Logikai (észérv):** ok–okozati összefüggésre, következtetésre épül (*ha…, akkor…*). **Analógia (hasonlóságon alapuló érv):** ami az egyik esetben igaz, a hasonlóban is az. **Definícióból eredő érv:** a fogalom meghatározásából következik. Az érettségin az érvelő szövegben **érvenként egy bekezdés** és érvenként **konkrét példa** a jó megoldás."
     },
     {
       "term": "az érvek elrendezése",
@@ -265,16 +265,7 @@
       "fix": "Készíts kulcsszavas vázlatot, jelezd a szerkezetet (*Először…, Másodszor…, Összegezve…*), nézz a vizsgabizottságra, tarts szünetet a fő gondolatok között."
     }
   ],
-  "summary": [
-    "A retorika a meggyőzés tudománya; a meggyőzés három forrása az ethosz (hitelesség), a pathosz (érzelmek) és a logosz (logikus érvelés).",
-    "A szónoki beszéd fajtái: tanácsadó (jövő, döntésre buzdít), törvényszéki (múlt, vádol vagy véd), bemutató/alkalmi (jelen, ünnepel, dicsér).",
-    "A beszédkészítés öt szakasza: anyaggyűjtés (inventio), elrendezés (dispositio), nyelvi megformálás (elocutio), emlékezetbe vésés (memoria), előadás (pronuntiatio).",
-    "A beszéd klasszikus részei: bevezetés, elbeszélés, a tétel kijelölése, bizonyítás, cáfolat, befejezés.",
-    "Az érvelés elemei: tétel, érv, bizonyítás, ellenérv, cáfolat; az érv új információval (ok, tény, példa, tekintély) támasztja alá a tételt.",
-    "Az érvtípusok: logikai, tényalapú, példa, tekintélyi, analógia, definíciós, érzelmi; az érvek sorrendje (pl. erős – gyengébb – legerősebb) is hat.",
-    "Gyakori érvelési hibák: személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás, hamis ok, csúszós lejtő, körben forgó érvelés.",
-    "A hatásos előadás nyelvi, hangzásbeli (tempó, hangerő, hangsúly, szünet) és nem nyelvi (szemkontaktus, gesztus, testtartás) eszközökre épül."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

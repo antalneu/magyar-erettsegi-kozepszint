@@ -14,7 +14,7 @@
   "concepts": [
     {
       "term": "nemzeti eposz",
-      "def": "A nemzet eredetét, hősi múltját nagy terjedelemben, eposzi kellékekkel (invokáció, csodás elemek, seregszemle) bemutató mű. Vörösmarty *Zalán futása* (1825) a honfoglalást dolgozza fel, időmértékes hexameterben."
+      "def": "A nemzet eredetét, hősi múltját nagy terjedelemben, eposzi kellékekkel (invokáció, csodás elemek, seregszemle) bemutató mű."
     },
     {
       "term": "drámai költemény (mesedráma)",
@@ -26,7 +26,7 @@
     },
     {
       "term": "gondolati (filozofikus) líra",
-      "def": "Az emberi lét, a történelem, a haladás kérdéseit elmélkedő formában vizsgáló költészet. Vörösmarty fő gondolati versei: *Gondolatok a könyvtárban* (1844), *Az emberek* (1846)."
+      "def": "Az emberi lét, a történelem, a haladás kérdéseit elmélkedő formában vizsgáló költészet."
     },
     {
       "term": "rapszódia",
@@ -46,7 +46,7 @@
     },
     {
       "term": "reformkor",
-      "def": "Kb. 1825–1848: a polgári átalakulásért, a nemzeti nyelvért és kultúráért folyó küzdelem korszaka. Vörösmarty ennek vezető költője (Akadémia, *Athenaeum*, Nemzeti Színház)."
+      "def": "Kb. 1825–1848: a polgári átalakulásért, a nemzeti nyelvért és kultúráért folyó küzdelem korszaka."
     }
   ],
   "method": "**Így dolgozz egy Vörösmarty-művel:**\n\n1. **Helyezd el a pályán.** Három szakasz: *korai, romantikus-nemzeti korszak* (1820-as évek – 1830-as évek eleje: *Zalán futása*, *Csongor és Tünde*), *a reformkori közéleti és gondolati költészet* (1836–1848: *Szózat*, *Gondolatok a könyvtárban*, *Az emberek*), *a bukás utáni kései líra* (1849–1855: *Előszó*, *A vén cigány*).\n2. **Keresd a nagy kérdést.** Vörösmartynál szinte mindig egy közösségi, történelmi vagy emberiségkérdés áll a középpontban: van-e jövője a nemzetnek? Halad-e a világ? Van-e értelme a költő munkájának?\n3. **Kövesd az idősíkokat.** Múlt – jelen – jövő szembeállítása: a *Szózat*ban a dicső múlt és a kétféle jövő, az *Előszó*ban a reményteli múlt, a pusztító vihar és a „tél” jelene.\n4. **Figyeld a hangnem változását.** Lelkesítő (óda) → kétségbeesett (gondolati vers) → látomásos, kozmikus (Előszó) → szenvedélyes-csapongó, de reménnyel záruló (rapszódia).\n5. **Keress fordulópontot:** hol változik a vers? (pl. a *Gondolatok a könyvtárban* a kétségbeesés után a cselekvés vállalásával zárul).\n6. **Forma:** időmértékes hexameter (*Zalán futása*), jambikus strófák (*Szózat*), rímtelen jambusok (gondolati versek, *Előszó*), refrénes strófák (*A vén cigány*).\n7. **Fogalmazz tézist**, és mutasd meg, hogyan kapcsolódik a vers a korhoz (reformkor, 1848–49, önkényuralom).\n\n**Szóbeli tételnél:** pályakép röviden → a reformkor és a nemzeti sorskérdés → 2 mű részletesen → memoriter (*Szózat*) → összegzés, kitekintés (Kölcsey, Petőfi, Ady). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Szózat* – teljes vers (a legfontosabb Vörösmarty-memoriter).\n- *Gondolatok a könyvtárban* – a nyitó kérdés és a környező sorok.\n- *Előszó* – az első néhány sor.\n- *A vén cigány* – első versszak.\n\n> Hazádnak rendületlenűl\n> Légy híve, oh magyar;\n> Bölcsőd az s majdan sírod is,\n> Mely ápol s eltakar.\n— Vörösmarty Mihály: Szózat (1836)",
@@ -90,14 +90,8 @@
     }
   ],
   "summary": [
-    "Vörösmarty Mihály (1800–1855) a magyar romantika és a reformkor vezető költője, a nemzeti sorskérdések nagy lírikusa.",
     "A *Zalán futása* (1825) honfoglalási nemzeti eposz hexameterben; ezzel vált a korszak elismert költőjévé.",
-    "A *Csongor és Tünde* (1830, megjelent 1831) filozofikus mesedráma a boldogság kereséséről; forrása Gergei Albert *Árgirus*-históriája.",
-    "A *Szózat* (1836) a nemzethez szóló keretes szerkezetű felszólítás a hűségre; Egressy Béni zenéjével (bemutató 1843) második nemzeti énekünk lett.",
-    "Reformkori gondolati verseiben (*Gondolatok a könyvtárban*, 1844; *Az emberek*, 1846) a haladás és az emberi természet kérdéseit vizsgálja, a kétségek ellenére a cselekvést vállalva.",
-    "1830-tól az Akadémia tagja, 1837-től az *Athenaeum* egyik szerkesztője, 1848-ban országgyűlési képviselő; a bukás után bujdosott.",
-    "Kései költészete látomásos: az *Előszó* a szabadságharc kozmikus tragédiája, *A vén cigány* rapszódia, amely a reménnyel zárul.",
-    "Vörösmarty a romantikus költőszerep kétségeit is kimondta, ezzel Ady és Babits gondolati költészetének előzménye."
+    "A *Csongor és Tünde* (1830, megjelent 1831) filozofikus mesedráma a boldogság kereséséről; forrása Gergei Albert *Árgirus*-históriája."
   ],
   "check": {
     "quick": [

@@ -190,7 +190,7 @@
     },
     {
       "term": "alkalmi stílusérték",
-      "def": "Az a stílusminőség, amelyet egy (önmagában semleges) nyelvi elem **csak az adott szövegkörnyezetben** kap. A *csicsereg* a madárra semleges, de *A kislány egész délután csicsergett.* mondatban kedveskedő, *A főnök csicsergő hangon közölte a leépítést.* mondatban gúnyos. A szépirodalom és a publicisztika különösen él az alkalmi stílusértékkel."
+      "def": "Az a stílusminőség, amelyet egy (önmagában semleges) nyelvi elem **csak az adott szövegkörnyezetben** kap. A *csicsereg* a madárra semleges, de *A kislány egész délután csicsergett.* mondatban kedveskedő, *A főnök csicsergő hangon közölte a leépítést.* mondatban gúnyos."
     },
     {
       "term": "stílushatás",
@@ -210,7 +210,7 @@
     },
     {
       "term": "azonos alakú szó (homonima)",
-      "def": "Ugyanaz a hangalak, de **egymással össze nem függő** jelentések: *vár* (ige: várakozik) – *vár* (főnév: erődítmény); *ég* (ige) – *ég* (főnév: égbolt); *sír* (ige) – *sír* (főnév). Gyakran **más szófajúak**, és toldalékolva elválnak (*várok* – *várak*). Az értelmező szótár **külön címszóként**, kis indexszámmal jelöli (vár¹, vár²). Próba: **van-e értelmes összefüggés** a jelentések között? Ha igen → többjelentésű; ha nincs → homonima. Homonimákra épül sok szójáték, és a homonímia félreértést is okozhat."
+      "def": "Ugyanaz a hangalak, de **egymással össze nem függő** jelentések: *vár* (ige: várakozik) – *vár* (főnév: erődítmény); *ég* (ige) – *ég* (főnév: égbolt); *sír* (ige) – *sír* (főnév). Az értelmező szótár **külön címszóként**, kis indexszámmal jelöli (vár¹, vár²). Próba: **van-e értelmes összefüggés** a jelentések között? Ha igen → többjelentésű; ha nincs → homonima. Homonimákra épül sok szójáték, és a homonímia félreértést is okozhat."
     },
     {
       "term": "rokon értelmű szó (szinonima)",
@@ -273,16 +273,7 @@
       "fix": "Tanuld meg párban: **egyelőre** = most még; **egyenlőre** = egyenlő méretűre. **helység** = település; **helyiség** = szoba, terem. **fáradság** = erőfeszítés; **fáradtság** = kimerültség. Kétség esetén nézd meg a helyesírási szótárban – az érettségin rendelkezésre áll."
     }
   ],
-  "summary": [
-    "A stílus a nyelvi lehetőségek közüli, helyzethez igazodó választás; a helyzethez nem illő választás stílustörés.",
-    "Az állandó stílusérték a szóhoz a nyelvi rendszerben tapad (régies, tájnyelvi, bizalmas, választékos szavak), az alkalmi stílusértéket csak a szövegkörnyezet adja.",
-    "A stílusárnyalatok: neutrális, választékos, bizalmas, familiáris, népies, archaikus, gúnyos, patetikus; mindegyiknek más a stílushatása.",
-    "A többjelentésű szó jelentései összefüggnek (átvitel), a homonima jelentései nem; a szinonimák hasonló jelentésű, eltérő hangalakú szavak.",
-    "A hasonló alakú szópárok (fáradság – fáradtság, egyelőre – egyenlőre, helység – helyiség) jelentése eltér, gyakran összetévesztjük őket.",
-    "Az egynyelvű értelmező szótár számozott jelentésekkel, stílusminősítésekkel és indexszámmal jelzi a többjelentésű szavakat és a homonimákat.",
-    "A fő stílusrétegek: társalgási, tudományos és szakmai (ismeretterjesztő), közéleti és hivatalos, publicisztikai, szépirodalmi.",
-    "Stílusréteg meghatározásakor a forrás, a műfaj és a cél dönt, és a jellemzőket mindig a szövegből vett példával kell igazolni."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

@@ -14,7 +14,7 @@
   "concepts": [
     {
       "term": "felvilágosodás",
-      "def": "A 18. századi európai szellemi mozgalom, amely az értelem (ész), a tapasztalat és a tudomány alapján akarta megérteni és jobbá tenni a világot. Bírálja az előítéleteket, a vallási türelmetlenséget és a születési előjogokat. Magyarországon kezdetét hagyományosan 1772-re teszik (Bessenyei György fellépése), és kb. 1825-ig tart."
+      "def": "A 18. századi európai szellemi mozgalom, amely az értelem (ész), a tapasztalat és a tudomány alapján akarta megérteni és jobbá tenni a világot. Bírálja az előítéleteket, a vallási türelmetlenséget és a születési előjogokat."
     },
     {
       "term": "klasszicizmus",
@@ -30,7 +30,7 @@
     },
     {
       "term": "stílusszintézis",
-      "def": "Több korstílus jegyeinek egyidejű, tudatos ötvözése egy életművön vagy egy versen belül. Csokonai a magyar irodalom legjellemzőbb példája: nála rokokó, szentimentalizmus, klasszicizmus és népiesség keveredik."
+      "def": "Több korstílus jegyeinek egyidejű, tudatos ötvözése egy életművön vagy egy versen belül."
     },
     {
       "term": "anakreóni dal",
@@ -42,11 +42,11 @@
     },
     {
       "term": "filozófiai (gondolati) költemény",
-      "def": "Elvont kérdésekről (társadalom, boldogság, halhatatlanság, természet és civilizáció) szóló vers. Csokonainál: *Az estve* (a magántulajdon és a természeti állapot Rousseau-i gondolata), *Konstancinápoly* (vallási türelmetlenség bírálata), *Halotti versek* (a lélek halhatatlansága)."
+      "def": "Elvont kérdésekről (társadalom, boldogság, halhatatlanság, természet és civilizáció) szóló vers."
     },
     {
       "term": "Lilla-ciklus (Lilla-versek)",
-      "def": "A Vajda Juliánna iránti szerelemhez kötődő versek, amelyeket Csokonai halála után, 1805-ben adtak ki Nagyváradon *Lilla. Érzékeny dalok III könyvben* címmel. A kötet a boldog szerelemtől a csalódásig és a lemondásig vezet."
+      "def": "A Vajda Juliánna iránti szerelemhez kötődő versek, amelyeket Csokonai halála után, 1805-ben adtak ki Nagyváradon *Lilla. Érzékeny dalok III könyvben* címmel."
     },
     {
       "term": "nyelvújítás",
@@ -94,13 +94,7 @@
     }
   ],
   "summary": [
-    "A magyar felvilágosodás kezdetét hagyományosan 1772-re, Bessenyei György fellépésére teszik; a korszak kb. 1825-ig tart.",
-    "A korszak fő törekvései: a magyar nyelv és irodalom megújítása (nyelvújítás, Kazinczy Ferenc), az értelem és a tudomány tisztelete, a társadalmi igazságtalanság bírálata.",
-    "Csokonai Vitéz Mihály (1773–1805) Debrecenben született és halt meg; a Debreceni Kollégiumból 1795-ben bizonyítvány nélkül eltávolították.",
-    "Csokonai a stílusszintézis költője: verseiben rokokó, szentimentalizmus, klasszicizmus és népiesség ötvöződik.",
     "A Lilla-szerelem (Vajda Juliánna, 1797) ihlette verseket a *Lilla. Érzékeny dalok III könyvben* (1805) gyűjtötte össze; *A Reményhez* a csalódás és a lemondás verse.",
-    "Gondolati verseiben (*Az estve*, *Konstancinápoly*, *Halotti versek*) a felvilágosodás eszméi szólalnak meg: Rousseau hatása, a vallási türelmetlenség bírálata, a lélek halhatatlanságának kérdése.",
-    "A *Dorottya* (1804) komikus eposz, amely az eposzi kellékekkel egy farsangi bált parodizál.",
     "Csokonai pályája a magány, a szegénység és a meg nem értettség felé vezetett; *A tihanyi Ekhóhoz* a szentimentális magány-líra kiemelkedő darabja."
   ],
   "check": {

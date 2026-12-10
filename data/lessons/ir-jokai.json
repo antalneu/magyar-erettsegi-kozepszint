@@ -25,7 +25,7 @@
     },
     {
       "term": "démoni gonosz",
-      "def": "A romantikus regény szinte ördögi, jóvátehetetlenül rossz ellenfigurája. Jókai világában a gonosz nem kap kegyelmet. Példa: Krisztyán Tódor (*Az arany ember*)."
+      "def": "A romantikus regény szinte ördögi, jóvátehetetlenül rossz ellenfigurája. Jókai világában a gonosz nem kap kegyelmet."
     },
     {
       "term": "megosztott (kettős) hős",
@@ -88,16 +88,7 @@
       "fix": "Hosszú pálya (kb. hat évtized): a nagy regények többsége 1850 után, sőt a kiegyezés után született. Jókai országgyűlési képviselő, majd főrendiházi tag (1897) is volt."
     }
   ],
-  "summary": [
-    "Jókai Mór 1825. február 18-án született Komáromban, és 1904. május 5-én halt meg Budapesten.",
-    "Pápán Petőfi iskolatársa és barátja lett; 1847-től ő szerkesztette az *Életképek* prózarovatát, 1848 márciusában a pesti ifjúság egyik vezetője volt.",
-    "Felesége Laborfalvi Róza színésznő (1848); a bukás után a Bükkben, Tardonán bujkált.",
-    "A nemzet nagy mesemondója: több tucat regényt írt; a bukás után a nemzeti múlt felidézésével vigasztalt (*Egy magyar nábob*, *A kőszívű ember fiai*).",
-    "Romantikus regényíró: eszményített hősök és démoni gonoszok, fordulatos cselekmény, egzotikus tájak, idill, humor és pátosz.",
-    "*Az arany ember* (1872) főhőse, Timár Mihály kettős életet él a pénz világa (Komárom, Timéa) és az idill (Senki szigete, Noémi) között.",
-    "A regény a pénz és a lelkiismeret, a kötelesség és a szerelem ellentétét mutatja be, és a természetes, őszinte életet állítja értéknek.",
-    "Jókai kései műveiben erősödik a kiábrándulás és az utópia; Mikszáth Kálmán írta meg életrajzát."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

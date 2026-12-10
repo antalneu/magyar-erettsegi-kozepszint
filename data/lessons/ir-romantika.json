@@ -13,7 +13,7 @@
   "concepts": [
     {
       "term": "romantika",
-      "def": "A 18. század végén kibontakozó, kb. 1800–1850 között uralkodó európai korstílus és világszemlélet. A felvilágosodás racionalizmusával és a klasszicizmus szabályaival szemben az érzelmet, a képzeletet, az egyéniséget és az eredetiséget helyezi előtérbe. Előzménye a német *Sturm und Drang* (pl. Goethe *Werther*e, 1774)."
+      "def": "A 18. század végén kibontakozó, kb. 1800–1850 között uralkodó európai korstílus és világszemlélet. A felvilágosodás racionalizmusával és a klasszicizmus szabályaival szemben az érzelmet, a képzeletet, az egyéniséget és az eredetiséget helyezi előtérbe."
     },
     {
       "term": "eredetiség, zsenikultusz",
@@ -33,11 +33,11 @@
     },
     {
       "term": "fölösleges ember",
-      "def": "Az orosz romantika és realizmus hőstípusa: művelt, tehetséges nemes, aki nem talál célt és feladatot, unatkozik, tétlen, és tönkreteszi a maga és mások életét. Első nagy alakja Puskin Anyeginje."
+      "def": "Az orosz romantika és realizmus hőstípusa: művelt, tehetséges nemes, aki nem talál célt és feladatot, unatkozik, tétlen, és tönkreteszi a maga és mások életét."
     },
     {
       "term": "történelmi regény",
-      "def": "A múltban, valós történelmi háttér előtt játszódó regény kitalált hősökkel. Megteremtője Walter Scott (*Waverley*, 1814; *Ivanhoe*); magyar folytatói Jósika Miklós (*Abafi*, 1836) és Jókai ([[ir-jokai]])."
+      "def": "A múltban, valós történelmi háttér előtt játszódó regény kitalált hősökkel."
     },
     {
       "term": "verses regény",
@@ -45,7 +45,7 @@
     },
     {
       "term": "népiesség, nemzeti romantika",
-      "def": "A romantika felfedezi a népköltészetet (népdal, ballada, mese; pl. a Grimm testvérek gyűjtése, 1812) és a nemzeti múltat. Magyarországon a reformkorban ez a nemzeti nyelv és irodalom megteremtésének programja, majd Petőfi és Arany népies költészete ([[ir-arany]])."
+      "def": "A romantika felfedezi a népköltészetet (népdal, ballada, mese; pl. a Grimm testvérek gyűjtése, 1812) és a nemzeti múltat."
     },
     {
       "term": "groteszk és fenséges",
@@ -93,13 +93,8 @@
     }
   ],
   "summary": [
-    "A romantika kb. 1800–1850 között uralkodó európai korstílus; az érzelmet, a képzeletet, az egyéniséget és az eredetiséget állítja középpontba.",
-    "Elveti a klasszicista szabályokat (pl. a hármas egységet), keveri a műfajokat és hangnemeket (fenséges és groteszk).",
     "Felfedezi a középkort, a nemzeti múltat és a népköltészetet; szorosan összefonódik a nemzeti mozgalmakkal.",
-    "Kedvelt hőstípusai: a lázadó byroni hős, a világfájdalmas, magányos egyén, az orosz fölösleges ember.",
     "Kiemelkedő művek: Byron: *Childe Harold zarándokútja* (1812–1818), Puskin: *Anyegin* (1825–1833), Victor Hugo: *A párizsi Notre-Dame* (1831), *A nyomorultak* (1862).",
-    "A magyar romantika a reformkorral esik egybe: *Aurora* (1821/1822), *Himnusz* (1823), *Zalán futása* (1825), Kisfaludy Társaság (1836).",
-    "A reformkori romantika célja a nemzeti nyelv, irodalom és intézmények megteremtése; a költő a nemzet szószólója.",
     "Az 1840-es években a népies romantika (Petőfi, Arany) bontakozik ki; a romantika nyomai a szabadságharc után is élnek (Jókai)."
   ],
   "check": {

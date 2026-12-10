@@ -32,7 +32,7 @@
   },
   {
    "term": "lélektani realizmus",
-   "def": "A realizmus olyan változata, amely elsősorban a szereplők belső folyamatait (bűntudat, halálfélelem, lelkiismeret) követi aprólékosan. Fő képviselői az orosz realisták, Tolsztoj és Dosztojevszkij."
+   "def": "A realizmus olyan változata, amely elsősorban a szereplők belső folyamatait (bűntudat, halálfélelem, lelkiismeret) követi aprólékosan."
   },
   {
    "term": "kisember",
@@ -48,7 +48,7 @@
   },
   {
    "term": "történelmi regény",
-   "def": "Olyan regény, amely egy múltbeli korszakot, történelmi eseményt kitalált és valós szereplők sorsán keresztül mutat be. Gárdonyi *Egri csillagok* (1901) című regénye az 1552-es egri ostromot dolgozza fel."
+   "def": "Olyan regény, amely egy múltbeli korszakot, történelmi eseményt kitalált és valós szereplők sorsán keresztül mutat be."
   }
  ],
  "method": "**Így ismersz fel és elemzel egy realista művet:**\n\n1. **Korstílus-felismerés – tedd fel a kérdéseket:**\n   - Hétköznapi, társadalmilag pontosan elhelyezett szereplők? (realizmus) – vagy rendkívüli, eszményített/démonikus hősök? (romantika)\n   - Ok-okozati, lélektanilag motivált cselekmény? – vagy véletlenek, csodák, végletek?\n   - Részletező, tárgyilagos leírás (lakás, ruha, pénz, foglalkozás)? – vagy hangulatfestő, egzotikus tájak?\n2. **Helyezd el a művet a korban:** Franciaországban a restauráció és a júliusi monarchia polgári társadalma (Balzac, Stendhal), a Második Császárság vidéki polgársága (Flaubert); Oroszországban a cári bürokrácia, a jobbágyfelszabadítás körüli válság (Gogol, Tolsztoj, Dosztojevszkij).\n3. **Elemezd a hőst mint típust:** milyen társadalmi réteget, magatartást képvisel? Mi a vágya, és mi akadályozza? (Julien Sorel: becsvágy és származás; Emma: ábránd és vidéki valóság; Akakij: a kisember kiszolgáltatottsága.)\n4. **Figyeld az elbeszélőt:** kommentáló, mindentudó (Balzac) vagy személytelen, tárgyilagos (Flaubert)? Mennyire lát bele a szereplők lelkébe (Tolsztoj, Dosztojevszkij)?\n5. **Fogalmazd meg az erkölcsi-filozófiai kérdést:** pénz és érvényesülés, illúzió és valóság, bűn és bűnhődés, élet és halál értelme.\n6. **Magyar kapcsolódás:** Mikszáth a romantika és a realizmus határán ([[ir-mikszath]]); Gárdonyi történelmi regénye romantikus kalandot és realista részletességet ötvöz.\n\n**Gárdonyi-tételnél:** pálya (tanító, újságíró, Eger) → *Egri csillagok* (történelmi regény, közösségi emlékezet) → egy második mű (*A láthatatlan ember* vagy *Isten rabjai*) → összegzés: a nemzeti múlt és az erkölcsi példa írója.",
@@ -95,16 +95,7 @@
    "fix": "Említsd *A láthatatlan ember* (1902) és az *Isten rabjai* (1908) című regényt, a Göre Gábor-történeteket és *A bor* (1901) című színművet is; a pályaképhez hozzátartozik a tanítóskodás és az újságírás."
   }
  ],
- "summary": [
-  "A realizmus a 19. század középső harmadától meghatározó korstílus: a társadalom és a hétköznapi ember hiteles, tárgyilagos, ok-okozatilag motivált ábrázolására törekszik; fő műfaja a regény.",
-  "Balzac *Emberi színjáték* címen fogta egybe regényeit; a *Goriot apó* (1835) visszatérő szereplője, Rastignac a ciklus egyik központi alakja.",
-  "Stendhal *Vörös és fekete* (1830) című regényének hőse, Julien Sorel a restauráció korának becsvágyó fiatalembere; a cím a hadsereg és az egyház közötti választásra utal.",
-  "Flaubert *Bovaryné* (1857) című regénye az ábránd és a vidéki polgári valóság ütközését mutatja be személytelen elbeszéléssel.",
-  "Az orosz realizmus a kisember (Gogol: *A köpönyeg*, 1842) és a lélektani elemzés (Tolsztoj: *Ivan Iljics halála*, 1886; Dosztojevszkij: *Bűn és bűnhődés*) irodalma.",
-  "Gárdonyi Géza (Agárdpuszta, 1863 – Eger, 1922) tanítóként és újságíróként kezdte; 1897-től Egerben élt visszavonultan, és csak az irodalomnak szentelte magát.",
-  "Gárdonyi fő műve az *Egri csillagok* (1901), az 1552-es egri ostromot feldolgozó, identitásképző történelmi regény; további regényei *A láthatatlan ember* (1902) és az *Isten rabjai* (1908).",
-  "Gárdonyi prózája a romantikus történelmi regény hagyományát realista részletességgel és lélektani hitelességgel ötvözi."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {

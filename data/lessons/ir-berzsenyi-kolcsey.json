@@ -26,11 +26,11 @@
     },
     {
       "term": "elégia",
-      "def": "Mérsékelt hangú, szomorkás, emlékező lírai műfaj; a veszteség, az elmúlás, a múlt és jelen ellentéte a tárgya. Példa: Berzsenyi *A közelítő tél*."
+      "def": "Mérsékelt hangú, szomorkás, emlékező lírai műfaj; a veszteség, az elmúlás, a múlt és jelen ellentéte a tárgya."
     },
     {
       "term": "epigramma",
-      "def": "Rövid, tömör, gyakran csattanóval záruló vers; az antik hagyományban disztichonban (hexameter + pentameter) írták. Példa: Kölcsey *Huszt* (1831)."
+      "def": "Rövid, tömör, gyakran csattanóval záruló vers; az antik hagyományban disztichonban (hexameter + pentameter) írták."
     },
     {
       "term": "időmértékes verselés",
@@ -46,7 +46,7 @@
     },
     {
       "term": "recenzió (kritika)",
-      "def": "Egy mű vagy kötet értékelő bírálata. Kölcsey 1817-ben a *Tudományos Gyűjtemény*ben szigorú recenziót írt Berzsenyi verseiről (és Csokonairól is), amely Berzsenyit mélyen megsértette."
+      "def": "Egy mű vagy kötet értékelő bírálata."
     },
     {
       "term": "Horatius-i életeszmény (arany középszer)",
@@ -98,13 +98,8 @@
     }
   ],
   "summary": [
-    "Berzsenyi Dániel (1776–1836) a magyar klasszicizmus legnagyobb költője; ódái és elégiái időmértékes, antik formákban szólnak.",
-    "Berzsenyi verseit Kis János és Kazinczy Ferenc segítségével adták ki (*Versei*, 1813); Kölcsey 1817-es szigorú recenziója után alig írt verset.",
-    "*A magyarokhoz* hazafias óda a dicső múlt és a romló jelen ellentétéről; *A közelítő tél* az elmúlás elégiája.",
-    "Kölcsey Ferenc (1790–1838) pályája a klasszicizmusból a romantika felé vezet; költő, kritikus és politikus.",
     "A *Himnusz* (Cseke, 1823. január 22.; megjelent 1829) imádság formájú, keretes szerkezetű vers a nemzet múltjáról, bűnéről és bűnhődéséről; Erkel zenéjével (1844) nemzeti énekké vált.",
     "A *Huszt* (1831) epigramma, a reformkor cselekvésre szólító programja; a *Vanitatum vanitas* (1823) a világ hiábavalóságát hirdető ironikus gondolati vers.",
-    "Kölcsey 1832–1835 között az országgyűlés követe volt; a *Zrínyi dala* (1830) és a *Zrínyi második éneke* (1838) a nemzethalál víziója.",
     "Mindkét költő a felvilágosodás örökségét alakítja tovább a reformkor nemzeti kérdései felé; közvetlen folytatójuk Vörösmarty."
   ],
   "check": {

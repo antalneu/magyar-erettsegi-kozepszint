@@ -2357,3 +2357,15 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .wk-more{padding:4px 0 0}
 .wk-more>.prose,.wk-more>p{padding:16px 18px;border-radius:var(--lx-r);background:var(--sunk)}
 .wk-hero-m b{white-space:nowrap}
+/* „csak a lényeg”: összecsukott mintadolgozat */
+.sample-fold{border:1px solid var(--line);border-radius:var(--r-l);margin:12px 0;background:var(--card)}
+.sample-fold>summary{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 18px;cursor:pointer;list-style:none;min-height:44px}
+.sample-fold>summary::-webkit-details-marker{display:none}
+.sample-fold .sf-k{grid-column:1/-1;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.sample-fold .sf-t{font-weight:650;color:var(--ink)}
+.sample-fold .sf-w{color:var(--muted);font-size:.875rem;align-self:end;white-space:nowrap}
+.sample-fold>summary:hover .sf-t{text-decoration:underline}
+.sample-fold[open]>summary{border-bottom:1px solid var(--line)}
+.sample-fold[open]>summary .sf-w{visibility:hidden}
+.sample-fold>.sample{margin:0;border:0;border-radius:0 0 var(--r-l) var(--r-l)}
+@media (max-width:560px){.sample-fold>summary{grid-template-columns:1fr}.sample-fold .sf-w{align-self:start}}

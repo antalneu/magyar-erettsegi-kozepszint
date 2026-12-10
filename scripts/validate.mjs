@@ -67,7 +67,8 @@ for (const cl of curr.lessons) {
   }
   need((c.examples || []).length >= 2 && c.examples.every(e => e.title && e.task && e.solution), 'példák hiányosak (≥2)');
   need((c.mistakes || []).length >= 3 && c.mistakes.every(m => m.mistake && m.fix), 'gyakori hibák (≥3)');
-  need((c.summary || []).length >= 4, 'összefoglalás (≥4)');
+  // összefoglalás: lehet üres – csak az kerül bele, ami a lecke többi részében nem hangzik el (LENYEG-PROMPT)
+  need(Array.isArray(c.summary || []), 'összefoglalás: lista');
   const ch = c.check || {};
   need((ch.quick || []).length >= 5, 'gyors kérdések (≥5)');
   (ch.quick || []).forEach((q, i) => { if (!q.q || !Array.isArray(q.options) || q.options.length < 2 || !(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length) || !q.explain) E(`${w}: hibás gyors kérdés #${i}`); if (q.options && new Set(q.options).size !== q.options.length) E(`${w}: ismétlődő válaszlehetőség #${i}`); });

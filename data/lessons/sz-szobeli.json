@@ -133,16 +133,7 @@
       "fix": "Összegezd az utolsó gondolatot egy mondatban, és lépj a következő vázlatpontra; a bizottság segítő kérdést tehet fel."
     }
   ],
-  "summary": [
-    "A szóbeli egy magyar nyelvi és egy irodalmi tétel feladatának megoldása, összesen kb. 15 percben, 50 pontért.",
-    "A pontok: irodalom tartalma 25, nyelv tartalma 15, a két felelet nyelvi minősége együtt 10 pont.",
-    "A tételcímek nyilvánosak, a feladatok nem – minden tételnél készülj több lehetséges szempontra.",
-    "Az irodalmi felelet a kiemelt szempontra épül, szöveghelyekkel, felolvasással vagy memoriterrel.",
-    "A nyelvi felelet súlypontja a melléklet elemzése a fogalmak pontos használatával.",
-    "Jó kiindulás az időre: kb. 8–9 perc irodalom, 6–7 perc nyelv.",
-    "A nyelvi minőséget a hallható szerkezet, a tagolt mondatok, a pontos szókincs és az érthető előadás adja.",
-    "Az oldal a 2026-os hivatalos kormányhivatali tételsort mutatja; ha iskolában vizsgázol, az iskolád tételsora érvényes."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {

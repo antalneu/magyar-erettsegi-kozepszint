@@ -13,7 +13,7 @@
   "concepts": [
     {
       "term": "Nyugat (folyóirat)",
-      "def": "1908. január 1-jén indult, 1941-ig megjelent irodalmi folyóirat, a 20. század első felének legfontosabb magyar lapja. Alapítói: Ignotus (főszerkesztő 1929-ig), Osvát Ernő (a lap szellemi irányítója, főkritikusa) és Fenyő Miksa; anyagi támogatója Hatvany Lajos. Egyetlen mércéje az irodalmi érték volt. 1929-től Babits Mihály és Móricz Zsigmond szerkesztette, Móricz 1933-ban kivált, 1939-től Babits egyedül vezette; Babits halálával (1941) megszűnt."
+      "def": "1908. január 1-jén indult, 1941-ig megjelent irodalmi folyóirat, a 20. század első felének legfontosabb magyar lapja. Alapítói: Ignotus (főszerkesztő 1929-ig), Osvát Ernő (a lap szellemi irányítója, főkritikusa) és Fenyő Miksa; anyagi támogatója Hatvany Lajos."
     },
     {
       "term": "A Holnap",
@@ -21,7 +21,7 @@
     },
     {
       "term": "a Nyugat nemzedékei",
-      "def": "**Első nemzedék:** Ady, Babits, Kosztolányi, Juhász Gyula, Tóth Árpád, Karinthy Frigyes, Móricz Zsigmond, Krúdy Gyula, Kaffka Margit. **Második nemzedék (1920-as évek):** Szabó Lőrinc, Illyés Gyula, József Attila, Németh László, Márai Sándor. **Harmadik nemzedék (1930-as évek):** Radnóti Miklós, Weöres Sándor, Szerb Antal, Vas István."
+      "def": "**Első nemzedék:** Ady, Babits, Kosztolányi, Juhász Gyula, Tóth Árpád, Karinthy Frigyes, Móricz Zsigmond, Krúdy Gyula, Kaffka Margit."
     },
     {
       "term": "impresszionizmus",
@@ -98,13 +98,7 @@
   ],
   "summary": [
     "A *Nyugat* 1908. január 1-jén indult (alapítók: Ignotus, Osvát Ernő, Fenyő Miksa; támogató: Hatvany Lajos), és 1941-ig, Babits haláláig jelent meg; egyetlen mércéje az irodalmi érték volt.",
-    "A lapnak három nemzedéke volt: az első (Ady, Babits, Kosztolányi, Juhász, Tóth Árpád, Karinthy, Móricz), a második (Szabó Lőrinc, Illyés, József Attila, Márai) és a harmadik (Radnóti, Weöres, Szerb Antal).",
-    "Juhász Gyula (Szeged, 1883 – Szeged, 1937) a magány, a szegedi-alföldi táj (*Tiszai csönd*, 1910; *A tápai Krisztus*, 1923) és a viszonzatlan szerelem (Anna-versek: *Milyen volt…*, 1912; *Anna örök*, 1926) költője; 1929-ben elsőként kapta meg a Baumgarten-díjat.",
-    "Juhász Gyula írt ajánlást József Attila első kötetéhez, a *Szépség koldusá*hoz (1922).",
-    "Tóth Árpád (Arad, 1886 – 1928) a rezignált, impresszionista líra mestere (*Esti sugárkoszorú*, *Elégia egy rekettyebokorhoz*, *Isten oltó-kése*); kötetei: *Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928).",
-    "Tóth Árpád jelentős műfordító volt (Shelley, Keats, Poe, Wilde; *Örök virágok*, 1923); tüdőbetegségben, 42 évesen halt meg.",
-    "Karinthy Frigyes (Budapest, 1887 – Siófok, 1938) humorista, író, költő: *Így írtok ti* (1912, irodalmi paródiák), *Tanár úr kérem* (1916), *Utazás Faremidóba* (1916), *Capillária* (1921), *Utazás a koponyám körül* (1937).",
-    "Karinthy humora gondolkodó humor: a nevetés mögött komoly kérdések állnak (*Az olasz fagylaltos*: egyén és történelem, ösztön és tudomány)."
+    "Tóth Árpád jelentős műfordító volt (Shelley, Keats, Poe, Wilde; *Örök virágok*, 1923); tüdőbetegségben, 42 évesen halt meg."
   ],
   "check": {
     "quick": [

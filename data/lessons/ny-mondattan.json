@@ -333,7 +333,7 @@
     },
     {
       "term": "alárendelő szószerkezet",
-      "def": "A bővítmény mondatrészi szerepe szerint: **alanyos** (igenévi alaptaggal: *anyám főzte (ebéd)*), **tárgyas** (*verset olvas, könyvet keresni*), **határozós** (*versben szerepel, gyorsan fut, tegnap érkezett*), **jelzős**: minőségjelzős (*régi vers*), mennyiségjelzős (*három vers*), birtokos jelzős (*a költő verse*), értelmező jelzős (*Arany, a balladaíró*). A bővítmény kérdése az alaptagra irányul: *Mit olvas?* → verset."
+      "def": "A bővítmény mondatrészi szerepe szerint: **alanyos** (igenévi alaptaggal: *anyám főzte (ebéd)*), **tárgyas** (*verset olvas, könyvet keresni*), **határozós** (*versben szerepel, gyorsan fut, tegnap érkezett*), **jelzős**: minőségjelzős (*régi vers*), mennyiségjelzős (*három vers*), birtokos jelzős (*a költő verse*), értelmező jelzős (*Arany, a balladaíró*)."
     },
     {
       "term": "mellérendelő szószerkezet",
@@ -361,11 +361,11 @@
     },
     {
       "term": "a mondat fajtái",
-      "def": "**Szerkezet szerint:** egyszerű és összetett. Az egyszerű mondat lehet **tőmondat** (csak alany és állítmány: *A hó esik.*) vagy **bővített** (*A hó csendesen esik a kertben.*); lehet **teljes** vagy **hiányos** (*Holnap?*). Az összetett mondat két vagy több **tagmondatból** áll. **Mondatfajta (a beszélő szándéka) szerint:** kijelentő, kérdő (eldöntendő: *Jössz?* – kiegészítendő: *Mikor jössz?*), felkiáltó, felszólító, óhajtó (*Bárcsak itt lennél!*)."
+      "def": "**Szerkezet szerint:** egyszerű és összetett."
     },
     {
       "term": "alárendelő összetett mondat",
-      "def": "A **főmondatból** és a **mellékmondatból** áll; a mellékmondat a főmondat valamelyik mondatrészét fejti ki. A főmondatban gyakran **utalószó** áll (*azt, az, ott, akkor, úgy, azért*), amely a mellékmondatra mutat; ez el is maradhat, de mindig odaérthető. A mellékmondatot kötőszó (*hogy, mert, ha, mint*) vagy vonatkozó névmás (*aki, ami, amely, ahol*) vezeti be. Fajtái a kifejtett mondatrész szerint: **alanyi** (*Az a baj, hogy késik.*), **állítmányi** (*Ő az, akit kerestél.*), **tárgyi** (*Azt hiszem, hogy igaza van.*), **határozói** (*Azért maradt, mert esett.*), **jelzői** (*Az a könyv, amelyet olvasok, izgalmas.*)."
+      "def": "A **főmondatból** és a **mellékmondatból** áll; a mellékmondat a főmondat valamelyik mondatrészét fejti ki. A főmondatban gyakran **utalószó** áll (*azt, az, ott, akkor, úgy, azért*), amely a mellékmondatra mutat; ez el is maradhat, de mindig odaérthető. Fajtái a kifejtett mondatrész szerint: **alanyi** (*Az a baj, hogy késik.*), **állítmányi** (*Ő az, akit kerestél.*), **tárgyi** (*Azt hiszem, hogy igaza van.*), **határozói** (*Azért maradt, mert esett.*), **jelzői** (*Az a könyv, amelyet olvasok, izgalmas.*)."
     },
     {
       "term": "mellérendelő összetett mondat és szerkezeti vázlat",
@@ -417,13 +417,6 @@
     }
   ],
   "summary": [
-    "A szószerkezet legalább két önálló szó nyelvtani kapcsolata; az alárendelő szerkezetben alaptag és bővítmény van.",
-    "A szószerkezetek fajtái: hozzárendelő (alany–állítmány), alárendelő (alanyos, tárgyas, határozós, jelzős) és mellérendelő (kapcsolatos, ellentétes, választó, következtető, magyarázó).",
-    "A mondatrészek: állítmány (igei, névszói, névszói-igei), alany, tárgy, határozók (hely, idő, mód, ok, cél, eszköz, társ stb.), jelzők (minőség-, mennyiség-, birtokos, értelmező).",
-    "Az értelmező jelző a jelzett szó után áll, vesszővel elválasztva, és ugyanazt a ragot kapja.",
-    "Mondatfajták a beszélő szándéka szerint: kijelentő, kérdő (eldöntendő/kiegészítendő), felkiáltó, felszólító, óhajtó; szerkezet szerint egyszerű és összetett.",
-    "Az alárendelő összetett mondat főmondatból és mellékmondatból áll; a mellékmondat típusát a kifejtett mondatrész (utalószó) adja: alanyi, állítmányi, tárgyi, határozói, jelzői.",
-    "A szerkezeti vázlatban a tagmondatokat számozzuk; az alárendelt tagmondat a főmondat alá, a mellérendelt mellé kerül, a viszony megnevezésével.",
     "Előírt nyelvi feltételű mondatalkotásnál előbb a tartalom, aztán a forma: ellenőrizd a kért szerkezetet, a tagmondatok számát és az egyeztetést."
   ],
   "check": {

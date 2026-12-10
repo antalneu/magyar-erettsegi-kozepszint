@@ -13,7 +13,7 @@
   "concepts": [
     {
       "term": "a Nyugat második nemzedéke",
-      "def": "Az 1900 körül született költők köre (Szabó Lőrinc, Illyés Gyula, Radnóti Miklós, József Attila, Weöres Sándor indulása), akik a két világháború között, már Babits szerkesztői korszakában léptek színre. Kevésbé díszítő, tárgyiasabb, gondolatibb nyelvet használtak, mint az első nemzedék."
+      "def": "Az 1900 körül született költők köre (Szabó Lőrinc, Illyés Gyula, Radnóti Miklós, József Attila, Weöres Sándor indulása), akik a két világháború között, már Babits szerkesztői korszakában léptek színre."
     },
     {
       "term": "tárgyias (objektív) líra",
@@ -49,7 +49,7 @@
     },
     {
       "term": "bori notesz",
-      "def": "Az a kis füzet, amelyet Radnóti holttestével együtt találtak meg az abdai tömegsír 1946-os exhumálásakor. Benne vannak utolsó versei, köztük a *Hetedik ecloga*, a *Levél a hitveshez*, az *Erőltetett menet* és a *Razglednicák*."
+      "def": "Az a kis füzet, amelyet Radnóti holttestével együtt találtak meg az abdai tömegsír 1946-os exhumálásakor."
     }
   ],
   "method": "**Így dolgozz egy választható 20. századi költővel:**\n\n1. **Helyezd el a nemzedékben és a korban.** Mindhárman a Nyugat második nemzedékéhez tartoznak; a két világháború közötti Horthy-korszak, majd a második világháború (zsidótörvények, munkaszolgálat, holokauszt) és – Illyésnél, Szabó Lőrincnél – az 1945 utáni diktatúra adja a hátteret. Lásd: [[ir-nyugat]].\n2. **Keresd meg a szerző „alapkérdését”:**\n   - **Szabó Lőrinc:** megőrizhető-e a személyiség szabadsága? (én és világ, én és társ viszonya);\n   - **Illyés Gyula:** a közösség (nép, nemzet) sorsa és a szabadság, a zsarnoksággal szembeni kiállás;\n   - **Radnóti Miklós:** hogyan maradhat ember az ember a teljes kiszolgáltatottságban? (költészet mint erkölcsi tartás).\n3. **Vizsgáld a formát, és kösd a jelentéshez.** Szabó Lőrincnél a prózához közelítő, érvelő mondatok; Illyésnél a hosszú, egyetlen mondatba tömörülő felsorolás (*Egy mondat a zsarnokságról*); Radnótinál az antik formák (ecloga, hexameter), amelyek a rend és a kultúra őrzését jelentik a barbársággal szemben.\n4. **Nézd meg a keletkezés dátumát!** Radnóti utolsó verseinél a dátum és a helyszín (pl. „Lager Heidenau”, „Bor, 1944. szeptember 15.”) a vers része: dokumentum és tanúságtétel.\n5. **Azonosítsd a beszédhelyzetet.** Ki beszél, kihez? (Radnóti: a hitveshez, egy képzeletbeli társhoz, önmagához; Szabó Lőrinc: a társhoz intézett, követelő monológ; Illyés: általános alanyú, mindenkit megszólító felsorolás.)\n6. **Fogalmazz tézist**, pl. „Radnóti eclogáiban a klasszikus pásztori forma az embertelenséggel szembeni ellenállás eszközévé válik.”\n\n**Esszében (motívum- vagy verstípus-feladat):** Radnótit az este/éjszaka, az otthon/haza, a hitves, a halálközelség motívumához; Szabó Lőrincet a létösszegző vershez és az időszembesítéshez érdemes választani. Lásd: [[sz-temakifejto-motivum]], [[sz-muertelmezo-lira]].",
@@ -97,13 +97,7 @@
     }
   ],
   "summary": [
-    "Szabó Lőrinc (Miskolc, 1900 – Budapest, 1957) a Nyugat második nemzedékének tárgyias-gondolati költője; fő kötete a *Te meg a világ* (1932), kései főművei a *Tücsökzene* (1947) és *A huszonhatodik év* (1957).",
-    "Szabó Lőrinc lírájának középpontjában a személyiség szabadsága és az én–világ, én–társ viszony áll; 1945 után kiszorult az irodalmi életből, sokáig csak fordításai jelenhettek meg.",
-    "Illyés Gyula (1902–1983) a népi írók vezéralakja; a *Puszták népe* (1936) a pusztai cselédség világát feltáró szociográfia.",
-    "Illyés *Egy mondat a zsarnokságról* című verse (írta 1950, megjelent 1956. november 2.) a diktatúra mindent átható jelenlétét egyetlen hatalmas mondatban mutatja be.",
-    "Radnóti Miklós (Budapest, 1909 – Abda, 1944) a klasszikus formák (ecloga, hexameter) mestere; munkaszolgálatosként írt utolsó versei a magyar holokausztirodalom legfontosabb lírai dokumentumai.",
     "A *Nem tudhatom…* (1944) a haza személyes, emlékekből épülő fogalmát állítja szembe a háború pusztító, felülnézeti szemléletével.",
-    "A *Hetedik ecloga*, a *Levél a hitveshez*, az *Erőltetett menet* és a *Razglednicák* 1944-ben, a bori lágerben és az erőltetett menet során születtek; a bori noteszben maradtak fenn.",
     "Közös bennük: a két világháború közötti és háborús magyar valóság erkölcsi kérdéseire (szabadság, közösség, emberi méltóság) keresnek választ."
   ],
   "check": {
