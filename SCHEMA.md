@@ -255,6 +255,22 @@ A három tantárgy és a közös kezdőoldal közös kódja a `window.ERS` objek
 | `erettsegi:lastbackup`, `erettsegi:backup-snooze`, `erettsegi:first-seen` | mentés-emlékeztető (nem kerülnek a mentőfájlba) |
 | `erettsegi:pre-restore` | biztonsági másolat a legutóbbi visszatöltés előtti állapotról (nem kerül a mentőfájlba) |
 
+**Próbaérettségi-állapot** (a tantárgy saját kulcsában, ezért a mentőfájlba is bekerül):
+
+| Tárgy | Kulcs | Formátum |
+|---|---|---|
+| magyar | `mner1:state` → `proba` | `{ "<feladatsor>": { start: ms, p1end?: ms, choice?: "<sor>-II-0n", finished?: ms, scores?: { "<feladat-id>": pont }, rub?: { t: 0–30, s: 0–5, n: 0–5, h: 0–8, i: 0–2 }, result?: 0–100 } }` |
+| matek | `emm.proba` | `{ "<feladatsor>": { start: ms, skip?: 5–9, finished?: ms, scores?: { "<feladat><rész>": pont }, result?: 0–115 } }` |
+
+Betöltéskor (és a matek mentési kódjának visszatöltésekor) csak az érvényes részek maradnak meg. Az ellenőrzés:
+- a feladatsor létezik; magyarban nem régi szerkezetű;
+- az időbélyegek véges számok, a sorrendjük `start ≤ p1end ≤ finished`;
+- `finished` csak a kötelező választással (`choice`, illetve `skip`) együtt érvényes;
+- a pontszám egész szám, a saját feladatsor saját, beszámított feladatáé (matekban nem a kihagyotté), 0 és a feladat pontszáma között;
+- `result` csak beadott próbánál érvényes.
+
+A hiányzó `proba` mező üres objektumot jelent, így a régi mentések változatlanul betöltődnek.
+
 **Mentőfájl:** `{ app: "erettsegi", kind: "mentes", v: 1, created, keys: { <kulcs>: <nyers localStorage-érték> }, fnv, sha256 }`. Csak a négy előtag kulcsai kerülnek bele (`.hibas` és tesztkulcs nélkül). Visszatöltéskor a formátum, a kulcsok és mindkét ellenőrzőösszeg ellenőrzése után tantárgyanként lehet választani.
 
 **Közös Ismétlés adatai (a build írja):**

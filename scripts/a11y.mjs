@@ -25,6 +25,9 @@ const srv = http.createServer((req, res) => {
   fs.readFile(f, (e, b) => { if (e) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); res.end(b); });
 }).listen(0);
 const base = `http://localhost:${srv.address().port}/`;
+// próbaérettségi-állapot beírása (magyar: mner1:state.proba, matek: emm.proba), majd újratöltés
+const seedM = (sid, v, sel) => async p => { await p.evaluate(({ sid, v }) => { const s = JSON.parse(localStorage.getItem('mner1:state') || '{"v":1}'); s.proba = s.proba || {}; const n = Date.now(); s.proba[sid] = JSON.parse(JSON.stringify(v).replace(/"NOW(-?\d*)"/g, (_, d) => String(n + Number(d || 0)))); localStorage.setItem('mner1:state', JSON.stringify(s)); }, { sid, v }); await p.reload(); await p.waitForSelector(sel); };
+const seedE = (sid, v, sel) => async p => { await p.evaluate(({ sid, v }) => { const s = JSON.parse(localStorage.getItem('emm.proba') || '{}'); const n = Date.now(); s[sid] = JSON.parse(JSON.stringify(v).replace(/"NOW(-?\d*)"/g, (_, d) => String(n + Number(d || 0)))); localStorage.setItem('emm.proba', JSON.stringify(s)); }, { sid, v }); await p.reload(); await p.waitForSelector(sel); };
 // [útvonal, betöltést jelző elem, előkészítés (opcionális: lépések az axe előtt), felirat]
 const R = [
   ['index.html', '#subjects .subj'],
@@ -66,6 +69,11 @@ const R = [
   ['magyar/index.html#/kovetelmeny', '#main h1'],
   ['magyar/index.html#/haladas', '#main h1'],
   ['magyar/index.html#/terv', '#main h1'],
+  ['magyar/index.html#/proba', '#main .pr-sets'],
+  ['magyar/index.html#/proba/24maj', '#pr-start', async p => { await p.click('#pr-start'); await p.waitForSelector('#pr-clock'); }, 'próbaérettségi: I. feladatlap'],
+  ['magyar/index.html#/proba/25maj', '#pr-start', seedM('25maj', { start: 'NOW-6000000', p1end: 'NOW-600000', choice: '25maj-II-01' }, '.pr-opt.on'), 'próbaérettségi: II. feladatlap, választással'],
+  ['magyar/index.html#/proba/26maj', '#pr-start', async p => { await seedM('26maj', { start: 'NOW-9000000', p1end: 'NOW-6000000', choice: '26maj-II-02', finished: 'NOW', scores: {}, rub: { t: 22 } }, '[data-prs]')(p); const f = await p.$('[data-prs]'); await f.fill('99'); await f.dispatchEvent('input'); }, 'próbaérettségi: pontozás, hibás értékkel'],
+  ['magyar/index.html#/proba/26okt', '#pr-start', seedM('26okt', { start: 'NOW-9000000', p1end: 'NOW-6000000', choice: '26okt-II-01', finished: 'NOW', scores: {}, rub: { t: 20, s: 4, n: 3 }, result: 27 }, '.pr-total'), 'próbaérettségi: eredmény'],
   ['matek/index.html#/', '#app h1'],
   ['matek/index.html#/temak', '#app h1'],
   ['matek/index.html#/lecke/halmazok', '#app .lx'],
@@ -76,7 +84,11 @@ const R = [
   ['matek/index.html#/kepletek', '#app h1'],
   ['matek/index.html#/kovetelmenyek', '#app h1'],
   ['matek/index.html#/haladas', '#app h1'],
-  ['matek/index.html#/terv', '#app h1']
+  ['matek/index.html#/terv', '#app h1'],
+  ['matek/index.html#/proba', '#app .pr-sets'],
+  ['matek/index.html#/proba/24maj', '[data-act="pr-start"]', async p => { await p.click('[data-act="pr-start"]'); await p.waitForSelector('#pr-clock'); await p.click('[data-act="pr-skip"][data-n="7"]'); }, 'próbaérettségi: írás, kihagyással'],
+  ['matek/index.html#/proba/25maj', '[data-act="pr-start"]', async p => { await seedE('25maj', { start: 'NOW-9000000', skip: 6, finished: 'NOW', scores: { '1a': 3 } }, '[data-prx]')(p); await p.click('details.pr-sol >> nth=0 >> summary'); await p.waitForSelector('details.pr-sol[open] .pr-solb > *'); await p.fill('#prx-1b', '99'); await p.dispatchEvent('#prx-1b', 'input'); }, 'próbaérettségi: pontozás, megoldással, hibás értékkel'],
+  ['matek/index.html#/proba/26maj', '[data-act="pr-start"]', seedE('26maj', { start: 'NOW-9000000', skip: 5, finished: 'NOW', scores: { '1a': 6, '1b': 4, '2a': 3, '2b': 1, '3a': 2, '6a': 3, '7b': 5, '8c': 6, '9a': 8 }, result: 38 }, '.pr-total'), 'próbaérettségi: eredmény']
 ];
 let fails = 0; const rows = [];
 const b = await chromium.launch();

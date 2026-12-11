@@ -2429,3 +2429,30 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .me-none{margin:0;font-size:.875rem;color:var(--muted)}
 @media (max-width:480px){.me-stage{padding:12px}.me-tt{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr)}.me-col ul{margin-left:6px;padding-left:10px}.me-col ul>li::before{left:-10px;width:8px}}
 @media print{.me-nav,.me-act{display:none}}
+/* Próbaérettségi: ragadós óra, feladatképek, pontozómezők, eredménysávok */
+.pr-clock{position:sticky;top:calc(var(--top) + 6px);z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 18px;padding:10px 16px;border-radius:var(--r-m);background:var(--card);border:1px solid var(--line2);box-shadow:0 6px 20px -14px rgba(20,18,14,.35);font-size:.9375rem;color:var(--ink2)}
+.pr-clock b{font:650 1.25rem/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink)}
+.pr-clock.late{border-color:var(--bad);background:var(--bad-soft)}
+.pr-clock.late b{color:var(--bad)}
+.pr-rules{max-width:var(--measure);padding-left:1.2em}
+.pr-rules li{margin:6px 0}
+.pr-task{margin:18px 0 26px}
+.pr-task h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pr-opt.on{outline:2px solid var(--ink);outline-offset:-2px}
+.pr-sc h3{font-size:1rem;line-height:1.4}
+.pr-in{max-width:22rem}
+.pr-inrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pr-inrow input{width:6.5rem;min-height:var(--tap)}
+.pr-in input[aria-invalid="true"]{border-color:var(--bad);box-shadow:0 0 0 1px var(--bad)}
+.pr-det{margin:10px 0}
+.pr-det>summary{cursor:pointer;min-height:var(--tap);display:flex;align-items:center;font-weight:550}
+.pr-det .inner{padding:4px 0 8px}
+.pr-sum{font-size:1.25rem;font-weight:650;font-variant-numeric:tabular-nums;margin:22px 0 8px}
+.pr-bars{display:grid;gap:10px;max-width:46rem;margin:8px 0 18px}
+.pr-bar{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) 4.5rem;align-items:center;gap:12px;font-size:.9375rem}
+.pr-bar .progress{height:8px;border-radius:4px}
+.pr-bar .progress>span{border-radius:4px}
+.pr-bv{text-align:right;font-variant-numeric:tabular-nums}
+.pr-weak li{margin:8px 0}
+@media (max-width:560px){.pr-bar{grid-template-columns:minmax(0,1fr) 4rem}.pr-bar .progress{grid-column:1/-1;grid-row:2}.pr-clock{top:calc(var(--top) + 2px)}}
+@media print{.pr-clock{display:none}}

@@ -11,6 +11,7 @@
 - **Tananyag**: leckék fejezetenként (egyszerre egy fejezet, a végén „Kész, következő” gombbal; a „Teljes lecke egyben” kapcsoló az egész leckét mutatja, a választás megmarad; a kiegészítő részek összecsukott „Bővebben” blokkban), leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
 - **Gyakorlás**: kvíz, kártyák, memoriter, szövegalkotási műhely, önértékelő lapok.
 - **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
+- **Próbaérettségi** (`#/proba`): a hat teljes, 2024 óta érvényes szerkezetű hivatalos feladatsor egyikének megírása a vizsga rendje szerint (I. feladatlap 90 perc, II. feladatlap 150 perc, órával), utána önpontozás a hivatalos megoldások és az értékelési sávok alapján, eredmény vizsgarészenként és témakörönként (lásd lent).
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.
 - **Lépcsőzetes segítség** a hivatalos feladatoknál: feladatértelmezés → első támpont → részlépések egyenként → teljes megoldás; interaktív mondatelemzés a mondattani leckében (12 saját gyakorlómondat, billentyűzettel is).
 - **Kereshető, szűrhető, összecsukható** fogalomtár és követelménylista.
@@ -100,6 +101,23 @@ Ha 7 napja nem mentettél, de azóta tanultál, nem blokkoló emlékeztető jele
 
 Mindkét tantárgy Szóbeli oldalán színes rács mutatja a tételeket: zöld = megy, sárga = bizonytalan, piros = még nem, szürke = nincs adat. A szín az önértékelésből, a felmondás / felelet-gyakorló eredményéből, (töriben) a tételhúzás-szimulátorból és a kapcsolódó leckék kérdéseiből számolódik. Alatta „Ezzel foglalkozz most” lista áll. A közös kód a két `app.js` `GY-BEGIN … GY-END` blokkja, a részletek a `SCHEMA.md`-ben. A kezdőoldal a tantárgyak `erettsegi:gy:*` összegzését mutatja.
 
+### Próbaérettségi (magyar és matek)
+
+Mindkét tárgyban a `#/proba` útvonalon, a menü „Tanulás” csoportjában, az „Érettségi feladatok” után. A töri saját próbaérettségijének menetét követi: feladatsor-választó → indítás → írás órával → önpontozás → eredmény.
+
+- **Közös szabályok:** az óra a kezdés időbélyegéből számol, ezért az oldal bezárása után is fut. 5 perccel a vége előtt és lejártkor a felolvasó (élő régió) szól, de az oldal semmit nem zár le. Írás közben a feladatok az eredeti feladatlap képeiként jelennek meg, a feladat címe, témaköre és megoldása nélkül. Beadni csak a kötelező választás után lehet. A pontozó mező csak 0 és a feladat pontszáma közötti egész számot ment, a hibás értéket jelöli (`aria-invalid`). A próba nem írja át a feladatonkénti „Sikerült / Nem sikerült” jelöléseket. Az újrakezdés (magyar: „Újrakezdés”, matek: „Elölről kezdem”, illetve „Újra megírom”) megerősítés után csak az adott feladatsor próbáját törli.
+- **Magyar:** csak a 2024–2026-os hat teljes sor írható meg. A 2020–2023-as sorok régi szerkezetűek, és a megszűnt feladattípusok kimaradtak belőlük; az oldal ezt meg is mondja. Menete:
+  - I. feladatlap 90 percig: a forrásszöveg, a szövegértési és az irodalmi feladatok;
+  - beadás után a II. feladatlap 150 percig: a két szövegalkotási feladatból egyet kell választani, és a választott feladat a műhelyben (szószámlálóval) is megírható;
+  - pontozás: az I. rész feladatonként; a II. rész a választott feladat értékelési sávjai szerint (tartalom 30, szerkezet 5, nyelvi igényesség 5 pont), levonással (helyesírás legfeljebb −8, íráskép legfeljebb −2);
+  - eredmény /100-ból: vizsgarészenként (40/20/40) és témakörönként, a 60% alatti feladatok listája, és a középszintű százaléksávok tájékoztatásul.
+- **Matek (emelt szint):** 240 perc, a hat hivatalos sor bármelyike. Menete:
+  - írás közben a II. rész öt feladatából a kihagyottat kell megjelölni;
+  - pontozás: az I. rész és a négy választott II. részes feladat részfeladatonként, mellettük a kidolgozott megoldás a hivatalos részpontokkal és az útmutató PDF-oldala;
+  - eredmény /115-ből: rész szerint (51/64) és témakörönként, a gyenge részfeladatok leckelinkkel, „Pontok javítása” gomb;
+  - emelt szintű jegysávot az oldal nem mutat, mert a projektben nincs rá forrás. A tájékoztató a 115 + 35 = 150 pontos összesítést írja ki.
+- Tárolás: magyar `mner1:state.proba`, matek `emm.proba` (lásd `SCHEMA.md`). Mindkettő bekerül a közös mentőfájlba; a matek saját mentési kódjába is.
+
 ## Ellenőrzések
 
 ```bash
@@ -112,6 +130,7 @@ node scripts/check-srs.mjs          # ismétlés, mentés-emlékeztető, fülek 
 node scripts/check-interactive.mjs  # lépcsőzetes segítség, mondatelemző, „Próbáld ki”, ok–okozati ábrák
 node scripts/check-review.mjs       # közös Ismétlés, feladatsor, PDF-szerkezet, eligazítás (build/combined)
 node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előtöltés, offline, frissítés (build/combined)
+node scripts/check-proba.mjs        # próbaérettségi (magyar + matek): óra, választás, pontozás, eredmény, tisztítás – 1280 és 390 px (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
 ```
 

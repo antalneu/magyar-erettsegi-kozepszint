@@ -139,6 +139,7 @@ var IC = {
   clock: EMO('⏱️'),
   lang: EMO('🔤'),
   minute: EMO('⏳'),
+  timer: '<span class="emo" aria-hidden="true">' + SV('timer') + '</span>',
   c_erettsegi: EMO('✅'),
   c_jegyezd: EMO('📌'),
   c_memoriter: EMO('🧠'),
@@ -536,12 +537,52 @@ function lsGet(k) { try { return window.localStorage.getItem(k); } catch (e) { s
 function lsSet(k, v) { try { window.localStorage.setItem(k, v); if (k === STATE_KEY || k === LEARN_KEY || k === DRAFT_KEY) ERS.touch('m'); return true; } catch (e) { storageOK = false; memStore[k] = v; return false; } }
 (function testStorage() { try { var t = PREFIX + 'test'; localStorage.setItem(t, '1'); localStorage.removeItem(t); } catch (e) { storageOK = false; } })();
 
-function emptyState() { return { v: 1, lessons: {}, tasks: {}, quick: {}, official: {}, cards: {}, rubric: {}, settings: { theme: 'auto', daysPerWeek: 5, howtoHidden: false }, last: null }; }
+/* ---------- Próbaérettségi: feladatsorok és állapot-ellenőrzés ----------
+   Próbaérettséginek csak a 2024-től érvényes szerkezetű, teljes feladatsor jó: I. feladatlap = szövegértési-nyelvi +
+   irodalmi feladatsor, II. feladatlap = két szövegalkotási feladat, ebből egyet kell megírni; összesen 100 pont
+   (data/meta.json examFacts). A 2020–2023-as sorokban nincs irodalmi feladatlap, és a megszűnt feladattípusaikat kivettük.
+   PR_RUB: a II. feladat értékelése a data/rubrics.json szerint (tartalmi minőség 30, szövegszerkezet 5, nyelvi igényesség 5),
+   a levonások a vizsgaleírás és az értékelési lap megjegyzése szerint (helyesírás legfeljebb 8, íráskép legfeljebb 2 pont). */
+var PR_RUB = { t: 30, s: 5, n: 5, h: 8, i: 2 }, PR_TOTAL = 100, PR_CACHE = M();
+function prTasks(sid) {
+  if (PR_CACHE[sid]) return PR_CACHE[sid];
+  var o = { src: [], sz: [], ir: [], II: [] };
+  OFF.tasks.forEach(function (t) {
+    if (t.set !== sid) return;
+    if (t.part === 'I-szovegertes') (t.points > 0 ? o.sz : o.src).push(t);
+    else if (t.part === 'I-irodalmi') { if (t.points > 0) o.ir.push(t); }
+    else if (t.part === 'II') o.II.push(t);
+  });
+  o.I = o.sz.concat(o.ir);
+  return (PR_CACHE[sid] = o);
+}
+function prSum(ts) { return ts.reduce(function (a, t) { return a + (t.points || 0); }, 0); }
+function probaSet(sid) {
+  var s = SETS[sid]; if (!s || s.format === 'regi') return false;
+  var o = prTasks(sid);
+  return o.sz.length > 0 && o.ir.length > 0 && o.II.length === 2 && o.II[0].points === o.II[1].points && prSum(o.I) + o.II[0].points === PR_TOTAL;
+}
+function finN(x) { return typeof x === 'number' && isFinite(x); }
+/* Egy feladatsor próbaérettségi-állapota: csak az érvényes részek maradnak meg (a hibás bejegyzés eldobódik). */
+function cleanProba(sid, v) {
+  if (!isObj(v) || !probaSet(sid) || !finN(v.start) || v.start <= 0) return null;
+  var ts = prTasks(sid), o = { start: v.start, scores: {}, rub: {} };
+  if (finN(v.p1end) && v.p1end >= v.start) o.p1end = v.p1end;
+  if (typeof v.choice === 'string' && ts.II.some(function (t) { return t.id === v.choice; })) o.choice = v.choice;
+  if (o.p1end && o.choice && finN(v.finished) && v.finished >= o.p1end) o.finished = v.finished;
+  var sc = isObj(v.scores) ? v.scores : {};
+  ts.I.forEach(function (t) { var x = sc[t.id]; if (finN(x) && x >= 0 && x <= t.points) o.scores[t.id] = x; });
+  var rb = isObj(v.rub) ? v.rub : {};
+  Object.keys(PR_RUB).forEach(function (k) { var x = rb[k]; if (finN(x) && x >= 0 && x <= PR_RUB[k]) o.rub[k] = x; });
+  if (o.finished && finN(v.result) && v.result >= 0 && v.result <= PR_TOTAL) o.result = v.result;
+  return o;
+}
+function emptyState() { return { v: 1, lessons: {}, tasks: {}, quick: {}, official: {}, cards: {}, rubric: {}, proba: {}, settings: { theme: 'auto', daysPerWeek: 5, howtoHidden: false }, last: null }; }
 function isObj(x) { return x && typeof x === 'object' && !Array.isArray(x); }
 /* Forma-ellenőrzés: true, ha az objektum elfogadható állapot */
 function validState(s) {
   if (!isObj(s) || s.v !== 1) return false;
-  var keys = ['lessons', 'tasks', 'quick', 'official', 'cards', 'rubric', 'settings'];
+  var keys = ['lessons', 'tasks', 'quick', 'official', 'cards', 'rubric', 'proba', 'settings'];
   for (var i = 0; i < keys.length; i++) if (s[keys[i]] !== undefined && !isObj(s[keys[i]])) return false;
   return true;
 }
@@ -556,6 +597,7 @@ function sanitize(s) {
   Object.keys(s.official || {}).filter(okKey).forEach(function (k) { if (has(OT, k) && (s.official[k] === 'ok' || s.official[k] === 'fail')) c.official[k] = s.official[k]; });
   Object.keys(s.cards || {}).filter(okKey).forEach(function (k) { var v = s.cards[k]; if (isObj(v) && v.box >= 1 && v.box <= 5) c.cards[k] = { box: Math.floor(v.box), due: Number(v.due) || 0 }; });
   Object.keys(s.rubric || {}).filter(okKey).forEach(function (k) { var v = s.rubric[k]; if (isObj(v)) { c.rubric[k] = {}; Object.keys(v).forEach(function (cid) { if (v[cid] === true) c.rubric[k][cid] = true; }); } });
+  Object.keys(isObj(s.proba) ? s.proba : {}).filter(okKey).forEach(function (sid) { var pv = cleanProba(sid, s.proba[sid]); if (pv) c.proba[sid] = pv; });
   var st = isObj(s.settings) ? s.settings : {};
   c.settings.theme = ['auto', 'light', 'dark'].indexOf(st.theme) >= 0 ? st.theme : 'auto';
   c.settings.howtoHidden = st.howtoHidden === true;
@@ -649,7 +691,7 @@ var ICON = {
 
 /* ---------- Navigáció ---------- */
 var NAVG = [
-  ['Tanulás', [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['gyakorlas/kartyak', 'Ismétlés', EMO('🗂️')], ['erettsegi', 'Érettségi feladatok', IC.exam], ['szobeli', 'Szóbeli tételek', IC.oral]]],
+  ['Tanulás', [['', 'Kezdőlap', IC.home], ['tananyag', 'Tananyag', IC.book], ['gyakorlas', 'Gyakorlás', IC.pencil], ['gyakorlas/kartyak', 'Ismétlés', EMO('🗂️')], ['erettsegi', 'Érettségi feladatok', IC.exam], ['proba', 'Próbaérettségi', IC.timer], ['szobeli', 'Szóbeli tételek', IC.oral]]],
   ['Saját', [['terv', 'Tanulási terv', IC.cal], ['haladas', 'Haladás', IC.chart]]],
   ['Kézikönyv', [['szerzok', 'Szerzők és művek', IC.quill], ['fogalomtar', 'Fogalomtár', IC.glossary], ['kovetelmeny', 'Követelménytábla', IC.checklist], ['vizsga', 'A vizsga', IC.target]]]
 ];
@@ -692,11 +734,12 @@ function go(h, replace) { if (replace) history.replaceState(null, '', h); else l
 var ROUTES = {
   '': viewHome, tananyag: viewTananyag, gyakorlas: viewGyakorlas, erettsegi: viewErettsegi, szobeli: viewSzobeli,
   szerzok: viewSzerzok, fogalomtar: viewFogalomtar, haladas: viewHaladas, vizsga: viewVizsga, terv: viewTerv,
-  kereses: viewKereses, kovetelmeny: viewKovetelmeny
+  kereses: viewKereses, kovetelmeny: viewKovetelmeny, proba: viewProba
 };
 var lastRoute = null, lastFull = null;
 function render() {
   var r = parseHash(), main = $('#main'), sec = r.parts[0] || '';
+  prStop();   /* a próbaérettségi órája: az írási szakasz afterRender-je újraindítja */
   if (TIMER.iv && !(sec === 'szobeli' && r.q.mod === 'felmondas')) { stopTimer(); TIMER.running = false; }
   if (LESSON_IO) { try { LESSON_IO.disconnect(); } catch (e) {} LESSON_IO = null; }
   var activeId = document.activeElement && document.activeElement.id;
@@ -2183,7 +2226,7 @@ function offChooser() {
         (lsW.length > 1 ? '<div class="chips tc-ls" role="group" aria-label="Leckék: ' + esc(t.title) + '">' + lsW.map(function (x) { return '<a href="#/erettsegi?lesson=' + esc(x) + '">' + esc(L[x].title) + ' <span class="n">' + lessonOffs(x).length + '</span></a>'; }).join('') + '</div>' : '') + '</li>';
     }).join('') + '</ul></section>';
   });
-  h += '<h2>Más nézetek</h2><ol class="rows">' + row('#/erettsegi?mind=1', '01', 'Az összes feladat listája', scored.length + ' feladat, szűrőkkel és kereséssel', '') + row('#/erettsegi?csop=sor', '02', 'Feladatsoronként', 'A teljes vizsgák sorban, a legújabb elöl', '') + row('#/erettsegi?csop=tipus', '03', 'Fogalmazás típusa szerint', 'Vers, novella, dráma, témakifejtés – a vizsgaleírás típusai', '') + row('#/erettsegi?status=fail', '04', 'Amit elrontottál', failN ? failN + ' feladat vár újrapróbálásra' : 'Ha egy feladatot „nem sikerült”-nek jelölsz, itt találod', '') + '</ol>';
+  h += '<h2>Más nézetek</h2><ol class="rows">' + row('#/erettsegi?mind=1', '01', 'Az összes feladat listája', scored.length + ' feladat, szűrőkkel és kereséssel', '') + row('#/erettsegi?csop=sor', '02', 'Feladatsoronként', 'A teljes vizsgák sorban, a legújabb elöl', '') + row('#/erettsegi?csop=tipus', '03', 'Fogalmazás típusa szerint', 'Vers, novella, dráma, témakifejtés – a vizsgaleírás típusai', '') + row('#/erettsegi?status=fail', '04', 'Amit elrontottál', failN ? failN + ' feladat vár újrapróbálásra' : 'Ha egy feladatot „nem sikerült”-nek jelölsz, itt találod', '') + row('#/proba', '05', 'Próbaérettségi', 'Egy teljes feladatsor időre, a vizsga rendje szerint, a végén pontozással', '') + '</ol>';
   return { title: 'Érettségi feladatok', html: h };
 }
 function sel(name, label, opts, cur) {
@@ -2269,19 +2312,198 @@ function offLadder(t, srcT) {
   }
   var full = t.classOnly && !t.solution
     ? '<p>Ehhez a feladathoz nem írtunk saját megoldást: a hivatalos javítási-értékelési útmutató <strong>' + t.utPage + '. oldalán</strong> találod az elfogadható válaszokat és a pontozást.</p><div class="btnrow">' + pdfLink(s.ut, t.utPage, 'Javítási útmutató, ' + t.utPage + '. oldal') + '</div>'
-    : '<div class="prose">' + md(sol.summary || '') + '</div>' +
-      (parts.length ? '<div class="tablewrap soltable"><table><thead><tr><th scope="col">Rész</th><th scope="col">Pont</th><th scope="col">Elvárt válasz / szempont</th></tr></thead><tbody>' + parts.map(function (pp) { return '<tr><td>' + esc(pp.label) + '</td><td>' + esc(pp.points) + '<span class="soltable-u"> pont</span></td><td>' + (/\n/.test(pp.text) ? '<div class="prose cellprose">' + md(pp.text) + '</div>' : inline(pp.text)) + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') +
-      '<p class="small muted">Saját megfogalmazás a hivatalos javítási-értékelési útmutató alapján; a pontos, kötelező érvényű szöveg az útmutatóban található.</p>';
+    : offSolTable(t);
   return '<div id="offsol">' + ERS.ladder.html({ id: 'magyar:' + t.id, title: 'Segítség lépésenként',
     lead: 'Mindig csak a következő lépcsőt nyisd ki: feladatértelmezés → első támpont → részlépések → teljes megoldás. Az első kettő már most nyitható, a részlépések és a megoldás a próbálkozásod után.',
     read: read, hint: hint, steps: steps, full: full, fullLabel: t.classOnly && !t.solution ? 'Megoldás a hivatalos útmutatóban' : 'Teljes megoldás és pontozás',
     gate: { from: 3, note: 'A részlépések és a teljes megoldás a próbálkozásod után nyílnak meg: írd le fent a válaszodat (legalább pár szót), vagy jelöld, hogy papíron megoldottad.' } }) + '</div>';
 }
 
+/* a megoldás összefoglalója és a részpontok táblázata (a segítséglépcső és a próbaérettségi pontozása használja) */
+function offSolTable(t) {
+  var sol = t.solution || {}, parts = sol.parts || [];
+  return '<div class="prose">' + md(sol.summary || '') + '</div>' +
+    (parts.length ? '<div class="tablewrap soltable"><table><thead><tr><th scope="col">Rész</th><th scope="col">Pont</th><th scope="col">Elvárt válasz / szempont</th></tr></thead><tbody>' + parts.map(function (pp) { return '<tr><td>' + esc(pp.label) + '</td><td>' + esc(pp.points) + '<span class="soltable-u"> pont</span></td><td>' + (/\n/.test(pp.text) ? '<div class="prose cellprose">' + md(pp.text) + '</div>' : inline(pp.text)) + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') +
+    '<p class="small muted">Saját megfogalmazás a hivatalos javítási-értékelési útmutató alapján; a pontos, kötelező érvényű szöveg az útmutatóban található.</p>';
+}
+
+/* ---------- Próbaérettségi ----------
+   Egy teljes hivatalos feladatsor a vizsga rendje szerint: I. feladatlap (szövegértési-nyelvi + irodalmi), utána a
+   II. feladatlap (két szövegalkotási feladatból egy). Az idő a mentett időbélyegekből számol, így az oldal elhagyása után
+   is fut; lejárt időnél csak jelzünk, semmit nem zárunk le. A végén a hivatalos útmutató alapján írt megoldásokkal és a
+   II. rész értékelési sávjaival pontozod magad. A feladatok címét írás közben nem mutatjuk (a cím néha a választ is elárulná). */
+var PROBA_IV = null, PR_SAID = M();
+function prStop() { if (PROBA_IV) clearInterval(PROBA_IV); PROBA_IV = null; }
+function prRows() { var r = ((D.meta || {}).examFacts || {}).rows || []; return r.filter(function (x) { return !/^Szóbeli/i.test(x.part || ''); }); }
+function prMinutes(i) { var r = prRows()[i], m = r && /(\d+)\s*perc/.exec(r.time || ''); return m ? +m[1] : (i ? 150 : 90); }
+function prRubric(t) {
+  var kz = szkOf(t), g = kz && FG.guides ? FG.guides[kz.id] : null, id = g && g.rubric && R[g.rubric] ? g.rubric : (/^Témakifejt/.test(t.title) ? 'temakifejto' : 'muertelmezo');
+  return R[id] ? R[id] : null;
+}
+/* a II. feladat sávjai az értékelési lapról: a kulcs (pl. „Tartalmi minőség (30 pont)”) → t/s/n */
+function prBands(rub) {
+  var out = [], b = (rub && rub.bands) || {};
+  Object.keys(b).forEach(function (k) { var id = /^Tartalmi/i.test(k) ? 't' : /^Szövegszerkezet/i.test(k) ? 's' : /^Nyelvi/i.test(k) ? 'n' : ''; if (id) out.push({ id: id, label: k.replace(/\s*\(.*\)\s*$/, ''), bands: b[k] }); });
+  return out;
+}
+function prScore(sid, st) {
+  var ts = prTasks(sid), sc = st.scores || {}, rb = st.rub || {}, o = { sz: 0, ir: 0, II: 0, ded: 0 };
+  ts.sz.forEach(function (t) { o.sz += sc[t.id] || 0; });
+  ts.ir.forEach(function (t) { o.ir += sc[t.id] || 0; });
+  o.II = (rb.t || 0) + (rb.s || 0) + (rb.n || 0);
+  o.ded = (rb.h || 0) + (rb.i || 0);
+  o.total = Math.max(0, o.sz + o.ir + o.II - o.ded);
+  return o;
+}
+function prMissing(sid, st) {
+  var ts = prTasks(sid), sc = st.scores || {}, rb = st.rub || {};
+  return ts.I.filter(function (t) { return sc[t.id] == null; }).length + ['t', 's', 'n'].filter(function (k) { return rb[k] == null; }).length;
+}
+function prImgs(t, lab) {
+  return '<div class="offwrap">' + (t.images || []).map(function (im, i) {
+    return '<button class="offimg" data-act="zoom" data-src="' + esc(im.src) + '" aria-label="Kép nagyítása: ' + esc(lab) + ', ' + (i + 1) + '. rész"><img src="' + esc(asset(im.src)) + '" alt="' + esc(lab) + ' – az eredeti feladatlap ' + (i + 1) + '. kivágása" width="' + (im.w || '') + '" height="' + (im.h || '') + '" loading="lazy"></button>';
+  }).join('') + '</div>';
+}
+function prNum(t) { return /^\d/.test(t.num) ? t.num.replace(/\.$/, '') + '. feladat' : t.num; }
+function prStatus(sid) { var st = S.proba[sid]; return !st ? 'Még nem írtad meg' : st.result != null ? 'Eredmény: ' + st.result + '/' + PR_TOTAL + ' pont' : st.finished ? 'Pontozásra vár' : 'Folyamatban'; }
+function prClockHTML(label) { return '<div class="pr-clock" role="timer" aria-label="Hátralévő idő: ' + esc(label) + '"><span>' + esc(label) + '</span><b id="pr-clock">–</b></div>'; }
+function prTick(end, key, label) {
+  var el = $('#pr-clock'); if (!el) return;
+  var left = Math.round((end - Date.now()) / 1000);
+  el.textContent = left > 0 ? fmtMMSS(left) : 'lejárt';
+  el.parentNode.classList.toggle('late', left <= 0);
+  var say = left <= 0 ? 'end' : left <= 300 ? 'warn' : '';
+  if (say && PR_SAID[key] !== say && !(say === 'warn' && PR_SAID[key] === 'end')) { PR_SAID[key] = say; $('#live').textContent = say === 'end' ? 'Lejárt a(z) ' + label + ' ideje. Fejezd be, és add be.' : 'Még legfeljebb 5 perc van a(z) ' + label + ' végéig.'; }
+  if (left <= 0) prStop();
+}
+function prStartClock(end, key, label) { prStop(); prTick(end, key, label); if (end > Date.now()) PROBA_IV = setInterval(function () { prTick(end, key, label); }, 1000); }
+function prSolHTML(t) {
+  if (!t.solution) return '<p>Ehhez a feladathoz a hivatalos javítási-értékelési útmutató <strong>' + t.utPage + '. oldalán</strong> találod az elfogadható válaszokat.</p><div class="btnrow">' + pdfLink((SETS[t.set] || {}).ut, t.utPage, 'Javítási útmutató, ' + t.utPage + '. oldal') + '</div>';
+  return offSolTable(t);
+}
+function prBar(label, got, max, cls) { return '<div class="pr-bar"><span class="pr-bl">' + label + '</span><span class="progress" aria-hidden="true"><span style="width:' + pct(got, max) + '%"></span></span><span class="pr-bv">' + got + '/' + max + '</span></div>'; }
+
+function viewProba(p) {
+  requireData(['official']);   /* feladatképek, megoldások */
+  var sets = SETS_ORD.filter(function (s) { return probaSet(s.id); }), rows = prRows(), m1 = prMinutes(0), m2 = prMinutes(1);
+  var crumbs = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/proba">Próbaérettségi</a></nav>';
+  if (!p.length) {
+    var h = '<h1>Próbaérettségi</h1><p class="lead">Egy teljes hivatalos feladatsor a vizsga rendje szerint: az I. feladatlapra ' + m1 + ', a II. feladatlapra ' + m2 + ' perc jut. A végén a hivatalos útmutató alapján írt megoldásokkal és értékelési sávokkal pontozod magad, és vizsgarészenként, témakörönként látod, hol tartasz.</p>';
+    h += '<ol class="rows pr-sets">' + sets.map(function (s, i) { return row('#/proba/' + s.id, String(i + 1).padStart(2, '0'), esc(s.label), esc(prStatus(s.id)) + (s.theme ? ' · Szövegértés: ' + esc(s.theme) : ''), ''); }).join('') + '</ol>';
+    var old = SETS_ORD.filter(function (s) { return !probaSet(s.id); });
+    if (old.length) h += '<p class="small muted">Nem szerepel itt: ' + old.map(function (s) { return esc(s.label); }).join(', ') + '. Ezek a feladatsorok még a 2024 előtti vizsgaleírás szerint készültek (irodalmi feladatlap nélkül), és a 2024 óta megszűnt feladattípusaikat kivettük, így teljes vizsgaként már nem írhatók meg. A megmaradt feladataik az <a href="#/erettsegi?csop=sor">Érettségi feladatok</a> között vannak.</p>';
+    return { title: 'Próbaérettségi', html: h };
+  }
+  var sid = p[0], s = SETS[sid];
+  if (!s) throw nf('Nincs ilyen feladatsor: „' + sid + '”.');
+  if (!probaSet(sid)) return { title: 'Próbaérettségi – ' + s.label, html: crumbs + '<h1>' + esc(s.label) + '</h1><div class="notice">Ez a feladatsor teljes vizsgaként nem írható meg: még a 2024 előtti vizsgaleírás szerint készült, és a ma már nem létező feladattípusait kivettük.</div><div class="btnrow"><a class="btn" href="#/proba">Másik feladatsort választok</a><a class="btn ghost" href="#/erettsegi?set=' + esc(sid) + '">A megmaradt feladatai</a></div>' };
+  var ts = prTasks(sid), st = S.proba[sid] || null, title = 'Próbaérettségi – ' + s.label;
+  var upd = function (patch) { S.proba[sid] = Object.assign({}, S.proba[sid] || {}, patch); save(); };
+  var firstPage = Math.min.apply(null, ts.src.concat(ts.I).map(function (t) { return t.flPage || 999; }));
+  if (!st) {
+    var hs = crumbs + '<h1>' + esc(s.label) + ': próbaérettségi</h1><p class="lead">Magyar nyelv és irodalom, középszintű írásbeli, a hivatalos feladatsorral' + (s.theme ? ' (szövegértés: ' + esc(s.theme) + ')' : '') + '.</p><ul class="pr-rules">';
+    rows.forEach(function (r) { hs += '<li><strong>' + esc(r.part) + ':</strong> ' + esc(r.time) + ', ' + esc(r.points) + (r.note ? '; ' + esc(r.note) : '') + '.</li>'; });
+    var ex = (D.meta.examFacts || {}).extra; if (ex) hs += '<li>' + esc(ex) + '</li>';
+    hs += '<li>Az óra az indításkor indul, és akkor is fut, ha közben elhagyod az oldalt. A II. feladatlap ideje az I. feladatlap beadásakor indul.</li><li>Papíron dolgozz. A feladatokat az eredeti feladatlap képeként látod, a teljes feladatlap PDF-ben is megnyitható.</li><li>A beadás után a hivatalos javítási-értékelési útmutató alapján írt megoldásokkal pontozod magad.</li></ul>';
+    hs += '<div class="btnrow"><button type="button" class="btn" id="pr-start">' + SV('timer') + 'Indítás – ' + (m1 + m2) + ' perc</button><a class="btn ghost" href="#/proba">Másik feladatsor</a></div>';
+    afterRender = function () { $('#pr-start').addEventListener('click', function () { S.proba[sid] = { start: Date.now(), scores: {}, rub: {} }; save(); render(); }); };
+    return { title: title, html: hs };
+  }
+  var phase = st.result != null ? 'res' : st.finished ? 'score' : st.p1end ? 'II' : 'I';
+  if (phase === 'I') {
+    var end1 = st.start + m1 * 60000, src = ts.src[0];
+    var h1 = crumbs + prClockHTML('I. feladatlap') + '<h1>' + esc(s.label) + ': I. feladatlap</h1>';
+    h1 += '<p class="small muted">' + esc((rows[0] || {}).part || '') + ' · ' + m1 + ' perc. Koppints egy képre a teljes méretű nézethez.</p><div class="btnrow">' + pdfLink(s.fl, firstPage, 'A teljes feladatlap PDF-ben') + '</div>';
+    h1 += '<h2>Szövegértési-nyelvi feladatsor <span class="badge">' + prSum(ts.sz) + ' pont</span></h2>';
+    if (src) h1 += '<section class="pr-task" aria-labelledby="prt-src"><h3 id="prt-src">Forrásszöveg</h3>' + prImgs(src, 'Forrásszöveg') + '</section>';
+    ts.sz.forEach(function (t) { h1 += '<section class="pr-task" aria-labelledby="prt-' + esc(t.id) + '"><h3 id="prt-' + esc(t.id) + '">' + esc(prNum(t)) + ' <span class="badge">' + t.points + ' pont</span></h3>' + prImgs(t, 'Szövegértés, ' + prNum(t)) + '</section>'; });
+    h1 += '<h2>Irodalmi feladatlap <span class="badge">' + prSum(ts.ir) + ' pont</span></h2>';
+    ts.ir.forEach(function (t) { h1 += '<section class="pr-task" aria-labelledby="prt-' + esc(t.id) + '"><h3 id="prt-' + esc(t.id) + '">' + esc(prNum(t)) + ' <span class="badge">' + t.points + ' pont</span></h3>' + prImgs(t, 'Irodalom, ' + prNum(t)) + '</section>'; });
+    h1 += '<div class="card"><p><strong>Kész vagy az I. feladatlappal?</strong> A beadás után indul a II. feladatlap ' + m2 + ' perce. Az I. feladatlap feladatait a pontozásnál látod újra.</p><div class="btnrow"><button type="button" class="btn" id="pr-p1">Beadom az I. feladatlapot</button></div></div>';
+    afterRender = function () {
+      prStartClock(end1, sid + ':I', 'I. feladatlap');
+      $('#pr-p1').addEventListener('click', function () { confirmModal('Beadod az I. feladatlapot?', 'Eltelt idő: ' + fmtMMSS(Math.round((Date.now() - st.start) / 1000)) + '. A beadás után indul a II. feladatlap ' + m2 + ' perce.', 'Beadom', function () { upd({ p1end: Date.now() }); render(); }); });
+    };
+    return { title: title, html: h1 };
+  }
+  if (phase === 'II') {
+    var end2 = st.p1end + m2 * 60000, r2 = rows[1] || {};
+    var h2 = crumbs + prClockHTML('II. feladatlap') + '<h1>' + esc(s.label) + ': II. feladatlap</h1><p>' + esc(r2.part || 'Szövegalkotás') + ' · ' + m2 + ' perc' + (r2.note ? ' · ' + esc(r2.note) : '') + '. A két feladat közül <strong>egyet</strong> írj meg.</p>';
+    ts.II.forEach(function (t, i) {
+      var on = st.choice === t.id, kz = szkOf(t);
+      h2 += '<section class="card pr-opt' + (on ? ' on' : '') + '" aria-labelledby="prt-' + esc(t.id) + '"><h2 id="prt-' + esc(t.id) + '" style="margin-top:0">' + esc(prNum(t)) + ': ' + esc(t.title) + '</h2>' + prImgs(t, 'II. feladatlap, ' + prNum(t)) +
+        '<div class="btnrow"><button type="button" class="segbtn" id="pr-ch-' + i + '" data-pr-ch="' + esc(t.id) + '" aria-pressed="' + on + '">' + (on ? 'Ezt választottam' : 'Ezt választom') + '</button>' +
+        (on && kz ? '<a class="btn ghost" href="#/gyakorlas/muhely' + qs({ tipus: kz.id, feladat: t.id }) + '">Megírom a műhelyben (szószámlálóval)</a>' : '') + '</div></section>';
+    });
+    h2 += '<div class="card"><div class="btnrow"><button type="button" class="btn" id="pr-fin"' + (st.choice ? '' : ' disabled') + '>Beadom a dolgozatot</button></div>' + (st.choice ? '<p class="small muted">A műhelyben írt szöveged ott marad mentve; az óra közben is fut.</p>' : '<p class="small muted">Előbb válaszd ki, melyik feladatot írod meg.</p>') + '</div>';
+    afterRender = function () {
+      prStartClock(end2, sid + ':II', 'II. feladatlap');
+      $$('[data-pr-ch]').forEach(function (b) { b.addEventListener('click', function () { upd({ choice: b.getAttribute('data-pr-ch') }); render(); }); });
+      $('#pr-fin').addEventListener('click', function () { if (!S.proba[sid].choice) return; confirmModal('Beadod a dolgozatot?', 'Eltelt idő a II. feladatlapon: ' + fmtMMSS(Math.round((Date.now() - st.p1end) / 1000)) + '. Ezután a hivatalos útmutató alapján pontozod magad.', 'Beadom', function () { upd({ finished: Date.now() }); render(); }); });
+    };
+    return { title: title, html: h2 };
+  }
+  var ch = OT[st.choice], rub = prRubric(ch), bands = prBands(rub), sc = st.scores || {}, rb = st.rub || {};
+  var work = 'I. feladatlap ' + fmtMMSS(Math.round((st.p1end - st.start) / 1000)) + ', II. feladatlap ' + fmtMMSS(Math.round((st.finished - st.p1end) / 1000));
+  if (phase === 'score') {
+    var inp = function (id, attr, max, val, label) { return '<div class="field pr-in"><label for="' + id + '">' + label + '</label><span class="pr-inrow"><input type="number" inputmode="numeric" id="' + id + '" ' + attr + ' min="0" max="' + max + '" step="1" value="' + (val == null ? '' : val) + '" aria-describedby="' + id + '-h"><span class="small muted" id="' + id + '-h">0–' + max + ' pont</span></span></div>'; };
+    var taskCard = function (t) {
+      return '<div class="card pr-sc"><h3 style="margin-top:0">' + esc(prNum(t)) + ': ' + esc(t.title) + '</h3>' + inp('prs-' + t.id, 'data-prs="' + esc(t.id) + '"', t.points, sc[t.id], 'Pontszám') +
+        '<details class="pr-det"><summary>Megoldás és pontozás</summary><div class="inner">' + prSolHTML(t) + '</div></details><details class="pr-det"><summary>A feladat</summary><div class="inner">' + prImgs(t, prNum(t)) + '</div></details></div>';
+    };
+    var hp = crumbs + '<h1>Pontozás – ' + esc(s.label) + '</h1><p class="lead">Nyisd ki a megoldást, vesd össze a válaszoddal, és írd be a pontszámod. Munkaidő: ' + work + '.</p>';
+    hp += '<h2>Szövegértési-nyelvi feladatsor <span class="badge">' + prSum(ts.sz) + ' pont</span></h2>' + ts.sz.map(taskCard).join('');
+    hp += '<h2>Irodalmi feladatlap <span class="badge">' + prSum(ts.ir) + ' pont</span></h2>' + ts.ir.map(taskCard).join('');
+    hp += '<h2>Szövegalkotás <span class="badge">' + ch.points + ' pont</span></h2><div class="card pr-sc"><h3 style="margin-top:0">' + esc(prNum(ch)) + ': ' + esc(ch.title) + '</h3>';
+    hp += '<p class="small">Az útmutató a dolgozatot sávokkal értékeli. Olvasd el a sávokat, és írd be, melyikbe tartozik a szöveged.' + (rub ? ' Részletes szempontok: <a href="#/gyakorlas/onertekeles/' + esc(rub.id) + '">önértékelő lap</a>.' : '') + '</p>';
+    bands.forEach(function (b) { hp += inp('prr-' + b.id, 'data-prr="' + b.id + '"', PR_RUB[b.id], rb[b.id], esc(b.label)) + '<details class="pr-det"><summary>Sávok: ' + esc(b.label) + '</summary><div class="inner"><ul>' + b.bands.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ul></div></details>'; });
+    hp += '<h4>Levonás a teljes írásbeli dolgozatra</h4>' + inp('prr-h', 'data-prr="h"', PR_RUB.h, rb.h, 'Helyesírás (levonás)') + inp('prr-i', 'data-prr="i"', PR_RUB.i, rb.i, 'Íráskép (levonás)');
+    hp += '<details class="pr-det"><summary>Megoldási vázlat (saját megfogalmazás az útmutató alapján)</summary><div class="inner">' + prSolHTML(ch) + '</div></details></div>';
+    hp += '<p class="pr-sum" id="pr-sum" role="status"></p><div class="btnrow"><button type="button" class="btn" id="pr-res">Eredmény</button><button type="button" class="btn ghost" id="pr-again">Újrakezdés</button></div>';
+    afterRender = function () {
+      var showSum = function () { var o = prScore(sid, S.proba[sid]); $('#pr-sum').textContent = 'Összesen: ' + o.total + ' / ' + PR_TOTAL + ' pont' + (o.ded ? ' (a levonással együtt)' : ''); };
+      var onIn = function (e) {
+        var el = e.target, max = +el.max, v = el.value.trim() === '' ? null : Number(el.value), cur = S.proba[sid];
+        var ok = v === null || (isFinite(v) && v >= 0 && v <= max && Math.floor(v) === v);
+        el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+        var hint = $('#' + el.id + '-h'); if (hint) hint.textContent = ok ? '0–' + max + ' pont' : 'Egész szám 0 és ' + max + ' között';
+        if (!ok) return;
+        var tid = el.getAttribute('data-prs'), rk = el.getAttribute('data-prr');
+        if (tid) { var s2 = Object.assign({}, cur.scores); if (v === null) delete s2[tid]; else s2[tid] = v; upd({ scores: s2 }); }
+        else if (rk) { var r2b = Object.assign({}, cur.rub); if (v === null) delete r2b[rk]; else r2b[rk] = v; upd({ rub: r2b }); }
+        showSum();
+      };
+      $$('[data-prs],[data-prr]').forEach(function (i) { i.addEventListener('input', onIn); });
+      showSum();
+      $('#pr-res').addEventListener('click', function () {
+        var go2 = function () { upd({ result: prScore(sid, S.proba[sid]).total }); render(); }, miss = prMissing(sid, S.proba[sid]);
+        if (miss) confirmModal('Hiányzó pontszámok', miss + ' helyen nem adtál meg pontot; ezeket 0-nak számítjuk.', 'Mehet', go2); else go2();
+      });
+      $('#pr-again').addEventListener('click', prAgain);
+    };
+    return { title: 'Pontozás – ' + s.label, html: hp };
+  }
+  /* eredmény */
+  var o = prScore(sid, st), all = ts.I.concat([ch]);
+  var got = function (t) { return t.part === 'II' ? o.II : (sc[t.id] || 0); };
+  var byT = []; all.forEach(function (t) { var k = T[t.topic] ? t.topic : '_'; var g = byT.filter(function (x) { return x.k === k; })[0]; if (!g) byT.push(g = { k: k, got: 0, max: 0 }); g.got += got(t); g.max += t.points; });
+  var weak = all.filter(function (t) { return got(t) < t.points * 0.6; });
+  var tot = ((D.meta.examFacts || {}).total || '');
+  var hr = crumbs + '<h1>Eredmény – ' + esc(s.label) + '</h1><div class="card pr-total"><p><span class="countdown">' + st.result + ' / ' + PR_TOTAL + '</span> <span class="small muted">írásbeli pont · munkaidő: ' + work + '</span></p>' +
+    '<p class="small muted">Tájékoztató: ' + (tot ? esc(tot) + ' ' : '') + 'A végső jegy az írásbeli és a szóbeli pontszám összegéből születik, külön írásbeli jegy nincs. Az írásbelid most ' + pct(st.result, PR_TOTAL) + '%. A középszintű sávok az összpontszám százalékában: 80–100% jeles, 60–79% jó, 40–59% közepes, 25–39% elégséges, alatta elégtelen; vizsgarészenként legalább 12% kell.</p></div>';
+  hr += '<h2>Vizsgarészenként</h2><div class="pr-bars">' + prBar('Szövegértési-nyelvi feladatsor', o.sz, prSum(ts.sz)) + prBar('Irodalmi feladatlap', o.ir, prSum(ts.ir)) + prBar('Szövegalkotás', o.II, ch.points) + '</div>' + (o.ded ? '<p class="small">Levonás (helyesírás, íráskép): −' + o.ded + ' pont</p>' : '');
+  hr += '<h2>Témakörönként</h2><div class="pr-bars">' + byT.map(function (g) { return prBar(g.k === '_' ? 'Egyéb' : esc(T[g.k].title), g.got, g.max); }).join('') + '</div>';
+  hr += '<h2>Ezeket ismételd át</h2>' + (weak.length ? '<ul class="pr-weak">' + weak.map(function (t) { var ls = (t.lessons || []).filter(function (x) { return has(L, x); }); return '<li><a href="#/erettsegi/' + esc(t.id) + '">' + esc(prNum(t)) + ': ' + esc(t.title) + '</a> <span class="small muted">(' + got(t) + '/' + t.points + ' pont)</span>' + (ls.length ? ' → ' + ls.map(function (x) { return refLink(x); }).join(', ') : '') + '</li>'; }).join('') + '</ul>' : '<p>Minden feladatnál legalább 60%-ot értél el.</p>');
+  hr += '<div class="btnrow"><button type="button" class="btn ghost" id="pr-again">Újrakezdés</button><a class="btn" href="#/proba">Másik feladatsor</a></div>';
+  afterRender = function () { $('#pr-again').addEventListener('click', prAgain); };
+  function prAgain() { confirmModal('Újrakezded?', 'Ennek a próbaérettséginek az ideje, pontszámai és eredménye törlődik. A műhelyben írt szöveged megmarad.', 'Újrakezdés', function () { delete S.proba[sid]; save(); render(); }); }
+  return { title: 'Eredmény – ' + s.label, html: hr };
+}
+
 function whyAdvice(t, why) {
   var w = WHY[why], lid = w[1] || (t.lessons || []).filter(function (x) { return has(L, x); })[0] || '';
   if (why === 'feladat' && t.part === 'II') lid = 'sz-szovegalkotas-alapjai';
-  if (why === 'ido') return '<div class="notice">Gyakorolj időre: az <a href="#/vizsga">A vizsga</a> oldal megmutatja, mennyi időt szánj az egyes részekre, és a <a href="#/erettsegi?set=' + esc(t.set) + '">teljes feladatsort</a> érdemes egyben, órával megoldani.</div>';
+  if (why === 'ido') return '<div class="notice">Gyakorolj időre: az <a href="#/vizsga">A vizsga</a> oldal megmutatja, mennyi időt szánj az egyes részekre, és ' + (probaSet(t.set) ? 'a <a href="#/proba/' + esc(t.set) + '">teljes feladatsort érdemes egyben, órával megírni (próbaérettségi)</a>.' : 'egy <a href="#/proba">teljes feladatsort érdemes egyben, órával megírni (próbaérettségi)</a>.') + '</div>';
   if (!has(L, lid)) return '';
   return '<div class="notice">Ezt nézd át: <a href="#/tananyag/' + esc(lid) + '/' + esc(w[2] || 'attekintes') + '">' + esc(L[lid].title) + ' – ' + esc(STEP_NAMES[STEP_SLUGS.indexOf(w[2] || 'attekintes')]) + '</a></div>';
 }
@@ -3098,7 +3320,7 @@ function importData(o) {
 /* ---------- Vizsgastratégia ---------- */
 function viewVizsga() {
   var st = D.strategy || { sections: [] };
-  var h = '<h1>A vizsga</h1><p class="lead">Vizsgastratégia és vizsgatérkép: melyik vizsgarészre melyik lecke készít fel, és hogyan oszd be az időt a vizsgán.</p>' + examMap();
+  var h = '<h1>A vizsga</h1><p class="lead">Vizsgastratégia és vizsgatérkép: melyik vizsgarészre melyik lecke készít fel, és hogyan oszd be az időt a vizsgán.</p>' + examMap() + '<p><a class="btn ghost" href="#/proba">' + SV('timer') + 'Próbaérettségi: egy teljes feladatsor időre</a></p>';
   h += '<nav class="card" aria-label="Tartalom"><strong>Tartalom</strong><ul>' + st.sections.map(function (s) { return '<li><a href="#/vizsga" data-scroll="vs-' + esc(s.id) + '">' + esc(s.title) + '</a></li>'; }).join('') + '</ul></nav>';
   st.sections.forEach(function (s) { h += '<section id="vs-' + esc(s.id) + '"><h2>' + esc(s.title) + '</h2><div class="prose">' + md(s.body) + '</div></section>'; });
   return { title: 'A vizsga', html: h };
@@ -3144,7 +3366,7 @@ function viewTerv() {
   }
   if (revWeeks) {
     var sets = SETS_ORD.filter(function (s) { return s.format !== 'regi'; });
-    h += '<div class="card"><h3>Utolsó ' + revWeeks + ' hét: próbaérettségik</h3><ul>' + sets.map(function (s) { return '<li>' + esc(s.label) + ' teljes feladatsora időre (240 perc): <a href="#/erettsegi?set=' + esc(s.id) + '">feladatok</a></li>'; }).join('') + (OFF.sets.length > sets.length ? '<li>Még több gyakorlás: a 2020–2023-as feladatsorok szövegértési és műértelmező feladatai (<a href="#/erettsegi?csop=sor">feladatsor szerinti lista</a>)</li>' : '') + '<li>A „Nem sikerült” feladatok újra: <a href="#/erettsegi?status=fail">lista</a></li><li><a href="#/vizsga">Vizsgastratégia</a> átolvasása</li></ul></div>';
+    h += '<div class="card"><h3>Utolsó ' + revWeeks + ' hét: próbaérettségik</h3><ul>' + sets.map(function (s) { return '<li>' + esc(s.label) + ' teljes feladatsora időre (' + (prMinutes(0) + prMinutes(1)) + ' perc): ' + (probaSet(s.id) ? '<a href="#/proba/' + esc(s.id) + '">próbaérettségi</a> · ' : '') + '<a href="#/erettsegi?set=' + esc(s.id) + '">feladatok</a></li>'; }).join('') + (OFF.sets.length > sets.length ? '<li>Még több gyakorlás: a 2020–2023-as feladatsorok szövegértési és műértelmező feladatai (<a href="#/erettsegi?csop=sor">feladatsor szerinti lista</a>)</li>' : '') + '<li>A „Nem sikerült” feladatok újra: <a href="#/erettsegi?status=fail">lista</a></li><li><a href="#/vizsga">Vizsgastratégia</a> átolvasása</li></ul></div>';
   }
   if (!todo.length) h += '<div class="notice ok">Minden leckét késznek jelöltél! Most a hivatalos feladatsorok és az ismétlőkártyák következnek.</div>';
   return { title: 'Tanulási terv', html: h };

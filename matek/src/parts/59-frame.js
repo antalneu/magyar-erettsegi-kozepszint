@@ -38,7 +38,7 @@
 
   // teljes képernyős menü és alsó sáv
   var NAVG = [
-    ["Tanulás", [["", "Kezdőlap"], ["temak", "Tananyag"], ["gyakorlas", "Gyakorlás"], ["ismetles", "Ismétlés"], ["erettsegi", "Érettségi feladatok"], ["szobeli", "Szóbeli tételek"]]],
+    ["Tanulás", [["", "Kezdőlap"], ["temak", "Tananyag"], ["gyakorlas", "Gyakorlás"], ["ismetles", "Ismétlés"], ["erettsegi", "Érettségi feladatok"], ["proba", "Próbaérettségi"], ["szobeli", "Szóbeli tételek"]]],
     ["Saját", [["terv", "Tanulási terv"], ["haladas", "Haladás"]]],
     ["Kézikönyv", [["kepletek", "Képlettár"], ["kovetelmenyek", "Követelmények és lefedettség"], ["vizsga", "A vizsga"], ["forrasok", "Források"]]]
   ];

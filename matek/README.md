@@ -17,12 +17,13 @@ A korábbi, a scratchpadon kívül tartott patch-szkriptek (`matek_lx.py`, `leny
 - 52 lecke öt témakörben, az Oktatási Hivatal 2024-től érvényes emelt szintű matematika-követelményei szerint. A lecke felépítése ugyanaz, mint a töri és az irodalom leckéké (lásd lent: *A lecke felépítése*).
 - Saját gyakorlófeladatok, gyakorlómenetek, ismétlőkártyák (Leitner-rendszer), képlettár, tanulási terv a vizsga napjáig.
 - A 2024–2026-os hat hivatalos emelt szintű feladatsor (2024 május és október, 2025 május és október, 2026 május és október). Feladatonként az eredeti feladatlap képe, kidolgozott megoldás, valamint a feladatlap és a javítási-értékelési útmutató PDF-je oldalra mutató hivatkozással.
+- Próbaérettségi (`#/proba`): egy teljes hivatalos feladatsor 240 perc alatt, órával; a II. rész kihagyott feladatának megjelölése, majd önjavítás részfeladatonként a hivatalos részpontokkal, eredmény részenként és témakörönként (lásd a fő `README.md`-ben).
 - A vizsga felépítése, szóbeli tételvázlatok, a követelmények lefedettsége és a források.
 
 ## Adatok és tárolás
 
 - Az adatok `window.*` globálisokban vannak a lap `<script>` blokkjaiban: `TOPICS`, `REQS`, `LESSONS`, `ENRICH`, `FIX`, `EXAMS`, `EXAM_SOL`, `EXAM_PAGES`, `VISUALS` és mások. A képletszedést a beágyazott KaTeX végzi (`window.MathRender`). A betű (Geist, SIL OFL 1.1; latin és latin-ext részhalmaz) a lapba van ágyazva (`src/parts/01-fonts-geist.css`).
-- A haladás a böngészőben tárolódik, `emm.` előtaggal: `status`, `steps`, `laststep`, `prob`, `cards`, `run`, `lastlesson`, `ftab`, `plan`, `xprob`, `ch` (leckénként az elolvasott fejezetek), `quick` (a felidéző kérdésekre adott „tudtam/nem tudtam”), `hl` (kikapcsolt kiemelési kategóriák), `theme`. A közös kezdőoldal az `emm.status`, `emm.steps` és `emm.lastlesson` kulcsokból számolja a matek haladását. Egy lecke akkor kész, ha mind a 7 lépés megvan, vagy az állapota „Gyakorlom” vagy „Tudom”.
+- A haladás a böngészőben tárolódik, `emm.` előtaggal: `status`, `steps`, `laststep`, `prob`, `cards`, `run`, `lastlesson`, `ftab`, `plan`, `xprob`, `proba` (próbaérettségi, lásd `SCHEMA.md`), `ch` (leckénként az elolvasott fejezetek), `quick` (a felidéző kérdésekre adott „tudtam/nem tudtam”), `hl` (kikapcsolt kiemelési kategóriák), `theme`. A közös kezdőoldal az `emm.status`, `emm.steps` és `emm.lastlesson` kulcsokból számolja a matek haladását. Egy lecke akkor kész, ha mind a 7 lépés megvan, vagy az állapota „Gyakorlom” vagy „Tudom”.
 
 ## A lecke felépítése
 
