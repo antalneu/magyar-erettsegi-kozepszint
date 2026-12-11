@@ -537,6 +537,7 @@ footer.site{background:none;border:0;margin-top:56px}
 .switch [aria-current]{background:var(--card);color:var(--ink);box-shadow:var(--u-shadow-1),inset 0 0 0 .5px var(--u-line)}
 .switch a:hover{background:var(--u-fill-1);color:var(--ink)}
 .switch .sd{width:6px;height:6px;border-radius:50%;background:var(--subj)}
+@media (max-width:719px){.intro>.switch{display:none}}
 .switch .sd.m{background:#fc4c02}
 .switch .sd.t{background:#46708a}
 .switch .sd.e{background:#6a55b5}
@@ -615,7 +616,8 @@ li.done .row-t{color:var(--muted)}
 .spec dd{margin:0;font-size:.9375rem;font-variant-numeric:tabular-nums}
 .spec dd small{color:var(--muted)}
 .spec .meter{width:96px;align-self:center}
-@media (max-width:560px){.spec>div{grid-template-columns:minmax(0,1fr) auto}.spec .meter{grid-column:1/-1;width:100%}}
+.spec dd.sp{align-self:center;min-width:96px}
+@media (max-width:560px){.spec>div{grid-template-columns:minmax(0,1fr) auto}.spec dd.sp{grid-column:1/-1}.spec dd.sp:empty{display:none}.spec .meter{display:block;width:100%}}
 .meter{display:block;height:3px;border-radius:999px;background:var(--u-fill-3);overflow:hidden}
 .meter>span{display:block;height:100%;border-radius:999px;background:var(--p-orange);transform-origin:left;animation:u-grow .9s var(--ease) both}
 .row .meter{width:64px}

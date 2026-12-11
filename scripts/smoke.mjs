@@ -176,8 +176,10 @@ if (!quick) {
   st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (T0 && st2.official[T0.id] !== 'fail') F('Visszatöltés nem állította vissza az adatot');
   // tanulási funkciók
   await goHash(page, '#/tananyag/' + L0.id + '/fogalmak');
+  const sqSec = await page.evaluate(() => { const q = document.querySelector('.sq .quick'); const s = q && q.closest('.lxc[data-sec]'); return s ? s.getAttribute('data-sec') : ''; });
+  if (sqSec && sqSec !== 'fogalmak') await goHash(page, '#/tananyag/' + L0.id + '/' + sqSec);
   if (await page.locator('.sq .quick').count()) {
-    const fsq = page.locator('.sq .quick').first(); const ans = +(await fsq.getAttribute('data-answer'));
+    const fsq = page.locator('.lxc[data-sec]:not([hidden]) .sq .quick').first(); const ans = +(await fsq.getAttribute('data-answer'));
     await fsq.locator('.opt').nth((ans + 1) % 4).click(); await fsq.locator('[data-act=checkquick]').click();
     const ls1 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn') || '{}'));
     if (!ls1.sq || !Object.keys(ls1.sq).length) F('Lépéskérdés: a válasz nem mentődött');
@@ -187,6 +189,8 @@ if (!quick) {
   await goHash(page, '#/tananyag/' + L0.id + '/onellenorzes');
   if (await page.locator('[data-act=goal]').count()) { await page.click('[data-act=goal][data-v="1"] >> nth=0'); const ls2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn'))); if (!ls2.goals[Object.keys(ls2.goals)[0]]) F('Cél pipálása nem mentődött'); }
   await goHash(page, '#/tananyag/' + L0.id + '/peldak');
+  const exSec = await page.evaluate(() => { const q = document.querySelector('.example.task'); const s = q && q.closest('.lxc[data-sec]'); return s ? s.getAttribute('data-sec') : ''; });
+  if (exSec && exSec !== 'peldak') await goHash(page, '#/tananyag/' + L0.id + '/' + exSec);
   if (await page.locator('.example.task').count()) { if (await page.isVisible('.example.task .solbox >> nth=0')) F('Példa: a minta próbálkozás nélkül látszik'); await page.fill('.example.task textarea >> nth=0', 'Itt a saját megoldásom, elég hosszan leírva.'); await page.click('.example.task [data-act=showsol] >> nth=0'); if (!(await page.isVisible('.example.task .solbox >> nth=0'))) F('Példa: a minta próbálkozás után sem nyílt meg'); }
   const T1 = D.official.tasks.find(t => t.points > 0 && t.solution && t.id !== (T0 && T0.id));
   if (T1) { await goHash(page, '#/erettsegi/' + T1.id); if (await page.isVisible('#offsol')) F('Érettségi feladat: a megoldás próbálkozás nélkül látszik'); await page.click('[data-act=offpaper]'); if (!(await page.isVisible('#offsol'))) F('Érettségi feladat: „Papíron megoldottam” után sincs megoldás'); await page.click('[data-act=offmark][data-v=fail]'); await page.check('input[name=why][value=szoveg]'); if (!(await page.isVisible('.whyset ~ .notice'))) F('Hibaok: nincs javaslat'); }

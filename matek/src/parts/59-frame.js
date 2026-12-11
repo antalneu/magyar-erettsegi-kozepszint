@@ -38,11 +38,11 @@
 
   // teljes képernyős menü és alsó sáv
   var NAVG = [
-    ["Tanulás", [["", "Kezdőlap"], ["temak", "Tananyag"], ["gyakorlas", "Gyakorlás"], ["erettsegi", "Érettségi feladatok"], ["kepletek", "Képlettár"]]],
-    ["Saját", [["haladas", "Haladás"], ["terv", "Tanulási terv"], ["ismetles", "Kártyaismétlés"]]],
-    ["Vizsga", [["vizsga", "A vizsga felépítése"], ["szobeli", "Szóbeli tételvázlatok"], ["kovetelmenyek", "Követelmények és lefedettség"], ["forrasok", "Források"]]]
+    ["Tanulás", [["", "Kezdőlap"], ["temak", "Tananyag"], ["gyakorlas", "Gyakorlás"], ["ismetles", "Ismétlés"], ["erettsegi", "Érettségi feladatok"], ["szobeli", "Szóbeli tételek"]]],
+    ["Saját", [["terv", "Tanulási terv"], ["haladas", "Haladás"]]],
+    ["Kézikönyv", [["kepletek", "Képlettár"], ["kovetelmenyek", "Követelmények és lefedettség"], ["vizsga", "A vizsga"], ["forrasok", "Források"]]]
   ];
-  var BOTTOM = [["", "Kezdőlap", "home"], ["temak", "Tananyag", "book"], ["gyakorlas", "Gyakorlás", "pencil"], ["erettsegi", "Feladatok", "exam"]];
+  var BOTTOM = [["", "Kezdőlap", "home"], ["temak", "Tananyag", "book"], ["gyakorlas", "Gyakorlás", "pencil"], ["erettsegi", "Érettségi", "exam"]];
   var dr = $("#drawer"), mb = $("#menubtn"), bn = $("#bottomnav");
   if (dr) dr.querySelector(".panel").innerHTML = '<div class="dr-head"><span class="dr-k">Matematika · emelt szint</span><button type="button" class="iconbtn" data-shell="close" aria-label="Menü bezárása">' + SV("close") + "</button></div>" +
     '<nav class="nav" aria-label="Fő navigáció">' + NAVG.map(function (g) {
