@@ -217,6 +217,7 @@ summary::after{transition:transform .32s var(--ease)}
     <p id="lead">Három tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
   </header>
   <div class="subjects rv" id="subjects"></div>
+  <section class="split" aria-labelledby="kth" id="terv"><div class="split-l"><h2 id="kth">Közös terv</h2><p>A napi időd a kiválasztott tárgyak között, a hátralévő leckék és a vizsgáig hátralévő napok arányában. Alatta az esedékes kártyák mindhárom tárgyból, és a közös ismétlés.</p></div><div class="split-r" id="ers-plan"><p class="app-note">A közös terv része nem töltődött be. Frissítsd az oldalt.</p></div></section>
   <section class="split" aria-labelledby="aph" id="app"><div class="split-l"><h2 id="aph">Telepítsd a telefonodra</h2><p>Ikon a kezdőképernyőn, és internet nélkül is működik: a leckék, a szóbeli tételek, a gyakorlás és a haladásod mind elérhető offline.</p></div><div class="split-r">
     <dl class="spec" id="app-status"></dl>
     <div class="app-act" id="app-act"></div>
@@ -285,6 +286,36 @@ summary::after{transition:transform .32s var(--ease)}
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
   /* közös mentés és visszaállítás (ERS.backup): letöltés, ellenőrzött visszatöltés tantárgyanként, emlékeztető */
   if (window.ERS && ERS.backup) { ERS.backup.panel(document.getElementById('ers-bk')); ERS.backup.reminder(); }
+  /* közös terv (ERS.onboard): beágyazott űrlap első alkalommal, utána a mai idő tárgyanként, az esedékes kártyák és a közös ismétlés */
+  function renderPlan(edit, focus) {
+    var el = document.getElementById('ers-plan'); if (!el || !window.ERS || !ERS.onboard) return;
+    var p = ERS.profile.get(), E = window.ERS;
+    if (!p || !p.onboarded || edit) {
+      el.innerHTML = '<form id="pt-f" novalidate><p class="app-note" style="margin-top:0">' + (p && p.onboarded ? 'Módosítsd a beállításokat, és mentsd el.' : 'Egy perc: mely tárgyakból készülsz, és naponta mennyi időd van? A tantárgyak saját terve is ehhez igazodik.') + '</p>' +
+        E.onboard.formHTML(p, 'pt') + '<p class="app-note" id="pt-msg" role="status"></p><div class="app-act"><button class="btn" type="submit">Mentés</button>' + (p && p.onboarded ? '<button class="btn alt" type="button" id="pt-cancel">Mégse</button>' : '') + '</div></form>';
+      var f = document.getElementById('pt-f');
+      f.addEventListener('submit', function (ev) {
+        ev.preventDefault(); var v = E.onboard.read(f, 'pt');
+        if (!v.subjects.length) { document.getElementById('pt-msg').innerHTML = '<b>Legalább egy tárgyat jelölj be.</b>'; return; }
+        E.onboard.save(v); renderPlan(false, true);
+      });
+      var c = document.getElementById('pt-cancel'); if (c) c.onclick = function () { renderPlan(false, true); };
+      if (focus) { var i = f.querySelector('input'); if (i) i.focus(); }
+      return;
+    }
+    var sp = E.onboard.split(p) || {}, today = E.util.today(), items = [];
+    var rows = p.subjects.map(function (k) {
+      var s = subj.filter(function (x) { return x.k === k; })[0], st = E.subjects[k].readCards(null), od = 0, du = 0;
+      Object.keys(st).forEach(function (id) { var v = st[id], d = E.util.diffDays(v.dueDay, today); if (d < 0) od++; else if (d === 0) du++; items.push({ due: v.dueDay, box: v.box }); });
+      return '<div><dt>' + esc(s.d.short) + '</dt><dd>Ma kb. <b>' + (sp[k] || 0) + ' perc</b> · ' + (od + du ? (od + du) + ' esedékes kártya' + (od ? ' (ebből ' + od + ' lejárt)' : '') : 'nincs esedékes kártya') + (s.last ? '<br><span class="app-note" style="margin:0">Folytasd: ' + esc(s.last) + '</span>' : '') + '</dd><dd class="sp"><a href="' + esc(s.d.href) + '">Mai terv</a></dd></div>';
+    }).join('');
+    el.innerHTML = '<dl class="spec">' + rows + '</dl>' + E.srs.panelHTML(E.srs.overview(items, today), { label: 'Az ismétlés állása a kiválasztott tárgyakban' }) +
+      '<p class="app-note">Napi ' + p.dailyMin + ' perc, heti ' + p.days + ' nap. A napi idő a hátralévő leckék és a vizsgáig hátralévő napok szerint oszlik meg; ahogy haladsz, változik.</p>' +
+      '<div class="app-act"><a class="btn" href="ismetles.html">Közös ismétlés</a><button type="button" class="btn alt" id="pt-edit">Módosítom</button></div>';
+    document.getElementById('pt-edit').onclick = function () { renderPlan(true, true); };
+    if (focus) { var a = el.querySelector('.app-act a'); if (a) a.focus(); }
+  }
+  renderPlan(false);
 })();
 /* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben).
    Tantárgyanként: a service worker csak a megnyitott tantárgyak fájljait teszi el; itt egyenként előre is letölthetők a képekkel és feladatlapokkal együtt. */

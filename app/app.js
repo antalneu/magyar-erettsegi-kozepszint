@@ -738,6 +738,7 @@ function render() {
   var stEl = $('#main p[role="status"]'); if (stEl) { var txt = stEl.textContent; setTimeout(function () { $('#live').textContent = txt; }, 120); }
   if (HL_CTX) hlPage(main, HL_CTX); HL_CTX = null;
   afterRender && afterRender(); afterRender = null;
+  var obm = $('#main .ers-ob-mount'); if (obm) { ERS.onboard.card(obm, 'm'); obm.onsaved = function () { render(); }; }
   setupReveal();
 }
 var afterRender = null;
@@ -909,6 +910,8 @@ function stageCard(l, label) {
 }
 function row(href, k, t, sub, m) { return '<li><a class="row" href="' + esc(href) + '"><span class="row-k">' + k + '</span><span class="row-t">' + t + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="row-m">' + (m || '') + '<span class="row-a" aria-hidden="true">→</span></span></a></li>'; }
 function viewHome() {
+  /* közös terv (ERS.onboard): a heti tanulási napok a magyar tervbe is bekerülnek – mentésenként egyszer */
+  ERS.onboard.adopt('m', function (p) { S.settings.daysPerWeek = p.days; save(); });
   var tp = todayPick(), dl = daysLeft(), done = D.lessons.filter(function (l) { return lessonProg(l.id).done; }).length;
   var doing = D.lessons.filter(function (l) { return !lessonProg(l.id).done && (lessonStatus(l.id) === 'tanulom' || lessonStarted(l.id)); }).length;
   var offAll = OFF.tasks.filter(function (t) { return t.points > 0; }), offOk = offAll.filter(function (t) { return S.official[t.id] === 'ok'; }).length;
@@ -927,7 +930,7 @@ function viewHome() {
   if (qt) h += '<p class="stage-cap">„' + qt.lines.map(esc).join(' / ') + '”<br><span class="small">' + esc(qt.src) + '</span></p>';
   /* mai terv */
   h += '<section class="split wide rv today" aria-labelledby="todayh"><div class="split-l"><h2 class="t-label" id="todayh">Mai terv</h2><p>' + (pdone === plan.length ? 'Mára kész. Ha van még kedved, jöhet egy vegyes kvíz.' : 'Kb. ' + totMin + ' perc, három lépésben: ismétlés, egy leckerész és egy érettségi feladat vagy szóbeli tétel.') + '</p>' +
-    (firstOpen ? '<a class="btn" href="' + esc(firstOpen.href) + '" data-today="' + plan.indexOf(firstOpen) + '">' + (pdone ? 'Folytatás' : 'Kezdés') + ': ' + esc(firstOpen.kind.toLowerCase()) + '</a>' : '<a class="btn" href="#/gyakorlas/kviz">Vegyes kvíz</a>') + '</div>' +
+    (firstOpen ? '<a class="btn" href="' + esc(firstOpen.href) + '" data-today="' + plan.indexOf(firstOpen) + '">' + (pdone ? 'Folytatás' : 'Kezdés') + ': ' + esc(firstOpen.kind.toLowerCase()) + '</a>' : '<a class="btn" href="#/gyakorlas/kviz">Vegyes kvíz</a>') + '<div class="ers-ob-mount"></div></div>' +
     '<div class="split-r"><ol class="rows todaylist">' + plan.map(function (x, n) {
       return '<li class="' + (x.done ? 'done' : '') + '"><a class="row" href="' + esc(x.href) + '" data-today="' + n + '"><span class="row-k">' + esc(x.kind) + '</span><span class="row-t">' + esc(x.title) + '<small>' + esc(x.sub) + '</small></span><span class="row-m">' + x.min + ' perc' + (x.done ? '<span class="sr-only">; kész</span>' : '') + '<span class="row-a" aria-hidden="true">→</span></span></a></li>';
     }).join('') + '</ol></div></section>';
@@ -2619,8 +2622,9 @@ function viewGyakorlas(p, q) {
 }
 var SQ_CARDS = null;
 function allCards() {
-  if (!SQ_CARDS) { SQ_CARDS = []; D.lessons.forEach(function (l) { (l.stepQuiz || []).forEach(function (q) { SQ_CARDS.push({ id: 'sq:' + sqKey(l.id, q), lesson: l.id, kind: 'kerdes', front: q.q, back: '**' + q.options[q.answer] + '** – ' + (q.explain || '') }); }); }); }
-  return (D.cards || []).concat(SQ_CARDS);
+  /* a közös ERS.cards.magyar állítja elő (ugyanezzel készül a közös Ismétlés kártyalistája is) */
+  if (!SQ_CARDS || SQ_CARDS.src !== D.cards) (SQ_CARDS = ERS.cards.magyar({ cards: D.cards, lessons: D.lessons }).map(function (c) { return { id: c.id, lesson: c.l[0], kind: c.k, front: c.q, back: c.a }; })).src = D.cards;
+  return SQ_CARDS;
 }
 /* Az elrontott lépéskérdés csak akkor kártya, ha a diák egyszer már hibázott benne */
 function dueCards(kind, tema) { var now = Date.now(); return allCards().filter(function (c) { if (kind && c.kind !== kind) return false; if (tema && !(has(L, c.lesson) && L[c.lesson].topic === tema)) return false; var s = S.cards[c.id]; if (c.kind === 'kerdes' && !s) return false; return !s || s.due <= now; }); }
@@ -2631,7 +2635,7 @@ function viewCards(q) {
   var due = dueCards(kind, tema); if (onlyDue) due = due.filter(function (c) { return S.cards[c.id]; });
   var skey = kind + '|' + tema + '|' + onlyDue;
   var counts = [0, 0, 0, 0, 0, 0]; allCards().forEach(function (c) { if (kind && c.kind !== kind) return; if (tema && !(has(L, c.lesson) && L[c.lesson].topic === tema)) return; var s = S.cards[c.id]; if (c.kind === 'kerdes' && !s) return; counts[s ? s.box : 0]++; });
-  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Ismétlés</h1><p class="lead">Fogalmak, szerző–mű párok, korszakok és a leckékben elrontott kérdések, elosztott ismétléssel (Leitner-módszer).</p><p class="small muted">' + esc(ERS.srs.scheduleText(srsOpt().exam)) + '</p>';
+  var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Ismétlés</h1><p class="lead">Fogalmak, szerző–mű párok, korszakok és a leckékben elrontott kérdések, elosztott ismétléssel (Leitner-módszer).</p>' + (window.__SITE__ && __SITE__.review ? '<p class="small"><a href="' + esc(__SITE__.review) + '">Közös ismétlés mindhárom tárgyból</a> – az esedékes kártyák egy sorban, és hivatalos feladatsor PDF-ben.</p>' : '') + '<p class="small muted">' + esc(ERS.srs.scheduleText(srsOpt().exam)) + '</p>';
   h += '<div class="boxes" aria-label="Dobozok"><div><b>' + counts[0] + '</b>új</div>' + [1, 2, 3, 4, 5].map(function (b) { return '<div><b>' + counts[b] + '</b>' + b + '. doboz</div>'; }).join('') + '</div>';
   var ovItems = [], tByTitle = {};
   allCards().forEach(function (c) { var s = S.cards[c.id]; if (!s || (kind && c.kind !== kind)) return; var tp = has(L, c.lesson) && has(T, L[c.lesson].topic) ? T[L[c.lesson].topic] : null; if (tema && (!tp || tp.id !== tema)) return; if (tp) tByTitle[tp.title] = tp.id; ovItems.push({ due: s.due, box: s.box, topic: tp ? tp.title : '' }); });

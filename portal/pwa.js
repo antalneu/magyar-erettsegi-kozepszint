@@ -23,8 +23,8 @@
   window.addEventListener('load', function () {
     navigator.serviceWorker.register(root + 'sw.js', { scope: root }).then(function (reg) {
       window.__PWA.reg = reg; document.dispatchEvent(new CustomEvent('pwa:change'));
-      /* tantárgyi lap: a service worker ennek a tantárgynak a fájljait teszi el (a többit nem tölti le) */
-      var subj = !portal && (location.pathname.match(/\/(magyar|tori|matek)\/(index\.html)?$/) || [])[1];
+      /* tantárgyi lap: a service worker ennek a tantárgynak a fájljait teszi el (a többit nem tölti le); a közös Ismétlés a saját csoportját */
+      var subj = !portal ? (location.pathname.match(/\/(magyar|tori|matek)\/(index\.html)?$/) || [])[1] : /\/ismetles\.html$/.test(location.pathname) ? 'review' : '';
       if (subj) navigator.serviceWorker.ready.then(function (r) { if (r.active) r.active.postMessage({ warm: subj }); }).catch(function () {});
       if (reg.waiting && navigator.serviceWorker.controller) toast(reg.waiting);
       reg.addEventListener('updatefound', function () {

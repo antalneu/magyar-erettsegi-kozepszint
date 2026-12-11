@@ -69,7 +69,8 @@
   // minden gyakorlófeladat egy kulccsal: leckeazonosító:sorszám
   const PROBLEMS = PATH.flatMap(l => (l.practice || []).map((p, i) => ({ key: l.id + ":" + i, lesson: l, p, i })));
   const PROB = Object.fromEntries(PROBLEMS.map(x => [x.key, x]));
-  const CARDS = PATH.flatMap(l => (l.cards || []).map((c, i) => ({ key: l.id + ":" + i, lesson: l, c })));
+  // a közös ERS.cards.matek adja az azonosítókat (leckeazonosító:sorszám; ugyanezzel készül a közös Ismétlés kártyalistája is)
+  const CARDS = ERS.cards.matek(PATH).map(x => { const l = BY_ID[x.l[0]]; return { key: x.id, lesson: l, c: l.cards[+x.id.slice(x.id.lastIndexOf(":") + 1)] }; });
   const CARD = Object.fromEntries(CARDS.map(x => [x.key, x]));
 
   const STATUS = ["Még nem kezdtem", "Tanulom", "Gyakorlom", "Tudom"];
@@ -247,6 +248,8 @@
         '<p class="stage-m">Most a hivatalos feladatsorok, a vegyes menetek és az ismétlés jön.</p><div class="stage-f"><span></span><a class="btn" href="#/erettsegi">Érettségi feladatok</a></div></div></section>';
     }
     h += '<p class="stage-cap">A teljes hivatalos követelményrendszer ' + PATH.length + " leckében, öt témakörbe rendezve: " + PROBLEMS.length + " saját gyakorlófeladat, a 2024–2026-os hat hivatalos feladatsor " + XPARTS.length + " részfeladata megoldással és " + CARDS.length + " ismétlőkártya.</p>";
+
+    h += '<div class="ers-ob-mount"></div>'; // közös terv (ERS.onboard): csak a közös oldalon jelenik meg
 
     // első látogatás: így haladj
     if (!anyProgress) {
@@ -1262,7 +1265,7 @@
     const top0 = params.get("tema") || "", top = topicOf(top0) ? top0 : "";
     if (!review || review.top !== top || prevRoute !== "ismetles") buildReview(top);
     let h = '<div class="page">' + crumbs([["Képlettár", "#/kepletek"], ["Ismétlés"]]);
-    h += '<section class="prose"><h1>Ismétlés</h1><p class="lead">' + (top ? esc(topicOf(top).num + ". " + topicOf(top).short) : "Minden témakör") + ". Próbáld fejből felidézni a választ, aztán értékeld, mennyire ment.</p><p class=\"muted small\">" + esc(ERS.srs.scheduleText(srsOpt().exam)) + "</p></section>";
+    h += '<section class="prose"><h1>Ismétlés</h1><p class="lead">' + (top ? esc(topicOf(top).num + ". " + topicOf(top).short) : "Minden témakör") + ". Próbáld fejből felidézni a választ, aztán értékeld, mennyire ment.</p>" + (window.__SITE__ && window.__SITE__.review ? '<p class="muted small"><a href="' + esc(window.__SITE__.review) + '">Közös ismétlés mindhárom tárgyból</a> – az esedékes kártyák egy sorban, és hivatalos feladatsor PDF-ben.</p>' : "") + "<p class=\"muted small\">" + esc(ERS.srs.scheduleText(srsOpt().exam)) + "</p></section>";
     h += srsPanel(CARDS.filter(x => !top || x.lesson.topic === top));
     if (review.last) h += '<p class="ui muted" role="status">' + esc(review.last) + "</p>";
     if (!review.queue.length) {
@@ -1445,7 +1448,9 @@
   }
   function pagePlan() {
     setTitle("Tanulási terv"); markNav("hal");
-    const p = plan || { exam: EXAM_DEFAULT, hours: 5, review: 3 };
+    // új tervnél a heti óraszám a közös tervből jön (napi perc a matekra × heti napok), ha be van állítva
+    const obp = ERS.profile.get(), obs = obp && obp.onboarded && obp.subjects.indexOf("e") >= 0 ? (ERS.onboard.split(obp) || {}).e : 0;
+    const p = plan || { exam: EXAM_DEFAULT, hours: obs ? Math.max(1, Math.min(40, Math.round(obs * obp.days / 30) / 2)) : 5, review: 3 };
     const examD = parseDay(p.exam), left = daysTo(examD);
     let h = '<div class="page">' + crumbs([["Haladás", "#/haladas"], ["Tanulási terv"]]);
     h += '<section class="prose"><h1>Tanulási terv a vizsga napjáig</h1><p class="lead">Megadod, mikor vizsgázol és hetente nagyjából mennyi időd van; a még nem befejezett leckéket a javasolt tanulási sorrendben (az előismeretek előre kerülnek) hetekre osztjuk. A vizsga előtti utolsó hetek ismétlésre maradnak.</p></section>';
@@ -1861,6 +1866,7 @@
     if (parts[0] === "kovetelmenyek") applyReqFilter(true);
     if (parts[0] === "kepletek") { const kr = document.getElementById("kqfl"); if (kr) ERS.filter.mount(kr, { noun: "kártya", onChange: q => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); if (q) p.set("q", q); else p.delete("q"); try { history.replaceState(null, "", "#/kepletek" + (p.toString() ? "?" + p : "")); } catch (e) { /* beágyazás */ } } }); }
     if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); }
+    { const obm = app.querySelector(".ers-ob-mount"); if (obm) { ERS.onboard.card(obm, "e"); obm.onsaved = route; } }
     app.querySelectorAll(".problem[data-key] .ers-lad").forEach(mountProbLadder);
     // ábrák csatolása
     app.querySelectorAll && app.querySelectorAll("[data-viz]").forEach(fig => { const v = vizList(window.VISUALS && window.VISUALS[fig.dataset.viz])[Number(fig.dataset.vi) || 0]; if (v) { try { v.mount(fig.querySelector(".viz-body")); mountTry(fig, fig.dataset.viz, v); } catch (e) { /* az ábra nélkül is olvasható */ } } });
