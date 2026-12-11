@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "A mondat építőkövei: szószerkezetek",
+      "short": "- A mondat **egymásba épülő kapcsolatok** hálója; középpontja az **állítmány**. Minden kapcsolat egy **szószerkezet**.\n- Az alárendelő szerkezetben **alaptag + bővítmény**: a bővítményt az alaptagról kérdezve találod meg (*Mit olvas? → verset*). ==A szerkezet nevét a bővítmény szerepe adja.==\n- A viszonyszó (névelő, névutó) nem önálló tag: *a ház előtt* egy határozó. Szószerkezetnél mindig **két önálló szót** írj.",
       "text": "A mondat nem szavak sora, hanem **egymásba épülő kapcsolatok** hálója. A középpontban az **állítmány** áll. Hozzá kapcsolódik az alany, és az állítmányt bővítik a tárgyak és a határozók. A névszói mondatrészeket pedig a jelzők bővítik. Minden ilyen kapcsolat egy **szószerkezet**.\n\nAz alárendelő szerkezetben mindig van egy **alaptag** és egy **bővítmény**. A bővítményt az alaptagról kérdezve találod meg (*Mit olvas? → verset*). A szerkezet nevét a bővítmény mondatrészi szerepe adja: ha a bővítmény tárgy, tárgyas szerkezet; ha jelző, jelzős szerkezet.\n\nEgy mondatrész **több szóból** is állhat. A viszonyszó (névelő, névutó) nem önálló tag, hanem ahhoz a szóhoz tartozik, amellyel együtt áll: *a ház előtt* egyetlen helyhatározó. Ezért ha szószerkezetet kérnek, mindig **két önálló szót** írj le, a bővítményt és az alaptagot.",
       "table": {
         "caption": "A szószerkezetek fajtái",
@@ -76,6 +77,7 @@
     },
     {
       "title": "A határozók rendszere",
+      "short": "- A határozó a **körülményt** fejezi ki; ==mindegyiket a kérdése azonosítja==. Kifejezheti ragos vagy névutós névszó, határozószó, határozói igenév.\n- **Ok** a cselekvés előzménye (*félelmében*), **cél** az utána elérendő (*kenyérért*). **Eszköz:** amivel (*tollal*), **társ:** akivel (*a barátjával*).\n- **Részes határozó** (*ad az anyjának*) az igéhez tartozik; a **birtokos jelző** (*az anyjának a virága*) főnévhez.",
       "text": "A határozó az állítmány (vagy más ige, igenév, melléknév) **körülményét** fejezi ki. Sok fajtája van, de mindegyiket a kérdése azonosítja, ezért a kérdéseket kell biztosan tudnod. A határozót kifejezheti ragos névszó (*a kertben*), névutós névszó (*a ház előtt*), határozószó (*tegnap, gyorsan*) és határozói igenév (*futva*).\n\nNéhány határozópár könnyen összekeveredik. Az **ok** a cselekvés előzménye, ami kiváltja (*félelmében elbújt*). A **cél** a cselekvés után következik, azt mondja meg, mit akar elérni (*kenyérért ment*). Az **eszköz** az, amivel a cselekvést végezzük (*tollal ír*), a **társ** az, akivel együtt (*a barátjával sétál*). A **részes határozó** azt jelöli, akinek vagy aminek a javára, kárára történik valami (*virágot ad az anyjának*). Ne keverd a birtokos jelzővel (*az anyjának a virága*): az egy főnév bővítménye, nem az igéé.",
       "table": {
         "caption": "A leggyakoribb határozók",
@@ -151,6 +153,7 @@
     },
     {
       "title": "Az egyszerű mondat fajtái",
+      "short": "- **Szerkezet** szerint: tőmondat (csak alany és állítmány) vagy bővített; teljes vagy hiányos.\n- **A beszélő szándéka** szerint ötféle: kijelentő, kérdő, felkiáltó, felszólító, óhajtó.\n- ==Ha van kérdőszó, kiegészítendő kérdés; ha nincs, eldöntendő.== (*Mikor jössz?* – *Jössz holnap?*) A dallamuk is eltér.",
       "text": "Az egyszerű mondatot két szempontból írjuk le. **Szerkezete** szerint lehet tőmondat (csak alany és állítmány: *A hó esik.*) vagy bővített mondat, teljes vagy hiányos (*Holnap?* – a hiányzó részeket a helyzetből értjük). A **beszélő szándéka** szerint ötféle mondatot különböztetünk meg, ezt mutatja a táblázat.\n\nA kérdő mondatoknál két fajta van. Az **eldöntendő** kérdésre igennel vagy nemmel lehet felelni, és nincs benne kérdőszó (*Jössz holnap?*). A **kiegészítendő** kérdés kérdőszóval kér információt (*Mikor jössz?*). A kettő a hanglejtésben is különbözik: az eldöntendő kérdés dallama a végén emelkedik, majd esik, a kiegészítendőé a kérdőszón a legmagasabb, és onnan ereszkedik.",
       "table": {
         "caption": "Mondatfajták a beszélő szándéka szerint",
@@ -203,6 +206,7 @@
     },
     {
       "title": "Az alárendelő összetett mondat: az utalószó-próba",
+      "short": "- A mellékmondat a főmondat ==egyik mondatrészét fejti ki==; a fajtáját ez a mondatrész adja (tárgyi, időhatározói…).\n- **Utalószó-próba:** az utalószó (*az, azt, ott, akkor, azért*) jelzi a mellékmondatot; ha nincs kiírva, gondold oda (*Azt tudom, hogy…*), és kérdezz rá.\n- A mellékmondat a főmondat előtt is állhat (*Ha esik, otthon maradunk.*). Főmondat az, amelyikben az utalószó áll vagy állhatna.",
       "text": "Az alárendelő összetett mondatban a mellékmondat a főmondat **egyik mondatrészét fejti ki** bővebben. A mellékmondat fajtáját ezért a kifejtett mondatrész adja: ha a mellékmondat a főmondat tárgyát mondja el, tárgyi mellékmondat; ha az idejét, időhatározói.\n\nA főmondatban gyakran ott van az **utalószó** (*az, azt, ott, akkor, azért, úgy*), amely előre jelzi a mellékmondatot. Ha nincs kiírva, gondold oda: *Tudom, hogy igazad van. → Azt tudom, hogy…* Az utalószóra kérdezve megkapod a mellékmondat fajtáját. A mellékmondatot kötőszó (*hogy, mert, ha, mint*) vagy vonatkozó névmás (*aki, ami, amely, ahol, amikor*) vezeti be.\n\nA mellékmondat a főmondat **előtt** is állhat (*Ha esik, otthon maradunk.*). A főmondat az, amelyikben az utalószó áll vagy állhatna, és amelyik a mondat fő közlését hordozza.",
       "table": {
         "caption": "Mellékmondatfajták utalószóval",
@@ -277,6 +281,7 @@
     },
     {
       "title": "A mellérendelő összetett mondat és a szerkezeti vázlat",
+      "short": "- A mellérendelő tagmondatok **egyenrangúak**; ==a fajtát a tagmondatok logikai viszonya adja==, többnyire kötőszó jelzi.\n- **Ágrajz:** számozd meg a tagmondatokat (ahány állítmány, annyi tagmondat). Az alárendelt a főmondat **alá**, a mellérendelt a társa **mellé** kerül, a viszony nevével.\n- Példa: *Megkérdeztem, | mikor indul a vonat, | de senki sem tudta.* → 1. főmondat, alatta 2. tárgyi, mellette 3. ellentétes.",
       "text": "A mellérendelő összetett mondat tagmondatai **egyenrangúak**: egyik sem bővítménye a másiknak, mindegyik önálló mondatként is megállna. A fajtáját a két tagmondat **logikai viszonya** adja, amelyet többnyire kötőszó jelez. Ugyanezt a viszonyt kell felismerned akkor is, ha két önálló mondat kapcsolatáról kérdeznek.\n\nA **szerkezeti vázlat** (ágrajz) a tagmondatok viszonyát rajzolja le. Először számozd meg a tagmondatokat (ahány állítmány, annyi tagmondat). Az alárendelt mellékmondat a főmondat **alá** kerül, a fajtája ráírva. A mellérendelt tagmondat a társa **mellé** kerül, a viszony megnevezésével. Például: *Megkérdeztem, mikor indul a vonat, de senki sem tudta.* Az 1. tagmondat (*Megkérdeztem*) a főmondat, alá kerül a 2. (*mikor indul a vonat*: tárgyi), mellé a 3. (*de senki sem tudta*: ellentétes).",
       "table": {
         "caption": "A mellérendelés fajtái",

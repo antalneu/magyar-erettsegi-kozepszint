@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "A meggyőzés három forrása és a beszéd fajtái",
+      "short": "- Arisztotelész három meggyőzési forrása: **logosz** (az érvek ereje), **ethosz** (a beszélő hitelessége), **pathosz** (az érzelmek). A jó beszéd mindhármat használja, a helyzethez igazítva.\n- ==A beszéd fajtáját az dönti el, mire irányul==: jövőbeli döntésre (**tanácsadó**), múltbeli tettre (**törvényszéki**) vagy jelen alkalomra (**bemutató**, ünnepi).",
       "text": "Arisztotelész szerint háromféleképpen győzhetünk meg valakit. A **logosz** az érvek ereje: a bizonyítékok, a következtetések. Az **ethosz** a beszélő hitelessége: azért hiszünk neki, mert felkészültnek és becsületesnek látjuk. A **pathosz** az érzelmekre hat: együttérzést, lelkesedést, felháborodást kelt. A jó beszéd mindhármat használja, de arányuk a helyzettől függ: egy tudományos előadásban a logosz, egy ünnepi beszédben a pathosz kap nagyobb szerepet.\n\nA szónoki beszédeket Arisztotelész az **idő** szerint is szétválasztotta. A tanácsadó beszéd a jövőről szól, döntésre buzdít. A törvényszéki beszéd múltbeli tettet vádol vagy véd. A bemutató (alkalmi, ünnepi) beszéd a jelenben dicsér vagy gáncsol.",
       "table": {
         "caption": "A szónoki beszéd fajtái",
@@ -46,6 +47,7 @@
     },
     {
       "title": "Az érvelés felépítése",
+      "short": "- Az érvelés **tételből** (amit igazolsz) és **érvekből** áll. ==Az érv bizonyítás nélkül csak állítás==: adat, példa, tekintély kell mellé.\n- Meggyőzőbb, ha egy **ellenérvet** is megfogalmazol és **cáfolsz**.\n- **Homéroszi elrendezés:** erős érv elöl, gyengébbek középen, a legerősebb a végén. Szerkezet: bevezetés, tétel, bizonyítás, cáfolat, befejezés.",
       "text": "Az érvelés egy **tételből** (amit igazolni akarsz) és **érvekből** (amivel igazolod) áll. Az érvet a **bizonyítás** teszi meggyőzővé: egy adat, egy példa, egy tekintély véleménye. A meggyőző érvelés az ellenvéleményt is számba veszi: megfogalmaz egy **ellenérvet**, és **cáfolja** azt. Ez nem gyengíti az álláspontodat, hanem azt mutatja, hogy átgondoltad a kérdést.\n\nAz érvek sorrendje is számít. Gyakran ajánlott elrendezés a **homéroszi**: erős érv elöl, a gyengébbek középen, a legerősebb a végén. A hallgató az elejére és a végére emlékszik legjobban. Az érvelő szöveg szerkezete a klasszikus beszéd részeire épül: bevezetés, a tétel kijelölése, bizonyítás, cáfolat, befejezés.",
       "table": {
         "caption": "Érvtípusok",
@@ -86,6 +88,7 @@
     },
     {
       "title": "Érvelési hibák: ami meggyőzőnek látszik, de nem az",
+      "short": "- Az érvelési hiba **meggyőzőnek látszik, de logikailag hibás**; vitákban, reklámban gyakran szándékosan használják.\n- ==A legtöbb hiba elvonja a figyelmet a valódi kérdésről==: a személyre terel (**személyeskedés**), torz változatot támad (**szalmabáb**), kevesebb lehetőséget mutat (**hamis dilemma**).",
       "text": "Az érvelési hiba olyan gondolatmenet, amely első hallásra meggyőzőnek tűnik, de logikailag hibás. Felismerésük két okból fontos. Egyrészt a saját szövegedben kerülnöd kell őket. Másrészt a vitákban, a reklámokban és a politikai beszédekben gyakran **szándékosan** használják őket, hogy befolyásolják a hallgatót. Ha felismered, nem tudnak manipulálni.\n\nA legtöbb hiba úgy működik, hogy **elvonja a figyelmet** a valódi kérdésről: a személyre terel (személyeskedés), egy torz változatot támad (szalmabáb), vagy kevesebb lehetőséget mutat, mint amennyi van (hamis dilemma).",
       "table": {
         "caption": "Gyakori érvelési hibák példákkal",
@@ -136,6 +139,7 @@
     },
     {
       "title": "A beszéd megtervezése és előadása",
+      "short": "- Öt szakasz: **anyaggyűjtés → elrendezés → kidolgozás → emlékezetbe vésés → előadás**. Kiselőadáshoz és szóbelihez is jó terv.\n- Az előadásban a **hangzás** (tempó, hangerő, szünet, hangsúly) és a **testbeszéd** (szemkontaktus, testtartás, gesztus) is számít; a szünet kiemel.\n- ==Tedd hallhatóvá a szerkezetet==: *Három érvet hozok fel. Először… Végül…*",
       "text": "A klasszikus retorika a beszéd elkészítését öt szakaszra bontja. Ez ma is jól használható terv egy kiselőadáshoz, egy szóbeli felelethez vagy egy állásinterjúhoz. Először összegyűjtöd, mit akarsz mondani, aztán sorrendbe teszed, megfogalmazod, megtanulod, végül előadod.\n\nAz előadásnál nemcsak a szöveg számít. A hallgató a **hangzásra** (tempó, hangerő, szünet, hangsúly) és a **testbeszédre** (szemkontaktus, testtartás, gesztus) is figyel. A szünet különösen erős eszköz: kiemeli az előtte elhangzott gondolatot, és időt ad a hallgatónak a feldolgozásra. A jó szerkezetet hallhatóvá is teheted bejelentő és összegző mondatokkal: *Három érvet hozok fel. Először… Végül…*",
       "table": {
         "caption": "A beszédkészítés öt szakasza",

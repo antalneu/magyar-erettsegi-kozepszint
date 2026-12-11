@@ -10,6 +10,7 @@
   "explanation": [
     {
       "title": "Hang és betű: a hangtan a kiejtésről szól",
+      "short": "- A hangtan a **kiejtett** alakból indul, nem a leírtból.\n- ==A hang a legkisebb jelentésmegkülönböztető egység==: egy hang cseréje új szót ad (*kar – kor – kör*). A szóelem (morféma) már jelentést hordoz.\n- Írás és kiejtés eltér: a *népdal* kiejtve [nébdal]. Ezért előbb mondd ki, aztán elemezz.",
       "text": "A hangtan a **beszédhangokkal** foglalkozik, ezért mindig a kiejtett alakból indulsz ki, nem a leírtból. A hang önmagában nem jelent semmit, de **jelentéseket különböztet meg**: ha egyetlen hangot kicserélsz, másik szót kapsz (*kar – kor – kör*, *szál – száll*). Ezért mondjuk, hogy a hang a nyelv legkisebb **jelentésmegkülönböztető** egysége. Egy szinttel feljebb a szóelem (morféma) már jelentést vagy nyelvtani szerepet hordoz.\n\nAz írás és a kiejtés nem fedi egymást teljesen. Egy hangot több betű is jelölhet, ugyanazt a hangot kétféle betű is jelölheti, és a helyesírás sok kiejtésbeli változást egyáltalán nem ír le. Ha a betűképet elemzed, könnyen rossz választ adsz: a *népdal* leírva két zöngétlen–zöngés hangot mutat, kimondva viszont [nébdal].",
       "table": {
         "caption": "Ahol az írás és a kiejtés eltér",
@@ -49,6 +50,7 @@
     },
     {
       "title": "A magánhangzók rendszere és a hangrend",
+      "short": "- A **hangrendet** a nyelv vízszintes mozgása dönti el: **magas** (elöl képzett) vagy **mély** (hátul képzett) magánhangzók. A szó lehet magas, mély vagy vegyes hangrendű.\n- Vegyes szavaknál az *i, í, é* semleges: mély hang mellett mély toldalék jön (*kocsiban*); *ö, ő, ü, ű* esetén általában az utolsó magánhangzó dönt (*sofőrnek*).\n- ==Magánhangzó-illeszkedés==: a kétalakú toldalék a hangrendhez, a háromalakú az ajakkerekítéshez is igazodik; az egyalakú nem illeszkedik.",
       "text": "A 14 magánhangzót három szempont szerint rendezzük el, ezt mutatja egyben az első táblázat. A gyakorlatban a **nyelv vízszintes mozgása** a legfontosabb: ettől függ a szó **hangrendje**, a hangrendtől pedig az, hogy a toldalék melyik változatát kapja. A magas magánhangzókat a szájüreg elején, a mélyeket hátul képezzük.\n\nA szó lehet magas, mély vagy vegyes hangrendű. A vegyes hangrendű szavaknál két dolgot érdemes tudni. Az *i, í, é* (néha az *e*) „semleges”: ha egy szóban mély magánhangzó mellett csak ilyenek állnak, a szó mély hangrendű toldalékot kap (*kocsiban, papírnak, kávéval*). Ha *ö, ő, ü, ű* is van a szóban, általában az utolsó magánhangzó dönt (*sofőrnek, parfümöt*). Néhány szónál ingadozás van, ilyenkor mindkét alak helyes (*fotelban ~ fotelben*).\n\nA toldalék alkalmazkodását a tőhöz **magánhangzó-illeszkedésnek** hívjuk. A kétalakú toldalékok csak a hangrendhez igazodnak, a háromalakúak magas hangrendű szavakon belül az ajakkerekítéshez is. Az egyalakú toldalékok nem illeszkednek.",
       "table": {
         "caption": "A magánhangzók rendszere",
@@ -90,6 +92,7 @@
     },
     {
       "title": "A mássalhangzók: zöngés párok és zengőhangok",
+      "short": "- A hasonulásokhoz egy szempont kell: ==zöngés (rezeg a hangszalag) vagy zöngétlen== a hang. A zörejhangok többsége párban van (*b–p, d–t, g–k, z–sz*).\n- A **zengőhangok** (*m, n, ny, l, r, j*) zöngések, de nincs párjuk, és nem vesznek részt a zöngésség szerinti hasonulásban.\n- A *h*-nak nincs zöngés párja; a *v* nem zöngésíti az előtte álló hangot (*hatvan*). Az *n* ajakhang előtt *m*-nek hangzik (*színpad* [szímpad]).",
       "text": "A 25 mássalhangzó közül a hasonulások megértéséhez egy szempont kell igazán: **rezeg-e a hangszalag** képzés közben (zöngés hang) vagy nem (zöngétlen hang). A zörejhangok többsége párban van. A pár két tagját ugyanott és ugyanúgy képezzük, csak a zönge különbözteti meg őket, ezért válhat egyik a másikká a szomszédja hatására.\n\nA **zengőhangok** (*m, n, ny, l, r, j*) zöngések, de nincs zöngétlen párjuk, és nem vesznek részt a zöngésség szerinti hasonulásban. Két hang külön figyelmet kér. A *h*-nak nincs zöngés párja. A *v* zöngés, és maga is átalakulhat (*hívsz* [hífsz]), de az előtte álló zöngétlen hangot nem teszi zöngéssé: a *hatvan* kiejtése [hatvan], nem [hadvan].\n\nA mássalhangzókat a **képzés helye** szerint is csoportosítjuk. Ebből az érettségin elég annyi, hogy az *n* az ajakhangok (*b, p, m*) előtt *m*-nek hangzik (*színpad* [szímpad], *azonban* [azomban]).",
       "table": {
         "caption": "Zöngés–zöngétlen párok és a pár nélküli hangok",
@@ -160,6 +163,7 @@
     },
     {
       "title": "Hangtörvények: mi változik, és mit ír le a helyesírás?",
+      "short": "- A **hangtörvények** a szóelemek határán jelennek meg, a kényelmesebb kiejtésért.\n- **Mennyit változik?** részleges vagy teljes hasonulás, összeolvadás, rövidülés, kiesés. **Merre hat?** hátraható (*népdal*) vagy előreható (*kézzel*).\n- ==A helyesírás a szóelemző elvet követi, ezért a legtöbb hangtörvényt nem írjuk le.== Kivétel: *-val/-vel*, *-vá/-vé* mássalhangzó után (*dátummal, vízzé*) és a felszólító mód *s, sz, z, dz* végű igéknél (*olvass, hozz*).",
       "text": "Amikor két mássalhangzó egymás mellé kerül, a hangok alkalmazkodnak egymáshoz, hogy a kiejtés kényelmesebb legyen. Ezek a **hangtörvények** (hangkapcsolódási szabályosságok). Szinte mindig a **szóelemek határán** jelennek meg, vagyis a tő és a toldalék vagy egy összetett szó két tagja között.\n\nHárom kérdéssel rendezheted őket:\n\n- **Mennyit változik a hang?** Csak egy tulajdonsága változik (részleges hasonulás), teljesen azonos lesz a szomszédjával (teljes hasonulás), új hang keletkezik (összeolvadás), rövidebb lesz (rövidülés), vagy eltűnik (kiesés).\n- **Melyik irányba hat?** Hátraható, ha a második hang hat az elsőre (*népdal*: a *d* hat a *p*-re). Előreható, ha az első hat a másodikra (*kézzel*: a *z* hat a rag *v*-jére).\n- **Leírjuk-e?** A magyar helyesírás a **szóelemző elvet** követi, vagyis a szóelemeket eredeti alakjukban írja. Ezért a hangtörvények többsége a leírt szövegben nem látszik. Kivétel a *-val/-vel* és a *-vá/-vé* rag mássalhangzó után, valamint a felszólító mód jele az *s, sz, z, dz* végű igéknél (*olvass, hozz*): itt a hasonulást le is írjuk.",
       "table": {
         "caption": "A hangtörvények egy táblázatban",

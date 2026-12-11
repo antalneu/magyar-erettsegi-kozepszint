@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "Szókép vagy alakzat? Az első döntés",
+      "short": "- Az első döntés: ==a jelentés változott (szókép), vagy az elrendezés (alakzat)?==\n- **Szókép** (trópus): átvitt értelem (*a remény sugara*). **Alakzat:** sorrend, ismétlés, elhagyás, szembeállítás; a szavak szó szerinti jelentése maradhat (*Rohan, rohan, rohan az idő*).\n- A kettő együtt is előfordulhat: *az idő rohan* megszemélyesítés, a háromszori *rohan* ismétlés.",
       "text": "Minden stíluseszköz-feladat egy kérdéssel kezdődik: a **jelentés** változott meg, vagy az **elrendezés**? A szókép (trópus) egy szót vagy kifejezést átvitt értelemben használ: *a remény sugara* nem fénysugár. Az alakzat a szavak sorrendjével, ismétlésével, elhagyásával, szembeállításával hat, miközben a szavak megtarthatják szó szerinti jelentésüket: *Rohan, rohan, rohan az idő*.\n\nEgy kifejezésben a kettő együtt is előfordulhat. *Az idő rohan* megszemélyesítés (szókép), a háromszori *rohan* pedig ismétlés (alakzat). Ezért ha egy feladat egy konkrét eszközt kér, mindig nézd meg, melyik rétegre kérdez rá.",
       "table": {
         "caption": "A két nagy csoport összevetése",
@@ -47,6 +48,7 @@
     },
     {
       "title": "A szóképek két családja: hasonlóság és érintkezés",
+      "short": "- **Hasonlóságon** alapul: hasonlat, metafora, megszemélyesítés, szinesztézia. **Érintkezésen** (térben, időben, anyagában, ok–okozatilag összetartozó dolgok): metonímia és szinekdoché.\n- ==Ha a két dolog csak hasonlít, metafora-család; ha a valóságban is összetartozik, metonímia.==\n- Sűrítés: hasonlat (*mint, akár*) → teljes metafora (*Az élet: utazás*) → egyszerű metafora (csak a képi tag).",
       "text": "A szóképeket az alapjuk szerint két családba rendezheted. Az egyik család **hasonlóságon** alapul: két dolgot azért kapcsolunk össze, mert valamiben hasonlítanak. Ide tartozik a hasonlat, a metafora és a metafora két különleges fajtája, a megszemélyesítés és a szinesztézia. A másik család **érintkezésen** alapul: a két dolog valóságosan kapcsolódik egymáshoz (térben, időben, anyagában, ok–okozatilag), ezért az egyik nevét a másikra használjuk. Ez a metonímia és sajátos fajtája, a szinekdoché.\n\nA hasonlóságon alapuló képeket a **sűrítés** foka szerint is sorba állíthatod. A hasonlatban kimondjuk az összevetést (*mint, akár*). A teljes metaforában mindkét tag megvan, de viszonyszó nélkül (*Az élet: utazás*). Az egyszerű metaforában már csak a képi tag áll, a fogalmit az olvasónak kell kitalálnia.",
       "table": {
         "caption": "A szóképek rendszere",
@@ -103,6 +105,7 @@
     },
     {
       "title": "Allegória vagy szimbólum?",
+      "short": "- **Allegória:** végigvitt képsor, minden eleme pontról pontra megfeleltethető (hajó = állam, vihar = háború, kikötő = béke).\n- **Szimbólum:** egyetlen érzékletes kép, amely önmagát is jelenti, és tágabb, többféleképpen érthető tartalmat hordoz.\n- ==Az allegóriát megfejted, a szimbólumot értelmezed.==",
       "text": "Mindkettő képpel fejez ki valami elvontat, ezért könnyű összekeverni őket. A különbség a **megfeleltetés pontosságában** van. Az **allegória** végigvitt képsor, amelynek minden eleme egy második jelentéssíkhoz kapcsolódik, és ez a megfeleltetés pontról pontra követhető. A viharban hánykódó hajó az állam, a vihar a háború, a kikötő a béke. A **szimbólum** egyetlen érzékletes kép, amely önmagát is jelenti, de egy tágabb, többféleképpen értelmezhető tartalmat is hordoz. Nem lehet egy az egyben „lefordítani”.\n\nEbből egy gyakorlati szabály is következik: az allegória jelentését **megfejted**, a szimbólum jelentését **értelmezed**. Ha egy kép mögött egyetlen, egyértelmű második jelentés áll, allegória; ha több irányba nyílik, szimbólum.",
       "table": {
         "caption": "Allegória és szimbólum",
@@ -138,6 +141,7 @@
     },
     {
       "title": "Az alakzatok csoportjai",
+      "short": "- Négy alapművelet: **ismétlés**, **bővítés**, **elhagyás**, **felcserélés**; ehhez jön a **szembeállítás**.\n- ==Nem elég megnevezni: mondd meg, mit ér el a szövegben.== Ismétlés: nyomaték, ritmus; halmozás, fokozás: érzelmi erő, tetőpont; ellentét: feszültség; kihagyás: gyorsítás vagy elhallgatás.",
       "text": "Az alakzatok sokfélék, de négy alapműveletre vezethetők vissza: **ismétlés**, **bővítés**, **elhagyás** és **felcserélés** (szórend). Ehhez jön a **szembeállítás**, amely jelentéseket állít egymással szembe. Ha egy alakzat nevét elfelejted, gondold végig, melyik művelet történt a szöveggel: ez már fél válasz.\n\nAz érettségin ritkán elég csak megnevezni egy alakzatot. Azt is meg kell mondanod, **mit ér el** a szövegben. Az ismétlés nyomatékot és ritmust ad, a halmozás és a fokozás érzelmi erőt, a fokozás egyben tetőpontot is épít, az ellentét feszültséget teremt és kiemel, a kihagyás felgyorsít vagy elhallgat.",
       "table": {
         "caption": "Az alakzatok négy alapművelet szerint",

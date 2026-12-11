@@ -10,6 +10,7 @@
   "explanation": [
     {
       "title": "A kommunikáció modellje: hat tényező, hat funkció",
+      "short": "- Hat tényező: **adó**, **vevő**, **kód**, **csatorna**, **üzenet**, **valóság** (Jakobson modellje). Mindegyikhez egy funkció tartozik.\n- ==Az a funkció elsődleges, amelyik tényezőre a közlés leginkább irányul.==\n- Kérdezd meg, mire figyel a mondat: tényekre (tájékoztató), a beszélő érzéseire (kifejező), a címzettre (felhívó), a kapcsolatra (kapcsolatfenntartó), a nyelvre (metanyelvi) vagy a formára (esztétikai).",
       "text": "Minden közlés ugyanabból a hat tényezőből áll: valaki (**adó**) valakinek (**vevő**) valamilyen jelrendszerrel (**kód**) valamilyen közegen át (**csatorna**) egy **üzenetet** küld, amely valamire, a **valóságra** vonatkozik. Roman Jakobson modelljében mindegyik tényezőhöz egy **funkció** tartozik: az a funkció lesz elsődleges, amelyik tényezőre a közlés leginkább irányul.\n\nEgy közlésben több funkció is jelen lehet, de az érettségin általában az **elsődlegeset** kell megtalálni. Ehhez azt kérdezd: mire figyel ez a mondat leginkább? A tényekre (tájékoztató), a beszélő érzéseire (kifejező), a címzettre, hogy tegyen valamit (felhívó), magára a kapcsolatra (kapcsolatfenntartó), a nyelvre (metanyelvi), vagy a közlés formájára (esztétikai)?",
       "table": {
         "caption": "Tényezők és funkciók",
@@ -55,6 +56,7 @@
     },
     {
       "title": "Amit nem mondunk ki: beszédaktus és társalgási szabályok",
+      "short": "- **Beszédaktus:** beszéddel cselekszünk (kérünk, ígérünk). ==Közvetlen, ha a forma és a szándék egybeesik; közvetett, ha eltér== (*Be tudnád csukni az ablakot?* → kérés). A közvetett gyakran udvariasabb.\n- **Együttműködés** (Grice négy maximája): ha valaki nyilvánvalóan megszeg egyet, rejtett jelentést keresünk (*a pattogatott kukorica finom volt* → a film nem tetszett).",
       "text": "A mondat formája és a beszélő szándéka nem mindig esik egybe. A *Be tudnád csukni az ablakot?* formailag kérdés, valójában kérés. A *Hideg van itt.* kijelentés, de lehet burkolt kérés is. Ezt a különbséget írja le a **beszédaktus** fogalma: amikor beszélünk, cselekszünk is (kérünk, ígérünk, figyelmeztetünk). **Közvetlen** a beszédaktus, ha a forma és a szándék egybeesik, **közvetett**, ha eltér. A közvetett forma gyakran udvariasabb.\n\nA beszélgetésben azt is feltételezzük, hogy a másik **együttműködik** velünk. Paul Grice négy szabályt (maximát) írt le. Ha valaki nyilvánvalóan megszeg egyet, nem tartjuk hibának: rejtett jelentést keresünk mögötte. Ha arra a kérdésre, *Milyen volt a film?*, azt feleled, *Hát, a pattogatott kukorica finom volt*, a hallgató megérti, hogy a film nem tetszett.",
       "table": {
         "caption": "A társalgási maximák és megszegésük",
@@ -90,6 +92,7 @@
     },
     {
       "title": "Nem nyelvi jelek és térközszabályozás",
+      "short": "- **Nem nyelvi jelek:** arcjáték, tekintet, gesztus, testtartás, távolság, érintés, öltözet, hallgatás. Kiegészítik, megerősítik, helyettesítik vagy ==ellentmondanak a szavaknak; ellentmondáskor a testbeszédnek hiszünk==.\n- **Térközszabályozás** (proxemika, Hall): négy távolsági zóna; kultúránként eltér, de egy közösségen belül erős szabály.",
       "text": "A szóbeli kommunikációban a szavak mellett folyamatosan küldünk **nem nyelvi jeleket** is: arcjáték, tekintet, gesztus, testtartás, távolság, érintés, öltözet, hallgatás. Ezek kiegészíthetik, megerősíthetik, helyettesíthetik vagy éppen **ellentmondhatnak** a szavainknak. Ha a szó és a testbeszéd ellentmond egymásnak (*Persze, örülök* – keresztbe tett karral, elfordulva), a hallgató többnyire a testbeszédnek hisz.\n\nA **térközszabályozás** (proxemika) azt írja le, mekkora távolságot tartunk a másiktól. Edward T. Hall négy zónát különített el. A zónák kultúránként eltérnek, de egy-egy közösségen belül erős szabályok: ha valaki indokolatlanul belép a személyes terünkbe, kellemetlenül érezzük magunkat.",
       "table": {
         "caption": "Hall négy távolsági zónája (hozzávetőleges értékek)",
@@ -125,6 +128,7 @@
     },
     {
       "title": "Tömegkommunikáció: tény, vélemény, műfaj",
+      "short": "- A tömegkommunikációban intézményes adó szól nagy, ismeretlen közönséghez, késleltetett visszajelzéssel.\n- ==A tény ellenőrizhető (igaz vagy hamis), a vélemény értékel.== A vélemény jelei: értékelő melléknév, felsőfok, *szerintem, valószínűleg*.\n- **Tájékoztató** műfajok: hír, tudósítás, riport, interjú. **Véleményközlő:** kommentár, jegyzet, glossza, kritika. A **reklám** elsődlegesen felhívó.",
       "text": "A tömegkommunikációban intézményes adó (szerkesztőség, médiaszolgáltató) szól egy nagy, szétszórt, ismeretlen közönséghez, és a visszajelzés késleltetett vagy korlátozott. Ezért a befogadónak különösen fontos, hogy **elválassza a tényt a véleménytől**. A tény ellenőrizhető, igaz vagy hamis lehet. A vélemény értékelés, amellyel egyet lehet érteni vagy vitatkozni. A vélemény árulkodó jelei az értékelő melléknevek, a felsőfok, a bizonytalanság kifejezései (*szerintem, valószínűleg*).\n\nA sajtóműfajokat két csoportba sorolhatod: a **tájékoztató** műfajok (hír, tudósítás, riport, interjú) elsősorban tényeket közölnek, a **véleményközlő** műfajok (kommentár, jegyzet, glossza, kritika) értékelnek. A **reklám** külön eset: elsődleges funkciója felhívó, cselekvésre akar késztetni.",
       "table": {
         "caption": "Sajtóműfajok",

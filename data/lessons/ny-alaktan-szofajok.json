@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "Hogyan épül fel egy szóalak?",
+      "short": "- A sorrend kötött: ==szótő → képzők → jelek → rag==. Ha a rag után még képzőt vagy jelet találsz, rosszul bontottál.\n- **Képző:** új szó lesz belőle (*ír → író*). **Jel:** ugyanannak a szónak egy változata (*író → írók*). **Rag:** a mondatbeli viszonyt jelöli (*írókat*).\n- Képzőből és jelből lehet több, ==ragból legfeljebb egy==. A kötőhangzó (*ház-a-k*) nem külön szóelem.",
       "text": "A szóalak úgy épül, mint egy sor egymásra rakott elem: elöl a **szótő**, utána a **képzők**, aztán a **jelek**, a végén a **rag**. A sorrend kötött, ezért ellenőrzésre is használhatod. Ha egy elemzésben a rag után még képzőt vagy jelet találsz, valamit rosszul azonosítottál.\n\nA három toldalékfajta a **feladata** szerint különbözik. A képző **új szót** hoz létre: más lesz a jelentés, gyakran a szófaj is (*ír → író*). A jel ugyanannak a szónak egy **változatát** adja: más idő, mód, szám, fok vagy birtokos (*író → írók*). A rag a szó **viszonyát** jelöli a mondat többi részéhez, például tárgy vagy határozó lesz belőle (*írókat*).\n\nEgy szóban lehet több képző és több jel, de rag legfeljebb egy. A **kötőhangzó** (*ház-a-k*, *kert-e-t*) a kiejtést könnyíti, nem önálló szóelem; a toldalék részének tekintheted.",
       "table": {
         "caption": "Szóalakok felbontva",
@@ -68,6 +69,7 @@
     },
     {
       "title": "Az azonos hangalakú toldalékok szétválasztása",
+      "short": "- ==Ugyanaz a hangsor többféle toldalék lehet==: a *-t* tárgyrag, múlt idő jele vagy igenévképző; a *-k* többesjel vagy igei személyrag; az *-i* melléknévképző vagy birtoktöbbesítő jel.\n- **1. kérdés:** igén vagy névszón áll a toldalék? Személyrag csak igén, többesjel csak névszón lehet.\n- **2. kérdés:** mi a szó szerepe a mondatban? Állítmány → igei jel/rag; főnév előtti jelző → igenév vagy melléknév; *kit? mit?* → tárgyrag.",
       "text": "Az érettségi szóelemző feladatainak nagy része arra épül, hogy **ugyanaz a hangsor többféle toldalék lehet**. A *-t* lehet tárgyrag, a múlt idő jele vagy igenévképző; a *-k* lehet többes szám jele vagy igei személyrag; az *-i* lehet melléknévképző vagy birtoktöbbesítő jel. Ezeket csak a **szó egészéből** és a **mondatbeli szerepéből** tudod szétválasztani.\n\nA döntéshez két kérdés elég. Először: **milyen szófajú a tő**, igéhez vagy névszóhoz kapcsolódik a toldalék? Az igei személyrag csak igén állhat, a többes szám jele névszón. Másodszor: **mi a szóalak szerepe a mondatban**? Ha állítmány, igei jelet vagy ragot keresel; ha egy főnév előtt áll jelzőként, igenevet vagy melléknevet; ha *kit? mit?* kérdésre felel, tárgyragot.",
       "table": {
         "caption": "Egy hangsor, többféle szerep",
@@ -130,6 +132,7 @@
     },
     {
       "title": "A szófaji rendszer: hogyan rakod össze?",
+      "short": "- **Alapszófajok** (ige, főnév, melléknév, számnév, határozószó; ide tartoznak az igenevek és a névmások): önálló jelentés, lehetnek mondatrészek.\n- **Viszonyszók** (névelő, névutó, kötőszó, segédige, igekötő, tagadószó): nem mondatrészek. **Mondatszók** (indulatszó, hangutánzó, interakciós): önmagukban mondatértékűek.\n- ==A szófajt a jelentés, a toldalék és a mondatbeli szerep együtt dönti el.== Az érettségin a **mondatbeli** szófajt kérdezik (*a szegények* → főnév).",
       "text": "A szófajokat három nagy csoportba soroljuk aszerint, hogy van-e önálló jelentésük, és lehetnek-e mondatrészek. Az **alapszófajok** (ige, főnév, melléknév, számnév, határozószó) önálló jelentésűek, és mondatrészek lehetnek. Közéjük tartoznak az **igenevek**, amelyek az ige és a névszók határán állnak, és a **névmások**, amelyek más szófajú szavakat helyettesítenek. A **viszonyszók** (névelő, névutó, kötőszó, segédige, igekötő, tagadószó) nem mondatrészek: nyelvtani kapcsolatot fejeznek ki. A **mondatszók** (indulatszó, hangutánzó mondatszó, interakciós mondatszó) önmagukban mondatértékűek.\n\nA szófajt mindig **három szempont együtt** dönti el: mit jelent a szó, milyen toldalékot kaphat, és milyen szerepe van a mondatban. Ez azért fontos, mert egy szó a szövegben **szófajt válthat**: *a szegények* (melléknévből főnév), *Az író beszélt* (igenévből főnév). Az érettségin mindig a mondatbeli szófajt kérdezik, nem azt, ami a szótárban áll.",
       "table": {
         "caption": "Az alapszófajok és az igenevek kérdésekkel",
@@ -198,6 +201,7 @@
     },
     {
       "title": "A névmások rendszere",
+      "short": "- A névmás **helyettesít**: főnevet, melléknevet, számnevet vagy határozószót.\n- ==A névmásfajták párhuzamos sorok==: *ki → az → aki → valaki → mindenki* (kérdő → mutató → vonatkozó → határozatlan → általános).\n- Személyhez kötöttek: **személyes** (*én*), **birtokos** (*enyém*), **visszaható** (*magam*), **kölcsönös** (*egymás*). Gyakori érettségi kérdés a **mutató** (*ez, ott, akkor*) és az **általános** (*mindenki, semmi*).",
       "text": "A névmás **helyettesít**: főnevet, melléknevet, számnevet vagy határozószót. A rendszere könnyebben megjegyezhető, ha észreveszed, hogy a névmásfajták **párhuzamos sorokat** alkotnak. Ugyanaz a kérdő névmás (*ki? milyen? hol?*) előtagokkal mutató, vonatkozó, határozatlan és általános névmássá válik: *ki → az → aki → valaki → mindenki*.\n\nKülön csoportot alkotnak a személyhez kötött névmások: a **személyes** (*én, te, ő*), a **birtokos** (*enyém, tiéd*), a **visszaható** (*magam, magad*) és a **kölcsönös** (*egymás*). Az érettségin gyakran kérik a mutató és az általános névmás kikeresését. A mutató névmás egy közeli vagy távoli dologra mutat (*ez, az, ilyen, olyan, itt, ott, akkor*), az általános névmás mindenkire vagy senkire vonatkozik (*mindenki, senki, bármi, semmi*).",
       "table": {
         "caption": "Párhuzamos névmássorok",

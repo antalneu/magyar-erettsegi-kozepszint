@@ -55,11 +55,13 @@ for (const cl of curr.lessons) {
   need(c.title && c.overview && c.overview.goal && c.overview.examUse, 'hiányzó title/overview');
   need((c.concepts || []).length >= 4, 'kevesebb mint 4 fogalom');
   need(typeof c.method === 'string' && c.method.length > 80, 'rövid/hiányzó módszer');
+  if (cl.id.startsWith('sz-')) need(typeof c.methodShort === 'string' && c.methodShort.includes('==') && c.methodShort.length <= c.method.length * 0.6, 'szövegalkotási lecke: rövid módszer (methodShort) kell kiemeléssel, legfeljebb a teljes módszer 60%-a');
   if (cl.id.startsWith('ny-') || c.explanation) { // nyelvi leckék magyarázó fejezete
     const xs = c.explanation || [];
     need(Array.isArray(xs) && xs.length >= 4, 'magyarázat (explanation): legalább 4 szakasz');
     (Array.isArray(xs) ? xs : []).forEach((x, i) => {
       if (!x.title || typeof x.text !== 'string' || x.text.length < 200) E(`${w}: explanation #${i} – cím és legalább 200 karakteres szöveg kell`);
+      if (typeof x.short !== 'string' || !x.short.includes('==') || x.short.length < 120 || x.short.length >= x.text.length * 0.75) E(`${w}: explanation #${i} – rövid változat (short) kell: kiemeléssel (==…==), legfeljebb a teljes szöveg háromnegyede`);
       if (x.table) { const n = (x.table.head || []).length; if (!n || !(x.table.rows || []).length || x.table.rows.some(r => !Array.isArray(r) || r.length !== n)) E(`${w}: explanation #${i} – a táblázat sorai nem egyeznek a fejléccel`); }
       if (x.examples && (!Array.isArray(x.examples) || x.examples.some(e => typeof e !== 'string' || !e))) E(`${w}: explanation #${i} – hibás példalista`);
     });

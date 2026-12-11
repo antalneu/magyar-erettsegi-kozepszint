@@ -1239,7 +1239,7 @@ main:has(.lesson-grid)>.crumbs{max-width:var(--text)}
 
 @media (prefers-reduced-motion:reduce){.capsule{animation:none!important}.rv.wait{opacity:1;transform:none}}
 @media print{.capsule,.bottomnav{display:none!important}}
-.rows .row{display:grid;grid-template-columns:minmax(96px,.3fr) minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:14px 0;min-height:52px}
+.rows .row{display:grid;grid-template-columns:minmax(96px,20%) minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:14px 0;min-height:52px}
 @media (max-width:560px){.rows .row{grid-template-columns:minmax(0,1fr) auto}.rows .row .row-k{grid-column:1/-1}.rows .row .row-t{grid-column:1}}
 .todaylist{border-top:1px solid var(--ink)}
 .todaylist li{border-top:0}
@@ -2433,4 +2433,31 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .wk-note .wk-more{padding-top:6px}
 .wk h3.wk-h:focus{outline:2px solid var(--mark);outline-offset:3px}
 @media (max-width:560px){.wk-dl>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* nyelvtan: rövid magyarázat elöl (pontokba szedve), a fogalmak első mondata */
+.lx-xshort ul{margin:.3em 0 0;padding-left:1.15em}
+.lx-xshort li{margin:.45em 0;line-height:1.6}
+.lx-xshort li::marker{color:var(--p-orange,var(--mark))}
+.lx-xs .ers-more{margin-top:12px}
+.lx-defmore,.lx-defmore+.lx-defmore{margin:2px 0 0;border:0}
+.lx-defmore>summary{display:inline-flex;min-height:44px;padding:0;gap:8px;font-size:.8438rem;font-weight:600;color:var(--ink2)}
+.lx-defmore>summary::after{margin-left:0;width:6px;height:6px}
+.lx-defmore>summary:hover{color:var(--ink)}
+.lx-defmore>p{margin:2px 0 4px;font-size:.9063rem;line-height:1.55;color:var(--ink2)}
+
+/* fogalmazás-útmutató: „Ezt kéri a feladat”, négy pontvesztés, lenyitható részek */
+.fg-kell{max-width:var(--measure);margin:18px 0 8px;padding:16px 20px 12px;border-left:4px solid var(--mark,var(--ink));background:var(--bg2);border-radius:0 var(--r-m) var(--r-m) 0}
+.fg-kl{margin:0 0 4px;font-size:.8125rem;font-weight:600;color:var(--ink2)}
+.fg-kt{margin:0;font-size:1.0625rem;line-height:1.55}
+.fg-kell .ers-more{margin-top:10px}
+.fg-err4{padding-left:0;list-style:none;counter-reset:fge}
+.fg-err4 li{counter-increment:fge;position:relative;padding:10px 0 10px 40px;border-top:1px solid var(--line);margin:0}
+.fg-err4 li:last-child{border-bottom:1px solid var(--line)}
+.fg-err4 li::before{content:counter(fge);position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.8125rem;font-weight:700;color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.fg-pl{max-width:var(--measure);line-height:1.6}
+.fg-more{max-width:var(--measure)}
+.fg-more>summary:focus-visible{outline:2px solid var(--focus,currentColor);outline-offset:2px}
+.fg-mb{padding:0 0 14px}
+.fg-mb>:first-child{margin-top:0}
+#fg-pont .fg-more{margin:6px 0 12px}
 

@@ -174,11 +174,17 @@ Korszaktérkép: `data/eras.json` – `[{"id":"…","title":"…","lessons":["le
 
 **Nyelvi leckék magyarázó fejezete (2026. dec.)** – `ny-` leckében kötelező, máshol opcionális:
 ```json
-"explanation": [{"title": "…", "text": "markdown, 2–5 bekezdés (≥200 karakter)",
+"explanation": [{"title": "…", "short": "rövid változat: 2–4 markdown-pont, **félkövér** kulcsszavak, legalább egy ==kiemelés==", "text": "markdown, 2–5 bekezdés (≥200 karakter)",
   "table": {"caption": "…", "head": ["…", "…"], "rows": [["…", "…"]]},
   "examples": ["*példa* – mit mutat"], "tip": "egy mondat: így döntesz"}]
 ```
-Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden sora annyi cellából áll, ahány oszlopa a fejlécnek van (az első cella sorfejléc). A lecke „A tananyag” fejezeteként jelenik meg a Bevezetés után; a fogalomlista ilyenkor „Fogalmak röviden” címet kap. A szöveg bekerül a lecke keresési szövegébe.
+Legalább 4 szakasz, közülük legalább 2-ben táblázat. A `short` kötelező (2026. dec., letisztítás): kiemelést tartalmaz, és legfeljebb a `text` háromnegyede; a lecke ezt mutatja elöl, a teljes `text` szakaszonként „Bővebben: A részletes magyarázat” alatt, összecsukva. a táblázat minden sora annyi cellából áll, ahány oszlopa a fejlécnek van (az első cella sorfejléc). A lecke „A tananyag” fejezeteként jelenik meg a Bevezetés után; a fogalomlista ilyenkor „Fogalmak röviden” címet kap. A szöveg bekerül a lecke keresési szövegébe.
+
+**Szövegalkotási leckék rövid módszere (2026. dec.)** – `sz-` leckében kötelező: `"methodShort": "markdown, ugyanolyan szerkezetben, mint a method (címsor + számozott lépések **félkövér** lépésnévvel), legalább egy ==kiemelés=="`, legfeljebb a `method` 60%-a. A „Hogyan dolgozz vele” fejezet ezt mutatja, a teljes `method` alatta „Bővebben” blokkban.
+
+**Fogalmak a nem irodalmi leckékben:** a fogalomlista a definíció első mondatát mutatja; ha utána még legalább 40 karakter jön, az „Bővebben” alatt nyílik ki. Ezért a definíció első mondata önmagában is legyen teljes meghatározás.
+
+**Fogalmazás-útmutatók** (`tools/fogalmazas/guides.py` → `data/fogalmazas.json`, `guides.<típus>`): a `kell` mező egy rövid, kiemelt mondat (≤220 karakter, `==…==`): „Ezt kéri a feladat”. A `hibak` első négy eleme a legfontosabb pontvesztés, az oldal ezeket mutatja; a többi a „Bővebben” részbe kerül.
 
 **Irodalmi lecke fejezetrendje (2026. dec.):** Kor és irányzat → A szerző(k) → **A mű(vek)** → A versek szövege. A művek fejezete csak felsorol (cím, év, műfaj); minden sor a mű elemzés-oldalára visz (`#/szerzok/mu/<id>`). A `literature.interpretation` és a `literature.motifs` a lecke oldalán nem jelenik meg (a korábbi „Az életmű fő szempontjai” / „Ami a műveket összeköti” blokk megszűnt); az értelmezés és a motívumok művenként, a mű oldalán szerepelnek. A **mű oldala** számozott fejezetekben és bal oldali tartalomjegyzékkel: A mű röviden (adatlap, téma, szerkezet) → A vers szövege (ha egy lecke közli) → Elemzés (versnél az `analyses.json`) vagy Értelmezés (a mű `interp` mezője + a lecke `workNotes` kiegészítése) → Motívumok és értelmezési kulcsok → Kulcsrészletek → Memoriter (ha a lecke memoriter-kiemelése ehhez a műhöz tartozik) → Felvetett kérdések (vonatkozás szerint) → Kapcsolódások → Színház a mű korában (drámák) → Szereplők és kapcsolatok → Mit kérhet az érettségi? (a középszintű követelmény szempontjai, mindegyik a saját fejezetére visz) → Fogalmazás. A „Korstílus és a mű helye” (`era`) „A mű röviden” fejezetben áll. A régi `…/temak`, `…/ertelmezes`, `…/szereplok` mélylink a művek fejezetére visz.
 

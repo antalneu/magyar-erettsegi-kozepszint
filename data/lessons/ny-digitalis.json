@@ -13,6 +13,7 @@
   "explanation": [
     {
       "title": "Írott szöveg, beszélt nyelvi jegyekkel",
+      "short": "- A chat és a posztok **írásban** készülnek, de a **beszélt nyelvre** hasonlítanak: gyorsak, spontának, rövid, hiányos mondatokkal. Ez az ==írott beszéltnyelviség== („új szóbeliség”).\n- A beszéd pótlékai: emotikon/emoji → mimika, betűismétlés (*nagyooon*) → hanglejtés, csupa nagybetű → kiabálás.\n- A netnyelv nem „hibás magyar”: **helyzethez kötött** változat. Hiba csak rossz helyzetben (hivatalos e-mailben a *thx*).",
       "text": "A chat, az azonnali üzenet és a közösségi oldalak bejegyzései **írásban** készülnek, de sokban a **beszélt nyelvre** hasonlítanak: gyorsak, spontának, párbeszédesek, rövid és hiányos mondatokból állnak. Ezt a kettősséget hívjuk **írott beszéltnyelviségnek** vagy „új szóbeliségnek”. Az írás itt a beszélgetés helyét veszi át, ezért megjelennek benne a beszéd pótlékai: az emotikon és az emoji a mimikát, a betűismétlés (*nagyooon*) a hanglejtést, a csupa nagybetű a kiabálást helyettesíti.\n\nA netnyelv nem „hibás magyar”, hanem egy helyzethez kötött nyelvváltozat. A hiba az, ha rossz helyzetben használjuk: egy hivatalos e-mailben ugyanúgy stílustörés a *thx* vagy a *sztem*, mint egy kérvényben a szleng.",
       "table": {
         "caption": "A netnyelv jellemzői és szerepük",
@@ -58,6 +59,7 @@
     },
     {
       "title": "Hagyományos és digitális szöveg",
+      "short": "- A nyomtatott szöveg **lineáris**, lezárt, általában szerkesztett.\n- A digitális szöveg ==hipertextes, multimodális és változtatható==: linkek kötik össze, kép, hang, videó is hordoz jelentést, frissíthető, gyakran ellenőrizetlen.\n- A **nem folyamatos** szövegek (táblázat, grafikon, térkép, űrlap) olvasása külön készség; a szövegértés ezt is méri.",
       "text": "A digitális szöveg más módon működik, mint a nyomtatott. A nyomtatott szöveg **lineáris**: elejétől a végéig olvassuk, lezárt és rögzített, és általában szerkesztő ellenőrizte. A digitális szöveg **hipertextes**: linkek kötik össze más szövegekkel, az olvasó maga választja meg az útvonalát. **Multimodális**: a szöveg mellett kép, hang, videó is hordoz jelentést. **Változtatható**: frissíthető, törölhető, és gyakran senki sem ellenőrizte közzététel előtt.\n\nEz az olvasásra is hatással van. A hipertext gyors információkeresést tesz lehetővé, de szétaprózza a figyelmet, és könnyű elveszni a linkek között. A **nem folyamatos** szövegek (táblázat, grafikon, térkép, űrlap, menü) olvasása külön készség, amelyet az érettségi szövegértési feladatai is mérnek.",
       "table": {
         "caption": "Nyomtatott és digitális szöveg",
@@ -98,6 +100,7 @@
     },
     {
       "title": "Forráskritika: kinek higgyek az interneten?",
+      "short": "- Egy forrás megbízhatóságát nem a külseje dönti el, hanem: ==ki írta, milyen céllal, mikor, és ellenőrizhető-e==.\n- Fontos állítást **több, egymástól független** forrásban is nézz meg.\n- Hivatkozás internetes forrásnál: szerző, cím, honlap, dátum, pontos URL, megtekintés dátuma. Forrásmegjelölés nélkül átvenni: **plágium**.",
       "text": "Az interneten bárki közzétehet bármit, ezért a **forráskritika** az egyik legfontosabb digitális készség. Egy forrás megbízhatóságát nem a megjelenése (szép honlap, sok kép) dönti el, hanem az, hogy **ki** írta, **milyen céllal**, **mikor**, és **ellenőrizhető-e**, amit állít. A jó gyakorlat az, hogy egy fontos állítást **több, egymástól független** forrásban is megnézel.\n\nKülön figyelmet kér a hivatkozás. Amit más szövegéből, adatából, gondolatából veszel át, azt meg kell jelölnöd. Internetes forrásnál a szerző (ha van), a cím, a honlap neve, a megjelenés dátuma, a pontos URL és a megtekintés dátuma kell, mert az internetes tartalom változhat. Aki más munkáját forrásmegjelölés nélkül sajátjaként adja ki, **plágiumot** követ el.",
       "table": {
         "caption": "Forráskritikai kérdések",
@@ -136,6 +139,7 @@
     },
     {
       "title": "Hivatalos e-mail és prezentáció",
+      "short": "- **Hivatalos e-mail:** beszédes tárgysor, megszólítás, tagolt törzs (==előbb a cél, aztán a részletek, végül a kérés==), elköszönés, aláírás.\n- **Prezentáció:** támogatja az előadást, nem helyettesíti. Diánként **egy fő gondolat**, kulcsszavak és képek, nem felolvasandó mondatok; nagy betű, erős kontraszt.",
       "text": "A digitális csatorna nem jelenti azt, hogy minden közlés lehet laza. A **hivatalos e-mail** a hagyományos levél szabályait követi: beszédes tárgysor, megszólítás, tagolt szövegtörzs, elköszönés és aláírás. A tárgysorból a címzettnek már a megnyitás előtt értenie kell, miről szól a levél. A szövegtörzsben előbb a cél, aztán a részletek, végül a kérés következzen.\n\nA **prezentáció** az előadást támogatja, nem helyettesíti. A diákon kulcsszavak, képek, ábrák legyenek, ne teljes mondatok, amelyeket az előadó felolvas. Diánként egy fő gondolat, jól olvasható betűméret és erős kontraszt a cél. A szóbeli vizsgán a szemléltetés akkor jó, ha a hallgató a diát egy pillantással megérti, és utána az előadóra figyel.",
       "table": {
         "caption": "A hivatalos e-mail részei",

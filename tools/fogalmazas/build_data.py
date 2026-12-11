@@ -236,8 +236,10 @@ for k, g in GUIDES.items():
     if not sm or len(sm) != len(g.get('sablon', [])): E(f'guide {k}: a SABLON_MK nem illik a sablonhoz')
     else:
         for part, mk in zip(g['sablon'], sm): part['mk'] = mk
-    for f in ('cim', 'alcim', 'rubric', 'rovid', 'mikor', 'kerdesek', 'sablon', 'fordulatok', 'hibak', 'checklist', 'vazlat'):
+    for f in ('cim', 'alcim', 'rubric', 'rovid', 'kell', 'mikor', 'kerdesek', 'sablon', 'fordulatok', 'hibak', 'checklist', 'vazlat'):
         if f not in g: E(f'guide {k}: hiányzik: {f}')
+    if '==' not in g.get('kell', '') or len(g.get('kell', '')) > 220: E(f'guide {k}: a „kell” egy rövid, kiemelt mondat legyen')
+    if len(g.get('hibak', [])) < 4: E(f'guide {k}: legalább 4 pontvesztés kell (a felület az első négyet mutatja)')
     v = g.get('vazlat', {})
     if v.get('task') and v['task'] not in OT: E(f'guide {k}: ismeretlen vázlat-feladat {v["task"]}')
     if v.get('essay') and v['essay'] not in seen: E(f'guide {k}: ismeretlen vázlat-minta {v["essay"]}')

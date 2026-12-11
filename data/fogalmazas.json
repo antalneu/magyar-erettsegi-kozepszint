@@ -62,6 +62,7 @@
    "alcim": "Műértelmezés: lírai alkotás (vers, ballada)",
    "rubric": "muertelmezo",
    "rovid": "Egy vers értelmezése a kiírás szempontjai szerint: beszédhelyzet, szerkezet, képek és hangnem – mindig idézettel és funkcióval.",
+   "kell": "Egy megadott vers értelmezése ==a kiírás minden szempontja szerint, külön bekezdésben==: állítás, rövid **idézet**, és a poétikai eszköz **funkciója**.",
    "mikor": "Az **A) feladatot** választod, és a bázisszöveg egy vers (ide tartozik a ballada is). A verset a feladatlapon megkapod; a szerzőt nem kell ismerned. A kiírás 2–4 szempontot ad, például: egy motívum olvasatai, a poétikai eszközök szerepe, a lírai én beszédmódja, a szerkezet. A pontok nagy része azon múlik, hogy **minden szempontra külön, kifejtett bekezdéssel** felelsz-e.",
    "kerdesek": [
     "**Ki beszél, kihez, milyen helyzetben?** Lírai én, megszólított, napszak, évszak, életkor, hely.",
@@ -127,12 +128,12 @@
     "„Összegezve: …” / „Számomra a vers azért érvényes ma is, mert…”"
    ],
    "hibak": [
+    "**Kimarad egy szempont.** Ha a kiírás három dolgot kér, és csak kettőre felelsz, a tartalmi pont nagy része elveszik.",
     "**Tartalommondás értelmezés helyett.** Az „ezután a költő leírja…” típusú mondatok nem érnek pontot, ha nem követi őket magyarázat.",
     "**Eszközlista funkció nélkül.** A „van benne metafora és megszemélyesítés” mondat önmagában semmit nem bizonyít.",
+    "**Nincs tézis.** Ilyenkor a dolgozat megfigyelések halmaza, nem értelmezés.",
     "**Életrajzzal indítás.** A szerző születési éve nem bevezetés; a vers problémája az.",
-    "**Kimarad egy szempont.** Ha a kiírás három dolgot kér, és csak kettőre felelsz, a tartalmi pont nagy része elveszik.",
-    "**Pontatlan vagy jelöletlen idézet.** Az idézet betűhív, és mindig idézőjelben áll.",
-    "**Nincs tézis.** Ilyenkor a dolgozat megfigyelések halmaza, nem értelmezés."
+    "**Pontatlan vagy jelöletlen idézet.** Az idézet betűhív, és mindig idézőjelben áll."
    ],
    "checklist": [
     "A kiírás minden szempontjára van külön, kifejtett bekezdés.",
@@ -162,6 +163,7 @@
    "alcim": "Műértelmezés: szépprózai mű vagy részlet (novella, regényrészlet)",
    "rubric": "muertelmezo",
    "rovid": "Egy novella vagy regényrészlet értelmezése: elbeszélő, szerkezet, szereplők, motívumok és üzenet – nem a cselekmény újramesélése.",
+   "kell": "Egy novella vagy regényrészlet értelmezése a kiírás kérdései szerint (**tartalom, szerkezet, elbeszélésmód**): ==értelmezd, ne meséld újra==.",
    "mikor": "Az **A) feladatot** választod, és a bázisszöveg prózai: novella vagy regényrészlet. 2020 óta ez a leggyakoribb műértelmező feladat. A kiírás jellemzően három dolgot kér: egy **tartalmi kérdést** (szereplők, viszonyok, egy jelenség), egy **szerkezeti kérdést** (felépítés, ellenpont, motívumok) és egy **elbeszélésmódbeli kérdést** (nézőpont, idő, párbeszéd). A cselekményt a javító ismeri: csak annyit idézz fel belőle, amennyi az állításodhoz kell.",
    "kerdesek": [
     "**Ki mondja el a történetet?** E/1 vagy E/3 elbeszélő; mit tud, mit nem; milyen távolságból beszél?",
@@ -235,10 +237,10 @@
    ],
    "hibak": [
     "**Végigmeséli a cselekményt.** A javító ismeri a szöveget; a puszta újramesélés nem értelmezés.",
+    "**Elmarad az elbeszélésmód.** Ezt a kiírás szinte mindig kéri.",
+    "**Motívumokat felsorol, de nem értelmez.** Az „visszatér a köd motívuma” mondat után kell a jelentése is.",
     "**Összekeveri a szerzőt és az elbeszélőt.** Mindig az elbeszélőről írj, akkor is, ha E/1-ben beszél.",
     "**Nem nevezi meg a fordulópontot és a zárlat szerepét.**",
-    "**Motívumokat felsorol, de nem értelmez.** Az „visszatér a köd motívuma” mondat után kell a jelentése is.",
-    "**Elmarad az elbeszélésmód.** Ezt a kiírás szinte mindig kéri.",
     "**Túl hosszú bevezetés** a korszakról vagy a szerzőről."
    ],
    "checklist": [
@@ -268,6 +270,7 @@
    "alcim": "Műértelmezés: drámarészlet",
    "rubric": "muertelmezo",
    "rovid": "Egy jelenet értelmezése: helyzet, konfliktus, a szereplők beszédmódja és viszonya, a szerzői utasítások, a jelenet szerepe a műben.",
+   "kell": "Egy drámarészlet értelmezése ==színpadi szövegként==: **helyzet és konfliktus**, a szereplők beszédmódja és viszonya, a jelenet szerepe a műben.",
    "mikor": "Az **A) feladatot** választod, és a bázisszöveg drámarészlet. A vizsgaleírás szerint ez is lehetséges típus, de 2020 óta még nem volt ilyen feladat, ezért kevesen készülnek rá. A drámát **színpadi szövegként** olvasd: beszéd és cselekvés, párbeszéd, monológ, szerzői utasítás. A kiírás jellemzően a konfliktust, a szereplők jellemét és viszonyát, a dialógus sajátosságait és a jelenet szerepét kéri.",
    "kerdesek": [
     "**Hol tart a jelenet?** Ha részlet, mi történhetett előtte, és mi következhet? Ezt a szövegből következtesd ki.",
@@ -360,6 +363,7 @@
    "alcim": "Témakifejtő dolgozat: egy motívum, toposz vagy téma több szerző műveiben",
    "rubric": "temakifejto",
    "rovid": "Egy motívum vagy téma bemutatása 3–5 mű alapján, művenként értelmezve és egymással összevetve – nem egymás mellé téve.",
+   "kell": "Egy téma bemutatása ==általad választott művekben, egymással összevetve==, a kiírás **formai feltételeit** (művek száma, szerzők, műnem) betartva.",
    "mikor": "A **B) feladatot** választod: nincs megadott szöveg, a műveket **te választod**. A kiírás megadja a témát (pl. az este és az éjszaka, az út és az utazás, a történelem) és a **formai feltételeket**: hány mű, hány különböző szerző, milyen műnem vagy korszak. Gyakran véleményt is kér. A pontok nagy része azon múlik, hogy a választott művekben a téma valóban központi-e, és hogy **összeveted-e** őket.",
    "kerdesek": [
     "**Mit jelent a motívum vagy toposz?** Mi az alapjelentése, és milyen jelentésekben él tovább?",
@@ -434,11 +438,11 @@
    ],
    "hibak": [
     "**A művek egymás mellé téve, összevetés nélkül.** Ez három kis dolgozat, nem egy.",
-    "**Tartalommondás.** A cselekmény helyett a téma jelentésére figyelj.",
-    "**Pontatlan cím vagy szerző**, rosszul felidézett idézet. Fejből csak azt idézd, amit biztosan tudsz; különben pontos utalás.",
     "**Nem teljesül a formai feltétel:** kevesebb mű, vagy azonos szerző, amikor különbözőt kér.",
     "**Olyan mű, amelyben a téma csak mellékes.**",
-    "**Elmarad a kért vélemény.**"
+    "**Elmarad a kért vélemény.**",
+    "**Tartalommondás.** A cselekmény helyett a téma jelentésére figyelj.",
+    "**Pontatlan cím vagy szerző**, rosszul felidézett idézet. Fejből csak azt idézd, amit biztosan tudsz; különben pontos utalás."
    ],
    "checklist": [
     "Teljesül a formai feltétel: a művek száma, a különböző szerzők, a műnem.",
@@ -466,6 +470,7 @@
    "alcim": "Témakifejtő dolgozat: egy életmű témája, egy verstípus vagy egy műfaj",
    "rubric": "temakifejto",
    "rovid": "Egy szerző pályáján végigvitt téma vagy egy verstípus bemutatása 3 mű alapján: mi marad állandó, és mi változik.",
+   "kell": "Egy téma ==változása egy életműben== (különböző alkotói korszakokból), vagy egy **verstípus** ismertetőjegyei több versben, 3 mű alapján.",
    "mikor": "A **B) feladatot** választod, és a kiírás vagy **egy szerző életművében** kér végigkövetni egy témát (pl. Babits ars poeticájának alakulása), vagy **egy verstípust** mutattat be több költőnél (pl. a létösszegző vers). Életműnél a kulcs a **változás**: különböző alkotói korszakokból válassz, és mondd meg, mi változik. Verstípusnál a kulcs a **meghatározás**: mondd ki az ismertetőjegyeket, és mutasd meg őket minden versben.",
    "kerdesek": [
     "**Mi a téma vagy a verstípus lényege?** Ezt a bevezetésben definiáld.",

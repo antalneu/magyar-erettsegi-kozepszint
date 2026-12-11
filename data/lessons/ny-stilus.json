@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "A stílus: választás a lehetőségek közül",
+      "short": "- A **stílus** választás: ugyanazt többféleképpen mondhatod, és a mód is jelent valamit.\n- ==Nincs jó vagy rossz stílus, csak helyzethez illő (adekvát) vagy nem illő.== Nem illő elem: **stílustörés**, hacsak nem szándékos (humor, gúny).\n- Elemzéskor három kérdés: **ki beszél kihez**, **milyen helyzetben**, **mit akar elérni**.",
       "text": "Ugyanazt a tartalmat többféleképpen mondhatod el, és ahogyan elmondod, az maga is jelent valamit. A **stílus** ennek a választásnak a módja és eredménye. Nincs önmagában jó vagy rossz stílus, csak **helyzethez illő** (adekvát) és helyzethez nem illő. Ha egy kérvényben szleng szó áll, vagy egy baráti üzenet hivatalos fordulatokkal szól, az **stílustörés**, kivéve, ha szándékos, és a humor vagy a gúny eszköze.\n\nA stílus elemzésekor három dolgot nézel: **ki beszél kihez**, **milyen helyzetben**, és **mit akar elérni**. Ezekhez mérve döntöd el, hogy egy szó vagy fordulat illik-e a szövegbe, és milyen hatást kelt. A táblázat egyetlen tartalom (valaki meghalt) különböző stílusú megfogalmazásait mutatja.",
       "table": {
         "caption": "Egy tartalom, több stílus",
@@ -51,6 +52,7 @@
     },
     {
       "title": "Állandó és alkalmi stílusérték",
+      "short": "- **Állandó** stílusérték: ==a szóhoz tapad, a szövegtől függetlenül is érződik== (*srác* bizalmas, *vala* régies); a szótár minősítéssel jelzi (*biz, rég, vál, táj*).\n- **Alkalmi** stílusérték: csak az adott szövegben jön létre (*csicsereg*: madárról semleges, főnökről gúnyos).\n- Próba: ha a hangulat egyedül is érződik, állandó; ha csak a mondatban, alkalmi.",
       "text": "A szavak hangulata két forrásból jöhet. Az **állandó stílusérték** a szóhoz tapad, a szövegtől függetlenül is érezhető: a *srác* mindig bizalmas, a *vala* mindig régies, a *hölgy* mindig választékos. Az értelmező szótár ezt **minősítéssel** jelzi (*biz, rég, vál, táj*).\n\nAz **alkalmi stílusérték** csak az adott szövegkörnyezetben jön létre. A *csicsereg* a madárról szólva semleges, egy kislányról kedveskedő, egy főnök „csicsergő” hangjáról gúnyos. A szépirodalom és a publicisztika különösen gyakran él ezzel: a semleges szót olyan helyre teszi, ahol új hangulatot kap.",
       "table": {
         "caption": "A kétféle stílusérték összevetése",
@@ -86,6 +88,7 @@
     },
     {
       "title": "Hangalak és jelentés viszonyai",
+      "short": "- Egy hangalak – egy jelentés: **egyjelentésű**; több összefüggő jelentés: **többjelentésű**; több össze nem függő: **azonos alakú**; egy jelentés – több hangalak: **rokon értelmű**.\n- ==Ha meg tudod magyarázni, hogyan lett az egyik jelentésből a másik, többjelentésű szó; ha nem, azonos alakú.== (*fej*: testrész, a szög feje → többjelentésű; *vár*: várakozik / erődítmény → azonos alakú.)",
       "text": "A szó **hangalak** és **jelentés** kapcsolata. Ez a kapcsolat többféle lehet, és az érettségi gyakran éppen azt kérdezi, melyikről van szó. Egy hangalakhoz tartozhat egy jelentés (egyjelentésű szó), több összefüggő jelentés (többjelentésű szó) vagy több össze nem függő jelentés (azonos alakú szó). Fordítva: egy jelentéshez tartozhat több hangalak (rokon értelmű szavak).\n\nA legnehezebb a **többjelentésű** és az **azonos alakú** szó szétválasztása. A többjelentésű szó jelentései egy alapjelentésből ágaztak el, ezért van köztük értelmes kapcsolat (*a fej* testrész, *a szög feje* a tetején van, *az osztály feje* a vezetője). Az azonos alakú szavak jelentései véletlenül estek egybe (*vár* mint várakozik és *vár* mint erődítmény), és gyakran a szófajuk is különbözik.",
       "table": {
         "caption": "Hangalak és jelentés",
@@ -142,6 +145,7 @@
     },
     {
       "title": "A stílusréteg felismerése a szövegben",
+      "short": "- A stílusréteget a szöveg **nyelvi jegyeiből** következteted ki.\n- ==Egy jegy ritkán elég: gyűjts legalább kettőt, idézettel.== (Hivatalos: *Tisztelettel kérem…*, személytelen fogalmazás; tudományos: szakszó, definíció; publicisztikai: figyelemfelkeltő cím, vélemény; társalgási: hiányos mondat, töltelékszó.)",
       "text": "A stílusréteg meghatározásakor a szöveg **nyelvi jegyeiből** következtetsz arra, milyen színtéren és milyen céllal született. Egyetlen jegy ritkán elég: a szakszó előfordulhat egy újságcikkben is, a szókép egy szónoki beszédben is. Ezért mindig **több jegyet** gyűjts, és ezekkel indokold a választásodat.\n\nAz érettségin gyakori, hogy egy rövid szövegrészletről kell megállapítani a stílusréteget, és egy-két nyelvi jeggyel igazolni. A táblázat azt mutatja, melyik jegy melyik réteg felé mutat.",
       "table": {
         "caption": "Nyelvi jegyek és stílusrétegek",

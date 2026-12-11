@@ -12,6 +12,7 @@
   "explanation": [
     {
       "title": "A jel és a jelrendszerek",
+      "short": "- A **jel** érzékelhető dolog, amely önmagán túl valami másra utal. Saussure: **jelölő** (hangalak) és **jelölt** (fogalom).\n- Peirce három jeltípusa: **index** (ok–okozat: füst → tűz), **ikon** (hasonlóság), **szimbólum** (megegyezés).\n- ==A nyelvi jelek többsége szimbólum== (*ló – Pferd – horse*); kivétel a hangutánzó szó (*kukorékol*), ebben van valami ikonikus.",
       "text": "A **jel** olyan érzékelhető dolog, amely önmagán túl valami másra utal, és ezt valaki jelként értelmezi. A füst önmagában égéstermék, de aki látja, a tűzre következtet belőle. Ferdinand de Saussure a nyelvi jel két oldalát különítette el: a **jelölő** a hangalak (a *ló* hangsor), a **jelölt** a fogalom, amelyet felidéz.\n\nCharles S. Peirce a jel és a jelölt kapcsolata szerint három jeltípust írt le. Az **index** természetes, ok–okozati kapcsolaton alapul. Az **ikon** hasonlóságon. A **szimbólum** megegyezésen, ezért meg kell tanulni. A nyelvi jelek többsége szimbólum: semmi sem indokolja, hogy a négylábú háziállatot *ló*nak hívjuk, a németben *Pferd*, az angolban *horse*. Kivételek a hangutánzó szavak (*kukorékol, csobog*), ezekben van valami ikonikus.",
       "table": {
         "caption": "Jeltípusok Peirce szerint",
@@ -42,6 +43,7 @@
     },
     {
       "title": "Nyelvváltozatok: egy nyelv, sokféle használat",
+      "short": "- A nyelvet lakóhely, csoport, foglalkozás és helyzet szerint másként használjuk.\n- **Földrajzi** változat: nyelvjárás. **Társadalmi:** csoportnyelvek (szaknyelv, hobbinyelv, diáknyelv) és rétegnyelvek (szleng, argó).\n- A **köznyelv** a legszélesebb körben használt, szabályozott változat. ==Nem „a helyes” nyelv: minden változat a maga helyzetében működik==; a norma helyzetenként más.",
       "text": "Egy nyelv sosem egységes: a beszélők **lakóhely**, **társadalmi csoport**, **foglalkozás** és **helyzet** szerint másként használják. A nyelvváltozatokat két nagy csoportba soroljuk. A **földrajzi** (regionális) változatok a nyelvjárások. A **társadalmi** változatok a csoportnyelvek (szaknyelvek, hobbinyelvek, diáknyelv) és a rétegnyelvek (szleng, argó).\n\nA **köznyelv** (standard) a legszélesebb körben használt, szabályozott változat. Ezt tanítja az iskola, ezt használja a média, a közélet és a tudomány, és ezt rögzíti a helyesírási szabályzat. A köznyelv nem „a helyes” nyelv a többivel szemben: minden változat a maga helyzetében működik. A nyelvi **norma** azt mondja meg, mi számít elfogadottnak egy adott helyzetben, és ez helyzetenként más.",
       "table": {
         "caption": "A nyelvváltozatok rendszere",
@@ -94,6 +96,7 @@
     },
     {
       "title": "A nyelvjárások felismerése",
+      "short": "- A nyelvjárás a köznyelvtől a **hangokban**, a **toldalékokban** és a **szókincsben** tér el.\n- ==Írd mellé a köznyelvi alakot, és nevezd meg, mi változott: hang, toldalék vagy szó.==\n- A nyelvjárás nem „hibás”: szabályos rendszer, gyakran régi állapotot őriz; ma visszaszorul, de a helyi identitás része.",
       "text": "A nyelvjárás a köznyelvtől főként a **hangok**ban, a **toldalékok**ban és a **szókincs**ben tér el. Az érettségin gyakori feladat, hogy egy rövid, nyelvjárásban lejegyzett szövegből kell kikeresni és megnevezni egy-egy eltérést. Ilyenkor a köznyelvi alakhoz hasonlítsd a szót, és nevezd meg, milyen szinten tér el.\n\nA nyelvjárások nem a köznyelv „hibás” változatai: ugyanolyan szabályos rendszerek, csak más szabályokat követnek. Sok nyelvjárási jelenség a régi magyar nyelv állapotát őrzi. A nyelvjárások ma visszaszorulóban vannak, de sok helyen a helyi identitás fontos részei.",
       "table": {
         "caption": "Gyakori nyelvjárási jelenségek",
@@ -134,6 +137,7 @@
     },
     {
       "title": "A magyar nyelv helyzete a Kárpát-medencében",
+      "short": "- **Trianon** (1920) után nagy magyar közösségek kerültek a szomszéd államokba: ott a magyar **kisebbségi nyelv**, a beszélők többsége **kétnyelvű**.\n- Magyarországon a 2011. évi nemzetiségi törvény **13 nemzetiséget** ismer el, saját nyelvhasználati joggal.\n- ==Kulcsfogalmak: kétnyelvűség, nyelvi identitás, nyelvcsere== (ha egy közösség fokozatosan feladja a nyelvét).",
       "text": "A magyar nyelvet ma nemcsak Magyarországon beszélik. Az első világháborút lezáró trianoni békeszerződés (1920) után jelentős magyar közösségek kerültek a szomszédos államokba. Ezekben a közösségekben a magyar **kisebbségi nyelv**, és a beszélők többsége **kétnyelvű**: a magyar mellett az állam hivatalos nyelvét is használja. A kétnyelvűség hatással van a nyelvre: a környező nyelvből szavak kerülnek át, és a magyar nyelvváltozatok kissé eltérnek a magyarországitól.\n\nMagyarországon is élnek nemzetiségek. A nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény 13 nemzetiséget ismer el, és biztosítja számukra a saját nyelv használatát az oktatásban, a kultúrában és az ügyintézésben. A kisebbségi nyelv megőrzése a **nyelvi identitás** megőrzésének egyik legfontosabb eszköze. Ha egy közösség fokozatosan feladja a nyelvét, **nyelvcseréről** beszélünk.",
       "table": {
         "caption": "Magyar közösségek a szomszédos országokban",

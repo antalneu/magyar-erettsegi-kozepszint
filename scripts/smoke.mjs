@@ -206,6 +206,32 @@ if (!quick) {
   await goHash(page, '#/gyakorlas'); if (!(await page.locator('main .gy-off').count())) F('Gyakorlás: nincs mutató a hivatalos feladatokra'); if (await page.locator('main a[href^="#/erettsegi?topic="]').count()) F('Gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista');
   await goHash(page, '#/gyakorlas/fogalmazas/vers'); if ((await page.locator('.fg-mkp mark.mk').count()) < 5) F('Útmutató: a felépítés részeinél nincs jelölés-címke'); if ((await page.locator('main .hlx .hl').count()) < 10) F('Útmutató: kevés kiemelés');
   await goHash(page, '#/tananyag/ny-mondattan'); if (!(await page.locator('#sec-attekintes .hl').count())) F('Lecke: az Áttekintésben nincs kiemelés');
+  // Letisztult nyelvtan és szövegalkotás: rövid változat elöl, a teljes szöveg összecsukva
+  { const nyL = D.lessons.find(l => l.id === 'ny-mondattan');
+    await goHash(page, '#/tananyag/ny-mondattan/magyarazat');
+    const xs = await page.evaluate(() => { const sec = document.getElementById('sec-magyarazat'); if (!sec) return null; return { n: sec.querySelectorAll('.lx-xs').length, sh: sec.querySelectorAll('.lx-xs > .lx-xshort').length, km: sec.querySelectorAll('.lx-xshort mark.hl-km, .lx-xshort .hl-km').length, more: sec.querySelectorAll('.lx-xs > .ers-more').length, open: sec.querySelectorAll('.lx-xs > .ers-more[open]').length }; });
+    if (!xs) F('Nyelvtan: nincs magyarázat-fejezet'); else { if (xs.n !== nyL.explanation.length || xs.sh !== xs.n) F(`Nyelvtan: nem minden szakasz rövid változattal indul (${xs.sh}/${xs.n})`); if (xs.km < xs.n) F('Nyelvtan: a rövid változatokban kevés a kulcsgondolat-kiemelés'); if (xs.more !== xs.n || xs.open) F('Nyelvtan: a részletes magyarázat nincs összecsukva minden szakasz alatt'); }
+    await goHash(page, '#/tananyag/ny-mondattan/fogalmak');
+    const df = await page.evaluate(() => ({ more: document.querySelectorAll('#sec-fogalmak .lx-defmore').length, open: document.querySelectorAll('#sec-fogalmak .lx-defmore[open]').length }));
+    if (df.more < 5 || df.open) F('Nyelvtan: a fogalmaknál nincs „első mondat + Bővebben” tagolás'); }
+  for (const sid of D.lessons.filter(l => l.id.startsWith('sz-')).map(l => l.id)) {
+    await goHash(page, '#/tananyag/' + sid + '/modszer');
+    const ms = await page.evaluate(() => { const sec = document.getElementById('sec-modszer'); return sec ? { more: sec.querySelectorAll('.ers-more').length, open: sec.querySelectorAll('.ers-more[open]').length } : null; });
+    if (!ms || !ms.more || ms.open) F(`Szövegalkotás (${sid}): a részletes módszer nincs összecsukva a rövid alatt`); }
+  { await goHash(page, '#/gyakorlas/fogalmazas/motivum');
+    const g = await page.evaluate(() => ({ kell: !!document.querySelector('.fg-kell .fg-kt mark.hl-km'), err: document.querySelectorAll('#fg-hibak .fg-err4 > li').length, moreClosed: [...document.querySelectorAll('#fg-tobb details.fg-more')].every(d => !d.open), more: document.querySelectorAll('#fg-tobb details.fg-more').length, h2: [...document.querySelectorAll('main h2')].map(h => h.textContent.trim()) }));
+    if (!g.kell) F('Útmutató: nincs kiemelt „Ezt kéri a feladat” sor');
+    if (g.err < 1 || g.err > 4) F(`Útmutató: az „Ezen veszítesz pontot” lista nem 1–4 elemű (${g.err})`);
+    if (g.more < 5 || !g.moreClosed) F('Útmutató: a Bővebben részei nem összecsukott lenyílók');
+    if (!g.h2.includes('A dolgozat felépítése') || !g.h2.includes('A pontozás röviden')) F('Útmutató: hiányzik a felépítés vagy a rövid pontozás');
+    await page.click('.sgnav a[data-scroll="fg-tobb"]');
+    await page.evaluate(() => document.querySelector('#fg-ck summary').click());
+    if (!(await page.isVisible('#fgck0'))) F('Útmutató: az ellenőrzőlista nem nyitható ki');
+    await page.check('#fgck0'); await page.waitForTimeout(150);
+    const ckS = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:fgck') || 'null'));
+    await goHash(page, '#/gyakorlas/fogalmazas'); await goHash(page, '#/gyakorlas/fogalmazas/motivum'); await page.evaluate(() => { document.querySelector('#fg-ck').open = true; });
+    if (!(await page.isChecked('#fgck0'))) F('Útmutató: az összecsukott ellenőrzőlista pipája nem mentődött' + (ckS ? '' : ' (nincs tárolt érték)'));
+    await page.uncheck('#fgck0'); }
   await goHash(page, '#/gyakorlas/fogalmazas/minta/' + D.fogalmazas.essays[0].id); if ((await page.locator('#fgessay mark.mk-T').count()) < 2) F('Mintadolgozat: a befejezés nem utal vissza a tézisre (T)'); if (!(await page.locator('.fg-cnt').count())) F('Mintadolgozat: nincs jelölésszám');
   await goHash(page, '#/'); const tl = await page.locator('.todaylist li').count(); if (tl !== 3) F('Mai feladat: nem 3 részből áll (' + tl + ')');
   await goHash(page, '#/haladas');
