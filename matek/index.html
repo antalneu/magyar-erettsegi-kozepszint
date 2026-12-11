@@ -462,12 +462,6 @@ details.reveal > summary { margin-top: .2rem; }
 .rq { font-size: var(--step-0); }
 .problem .pq { max-width: 72ch; }
 
-/* Kártyaismétlés */
-.review-card { border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); max-width: 60ch; min-height: 10rem; padding: 1.4rem 1.5rem; display: grid; gap: 1rem; align-content: center; }
-.rc-front { font-family: var(--font-ui); font-weight: 600; font-size: var(--step-05); }
-.rc-back { border-top: 1px solid var(--line); padding-top: 1rem; }
-.review-grade .btn { flex-direction: column; align-items: flex-start; gap: 0; }
-
 /* Ábrák */
 .viz { margin: .5rem 0 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .9rem 1rem; display: grid; gap: .7rem; max-width: 72ch; }
 .viz figcaption { font-family: var(--font-ui); font-size: var(--step-sm); }
@@ -615,7 +609,7 @@ code.tex-fallback { overflow-wrap: anywhere; white-space: normal; }
 .fn-l { font-family: var(--font-ui); font-size: var(--step--2); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-right: .5rem; }
 .card .cb .mathblock { padding: .45rem .7rem; margin: .2rem 0 .3rem; }
 .card .fnote { font-size: var(--step-sm); border-top: 1px solid var(--line); padding-top: .4rem; margin-top: .2rem; }
-.rc-back .fnote { margin-top: .6rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+
 .concept dd .mathblock, .method .mathblock, .prose .mathblock { margin-block: .45rem; }
 @media (max-width: 640px) {
   .mathblock { padding: .5rem .7rem; }
@@ -1119,10 +1113,6 @@ td a:hover { text-decoration: underline; }
 details.sec.oral .sec-sum { color: var(--text); font-weight: 600; }
 .oral-n { font-family: var(--font-ui); font-weight: 700; color: var(--accent); min-width: 2.2ch; display: inline-block; }
 
-/* Kártyaismétlés: nagyobb, középre zárt kártya */
-.review-card { text-align: center; min-height: 14rem; display: grid; align-content: center; gap: .8rem; padding: 1.5rem; }
-.review-card .rc-front { font-size: var(--step-2); }
-
 /* Üres állapotok */
 .empty { border: 1px dashed var(--line-strong); border-radius: var(--radius); padding: 1.5rem; text-align: center; display: grid; gap: .8rem; justify-items: center; font-family: var(--font-ui); max-width: 72ch; }
 
@@ -1228,7 +1218,6 @@ th,
 .stepper a[aria-current="step"],
 .step-of,
 .res,
-.rc-front,
 .v-ctrl output,
 .v-big,
 .v-cos-t,
@@ -1566,7 +1555,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-sh
 .filters{border-bottom:0}
 
 /* --- felületek: fehér kártya hajszálvonallal, finom árnyékkal --- */
-.feature,.reqs,.viz,.solution,.ex-task,.fblock,.choose-list > li,.mcard,.suggest-list > li,.legend,.intoc,details.sec,.review-card,.stat,.path-cards > li,.countdown,.plan-weeks .pw details,.card .face,.lesson-page > .lesson-grid > .lesson-main > .lesson-meta,.empty{background:var(--card);border:1px solid var(--u-line);border-radius:var(--r-l);box-shadow:var(--u-shadow-1)}
+.feature,.reqs,.viz,.solution,.ex-task,.fblock,.choose-list > li,.mcard,.suggest-list > li,.legend,.intoc,details.sec,.stat,.path-cards > li,.countdown,.plan-weeks .pw details,.card .face,.lesson-page > .lesson-grid > .lesson-main > .lesson-meta,.empty{background:var(--card);border:1px solid var(--u-line);border-radius:var(--r-l);box-shadow:var(--u-shadow-1)}
 .feature{border-left-width:1px;padding:22px 24px;gap:.6rem}
 .feature.continue{border-left-width:1px}
 .feature h2{font-size:1.125rem}
@@ -1574,8 +1563,8 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-sh
 .card .k{font-size:.75rem;letter-spacing:.07em;text-transform:uppercase}
 .empty{border-style:solid}
 .plan-weeks .pw.current details{border-color:var(--u-line-3);border-left-width:1px;box-shadow:var(--u-shadow-2)}
-.review-card{border-radius:var(--r-l)}
-.rc-back{border-top-color:var(--line)}
+
+
 .stat b{font-weight:400;font-size:2rem;letter-spacing:-.02em}
 details.sec{padding:0 18px}
 details.sec > summary{min-height:48px;align-items:center;padding:.6rem 0}
@@ -2354,7 +2343,7 @@ main > .page > *:nth-child(2){animation-delay:.03s}main > .page > *:nth-child(3)
 .mt-t thead th:first-child{border-top-left-radius:var(--r-m)}
 
 </style>
-<link rel="stylesheet" href="../shared/ers-core.1e8d816323.css">
+<link rel="stylesheet" href="../shared/ers-core.a3e770ae9b.css">
 </head>
 <body>
 <a class="skip" href="#app">Ugrás a tartalomra</a>
@@ -2381,7 +2370,7 @@ main > .page > *:nth-child(2){animation-delay:.03s}main > .page > *:nth-child(3)
 </footer>
 <div class="drawer" id="drawer" hidden><div class="panel" role="dialog" aria-modal="true" aria-label="Navigáció"></div></div>
 <nav class="bottomnav" id="bottomnav" aria-label="Gyors navigáció"></nav>
-<script src="../shared/ers-core.ac7f4c52e0.js"></script>
+<script src="../shared/ers-core.973733fc6f.js"></script>
 <script defer src="js/katex-js.05064bff89.js"></script>
 <script defer src="js/data.6f377fc1fe.js"></script>
 
@@ -2432,13 +2421,13 @@ main > .page > *:nth-child(2){animation-delay:.03s}main > .page > *:nth-child(3)
 
 
 
-<script defer src="js/app.43c2ba5c35.js"></script>
+<script defer src="js/app.28733049e5.js"></script>
 
 
 
 <script defer src="js/data.a76d401043.js"></script>
 
 
-<script defer src="js/app.744dc218dc.js"></script>
+<script defer src="js/app.e4f2c1a1b7.js"></script>
 </body>
 </html>
