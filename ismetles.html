@@ -335,10 +335,11 @@ summary::after{transition:transform .32s var(--ease)}
     <div id="rv-topics" aria-busy="true"><p class="rv-msg">Betöltés…</p></div>
   </div></section>
 
-  <section class="split" aria-labelledby="fh" id="feladatsor"><div class="split-l"><h2 id="fh">Feladatsor</h2><p>Csak az Oktatási Hivatal eredeti érettségi feladatai, a kiválasztott témakörökből arányosan, véletlenszerűen válogatva. Mindegyiknél ott a feladatsor neve és a javítási-értékelési útmutató oldala.</p></div><div class="split-r"><div class="rv-form">
+  <section class="split" aria-labelledby="fh" id="feladatsor"><div class="split-l"><h2 id="fh">Feladatsor</h2><p>Csak az Oktatási Hivatal eredeti érettségi feladatai, a kiválasztott témakörökből arányosan, véletlenszerűen válogatva. Mindegyiknél ott a feladatsor neve és a javítási-értékelési útmutató oldala. Matekból a 2015–2023-as emelt sorok is bekerülhetnek: ezeknek a megoldása az útmutatóban van.</p></div><div class="split-r"><div class="rv-form">
       <div class="rv-fl">
         <label class="rv-f" for="rv-n">Feladatok száma<input type="number" id="rv-n" min="1" max="40" value="10" inputmode="numeric"></label>
         <label class="rv-f" for="rv-part">Rész<select id="rv-part"><option value="">Minden rész</option><option value="I">Csak az I. rész (rövidebb feladatok)</option><option value="II">Csak a II. rész (esszé, szövegalkotás, hosszabb feladatok)</option></select></label>
+        <label class="rv-f" for="rv-yr">Feladatsorok<select id="rv-yr"><option value="">Minden év (matekból 2015-től)</option><option value="2024">Csak a 2024 óta írt sorok (mostani követelmények)</option></select></label>
       </div>
       <label class="rv-ck"><input type="checkbox" id="rv-untried" checked> Csak olyan feladat, amelyhez még nem jelöltél eredményt</label>
       <div class="rv-row"><button class="btn" type="submit" id="rv-make">Összegyűjtöm</button></div>
@@ -351,7 +352,7 @@ summary::after{transition:transform .32s var(--ease)}
 <script>window.__SITE__={"exams":{"m":"2027-05-03","t":"2027-05-05","e":"2027-05-04"},"totals":{"m":47,"t":44,"e":52},"review":"ismetles.html","subjects":[{"k":"m","short":"Irodalom","title":"Magyar nyelv és irodalom","href":"magyar/index.html"},{"k":"t","short":"Történelem","title":"Történelem","href":"tori/index.html"},{"k":"e","short":"Matek","title":"Matematika (emelt szint)","href":"matek/index.html"}]};</script>
 <link rel="stylesheet" href="shared/ers-core.a3e770ae9b.css">
 <script src="shared/ers-core.973733fc6f.js"></script>
-<script type="application/json" id="rv-data">{"built":"2026. december 11","pdf":"shared/ers-pdf.8eeb5b9ac0.js","subjects":{"m":{"name":"Magyar nyelv és irodalom","short":"Magyar","href":"magyar/index.html","tasks":"review/tasks-m.d94e4122d5.json"},"t":{"name":"Történelem","short":"Töri","href":"tori/index.html","tasks":"review/tasks-t.a12aeefae3.json"},"e":{"name":"Matematika (emelt szint)","short":"Matek","href":"matek/index.html","tasks":"review/tasks-e.b0ca29cc8c.json"}}}</script>
+<script type="application/json" id="rv-data">{"built":"2026. december 11","pdf":"shared/ers-pdf.8eeb5b9ac0.js","subjects":{"m":{"name":"Magyar nyelv és irodalom","short":"Magyar","href":"magyar/index.html","tasks":"review/tasks-m.d8a9d787fc.json"},"t":{"name":"Történelem","short":"Töri","href":"tori/index.html","tasks":"review/tasks-t.a0dda10de9.json"},"e":{"name":"Matematika (emelt szint)","short":"Matek","href":"matek/index.html","tasks":"review/tasks-e.acc297a678.json"}}}</script>
 <script>
 (function () {
   'use strict';
@@ -387,6 +388,7 @@ summary::after{transition:transform .32s var(--ease)}
   var setName = function (t) { return t.setLabel + (t.code ? ' (' + t.code + ')' : ''); };
   var pagesTxt = function (p) { return !p || !p.length ? '' : p.length === 1 ? p[0] + '.' : p[0] + '–' + p[p.length - 1] + '.'; };
   var base = function (f) { return String(f || '').split('/').pop(); };
+  var flWhere = function (t, im) { var pg = im.page || (t.fl.pages || [])[0]; return base(t.fl.pdf) + (pg ? ', ' + pg + '. oldal' : ''); };
   var abs = function (href) { try { return new URL(href, location.href).href; } catch (e) { return href; } };
 
   /* ---------- tantárgyválasztó (ERS.profile.review; a ?s= paraméter egy tárgyat választ ki erre a látogatásra) ---------- */
@@ -422,11 +424,12 @@ summary::after{transition:transform .32s var(--ease)}
 
   /* ---------- szűrők ---------- */
   function filters() {
-    var part = $('rv-part').value, untried = $('rv-untried').checked, tried = {};
+    var part = $('rv-part').value, yr = +$('rv-yr').value || 0, untried = $('rv-untried').checked, tried = {};
     if (untried) IDS.forEach(function (s) { try { tried[s] = SUBJ[s].triedTasks(null); } catch (e) { tried[s] = {}; } });
     return function (t) {
       if (untried && tried[t.s] && tried[t.s][t.id]) return false;
       if (part && (part === 'II') !== /^II\./.test(t.part)) return false;
+      if (yr && (t.year || 0) < yr) return false;
       return true;
     };
   }
@@ -496,6 +499,7 @@ summary::after{transition:transform .32s var(--ease)}
     syncCount(fs);
   });
   $('rv-part').addEventListener('change', renderTopics);
+  $('rv-yr').addEventListener('change', renderTopics);
   $('rv-untried').addEventListener('change', renderTopics);
 
   /* ---------- összegyűjtés: témakörönként arányosan, véletlenszerűen ---------- */
@@ -573,12 +577,12 @@ summary::after{transition:transform .32s var(--ease)}
           g.items.map(function (x) {
             var t = x.t;
             return '<li><span class="rv-no" aria-hidden="true">' + (x.i + 1) + '.</span><a href="' + esc(t.href) + '">' + esc(t.title) + '</a><button type="button" class="btn alt rv-x" data-i="' + x.i + '" aria-label="Kiveszem: ' + esc(t.title) + '">Kiveszem</button>' +
-              '<p class="rv-tm">' + esc(setName(t)) + ' · ' + esc(numTxt(t)) + ' · ' + esc(t.part) + ' · ' + t.points + ' pont' + (t.ut.pages.length ? ' · megoldás: útmutató ' + pagesTxt(t.ut.pages) + ' oldal' : '') + lessonTxt(t) + '</p></li>';
+              '<p class="rv-tm">' + esc(setName(t)) + ' · ' + esc(numTxt(t)) + ' · ' + esc(t.part) + ' · ' + t.points + ' pont' + (t.ut.pages.length ? ' · megoldás: útmutató ' + pagesTxt(t.ut.pages) + ' oldal' : '') + (t.arch ? ' · a cím a feladatlapot nyitja meg' : '') + lessonTxt(t) + '</p></li>';
           }).join('') + '</ol></section>';
       }).join('') +
       '<div class="rv-row"><button type="button" class="btn" id="rv-pdf">PDF letöltése</button><button type="button" class="btn alt" id="rv-redo">Újrasorsolás</button></div>' +
       '<div class="rv-prog" id="rv-pbar" hidden><span></span></div><p class="rv-msg" id="rv-pmsg" role="status"></p>' +
-      '<p class="rv-note">A PDF-ben: címoldal a kiválasztott témakörökkel, kattintható tartalomjegyzék, témakörönként új oldal, feladatonként a hivatalos feladatlapról kivágott eredeti kép a forrással és a megoldás helyével (javítási-értékelési útmutató oldala, „Megoldás online” link), a végén megoldókulcs-táblázat és a felhasznált feladatsorok. A könyvjelzők a PDF-olvasó oldalsávjában is megjelennek. A PDF képekből áll, a szövege nem jelölhető ki.</p>';
+      '<p class="rv-note">A PDF-ben: címoldal a kiválasztott témakörökkel, kattintható tartalomjegyzék, témakörönként új oldal, feladatonként a hivatalos feladatlapról kivágott eredeti kép a forrással és a megoldás helyével (javítási-értékelési útmutató oldala, és ahol az oldalon ki van dolgozva, „Megoldás online” link), a végén megoldókulcs-táblázat és a felhasznált feladatsorok. A könyvjelzők a PDF-olvasó oldalsávjában is megjelennek. A PDF képekből áll, a szövege nem jelölhető ki.</p>';
     $('rv-redo').onclick = assemble;
     $('rv-pdf').onclick = makePdf;
     $('rv-tsum').focus({ preventScroll: true });
@@ -610,12 +614,12 @@ summary::after{transition:transform .32s var(--ease)}
     Promise.all([loadScript(D.pdf), fontsReady]).then(function (r) {
       var P = r[0], subjUsed = IDS.filter(function (s) { return list.some(function (p) { return p.t.s === s; }); });
       var doc = P.create({ title: 'Ismétlés – hivatalos érettségi feladatok, ' + U.today(), subject: subjUsed.map(function (s) { return D.subjects[s].name; }).join(', ') + ': ' + groupsOf(list).map(function (g) { return g.name; }).join(', '), lang: 'hu-HU' });
-      var L = layout(P, list), plan = L.pages, done = 0;
+      var L = layout(P, list), plan = L.pages, done = 0, miss = 0;
       /* oldalanként: a képek betöltése, rajzolás, majd elengedés (telefonon sem fogy el a memória) */
       var step = function (i) {
         if (i >= plan.length) return Promise.resolve();
         var pg = plan[i], srcs = pg.ops.filter(function (o) { return o.img; }).map(function (o) { return o.img; });
-        return Promise.all(srcs.map(P.loadImage)).then(function (ims) {
+        return Promise.all(srcs.map(function (s) { return P.loadImage(s).catch(function () { miss++; return null; }); })).then(function (ims) {
           var map = {}; srcs.forEach(function (s, k) { map[s] = ims[k]; });
           doc.page(function (ctx, W, H) { draw(ctx, pg, map, W, H, i + 1, L); }, { links: pg.links.map(L.resolve) });
           done++; prog(0.05 + 0.9 * done / plan.length, 'Oldal ' + done + ' / ' + plan.length + '…');
@@ -626,7 +630,7 @@ summary::after{transition:transform .32s var(--ease)}
         doc.outline(L.outline());
         var blob = doc.blob(), name = 'ismetles-' + subjUsed.map(function (s) { return FILE[s]; }).join('-') + '-' + U.today() + '.pdf';
         return U.download(name, blob, 'application/pdf').then(function () {
-          prog(1, 'Kész: ' + plan.length + ' oldalas PDF (' + (blob.size / 1048576).toFixed(1).replace('.', ',') + ' MB), letöltve ' + name + ' néven.');
+          prog(1, 'Kész: ' + plan.length + ' oldalas PDF (' + (blob.size / 1048576).toFixed(1).replace('.', ',') + ' MB), letöltve ' + name + ' néven.' + (miss ? ' ' + miss + ' feladatkép nem töltődött be; a helyén a feladatlap neve és oldala áll.' : ''));
         });
       });
     }).catch(function (e) {
@@ -675,7 +679,7 @@ summary::after{transition:transform .32s var(--ease)}
       y = TOP + dy;
     };
     /* a kép legfeljebb eredeti (200 dpi-s kivágási) méretében, nem nagyítva; ha nem fér ki, kicsinyítve */
-    var image = function (im, cont, first, reserve) {
+    var image = function (im, cont, first, reserve, where) {
       var w = Math.min(CW, im.w * 72 / 200), h = w * im.h / im.w, maxH = H - TOP - BOT - 30;
       if (h > maxH) { h = maxH; w = h * im.w / im.h; }
       reserve = reserve || 0;   // az utolsó kép alatt a forrás- és megoldássor is férjen el
@@ -689,7 +693,7 @@ summary::after{transition:transform .32s var(--ease)}
         avail = H - BOT - y - reserve;
       }
       if (h > avail) { h = avail; w = h * im.w / im.h; }   // kisebb, hogy a fejléccel egy oldalra férjen
-      put({ img: im.src, x: M + (CW - w) / 2, y: y, w: w, h: h }); y += h + 8;
+      put({ img: im.src, x: M + (CW - w) / 2, y: y, w: w, h: h, alt: where || '' }); y += h + 8;
     };
     var gs = groupsOf(list);
     var pts = list.reduce(function (a, p) { return a + (p.t.points || 0); }, 0);
@@ -732,7 +736,7 @@ summary::after{transition:transform .32s var(--ease)}
     [
       'A tartalomjegyzék sorai és a PDF-olvasó oldalsávjának könyvjelzői kattinthatók: a feladathoz ugranak.',
       'Minden feladat egy fejlécsávval kezdődik (sorszám, feladatsor, feladat, rész, pont), alatta a hivatalos feladatlapról kivágott eredeti kép.',
-      'A kép alatt a forrás és a megoldás helye: a javítási-értékelési útmutató oldala, és a „Megoldás online” link a feladat oldalára, ahol a kidolgozott megoldás és a pontozás van.',
+      'A kép alatt a forrás és a megoldás helye: a javítási-értékelési útmutató oldala, és – ha az oldalon ki van dolgozva – a „Megoldás online” link a feladat oldalára, ahol a kidolgozott megoldás és a pontozás van.',
       'Először old meg a feladatokat, utána nézd meg a megoldást. A végén lévő megoldókulcs egy táblázatban mutatja mindegyik helyét.',
       'A feladatok az Oktatási Hivatal nyilvános érettségi feladatlapjairól kivágott képek. A PDF képekből áll, a szövege nem jelölhető ki.'
     ].forEach(function (s, i) { var y0 = y; put({ t: (i + 1) + '.', x: M, y: y0 + 9.5, f: font(9.5, 600), c: '#111' }); text(s, 9.5, 400, '#333', 4, 16); });
@@ -788,7 +792,7 @@ summary::after{transition:transform .32s var(--ease)}
             mark(); here('c:' + t.ctx); keep.keys.push('c:' + t.ctx);
             text('Forrásszöveg a ' + setName(t) + ' szövegértési feladataihoz: ' + c.title, 11, 600, '#111', 2);
             text('Forrás: Oktatási Hivatal, ' + LEVEL.m + ', ' + setName(t) + ' – feladatlap ' + pagesTxt(c.fl.pages) + ' oldal.', 8.5, 400, '#555', 6);
-            c.imgs.forEach(function (im, j) { image(im, 'Forrásszöveg (folytatás) – ' + setName(t), j === 0); });
+            c.imgs.forEach(function (im, j) { image(im, 'Forrásszöveg (folytatás) – ' + setName(t), j === 0, 0, flWhere(c, im)); });
             y += 16; if (!room(200)) newPage();
           } else {
             var y1 = y, ck = 'c:' + t.ctx;
@@ -806,7 +810,7 @@ summary::after{transition:transform .32s var(--ease)}
         put({ t: right, x: W - M - 10, y: y + 16, f: font(9), c: '#444', r: true });
         y += bh + 6;
         text(t.title + (t.otitle && t.otitle !== t.title ? ' · A feladatlapon: ' + t.otitle : ''), 9.5, 400, '#333', 6);
-        t.imgs.forEach(function (im, j) { image(im, (i + 1) + '. feladat (folytatás) – ' + setName(t) + ', ' + numTxt(t), j === 0, j === t.imgs.length - 1 ? 40 : 0); });
+        t.imgs.forEach(function (im, j) { image(im, (i + 1) + '. feladat (folytatás) – ' + setName(t) + ', ' + numTxt(t), j === 0, j === t.imgs.length - 1 ? 40 : 0, flWhere(t, im)); });
         text('Forrás: Oktatási Hivatal, ' + LEVEL[t.s] + ', ' + setName(t) + ' – feladatlap ' + pagesTxt(t.fl.pages) + ' oldal.', 8.5, 400, '#666', 2);
         /* megoldássor: útmutató oldala + kattintható online megoldás */
         if (!room(14)) newPage();
@@ -819,8 +823,7 @@ summary::after{transition:transform .32s var(--ease)}
         piece('Megoldás: ', '#111');
         if (t.ut.pages.length) piece('javítási-értékelési útmutató, ' + pagesTxt(t.ut.pages) + ' oldal', LINK, abs(t.ut.pdf) + '#page=' + t.ut.pages[0]);
         else piece('a feladatsor javítási-értékelési útmutatója', '#111');
-        piece('   ·   ', '#777');
-        piece('Megoldás online ›', LINK, abs(t.href));
+        if (!t.arch) { piece('   ·   ', '#777'); piece('Megoldás online ›', LINK, abs(t.href)); }
         y += 16;
       });
     });
@@ -829,7 +832,7 @@ summary::after{transition:transform .32s var(--ease)}
     newPage('Megoldókulcs');
     here('key', 0);
     text('Megoldókulcs', 18, 600, '#111', 4);
-    text('Feladatonként a javítási-értékelési útmutató oldala és az online megoldás. A sorszámra kattintva visszaugrasz a feladathoz; az útmutató oldalszáma a hivatalos PDF-et nyitja meg ezen az oldalon.', 9, 400, '#555', 10);
+    text('Feladatonként a javítási-értékelési útmutató oldala és az online megoldás (a 2015–2023-as matekfeladatoknál csak az útmutató). A sorszámra kattintva visszaugrasz a feladathoz; az útmutató oldalszáma a hivatalos PDF-et nyitja meg ezen az oldalon.', 9, 400, '#555', 10);
     var C = { no: M, task: M + 28, pts: M + 258, ut: M + 292, on: W - M };
     var keyHead = function () {
       put({ box: true, x: M, y: y, w: CW, h: 18, c: '#f0eeea' });
@@ -855,9 +858,12 @@ summary::after{transition:transform .32s var(--ease)}
           link(C.ut - 2, y, width(ut, 9, 600) + 4, rh, { uri: abs(t.ut.pdf) + '#page=' + t.ut.pages[0] });
           put({ t: fit(base(t.ut.pdf), 7.5, 400, C.on - C.ut - 70 - width(ut, 9, 600)), x: C.ut + width(ut, 9, 600) + 6, y: by, f: font(7.5), c: '#777' });
         }
-        var ol = 'Megoldás ›', olw = width(ol, 9, 600);
-        put({ t: ol, x: C.on - 4, y: by, f: font(9, 600), c: LINK, r: true });
-        link(C.on - olw - 6, y, olw + 6, rh, { uri: abs(t.href) });
+        if (t.arch) put({ t: '–', x: C.on - 4, y: by, f: font(9), c: '#777', r: true });   // 2015–2023-as matek: csak az útmutató
+        else {
+          var ol = 'Megoldás ›', olw = width(ol, 9, 600);
+          put({ t: ol, x: C.on - 4, y: by, f: font(9, 600), c: LINK, r: true });
+          link(C.on - olw - 6, y, olw + 6, rh, { uri: abs(t.href) });
+        }
         y += rh; rule('#e3e3e3');
       });
       y += 6;
@@ -903,7 +909,12 @@ summary::after{transition:transform .32s var(--ease)}
   function draw(ctx, pg, imgs, W, H, n, L) {
     var R = { total: L.total, pageOf: L.pageOf };
     pg.ops.forEach(function (o) {
-      if (o.img) { ctx.drawImage(imgs[o.img], o.x, o.y, o.w, o.h); ctx.strokeStyle = '#d8d8d8'; ctx.lineWidth = 0.5; ctx.strokeRect(o.x, o.y, o.w, o.h); }
+      if (o.img && imgs[o.img]) { ctx.drawImage(imgs[o.img], o.x, o.y, o.w, o.h); ctx.strokeStyle = '#d8d8d8'; ctx.lineWidth = 0.5; ctx.strokeRect(o.x, o.y, o.w, o.h); }
+      else if (o.img) {   // a kép nem töltődött be (pl. internet nélkül): a helyén a feladatlap neve és oldala
+        ctx.fillStyle = '#f4f2ee'; ctx.fillRect(o.x, o.y, o.w, o.h); ctx.strokeStyle = '#bbb'; ctx.lineWidth = 0.8; ctx.strokeRect(o.x, o.y, o.w, o.h);
+        ctx.font = '600 10px ' + FONT; ctx.fillStyle = '#333'; ctx.fillText('A feladat képe nem töltődött be.', o.x + 14, o.y + 22);
+        ctx.font = '400 9px ' + FONT; ctx.fillStyle = '#555'; ctx.fillText('Az eredeti feladatlapon: ' + (o.alt || ''), o.x + 14, o.y + 38);
+      }
       else if (o.box) { ctx.fillStyle = o.c; ctx.fillRect(o.x, o.y, o.w, o.h); }
       else if (o.rule) { ctx.fillStyle = o.c || '#cfcfcf'; ctx.fillRect(o.x, o.y, o.w, 0.6); }
       else {
