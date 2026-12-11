@@ -168,7 +168,7 @@ const portal = portalSrc.replace('/*__FONTS__*/', () => fonts).replace('/*__DATA
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
 // ---------- Közös Ismétlés: ismetles.html + review/*.json ----------
-const RV = writeReviewData({ OUT, MD, TD, ED, mOfficial: appChunk(MSITE, 'official'), tFeladatok: appChunk(TSITE, 'feladatok') });
+const RV = writeReviewData({ OUT, MD, TD, ED, mOfficial: appChunk(MSITE, 'official'), tFeladatok: appChunk(TSITE, 'feladatok'), EA_DIR: P('matek/archiv') });
 const rvSrc = fs.readFileSync(P('portal/ismetles.html'), 'utf8');
 const portalCss = (portalSrc.match(/<style>([\s\S]*?)<\/style>/) || [])[1];
 if (!portalCss || !portalCss.includes('/*__FONTS__*/')) throw new Error('portal/index.html: nem található a stíluslap');

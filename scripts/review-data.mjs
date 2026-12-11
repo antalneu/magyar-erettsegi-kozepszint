@@ -9,7 +9,7 @@ import crypto from 'node:crypto';
 
 const sha10 = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 10);
 
-export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) {
+export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok, EA_DIR }) {
   const dir = path.join(OUT, 'review');
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
@@ -61,11 +61,39 @@ export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) {
     for (const t of ex.tasks) {
       const imgs = ((pg.tasks || {})[t.n] || []).map(im => ({ src: need('matek/assets/erettsegi/img/' + im.img), w: im.w, h: im.h, page: im.page }));
       if (!imgs.length) throw new Error(`Ismétlés: kép nélküli matek feladat ${ex.id} ${t.n}`);
-      const tags = [...new Set(t.parts.flatMap(p => p.tags || []).filter(g => eL[g]))];
+      /* a feladat témakörei és leckéi a részek fő (első) címkéjéből: a mellékcímke (pl. egy valószínűségi feladatban megoldandó másodfokú egyenlet) nem sorolja át */
+      const tags = [...new Set(t.parts.map(p => (p.tags || []).filter(g => eL[g])[0]).filter(Boolean))];
       const utp = [...new Set(t.parts.map(p => (pg.ut || {})[t.n + p.k]).filter(Boolean))].sort((a, b) => a - b);
       T.e.push({ id: ex.id + '-' + t.n, s: 'e', set: ex.id, setLabel: ex.label, code: ex.code || '', date: '', num: String(t.n), part: t.part === 'II' ? 'II. rész' : 'I. rész', title: tags.slice(0, 3).map(g => eL[g].title).join(', ') || 'Feladat', topic: tags.length ? eL[tags[0]].topic : '', topics: [...new Set(tags.map(g => eL[g].topic))], points: t.parts.reduce((a, p) => a + (p.pts || 0), 0), lessons: tags, parts: t.parts.map(p => p.k), imgs, fl: { pdf: need('matek/assets/erettsegi/pdf/' + pg.flPdf), pages: [...new Set(imgs.map(i => i.page))] }, ut: { pdf: need('matek/assets/erettsegi/pdf/' + pg.utPdf), pages: utp }, href: 'matek/index.html#/erettsegi?x=' + ex.id + '-' + t.n + (t.parts[0] ? t.parts[0].k : '') });
     }
   }
+  // matek archívum: az Oktatási Hivatal 2015–2023-as emelt feladatsorai (matek/archiv). Csak az Ismétlésbe kerülnek (review/archiv/e/…);
+  //  a matek alkalmazás érettségi oldala a 2024 óta írt, kidolgozott sorokat mutatja. Témakör és lecke itt is a részek fő (első) címkéjéből.
+  if (EA_DIR) {
+    const EA = JSON.parse(fs.readFileSync(path.join(EA_DIR, 'feladatok.json'), 'utf8'));
+    const AD = path.join(dir, 'archiv', 'e');
+    fs.cpSync(path.join(EA_DIR, 'img'), path.join(AD, 'img'), { recursive: true });
+    fs.cpSync(path.join(EA_DIR, 'pdf'), path.join(AD, 'pdf'), { recursive: true });
+    const used = new Set();
+    for (const S of EA.sets) {
+      const flPdf = need('review/archiv/e/pdf/' + S.flPdf), utPdf = need('review/archiv/e/pdf/' + S.utPdf);
+      used.add(S.flPdf); used.add(S.utPdf);
+      for (const t of S.tasks) {
+        const id = S.id + '-' + t.n;
+        for (const p of t.parts) { if (!(p.tags || []).length) throw new Error('Ismétlés: címke nélküli matek részfeladat: ' + id + p.k); for (const g of p.tags) if (!eL[g]) throw new Error(`Ismétlés: ismeretlen matek lecke a(z) ${id} feladatban: ${g}`); }
+        const tags = [...new Set(t.parts.map(p => p.tags[0]))];
+        const imgs = t.imgs.map(im => { used.add(im.img); return { src: need('review/archiv/e/img/' + im.img), w: im.w, h: im.h, page: im.page }; });
+        if (!imgs.length) throw new Error('Ismétlés: kép nélküli matek feladat ' + id);
+        if (!t.ut.length) throw new Error('Ismétlés: útmutató-oldal nélküli matek feladat ' + id);
+        const flPages = [...new Set(imgs.map(i => i.page))];
+        T.e.push({ id, s: 'e', set: S.id, setLabel: S.label, code: S.code || '', date: '', num: String(t.n), part: t.part === 'II' ? 'II. rész' : 'I. rész', title: tags.slice(0, 3).map(g => eL[g].title).join(', '), topic: eL[tags[0]].topic, topics: [...new Set(tags.map(g => eL[g].topic))], points: t.parts.reduce((a, p) => a + (p.pts || 0), 0), lessons: tags, parts: t.parts.map(p => p.k), imgs, fl: { pdf: flPdf, pages: flPages }, ut: { pdf: utPdf, pages: t.ut }, href: flPdf + '#page=' + flPages[0], arch: 1 });
+      }
+    }
+    // a mappában ne maradjon fölösleges (sehol nem hivatkozott) kép vagy PDF
+    for (const sub of ['img', 'pdf']) for (const f of fs.readdirSync(path.join(AD, sub))) if (!used.has(f)) throw new Error('Ismétlés: nem hivatkozott fájl a matek archívumban: ' + sub + '/' + f);
+  }
+  // év (a „csak 2024 óta” szűrőhöz): a feladatsor nevéből
+  for (const s of ['m', 't', 'e']) for (const x of T[s]) { const y = +((String(x.setLabel).match(/(20\d\d)/) || [])[1] || 0); if (!y) throw new Error('Ismétlés: év nélküli feladatsor ' + x.setLabel); x.year = y; }
   if (missing.length) throw new Error('Ismétlés: hiányzó kép vagy PDF a csomagban (' + missing.length + '): ' + [...new Set(missing)].slice(0, 5).join(', '));
   for (const s of ['m', 't', 'e']) {
     const ids = new Set(); T[s].forEach(x => { if (ids.has(x.id)) throw new Error('Ismétlés: kétszer szereplő feladat ' + x.id); ids.add(x.id); });

@@ -1595,7 +1595,8 @@
   const XPARTS = [];
   EXAMS.forEach(ex => ex.tasks.forEach(t => t.parts.forEach((p, pi) => {
     const tags = (p.tags || []).filter(g => BY_ID[g]);
-    XPARTS.push({ key: ex.id + "-" + t.n + p.k, ex, t, p, pi, tags, topics: [...new Set(tags.map(g => BY_ID[g].topic))] });
+    /* a rész témaköre a fő (első) címkéé: a további címkék csak a megoldásban használt eszközök, nem sorolják át a feladatot */
+    XPARTS.push({ key: ex.id + "-" + t.n + p.k, ex, t, p, pi, tags, topics: tags.length ? [BY_ID[tags[0]].topic] : [] });
   })));
   const XP = Object.fromEntries(XPARTS.map(x => [x.key, x]));
   let xprob = objGet("xprob"); // részfeladatonként: "ok" | "bad" (önértékelés)
