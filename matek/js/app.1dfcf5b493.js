@@ -85,7 +85,7 @@
   const RUN_LEN = 5;
   // Ismétlés: a közös oldalon témakörönkénti feladatgyűjtő (hivatalos feladatok PDF-ben); önállóan a hivatalos feladatok témakör szerint
   const SHARED_REVIEW = !!(window.__SITE__ && window.__SITE__.review);
-  const reviewHref = tema => SHARED_REVIEW ? window.__SITE__.review + "?s=e" + (tema ? "&t=" + encodeURIComponent(tema) : "") : (tema ? "#/erettsegi?tema=" + encodeURIComponent(tema) : "#/ismetles");
+  const reviewHref = (tema, lecke) => SHARED_REVIEW ? window.__SITE__.review + "?s=e" + (tema ? "&t=" + encodeURIComponent(tema) + (lecke ? "&l=" + encodeURIComponent(lecke) : "") : "") : (tema ? "#/erettsegi?tema=" + encodeURIComponent(tema) : "#/ismetles");
   const DAY = 86400000;
   const app = document.getElementById("app");
   const sidebar = document.getElementById("sidebar");
@@ -766,7 +766,7 @@
           '<p class="small muted">Értékeld magad minden feladat után: a „Nem sikerült” feladatok bekerülnek az ismétlendők közé.</p></section>' +
           '<section aria-labelledby="xr-' + id + '"><h3 id="xr-' + id + '">Hivatalos érettségi feladatok</h3>' +
           (xg.length ? '<p class="small muted">A 2024–2026-os emelt szintű feladatsorok ehhez a leckéhez kapcsolódó feladatai az eredeti feladatlapon (' + xg.length + " feladat" + (xg.length > XMAX ? ", itt az első " + XMAX : "") + "), előbb az I. részesek. Az „ide tartozik” címke mutatja, melyik részfeladat kapcsolódik a leckéhez. Oldd meg papíron, aztán nézd meg a megoldást a hivatalos pontozással.</p>" +
-            '<div class="problems">' + xg.slice(0, XMAX).map(g => xTaskHTML(g, { tags: false })).join("") + '</div><p class="ui"><a href="#/erettsegi?lecke=' + id + '">' + (xg.length > XMAX ? "Mind a " + xg.length + " feladat ehhez a leckéhez" : "Ezek a feladatok az Érettségi feladatok oldalon") + "</a></p>"
+            '<div class="problems">' + xg.slice(0, XMAX).map(g => xTaskHTML(g, { tags: false })).join("") + '</div><p class="ui">' + (SHARED_REVIEW ? '<a href="' + esc(reviewHref(l.topic, id)) + '">Ismétlés PDF-ben: a lecke feladatai</a> · ' : "") + '<a href="#/erettsegi?lecke=' + id + '">' + (xg.length > XMAX ? "Mind a " + xg.length + " feladat ehhez a leckéhez" : "Ezek a feladatok az Érettségi feladatok oldalon") + "</a></p>"
             : '<p class="small muted">Ehhez a leckéhez nincs feladat a 2024–2026-os feladatsorokban. <a href="#/erettsegi?tema=' + l.topic + '">Nézd meg a témakör többi érettségi feladatát.</a></p>') + "</section>" +
           '<p class="ui"><a href="#/gyakorlas?lecke=' + id + '">Gyakorold ezt a leckét egy 5 feladatos menetben</a></p>';
       }

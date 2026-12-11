@@ -3213,7 +3213,7 @@ var S, startupNotice = '';
 function save() { if (!lsSet(STATE_KEY, JSON.stringify(S))) showStorageWarning(); }
 /* Ismétlés: a közös oldalon témakörönkénti feladatgyűjtő (hivatalos feladatok PDF-ben); önállóan a hivatalos feladatok témakör-szűrője.
    A régi kártyaállapot (S.cards) megmarad a tárolóban és a mentésben, de a felület már nem használja. */
-function reviewHref(tema) { var site = window.__SITE__; return site && site.review ? site.review + '?s=m' + (tema ? '&t=' + encodeURIComponent(tema) : '') : (tema ? '#/erettsegi?topic=' + encodeURIComponent(tema) : '#/ismetles'); }
+function reviewHref(tema, lecke) { var site = window.__SITE__; return site && site.review ? site.review + '?s=m' + (tema ? '&t=' + encodeURIComponent(tema) + (lecke ? '&l=' + encodeURIComponent(lecke) : '') : '') : (tema ? '#/erettsegi?topic=' + encodeURIComponent(tema) : '#/ismetles'); }
 
 /* ---------- Téma ---------- */
 var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -4488,7 +4488,7 @@ function lxGoBar(l, offL, tOffN) {
   var t = T[l.topic];
   return '<div class="lx-go" role="group" aria-label="Gyakorold ezt a leckét">' + (offL.length ? '<a class="btn small" href="#/tananyag/' + esc(l.id) + '/erettsegi" data-scroll="erettsegi-feladatok">' + SV('exam') + offL.length + ' érettségi feladat</a>' : '<span class="small muted lx-go-none">Ehhez a leckéhez nincs közvetlenül besorolt érettségi feladat.</span>') +
     (t && tOffN ? '<a class="btn small secondary" href="#/tananyag/tema/' + esc(t.id) + '">A témakör összes feladata (' + tOffN + ')</a>' : '') +
-    (t && tOffN && SITE && SITE.review ? '<a class="btn small ghost" href="' + esc(reviewHref(l.topic)) + '">' + SV('layers') + 'Ismétlés PDF-ben</a>' : '') + '</div>';
+    (t && tOffN && SITE && SITE.review ? '<a class="btn small ghost" href="' + esc(reviewHref(l.topic, lessonOffs(l.id).some(function (o) { return o.topic === l.topic; }) ? l.id : '')) + '">' + SV('layers') + 'Ismétlés PDF-ben</a>' : '') + '</div>';
 }
 function lxSources(l) {
   return l.sources && l.sources.length ? '<details class="lx-src"><summary>Felhasznált források</summary><div class="inner"><ul>' + l.sources.map(function (s) { return '<li>' + (/^https?:\/\//.test(s.url || '') ? '<a href="' + esc(s.url) + '" rel="noopener noreferrer" target="_blank">' + esc(s.title || s.url) + '</a>' : esc(s.title)) + '</li>'; }).join('') + '</ul></div></details>' : '';
@@ -4561,7 +4561,7 @@ function endNav(l) {
   var tls = (T[l.topic] ? T[l.topic].lessons : []).filter(function (x) { return has(L, x); }).map(function (x) { return L[x]; }).sort(function (a, b) { return (a.order || 999) - (b.order || 999); });
   var ti = tls.indexOf(l), i = lessonOrder.findIndex(function (x) { return x.id === l.id; }), n = tls[ti + 1] || lessonOrder[i + 1], done = lessonProg(l.id).done;
   var h = '<section class="endnav" aria-labelledby="endh"><h2 id="endh">Végeztél a leckével?</h2>' + statusControl(l.id, 'end');
-  h += (n ? '<ul class="rows lx-next">' + row('#/tananyag/' + n.id, 'Következő', esc(n.title), tls.indexOf(n) >= 0 ? 'a témakörben' : esc(T[n.topic] ? T[n.topic].title : ''), '') + '</ul>' : '') + '<div class="btnrow"><a class="btn secondary" href="' + esc(reviewHref(l.topic)) + '">Gyakorold: hivatalos feladatok a témakörből</a>';
+  h += (n ? '<ul class="rows lx-next">' + row('#/tananyag/' + n.id, 'Következő', esc(n.title), tls.indexOf(n) >= 0 ? 'a témakörben' : esc(T[n.topic] ? T[n.topic].title : ''), '') + '</ul>' : '') + '<div class="btnrow"><a class="btn secondary" href="' + esc(reviewHref(l.topic, lessonOffs(l.id).some(function (o) { return o.topic === l.topic; }) ? l.id : '')) + '">Gyakorold: hivatalos feladatok a témakörből</a>';
   if ((offByLesson[l.id] || []).length) h += '<a class="btn secondary" href="#/erettsegi?lesson=' + esc(l.id) + '">Érettségi feladatok ehhez</a>';
   h += '<a class="btn ghost" href="#/tananyag/' + esc(l.id) + '/' + STEP_SLUGS[5] + '">Vissza: Összefoglalás</a></div></section>';
   return h;
