@@ -28,7 +28,7 @@ export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) {
   const meta = {
     m: { topics: Object.fromEntries(MD.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(MD.lessons.map(l => [l.id, l.title])) },
     t: { topics: Object.fromEntries(TD.tematika.temakorok.map(t => [t.id, t.cim])), lessons: Object.fromEntries(TD.leckek.map(l => [l.id, l.cim])) },
-    e: { topics: Object.fromEntries(ED.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(ED.lessons.map(l => [l.id, l.title])) }
+    e: { topics: Object.fromEntries(ED.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(ED.lessons.map(l => [l.id, l.title])), ltopic: Object.fromEntries(ED.lessons.map(l => [l.id, l.topic])) }
   };
 
   /* ---------- hivatalos feladatok ---------- */
@@ -69,7 +69,7 @@ export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) {
   if (missing.length) throw new Error('Ismétlés: hiányzó kép vagy PDF a csomagban (' + missing.length + '): ' + [...new Set(missing)].slice(0, 5).join(', '));
   for (const s of ['m', 't', 'e']) {
     const ids = new Set(); T[s].forEach(x => { if (ids.has(x.id)) throw new Error('Ismétlés: kétszer szereplő feladat ' + x.id); ids.add(x.id); });
-    const bytes = write('tasks-' + s, { s, topics: meta[s].topics, lessons: meta[s].lessons, tasks: T[s], ctx: s === 'm' ? CTX : {} });
+    const bytes = write('tasks-' + s, { s, topics: meta[s].topics, lessons: meta[s].lessons, ...(meta[s].ltopic ? { ltopic: meta[s].ltopic } : {}), tasks: T[s], ctx: s === 'm' ? CTX : {} });
     stats['tasks-' + s] = { n: T[s].length, bytes };
   }
   return { files, stats };

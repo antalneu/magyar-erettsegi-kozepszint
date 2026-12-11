@@ -202,7 +202,7 @@
           var f = ok(t);
           topicsOf(t).forEach(function (tp) {
             all[tp] = 1; if (f) cnt[tp] = (cnt[tp] || 0) + 1;
-            (t.lessons || []).forEach(function (l) { if (!j.lessons[l]) return; var k = tp + '|' + l; lall[k] = 1; if (f) lcnt[k] = (lcnt[k] || 0) + 1; });
+            (t.lessons || []).forEach(function (l) { if (!j.lessons[l] || (j.ltopic && j.ltopic[l] && j.ltopic[l] !== tp)) return; var k = tp + '|' + l; lall[k] = 1; if (f) lcnt[k] = (lcnt[k] || 0) + 1; });
           });
         });
         var tops = Object.keys(j.topics).filter(function (t) { return all[t]; });

@@ -183,6 +183,13 @@ try {
     const lh = await p.$$eval('.rv-tl li > a', as => as.map(a => a.getAttribute('href')));
     ok(lh.length >= 1 && lh.every(h => pool('t', TT).some(t => t.href === h && t.lessons.includes(TL[0]))), `?l=: csak a lecke feladatai (${lh.length})`);
     for (const v of ['m', 'e']) await p.check(`#rv-subj input[value="${v}"]`);
+    // matek: egy témakör leckelistájában csak a saját leckéi (a feladatok több témakörhöz is tartoznak)
+    ok(T.e.ltopic && Object.keys(T.e.lessons).every(l => T.e.topics[T.e.ltopic[l]]), 'matek feladatfájl: minden leckéhez megvan a témaköre (ltopic)');
+    await p.waitForSelector('#rv-topics details.rv-ls[data-g^="e:"]', { timeout: 10000 }).catch(() => {});
+    const eLs = await p.$$eval('#rv-topics details.rv-ls[data-g^="e:"]', ds => ds.map(d => [d.dataset.g.slice(2), [...d.querySelectorAll('input[data-l]')].map(i => i.value.split('|')[1])]));
+    const eBad = eLs.flatMap(([tp, ls]) => ls.filter(l => T.e.ltopic[l] !== tp).map(l => tp + ':' + l));
+    const eOwn = Object.keys(T.e.topics).map(tp => Object.keys(T.e.lessons).filter(l => T.e.ltopic[l] === tp && pool('e', tp).some(t => t.lessons.includes(l))).length);
+    ok(eLs.length > 0 && !eBad.length && eLs.reduce((a, x) => a + x[1].length, 0) === eOwn.reduce((a, b) => a + b, 0), `matek: témakörönként csak a saját leckék (${eLs.map(x => x[0] + ' ' + x[1].length).join(', ')})${eBad.length ? ' – idegen: ' + eBad.slice(0, 5).join(', ') : ''}`);
     ok(JSON.stringify((await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')).review)).sort()) === '["e","m","t"]', 'a tárgyválasztás a közös profilban marad');
     // régi kártyás címek → átirányító oldal; a régi kártyaadat érintetlen
     for (const [u, k] of [['tori/index.html#/gyakorlas/kartyak', 't'], ['magyar/index.html#/gyakorlas/kartyak', 'm'], ['matek/index.html#/ismetles', 'e']]) {
