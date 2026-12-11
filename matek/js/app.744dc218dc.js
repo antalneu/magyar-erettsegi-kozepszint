@@ -1360,7 +1360,7 @@
     return { lessons: Object.keys(status).filter(k => status[k] > 0).length, probs: Object.keys(prob).length, cards: Object.keys(cards).length };
   }
   function exportData() {
-    const data = { status, steps, laststep: lastStep, prob, cards, lastlesson: lastLesson, ftab, plan, xprob, ch: chs, quick };
+    const data = { status, steps, laststep: lastStep, prob, cards, lastlesson: lastLesson, ftab, plan, xprob, ch: chs, quick, proba };
     return JSON.stringify({ app: "emelt-matek", version: 1, saved: new Date().toISOString(), data }, null, 1);
   }
   function parseImport(text) {
@@ -1381,7 +1381,8 @@
       xprob: pick(d.xprob, k => XP[k] && (d.xprob[k] === "ok" || d.xprob[k] === "bad")),
       ch: Object.fromEntries(Object.entries(pick(d.ch, k => BY_ID[k] && Array.isArray(d.ch[k]))).map(([k, v]) => [k, v.filter(x => typeof x === "string" && /^[a-z]+$/.test(x))])),
       quick: pick(d.quick, k => /^[a-z0-9-]+:\d+$/.test(k) && BY_ID[k.split(":")[0]] && (d.quick[k] === "ok" || d.quick[k] === "bad")),
-      plan: planOk(d.plan) && parseDay(d.plan.exam) && parseDay(d.plan.start) ? d.plan : null
+      plan: planOk(d.plan) && parseDay(d.plan.exam) && parseDay(d.plan.start) ? d.plan : null,
+      proba: prClean(d.proba)
     }, saved: o.saved && !isNaN(new Date(o.saved)) ? o.saved : null };
   }
   let pendingImport = null, flash = "";
@@ -1470,7 +1471,7 @@
     h += '<ol class="plan-weeks">' + plan.weeks.map((w, i) => {
       const ws = addDays(st.start, 7 * i), we = addDays(ws, 6), cur = i === st.wi, past = i < st.wi;
       const ls = w.filter(id => BY_ID[id]), mins = ls.reduce((a, id) => a + lessonMinutes(BY_ID[id]), 0), done = ls.filter(id => planDone(BY_ID[id])).length;
-      const body = ls.length ? '<ul class="plan-list">' + ls.map(id => { const l = BY_ID[id]; return '<li class="' + (planDone(l) ? "done" : past ? "late" : "") + '"><a href="#/lecke/' + id + '">' + esc(l.num + " " + l.title) + '</a> <span class="muted small">kb. ' + lessonMinutes(l) + " perc</span></li>"; }).join("") + "</ul>" : (spare[i] ? '<p class="small">Tartalék hét: oldj meg egy teljes feladatsort 240 perc alatt – <a href="#/erettsegi?sor=' + spare[i].id + '">' + esc(spare[i].label) + '</a>, és javítsd ki a hivatalos útmutató szerint.</p>' : '<p class="muted small">Szabad hét – ismételj vagy oldj meg vegyes menetet.</p>');
+      const body = ls.length ? '<ul class="plan-list">' + ls.map(id => { const l = BY_ID[id]; return '<li class="' + (planDone(l) ? "done" : past ? "late" : "") + '"><a href="#/lecke/' + id + '">' + esc(l.num + " " + l.title) + '</a> <span class="muted small">kb. ' + lessonMinutes(l) + " perc</span></li>"; }).join("") + "</ul>" : (spare[i] ? '<p class="small">Tartalék hét: írj próbaérettségit egy teljes feladatsorból 240 perc alatt – <a href="#/proba/' + spare[i].id + '">' + esc(spare[i].label) + '</a> –, és javítsd ki a hivatalos útmutató részpontjai szerint.</p>' : '<p class="muted small">Szabad hét – ismételj vagy oldj meg vegyes menetet.</p>');
       return '<li class="pw' + (cur ? " current" : "") + (past ? " past" : "") + '"><details' + (cur || (!past && i < st.wi + 2) ? " open" : "") + '><summary><span class="pw-h">' + (i + 1) + ". hét · " + huDay(ws) + " – " + huDay(we) + (cur ? " · <strong>most</strong>" : "") + '</span><span class="pw-m">' + done + "/" + ls.length + " kész · kb. " + huNum(Math.round(mins / 60 * 2) / 2) + " óra</span></summary>" + body + "</details></li>";
     }).join("") + "</ol>";
     if (plan.review > 0) {
@@ -1601,14 +1602,14 @@
       '<div><h3>Az írásbeli idejének beosztása</h3><ul class="rule-list">' +
       '<li><strong>Az első percekben olvasd át a II. rész öt feladatát</strong>, és döntsd el, melyiket hagyod ki: azt, amelyiknél a legkevesebb részt tudnád biztosan megoldani. A kihagyott feladat sorszámát be kell írnod a feladatlapra.</li>' +
       '<li><strong>Tervezz feladatonként időt</strong> a pontszám arányában, és hagyj a végére ellenőrzést. Egy részfeladatnál ne ragadj le: lépj tovább, és térj vissza rá.</li>' +
-      '<li><strong>Gyakorold teljes feladatsoron is:</strong> a <a href="#/erettsegi">hat hivatalos feladatsor</a> mindegyike egyben is megnyitható, a tanulási terv tartalékheteibe pedig be is osztja őket.</li></ul></div>' +
+      '<li><strong>Gyakorold teljes feladatsoron is:</strong> a <a href="#/proba">próbaérettségi</a> 240 perces órával végigvezet egy teljes hivatalos feladatsoron, a végén részenként és témakörönként látod az eredményt. A <a href="#/erettsegi">hat hivatalos feladatsor</a> egyben is megnyitható, a tanulási terv tartalékheteibe pedig be is osztja őket.</li></ul></div>' +
       '<div><h3>Ami a javítókulcs szerint pontot ér</h3><ul class="rule-list">' +
       '<li><strong>A gondolatmenet, nem csak a végeredmény:</strong> a részpontok a lépésekért járnak (felírt összefüggés, egyenlet, helyettesítés). Írd le, honnan jön egy szám.</li>' +
       '<li><strong>Válaszmondat, mértékegység, kerekítés:</strong> szöveges feladatnál írd le a választ a kérdés szavaival, mértékegységgel, a kért pontossággal.</li>' +
       '<li><strong>Ellenőrzés és kikötés:</strong> értelmezési tartomány, hamis gyök kizárása, behelyettesítés – ezekért gyakran külön pont jár.</li>' +
       '<li><strong>Indoklás:</strong> ha a feladat azt kéri, hogy „igazolja” vagy „indokolja”, a tétel megnevezése vagy a következtetés kimondása is pontot ér.</li></ul>' +
       '<p class="small muted">Minden érettségi feladat megoldásánál látod a hivatalos részpontokat; ezekből derül ki leginkább, mire figyel a javító.</p></div></div></section>';
-    h += '<section class="block"><h2 class="section-title">Innen tovább</h2><ul class="quicklinks plain-list"><li><a href="#/szobeli">Szóbeli tételvázlatok</a></li><li><a href="#/erettsegi">Hivatalos érettségi feladatok</a></li><li><a href="#/terv">Tanulási terv</a></li><li><a href="#/kovetelmenyek">Követelmények és lefedettség</a></li></ul></section>';
+    h += '<section class="block"><h2 class="section-title">Innen tovább</h2><ul class="quicklinks plain-list"><li><a href="#/szobeli">Szóbeli tételvázlatok</a></li><li><a href="#/erettsegi">Hivatalos érettségi feladatok</a></li><li><a href="#/proba">Próbaérettségi</a></li><li><a href="#/terv">Tanulási terv</a></li><li><a href="#/kovetelmenyek">Követelmények és lefedettség</a></li></ul></section>';
     h += '<section class="prose"><h2 class="section-title">A hivatalos kompetencia-leírás röviden</h2><ul>' + (window.COMPETENCES || []).map(c => "<li><strong>" + esc(c[0]) + ":</strong> " + esc(c[1]) + "</li>").join("") + "</ul></section>";
     return h + "</div>";
   }
@@ -1717,6 +1718,160 @@
     if (o.tags !== false) { const tg = [...new Set(all.flatMap(x => x.tags))]; const chip = id => '<a class="chip-link" href="#/erettsegi?lecke=' + id + '">' + esc(BY_ID[id].num + " " + BY_ID[id].title) + "</a>"; h += '<p class="xp-tags small"><span class="muted">Fő témája:</span> ' + chip(tg[0]) + (tg.length > 1 ? '<span class="muted">érinti még:</span> ' + tg.slice(1).map(chip).join("") : "") + "</p>"; }
     return h + "</article>";
   }
+  /* ---------- próbaérettségi: egy teljes hivatalos feladatsor 240 perc alatt, utána önjavítás a hivatalos részpontokkal ----------
+     emm.proba: { [feladatsor]: { start, skip (a kihagyott II. részes feladat, 5–9), finished, scores { "<feladat><rész>": pont }, result } }.
+     A feladatonkénti „Sikerült / Nem sikerült” jelöléseket (emm.xprob) nem írja át. */
+  const PR_MIN = (window.EXAM && window.EXAM.written && window.EXAM.written.minutes) || 240;
+  const PR_MAX = (window.EXAM && window.EXAM.written && window.EXAM.written.points) || 115;
+  const prExam = id => EXAMS.find(e => e.id === id) || null;
+  const prII = ex => ex.tasks.filter(t => t.part === "II");
+  const prPts = t => t.parts.reduce((a, p) => a + p.pts, 0);
+  // a beszámított részfeladatok: az I. rész mind, a II. részből a kihagyott feladat nélkül (4 × 16 pont)
+  const prCounted = (ex, skip) => XPARTS.filter(x => x.ex === ex && (x.t.part === "I" || x.t.n !== skip));
+  // betöltéskor és visszatöltéskor csak az érvényes bejegyzések maradnak meg
+  function prClean(v) {
+    const out = {};
+    if (!isObj(v)) return out;
+    Object.keys(v).forEach(id => {
+      const ex = prExam(id), e0 = v[id];
+      if (!ex || !isObj(e0) || !Number.isFinite(e0.start) || e0.start <= 0) return;
+      const o = { start: e0.start };
+      if (Number.isInteger(e0.skip) && prII(ex).some(t => t.n === e0.skip)) o.skip = e0.skip;
+      if (o.skip && Number.isFinite(e0.finished) && e0.finished >= o.start) o.finished = e0.finished;
+      if (o.finished && isObj(e0.scores)) {
+        const sc = {};
+        Object.keys(e0.scores).forEach(k => { const x = XP[id + "-" + k], s = e0.scores[k]; if (x && x.t.n !== o.skip && Number.isInteger(s) && s >= 0 && s <= x.p.pts) sc[k] = s; });
+        o.scores = sc;
+      }
+      if (o.finished && Number.isInteger(e0.result) && e0.result >= 0 && e0.result <= PR_MAX) o.result = e0.result;
+      out[id] = o;
+    });
+    return out;
+  }
+  let proba = prClean(store.get("proba", {}));
+  const prSave = () => store.set("proba", proba);
+  function prScore(ex, e0) {
+    const list = prCounted(ex, e0.skip), sc = e0.scores || {};
+    let got = 0, miss = 0;
+    list.forEach(x => { const v = sc[x.t.n + x.p.k]; if (Number.isInteger(v)) got += v; else miss++; });
+    return { got, miss, list };
+  }
+  const prSumTxt = s => "Eddig " + s.got + " / " + PR_MAX + " pont" + (s.miss ? " · még " + s.miss + " részfeladat pontozatlan" : " · minden részfeladat pontozva");
+  function prStatusTxt(ex) {
+    const e0 = proba[ex.id];
+    if (!e0) return "Még nem írtad meg";
+    if (e0.result != null) return "Eredmény: " + prScore(ex, e0).got + " / " + PR_MAX + " pont";
+    if (e0.finished) return "Beadva, pontozásra vár";
+    return Date.now() > e0.start + PR_MIN * 60000 ? "Folyamatban (lejárt az idő)" : "Folyamatban";
+  }
+  // óra: a kezdés időbélyegéből számol, így az oldal elhagyása után is fut; lejártkor csak jelez, nem zár le
+  const prSaid = {};
+  const prHMS = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 3600) + ":" + String(Math.floor(s / 60) % 60).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+  function prTick() {
+    const el = document.getElementById("pr-clock"); if (!el) return;
+    const id = el.dataset.sor, e0 = proba[id]; if (!e0) return;
+    const total = PR_MIN * 60, left = (e0.start - Date.now()) / 1000 + total, late = left <= 0;
+    el.classList.toggle("late", late);
+    const ct = el.querySelector(".pr-ct"); if (ct) ct.textContent = late ? "Lejárt az idő · túllépés: " + prHMS(-left) : "Hátralévő idő: " + prHMS(left);
+    const bi = el.querySelector(".pr-cbar i"); if (bi) bi.style.width = Math.min(100, Math.max(0, (total - left) / total * 100)) + "%";
+    const say = document.getElementById("pr-say"), k = id + ":" + e0.start;
+    if (say && !late && left <= 300 && !prSaid[k + ":5"]) { prSaid[k + ":5"] = 1; say.textContent = "Figyelem: legfeljebb 5 perc van hátra."; }
+    if (say && late && !prSaid[k + ":0"]) { prSaid[k + ":0"] = 1; say.textContent = "Lejárt a " + PR_MIN + " perc. Fejezd be, és add be a dolgozatot."; }
+  }
+  const prImgs = (ex, t) => {
+    const imgs = ((EXAM_PAGES[ex.id] || {}).tasks || {})[t.n] || [];
+    return imgs.length ? imgs.map((im, i) => '<figure class="xpage"><a href="' + XDIR + "img/" + im.img + '" target="_blank" rel="noopener" title="Megnyitás teljes méretben"><img src="' + XDIR + "img/" + im.img + '" width="' + im.w + '" height="' + im.h + '" loading="lazy" decoding="async" alt="' +
+      esc(t.n + ". feladat: az eredeti feladatlap " + im.page + ". oldala" + (imgs.length > 1 ? " (" + (i + 1) + "/" + imgs.length + ")" : "")) + '"></a></figure>').join("") +
+      '<p class="small pr-flpdf"><a href="' + xPdf(ex, "fl", imgs[0].page) + '" target="_blank" rel="noopener">Feladatlap PDF, ' + imgs[0].page + ". oldal</a></p>"
+      : '<p class="small muted">Az eredeti oldal képe nem érhető el; nyisd meg a <a href="' + xPdf(ex, "fl") + '" target="_blank" rel="noopener">feladatlap PDF-jét</a>.</p>';
+  };
+  const PR_CONF = {
+    fin: ["Biztosan beadod?", "Beadás után a pontozás jön; a feladatokat ott is meg tudod nézni.", "Igen, beadom", "btn"],
+    res: ["Néhány részfeladatnál üres a mező.", "", "Igen, mutasd az eredményt", "btn"],
+    again: ["Biztosan elölről kezded?", "Ennek a feladatsornak a próbaérettségije (az idő, a választás és a pontok) törlődik. A feladatonkénti jelöléseid megmaradnak.", "Igen, elölről kezdem", "btn warn"]
+  };
+  const prConfirm = (kind, ex) => { const c = PR_CONF[kind]; return '<div id="pr-c-' + kind + '" class="confirm" role="group" aria-labelledby="pr-cq-' + kind + '" hidden><p id="pr-cq-' + kind + '"><strong>' + esc(c[0]) + '</strong> <span class="pr-cx">' + esc(c[1]) + '</span></p><div class="btnrow"><button class="' + c[3] + '" type="button" data-act="pr-' + kind + '-do" data-sor="' + ex.id + '">' + esc(c[2]) + '</button><button class="btn ghost" type="button" data-act="pr-cancel" data-c="' + kind + '">Mégse</button></div></div>'; };
+  const prHead = (ex, t, extra) => '<div class="problem-head"><span class="xp-src">' + t.n + '. feladat</span><span class="xpart-tag">' + t.part + '. rész</span><span class="pmeta">' + prPts(t) + " pont</span>" + (extra || "") + "</div>";
+  function pageProba(id) {
+    setTitle("Próbaérettségi"); markNav("eresz");
+    const ex = id ? prExam(id) : null;
+    if (id && !ex) return pageNotFound();
+    if (!ex) return prListHTML();
+    setTitle("Próbaérettségi – " + ex.label);
+    const e0 = proba[ex.id];
+    if (!e0) return prStartHTML(ex);
+    if (!e0.finished) return prWriteHTML(ex, e0);
+    if (e0.result == null) return prScoreHTML(ex, e0);
+    return prResultHTML(ex, e0);
+  }
+  function prListHTML() {
+    let h = '<div class="page">' + crumbs([["Érettségi feladatok", "#/erettsegi"], ["Próbaérettségi"]]);
+    h += '<section class="prose"><h1>Próbaérettségi</h1><p class="lead">Írj meg egy teljes hivatalos emelt szintű feladatsort úgy, mint a vizsgán: ' + PR_MIN + " perc, " + PR_MAX + ' pont, fut az óra, a feladatokat az eredeti feladatlapon látod. Beadás után a hivatalos javítási-értékelési útmutató részpontjai alapján kijavítod, és részenként, témakörönként látod, hol vesztettél pontot.</p></section>';
+    h += '<ul class="pr-sets">' + EXAMS.map(e => { const e0 = proba[e.id]; return '<li><a href="#/proba/' + e.id + '">' + esc(e.label) + '</a><span class="small muted">' + esc(e.date) + (e.code ? " · " + esc(e.code) : "") + '</span><span class="pr-st' + (e0 ? (e0.result != null ? " done" : " run") : "") + '">' + esc(prStatusTxt(e)) + "</span></li>"; }).join("") + "</ul>";
+    h += '<p class="small muted prose">A próbaérettségi nem írja át a feladatonkénti „Sikerült / Nem sikerült” jelöléseidet; azokat az <a href="#/erettsegi">Érettségi feladatok</a> oldalon állíthatod. Forrás: Oktatási Hivatal, emelt szintű matematika írásbeli feladatlapok és javítási-értékelési útmutatók (2024. május – 2026. október).</p>';
+    return h + "</div>";
+  }
+  function prStartHTML(ex) {
+    const W = window.EXAM.written;
+    let h = '<div class="page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
+    h += '<section class="prose"><h1>' + esc(ex.label) + ' – próbaérettségi</h1><p class="lead">Emelt szintű írásbeli: ' + W.minutes + " perc, " + W.points + " pont. Az óra az indítás pillanatától számol, akkor is, ha közben bezárod az oldalt.</p></section>";
+    h += '<section class="block pr-rules" aria-labelledby="pr-rules-h"><h2 class="section-title" id="pr-rules-h">Így zajlik</h2><ul class="rule-list">' + W.parts.map(p => "<li><strong>" + esc(p.name) + " (" + p.points + " pont):</strong> " + esc(p.text) + "</li>").join("") +
+      "<li><strong>Segédeszközök:</strong> " + esc(W.tools) + "</li>" +
+      "<li><strong>Papíron dolgozz,</strong> mint a vizsgán. Az oldal szól, ha 5 perc maradt, és ha lejárt az idő, de semmit nem zár le helyetted.</li>" +
+      "<li><strong>Beadás után</strong> a hivatalos javítási-értékelési útmutató részpontjai alapján pontozod magad, aztán részenként és témakörönként látod az eredményt.</li></ul>" +
+      '<div class="btnrow"><button type="button" class="btn" data-act="pr-start" data-sor="' + ex.id + '">Indítás – ' + W.minutes + ' perc</button><a class="btn ghost" href="#/proba">Másik feladatsor</a></div></section>';
+    return h + "</div>";
+  }
+  function prWriteHTML(ex, e0) {
+    const I = ex.tasks.filter(t => t.part === "I"), II = prII(ex);
+    let h = '<div class="page pr-page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
+    h += '<section class="prose"><h1>' + esc(ex.label) + ' – próbaérettségi</h1><p class="lead">Dolgozz papíron. A feladatokat az eredeti feladatlapon látod; a képre koppintva teljes méretben nyílik meg.</p></section>';
+    h += '<div class="pr-clock" id="pr-clock" data-sor="' + ex.id + '"><span class="pr-ct" role="timer">Hátralévő idő: ' + prHMS((e0.start - Date.now()) / 1000 + PR_MIN * 60) + '</span><span class="pr-cbar" aria-hidden="true"><i></i></span><button type="button" class="btn ghost small" data-act="jump" data-target="pr-end-h">Beadás</button></div><p class="sr-only" role="status" id="pr-say"></p>';
+    h += '<p class="ui"><a href="' + xPdf(ex, "fl") + '" target="_blank" rel="noopener">A teljes feladatlap (PDF)</a></p>';
+    h += '<section class="block" aria-labelledby="pr-h1"><h2 class="section-title" id="pr-h1">I. rész <span class="count">' + I.reduce((a, t) => a + prPts(t), 0) + ' pont · mind a négy feladat kötelező</span></h2><div class="problems">' + I.map(t => '<article class="problem xtask pr-task">' + prHead(ex, t) + prImgs(ex, t) + "</article>").join("") + "</div></section>";
+    h += '<section class="block" aria-labelledby="pr-h2"><h2 class="section-title" id="pr-h2">II. rész <span class="count">' + II.length + " × 16 pont · " + (II.length - 1) + ' feladatot kell megoldanod</span></h2><div class="problems">' + II.map(t => '<article class="problem xtask pr-task' + (t.n === e0.skip ? " pr-skipped" : "") + '" data-prt="' + t.n + '">' + prHead(ex, t, '<span class="pr-skiptag"' + (t.n === e0.skip ? "" : " hidden") + ">ezt hagyod ki</span>") + prImgs(ex, t) + "</article>").join("") + "</div></section>";
+    h += '<section class="block pr-end" aria-labelledby="pr-end-h"><h2 class="section-title" id="pr-end-h" tabindex="-1">Beadás</h2><p id="pr-skip-q">Melyik feladatot hagyod ki a II. részből? A vizsgán ezt a sorszámot a kijelölt négyzetbe írod; ha üresen marad, az utolsó feladatot nem értékelik.</p>' +
+      '<div class="diag-opts pr-skips" role="group" aria-labelledby="pr-skip-q">' + II.map(t => '<button type="button" class="chip' + (e0.skip === t.n ? " on" : "") + '" data-act="pr-skip" data-sor="' + ex.id + '" data-n="' + t.n + '" aria-pressed="' + (e0.skip === t.n) + '">' + t.n + ". feladat</button>").join("") + "</div>" +
+      '<p class="small" id="pr-skip-msg" role="status">' + (e0.skip ? "Kihagyod: " + e0.skip + ". feladat." : "") + "</p>" +
+      '<div class="btnrow"><button type="button" class="btn" data-act="pr-fin" data-sor="' + ex.id + '"' + (e0.skip ? "" : " disabled") + ' aria-describedby="pr-fin-h">Beadom</button><button type="button" class="btn ghost" data-act="pr-again" data-sor="' + ex.id + '">Elölről kezdem</button></div>' +
+      '<p class="small muted" id="pr-fin-h">' + (e0.skip ? "Beadás után a hivatalos útmutató alapján pontozod magad." : "A beadáshoz előbb jelöld meg, melyik feladatot hagyod ki.") + "</p>" + prConfirm("fin", ex) + prConfirm("again", ex) + "</section>";
+    return h + "</div>";
+  }
+  function prScoreHTML(ex, e0) {
+    const sc = e0.scores || {}, tasks = ex.tasks.filter(t => t.part === "I" || t.n !== e0.skip);
+    let h = '<div class="page pr-page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
+    h += '<section class="prose"><h1>' + esc(ex.label) + ' – pontozás</h1><p class="lead">Javítsd ki a dolgozatodat a hivatalos javítási-értékelési útmutató szerint. Részfeladatonként írd be, hány pontot értél el; a megoldást és a részpontokat a „Megoldás és pontozás” alatt találod.</p>' +
+      "<p>A II. részből a " + e0.skip + '. feladatot hagytad ki, az nem számít. <a href="' + xPdf(ex, "ut") + '" target="_blank" rel="noopener">A teljes javítási útmutató (PDF)</a></p></section>';
+    ["I", "II"].forEach(pt => {
+      h += '<section class="block" aria-labelledby="pr-s' + pt + '"><h2 class="section-title" id="pr-s' + pt + '">' + pt + '. rész</h2><div class="problems">' + tasks.filter(t => t.part === pt).map(t => {
+        return '<article class="problem xtask pr-task">' + prHead(ex, t) + '<details class="pr-fold"><summary><span>A feladat szövege</span></summary>' + prImgs(ex, t) + "</details>" +
+          '<div class="pr-parts">' + t.parts.map(p => {
+            const x = XP[ex.id + "-" + t.n + p.k], k = t.n + p.k, v = sc[k], up = xUtPage(x), fid = "prx-" + k;
+            return '<div class="pr-prow"><div class="pr-inrow"><label for="' + fid + '"><span class="sr-only">' + t.n + ". feladat </span><span class=\"xp-k\">" + p.k + ')</span> elért pont</label><input id="' + fid + '" type="number" inputmode="numeric" min="0" max="' + p.pts + '" step="1" data-prx="' + k + '" data-sor="' + ex.id + '" value="' + (Number.isInteger(v) ? v : "") + '" aria-describedby="' + fid + '-h"><span class="small muted" id="' + fid + '-h">0–' + p.pts + " pont</span></div>" +
+              '<details class="pr-sol" data-prsol="' + x.key + '"><summary><span>Megoldás és pontozás</span></summary><div class="pr-solb solution sol-body"></div><p class="srcline">A gondolatmenet és a részpontok az Oktatási Hivatal javítási-értékelési útmutatóját követik' + (up ? ' (<a href="' + xPdf(ex, "ut", up) + '" target="_blank" rel="noopener">PDF, ' + up + ". oldal</a>)" : "") + ", a megfogalmazás saját.</p></details></div>";
+          }).join("") + "</div></article>";
+      }).join("") + "</div></section>";
+    });
+    h += '<section class="block pr-sumbar" aria-labelledby="pr-sum-h"><h2 class="section-title" id="pr-sum-h">Összesítés</h2><p class="pr-sum" id="pr-sum" role="status">' + esc(prSumTxt(prScore(ex, e0))) + "</p>" +
+      '<div class="btnrow"><button type="button" class="btn" data-act="pr-res" data-sor="' + ex.id + '">Eredmény</button><button type="button" class="btn ghost" data-act="pr-again" data-sor="' + ex.id + '">Elölről kezdem</button></div>' + prConfirm("res", ex) + prConfirm("again", ex) + "</section>";
+    return h + "</div>";
+  }
+  function prResultHTML(ex, e0) {
+    const s = prScore(ex, e0), sc = e0.scores || {}, got = x => sc[x.t.n + x.p.k] || 0, pct = Math.round(s.got / PR_MAX * 100);
+    const row = (lab, g, m) => "<li><span class=\"pr-bl\">" + lab + '</span><span class="pr-bv">' + g + " / " + m + " pont</span>" + bar(g, m) + "</li>";
+    const sumOf = l => [l.reduce((a, x) => a + got(x), 0), l.reduce((a, x) => a + x.p.pts, 0)];
+    let h = '<div class="page pr-page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
+    h += '<section class="prose"><h1>' + esc(ex.label) + ' – eredmény</h1></section>';
+    h += '<div class="pr-total"><p class="pr-big"><b>' + s.got + "</b> / " + PR_MAX + ' pont</p><p class="pr-pct">' + pct + "% · emelt szintű írásbeli, önjavítással</p></div>";
+    const p1 = sumOf(s.list.filter(x => x.t.part === "I")), p2 = sumOf(s.list.filter(x => x.t.part === "II"));
+    h += '<section class="block" aria-labelledby="pr-r1"><h2 class="section-title" id="pr-r1">Részenként</h2><ul class="pr-bars">' + row("I. rész", p1[0], p1[1]) + row("II. rész (a " + e0.skip + ". feladat nélkül)", p2[0], p2[1]) + "</ul></section>";
+    h += '<section class="block" aria-labelledby="pr-r2"><h2 class="section-title" id="pr-r2">Témakörönként</h2><ul class="pr-bars">' + TOPICS.map(t => { const l = s.list.filter(x => x.topics[0] === t.id); if (!l.length) return ""; const v = sumOf(l); return row('<a href="#/erettsegi?tema=' + t.id + '">' + t.num + ". " + esc(t.short) + "</a>", v[0], v[1]); }).join("") + '</ul><p class="small muted">Minden részfeladat a fő témájánál számít.</p></section>';
+    const weak = s.list.filter(x => got(x) < x.p.pts * 0.6).sort((a, b) => (b.p.pts - got(b)) - (a.p.pts - got(a)));
+    h += '<section class="block" aria-labelledby="pr-r3"><h2 class="section-title" id="pr-r3">Ezeket ismételd át</h2>' + (weak.length ? '<p class="small muted prose">Ahol a pontok 60%-ánál kevesebbet értél el; elöl azok, ahol a legtöbbet vesztetted.</p><ul class="pr-weak">' + weak.map(x => { const l = BY_ID[x.tags[0]]; return '<li><a href="#/erettsegi?x=' + x.key + '">' + x.t.n + ". feladat " + x.p.k + ')</a><span class="pmeta">' + got(x) + " / " + x.p.pts + " pont</span>" + (l ? '<span class="small">Fő téma: ' + lessonLink(l) + "</span>" : "") + "</li>"; }).join("") + "</ul>" : '<p>Minden részfeladatnál megszerezted a pontok legalább 60%-át.</p>') + "</section>";
+    h += '<section class="block prose" aria-labelledby="pr-r4"><h2 class="section-title" id="pr-r4">Tájékoztató</h2><p>' + esc((window.EXAM.oral && window.EXAM.oral.total) || "") + " Ez a próba csak az írásbelit méri; a szóbeli " + ((window.EXAM.oral && window.EXAM.oral.points) || 35) + " pontjáért a <a href=\"#/szobeli\">szóbeli tételvázlatokkal</a> készülhetsz.</p><p class=\"small muted\">Az eredmény annyira pontos, amennyire szigorúan követted a javítókulcsot. A feladatonkénti „Sikerült / Nem sikerült” jelöléseidet a próba nem változtatja meg.</p></section>";
+    h += '<div class="btnrow"><button type="button" class="btn ghost" data-act="pr-edit" data-sor="' + ex.id + '">Pontok javítása</button><button type="button" class="btn ghost" data-act="pr-again" data-sor="' + ex.id + '">Újra megírom</button><a class="btn ghost" href="#/proba">Másik feladatsor</a></div>' + prConfirm("again", ex);
+    return h + "</div>";
+  }
   function pageExams(params) {
     setTitle("Érettségi feladatok"); markNav("eresz");
     const f = { tema: params.get("tema") || "", lecke: params.get("lecke") || "", sor: params.get("sor") || "", resz: params.get("resz") || "", allapot: params.get("allapot") || "", pont: params.get("pont") || "", q: (params.get("q") || "").trim(), x: params.get("x") || "" };
@@ -1756,8 +1911,8 @@
           (none.length ? '<p class="small muted xnone">Nincs feladat ezekből a 2024–2026-os sorokban: ' + none.map(r => esc(r[0].num + " " + r[0].title)).join(", ") + ".</p>" : "") + "</section>";
       });
       h += "</section>";
-      h += '<section class="block"><h2 class="section-title">A feladatsorok egyben</h2><p class="small muted prose">Ha egy teljes vizsgát szeretnél megírni: 240 perc, az I. rész 4 feladata kötelező, a II. rész 5 feladatából 4-et kell választani.</p><ul class="xpapers">' +
-        EXAMS.map(e => { const pl = XPARTS.filter(x => x.ex === e); return '<li><a href="#/erettsegi?sor=' + e.id + '">' + esc(e.label) + '</a><span class="small muted">' + esc(e.date.replace(e.label, "").trim() || e.date) + (e.code ? " · " + e.code : "") + (xDone(pl) ? " · " + xDone(pl) + "/" + pl.length + " részfeladat sikerült" : "") + '</span><span class="xpapers-pdf small"><a href="' + xPdf(e, "fl") + '" target="_blank" rel="noopener">feladatlap (PDF)</a> · <a href="' + xPdf(e, "ut") + '" target="_blank" rel="noopener">javítási útmutató (PDF)</a></span></li>'; }).join("") + "</ul></section>";
+      h += '<section class="block"><h2 class="section-title">A feladatsorok egyben</h2><p class="small muted prose">Ha egy teljes vizsgát szeretnél megírni: 240 perc, az I. rész 4 feladata kötelező, a II. rész 5 feladatából 4-et kell választani. A <a href="#/proba">próbaérettségi</a> ezt órával, önjavítással és részletes eredménnyel vezeti végig.</p><ul class="xpapers">' +
+        EXAMS.map(e => { const pl = XPARTS.filter(x => x.ex === e); return '<li><a href="#/erettsegi?sor=' + e.id + '">' + esc(e.label) + '</a><span class="small muted">' + esc(e.date.replace(e.label, "").trim() || e.date) + (e.code ? " · " + e.code : "") + (xDone(pl) ? " · " + xDone(pl) + "/" + pl.length + " részfeladat sikerült" : "") + '</span><span class="xpapers-pdf small"><a href="' + xPdf(e, "fl") + '" target="_blank" rel="noopener">feladatlap (PDF)</a> · <a href="' + xPdf(e, "ut") + '" target="_blank" rel="noopener">javítási útmutató (PDF)</a> · <a href="#/proba/' + e.id + '">próbaérettségi</a></span></li>'; }).join("") + "</ul></section>";
       h += '<p class="small muted prose">Forrás: Oktatási Hivatal, emelt szintű matematika írásbeli feladatlapok és javítási-értékelési útmutatók (2024. május – 2026. október). A feladatok az eredeti feladatlapok oldalai; a megoldások az útmutatók gondolatmenetét és részpontjait követik, saját megfogalmazásban. A vizsgán mindig az útmutató az irányadó.</p>';
       return { html: h + "</div>", topic: null };
     }
@@ -1845,6 +2000,7 @@
       case "vizsga": html = pageExam(); break;
       case "szobeli": html = pageOral(parts[1]); break;
       case "erettsegi": r = pageExams(params); html = r.html; topic = r.topic; break;
+      case "proba": html = pageProba(parts[1]); break;
       case "forrasok": html = pageSources(); break;
       default:
         if (BY_ID[parts[0]]) { html = pageLesson(parts[0]); lesson = parts[0]; topic = BY_ID[lesson].topic; }
@@ -1876,6 +2032,8 @@
       const tick = () => { const el = document.getElementById("timer"); if (!el) return; const s = Math.floor((Date.now() - run.started) / 1000); el.textContent = "Eltelt idő: " + Math.floor(s / 60) + " perc " + String(s % 60).padStart(2, "0") + " mp · ajánlott tempó: kb. 10–15 perc feladatonként"; };
       tick(); timerId = setInterval(tick, 1000);
     }
+    // próbaérettségi órája (csak az írási szakaszban van #pr-clock)
+    if (parts[0] === "proba" && document.getElementById("pr-clock")) { prTick(); timerId = setInterval(prTick, 1000); }
     buildStepToc();
     document.body.classList.toggle("has-stepbar", !!app.querySelector(".stepbar"));
     const tb0 = document.querySelector(".topbar"); if (tb0) { const so = /^#\/kereses/.test(location.hash); tb0.classList.toggle("search-open", so); const st0 = document.getElementById("searchToggle"); if (st0) st0.setAttribute("aria-expanded", String(so)); }
@@ -1930,14 +2088,56 @@
   });
   document.addEventListener("input", e => {
     const t = e.target;
-    if (t.dataset && t.dataset.draft) { drafts[t.dataset.draft] = t.value; if (t.value.trim()) unlockSolution(t.dataset.draft); }
+    if (t.dataset && t.dataset.prx) {
+      const e0 = proba[t.dataset.sor], x = XP[t.dataset.sor + "-" + t.dataset.prx]; if (!e0 || !x || !e0.finished) return;
+      const raw = String(t.value).trim(), ok = raw === "" || (/^\d+$/.test(raw) && Number(raw) <= x.p.pts);
+      if (ok) t.removeAttribute("aria-invalid"); else { t.setAttribute("aria-invalid", "true"); return; }
+      e0.scores = isObj(e0.scores) ? e0.scores : {};
+      if (raw === "") delete e0.scores[t.dataset.prx]; else e0.scores[t.dataset.prx] = Number(raw);
+      prSave();
+      const sm = document.getElementById("pr-sum"); if (sm) sm.textContent = prSumTxt(prScore(x.ex, e0));
+    }
+    else if (t.dataset && t.dataset.draft) { drafts[t.dataset.draft] = t.value; if (t.value.trim()) unlockSolution(t.dataset.draft); }
     else if (t.form && t.form.id === "reqfilter") { reqFilter[t.name] = t.value; applyReqFilter(); }
   });
   document.addEventListener("toggle", e => {
+    const ps = e.target.dataset && e.target.dataset.prsol;
+    if (ps && e.target.open && XP[ps]) { const bd = e.target.querySelector(".pr-solb"); if (bd && !bd.firstChild) bd.innerHTML = xSolHTML(XP[ps]); }
     if (e.target.classList && e.target.classList.contains("toc-mobile") && !matchMedia("(min-width: 900px)").matches) sidebarOpen = e.target.open;
   }, true);
   try { matchMedia("(min-width: 900px)").addEventListener("change", () => renderSidebar(lastSidebar[0], lastSidebar[1])); } catch (e) { /* régi böngésző */ }
 
+  // próbaérettségi gombjai
+  function prClick(b, act) {
+    const id = b.dataset.sor, ex = id ? prExam(id) : null, e0 = id ? proba[id] : null;
+    const conf = (kind, text) => { const c = document.getElementById("pr-c-" + kind); if (!c) return; if (text != null) c.querySelector(".pr-cx").textContent = text; c.hidden = false; const y = c.querySelector("button"); if (y) y.focus(); };
+    if (act === "pr-start") { if (!ex) return; proba[id] = { start: Date.now() }; prSave(); route(); }
+    else if (act === "pr-skip") {
+      const n = Number(b.dataset.n); if (!e0 || e0.finished || !prII(ex).some(t => t.n === n)) return;
+      e0.skip = n; prSave();
+      document.querySelectorAll('[data-act="pr-skip"]').forEach(c => { const on = Number(c.dataset.n) === n; c.classList.toggle("on", on); c.setAttribute("aria-pressed", String(on)); });
+      document.querySelectorAll("[data-prt]").forEach(a => { const on = Number(a.dataset.prt) === n; a.classList.toggle("pr-skipped", on); const tg = a.querySelector(".pr-skiptag"); if (tg) tg.hidden = !on; });
+      const m = document.getElementById("pr-skip-msg"); if (m) m.textContent = "Kihagyod: " + n + ". feladat.";
+      const fb = document.querySelector('[data-act="pr-fin"]'); if (fb) fb.disabled = false;
+      const fh = document.getElementById("pr-fin-h"); if (fh) fh.textContent = "Beadás után a hivatalos útmutató alapján pontozod magad.";
+    }
+    else if (act === "pr-fin") { if (e0 && e0.skip) conf("fin"); }
+    else if (act === "pr-again") conf("again");
+    else if (act === "pr-res") {
+      if (!e0 || !e0.finished) return;
+      const s = prScore(ex, e0);
+      if (!s.miss) { e0.result = s.got; prSave(); route(); return; }
+      conf("res", s.miss + " részfeladatnál nincs beírva pont; ezeket 0 pontnak számolom. Később a „Pontok javítása” gombbal pótolhatod.");
+    }
+    else if (act === "pr-cancel") {
+      const c = document.getElementById("pr-c-" + b.dataset.c); if (c) c.hidden = true;
+      const tr = document.querySelector('[data-act="pr-' + b.dataset.c + '"]'); if (tr) tr.focus();
+    }
+    else if (act === "pr-fin-do") { if (!e0 || !e0.skip) return; e0.finished = Date.now(); prSave(); route(); }
+    else if (act === "pr-res-do") { if (!e0 || !e0.finished) return; e0.result = prScore(ex, e0).got; prSave(); route(); }
+    else if (act === "pr-again-do") { if (!ex) return; delete proba[id]; prSave(); route(); }
+    else if (act === "pr-edit") { if (!e0) return; delete e0.result; prSave(); route(); }
+  }
   document.addEventListener("click", e => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -1960,6 +2160,8 @@
       const x = XP[b.dataset.x]; const box = b.closest(".xprow") && b.closest(".xprow").querySelector(".xsol"); if (!x || !box) return;
       const lad = box.querySelector(".xlad"); if (lad && !lad.firstChild) { lad.innerHTML = xLadderHTML(x); ERS.ladder.mount(lad, { id: "matek:x:" + x.key }); }
       box.hidden = !box.hidden; b.setAttribute("aria-expanded", String(!box.hidden)); b.textContent = box.hidden ? "Segítség és megoldás" : "Segítség elrejtése";
+    } else if (act && act.indexOf("pr-") === 0) {
+      prClick(b, act);
     } else if (act === "x-ok" || act === "x-bad") {
       const k = b.dataset.x; if (!XP[k]) return; xprob[k] = act === "x-ok" ? "ok" : "bad"; store.set("xprob", xprob);
       document.querySelectorAll('[data-xst="' + k + '"]').forEach(el => { el.textContent = xStateText(k); el.dataset.v = xprob[k]; });
@@ -2041,8 +2243,8 @@
     else if (act === "reset1") { const c = document.getElementById("reset2"); c.hidden = false; b.setAttribute("aria-expanded", "true"); const y = c.querySelector('[data-act="reset4"]'); if (y) y.focus(); }
     else if (act === "reset4") { document.getElementById("reset2").hidden = true; const r = document.querySelector('[data-act="reset1"]'); if (r) { r.setAttribute("aria-expanded", "false"); r.focus(); } }
     else if (act === "reset3") {
-      status = {}; steps = {}; lastStep = {}; prob = {}; cards = {}; run = null; lastLesson = null; review = null; ftab = {}; plan = null; xprob = {}; chs = {}; quick = {};
-      ["status", "steps", "laststep", "prob", "cards", "run", "lastlesson", "ftab", "plan", "xprob", "ch", "quick"].forEach(k => store.set(k, k === "run" || k === "lastlesson" || k === "plan" ? null : {}));
+      status = {}; steps = {}; lastStep = {}; prob = {}; cards = {}; run = null; lastLesson = null; review = null; ftab = {}; plan = null; xprob = {}; chs = {}; quick = {}; proba = {};
+      ["status", "steps", "laststep", "prob", "cards", "run", "lastlesson", "ftab", "plan", "xprob", "ch", "quick", "proba"].forEach(k => store.set(k, k === "run" || k === "lastlesson" || k === "plan" ? null : {}));
       flash = "Minden jelölés törölve. Tiszta lappal kezdhetsz."; route();
     }
     else if (act === "export-file") {
@@ -2080,6 +2282,7 @@
       const d = pendingImport; pendingImport = null;
       status = d.status; steps = d.steps; lastStep = d.laststep; prob = d.prob; cards = d.cards; lastLesson = d.lastlesson; run = null; review = null;
       ftab = d.ftab || {}; plan = d.plan || null; xprob = d.xprob || {}; chs = d.ch || {}; quick = d.quick || {}; store.set("ftab", ftab); store.set("plan", plan); store.set("xprob", xprob); store.set("ch", chs); store.set("quick", quick);
+      proba = d.proba || {}; store.set("proba", proba);
       store.set("status", status); store.set("steps", steps); store.set("laststep", lastStep); store.set("prob", prob); store.set("cards", cards); store.set("lastlesson", lastLesson); store.set("run", null);
       flash = "A haladás visszatöltve a mentésből."; route();
     }
@@ -2138,8 +2341,9 @@
     status = objGet("status"); steps = objGet("steps"); lastStep = objGet("laststep"); prob = objGet("prob"); cards = objGet("cards");
     ftab = objGet("ftab"); xprob = objGet("xprob"); chs = objGet("ch"); quick = objGet("quick");
     plan = store.get("plan", null); if (plan !== null && !planOk(plan)) plan = null;
+    proba = prClean(store.get("proba", {}));
     const ae = document.activeElement, typing = ae && ae.matches && ae.matches(typingSel);
-    if (!typing && ["", "haladas", "terv", "kepletek"].includes(curRoute)) route();
+    if (!typing && (["", "haladas", "terv", "kepletek"].includes(curRoute) || /^#\/proba\/?$/.test(location.hash))) route();
   });
   route();
   ERS.backup.reminder();
