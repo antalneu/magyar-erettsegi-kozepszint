@@ -217,7 +217,7 @@ summary::after{transition:transform .32s var(--ease)}
     <p id="lead">Három tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
   </header>
   <div class="subjects rv" id="subjects"></div>
-  <section class="split" aria-labelledby="kth" id="terv"><div class="split-l"><h2 id="kth">Közös terv</h2><p>A napi időd a kiválasztott tárgyak között, a hátralévő leckék és a vizsgáig hátralévő napok arányában. Alatta az esedékes kártyák mindhárom tárgyból, és a közös ismétlés.</p></div><div class="split-r" id="ers-plan"><p class="app-note">A közös terv része nem töltődött be. Frissítsd az oldalt.</p></div></section>
+  <section class="split" aria-labelledby="kth" id="terv"><div class="split-l"><h2 id="kth">Közös terv</h2><p>A napi időd a kiválasztott tárgyak között, a hátralévő leckék és a vizsgáig hátralévő napok arányában. Alatta a tárgyak mai terve, és az Ismétlés: témakörönként összegyűjtött hivatalos feladatok PDF-ben.</p></div><div class="split-r" id="ers-plan"><p class="app-note">A közös terv része nem töltődött be. Frissítsd az oldalt.</p></div></section>
   <section class="split" aria-labelledby="aph" id="app"><div class="split-l"><h2 id="aph">Telepítsd a telefonodra</h2><p>Ikon a kezdőképernyőn, és internet nélkül is működik: a leckék, a szóbeli tételek, a gyakorlás és a haladásod mind elérhető offline.</p></div><div class="split-r">
     <dl class="spec" id="app-status"></dl>
     <div class="app-act" id="app-act"></div>
@@ -227,7 +227,7 @@ summary::after{transition:transform .32s var(--ease)}
   </div></section>
   <section class="split" aria-labelledby="exh"><div class="split-l"><h2 id="exh">Vizsgák</h2><p>A 2026/2027. tanév rendje szerinti időpontok.</p></div><div class="split-r"><dl class="spec" id="exams"></dl></div></section>
   <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindhárom tantárgy haladása ebben a böngészőben tárolódik. Lent egyetlen fájlba mentheted mindet.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
-  <section class="split" aria-labelledby="bkh" id="mentes"><div class="split-l"><h2 id="bkh">Mentés és visszaállítás</h2><p>Egy mentőfájl mindhárom tantárgy haladásával, az ismétlési ütemezéssel és a beállításokkal. Másik böngészőben vagy eszközön innen töltheted vissza.</p></div><div class="split-r"><div id="ers-bk"><p class="app-note">A mentéshez szükséges rész nem töltődött be. Frissítsd az oldalt; internet nélkül a tantárgyak Haladás oldalán is menthetsz.</p></div></div></section>
+  <section class="split" aria-labelledby="bkh" id="mentes"><div class="split-l"><h2 id="bkh">Mentés és visszaállítás</h2><p>Egy mentőfájl mindhárom tantárgy haladásával, a próbaérettségik eredményeivel és a beállításokkal. Másik böngészőben vagy eszközön innen töltheted vissza.</p></div><div class="split-r"><div id="ers-bk"><p class="app-note">A mentéshez szükséges rész nem töltődött be. Frissítsd az oldalt; internet nélkül a tantárgyak Haladás oldalán is menthetsz.</p></div></div></section>
   <section class="split" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">
     <details><summary>Hogyan váltok a tantárgyak között?</summary><p>A tantárgyak kezdőlapján fent található kapcsolóval, a menüben vagy a láblécben a többi tantárgy linkjével. A fejléc „érettségi” feliratára kattintva visszajutsz ide.</p></details>
     <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben. Másik eszközre a fenti „Mentés és visszaállítás” résszel viheted át: egy fájl mindhárom tantárgyat tartalmazza. Felhős szinkron nincs, mert az oldal fiók és szerver nélkül működik; a fájlt te tárolod, ahol szeretnéd.</p></details>
@@ -286,7 +286,7 @@ summary::after{transition:transform .32s var(--ease)}
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
   /* közös mentés és visszaállítás (ERS.backup): letöltés, ellenőrzött visszatöltés tantárgyanként, emlékeztető */
   if (window.ERS && ERS.backup) { ERS.backup.panel(document.getElementById('ers-bk')); ERS.backup.reminder(); }
-  /* közös terv (ERS.onboard): beágyazott űrlap első alkalommal, utána a mai idő tárgyanként, az esedékes kártyák és a közös ismétlés */
+  /* közös terv (ERS.onboard): beágyazott űrlap első alkalommal, utána a mai idő tárgyanként és a közös Ismétlés (feladatgyűjtő) linkje */
   function renderPlan(edit, focus) {
     var el = document.getElementById('ers-plan'); if (!el || !window.ERS || !ERS.onboard) return;
     var p = ERS.profile.get(), E = window.ERS;
@@ -303,15 +303,14 @@ summary::after{transition:transform .32s var(--ease)}
       if (focus) { var i = f.querySelector('input'); if (i) i.focus(); }
       return;
     }
-    var sp = E.onboard.split(p) || {}, today = E.util.today(), items = [];
+    var sp = E.onboard.split(p) || {};
     var rows = p.subjects.map(function (k) {
-      var s = subj.filter(function (x) { return x.k === k; })[0], st = E.subjects[k].readCards(null), od = 0, du = 0;
-      Object.keys(st).forEach(function (id) { var v = st[id], d = E.util.diffDays(v.dueDay, today); if (d < 0) od++; else if (d === 0) du++; items.push({ due: v.dueDay, box: v.box }); });
-      return '<div><dt>' + esc(s.d.short) + '</dt><dd>Ma kb. <b>' + (sp[k] || 0) + ' perc</b> · ' + (od + du ? (od + du) + ' esedékes kártya' + (od ? ' (ebből ' + od + ' lejárt)' : '') : 'nincs esedékes kártya') + (s.last ? '<br><span class="app-note" style="margin:0">Folytasd: ' + esc(s.last) + '</span>' : '') + '</dd><dd class="sp"><a href="' + esc(s.d.href) + '">Mai terv</a></dd></div>';
+      var s = subj.filter(function (x) { return x.k === k; })[0];
+      return '<div><dt>' + esc(s.d.short) + '</dt><dd>Ma kb. <b>' + (sp[k] || 0) + ' perc</b> · <a href="ismetles.html?s=' + k + '">ismétlő feladatsor</a>' + (s.last ? '<br><span class="app-note" style="margin:0">Folytasd: ' + esc(s.last) + '</span>' : '') + '</dd><dd class="sp"><a href="' + esc(s.d.href) + '">Mai terv</a></dd></div>';
     }).join('');
-    el.innerHTML = '<dl class="spec">' + rows + '</dl>' + E.srs.panelHTML(E.srs.overview(items, today), { label: 'Az ismétlés állása a kiválasztott tárgyakban' }) +
+    el.innerHTML = '<dl class="spec">' + rows + '</dl>' +
       '<p class="app-note">Napi ' + p.dailyMin + ' perc, heti ' + p.days + ' nap. A napi idő a hátralévő leckék és a vizsgáig hátralévő napok szerint oszlik meg; ahogy haladsz, változik.</p>' +
-      '<div class="app-act"><a class="btn" href="ismetles.html">Közös ismétlés</a><button type="button" class="btn alt" id="pt-edit">Módosítom</button></div>';
+      '<div class="app-act"><a class="btn" href="ismetles.html">Ismétlés: feladatsor PDF-ben</a><button type="button" class="btn alt" id="pt-edit">Módosítom</button></div>';
     document.getElementById('pt-edit').onclick = function () { renderPlan(true, true); };
     if (focus) { var a = el.querySelector('.app-act a'); if (a) a.focus(); }
   }

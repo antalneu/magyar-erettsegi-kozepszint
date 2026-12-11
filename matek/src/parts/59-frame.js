@@ -37,6 +37,8 @@
   if (fl) fl.innerHTML = '<a href="' + esc(home) + '">Minden tantárgy</a>' + others.map(function (s) { return '<a href="' + esc(s.href) + '">' + esc(s.title) + "</a>"; }).join("");
 
   // teljes képernyős menü és alsó sáv
+  // az Ismétlés a közös oldalon a témakörönkénti feladatgyűjtő (hivatalos feladatok PDF-ben)
+  var RVH = window.__SITE__ && window.__SITE__.review ? window.__SITE__.review + "?s=e" : "";
   var NAVG = [
     ["Tanulás", [["", "Kezdőlap"], ["temak", "Tananyag"], ["gyakorlas", "Gyakorlás"], ["ismetles", "Ismétlés"], ["erettsegi", "Érettségi feladatok"], ["proba", "Próbaérettségi"], ["szobeli", "Szóbeli tételek"]]],
     ["Saját", [["terv", "Tanulási terv"], ["haladas", "Haladás"]]],
@@ -46,7 +48,7 @@
   var dr = $("#drawer"), mb = $("#menubtn"), bn = $("#bottomnav");
   if (dr) dr.querySelector(".panel").innerHTML = '<div class="dr-head"><span class="dr-k">Matematika · emelt szint</span><button type="button" class="iconbtn" data-shell="close" aria-label="Menü bezárása">' + SV("close") + "</button></div>" +
     '<nav class="nav" aria-label="Fő navigáció">' + NAVG.map(function (g) {
-      return '<div class="navgroup" aria-hidden="true">' + esc(g[0]) + "</div><ul>" + g[1].map(function (n) { return '<li><a href="#/' + n[0] + '" data-k="' + n[0] + '">' + esc(n[1]) + "</a></li>"; }).join("") + "</ul>";
+      return '<div class="navgroup" aria-hidden="true">' + esc(g[0]) + "</div><ul>" + g[1].map(function (n) { return '<li><a href="' + (n[0] === "ismetles" && RVH ? esc(RVH) : "#/" + n[0]) + '" data-k="' + n[0] + '">' + esc(n[1]) + "</a></li>"; }).join("") + "</ul>";
     }).join("") + "</nav>" +
     '<a class="dr-x dr-home" href="' + esc(home) + '"><span class="dr-xk">érettségi</span><span class="dr-xt">Minden tantárgy</span><span class="dr-xa" aria-hidden="true">' + SV("grid") + "</span></a>" +
     others.map(function (x) { return '<a class="dr-x" href="' + esc(x.href) + '"><span class="dr-xk">Másik tantárgy</span><span class="dr-xt">' + esc(x.title) + '</span><span class="dr-xa" aria-hidden="true">' + SV("arrow") + "</span></a>"; }).join("");
@@ -63,7 +65,7 @@
   }
   function mark(a, on) { if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }
   function sync() {
-    var k = curKey(), kb = k === "ismetles" ? "gyakorlas" : k;
+    var k = curKey(), kb = k === "ismetles" ? "gyakorlas" : k;   // a régi #/ismetles cím (átirányító oldal) a Gyakorláshoz tartozik
     $$(".topnav a").forEach(function (a) { mark(a, a.getAttribute("data-k") === k); });
     $$(".drawer .nav a").forEach(function (a) { mark(a, a.getAttribute("data-k") === k); });
     var inMain = BOTTOM.some(function (n) { return n[0] === kb; });

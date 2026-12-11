@@ -692,11 +692,6 @@ html:has(.lsnav){scroll-padding-top:calc(var(--top) + 64px)}
 .modal h2{margin:0 0 8px;font-size:1.25rem}
 
 /* ===== Gyakorlás ===== */
-.flash{min-height:240px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:1.25rem;font-weight:550;letter-spacing:-.02em;padding:28px;line-height:1.4}
-.flash .back{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:1.0625rem;font-weight:400;width:100%;color:var(--ink2);letter-spacing:-.012em}
-.boxes{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;text-align:center;background:var(--line);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
-.boxes div{background:var(--card);padding:10px 2px;font-size:.75rem;color:var(--muted)}
-.boxes b{display:block;font-size:1.25rem;font-weight:620;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .toast{position:fixed;left:50%;bottom:calc(20px + var(--bottombar) + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:var(--pill);z-index:90;max-width:min(92vw,520px);font-size:.9063rem;box-shadow:var(--shadow-pop);animation:toast .3s var(--ease)}
 @keyframes toast{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
 .toast[hidden]{display:none}
@@ -1229,10 +1224,6 @@ main:has(.lesson-grid)>.crumbs{max-width:var(--text)}
 .odg{background:var(--sunk);border:0;border-radius:var(--r-l)}
 .oty,.omc,.oflow .ofn,.mh-n{background:var(--ink);color:var(--bg);font-weight:400}
 .oflow>li,.omb>li,.opairs li{background:var(--bg)}
-.flash{font:400 1.375rem/1.35 var(--sans);letter-spacing:-.01em}
-.boxes{border:0;background:var(--line);border-radius:var(--r-m)}
-.boxes div{background:var(--sunk)}
-.boxes b,.countdown,.stats dd{font-family:var(--sans);font-weight:400}
 .timer .clock{font:300 clamp(3.5rem,2rem + 6vw,6rem)/1 var(--sans);letter-spacing:-.04em}
 .era::before{border:1px solid var(--ink);width:9px;height:9px}
 .era h2{font-size:1.375rem}
@@ -1364,7 +1355,6 @@ main:has(.lx){max-width:1080px}
 .lx-rc.open{background:var(--card);border-color:var(--line)}
 .lx-rc-a{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .lx-rc-a .btn{min-height:44px}
-.lx-rc-s{font-size:.75rem;color:var(--muted);margin-left:auto}
 .lx-note{font-size:.875rem;color:var(--muted);margin:6px 0 0;max-width:36rem}
 
 /* --- idővonal (függőleges) és arányos sáv --- */

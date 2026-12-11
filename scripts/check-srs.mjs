@@ -1,6 +1,6 @@
-// Közös ütemező (ERS.srs) és közös mentés (ERS.backup) a közös oldalon: mindhárom tantárgy kártyaértékelése (három gomb,
-// régi tárolási formátum), áttekintő doboz, Haladás-panel, kezdőoldal-panel, mentés letöltése, sérült fájl elutasítása,
-// visszatöltés tantárgyanként, emlékeztető, másik fül írásának megőrzése.
+// Közös mentés (ERS.backup) és szinkron a közös oldalon: Haladás-panel mindhárom tantárgyban, kezdőoldal-panel, mentés letöltése
+// (a régi, már nem használt kártyaadattal együtt), sérült fájl elutasítása, visszatöltés tantárgyanként, emlékeztető,
+// másik fül írásának megőrzése.
 // Használat: node scripts/build-combined.mjs && node scripts/check-srs.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,48 +18,29 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'OK  ' : 'HIBA') + ' ' + 
   const base = `http://localhost:${srv.address().port}/`;
   const b = await chromium.launch(); const ctx = await b.newContext({ acceptDownloads: true }); const p = await ctx.newPage(); const errs = [];
   p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/favicon|service worker|sw\.js/i.test(m.text())) errs.push(m.text()); });
-  // --- töri: új kártyák, három gomb, ütemezés
-  await p.goto(base + 'tori/index.html#/gyakorlas/kartyak');
-  await p.waitForSelector('#k-new');
-  ok(await p.$('.ers-srs') !== null, 'töri: áttekintő doboz a kártyaoldalon');
-  ok(/45 nap/.test(await p.textContent('main .lead')), 'töri: a magyarázat az új időközöket írja');
-  await p.click('#k-new'); await p.click('#k-show');
-  ok(await p.$$eval('#k-btns button', bs => bs.map(b => b.textContent).join('|')) === 'Nem tudtam|Bizonytalan|Tudtam', 'töri: három értékelőgomb');
-  await p.click('#k-yes');
-  let st = await p.textContent('#k-st'); ok(/1\. doboz, holnap jön újra/.test(st), 'töri: Tudtam → 1. doboz, holnap (' + st + ')');
-  await p.click('#k-show'); await p.click('#k-no');
-  st = await p.textContent('#k-st'); ok(/a kör végén még egyszer előjön/.test(st), 'töri: Nem tudtam → a kör végén újra (' + st + ')');
-  const lt = await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.leitner')));
-  ok(Object.values(lt).every(v => v.box >= 1 && v.box <= 5 && /^\d{4}-\d{2}-\d{2}$/.test(v.due)), 'töri: tárolási formátum változatlan (box + ISO nap)');
-  ok(!!(await p.evaluate(() => localStorage.getItem('erettsegi:mod:t'))), 'töri: módosítási időbélyeg (erettsegi:mod:t)');
-  // --- töri Haladás: közös mentőpanel
-  await p.goto(base + 'tori/index.html#/haladas'); await p.waitForSelector('#ers-bk .ers-bk');
-  ok(true, 'töri: közös mentőpanel a Haladás oldalon');
-  // --- magyar: kártyák
-  await p.goto(base + 'magyar/index.html#/gyakorlas/kartyak'); await p.waitForSelector('[data-act="cardflip"]');
-  ok(await p.$('.ers-srs') !== null, 'magyar: áttekintő doboz');
-  await p.click('[data-act="cardflip"]');
-  ok(await p.$$eval('[data-act="cardans"]', bs => bs.map(b => b.textContent).join('|')) === 'Nem tudtam|Bizonytalan|Tudtam', 'magyar: három értékelőgomb');
-  await p.click('[data-act="cardans"][data-v="2"]');
-  st = await p.textContent('main p[role="status"]'); ok(/1\. doboz, holnap jön újra/.test(st), 'magyar: Tudtam → 1. doboz, holnap (' + st + ')');
-  const ms = await p.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')).cards);
-  ok(Object.values(ms).every(v => v.box >= 1 && v.box <= 5 && typeof v.due === 'number'), 'magyar: tárolási formátum változatlan (box + ms)');
-  await p.goto(base + 'magyar/index.html#/haladas'); await p.waitForSelector('#ers-bk .ers-bk'); ok(true, 'magyar: közös mentőpanel');
-  // --- matek: ismétlés
-  await p.goto(base + 'matek/index.html#/ismetles'); await p.waitForSelector('main h1');
-  ok(await p.$('.ers-srs') !== null, 'matek: áttekintő doboz');
-  const sa = await p.$('[data-act="show-answer"]');
-  if (sa) { await sa.click(); await p.waitForSelector('[data-act="grade"]'); const lbl = await p.$$eval('[data-act="grade"]', bs => bs.map(b => b.textContent.trim()).join('|')); ok(/Bizonytalan \(holnap\)/.test(lbl) && /Tudtam \(holnap\)/.test(lbl), 'matek: értékelőgombok előnézettel (' + lbl + ')');
-    await p.click('[data-act="grade"][data-g="2"]'); await p.waitForTimeout(200);
-    const ec = await p.evaluate(() => JSON.parse(localStorage.getItem('emm.cards'))); ok(Object.values(ec).some(v => v.box === 1 && typeof v.due === 'number'), 'matek: kártya mentve (box 1, ms)'); }
-  else ok(false, 'matek: nincs ismételhető kártya');
-  await p.goto(base + 'matek/index.html#/haladas'); await p.waitForSelector('#ers-bk .ers-bk'); ok(true, 'matek: közös mentőpanel');
+  // kiinduló állapot: haladás mindhárom tárgyban + a régi kártyás ismétlés adata (a felület már nem használja, de megmarad)
+  await p.goto(base + 'index.html');
+  await p.evaluate(() => {
+    localStorage.clear();
+    localStorage.setItem('tortkozep.v1.leitner', JSON.stringify({ 'f:demokracia': { box: 3, due: '2026-12-20' } }));
+    localStorage.setItem('tortkozep.v1.official', JSON.stringify({ 'K2011-01': { status: 'ok', ts: 1 } }));
+    localStorage.setItem('mner1:state', JSON.stringify({ v: 1, cards: { 'regi:k0': { box: 4, due: 1700000000000 } }, lessons: {}, official: { '24maj-I-sz-01': 'ok' } }));
+    localStorage.setItem('emm.cards', JSON.stringify({ 'halmazok:0': { box: 2, due: 1 } }));
+    localStorage.setItem('emm.xprob', JSON.stringify({ '24maj-1a': 'ok' }));
+  });
+  for (const [s, u] of [['töri', 'tori'], ['magyar', 'magyar'], ['matek', 'matek']]) {
+    await p.goto(base + u + '/index.html#/haladas'); await p.waitForSelector('#ers-bk .ers-bk');
+    ok(true, s + ': közös mentőpanel a Haladás oldalon');
+  }
+  const kept = await p.evaluate(() => [localStorage.getItem('tortkozep.v1.leitner'), JSON.stringify(JSON.parse(localStorage.getItem('mner1:state')).cards), localStorage.getItem('emm.cards')]);
+  ok(kept[0].includes('f:demokracia') && kept[1].includes('regi:k0') && kept[2].includes('halmazok:0'), 'a régi kártyaadat a tantárgyak megnyitása után is megvan');
   // --- kezdőoldal: mentés letöltése, majd visszatöltés tiszta böngészőben
   await p.goto(base + 'index.html'); await p.waitForSelector('#ers-bk .ers-bk');
   const [dl] = await Promise.all([p.waitForEvent('download'), p.click('[data-bk="save"]')]);
   const file = path.join(TMP, 'mentes-teszt.json'); await dl.saveAs(file);
   const j = JSON.parse(fs.readFileSync(file, 'utf8'));
-  ok(j.app === 'erettsegi' && j.keys['tortkozep.v1.leitner'] && j.keys['mner1:state'] && j.keys['emm.cards'], 'mentőfájl: mindhárom tantárgy ütemezése benne (' + dl.suggestedFilename() + ')');
+  ok(j.app === 'erettsegi' && j.keys['tortkozep.v1.official'] && j.keys['mner1:state'] && j.keys['emm.xprob'], 'mentőfájl: mindhárom tantárgy adata benne (' + dl.suggestedFilename() + ')');
+  ok(j.keys['tortkozep.v1.leitner'] && j.keys['emm.cards'] && /regi:k0/.test(j.keys['mner1:state']), 'mentőfájl: a régi kártyaadat is megmarad benne');
   await p.waitForSelector('.ers-note.ok'); ok(true, 'mentés: állapotüzenet');
   // sérült fájl
   const bad = JSON.parse(JSON.stringify(j)); bad.keys['emm.cards'] = '{}';
@@ -73,17 +54,19 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'OK  ' : 'HIBA') + ' ' + 
   await p2.setInputFiles('[data-bk="file"]', file); await p2.waitForSelector('dialog.ers-dlg');
   ok((await p2.$$('dialog.ers-dlg fieldset')).length === 4, 'visszatöltés: tantárgyanként választható (3 + közös)');
   await p2.click('dialog.ers-dlg button[value="go"]'); await p2.waitForLoadState('load'); await p2.waitForTimeout(1200);
-  const back = await p2.evaluate(() => ({ t: localStorage.getItem('tortkozep.v1.leitner'), m: localStorage.getItem('mner1:state'), e: localStorage.getItem('emm.cards') }));
-  ok(back.t === j.keys['tortkozep.v1.leitner'] && back.m === j.keys['mner1:state'] && back.e === j.keys['emm.cards'], 'visszatöltés: mindhárom tantárgy bájtra egyezik');
+  const back = await p2.evaluate(() => ({ t: localStorage.getItem('tortkozep.v1.official'), l: localStorage.getItem('tortkozep.v1.leitner'), m: localStorage.getItem('mner1:state'), e: localStorage.getItem('emm.xprob'), c: localStorage.getItem('emm.cards') }));
+  ok(back.t === j.keys['tortkozep.v1.official'] && back.m === j.keys['mner1:state'] && back.e === j.keys['emm.xprob'] && back.l === j.keys['tortkozep.v1.leitner'] && back.c === j.keys['emm.cards'], 'visszatöltés: mindhárom tantárgy bájtra egyezik (a régi kártyaadattal együtt)');
   // emlékeztető: 8 napja nem mentett, de azóta tanult
   await p2.evaluate(() => { localStorage.setItem('erettsegi:lastbackup', String(Date.now() - 8 * 864e5)); localStorage.setItem('erettsegi:mod:t', String(Date.now())); });
   await p2.goto(base + 'tori/index.html#/'); await p2.waitForSelector('#ers-remind').then(() => ok(true, 'emlékeztető: 7 nap után megjelenik'), () => ok(false, 'emlékeztető nem jelent meg'));
   await p2.click('#ers-remind [data-r="later"]'); ok(await p2.$('#ers-remind') === null, 'emlékeztető: „Később” elrejti');
   // szinkron: másik fül írása után a töri nem írja felül
-  const p3 = await p2ctx.newPage(); await p3.goto(base + 'tori/index.html#/gyakorlas/kartyak'); await p3.waitForSelector('#k-new');
-  await p2.evaluate(() => { const o = JSON.parse(localStorage.getItem('tortkozep.v1.leitner')); o['f:KULSO-TESZT'] = { box: 3, due: '2030-01-01' }; localStorage.setItem('tortkozep.v1.leitner', JSON.stringify(o)); });
-  await p3.waitForTimeout(300); await p3.click('#k-new'); await p3.click('#k-show'); await p3.click('#k-yes');
-  ok(await p3.evaluate(() => !!JSON.parse(localStorage.getItem('tortkozep.v1.leitner'))['f:KULSO-TESZT']), 'szinkron: a másik fül írása megmaradt');
+  const p3 = await p2ctx.newPage(); p3.on('pageerror', e => errs.push(e.message));
+  await p3.goto(base + 'tori/index.html#/erettsegi/K2011-02'); await p3.waitForSelector('main [data-st="ok"]');
+  await p2.evaluate(() => { const o = JSON.parse(localStorage.getItem('tortkozep.v1.official')); o['KULSO-TESZT'] = { status: 'bad', ts: 2 }; localStorage.setItem('tortkozep.v1.official', JSON.stringify(o)); });
+  await p3.waitForTimeout(300); await p3.click('main [data-st="ok"]'); await p3.waitForTimeout(200);
+  const off = await p3.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.official')));
+  ok(!!off['KULSO-TESZT'] && off['K2011-02'] && off['K2011-02'].status === 'ok', 'szinkron: a másik fül írása megmaradt, a saját jelölés is bekerült');
   console.log(errs.length ? 'JS-HIBÁK:\n' + errs.join('\n') : 'nincs JS-hiba');
   if (errs.length) fails++;
   await b.close(); srv.close(); process.exit(fails ? 1 : 0);

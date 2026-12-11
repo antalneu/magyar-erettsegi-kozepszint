@@ -33,7 +33,6 @@ th,
 .stepper a[aria-current="step"],
 .step-of,
 .res,
-.rc-front,
 .v-ctrl output,
 .v-big,
 .v-cos-t,
@@ -371,7 +370,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-sh
 .filters{border-bottom:0}
 
 /* --- felületek: fehér kártya hajszálvonallal, finom árnyékkal --- */
-.feature,.reqs,.viz,.solution,.ex-task,.fblock,.choose-list > li,.mcard,.suggest-list > li,.legend,.intoc,details.sec,.review-card,.stat,.path-cards > li,.countdown,.plan-weeks .pw details,.card .face,.lesson-page > .lesson-grid > .lesson-main > .lesson-meta,.empty{background:var(--card);border:1px solid var(--u-line);border-radius:var(--r-l);box-shadow:var(--u-shadow-1)}
+.feature,.reqs,.viz,.solution,.ex-task,.fblock,.choose-list > li,.mcard,.suggest-list > li,.legend,.intoc,details.sec,.stat,.path-cards > li,.countdown,.plan-weeks .pw details,.card .face,.lesson-page > .lesson-grid > .lesson-main > .lesson-meta,.empty{background:var(--card);border:1px solid var(--u-line);border-radius:var(--r-l);box-shadow:var(--u-shadow-1)}
 .feature{border-left-width:1px;padding:22px 24px;gap:.6rem}
 .feature.continue{border-left-width:1px}
 .feature h2{font-size:1.125rem}
@@ -379,8 +378,8 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-sh
 .card .k{font-size:.75rem;letter-spacing:.07em;text-transform:uppercase}
 .empty{border-style:solid}
 .plan-weeks .pw.current details{border-color:var(--u-line-3);border-left-width:1px;box-shadow:var(--u-shadow-2)}
-.review-card{border-radius:var(--r-l)}
-.rc-back{border-top-color:var(--line)}
+
+
 .stat b{font-weight:400;font-size:2rem;letter-spacing:-.02em}
 details.sec{padding:0 18px}
 details.sec > summary{min-height:48px;align-items:center;padding:.6rem 0}

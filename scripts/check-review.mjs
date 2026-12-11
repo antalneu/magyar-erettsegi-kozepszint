@@ -1,10 +1,14 @@
-// A közös Ismétlés (ismetles.html), az eligazítás (Közös terv) és a PDF-feladatsor próbája a közös oldalon, 1280 és 390 px-en:
-// - állapottábla tárgyanként (lejárt / ma / 1–3 nap / gyenge), a kártyák a tantárgyak saját tárolási formátumában íródnak vissza
-//   (töri: ISO-nap, magyar és matek: ms), a lejártak jönnek előbb, a tárgyak keverve;
-// - a tantárgyi oldalak a közös ismétlés után is hibátlanul olvassák az állapotot (nincs .hibas kulcs);
-// - feladatsor-összeállító: témakör- és részszűrő, „csak még nem megoldott” szűrő, kiegyensúlyozott tárgyankénti elosztás;
-// - PDF: szerkezet (fejléc, xref, trailer, oldalszám), metaadat (cím, nyelv), oldalanként egy kép;
-// - eligazítás: a portálon megadott napi idő szétosztva, a tárgyak egyszer átveszik (töri napi perc és heti cél, magyar heti napok, matek terv);
+// A közös Ismétlés (ismetles.html: témakörök → hivatalos feladatok → PDF), a régi kártyás címek és az eligazítás próbája
+// a közös oldalon, 1280 és 390 px-en:
+// - feladatfájlok: minden feladatnak van képe, forrása, útmutató-adata és online címe;
+// - nincs kártyás ismétlés: nincs kártyafájl, az oldalon nincs „esedékes / doboz / kártya”; a régi kártyaadat a tárolóban
+//   érintetlen marad (a mentés része);
+// - tárgy- és témakörválasztás (Mind / Egyik sem, számláló), ?s= és ?t= előválasztás, darabszám, rész- és „csak még meg nem
+//   oldott” szűrő, témakörönként arányos válogatás, csoportosítás témakörönként (fejlécben darab és pont), Kiveszem, Újrasorsolás;
+// - PDF (a letöltés elfogásával): fejléc, xref, oldalszám, metaadat, /Outlines a témakörökkel és a feladatokkal, /Annots URI- és
+//   GoTo-linkekkel; a könyvjelzők és a tartalomjegyzék ugyanarra az oldalra visznek; a megoldókulcs feladatonként sort ad;
+// - a tantárgyak régi kártyás címei (#/gyakorlas/kartyak, matek #/ismetles) átirányító oldalt adnak a közös Ismétlésre mutató linkkel;
+// - eligazítás: a portálon megadott napi idő szétosztva, a tárgyak egyszer átveszik;
 // - nincs vízszintes görgetés, nincs JS-hiba.
 // Használat: node scripts/build-combined.mjs && node scripts/check-review.mjs
 import fs from 'node:fs';
@@ -28,20 +32,34 @@ let fails = 0; const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if
 const base = `http://localhost:${srv.address().port}/`;
 const rvFiles = fs.readdirSync(path.join(SITE, 'review'));
 const rd = n => JSON.parse(fs.readFileSync(path.join(SITE, 'review', rvFiles.find(f => f.startsWith(n + '.'))), 'utf8'));
-const C = { t: rd('cards-t'), e: rd('cards-e'), m: rd('cards-m') }, T = { t: rd('tasks-t'), e: rd('tasks-e'), m: rd('tasks-m') };
+ok(!rvFiles.some(f => f.startsWith('cards-')), 'nincs kártyafájl a review/ mappában (' + rvFiles.join(', ') + ')');
+const T = { t: rd('tasks-t'), e: rd('tasks-e'), m: rd('tasks-m') };
 for (const s of ['m', 't', 'e']) {
-  const ids = C[s].cards.map(c => c.id);
-  ok(ids.length > 100 && new Set(ids).size === ids.length && C[s].cards.every(c => c.q && c.a && c.t), `kártyafájl (${s}): ${ids.length} egyedi, kitöltött kártya témakörrel`);
-  ok(T[s].tasks.length > 40 && T[s].tasks.every(t => t.imgs.length && t.fl && t.fl.pdf && t.setLabel && t.href), `feladatfájl (${s}): ${T[s].tasks.length} hivatalos feladat képpel és forrással`);
+  ok(T[s].tasks.length > 40 && T[s].tasks.every(t => t.imgs.length && t.fl && t.fl.pdf && t.ut && t.setLabel && t.href && t.points > 0), `feladatfájl (${s}): ${T[s].tasks.length} hivatalos feladat képpel, forrással, útmutatóval`);
 }
-const iso = d => { const x = new Date(); x.setDate(x.getDate() + d); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
-const ms = d => { const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() + d); return x.getTime(); };
-// kiinduló állapot: töri 3 lejárt + 2 mai + 1 későbbi, matek 2 lejárt + 2 mai, magyar 3 lejárt (3 napja) + egy elkezdett lecke
-const lt = {}; C.t.cards.slice(0, 6).forEach((c, i) => { lt[c.id] = { box: i < 2 ? 1 : 3, due: iso(i < 3 ? -2 : i < 5 ? 0 : 2) }; });
-const ec = {}; C.e.cards.slice(0, 4).forEach((c, i) => { ec[c.id] = { box: 2, due: ms(i < 2 ? -1 : 0) }; });
-const mc = {}; C.m.cards.slice(0, 3).forEach(c => { mc[c.id] = { box: 1, due: ms(-3) }; });
-const mLesson = C.m.cards.find(c => c.k !== 'kerdes' && !mc[c.id]).l[0];
-const seed = { lt, ec, mc, mLesson };
+const topicsOf = t => t.topics && t.topics.length ? t.topics : t.topic ? [t.topic] : [];
+const pool = (s, tp) => T[s].tasks.filter(t => topicsOf(t).includes(tp));
+// két jól feltöltött témakör két tárgyból (az arányos válogatáshoz)
+const big = s => Object.keys(T[s].topics).map(tp => [tp, pool(s, tp).length]).sort((a, b) => b[1] - a[1])[0][0];
+const TM = big('m'), TT = big('t');
+const OLD = { 'tortkozep.v1.leitner': JSON.stringify({ 'f:demokracia': { box: 3, due: '2026-12-20' } }), 'emm.cards': JSON.stringify({ 'halmazok:0': { box: 2, due: 1 } }) };
+const MSTATE = JSON.stringify({ v: 1, cards: { 'regi:k0': { box: 4, due: 1700000000000 } }, lessons: {}, official: {} });
+const NOCARD = /esedékes|doboz|ismétlőkártya|kártyá(k|t|ból)|Leitner/i;
+
+/* --- PDF-elemzés: objektumok, oldalak, linkek, könyvjelzők --- */
+function parsePdf(buf) {
+  const s = buf.toString('latin1'), obj = {};
+  for (const m of s.matchAll(/(\d+) 0 obj\n?([\s\S]*?)endobj/g)) obj[+m[1]] = m[2];
+  const kids = [...(/\/Type \/Pages \/Count \d+ \/Kids \[([^\]]*)\]/.exec(s) || ['', ''])[1].matchAll(/(\d+) 0 R/g)].map(m => +m[1]);
+  const pageNo = id => kids.indexOf(id) + 1;
+  const dec = hex => hex.startsWith('FEFF') ? Buffer.from(hex.slice(4), 'hex').swap16().toString('utf16le') : '';
+  const pages = kids.map(id => {
+    const a = (/\/Annots \[([^\]]*)\]/.exec(obj[id]) || ['', ''])[1];
+    return [...a.matchAll(/(\d+) 0 R/g)].map(m => obj[+m[1]]).map(o => ({ uri: (/\/URI \(([^)]*)\)/.exec(o) || [])[1] || null, dest: /\/Dest \[(\d+) 0 R/.test(o) ? pageNo(+/\/Dest \[(\d+) 0 R/.exec(o)[1]) : null }));
+  });
+  const outline = Object.values(obj).filter(o => /\/Title </.test(o) && /\/Parent /.test(o)).map(o => ({ title: dec(/\/Title <([0-9A-Fa-f]+)>/.exec(o)[1]), page: /\/Dest \[(\d+) 0 R/.test(o) ? pageNo(+/\/Dest \[(\d+) 0 R/.exec(o)[1]) : 0 }));
+  return { s, kids, pages, outline, dec };
+}
 
 const b = await chromium.launch();
 try {
@@ -51,98 +69,104 @@ try {
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
     await p.goto(base + 'index.html');
-    await p.evaluate(({ lt, ec, mc, mLesson }) => {
+    await p.evaluate(({ OLD, MSTATE }) => {
       localStorage.clear();
-      localStorage.setItem('tortkozep.v1.leitner', JSON.stringify(lt));
-      localStorage.setItem('emm.cards', JSON.stringify(ec));
-      localStorage.setItem('mner1:state', JSON.stringify({ v: 1, cards: mc, lessons: { [mLesson]: { st: 't', steps: [1] } }, official: {} }));
+      Object.keys(OLD).forEach(k => localStorage.setItem(k, OLD[k]));
+      localStorage.setItem('mner1:state', MSTATE);
       localStorage.setItem('erettsegi:lastbackup', String(Date.now()));
-    }, seed);
-    await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-status details.rv-st'); await p.waitForSelector('#rv-go');
-    const sums = await p.$$eval('#rv-status details.rv-st summary', x => x.map(s => s.textContent.replace(/\s+/g, ' ')));
-    ok(sums.length === 3, 'állapot: mindhárom tárgy külön sorban ' + JSON.stringify(sums));
-    const col = await p.$$eval('#rv-status details.rv-st', ds => ds.map(d => [0, 1, 3].map(i => [...d.querySelectorAll('tbody tr')].reduce((a, tr) => a + (parseInt(tr.querySelectorAll('td')[i].textContent, 10) || 0), 0))));
-    ok(JSON.stringify(col) === '[[3,0,3],[3,2,2],[2,2,0]]', 'állapot: lejárt / ma / gyenge tárgyanként helyes (magyar 3/0/3, töri 3/2/2, matek 2/2/0) ' + JSON.stringify(col));
-    ok(/3 esedékes · 3 gyenge/.test(sums[0]) && /5 esedékes · 2 gyenge/.test(sums[1]) && /4 esedékes · 0 gyenge/.test(sums[2]), 'állapot: összegzés a tárgy sorában ' + sums.join(' | '));
-    // közös ismétlés
-    await p.click('#rv-go'); await p.waitForSelector('#rv-cq');
-    let n = 0; const seen = []; let focusOk = true, again = 0;
-    while (await p.$('#rv-cq') && n < 60) {
-      const meta = (await p.textContent('.rv-cm')).trim(); seen.push(meta);
-      await p.click('#rv-show');
-      const foc = await p.evaluate(() => { const a = document.activeElement; return a && (a.id === 'rv-ca' || !!a.closest('#rv-ca, #rv-grade')); });
-      if (!foc) focusOk = false;
-      const g = n === 0 ? 0 : 2; if (g === 0) again++;
-      await p.click(`#rv-grade button[data-g="${g}"]`); n++;
-    }
-    const subjOf = m => /^Magyar/.test(m) ? 'm' : /^Töri|^Történelem/.test(m) ? 't' : /^Matek|^Matematika/.test(m) ? 'e' : '?';
-    const order = seen.map(subjOf);
-    ok(n >= 3 + 2 + 3 + 2 + 2 && n < 60, `ismétlés: ${n} kártya (a lejártak, a maiak és néhány új kártya az elkezdett leckéből)`);
-    ok(['m', 't', 'e'].every(s => order.includes(s)) && order.slice(0, 8).filter((s, i, a) => i && s !== a[i - 1]).length >= 2, 'ismétlés: a tárgyak keverve jönnek ' + order.join(''));
-    ok(focusOk, 'ismétlés: a „Mutasd” után a fókusz a válaszon vagy az értékelő gombokon van');
-    ok(/utolsó kártya|kész/i.test(await p.textContent('#rv-done')), 'ismétlés: záróképernyő');
-    const st = await p.evaluate(() => ({ t: JSON.parse(localStorage.getItem('tortkozep.v1.leitner')), e: JSON.parse(localStorage.getItem('emm.cards')), m: JSON.parse(localStorage.getItem('mner1:state')).cards }));
-    ok(Object.values(st.t).every(v => /^\d{4}-\d{2}-\d{2}$/.test(v.due) && v.box >= 1 && v.box <= 5), 'visszaírás: töri ISO-nap, doboz 1–5');
-    ok(Object.values(st.e).every(v => typeof v.due === 'number' && v.box >= 1 && v.box <= 5) && Object.values(st.m).every(v => typeof v.due === 'number' && v.box >= 1 && v.box <= 5), 'visszaírás: magyar és matek ms, doboz 1–5');
-    ok(Object.keys(st.t).filter(k => lt[k]).every(k => st.t[k].due > iso(0) || st.t[k].box === 1), 'visszaírás: a „Tudtam” kártyák a jövőbe kerültek');
-    // a tantárgyi oldalak elfogadják az írást
-    for (const [u, sel] of [['tori/index.html#/gyakorlas/kartyak', 'main h1'], ['magyar/index.html#/gyakorlas/kartyak', '#main h1'], ['matek/index.html#/ismetles', '#app h1']]) {
-      await p.goto(base + u); await p.waitForSelector(sel); await p.waitForTimeout(400);
-    }
-    const bad = await p.evaluate(() => Object.keys(localStorage).filter(k => /\.hibas$|hibas/.test(k)));
-    ok(!bad.length, 'a három tantárgyi oldal hibátlanul olvassa a közös ismétlés írását (nincs .hibas kulcs) ' + bad.join(','));
-    const kept = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('tortkozep.v1.leitner'))).length + Object.keys(JSON.parse(localStorage.getItem('mner1:state')).cards).length + Object.keys(JSON.parse(localStorage.getItem('emm.cards'))).length);
-    ok(kept === Object.keys(st.t).length + Object.keys(st.m).length + Object.keys(st.e).length, `a tantárgyi oldalak megnyitása után is megvan minden kártyaállapot (${kept})`);
-
-    // feladatsor-összeállító
-    await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-topics details.rv-tp');
-    await p.$$eval('#rv-topics details', ds => ds.forEach(d => { d.open = true; }));
-    const firstTopic = await p.$eval('#rv-topics input', i => i.value);
-    await p.check('#rv-topics input >> nth=0'); await p.fill('#rv-n', '5'); await p.click('#rv-make'); await p.waitForSelector('.rv-tl li');
-    const [ts, tp] = firstTopic.split(':');
-    // a témakör csak a saját tárgyát szűkíti (a többinél a felület szerint „minden témakör” marad)
-    const got = await p.$$eval('.rv-tl li a', as => as.map(a => a.getAttribute('href')));
-    const mine = got.filter(h => T[ts].tasks.some(t => t.href === h));
-    ok(mine.length >= 1 && mine.every(h => T[ts].tasks.some(t => t.href === h && (t.topics || [t.topic]).includes(tp))), `feladatsor: a kiválasztott témakör tárgyából csak annak a témakörnek a feladatai (${mine.length} / ${got.length})`);
-    await p.uncheck('#rv-topics input >> nth=0'); await p.fill('#rv-n', '6'); await p.click('#rv-make'); await p.waitForSelector('.rv-tl li');
-    const per = await p.$$eval('.rv-tm', x => x.map(e => e.textContent.split('·')[0].trim()));
-    const cnt = per.reduce((a, s) => (a[s] = (a[s] || 0) + 1, a), {});
-    ok(per.length === 6 && Object.values(cnt).length === 3 && Object.values(cnt).every(v => v === 2), 'feladatsor: 6 feladat tárgyanként egyenlően elosztva ' + JSON.stringify(cnt));
-    ok((await p.$$eval('.rv-tm', x => x.every(e => /Forrás: Oktatási Hivatal, .*feladatlap \d/.test(e.textContent)))), 'feladatsor: minden feladatnál forrássor (feladatsor, feladatlap-oldal)');
-    await p.click('.rv-tl .rv-x >> nth=0'); ok((await p.$$('.rv-tl li')).length === 5, 'feladatsor: a „Kiveszem” kiveszi a feladatot');
+    }, { OLD, MSTATE });
+    await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-topics fieldset.rv-tp');
+    const txt = await p.textContent('main');
+    ok(!NOCARD.test(txt), 'nincs kártyás ismétlés az oldalon' + (NOCARD.exec(txt) ? ' – „' + NOCARD.exec(txt)[0] + '”' : ''));
+    ok((await p.$$('#rv-topics fieldset.rv-tp')).length === 3 && await p.$$eval('#rv-topics fieldset legend', ls => ls.every(l => /0 \/ \d+ témakör/.test(l.textContent))), 'témakörök: tárgyanként egy csoport, kezdetben semmi nincs bejelölve');
+    // üres kijelölés → hibaüzenet
+    await p.click('#rv-make');
+    ok(/legalább egy témakört/i.test(await p.textContent('#rv-fmsg')), 'témakör nélkül figyelmeztet');
+    // Mind / Egyik sem
+    await p.click('#rv-topics [data-all="e"]');
+    const eAll = await p.$$eval('#rv-topics fieldset[data-s="e"] .rv-tps input', is => [is.length, is.filter(i => i.checked).length]);
+    ok(eAll[0] > 3 && eAll[0] === eAll[1] && new RegExp(`${eAll[0]} / ${eAll[0]} témakör`).test(await p.textContent('#rv-topics fieldset[data-s="e"] legend')), `„Mind”: a matek mind a ${eAll[0]} témaköre bejelölve, a számláló követi`);
+    await p.click('#rv-topics [data-none="e"]');
+    ok(await p.$$eval('#rv-topics fieldset[data-s="e"] .rv-tps input:checked', x => x.length) === 0, '„Egyik sem”: kijelölés törölve');
+    // két témakör, 6 feladat → mindkettőből, csoportosítva
+    await p.check(`#rv-topics input[value="m:${TM}"]`); await p.check(`#rv-topics input[value="t:${TT}"]`);
+    await p.fill('#rv-n', '6'); await p.click('#rv-make'); await p.waitForSelector('.rv-g');
+    const groups = await p.$$eval('.rv-g', gs => gs.map(g => ({ h: g.querySelector('h3').textContent, n: g.querySelectorAll('li').length, hrefs: [...g.querySelectorAll('li > a')].map(a => a.getAttribute('href')) })));
+    const all = groups.flatMap(g => g.hrefs);
+    ok(all.length === 6 && new Set(all).size === 6, 'összeállítás: 6 különböző feladat');
+    ok(groups.length === 2 && groups.every(g => g.n >= 1) && groups.every(g => /\d+ feladat · \d+ pont/.test(g.h)), 'csoportosítás témakörönként, fejlécben darab és pont ' + JSON.stringify(groups.map(g => g.h.replace(/\s+/g, ' '))));
+    ok(all.every(h => pool('m', TM).some(t => t.href === h) || pool('t', TT).some(t => t.href === h)), 'minden feladat a kiválasztott témakörök egyikéből');
+    const gp = await p.$$eval('.rv-g', gs => gs.map(g => [+(/(\d+) pont/.exec(g.querySelector('h3 small').textContent) || [])[1], [...g.querySelectorAll('.rv-tm')].reduce((a, m) => a + (+(/(\d+) pont/.exec(m.textContent) || [0, 0])[1]), 0)]));
+    ok(gp.every(([a, b]) => a === b), 'a csoportfejléc pontösszege egyezik a feladatok pontjaival ' + JSON.stringify(gp));
+    const utRows = await p.$$eval('.rv-tl li', ls => ls.map(l => [l.querySelector('a').getAttribute('href'), /útmutató \d+(–\d+)?\. oldal/.test(l.querySelector('.rv-tm').textContent)]));
+    const byHref = h => T.m.tasks.concat(T.t.tasks).find(t => t.href === h);
+    ok(utRows.every(([h, has]) => has === !!byHref(h).ut.pages.length), 'minden feladatnál ott a javítási útmutató oldala, ahol az adatban van (' + utRows.filter(r => r[1]).length + ' / ' + utRows.length + ')' + JSON.stringify(utRows.filter(r => !r[1])));
+    // Kiveszem, Újrasorsolás
+    await p.click('.rv-tl .rv-x >> nth=0'); ok((await p.$$('.rv-tl li')).length === 5, '„Kiveszem”: egy feladattal kevesebb');
+    ok(await p.evaluate(() => document.activeElement && document.activeElement.id === 'rv-tsum'), '„Kiveszem” után a fókusz az összegzésen');
+    await p.click('#rv-redo'); await p.waitForFunction(() => document.querySelectorAll('.rv-tl li').length === 6);
+    ok(true, '„Újrasorsolás”: újra 6 feladat');
     if (W === 1280) {
-      // PDF
+      const nT = 6, gN = groups.length;
       const [dl] = await Promise.all([p.waitForEvent('download', { timeout: 180000 }), p.click('#rv-pdf')]);
       const fp = path.join(ROOT, 'build', 'check-review.pdf'); await dl.saveAs(fp);
       await p.waitForFunction(() => /Kész/.test(document.getElementById('rv-pmsg').textContent), null, { timeout: 60000 });
-      ok(/^erettsegi-feladatsor-\d{4}-\d{2}-\d{2}\.pdf$/.test(dl.suggestedFilename()), 'PDF: fájlnév ' + dl.suggestedFilename());
-      const buf = fs.readFileSync(fp), s = buf.toString('latin1');
-      const pages = (s.match(/\/Type \/Page /g) || []).length, count = +(/\/Type \/Pages \/Count (\d+)/.exec(s) || [])[1];
+      ok(/^ismetles-magyar-tori-\d{4}-\d{2}-\d{2}\.pdf$/.test(dl.suggestedFilename()), 'PDF: fájlnév ' + dl.suggestedFilename());
+      const P = parsePdf(fs.readFileSync(fp)), s = P.s;
+      const count = +(/\/Type \/Pages \/Count (\d+)/.exec(s) || [])[1];
       const sx = parseInt(s.slice(s.lastIndexOf('startxref') + 9).trim(), 10);
       ok(s.startsWith('%PDF-1.4') && s.trimEnd().endsWith('%%EOF') && s.slice(sx, sx + 4) === 'xref', 'PDF: fejléc, xref a startxref helyén, %%EOF');
-      ok(pages === count && pages >= 5 + 2, `PDF: ${pages} oldal (címoldal, 5 feladat, forráslista), a /Count egyezik`);
-      ok((s.match(/\/Subtype \/Image/g) || []).length === pages && /\/Filter \/DCTDecode/.test(s), 'PDF: oldalanként egy JPEG-kép');
-      const hex = (/\/Title <([0-9A-Fa-f]+)>/.exec(s) || [])[1] || '';
-      const title = hex.startsWith('FEFF') ? Buffer.from(hex.slice(4), 'hex').swap16().toString('utf16le') : '';
-      ok(/^Érettségi feladatsor – \d{4}-\d{2}-\d{2}$/.test(title) && /\/Lang /.test(s), 'PDF: cím és nyelv a metaadatban (' + title + ')');
-      // xref-bejegyzések: minden objektum a jelzett bájton kezdődik
       const xr = s.slice(sx).split('\n'), nObj = parseInt(xr[1].split(' ')[1], 10);
       let xok = true; for (let i = 1; i < nObj; i++) { const off = parseInt(xr[2 + i], 10); if (!s.startsWith(i + ' 0 obj', off)) { xok = false; break; } }
       ok(xok, `PDF: mind a ${nObj - 1} objektum az xref szerinti helyen`);
+      ok(P.kids.length === count && count >= 2 + gN + 2, `PDF: ${count} oldal (címoldal, tartalom, ${gN} témakör, megoldókulcs), a /Count egyezik`);
+      ok((s.match(/\/Subtype \/Image/g) || []).length === count && /\/Filter \/DCTDecode/.test(s), 'PDF: oldalanként egy JPEG-kép');
+      const info = +(/\/Info (\d+) 0 R/.exec(s) || [])[1], infoObj = (new RegExp('\\n' + info + ' 0 obj([\\s\\S]*?)endobj').exec(s) || [])[1] || '';
+      const title = P.dec((/\/Title <([0-9A-Fa-f]+)>/.exec(infoObj) || [])[1] || '');
+      ok(/^Ismétlés – hivatalos érettségi feladatok, \d{4}-\d{2}-\d{2}$/.test(title) && /\/Lang /.test(s), 'PDF: cím és nyelv a metaadatban (' + title + ')');
+      ok(/\/Outlines \d+ 0 R/.test(s) && /\/PageMode \/UseOutlines/.test(s), 'PDF: könyvjelzők (/Outlines), az olvasó megnyitáskor mutatja');
+      const ot = P.outline.map(o => o.title), kidT = P.outline.filter(o => /^\d+\. /.test(o.title));
+      ok(['Címoldal', 'Tartalom', 'Megoldókulcs', 'Felhasznált feladatsorok'].every(x => ot.includes(x)) && ot.filter(t => /^(Magyar|Töri) – .+ \(\d+\)$/.test(t)).length === gN && kidT.length === nT, `PDF: könyvjelzők – fix részek, ${gN} témakör, ${nT} feladat`);
+      ok(kidT.map(o => o.page).every((pg, i, a) => pg >= 3 && (!i || pg >= a[i - 1])), 'PDF: a feladat-könyvjelzők sorrendben, a tartalom utáni oldalakra visznek ' + kidT.map(o => o.page).join(','));
+      const links = P.pages.flat(), uri = links.filter(l => l.uri), go = links.filter(l => l.dest);
+      ok(uri.length >= 2 * nT && go.length >= 2 * nT && links.every(l => l.uri || l.dest), `PDF: /Annots linkek – ${uri.length} URI, ${go.length} belső (GoTo)`);
+      const tocDest = new Set(P.pages[1].filter(l => l.dest).map(l => l.dest));
+      ok(kidT.every(o => tocDest.has(o.page)), 'PDF: a tartalomjegyzék sorai ugyanazokra az oldalakra visznek, mint a könyvjelzők');
+      ok(uri.filter(l => /#\/erettsegi/.test(l.uri) && /^http/.test(l.uri)).length >= nT && uri.filter(l => /\.pdf#page=\d+$/.test(l.uri)).length >= nT, 'PDF: feladatonként abszolút „Megoldás online” és útmutató-oldal (…pdf#page=N) link');
+      const keyPg = P.outline.find(o => o.title === 'Megoldókulcs').page;
+      const keyGo = P.pages.slice(keyPg - 1).flat().filter(l => l.dest && kidT.some(o => o.page === l.dest));
+      ok(keyGo.length >= nT, `PDF: a megoldókulcs minden feladatnál visszaugrik a feladatra (${keyGo.length})`);
       fs.rmSync(fp);
     }
-    // „csak még nem megoldott”: a magyar I. rész feladatai közül kettő kivételével mind jelölve → pontosan az a kettő jön
-    const mI = T.m.tasks.filter(t => !/^II\./.test(t.part)), keep = [mI[3], mI[7]];
-    await p.evaluate(ids => { const s = JSON.parse(localStorage.getItem('mner1:state')); s.official = {}; ids.forEach((id, i) => { s.official[id] = i % 2 ? 'ok' : 'fail'; }); localStorage.setItem('mner1:state', JSON.stringify(s)); }, mI.filter(t => !keep.includes(t)).map(t => t.id));
-    await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-topics details.rv-tp');
-    for (const v of ['t', 'e']) await p.uncheck(`#rv-subj input[value="${v}"]`);
-    await p.selectOption('#rv-part', 'I'); await p.fill('#rv-n', '40'); await p.check('#rv-untried'); await p.click('#rv-make'); await p.waitForSelector('#rv-tasks .rv-msg');
-    const hrefs = await p.$$eval('.rv-tl li a', as => as.map(a => a.getAttribute('href')));
-    ok(hrefs.length === 2 && keep.every(t => hrefs.includes(t.href)), `„csak még nem megoldott”: a ${mI.length - 2} jelölt feladat kimarad, a 2 jelöletlen jön`);
-    await p.uncheck('#rv-untried'); await p.click('#rv-make'); await p.waitForFunction(() => document.querySelectorAll('.rv-tl li').length > 2);
-    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length), 'a szűrő kikapcsolva minden I. részes magyar feladat sorsolható');
-    for (const v of ['t', 'e']) await p.check(`#rv-subj input[value="${v}"]`);
+    // „csak még meg nem oldott” + rész: a magyar I. rész feladatai közül kettő kivételével mind jelölve → pontosan az a kettő jön
+    const mI = T.m.tasks.filter(t => !/^II\./.test(t.part)), keepT = [mI[3], mI[7]];
+    await p.evaluate(ids => { const s = JSON.parse(localStorage.getItem('mner1:state')); s.official = {}; ids.forEach((id, i) => { s.official[id] = i % 2 ? 'ok' : 'fail'; }); localStorage.setItem('mner1:state', JSON.stringify(s)); }, mI.filter(t => !keepT.includes(t)).map(t => t.id));
+    await p.goto(base + 'ismetles.html?s=m'); await p.waitForSelector('#rv-topics fieldset.rv-tp');
+    ok(JSON.stringify(await p.$$eval('#rv-subj input:checked', x => x.map(i => i.value))) === '["m"]', '?s=m: csak a magyar van kiválasztva');
+    await p.selectOption('#rv-part', 'I'); await p.check('#rv-untried'); await p.waitForTimeout(150);
+    await p.click('#rv-topics [data-all="m"]'); await p.fill('#rv-n', '40'); await p.click('#rv-make'); await p.waitForSelector('#rv-tasks .rv-msg');
+    const hrefs = await p.$$eval('.rv-tl li > a', as => as.map(a => a.getAttribute('href')));
+    ok(hrefs.length === 2 && keepT.every(t => hrefs.includes(t.href)), `„csak még meg nem oldott”: a ${mI.length - 2} jelölt feladat kimarad, a 2 jelöletlen jön`);
+    const zeroLbl = await p.$$eval('#rv-topics fieldset[data-s="m"] label.z', x => x.length);
+    ok(zeroLbl > 0, 'a szűrő a témakörök feladatszámát is frissíti (üres témakör halványítva)');
+    await p.uncheck('#rv-untried'); await p.waitForTimeout(150); await p.click('#rv-make'); await p.waitForFunction(() => document.querySelectorAll('.rv-tl li').length > 2);
+    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length) && await p.$$eval('.rv-tm', ms => ms.every(m => !/ II\./.test(m.textContent))), 'a szűrő kikapcsolva: csak I. részes magyar feladatok, a darabszámig');
+    // ?t= előválasztás
+    await p.goto(base + `ismetles.html?s=t&t=${encodeURIComponent(TT)}`); await p.waitForSelector('#rv-topics fieldset.rv-tp');
+    ok(JSON.stringify(await p.$$eval('#rv-topics input:checked', x => x.map(i => i.value))) === JSON.stringify([`t:${TT}`]), '?s=t&t=…: a témakör előre bejelölve');
+    for (const v of ['m', 'e']) await p.check(`#rv-subj input[value="${v}"]`);
     ok(JSON.stringify((await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')).review)).sort()) === '["e","m","t"]', 'a tárgyválasztás a közös profilban marad');
+    // régi kártyás címek → átirányító oldal; a régi kártyaadat érintetlen
+    for (const [u, k] of [['tori/index.html#/gyakorlas/kartyak', 't'], ['magyar/index.html#/gyakorlas/kartyak', 'm'], ['matek/index.html#/ismetles', 'e']]) {
+      await p.goto(base + u); await p.waitForSelector(`main a[href="../ismetles.html?s=${k}"]`, { timeout: 15000 }).then(() => ok(true, `régi cím (${u.split('/')[0]}): átirányító oldal a közös Ismétlés linkjével`), () => ok(false, `régi cím (${u.split('/')[0]}): nincs link a közös Ismétlésre`));
+      const h1 = await p.textContent('main h1'); ok(/Ismétlés/.test(h1), `${u.split('/')[0]}: „${h1.trim()}” cím`);
+      const mt = await p.textContent('main'); ok(!NOCARD.test(mt), `${u.split('/')[0]}: nincs kártyás ismétlés az oldalon` + (NOCARD.exec(mt) ? ' – „' + NOCARD.exec(mt)[0] + '”' : ''));
+    }
+    const still = await p.evaluate(() => ({ t: localStorage.getItem('tortkozep.v1.leitner'), e: localStorage.getItem('emm.cards'), m: JSON.parse(localStorage.getItem('mner1:state')).cards }));
+    ok(still.t === OLD['tortkozep.v1.leitner'] && still.e === OLD['emm.cards'] && JSON.stringify(still.m) === JSON.stringify(JSON.parse(MSTATE).cards), 'a régi kártyaadat mindhárom tárgyban érintetlen');
+    const bad = await p.evaluate(() => Object.keys(localStorage).filter(k => /hibas/.test(k)));
+    ok(!bad.length, 'a tantárgyak hibátlanul olvassák a régi kártyaadatot (nincs .hibas kulcs) ' + bad.join(','));
+    await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-topics fieldset.rv-tp');
     const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     ok(ov <= 0, `nincs vízszintes görgetés (${ov})`);
     ok(!errs.length, 'nincs JS-hiba ' + errs.slice(0, 3).join(' | '));
@@ -163,13 +187,16 @@ try {
     const prof = await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')));
     ok(prof.dailyMin === 90 && prof.days === 4 && JSON.stringify(prof.subjects) === '["m","t"]' && prof.split && prof.split.m + prof.split.t >= 80 && !prof.split.e, `${W}px: a portál menti a profilt és szétosztja a napi időt ${JSON.stringify(prof.split)}`);
     ok((await p.$$('#ers-plan dl.spec > div')).length === 2 && await p.$$eval('#ers-plan dl.spec > div', ds => ds.every(d => [...d.children].every(c => c.tagName === 'DT' || c.tagName === 'DD'))), `${W}px: a Közös terv tárgyanként egy sor, helyes <dl> szerkezettel`);
+    ok(await p.$$eval('#ers-plan a[href^="ismetles.html"]', x => x.length) === 3 && !NOCARD.test(await p.textContent('#ers-plan')), `${W}px: a Közös tervben az Ismétlés linkjei, kártyás szöveg nélkül`);
     if (W === 1280) {
       await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob');
       const ts = await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')));
       ok(ts && ts.dailyMin === prof.split.t && ts.weekGoal === 4 && ts.onboarded === true, 'töri: átvette a napi időt és a heti célt ' + JSON.stringify(ts));
+      ok(await p.$$eval('a[href="../ismetles.html?s=t"]', x => x.length) > 0, 'töri: a menü Ismétlés pontja a közös Ismétlésre visz');
       await p.goto(base + 'magyar/index.html#/'); await p.waitForSelector('.ers-ob');
       ok(await p.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')).settings.daysPerWeek) === 4, 'magyar: átvette a heti napok számát');
       ok(await p.$eval('.ers-ob', el => !!el.closest('.today')), 'magyar: a közös terv kártyája a Mai terv mellett van');
+      ok(await p.$$eval('a[href="../ismetles.html?s=m"]', x => x.length) > 0, 'magyar: a menü Ismétlés pontja a közös Ismétlésre visz');
       await p.click('.ers-ob [data-ob="open"]'); await p.waitForSelector('dialog.ers-dlg[open]');
       await p.check('dialog input[name="ers-obd-s"][value="e"]'); await p.click('dialog .ers-btn[value="yes"]');
       await p.waitForFunction(() => /Matek/.test(document.querySelector('.ers-ob').textContent));
@@ -177,14 +204,11 @@ try {
       await p.goto(base + 'matek/index.html#/terv'); await p.waitForSelector('#pl-hours');
       const sp = await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')).split);
       ok(+(await p.inputValue('#pl-hours')) === Math.min(40, Math.max(1, Math.round(sp.e * 4 / 30) / 2)), 'matek: a tanulási terv heti óraszáma a közös tervből jön (' + await p.inputValue('#pl-hours') + ' óra)');
+      ok(await p.$$eval('a[href="../ismetles.html?s=e"]', x => x.length) > 0, 'matek: a menü Ismétlés pontja a közös Ismétlésre visz');
       // egyszeri átvétel: a töriben kézzel átállított érték megmarad
       await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('tortkozep.v1.settings')); s.dailyMin = 25; localStorage.setItem('tortkozep.v1.settings', JSON.stringify(s)); });
       await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob'); await p.goto(base + 'tori/index.html#/terv'); await p.waitForSelector('main h1');
       ok(await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin) === 25, 'töri: egy mentést csak egyszer vesz át, a később kézzel állított érték megmarad');
-      for (const [u, sel] of [['tori/index.html#/gyakorlas/kartyak', 'main h1'], ['magyar/index.html#/gyakorlas/kartyak', '#main h1'], ['matek/index.html#/ismetles', '#app h1']]) {
-        await p.goto(base + u); await p.waitForSelector(sel);
-        ok(await p.$$eval('a[href="../ismetles.html"]', x => x.length) > 0, 'link a közös Ismétlésre: ' + u.split('/')[0]);
-      }
     }
     const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     ok(ov <= 0, `${W}px: nincs vízszintes görgetés (${ov})`);

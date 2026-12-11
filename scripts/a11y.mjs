@@ -33,9 +33,10 @@ const R = [
   ['index.html', '#subjects .subj'],
   ['index.html#terv', '#ers-plan dl.spec'],
   ['index.html#terv', '#ers-plan dl.spec', async p => { await p.click('#pt-edit'); await p.waitForSelector('#pt-f'); }, 'Közös terv űrlap'],
-  ['ismetles.html', '#rv-status details.rv-st'],
-  ['ismetles.html', '#rv-go', async p => { await p.click('#rv-go'); await p.waitForSelector('#rv-cq'); await p.click('#rv-show'); }, 'kártya, válasszal'],
-  ['ismetles.html', '#rv-topics details.rv-tp', async p => { await p.click('#rv-make'); await p.waitForSelector('.rv-tl li'); }, 'feladatsor'],
+  ['ismetles.html', '#rv-topics fieldset.rv-tp'],
+  ['ismetles.html', '#rv-topics fieldset.rv-tp', async p => { await p.click('#rv-make'); await p.waitForFunction(() => document.getElementById('rv-fmsg').textContent.length > 0); }, 'témakör nélkül (figyelmeztetés)'],
+  ['ismetles.html?s=m', '#rv-topics fieldset.rv-tp', async p => { await p.click('#rv-topics [data-all="m"]'); await p.fill('#rv-n', '8'); await p.click('#rv-make'); await p.waitForSelector('.rv-g'); }, 'összeállított feladatsor'],
+  ['ismetles.html', '#rv-topics fieldset.rv-tp', async p => { await p.check('#rv-untried'); await p.selectOption('#rv-part', 'II'); await p.click('#rv-topics [data-all="e"]'); await p.click('#rv-make'); await p.waitForSelector('#rv-tasks .rv-msg'); }, 'szűrők bekapcsolva'],
   ['tori/lecke/hideghaboru-1956.html', 'main h1'],
   ['magyar/lecke/ir-ady.html', 'main h1'],
   ['matek/lecke/alapfuggvenyek.html', 'main h1'],
@@ -97,7 +98,7 @@ try {
     const ctx = await b.newContext({ viewport: { width: W, height: 900 }, colorScheme: scheme, serviceWorkers: 'block' });
     const p = await ctx.newPage(); let errs = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text().slice(0, 160)); });
-    // kis haladás, hogy a kártyák, a közös terv és az állapottábla is megjelenjen
+    // kis haladás és régi kártyaadat (a felület már nem használja, de olvasnia kell), hogy a közös terv is megjelenjen
     await p.goto(base + 'index.html');
     await p.evaluate(() => {
       localStorage.clear();

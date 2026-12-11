@@ -232,15 +232,15 @@ Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden 
 
 ## 14. Közös modul (`shared/ers-core.js`) és a közös kulcsok
 
-A három tantárgy és a közös kezdőoldal közös kódja a `window.ERS` objektum; a töri tárolóban `src/shared/` alatt pontos másolat van (a `build-combined.mjs` és a `check-shared.mjs` ellenőrzi). A tantárgyak saját tárolása nem változott (`mner1:`, `tortkozep.v1.`, `emm.`), így a régi mentések érvényesek: a dobozok száma maradt 1–5, csak az időközök hosszabbak.
+A három tantárgy és a közös kezdőoldal közös kódja a `window.ERS` objektum; a töri tárolóban `src/shared/` alatt pontos másolat van (a `build-combined.mjs` és a `check-shared.mjs` ellenőrzi). A tantárgyak saját tárolása nem változott (`mner1:`, `tortkozep.v1.`, `emm.`), így a régi mentések érvényesek.
 
-**Kártyaazonosítók (`ERS.cards`)** – az alkalmazás és a build ugyanazt a függvényt hívja, ezért a közös Ismétlés ugyanazokat a kulcsokat írja:
+**Régi kártyaadat (már nem használt, megőrzött):** a kártyás ismétlés megszűnt, a közös modulban nincs ütemező. A régi állapot a tárolóban marad, betöltődik, validálódik, és a mentőfájlba is bekerül, de a felület nem olvassa és nem írja:
 
-| Tárgy | Azonosító | Tárolás (kulcs → `{ box, due }`) |
-|---|---|---|
-| magyar | a kártya `id`-ja; lépéskérdés: `sq:<lecke>:<kérdés>` | `mner1:state` → `cards`, `due` ms |
-| töri | `f:<fogalom>`, `p:<személy>`, `e:<kulcs-évszám>`, `q:<lecke>#<kérdés>` | `tortkozep.v1.leitner`, `due` ISO-nap (`ÉÉÉÉ-HH-NN`) |
-| matek | `<lecke>:<sorszám>` | `emm.cards`, `due` ms |
+| Tárgy | Kulcs → `{ box, due }` |
+|---|---|
+| magyar | `mner1:state` → `cards`, `due` ms |
+| töri | `tortkozep.v1.leitner`, `due` ISO-nap (`ÉÉÉÉ-HH-NN`) |
+| matek | `emm.cards`, `due` ms |
 
 **Közös kulcsok (`erettsegi:` előtag; a mentőfájlba kerülnek, kivéve ahol jelölve):**
 
@@ -273,6 +273,5 @@ A hiányzó `proba` mező üres objektumot jelent, így a régi mentések válto
 
 **Mentőfájl:** `{ app: "erettsegi", kind: "mentes", v: 1, created, keys: { <kulcs>: <nyers localStorage-érték> }, fnv, sha256 }`. Csak a négy előtag kulcsai kerülnek bele (`.hibas` és tesztkulcs nélkül). Visszatöltéskor a formátum, a kulcsok és mindkét ellenőrzőösszeg ellenőrzése után tantárgyanként lehet választani.
 
-**Közös Ismétlés adatai (a build írja):**
-- `review/cards-<s>.<hash>.json`: `{ s, topics: {id: név}, lessons: {id: cím}, lessonHref, cards: [{ id, k (fajta), t (témakör), l: [leckék], q, a (HTML; matekban előre szedett KaTeX) }] }`;
+**Közös Ismétlés adatai (a build írja; a „csak még meg nem oldott” szűrő a tárgyak `triedTasks` jelöléseiből dolgozik):**
 - `review/tasks-<s>.<hash>.json`: `{ s, topics, lessons, ctx, tasks: [{ id, set, setLabel, code, date, num, part, title, otitle, topic|topics, points, lessons, imgs: [{ src, w, h }], fl: { pdf, pages }, ut: { pdf, pages }, href, ctx }] }`. A magyar szövegértési forrásszövegek (`<sor>-I-sz-00`) a `ctx`-ben vannak, nem feladatként.

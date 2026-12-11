@@ -40,8 +40,6 @@ const ERS_FILES = { js: `shared/ers-core.${sha10(ERS_SRC.js)}.js`, css: `shared/
 const PDF_SRC = fs.readFileSync(P('shared/ers-pdf.js'), 'utf8'), PDF_FILE = `shared/ers-pdf.${sha10(PDF_SRC)}.js`;
 fs.mkdirSync(path.join(OUT, 'shared'), { recursive: true });
 fs.writeFileSync(path.join(OUT, ERS_FILES.js), ERS_SRC.js); fs.writeFileSync(path.join(OUT, ERS_FILES.css), ERS_SRC.css); fs.writeFileSync(path.join(OUT, PDF_FILE), PDF_SRC);
-// ugyanez a modul Node alatt: a közös Ismétlés kártyalistáját ugyanazzal az ERS.cards függvénnyel állítjuk elő, mint az alkalmazások
-const ERSN = (() => { const c = {}; c.window = c; vm.createContext(c); vm.runInContext(ERS_SRC.js, c, { filename: 'ers-core.js' }); return c.ERS; })();
 // a tantárgyi lapokba ágyazott példány helyére hivatkozás (gyorsítótárazható; a sorrend és a szinkron futás megmarad)
 const externERS = (file) => {
   const f = path.join(OUT, file); let html = fs.readFileSync(f, 'utf8');
@@ -170,16 +168,16 @@ const portal = portalSrc.replace('/*__FONTS__*/', () => fonts).replace('/*__DATA
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
 // ---------- Közös Ismétlés: ismetles.html + review/*.json ----------
-const RV = writeReviewData({ OUT, ERS: ERSN, MD, TD, ED, mOfficial: appChunk(MSITE, 'official'), tFeladatok: appChunk(TSITE, 'feladatok'), katex: ED.katex });
+const RV = writeReviewData({ OUT, MD, TD, ED, mOfficial: appChunk(MSITE, 'official'), tFeladatok: appChunk(TSITE, 'feladatok') });
 const rvSrc = fs.readFileSync(P('portal/ismetles.html'), 'utf8');
 const portalCss = (portalSrc.match(/<style>([\s\S]*?)<\/style>/) || [])[1];
 if (!portalCss || !portalCss.includes('/*__FONTS__*/')) throw new Error('portal/index.html: nem található a stíluslap');
 for (const k of ['/*__PORTAL_CSS__*/', '/*__DATA__*/', '<!--ERS-->']) if (!rvSrc.includes(k)) throw new Error('portal/ismetles.html: hiányzó helyőrző ' + k);
 const rvData = {
-  built: data.built, pdf: PDF_FILE, katexCss: katexCssFile ? 'matek/js/' + katexCssFile : '',
-  subjects: { m: { name: 'Magyar nyelv és irodalom', short: 'Magyar', href: 'magyar/index.html', review: 'magyar/index.html#/ismetles', exam: EXAMS.m, cards: RV.files['cards-m'], tasks: RV.files['tasks-m'] },
-              t: { name: 'Történelem', short: 'Töri', href: 'tori/index.html', review: 'tori/index.html#/ismetles', exam: EXAMS.t, cards: RV.files['cards-t'], tasks: RV.files['tasks-t'] },
-              e: { name: 'Matematika (emelt szint)', short: 'Matek', href: 'matek/index.html', review: 'matek/index.html#/ismetles', exam: EXAMS.e, cards: RV.files['cards-e'], tasks: RV.files['tasks-e'] } }
+  built: data.built, pdf: PDF_FILE,
+  subjects: { m: { name: 'Magyar nyelv és irodalom', short: 'Magyar', href: 'magyar/index.html', tasks: RV.files['tasks-m'] },
+              t: { name: 'Történelem', short: 'Töri', href: 'tori/index.html', tasks: RV.files['tasks-t'] },
+              e: { name: 'Matematika (emelt szint)', short: 'Matek', href: 'matek/index.html', tasks: RV.files['tasks-e'] } }
 };
 const rvHtml = rvSrc.replace('/*__PORTAL_CSS__*/', () => portalCss.replace('/*__FONTS__*/', () => fonts)).replace('/*__DATA__*/', () => safeJSON(rvData)).replace('<!--ERS-->', () => portalERS);
 fs.writeFileSync(path.join(OUT, 'ismetles.html'), rvHtml.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
@@ -233,7 +231,7 @@ for (const rel of walk(OUT).sort()) {
   ASSETS[rel] = sha(buf); files.push([rel, buf.length]);
 }
 for (const k of ['magyar', 'tori', 'matek']) if (!APPS[k].includes(k + '/index.html')) throw new Error('Hiányzó tantárgyi lap: ' + k);
-if (!APPS.review.includes('ismetles.html') || APPS.review.length !== 8) throw new Error('A közös Ismétlés fájljai hiányosak: ' + APPS.review.join(', '));
+if (!APPS.review.includes('ismetles.html') || APPS.review.length !== 5) throw new Error('A közös Ismétlés fájljai hiányosak: ' + APPS.review.join(', '));
 fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files, apps: Object.fromEntries(Object.keys(APPS).map(k => [k, { files: APPS[k].length, bytes: appBytes[k] }])) }));
 FILES['offline-assets.json'] = sha(fs.readFileSync(path.join(OUT, 'offline-assets.json')));
 const VERSION = sha(Buffer.from(JSON.stringify([FILES, ASSETS])));

@@ -400,12 +400,6 @@ details.reveal > summary { margin-top: .2rem; }
 .rq { font-size: var(--step-0); }
 .problem .pq { max-width: 72ch; }
 
-/* Kártyaismétlés */
-.review-card { border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); max-width: 60ch; min-height: 10rem; padding: 1.4rem 1.5rem; display: grid; gap: 1rem; align-content: center; }
-.rc-front { font-family: var(--font-ui); font-weight: 600; font-size: var(--step-05); }
-.rc-back { border-top: 1px solid var(--line); padding-top: 1rem; }
-.review-grade .btn { flex-direction: column; align-items: flex-start; gap: 0; }
-
 /* Ábrák */
 .viz { margin: .5rem 0 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .9rem 1rem; display: grid; gap: .7rem; max-width: 72ch; }
 .viz figcaption { font-family: var(--font-ui); font-size: var(--step-sm); }
@@ -553,7 +547,7 @@ code.tex-fallback { overflow-wrap: anywhere; white-space: normal; }
 .fn-l { font-family: var(--font-ui); font-size: var(--step--2); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-right: .5rem; }
 .card .cb .mathblock { padding: .45rem .7rem; margin: .2rem 0 .3rem; }
 .card .fnote { font-size: var(--step-sm); border-top: 1px solid var(--line); padding-top: .4rem; margin-top: .2rem; }
-.rc-back .fnote { margin-top: .6rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+
 .concept dd .mathblock, .method .mathblock, .prose .mathblock { margin-block: .45rem; }
 @media (max-width: 640px) {
   .mathblock { padding: .5rem .7rem; }
@@ -1056,10 +1050,6 @@ td a:hover { text-decoration: underline; }
 /* Szóbeli tételek: a címek nem egy kék fal; csak a sorszám kiemelt */
 details.sec.oral .sec-sum { color: var(--text); font-weight: 600; }
 .oral-n { font-family: var(--font-ui); font-weight: 700; color: var(--accent); min-width: 2.2ch; display: inline-block; }
-
-/* Kártyaismétlés: nagyobb, középre zárt kártya */
-.review-card { text-align: center; min-height: 14rem; display: grid; align-content: center; gap: .8rem; padding: 1.5rem; }
-.review-card .rc-front { font-size: var(--step-2); }
 
 /* Üres állapotok */
 .empty { border: 1px dashed var(--line-strong); border-radius: var(--radius); padding: 1.5rem; text-align: center; display: grid; gap: .8rem; justify-items: center; font-family: var(--font-ui); max-width: 72ch; }

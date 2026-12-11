@@ -79,23 +79,32 @@ Első alkalommal a kezdőoldal „Közös terv” része (vagy bármelyik tantá
 
 ### Közös Ismétlés és PDF-feladatsor
 
-Az `ismetles.html` mindhárom tantárgy ismétlőkártyáit egy helyen kezeli; a tantárgyak Ismétlés oldala is ide linkel.
+Az `ismetles.html` a hivatalos érettségi feladatokból állít össze ismétlő feladatsort: kiválasztod a témaköröket, és a feladatokat átlátható, letölthető PDF-ben kapod meg. A tantárgyak Ismétlés menüpontja és a témakör-oldalak „Ismétlés” gombja ide visz (`?s=m|t|e` előre kiválasztja a tárgyat, `&t=<témakör>` a témakört). Kártyás ismétlés nincs: a régi kártyaadat (`mner1:state.cards`, `tortkozep.v1.leitner`, `emm.cards`) a tárolóban és a mentőfájlban megmarad, de a felület már nem használja; a régi címek (`#/gyakorlas/kartyak`, matekban `#/ismetles`) rövid átirányító oldalt adnak.
 
-- **Állapot:** tárgyanként és témakörönként a lejárt, a mai, az 1–3 napon belül esedékes és a gyenge (1. dobozos) kártyák, témakörönként „Gyakorold” gombbal.
-- **Ismétlés:** a kiválasztott tárgyak kártyái keverve; elöl a lejártak, a vizsgához közelebbi tárgy nagyobb súllyal. Új kártya csak elkezdett vagy kész leckéből jön, tárgyanként legfeljebb 5. Értékelés: Nem tudtam / Bizonytalan / Tudtam, a tantárgyak saját tárolási formátumában visszaírva (töri: ISO-nap, magyar és matek: ms). Az ütemező a közös `ERS.srs`: 1, 3, 8, 21, 45 napos időközök, a vizsga előtti második napnál nem később.
-- **Feladatsor-összeállító:** tárgyak, témakörök, rész (I./II.), darabszám, „csak még nem megoldott”. A lista a tárgy feladatoldalára linkel; a **PDF letöltése** gomb A4-es PDF-et készít (címoldal a feladatlistával; feladatonként a hivatalos feladatlapról kivágott kép, a feladatsor, a témakör, a pontszám és a forrás: Oktatási Hivatal, feladatlap- és javítási útmutató-oldal; a végén a felhasznált feladatsorok). Csak a projektben meglévő hivatalos feladatképek kerülnek bele, saját feladat nem. A PDF képekből áll, a szövege nem jelölhető ki.
-- Az adatot a build írja: `review/cards-<m|t|e>.<hash>.json` (a kártyák ugyanazzal az `ERS.cards` függvénnyel, amellyel az alkalmazások, így az azonosítók egyeznek) és `review/tasks-<m|t|e>.<hash>.json`. Hiányzó kép vagy PDF, illetve ismétlődő kártyaazonosító esetén a build leáll.
+- **Tantárgyak és témakörök:** tárgyanként a témakörök jelölőnégyzettel, a feladatszámmal, „Mind” és „Egyik sem” gombbal. A tárgyválasztás a közös profilban (`erettsegi:profile.review`) marad meg.
+- **Beállítások:** darabszám (1–40), rész (I./II.), „csak még meg nem oldott” (amelyikhez a tárgyban még nem jelöltél eredményt). Az **Összegyűjtöm** a kiválasztott témakörökből arányosan, véletlenszerűen válogat (témakörönként legalább egy feladat, ha jut).
+- **Eredmény:** témakörönként csoportosítva, a csoport fejlécében a feladatszám és a pontösszeg; soronként feladatsor, sorszám, rész, pont és a javítási útmutató oldala, link a feladat oldalára, „Kiveszem”; „Újrasorsolás”.
+- **PDF letöltése** (A4, `ismetles-<tárgyak>-<dátum>.pdf`):
+  - címoldal a kiválasztott témakörökkel, a feladatszámmal, az összpontszámmal és rövid útmutatóval;
+  - kattintható tartalomjegyzék (témakörönként, feladatonként oldalszámmal);
+  - minden témakör új oldalon; feladatonként fejlécsáv (sorszám, tárgy, feladatsor, rész, pont), a hivatalos feladatlapról kivágott eredeti kép legfeljebb eredeti méretben, a magyar szövegértésnél a forrásszöveg egyszer, forrássor (Oktatási Hivatal, feladatlap-oldal);
+  - „Megoldás:” a javítási-értékelési útmutató oldala (link a PDF-re, `#page=N`) és „Megoldás online” (a feladat oldala a kidolgozott megoldással);
+  - a végén megoldókulcs-táblázat (feladatonként a feladatra visszaugró sorszám, útmutató-oldal, online link) és a felhasznált feladatsorok;
+  - könyvjelzők a PDF-olvasó oldalsávjában (címoldal, tartalom, témakörök a feladatokkal, megoldókulcs);
+  - élőfej és „n. oldal / összes” élőláb. Csak a projektben meglévő hivatalos feladatképek kerülnek bele, saját feladat nem; a PDF képekből áll, a szövege nem jelölhető ki.
+- A PDF-író a közös `shared/ers-pdf.js` (canvas → JPEG-oldalak, `/Link` annotációk URI- és belső céllal, `/Outlines`).
+- Az adatot a build írja: `review/tasks-<m|t|e>.<hash>.json`. Hiányzó kép vagy PDF esetén a build leáll.
 
 ### Mentés és visszatöltés
 
-A kezdőoldalon és a három tantárgy Haladás oldalán: **Mentőfájl letöltése** (`erettsegi-mentes-ÉÉÉÉ-HH-NN.json`). A fájlban van mindhárom tantárgy haladása, az ismétlési ütemezés, a lecke- és feladatállapot, valamint a közös beállítások, SHA-256 és FNV ellenőrzőösszeggel. **Visszatöltés:**
+A kezdőoldalon és a három tantárgy Haladás oldalán: **Mentőfájl letöltése** (`erettsegi-mentes-ÉÉÉÉ-HH-NN.json`). A fájlban van mindhárom tantárgy haladása (a régi kártyaadattal együtt), a lecke- és feladatállapot, valamint a közös beállítások, SHA-256 és FNV ellenőrzőösszeggel. **Visszatöltés:**
 
 - a sérült, módosított, csonka vagy idegen fájlt elutasítja, és ilyenkor a meglévő adatokhoz nem nyúl;
-- tantárgyanként összevetést mutat (kész leckék, kártyák, utolsó módosítás itt és a fájlban), és tantárgyanként választhatsz („megtartom” / „a fájlból”);
+- tantárgyanként összevetést mutat (kész és elkezdett leckék, megoldott hivatalos feladatok, utolsó módosítás itt és a fájlban), és tantárgyanként választhatsz („megtartom” / „a fájlból”);
 - felülírás előtt biztonsági másolatot készít, amely letölthető és visszaállítható;
 - csendes felülírás nincs.
 
-Ha 7 napja nem mentettél, de azóta tanultál, nem blokkoló emlékeztető jelenik meg („Mentés most” / „Később”, 3 nap halasztás). A közös Ismétlés írásait a nyitott tantárgyi fülek a `storage` eseményből átveszik. Eszközök közti felhős szinkron nincs: a statikus oldal mögött nincs háttérszolgáltatás.
+Ha 7 napja nem mentettél, de azóta tanultál, nem blokkoló emlékeztető jelenik meg („Mentés most” / „Később”, 3 nap halasztás). Egy másik fülben (vagy tantárgyban) történt írást a nyitott tantárgyi fülek a `storage` eseményből átveszik, így nem írják felül. Eszközök közti felhős szinkron nincs: a statikus oldal mögött nincs háttérszolgáltatás.
 
 ### Gyengeségtérkép
 
@@ -126,9 +135,9 @@ node scripts/check_official.mjs     # hivatalos feladatok, besorolás, megoldás
 node scripts/check-learn.mjs        # leckekérdések
 node scripts/check-shared.mjs       # a közös modul egységtesztjei (ütemező, formátumok, kártyák, mentés, eligazítás) – böngésző nélkül
 node scripts/smoke.mjs              # magyar oldal, minden útvonal (build/site)
-node scripts/check-srs.mjs          # ismétlés, mentés-emlékeztető, fülek közti szinkron
+node scripts/check-srs.mjs          # közös mentés, visszatöltés, emlékeztető, fülek közti szinkron
 node scripts/check-interactive.mjs  # lépcsőzetes segítség, mondatelemző, „Próbáld ki”, ok–okozati ábrák
-node scripts/check-review.mjs       # közös Ismétlés, feladatsor, PDF-szerkezet, eligazítás (build/combined)
+node scripts/check-review.mjs       # közös Ismétlés: témakörök, szűrők, PDF (linkek, könyvjelzők), régi kártyás címek, eligazítás
 node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előtöltés, offline, frissítés (build/combined)
 node scripts/check-proba.mjs        # próbaérettségi (magyar + matek): óra, választás, pontozás, eredmény, tisztítás – 1280 és 390 px (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét

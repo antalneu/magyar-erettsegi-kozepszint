@@ -71,20 +71,20 @@ try {
   ok(true, `a magyar offline csomag (${apps.magyar.length} fájl + ${mAssets} kép/PDF) letöltődött`);
   await pg.goto(base + 'matek/index.html#/'); await pg.waitForSelector('main h1');
   ok(await until(async () => { const c = await cached(); return c && apps.matek.every(f => c.files.includes(f)); }, 60000), `a matek megnyitása után a matek ${apps.matek.length} fájlja a tárban`);
-  // közös Ismétlés: a lap a saját csoportját (lap, PDF-író, 6 kártya-/feladatfájl) tölti a tárba
-  await pg.goto(base + 'ismetles.html'); await pg.waitForSelector('#rv-status details.rv-st');
-  ok(apps.review && apps.review.length === 8 && await until(async () => { const c = await cached(); return c && apps.review.every(f => c.files.includes(f)); }, 60000), `a közös Ismétlés megnyitása után a ${apps.review ? apps.review.length : 0} fájlja a tárban`);
+  // közös Ismétlés: a lap a saját csoportját (lap, PDF-író, 3 feladatfájl) tölti a tárba
+  await pg.goto(base + 'ismetles.html'); await pg.waitForSelector('#rv-topics fieldset.rv-tp');
+  ok(apps.review && apps.review.length === 5 && await until(async () => { const c = await cached(); return c && apps.review.every(f => c.files.includes(f)); }, 60000), `a közös Ismétlés megnyitása után a ${apps.review ? apps.review.length : 0} fájlja a tárban`);
   // internet nélkül
   await ctx.setOffline(true);
-  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'ismetles.html', '#rv-status details.rv-st', 'közös Ismétlés (állapot)'], [base + 'ismetles.html', '#rv-f .rv-tp', 'közös Ismétlés (feladatsor-összeállító)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'magyar/index.html#/erettsegi', 'main h1', 'magyar érettségi feladatok (lusta darab)'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel (lusta darab)'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'tori/index.html#/terkepek/trianon', '.map-figure svg', 'töri térkép (lusta darab)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {
+  for (const [u, sel, what] of [[base, '#subjects .subj', 'kezdőoldal (mappacím)'], [base + 'ismetles.html', '#rv-topics fieldset.rv-tp', 'közös Ismétlés (témakörök)'], [base + 'ismetles.html', '#rv-f .rv-tp', 'közös Ismétlés (feladatsor-összeállító)'], [base + 'magyar/index.html#/szobeli', 'main .gy-map', 'magyar szóbeli + gyengeségtérkép'], [base + 'magyar/index.html#/erettsegi', 'main h1', 'magyar érettségi feladatok (lusta darab)'], [base + 'tori/index.html#/szobeli/m11', 'main .gy-rate', 'töri tétel (lusta darab)'], [base + 'tori/', 'main h1', 'töri (mappacím)'], [base + 'tori/index.html#/terkepek/trianon', '.map-figure svg', 'töri térkép (lusta darab)'], [base + 'magyar/index.html?x=1#/tananyag', 'main h1', 'magyar, lekérdezéssel'], [base + 'matek/index.html#/temak', 'main h1', 'matek tananyag'], [base + 'matek/index.html#/erettsegi', 'main h1', 'matek érettségi feladatok']]) {
     let good = true; try { await pg.goto(u); await pg.waitForSelector(sel, { timeout: 15000 }); } catch (e) { good = false; }
     ok(good, 'internet nélkül betölt: ' + what);
   }
   const img = await pg.evaluate(async () => { const j = await (await fetch('../offline-assets.json')).json(); const f = j.files.find(x => /^magyar\/.*\.webp$/.test(x[0])), g = j.files.find(x => /^magyar\/.*\.pdf$/.test(x[0])); const r1 = await fetch('../' + f[0]), r2 = await fetch('../' + g[0]); return [r1.status, r2.status, (await r1.blob()).size === f[1]]; });
   ok(img[0] === 200 && img[1] === 200 && img[2], 'internet nélkül: kép és PDF a tárból ' + JSON.stringify(img));
-  await pg.goto(base + 'ismetles.html'); await pg.waitForSelector('#rv-status details.rv-st');
-  const rvOff = await pg.evaluate(async () => { const d = JSON.parse(document.getElementById('rv-data').textContent); const r = await fetch(d.pdf); return [r.status, ...(await Promise.all(Object.values(d.subjects).map(async x => (await fetch(x.cards)).status)))]; });
-  ok(rvOff.every(x => x === 200), 'internet nélkül: a PDF-író és a kártyafájlok a tárból ' + JSON.stringify(rvOff));
+  await pg.goto(base + 'ismetles.html'); await pg.waitForSelector('#rv-topics fieldset.rv-tp');
+  const rvOff = await pg.evaluate(async () => { const d = JSON.parse(document.getElementById('rv-data').textContent); const r = await fetch(d.pdf); return [r.status, ...(await Promise.all(Object.values(d.subjects).map(async x => (await fetch(x.tasks)).status)))]; });
+  ok(rvOff.every(x => x === 200), 'internet nélkül: a PDF-író és a feladatfájlok a tárból ' + JSON.stringify(rvOff));
   await pg.goto(base + 'tori/index.html#/szobeli'); await pg.waitForSelector('main .gy-map');
   await ctx.setOffline(false);
   // frissítés: új sw.js a szerveren → értesítés → Frissítés → az új változat vezérel; a változatlan fájlok nem töltődnek le újra

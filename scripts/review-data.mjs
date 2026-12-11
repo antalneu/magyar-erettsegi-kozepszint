@@ -1,32 +1,17 @@
-// A közös Ismétlés (ismetles.html) adatai: tantárgyanként review/cards-<t>.<hash>.json és review/tasks-<t>.<hash>.json.
-//  - cards: a tantárgyak ismétlőkártyái pontosan azokkal az azonosítókkal, amelyekkel az alkalmazások tárolják az állapotukat
-//    (ugyanaz az ERS.cards függvény állítja elő, mint az alkalmazásban); a szöveg előre HTML-re alakítva, a matek képletei KaTeX-szel szedve.
-//  - tasks: csak a projektben meglévő hivatalos (Oktatási Hivatal) feladatok, a feladatlapról kivágott képpel és pontos forrással
-//    (feladatsor, feladatlap- és útmutató-oldal, helyi PDF). Saját feladat nem kerül bele. Minden kép és PDF meglétét ellenőrzi.
-// A build-combined.mjs hívja: writeReviewData({ OUT, ERS, MD, TD, ED, mOfficial, tFeladatok, katex }) → { files: { 'cards-m': 'review/…', … }, stats }
+// A közös Ismétlés (ismetles.html) adatai: tantárgyanként review/tasks-<t>.<hash>.json.
+//  Csak a projektben meglévő hivatalos (Oktatási Hivatal) feladatok, a feladatlapról kivágott képpel és pontos forrással
+//  (feladatsor, feladatlap- és útmutató-oldal, helyi PDF). Saját feladat nem kerül bele. Minden kép és PDF meglétét ellenőrzi.
+//  (A korábbi kártyás ismétlés review/cards-*.json fájljai megszűntek: az Ismétlés témakörönkénti feladatgyűjtő lett.)
+// A build-combined.mjs hívja: writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) → { files: { 'tasks-m': 'review/…', … }, stats }
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sha10 = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 10);
 
-/* szöveg → HTML: **félkövér**, ==kiemelés==, *dőlt*, [[lecke|szöveg]] → szöveg, $TeX$ / $$TeX$$ (KaTeX, HTML + MathML a felolvasóknak) */
-function inliner(katex) {
-  const math = (tex, display) => {
-    if (!katex) return esc(tex);
-    try { return katex.renderToString(tex, { throwOnError: false, displayMode: display, output: 'htmlAndMathml', strict: 'ignore' }); } catch (e) { return esc(tex); }
-  };
-  return (s) => String(s ?? '').split(/(\$\$[^$]+\$\$|\$[^$]+\$)/).map((p, i) => {
-    if (i % 2) return p.startsWith('$$') ? math(p.slice(2, -2), true) : math(p.slice(1, -1), false);
-    return esc(p).replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, id, t) => t || id)
-      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/==(.+?)==/g, '<strong>$1</strong>')
-      .replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g, '$1<em>$2</em>').replace(/\n/g, '<br>');
-  }).join('');
-}
-
-export function writeReviewData({ OUT, ERS, MD, TD, ED, mOfficial, tFeladatok, katex }) {
+export function writeReviewData({ OUT, MD, TD, ED, mOfficial, tFeladatok }) {
   const dir = path.join(OUT, 'review');
+  fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const exists = (rel) => fs.existsSync(path.join(OUT, rel));
   const missing = [];
@@ -38,33 +23,13 @@ export function writeReviewData({ OUT, ERS, MD, TD, ED, mOfficial, tFeladatok, k
     fs.writeFileSync(path.join(OUT, rel), body);
     files[name] = rel; return body.length;
   };
-  const plainInl = inliner(null), mathInl = inliner(katex);
 
-  /* ---------- témakörök és leckék (a szűrőhöz és a „lecke” linkhez) ---------- */
+  /* ---------- témakörök és leckék (a témakörválasztóhoz) ---------- */
   const meta = {
-    m: { topics: Object.fromEntries(MD.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(MD.lessons.map(l => [l.id, l.title])), lessonHref: 'magyar/index.html#/tananyag/' },
-    t: { topics: Object.fromEntries(TD.tematika.temakorok.map(t => [t.id, t.cim])), lessons: Object.fromEntries(TD.leckek.map(l => [l.id, l.cim])), lessonHref: 'tori/index.html#/tananyag/' },
-    e: { topics: Object.fromEntries(ED.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(ED.lessons.map(l => [l.id, l.title])), lessonHref: 'matek/index.html#/lecke/' }
+    m: { topics: Object.fromEntries(MD.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(MD.lessons.map(l => [l.id, l.title])) },
+    t: { topics: Object.fromEntries(TD.tematika.temakorok.map(t => [t.id, t.cim])), lessons: Object.fromEntries(TD.leckek.map(l => [l.id, l.cim])) },
+    e: { topics: Object.fromEntries(ED.topics.map(t => [t.id, t.title])), lessons: Object.fromEntries(ED.lessons.map(l => [l.id, l.title])) }
   };
-
-  /* ---------- kártyák ---------- */
-  const tQuiz = TD.leckek.map(l => ({ id: l.id, temakor: l.temakor, miniquiz: l.miniquiz }));
-  const raw = {
-    m: ERS.cards.magyar({ cards: MD.cards, lessons: MD.lessons }),
-    t: ERS.cards.tori({ fogalomtar: TD.fogalomtar, szemelyek: TD.szemelyek, idovonal: TD.idovonal, leckek: tQuiz }),
-    e: ERS.cards.matek(ED.topics.flatMap(t => ED.lessons.filter(l => l.topic === t.id)))
-  };
-  for (const s of ['m', 't', 'e']) {
-    const inl = s === 'e' ? mathInl : plainInl, seen = new Set();
-    const cards = raw[s].map(c => {
-      if (seen.has(c.id)) throw new Error(`Ismétlés: kétszer szereplő kártyaazonosító (${s}): ${c.id}`);
-      seen.add(c.id);
-      if (!String(c.q || '').trim() || !String(c.a || '').trim()) throw new Error(`Ismétlés: üres kártya (${s}): ${c.id}`);
-      return { id: c.id, k: c.k, t: c.t || '', l: c.l, q: inl(c.q), a: inl(c.a) };
-    });
-    const bytes = write('cards-' + s, { s, topics: meta[s].topics, lessons: meta[s].lessons, lessonHref: meta[s].lessonHref, cards });
-    stats['cards-' + s] = { n: cards.length, bytes };
-  }
 
   /* ---------- hivatalos feladatok ---------- */
   const T = { m: [], t: [], e: [] }, CTX = {};

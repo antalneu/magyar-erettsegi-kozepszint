@@ -184,7 +184,7 @@ if (!quick) {
     const ls1 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn') || '{}'));
     if (!ls1.sq || !Object.keys(ls1.sq).length) F('Lépéskérdés: a válasz nem mentődött');
     const st3 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')));
-    if (!Object.keys(st3.cards).some(k => k.startsWith('sq:'))) F('Lépéskérdés: a rossz válasz nem került az ismétlőkártyák közé');
+    if (Object.keys(st3.cards || {}).some(k => k.startsWith('sq:'))) F('Lépéskérdés: a kártyás ismétlés megszűnt, a rossz válasz mégis kártyát írt');
   } else F('Lépéskérdés: nincs kérdés a ' + L0.id + ' lecke Fogalmak lépésében');
   await goHash(page, '#/tananyag/' + L0.id + '/onellenorzes');
   if (await page.locator('[data-act=goal]').count()) { await page.click('[data-act=goal][data-v="1"] >> nth=0'); const ls2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:learn'))); if (!ls2.goals[Object.keys(ls2.goals)[0]]) F('Cél pipálása nem mentődött'); }
