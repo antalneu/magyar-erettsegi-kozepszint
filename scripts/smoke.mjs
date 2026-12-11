@@ -242,6 +242,26 @@ if (!quick) {
   if (errs.length) F('Asztali keresés: konzol hibák: ' + errs[0]);
   await ctx.close();
 }
+// 5b2) Letisztult mű-oldal: legfeljebb 6 fejezet, nincs követelmény-ellenőrzőlista, a lényeg-mondat egyszer, legfeljebb 3 kérdés és 4 kapcsolódás látszik, a régi fejezetazonosítók megvannak
+{
+  const { ctx, page, errs } = await newPage(1280, 'light');
+  for (const [wid, need] of [['petofi-sandor--szeptember-vegen', ['roviden', 'szoveg', 'elemzes', 'motivumok', 'erettsegi']], ['madach-imre--az-ember-tragediaja', ['roviden', 'elemzes', 'motivumok', 'szereplok', 'erettsegi']]]) {
+    await page.goto(URL0 + '#/szerzok/mu/' + wid); await page.waitForSelector('.wk #wk-roviden');
+    const r = await page.evaluate(() => {
+      const secs = [...document.querySelectorAll('.wk section.lxc')].map(s => s.id.slice(3)), lede = (document.querySelector('.wk-hero-t') || {}).textContent || '';
+      const firstList = (sel) => { const h = document.querySelector(sel); let n = h; while (n && !(n.tagName === 'UL')) n = n.nextElementSibling; return n ? n.children.length : 0; };
+      return { secs, toc: document.querySelectorAll('.wk-toc li').length, check: document.querySelectorAll('.wk-check, .wk-card, .wk-int').length, ledeN: lede ? document.querySelector('.wk .lx-main').innerText.split(lede.trim().slice(0, 50)).length - 1 : 0,
+        q: firstList('#wk-kerdesek'), c: firstList('#wk-kapcsolatok'), ids: ['kerdesek', 'kapcsolatok', 'fogalmazas'].filter(x => document.getElementById('wk-' + x)).length, szinhaz: !!document.getElementById('wk-szinhaz'), title: (document.querySelector('#wkh-roviden') || {}).textContent };
+    });
+    if (JSON.stringify(r.secs) !== JSON.stringify(need) || r.toc !== need.length) F(`Mű-oldal ${wid}: a fejezetek ${r.secs.join(',')} (várt: ${need.join(',')})`);
+    if (r.check) F(`Mű-oldal ${wid}: maradt követelmény-lista vagy kártyahalom`);
+    if (r.ledeN !== 1) F(`Mű-oldal ${wid}: a lényeg-mondat ${r.ledeN}× szerepel (1 kell)`);
+    if (r.q > 3 || r.c > 4 || r.ids !== 3 || r.title !== 'A lényeg') F(`Mű-oldal ${wid}: kérdések ${r.q}, kapcsolódások ${r.c}, régi azonosítók ${r.ids}/3, cím ${r.title}`);
+    if (wid.startsWith('madach') && !r.szinhaz) F('Mű-oldal: a drámánál nincs „Színház a mű korában” sor a lényegben');
+  }
+  if (errs.length) F('Mű-oldal JS-hiba: ' + errs[0]);
+  await ctx.close();
+}
 // 5c) Szereplőábra: kiválasztás, részletkártya, bezárás billentyűvel; minden kövön típusjel
 {
   const { ctx, page, errs } = await newPage(1280, 'light');
