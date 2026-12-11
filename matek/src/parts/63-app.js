@@ -546,6 +546,69 @@
       t.map(r => "<tr><td>" + M(r[0], "inline") + "</td><td>" + M(r[1], "inline") + "</td><td>" + M(r[2] || "–", "inline") + "</td></tr>").join("") + "</tbody></table></div></section>";
   }
   const vizList = vz => vz ? (Array.isArray(vz) ? vz : [vz]) : [];
+  /* „Próbáld ki”: célfeladatok a csúszkás ábrákhoz. Az ábra mountWith-je az el._viz.get-tel adja a csúszkák értékét;
+     a feladat a beállítást ellenőrzi, és szöveges visszajelzést ad (role=status). m: az ábra címének eleje (azonosítás). */
+  const tnear = (x, y, e) => Math.abs(x - y) < (e || 1e-6);
+  const tn = x => String(Math.round(x * 1000) / 1000).replace(".", ",").replace("-", "−");
+  const TRY = {
+    "masodfoku": { m: "az ax² + bx + c parabola", tasks: [
+      { goal: "Állítsd be a csúszkákat úgy, hogy a parabolának pontosan egy közös pontja legyen az x tengellyel.", ok: g => g("a") !== 0 && tnear(g("b") * g("b") - 4 * g("a") * g("c"), 0), now: g => "Most D = b² − 4ac = " + tn(g("b") * g("b") - 4 * g("a") * g("c")) + ".", hint: "Egy közös pont akkor van, ha D = 0. Próbáld például: a = 1, b = 2, és keresd meg hozzá a c-t.", done: "D = 0: a parabola csúcsa éppen az x tengelyen van, ezért egyetlen zérushelye van." },
+      { goal: "Most érd el, hogy a parabola egyáltalán ne messe az x tengelyt.", ok: g => g("a") !== 0 && g("b") * g("b") - 4 * g("a") * g("c") < 0, now: g => "Most D = " + tn(g("b") * g("b") - 4 * g("a") * g("c")) + ".", hint: "Negatív diszkrimináns kell: például felfelé nyíló parabolánál (a > 0) emeld meg a c-t.", done: "D < 0: nincs valós zérushely, a parabola teljesen az x tengely fölött vagy alatt halad." },
+      { goal: "Végül: a parabola nyíljon lefelé, és két helyen messe az x tengelyt.", ok: g => g("a") < 0 && g("b") * g("b") - 4 * g("a") * g("c") > 0, now: g => "Most a = " + tn(g("a")) + ", D = " + tn(g("b") * g("b") - 4 * g("a") * g("c")) + ".", hint: "Lefelé nyílik, ha a < 0; két zérushely kell, tehát D > 0 (pl. a < 0 mellett legyen c > 0).", done: "a < 0 és D > 0: lefelé nyíló parabola két zérushellyel." }] },
+    "transzformaciok": { m: "g(x) = a · f(x − c) + d", tasks: [
+      { goal: "Az f(x) = x² grafikonját told el 2 egységgel jobbra és 1 egységgel lefelé.", ok: g => g("base") === "x2" && g("a") === 1 && g("c") === 2 && g("d") === -1, now: g => "Most a = " + tn(g("a")) + ", c = " + tn(g("c")) + ", d = " + tn(g("d")) + (g("base") !== "x2" ? ", és nem az x² az alapfüggvény" : "") + ".", hint: "Jobbra tolás: f(x − c) pozitív c-vel; lefelé tolás: negatív d.", done: "g(x) = (x − 2)² − 1: a csúcs a (2; −1) pontba került." },
+      { goal: "Tükrözd az x² grafikonját az x tengelyre, és told úgy, hogy a csúcs a (−1; 3) pontba kerüljön.", ok: g => g("base") === "x2" && g("a") === -1 && g("c") === -1 && g("d") === 3, now: g => "Most a = " + tn(g("a")) + ", c = " + tn(g("c")) + ", d = " + tn(g("d")) + ".", hint: "Tükrözés: a = −1. A csúcs első koordinátája c, a második d.", done: "g(x) = −(x + 1)² + 3: lefelé nyíló parabola, csúcsa (−1; 3)." }] },
+    "szogfuggvenyek": { m: "az egységkörön", tasks: [
+      { goal: "Keresd meg azt a szöget 90° és 180° között, amelynek koszinusza −0,5.", ok: g => g("a") === 120, now: g => "Most α = " + g("a") + "°, cos α ≈ " + tn(Math.cos(g("a") * Math.PI / 180)) + ".", hint: "A koszinusz az egységvektor első koordinátája; cos 60° = 0,5, és a II. negyedben a koszinusz negatív.", done: "cos 120° = −0,5, mert 120° = 180° − 60°." },
+      { goal: "Állíts be olyan szöget, amelyre sin α = cos α, és mindkettő negatív.", ok: g => g("a") === 225, now: g => "Most sin α ≈ " + tn(Math.sin(g("a") * Math.PI / 180)) + ", cos α ≈ " + tn(Math.cos(g("a") * Math.PI / 180)) + ".", hint: "Mindkét koordináta negatív a III. negyedben; ott, ahol egyenlők, a vektor az y = x egyenesen van.", done: "α = 225°: sin 225° = cos 225° = −√2/2 ≈ −0,707." }] },
+    "derivalt": { m: "a szelő meredeksége", tasks: [
+      { goal: "Hagyd a = 1-en, és vidd a h-t 0,1-re vagy kisebbre. Mihez közelít a szelő meredeksége?", ok: g => tnear(g("a"), 1, 0.01) && g("h") <= 0.1 + 1e-9, now: g => "Most a = " + tn(g("a")) + ", h = " + tn(g("h")) + ".", hint: "Állítsd az a-t 1-re, a h-t pedig balra, a 0 felé.", done: "x² esetén a szelő meredeksége 2a + h; h → 0 mellett ez 2 = f′(1), az érintő meredeksége." },
+      { goal: "Hol vízszintes az x² grafikonjának érintője? Állítsd oda az érintési pontot.", ok: g => tnear(g("a"), 0, 0.01), now: g => "Most a = " + tn(g("a")) + ", az érintő meredeksége 2a = " + tn(2 * g("a")) + ".", hint: "Vízszintes érintő: a meredekség 0, vagyis f′(a) = 2a = 0.", done: "a = 0: f′(0) = 0, itt van a parabola minimuma." }] },
+    "fuggvenyvizsgalat": { m: "az érintő meredeksége (a derivált előjele)", tasks: [
+      { goal: "Állítsd x₀-t olyan helyre, ahol a függvény csökken.", ok: g => g("x") > -1 + 1e-6 && g("x") < 1 - 1e-6, now: g => "Most f′(x₀) = " + tn(3 * g("x") * g("x") - 3) + ".", hint: "Csökken, ahol a derivált negatív: 3x² − 3 < 0.", done: "−1 < x₀ < 1 között f′(x₀) < 0, ezért itt a függvény csökken." },
+      { goal: "Keresd meg a helyi minimum helyét.", ok: g => tnear(g("x"), 1, 0.03), now: g => "Most x₀ = " + tn(g("x")) + ", f′(x₀) = " + tn(3 * g("x") * g("x") - 3) + ".", hint: "Szélsőérték ott lehet, ahol f′(x₀) = 0, és a derivált előjelet vált (− → +: minimum).", done: "x₀ = 1: f′(1) = 0, előtte csökken, utána nő – helyi minimum, értéke f(1) = −1." }] },
+    "koord-pont-egyenes": { m: "az egyenes meredeksége és tengelymetszete", tasks: [
+      { goal: "Állítsd be az y = 2x − 3 egyenest.", ok: g => g("m") === 2 && g("b") === -3, now: g => "Most y = " + tn(g("m")) + "x " + (g("b") < 0 ? "− " : "+ ") + tn(Math.abs(g("b"))) + ".", hint: "A meredekség az x szorzója, a tengelymetszet az állandó tag.", done: "m = 2: egy egységet jobbra lépve 2-t emelkedik; b = −3: a (0; −3) pontban metszi az y tengelyt." },
+      { goal: "Most vidd a P pontot az egyenesre: a távolság legyen 0.", ok: g => tnear(g("y"), g("m") * g("x") + g("b")), now: g => "Most P(" + tn(g("x")) + "; " + tn(g("y")) + "), az egyenes ott " + tn(g("m") * g("x") + g("b")) + " magasan halad.", hint: "A pont akkor van az egyenesen, ha a koordinátái kielégítik az egyenletet: y = mx + b.", done: "A P pont koordinátái kielégítik az egyenes egyenletét, ezért rajta van." }] },
+    "linearis": { m: "kétismeretlenes egyenletrendszer", tasks: [
+      { goal: "Állítsd be úgy az egyeneseket, hogy az egyenletrendszernek ne legyen megoldása.", ok: g => g("m1") === g("m2") && g("b1") !== g("b2"), now: g => "Most a meredekségek: " + tn(g("m1")) + " és " + tn(g("m2")) + ".", hint: "Nincs metszéspont, ha az egyenesek párhuzamosak: azonos meredekség, különböző tengelymetszet.", done: "Párhuzamos egyenesek: nincs közös pont, az egyenletrendszer ellentmondásos." },
+      { goal: "Most legyen végtelen sok megoldás.", ok: g => g("m1") === g("m2") && g("b1") === g("b2"), now: g => "Most m₁ = " + tn(g("m1")) + ", m₂ = " + tn(g("m2")) + ", b₁ = " + tn(g("b1")) + ", b₂ = " + tn(g("b2")) + ".", hint: "Végtelen sok közös pont akkor van, ha a két egyenes egybeesik.", done: "A két egyenes egybeesik: minden pontjuk közös, végtelen sok megoldás van." }] },
+    "vegtelen-sor": { m: "a részletösszegek |q| < 1", tasks: [
+      { goal: "Állítsd be úgy a₁-et és q-t, hogy a végtelen mértani sor összege 10 legyen.", ok: g => Math.abs(g("q")) < 1 && tnear(g("a") / (1 - Math.round(g("q") * 10) / 10), 10, 1e-6), now: g => "Most az összeg a₁ / (1 − q) = " + tn(g("a") / (1 - Math.round(g("q") * 10) / 10)) + ".", hint: "S = a₁ / (1 − q). Például q = 0,5 mellett a₁ = 5 kell.", done: "a₁ / (1 − q) = 10: a részletösszegek egyre közelebb kerülnek a 10-hez." },
+      { goal: "Érd el, hogy a részletösszegek felváltva a határérték fölött és alatt legyenek.", ok: g => Math.round(g("q") * 10) / 10 < 0, now: g => "Most q = " + tn(Math.round(g("q") * 10) / 10) + ".", hint: "A tagok előjele akkor vált, ha a hányados negatív.", done: "q < 0: a tagok előjele váltakozik, ezért a részletösszegek a határérték körül ugrálnak." }] },
+    "hasonlosag": { m: "középpontos hasonlóság λ aránnyal", tasks: [
+      { goal: "Válaszd meg λ-t úgy, hogy a kép területe az eredeti négyszerese legyen.", ok: g => g("l") === 2, now: g => "Most λ = " + tn(g("l")) + ", a terület λ² = " + tn(g("l") * g("l")) + "-szeres.", hint: "A terület a hasonlóság arányának négyzetével változik.", done: "λ = 2: a hosszak kétszeresek, a terület 2² = 4-szeres." },
+      { goal: "Most legyen a kép területe az eredeti tizenhatod része.", ok: g => g("l") === 0.25, now: g => "Most λ² = " + tn(g("l") * g("l")) + ".", hint: "λ² = 1/16 kell; ehhez λ = ?", done: "λ = 0,25 = 1/4: a terület (1/4)² = 1/16 része az eredetinek." }] },
+    "arany-szazalek": { m: "két egymást követő százalékos változás", tasks: [
+      { goal: "Az első változás legyen +25%. Mekkora második változás hozza vissza pontosan az eredeti értéket?", ok: g => g("p") === 25 && g("q") === -20, now: g => "Most a két szorzó szorzata " + tn((1 + g("p") / 100) * (1 + g("q") / 100)) + ".", hint: "1,25 · x = 1, tehát a második szorzó 0,8.", done: "1,25 · 0,8 = 1: +25% után −20% hozza vissza az eredeti értéket." },
+      { goal: "Állíts be két nem nulla változást, amelyek együtt pontosan 50%-os növekedést adnak.", ok: g => g("p") !== 0 && g("q") !== 0 && tnear((1 + g("p") / 100) * (1 + g("q") / 100), 1.5), now: g => "Most a teljes szorzó " + tn((1 + g("p") / 100) * (1 + g("q") / 100)) + ".", hint: "A két szorzó szorzata legyen 1,5 – például 1,25 · 1,2.", done: "A szorzók szorzata 1,5: ez 50%-os növekedés, pedig a két százalék összege nem 50." }] },
+    "logaritmus": { m: "az aˣ és a logₐ x egymás inverzei", tasks: [
+      { goal: "Állítsd be azt az alapot, amelyre logₐ 9 = 2.", ok: g => tnear(Math.round(g("a") * 10) / 10, 3), now: g => "Most a = " + tn(Math.round(g("a") * 10) / 10) + ", a² = " + tn(Math.pow(Math.round(g("a") * 10) / 10, 2)) + ".", hint: "logₐ 9 = 2 azt jelenti, hogy a² = 9.", done: "a = 3, mert 3² = 9." },
+      { goal: "Most legyen a logaritmusfüggvény csökkenő, és logₐ 4 = −2.", ok: g => tnear(Math.round(g("a") * 10) / 10, 0.5), now: g => "Most a = " + tn(Math.round(g("a") * 10) / 10) + ".", hint: "Csökkenő, ha 0 < a < 1; a⁻² = 4, vagyis 1/a² = 4.", done: "a = 0,5, mert 0,5⁻² = 4, és 0 < a < 1 miatt a függvény csökkenő." }] },
+    "eloszlasok": { m: "a binomiális eloszlás alakja", tasks: [
+      { goal: "Állítsd be úgy, hogy a várható érték 6 legyen, és az eloszlás szimmetrikus legyen.", ok: g => tnear(g("p"), 0.5, 1e-6) && g("n") === 12, now: g => "Most a várható érték np = " + tn(g("n") * g("p")) + ".", hint: "Szimmetrikus, ha p = 0,5; ekkor np = 6-hoz n = 12 kell.", done: "n = 12, p = 0,5: a várható érték 6, az oszlopok a 6 körül tükrösek." }] }
+  };
+  function mountTry(fig, lid, v) {
+    const t = TRY[lid], el = fig.querySelector(".viz-body");
+    if (!t || !v || String(v.title || "").indexOf(t.m) !== 0 || !el || !el._viz || fig.querySelector(".viz-try")) return;
+    const uid = "try-" + lid + "-" + (fig.dataset.vi || 0);
+    let i = 0;
+    fig.insertAdjacentHTML("beforeend", '<section class="viz-try" aria-labelledby="' + uid + '-t"><p class="viz-try-h" id="' + uid + '-t"><strong>Próbáld ki</strong> <span class="viz-try-n"></span></p>' +
+      '<p class="viz-try-goal" tabindex="-1"></p><div class="viz-try-act"><button type="button" class="btn small" data-try="check">Ellenőrzöm</button><button type="button" class="btn small ghost" data-try="next" hidden>Következő feladat</button></div>' +
+      '<p class="viz-try-fb" role="status" aria-live="polite"></p></section>');
+    const box = fig.querySelector(".viz-try"), goal = box.querySelector(".viz-try-goal"), fb = box.querySelector(".viz-try-fb"), nx = box.querySelector('[data-try="next"]'), num = box.querySelector(".viz-try-n");
+    const show = () => { const k = t.tasks[i]; num.textContent = t.tasks.length > 1 ? (i + 1) + "/" + t.tasks.length + ". feladat" : ""; goal.textContent = k.goal; fb.textContent = ""; fb.className = "viz-try-fb"; nx.hidden = true; };
+    box.addEventListener("click", e => {
+      const b = e.target.closest("[data-try]"); if (!b) return;
+      if (b.dataset.try === "next") { i = Math.min(i + 1, t.tasks.length - 1); show(); goal.focus({ preventScroll: true }); return; }
+      const k = t.tasks[i], g = el._viz.get; let good = false;
+      try { good = !!k.ok(g); } catch (er) { good = false; }
+      fb.className = "viz-try-fb " + (good ? "is-ok" : "is-no");
+      fb.textContent = good ? "Sikerült! " + k.done + (i < t.tasks.length - 1 ? "" : " Ezzel az ábra minden feladatát megoldottad.") : "Még nem. " + (k.now ? k.now(g) + " " : "") + k.hint;
+      nx.hidden = !(good && i < t.tasks.length - 1);
+    });
+    show();
+  }
   function stepContent(l, key) {
     const vz = window.VISUALS && window.VISUALS[l.id];
     switch (key) {
@@ -1800,7 +1863,7 @@
     if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); }
     app.querySelectorAll(".problem[data-key] .ers-lad").forEach(mountProbLadder);
     // ábrák csatolása
-    app.querySelectorAll && app.querySelectorAll("[data-viz]").forEach(fig => { const v = vizList(window.VISUALS && window.VISUALS[fig.dataset.viz])[Number(fig.dataset.vi) || 0]; if (v) { try { v.mount(fig.querySelector(".viz-body")); } catch (e) { /* az ábra nélkül is olvasható */ } } });
+    app.querySelectorAll && app.querySelectorAll("[data-viz]").forEach(fig => { const v = vizList(window.VISUALS && window.VISUALS[fig.dataset.viz])[Number(fig.dataset.vi) || 0]; if (v) { try { v.mount(fig.querySelector(".viz-body")); mountTry(fig, fig.dataset.viz, v); } catch (e) { /* az ábra nélkül is olvasható */ } } });
     // vizsgaszerű menet órája
     if (timerId) { clearInterval(timerId); timerId = null; }
     if (parts[0] === "gyakorlas" && parts[1] === "menet" && run && run.kind === "vizsga") {

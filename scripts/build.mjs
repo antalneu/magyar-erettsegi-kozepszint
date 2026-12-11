@@ -61,6 +61,7 @@ const data = {
   rubrics: readJSON(P('data/rubrics.json'), []), strategy: readJSON(P('data/strategy.json'), { sections: [] }),
   diagnosis: readJSON(P('data/diagnosis.json'), null), eras: readJSON(P('data/eras.json'), []), characters: (readJSON(P('data/characters.json'), { works: {} }).works || {}), portraits: (readJSON(P('data/portraits.json'), { authors: {} }).authors || {}), analyses: (readJSON(P('data/analyses.json'), { works: {} }).works || {}), oral: readJSON(P('data/oral.json'), { nyelv: [], irodalom: [] }),
   official,
+  mondatelemzes: readJSON(P('data/mondatelemzes.json'), null),   // saját gyakorlómondatok a ny-mondattan leckéhez
   fogalmazas: readJSON(P('data/fogalmazas.json'), null)   // típusútmutatók és mintadolgozatok (tools/fogalmazas/build_data.py)
 };
 
@@ -96,11 +97,11 @@ const OFF_HEAVY = ['searchText', 'solution', 'images'];
 const ORAL_LITE = ['n', 'title', 'lessons', 'topicRef', 'authors', 'works', 'keys', 'caution'];
 const pick = (o, keys) => Object.fromEntries(keys.filter(k => k in o).map(k => [k, o[k]]));
 const omit = (o, keys) => Object.fromEntries(Object.entries(o).filter(([k]) => !keys.includes(k)));
-const core = omit(data, ['lessons', 'cards', 'glossary', 'analyses', 'oral', 'official']);
+const core = omit(data, ['lessons', 'cards', 'glossary', 'analyses', 'oral', 'official', 'mondatelemzes']);
 core.official = { ...official, tasks: official.tasks.map(t => omit(t, OFF_HEAVY)) };
 core.oral = Object.fromEntries(['nyelv', 'irodalom'].map(k => [k, (data.oral[k] || []).map(o => pick(o, ORAL_LITE))]));
 const chunks = {
-  tanulas: { lessons: data.lessons, cards: data.cards, glossary: data.glossary },
+  tanulas: { lessons: data.lessons, cards: data.cards, glossary: data.glossary, mondatelemzes: data.mondatelemzes },
   official: Object.fromEntries(official.tasks.map(t => [t.id, pick(t, OFF_HEAVY)])),
   elemzes: data.analyses,
   oral: Object.fromEntries(['nyelv', 'irodalom'].flatMap(k => (data.oral[k] || []).map(o => [k + ':' + o.n, omit(o, ORAL_LITE)])))

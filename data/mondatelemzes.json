@@ -1,0 +1,602 @@
+{
+ "lesson": "ny-mondattan",
+ "label": "saját gyakorlómondatok",
+ "note": "A mondatokat a lecke gyakorlásához írtuk, nem hivatalos érettségi feladatok. A mondatrészeket az iskolai elemzés szokásos kérdéseivel azonosítjuk.",
+ "steps": [
+  {
+   "id": "all",
+   "name": "állítmány",
+   "plural": "az állítmányt",
+   "q": "Mit állít a mondat? Mit csinál? Mi történik? Milyen? Mi? – a mondat középpontja."
+  },
+  {
+   "id": "aln",
+   "name": "alany",
+   "plural": "az alanyt",
+   "q": "Ki? Mi? – akiről vagy amiről az állítmány szól; számban és személyben egyezik vele."
+  },
+  {
+   "id": "tgy",
+   "name": "tárgy",
+   "plural": "a tárgyat",
+   "q": "Kit? Mit? – többnyire -t ragos szó."
+  },
+  {
+   "id": "hat",
+   "name": "határozó",
+   "plural": "a határozókat",
+   "q": "Hol? Hová? Honnan? Mikor? Hogyan? Miért? Mi céllal? Mivel? Kivel? Kinek? – az állítmány körülményeit adja meg."
+  },
+  {
+   "id": "jel",
+   "name": "jelző",
+   "plural": "a jelzőket",
+   "q": "Milyen? Hány? Kinek a …? Minek a …? Ki az a …? – egy főnevet bővít."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "m1",
+   "text": "A fáradt diákok délután lelkesen olvasták a régi verseket.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "fáradt",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen diákok? – fáradt.",
+     "to": 2
+    },
+    {
+     "w": "diákok",
+     "r": "aln",
+     "why": "Kik olvasták a verseket? – a diákok. Többes számú, ahogy az állítmány is."
+    },
+    {
+     "w": "délután",
+     "r": "hat",
+     "k": "időhatározó",
+     "why": "Mikor olvasták? – délután."
+    },
+    {
+     "w": "lelkesen",
+     "r": "hat",
+     "k": "módhatározó",
+     "why": "Hogyan olvasták? – lelkesen."
+    },
+    {
+     "w": "olvasták",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csináltak a diákok? – olvasták. Ez a mondat közlésének középpontja."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "régi",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen verseket? – régieket.",
+     "to": 8
+    },
+    {
+     "w": "verseket",
+     "r": "tgy",
+     "why": "Mit olvastak? – verseket (-t rag)."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "Anna tegnap két levelet írt a nagymamájának.",
+   "words": [
+    {
+     "w": "Anna",
+     "r": "aln",
+     "why": "Ki írt? – Anna."
+    },
+    {
+     "w": "tegnap",
+     "r": "hat",
+     "k": "időhatározó",
+     "why": "Mikor írt? – tegnap."
+    },
+    {
+     "w": "két",
+     "r": "jel",
+     "k": "mennyiségjelző",
+     "why": "Hány levelet? – kettőt.",
+     "to": 3
+    },
+    {
+     "w": "levelet",
+     "r": "tgy",
+     "why": "Mit írt? – levelet (-t rag)."
+    },
+    {
+     "w": "írt",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinált Anna? – írt."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "nagymamájának",
+     "r": "hat",
+     "k": "részeshatározó",
+     "why": "Kinek írt? – a nagymamájának (-nak rag): ő kapja a levelet."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "text": "A szomszéd kertjében virágzik a cseresznyefa.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "szomszéd",
+     "r": "jel",
+     "k": "birtokos jelző",
+     "why": "Kinek a kertjében? – a szomszédéban. A birtokos jelző a birtokot (kertjében) bővíti.",
+     "to": 2
+    },
+    {
+     "w": "kertjében",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hol virágzik? – a kertjében."
+    },
+    {
+     "w": "virágzik",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mi történik? – virágzik."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "cseresznyefa",
+     "r": "aln",
+     "why": "Mi virágzik? – a cseresznyefa. Az alany az állítmány után is állhat."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "text": "A régi ház udvara csendes volt.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "régi",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen ház? – régi. Ez a jelző a birtokos jelzőt (ház) bővíti.",
+     "to": 2
+    },
+    {
+     "w": "ház",
+     "r": "jel",
+     "k": "birtokos jelző",
+     "why": "Minek az udvara? – a házé.",
+     "to": 3
+    },
+    {
+     "w": "udvara",
+     "r": "aln",
+     "why": "Mi volt csendes? – az udvar(a)."
+    },
+    {
+     "w": "csendes",
+     "r": "all",
+     "k": "névszói-igei állítmány",
+     "why": "Milyen volt az udvar? – csendes volt. A névszó (csendes) és a létige (volt) együtt alkotja az állítmányt.",
+     "g": "a1"
+    },
+    {
+     "w": "volt",
+     "r": "all",
+     "k": "névszói-igei állítmány",
+     "why": "A létige múlt idejű alakja: a névszói rész (csendes) mellett az állítmány része.",
+     "g": "a1"
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "text": "Péter a barátjával biciklivel ment a tóhoz.",
+   "words": [
+    {
+     "w": "Péter",
+     "r": "aln",
+     "why": "Ki ment? – Péter."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "barátjával",
+     "r": "hat",
+     "k": "társhatározó",
+     "why": "Kivel ment? – a barátjával: vele együtt ment."
+    },
+    {
+     "w": "biciklivel",
+     "r": "hat",
+     "k": "eszközhatározó",
+     "why": "Mivel ment? – biciklivel: ezt használta közben."
+    },
+    {
+     "w": "ment",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinált Péter? – ment."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "tóhoz",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hová ment? – a tóhoz."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "text": "A tanár két érdekes könyvet ajánlott nekünk.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "tanár",
+     "r": "aln",
+     "why": "Ki ajánlott? – a tanár."
+    },
+    {
+     "w": "két",
+     "r": "jel",
+     "k": "mennyiségjelző",
+     "why": "Hány könyvet? – kettőt.",
+     "to": 4
+    },
+    {
+     "w": "érdekes",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen könyvet? – érdekeset.",
+     "to": 4
+    },
+    {
+     "w": "könyvet",
+     "r": "tgy",
+     "why": "Mit ajánlott? – könyvet (-t rag)."
+    },
+    {
+     "w": "ajánlott",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinált a tanár? – ajánlott."
+    },
+    {
+     "w": "nekünk",
+     "r": "hat",
+     "k": "részeshatározó",
+     "why": "Kinek ajánlotta? – nekünk."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "text": "Az eső miatt a gyerekek bent játszottak.",
+   "words": [
+    {
+     "w": "Az"
+    },
+    {
+     "w": "eső",
+     "r": "hat",
+     "k": "okhatározó",
+     "why": "Miért játszottak bent? – az eső miatt. A főnév és a névutó (miatt) együtt egy mondatrész.",
+     "g": "h1"
+    },
+    {
+     "w": "miatt",
+     "r": "hat",
+     "k": "okhatározó",
+     "why": "A névutó (miatt) a főnévvel együtt alkotja az okhatározót.",
+     "g": "h1"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "gyerekek",
+     "r": "aln",
+     "why": "Kik játszottak? – a gyerekek."
+    },
+    {
+     "w": "bent",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hol játszottak? – bent."
+    },
+    {
+     "w": "játszottak",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csináltak a gyerekek? – játszottak."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "text": "Petőfi Sándor, a költő, Kiskőrösön született.",
+   "words": [
+    {
+     "w": "Petőfi",
+     "r": "aln",
+     "why": "Ki született Kiskőrösön? – Petőfi Sándor. A teljes név egy mondatrész.",
+     "g": "s1"
+    },
+    {
+     "w": "Sándor",
+     "r": "aln",
+     "why": "A név második tagja: a vezetéknévvel együtt egy mondatrész.",
+     "g": "s1"
+    },
+    {
+     "w": ","
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "költő",
+     "r": "jel",
+     "k": "értelmező jelző",
+     "why": "Ki az a Petőfi Sándor? – a költő. Az értelmező jelző a jelzett szó után, vesszők között áll, ugyanabban az esetben.",
+     "to": 0
+    },
+    {
+     "w": ","
+    },
+    {
+     "w": "Kiskőrösön",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hol született? – Kiskőrösön."
+    },
+    {
+     "w": "született",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mi történt Petőfivel? – született."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "text": "A diákok a csendes könyvtárban tanultak a dolgozatra.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "diákok",
+     "r": "aln",
+     "why": "Kik tanultak? – a diákok."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "csendes",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen könyvtárban? – csendesben.",
+     "to": 4
+    },
+    {
+     "w": "könyvtárban",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hol tanultak? – a könyvtárban."
+    },
+    {
+     "w": "tanultak",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csináltak a diákok? – tanultak."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "dolgozatra",
+     "r": "hat",
+     "k": "célhatározó",
+     "why": "Mire tanultak? Mi céllal? – a dolgozatra: ez a tanulás célja."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "text": "A győztes csapat boldogan ünnepelte a sikert.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "győztes",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen csapat? – győztes.",
+     "to": 2
+    },
+    {
+     "w": "csapat",
+     "r": "aln",
+     "why": "Ki ünnepelt? – a csapat."
+    },
+    {
+     "w": "boldogan",
+     "r": "hat",
+     "k": "módhatározó",
+     "why": "Hogyan ünnepelte? – boldogan."
+    },
+    {
+     "w": "ünnepelte",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinált a csapat? – ünnepelte."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "sikert",
+     "r": "tgy",
+     "why": "Mit ünnepelt? – a sikert (-t rag)."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "text": "Holnap az osztály kirándulni megy a Mátrába.",
+   "words": [
+    {
+     "w": "Holnap",
+     "r": "hat",
+     "k": "időhatározó",
+     "why": "Mikor megy? – holnap."
+    },
+    {
+     "w": "az"
+    },
+    {
+     "w": "osztály",
+     "r": "aln",
+     "why": "Ki megy? – az osztály."
+    },
+    {
+     "w": "kirándulni",
+     "r": "hat",
+     "k": "célhatározó",
+     "why": "Mi céllal megy? – kirándulni. A főnévi igenév itt célhatározó."
+    },
+    {
+     "w": "megy",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinál az osztály? – megy."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "Mátrába",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Hová megy? – a Mátrába."
+    },
+    {
+     "w": "."
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "text": "Kati a piros sálat a szekrényből vette elő.",
+   "words": [
+    {
+     "w": "Kati",
+     "r": "aln",
+     "why": "Ki vette elő? – Kati."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "piros",
+     "r": "jel",
+     "k": "minőségjelző",
+     "why": "Milyen sálat? – pirosat.",
+     "to": 3
+    },
+    {
+     "w": "sálat",
+     "r": "tgy",
+     "why": "Mit vett elő? – a sálat (-t rag)."
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "szekrényből",
+     "r": "hat",
+     "k": "helyhatározó",
+     "why": "Honnan vette elő? – a szekrényből."
+    },
+    {
+     "w": "vette",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Mit csinált Kati? – elővette. Az igekötő (elő) itt az ige után áll, de az állítmány része.",
+     "g": "a1"
+    },
+    {
+     "w": "elő",
+     "r": "all",
+     "k": "igei állítmány",
+     "why": "Az elvált igekötő (elő) az igével együtt az állítmány.",
+     "g": "a1"
+    },
+    {
+     "w": "."
+    }
+   ]
+  }
+ ]
+}

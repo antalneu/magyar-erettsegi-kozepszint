@@ -200,6 +200,43 @@ for (const id of Object.keys(content)) {
   qs.forEach((q, i) => { if (!Array.isArray(q.options) || q.options.length !== 4 || !(q.answer >= 0 && q.answer <= 3) || !q.q || !q.explain) E(`${id}: stepQuiz[${i}] hibás formájú`); });
 }
 
+// --- interaktív mondatelemzés (data/mondatelemzes.json): saját gyakorlómondatok, szavanként jelölt mondatrészekkel
+{
+  const me = rj('data/mondatelemzes.json', null);
+  if (me) {
+    const ROLES = { all: ['igei állítmány', 'névszói-igei állítmány', 'névszói állítmány'], aln: [], tgy: [], hat: ['helyhatározó', 'időhatározó', 'módhatározó', 'részeshatározó', 'társhatározó', 'eszközhatározó', 'okhatározó', 'célhatározó', 'állapothatározó'], jel: ['minőségjelző', 'mennyiségjelző', 'birtokos jelző', 'értelmező jelző'] };
+    if (!lessonIds.has(me.lesson)) E('mondatelemzes: ismeretlen lecke ' + me.lesson);
+    if (!/saját/i.test(me.label || '')) E('mondatelemzes: a címkének jeleznie kell, hogy saját gyakorlómondatok');
+    const order = (me.steps || []).map(s => s.id).join(',');
+    if (order !== 'all,aln,tgy,hat,jel') E('mondatelemzes: a lépések sorrendje állítmány → alany → tárgy → határozó → jelző legyen (most: ' + order + ')');
+    (me.steps || []).forEach(s => { if (!s.name || !s.plural || !s.q) E('mondatelemzes: hiányos lépés ' + s.id); });
+    const ids = new Set();
+    if ((me.sentences || []).length < 10) E('mondatelemzes: legalább 10 mondat kell');
+    (me.sentences || []).forEach(sn => {
+      const at = 'mondatelemzes ' + sn.id;
+      if (ids.has(sn.id)) E(at + ': ismétlődő azonosító'); ids.add(sn.id);
+      const ws = sn.words || []; let txt = '';
+      ws.forEach(w => { if (txt && !/^[.,!?;:]$/.test(w.w)) txt += ' '; txt += w.w; });
+      if (txt !== sn.text) E(at + ': a szavak nem adják ki a mondatot');
+      const gkey = (w, i) => w.g ? 'g:' + w.g : 'w:' + i, groups = {};
+      ws.forEach((w, i) => {
+        if (!w.r) { if (w.k || w.why || w.to != null || w.g) E(at + `: a(z) „${w.w}” szónak nincs mondatrésze, mégis van leírása`); return; }
+        if (!(w.r in ROLES)) return E(at + `: ismeretlen mondatrész (${w.r}) – „${w.w}”`);
+        if (!w.why || w.why.length < 8) E(at + `: „${w.w}” – hiányzik a magyarázat`);
+        if (ROLES[w.r].length && !ROLES[w.r].includes(w.k)) E(at + `: „${w.w}” – ismeretlen altípus: ${w.k}`);
+        if (!ROLES[w.r].length && w.k) E(at + `: „${w.w}” – ennél a mondatrésznél nincs altípus`);
+        if (w.r === 'jel') { const h = ws[w.to]; if (!h || w.to === i || !h.r || h.r === 'all') E(at + `: „${w.w}” jelző – hibás jelzett szó (to)`); }
+        else if (w.to != null) E(at + `: „${w.w}” – csak jelzőnek lehet jelzett szava`);
+        const k = gkey(w, i); (groups[k] = groups[k] || []).push(w);
+      });
+      Object.entries(groups).forEach(([k, g]) => { if (new Set(g.map(w => w.r)).size > 1) E(at + `: a(z) ${k} csoport szavai különböző mondatrészek`); });
+      const cnt = r => Object.values(groups).filter(g => g[0].r === r).length;
+      if (cnt('all') !== 1) E(at + ': pontosan egy állítmány kell');
+      if (cnt('aln') > 1) E(at + ': egynél több alany');
+    });
+  }
+}
+
 report();
 function report() {
   const covered = curr ? curr.requirements.filter(r => (r.lessons || []).some(l => content[l])).length : 0;

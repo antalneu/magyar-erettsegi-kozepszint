@@ -67,6 +67,7 @@
     const upd = () => { const r = render(get, out); plot.innerHTML = r[0]; read.innerHTML = r[1]; };
     el.addEventListener("input", upd); el.addEventListener("change", upd);
     upd();
+    el._viz = { get, upd }; // a „Próbáld ki” feladatok ezen keresztül olvassák a csúszkákat
     return { id, el, upd };
   }
 

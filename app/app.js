@@ -16,7 +16,7 @@ catch (e) { fatal('Az oldal adatai sérültek, nem tölthetők be.'); return; }
 if (!window.ERS || !ERS.data) { fatal('Az oldal közös modulja (ERS) hiányzik. Frissítsd az oldalt.'); return; }
 /* Darab beolvasztása: a feladat- és tételobjektumok ugyanazok maradnak (OT, OFF.tasks ezekre mutat), csak kiegészülnek. */
 function mergeChunk(name, obj) {
-  if (name === 'tanulas') { D0.lessons = obj.lessons; D0.cards = obj.cards; D0.glossary = obj.glossary; }
+  if (name === 'tanulas') { D0.lessons = obj.lessons; D0.cards = obj.cards; D0.glossary = obj.glossary; D0.mondatelemzes = obj.mondatelemzes || null; }
   else if (name === 'official') (D0.official.tasks || []).forEach(function (t) { if (obj[t.id]) Object.assign(t, obj[t.id]); });
   else if (name === 'elemzes') D0.analyses = obj;
   else if (name === 'oral') ['nyelv', 'irodalom'].forEach(function (k) { (D0.oral[k] || []).forEach(function (o) { var x = obj[k + ':' + o.n]; if (x) Object.assign(o, x); }); });
@@ -1679,6 +1679,7 @@ function lxChapters(l) {
   C.push({ id: 'fogalmak', ph: 0, step: 1, t: lit ? 'Fogalmak és eszközök' : xp ? 'Fogalmak röviden' : 'Fogalmak', sub: lit ? 'A szakkifejezések, amelyekkel pontosan írhatsz a művekről.' : xp ? 'A szakkifejezések egy-két mondatban: ismétléshez és visszakereséshez.' : 'A szakkifejezések pontos jelentése: erre épül a lecke.' });
   C.push({ id: 'modszer', ph: 1, step: 2, t: lit ? 'Elemzés lépésről lépésre' : 'Hogyan dolgozz vele', sub: lit ? 'Így fogj hozzá egy műhöz írásban és szóban.' : 'A módszer lépései, sorrendben.' });
   C.push({ id: 'peldak', ph: 1, step: 3, t: 'Kidolgozott példák', sub: 'Előbb nézd meg a mintát, aztán próbáld meg te.' });
+  if (meData(l)) C.push({ id: 'elemzo', ph: 1, step: 3, t: 'Mondatelemzés lépésről lépésre', sub: 'Saját gyakorlómondatok: jelöld meg sorban a mondatrészeket, a végén ágrajzot kapsz.' });
   if ((l.samples || []).length) C.push({ id: 'dolgozatok', ph: 1, step: 3, t: 'Mintadolgozatok', sub: 'Teljes minták, bekezdésenként jelölt szerkezettel.' });
   C.push({ id: 'hibak', ph: 1, step: 4, t: 'Gyakori hibák', sub: 'Amin a legtöbben pontot veszítenek, és a helyes változat.' });
   if (lit && lit.connections) C.push({ id: 'kapcsolodasok', ph: 2, step: 5, t: 'Kapcsolódások és összevetés', sub: 'Kihez és mihez kötheted: témakifejtő dolgozathoz és szóbelihez.' });
@@ -1717,6 +1718,7 @@ function lxBody(l, c, C) {
     case 'fogalmak': return k + '<dl class="lx-defs hlx">' + (l.concepts || []).map(function (x, i) { return '<div class="concept" id="fog-' + i + '" data-term="' + esc(norm(x.term)) + '"><dt>' + inline(x.term) + '</dt><dd>' + inline(x.def) + '</dd></div>'; }).join('') + '</dl>';
     case 'modszer': return k + '<div class="hlx">' + lxStruct(l.method, 'steps') + '</div>' + (wr && wr.template && wr.template.length ? '<h3>Szerkezeti sablon</h3><ol class="lx-steps">' + wr.template.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ol>' : '');
     case 'peldak': return k + '<div class="hlx">' + lessonStep(l, 3, true) + '</div>';
+    case 'elemzo': return k + mondatHTML(meData(l));
     case 'dolgozatok': return k + samplesBlock(l);
     case 'hibak': return k + '<div class="hlx">' + lessonStep(l, 4, true) + '</div>';
     case 'kapcsolodasok': return k + '<div class="hlx">' + lxStruct(lit.connections, 'rows') + '</div>';
@@ -1727,6 +1729,106 @@ function lxBody(l, c, C) {
     case 'onellenorzes': return k + selfCheck(l) + ((l.summary || []).length ? '' : lxSources(l));
   }
   return k;
+}
+/* ---------- Interaktív mondatelemzés (D.mondatelemzes; a ny-mondattan lecke „Mondatelemzés lépésről lépésre” fejezete) ----------
+   Lépések: állítmány → alany → tárgy → határozók → jelzők. A szavak aria-pressed gombok; az Ellenőrzés szavanként jelez,
+   a sikeres lépés után a szó alatt megmarad a mondatrész neve, a végén ágrajz készül. A kész mondatok azonosítója: mner1:mondat. */
+var ME_KEY = 'mner1:mondat', ME_POS = 0;
+function meData(l) { var m = D.mondatelemzes; return l && m && m.lesson === l.id && (m.sentences || []).length && (m.steps || []).length ? m : null; }
+function meDone() { try { var a = JSON.parse(localStorage.getItem(ME_KEY) || '[]'); return Array.isArray(a) ? a.filter(function (x) { return typeof x === 'string'; }) : []; } catch (e) { return []; } }
+function meMarkDone(id) { var a = meDone(); if (a.indexOf(id) < 0) { a.push(id); try { localStorage.setItem(ME_KEY, JSON.stringify(a)); } catch (e) { /* tárolás nélkül is működik */ } } }
+function mondatHTML(m) {
+  return '<div class="me" id="me-app"><p class="me-note"><span class="me-lbl">' + esc(m.label) + '</span> ' + esc(m.note) + '</p>' +
+    '<p class="me-hint">A névelő (<i>a, az</i>) nem önálló mondatrész, ezért nem jelölhető. Ha egy lépésnél nincs ilyen mondatrész a mondatban, jelölés nélkül nyomd meg az Ellenőrzést.</p>' +
+    '<div class="me-stage"></div></div>';
+}
+function meRoleName(m, w) { var st = m.steps.filter(function (s) { return s.id === w.r; })[0]; return st ? st.name : ''; }
+function meGroups(sn) {
+  var by = {}, list = [];
+  sn.words.forEach(function (w, i) {
+    if (!w.r) return; var key = w.g ? 'g:' + w.g : 'w:' + i;
+    if (!by[key]) { by[key] = { key: key, idx: [], r: w.r, k: w.k || '', to: null }; list.push(by[key]); }
+    by[key].idx.push(i); if (w.to != null && by[key].to == null) by[key].to = w.to;
+  });
+  var keyOf = function (i) { var w = sn.words[i]; return w.g ? 'g:' + w.g : 'w:' + i; };
+  list.forEach(function (g) { g.head = g.to != null ? by[keyOf(g.to)] || null : null; g.text = g.idx.map(function (i) { return sn.words[i].w; }).join(' '); });
+  return list;
+}
+function meTree(m, sn) {
+  var gs = meGroups(sn), pred = gs.filter(function (g) { return g.r === 'all'; })[0], subj = gs.filter(function (g) { return g.r === 'aln'; })[0];
+  var kids = function (g) { return gs.filter(function (x) { return x !== g && (x.head === g || (!x.head && g === pred && (x.r === 'tgy' || x.r === 'hat'))); }); };
+  var lab = function (g) { return g.r === 'all' ? (g.k || 'állítmány') : g.r === 'aln' ? 'alany' : g.r === 'tgy' ? 'tárgy' : (g.k || meRoleName(m, sn.words[g.idx[0]])); };
+  var node = function (g) { var k = kids(g); return '<li><span class="me-n r-' + g.r + '"><small>' + esc(lab(g)) + '</small><b>' + esc(g.text) + '</b></span>' + (k.length ? '<ul>' + k.map(node).join('') + '</ul>' : '') + '</li>'; };
+  return '<figure class="me-tree" aria-labelledby="me-tree-c"><figcaption id="me-tree-c"><b>Ágrajz</b> – az alany és az állítmány kölcsönösen feltételezik egymást (kettős vonal), alattuk a bővítményeik.</figcaption>' +
+    '<div class="me-tt">' + (subj ? '<ul class="me-col me-col-a" aria-label="Az alany és bővítményei">' + node(subj) + '</ul>' : '<p class="me-col me-col-a me-none">Ebben a mondatban nincs kitett alany.</p>') +
+    '<span class="me-link" aria-hidden="true"></span>' + (pred ? '<ul class="me-col me-col-p" aria-label="Az állítmány és bővítményei">' + node(pred) + '</ul>' : '') + '</div></figure>';
+}
+function mountMondat(box, m) {
+  if (!box || !m) return;
+  var stage = box.querySelector('.me-stage'), S = m.sentences, st;
+  function reset(i) { ME_POS = (i + S.length) % S.length; st = { s: 0, set: {}, sel: {}, shown: false, ok: false }; draw(); }
+  function cur() { return S[ME_POS]; }
+  function step() { return m.steps[st.s]; }
+  function target() { var sn = cur(), r = step() ? step().id : ''; return sn.words.map(function (w, i) { return w.r === r ? i : -1; }).filter(function (i) { return i >= 0; }); }
+  function words(fb) {
+    var sn = cur(), out = '';
+    sn.words.forEach(function (w, i) {
+      if (/^[.,!?;:]$/.test(w.w)) { out += '<span class="me-p">' + esc(w.w) + '</span>'; return; }
+      out += ' ';
+      if (!w.r) { out += '<span class="me-x">' + esc(w.w) + '</span>'; return; }
+      if (st.set[i]) { out += '<span class="me-w is-set r-' + w.r + '">' + esc(w.w) + '<small>' + esc(meRoleName(m, w)) + '</small></span>'; return; }
+      var on = !!st.sel[i], cls = fb && on ? (fb.bad.indexOf(i) >= 0 ? ' is-bad' : ' is-ok') : '';
+      out += '<button type="button" class="me-w' + cls + '" data-wi="' + i + '" aria-pressed="' + on + '"' + (st.s >= m.steps.length || st.ok ? ' disabled' : '') + '>' + esc(w.w) + '</button>';
+    });
+    return out;
+  }
+  function draw(fbHTML, fb) {
+    var sn = cur(), done = meDone(), fin = st.s >= m.steps.length, s = step();
+    stage.innerHTML = '<div class="me-head"><p class="me-count"><b>' + (ME_POS + 1) + '. mondat</b> a ' + S.length + '-ből · kész: ' + done.length + '</p>' +
+      '<div class="me-nav"><button type="button" class="btn small secondary" data-me="prev">Előző mondat</button><button type="button" class="btn small secondary" data-me="next">Következő mondat</button></div></div>' +
+      '<ol class="me-steps" aria-label="A lépések">' + m.steps.map(function (x, j) { return '<li class="' + (j < st.s ? 'is-done' : j === st.s ? 'is-cur' : '') + '"' + (j === st.s ? ' aria-current="step"' : '') + '>' + (j + 1) + '. ' + esc(x.name) + (j < st.s ? '<span class="sr-only"> (kész)</span>' : '') + '</li>'; }).join('') + '</ol>' +
+      '<h4 class="me-task" id="me-task" tabindex="-1">' + (fin ? 'Kész: minden mondatrészt megtaláltál' + (st.shown ? ' (egy részét a megoldás mutatta meg)' : '') : (st.s + 1) + '. lépés: jelöld meg ' + esc(s.plural)) + '</h4>' +
+      (fin ? '' : '<p class="me-q"><b>Kérdezz így:</b> ' + esc(s.q) + '</p>') +
+      '<p class="me-words" role="group" aria-labelledby="me-task">' + words(fb) + '</p>' +
+      (fin ? '<div class="me-fb" role="status" aria-live="polite">' + (fbHTML || '') + '</div>' + meTree(m, sn) + '<div class="me-act"><button type="button" class="btn" data-me="next">Következő mondat</button><button type="button" class="btn ghost" data-me="again">Újra ezt a mondatot</button></div>'
+        : '<div class="me-act">' + (st.ok ? '<button type="button" class="btn" data-me="go">Tovább: ' + esc(m.steps[st.s + 1] ? m.steps[st.s + 1].name : 'ágrajz') + '</button>' : '<button type="button" class="btn" data-me="check">Ellenőrzés</button><button type="button" class="btn ghost" data-me="show">Mutasd ennél a lépésnél</button>') + '</div>') +
+      (fin ? '' : '<div class="me-fb" role="status" aria-live="polite">' + (fbHTML || '') + '</div>');
+  }
+  function explain(idx, cls) {
+    var sn = cur(), seen = {};
+    return '<ul class="me-fbl">' + idx.map(function (i) { var w = sn.words[i], key = w.g || ('w' + i); if (seen[key]) return ''; seen[key] = 1;
+      var txt = sn.words.map(function (x, j) { return (x.g ? x.g === w.g : j === i) ? x.w : null; }).filter(Boolean).join(' ');
+      return '<li class="' + cls + '"><b>' + esc(txt) + '</b>' + (w.k ? ' <span class="me-k">(' + esc(w.k) + ')</span>' : '') + ': ' + esc(w.why || '') + '</li>'; }).join('') + '</ul>';
+  }
+  function succeed(tg, shown, lead) {
+    tg.forEach(function (i) { st.set[i] = true; }); st.sel = {}; st.ok = true; if (shown) st.shown = true;
+    var html = '<p class="me-ok">' + lead + '</p>' + (tg.length ? explain(tg, 'ok') : '');
+    if (st.s === m.steps.length - 1) { st.s++; st.ok = false; meMarkDone(cur().id); draw(html + '<p>Lent látod a mondat ágrajzát.</p>'); focusTask(); return; }
+    draw(html); var go = stage.querySelector('[data-me="go"]'); if (go) go.focus({ preventScroll: true });
+  }
+  function focusTask() { var t = stage.querySelector('#me-task'); if (t) t.focus({ preventScroll: true }); }
+  function check() {
+    var tg = target(), sel = Object.keys(st.sel).filter(function (k) { return st.sel[k]; }).map(Number), s = step();
+    var bad = sel.filter(function (i) { return tg.indexOf(i) < 0; }), miss = tg.filter(function (i) { return sel.indexOf(i) < 0; });
+    if (!bad.length && !miss.length) return succeed(tg, false, tg.length ? 'Pontos: megtaláltad ' + esc(s.plural) + '.' : 'Jól látod: ebben a mondatban nincs ' + esc(s.name) + '.');
+    var sn = cur(), html = '';
+    if (bad.length) html += '<ul class="me-fbl">' + bad.map(function (i) { return '<li class="bad"><b>' + esc(sn.words[i].w) + '</b>: ez nem ' + esc(s.name) + '. Tedd fel rá a kérdést: ' + esc(s.q.split(' – ')[0]) + '</li>'; }).join('') + '</ul>';
+    if (miss.length) html += '<p class="me-miss">' + (sel.length - bad.length ? 'A jelöltek közül ' + (sel.length - bad.length) + ' jó. ' : '') + 'Még ' + miss.length + ' szó hiányzik' + (meGroups(sn).some(function (g) { return g.r === s.id && g.idx.length > 1; }) ? ' (egy mondatrész több szóból is állhat)' : '') + '.</p>';
+    else if (!tg.length) html += '<p class="me-miss">Tipp: lehet, hogy ebben a mondatban nincs ' + esc(s.name) + '. Akkor jelölés nélkül nyomd meg az Ellenőrzést.</p>';
+    draw(html, { bad: bad });
+  }
+  box.addEventListener('click', function (e) {
+    var w = e.target.closest('.me-w[data-wi]'), b = e.target.closest('[data-me]');
+    if (w && !w.disabled) { var i = +w.getAttribute('data-wi'); st.sel[i] = !st.sel[i]; w.setAttribute('aria-pressed', String(!!st.sel[i])); w.classList.remove('is-ok', 'is-bad'); return; }
+    if (!b) return;
+    var a = b.getAttribute('data-me');
+    if (a === 'check') check();
+    else if (a === 'show') succeed(target(), true, 'A megoldás ennél a lépésnél:');
+    else if (a === 'go') { st.s++; st.ok = false; draw(); focusTask(); }
+    else if (a === 'next' || a === 'prev') { reset(ME_POS + (a === 'next' ? 1 : -1)); focusTask(); }
+    else if (a === 'again') { reset(ME_POS); focusTask(); }
+  });
+  reset(ME_POS);
 }
 function lxSeen(id) { return (LS.ch && LS.ch[id]) || []; }
 function viewLesson(id, stepSlug, q) {
@@ -1783,6 +1885,7 @@ function viewLesson(id, stepSlug, q) {
     };
     /* fejezetenkénti nézet (alapból egy fejezet, „Kész, következő” gombbal); az URL a látott fejezetet követi */
     var lxRoot = $('.lx');
+    var meBox = $('#main .me'); if (meBox) mountMondat(meBox, meData(l));
     if (lxRoot) ERS.chapters.mount(lxRoot, { seen: seen, start: target, end: '.endnav', onFinish: done, href: function (sid) { return '#/tananyag/' + id + '/' + sid; }, onShow: function () { lastFull = location.hash; lastRoute = parseHash().parts.join('/'); } });
     if (jumpOff && fresh) { var od = document.getElementById('erettsegi-feladatok'); if (od) ERS.chapters.reveal(od); if (od) setTimeout(function () { od.open = true; try { od.scrollIntoView(); } catch (e) {} var su = od.querySelector('summary'); if (su) su.focus({ preventScroll: true }); }, 20); }
     if (target && fresh) { var tg = document.getElementById('sec-' + target); if (tg) setTimeout(function () { try { tg.scrollIntoView(); } catch (e) {} tg.focus({ preventScroll: true }); }, 20); }
