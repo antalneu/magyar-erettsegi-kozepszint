@@ -152,6 +152,7 @@ async function mondat(b, base, W) {
   // m4: csoport (csendes volt)
   await act('next'); await press('csendes'); await act('check'); ok(/Még 1 szó hiányzik \(egy mondatrész több szóból is állhat\)/.test(await p.textContent('.me-fb')), 'többszavas mondatrész jelzése');
   const ov = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); ok(!ov, 'nincs vízszintes túlcsordulás');
+  await p.evaluate(() => Promise.all(document.getAnimations().map(an => an.finished.catch(() => null)))); // a beúszó animáció alatt a méret átmenetileg kisebb
   const small = await p.evaluate(() => [...document.querySelectorAll('#main .me button')].filter(x => x.offsetParent && x.getBoundingClientRect().height < 44).map(x => x.textContent)); ok(!small.length, 'gombok ≥44 px ' + small.join(','));
   // a végére: m1 újra, és teljes ágrajz képernyőkép
   await p.evaluate(() => localStorage.removeItem('mner1:mondat'));

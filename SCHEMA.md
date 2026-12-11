@@ -229,3 +229,34 @@ Legalább 4 szakasz, közülük legalább 2-ben táblázat; a táblázat minden 
 - A szerkezeti adatok (versszakok, sorok, szótagszám, rím) a közkincs szövegből számolva; ha nem biztos, általánosan fogalmazz (pl. „négysoros strófák”).
 - Idézet csak közkincs műből, legfeljebb egy-két sor; jogvédett szerzőnél (halála óta 70 év nem telt el) csak néhány szavas utalás.
 - Az elemzés a műoldalon „Részletes elemzés” címmel jelenik meg; a leckék műkártyáján link vezet oda.
+
+## 14. Közös modul (`shared/ers-core.js`) és a közös kulcsok
+
+A három tantárgy és a közös kezdőoldal közös kódja a `window.ERS` objektum; a töri tárolóban `src/shared/` alatt pontos másolat van (a `build-combined.mjs` és a `check-shared.mjs` ellenőrzi). A tantárgyak saját tárolása nem változott (`mner1:`, `tortkozep.v1.`, `emm.`), így a régi mentések érvényesek: a dobozok száma maradt 1–5, csak az időközök hosszabbak.
+
+**Kártyaazonosítók (`ERS.cards`)** – az alkalmazás és a build ugyanazt a függvényt hívja, ezért a közös Ismétlés ugyanazokat a kulcsokat írja:
+
+| Tárgy | Azonosító | Tárolás (kulcs → `{ box, due }`) |
+|---|---|---|
+| magyar | a kártya `id`-ja; lépéskérdés: `sq:<lecke>:<kérdés>` | `mner1:state` → `cards`, `due` ms |
+| töri | `f:<fogalom>`, `p:<személy>`, `e:<kulcs-évszám>`, `q:<lecke>#<kérdés>` | `tortkozep.v1.leitner`, `due` ISO-nap (`ÉÉÉÉ-HH-NN`) |
+| matek | `<lecke>:<sorszám>` | `emm.cards`, `due` ms |
+
+**Közös kulcsok (`erettsegi:` előtag; a mentőfájlba kerülnek, kivéve ahol jelölve):**
+
+| Kulcs | Tartalom |
+|---|---|
+| `erettsegi:profile` | `{ subjects: ["m","t","e"], dailyMin, days, onboarded: ms, split: { m, t, e } (perc/nap), review: [...] }` |
+| `erettsegi:adopt:<m\|t\|e>` | az utoljára átvett `onboarded` időbélyeg (a tárgy mentésenként egyszer veszi át a közös tervet) |
+| `erettsegi:mod:<m\|t\|e>` | a tantárgy adatainak utolsó módosítása (ms) – mentés-emlékeztető és ütközésjelzés |
+| `erettsegi:chapters` | fejezetnézet vagy teljes lecke (a „Teljes lecke egyben” kapcsoló) |
+| `erettsegi:ladder` | `{ "<tárgy>:<feladat>": { l: 0–4, s: [megnyitott részlépések] } }` (legfeljebb 600 feladat) |
+| `erettsegi:theme`, `erettsegi:gy:*` | téma; a szóbeli gyengeségtérkép összegzése |
+| `erettsegi:lastbackup`, `erettsegi:backup-snooze`, `erettsegi:first-seen` | mentés-emlékeztető (nem kerülnek a mentőfájlba) |
+| `erettsegi:pre-restore` | biztonsági másolat a legutóbbi visszatöltés előtti állapotról (nem kerül a mentőfájlba) |
+
+**Mentőfájl:** `{ app: "erettsegi", kind: "mentes", v: 1, created, keys: { <kulcs>: <nyers localStorage-érték> }, fnv, sha256 }`. Csak a négy előtag kulcsai kerülnek bele (`.hibas` és tesztkulcs nélkül). Visszatöltéskor a formátum, a kulcsok és mindkét ellenőrzőösszeg ellenőrzése után tantárgyanként lehet választani.
+
+**Közös Ismétlés adatai (a build írja):**
+- `review/cards-<s>.<hash>.json`: `{ s, topics: {id: név}, lessons: {id: cím}, lessonHref, cards: [{ id, k (fajta), t (témakör), l: [leckék], q, a (HTML; matekban előre szedett KaTeX) }] }`;
+- `review/tasks-<s>.<hash>.json`: `{ s, topics, lessons, ctx, tasks: [{ id, set, setLabel, code, date, num, part, title, otitle, topic|topics, points, lessons, imgs: [{ src, w, h }], fl: { pdf, pages }, ut: { pdf, pages }, href, ctx }] }`. A magyar szövegértési forrásszövegek (`<sor>-I-sz-00`) a `ctx`-ben vannak, nem feladatként.

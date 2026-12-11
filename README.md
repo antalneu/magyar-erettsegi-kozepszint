@@ -8,17 +8,22 @@
 
 ## Mi van benne?
 
-- **Tananyag**: leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
+- **Tananyag**: leckék fejezetenként (egyszerre egy fejezet, a végén „Kész, következő” gombbal; a „Teljes lecke egyben” kapcsoló az egész leckét mutatja, a választás megmarad; a kiegészítő részek összecsukott „Bővebben” blokkban), leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
 - **Gyakorlás**: kvíz, kártyák, memoriter, szövegalkotási műhely, önértékelő lapok.
 - **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.
-- Offline is működik, a haladás csak a böngészőben tárolódik (localStorage, `mner1:` előtag).
+- **Lépcsőzetes segítség** a hivatalos feladatoknál: feladatértelmezés → első támpont → részlépések egyenként → teljes megoldás; interaktív mondatelemzés a mondattani leckében (12 saját gyakorlómondat, billentyűzettel is).
+- **Kereshető, szűrhető, összecsukható** fogalomtár és követelménylista.
+- Offline is működik, a haladás csak a böngészőben tárolódik (localStorage, `mner1:` előtag); mentőfájlba menthető és visszatölthető (lásd lent).
 
 ## Felépítés
 
 | Mappa | Tartalom |
 |---|---|
 | `app/` | az alkalmazás (`index.html`, `app.js`, `styles.css`) – vanilla JS, hash-routeres SPA |
+| `shared/` | a három tantárgy közös kódja (`ers-core.js` + `.css`: `window.ERS`) és a PDF-író (`ers-pdf.js`); a töri tárolóban `src/shared/` alatt pontos másolat |
+| `portal/` | a közös kezdőoldal (`index.html`), a közös Ismétlés (`ismetles.html`), a service worker sablonja (`sw.js`) és a regisztráló `pwa.js` |
+| `matek/` | az emelt matek forrása (`src/`) és leírása (`matek/README.md`) |
 | `data/` | tananyag és adatok JSON-ban (leckék, szerzők, művek, szóbeli tételek, tanterv) |
 | `assets/` | betűtípusok (SIL OFL) és képek |
 | `src/` | a hivatalos feladatlapok PDF-jei és kinyert szövegük |
@@ -31,20 +36,24 @@ Node.js 18+ kell, külső csomag nem.
 
 ```bash
 node scripts/validate.mjs   # adatellenőrzés (0 hiba legyen)
-node scripts/build.mjs      # -> build/site/index.html és build/erettsegi-kozep-offline.html
+node scripts/build.mjs      # -> build/site/ (index.html + data/<darab>.<hash>.json + fonts/) és build/erettsegi-kozep-offline.html
 ```
 
-A füstteszthez (`scripts/smoke.mjs`) Playwright és Chrome szükséges.
+A `build/site` változatban az adat tartalomhash-es darabokban van (`core` beágyazva; `tanulas`, `official`, `muvek`, `oral`, `ref`, `iras`, `kereso` külön fájlban), és csak akkor töltődik le, amikor egy útvonalnak kell. Az offline egyfájlos változat mindent beágyaz. A böngészős ellenőrzésekhez Playwright és Chrome szükséges.
 
 ## Közös oldal (magyar + töri + emelt matek egy címen)
 
-A `portal/index.html` a három tantárgy közös kezdőoldala; a `scripts/build-combined.mjs` egy webhellyé fűzi össze a három kész oldalt. A matek oldal (`matek/`, lásd `matek/README.md`) kész HTML, külön build nem kell hozzá:
+A `portal/index.html` a három tantárgy közös kezdőoldala; a `scripts/build-combined.mjs` egy webhellyé fűzi össze a három kész oldalt. A sorrend:
 
 ```bash
-node scripts/build.mjs                                   # magyar -> build/site
+cp shared/ers-core.js shared/ers-core.css ../tori-erettsegi/src/shared/   # a közös modul másolata a töribe
 (cd ../tori-erettsegi && python3 scripts/build.py)       # töri -> ../tori-erettsegi/dist/site
-node scripts/build-combined.mjs [töri dist/site mappa]   # -> build/combined/{index.html, magyar/, tori/, matek/}
+node scripts/build.mjs                                   # magyar -> build/site
+node scripts/build-matek.mjs                             # matek -> build/matek (lásd matek/README.md)
+node scripts/build-combined.mjs [töri dist/site mappa]   # -> build/combined/{index.html, ismetles.html, shared/, review/, magyar/, tori/, matek/}
 ```
+
+A `build-combined` leáll, ha a töri másolata vagy egy lapba ágyazott közös modul eltér a `shared/` forrástól (ilyenkor a tantárgy buildjét újra kell futtatni). A közös oldalon mindhárom tantárgy ugyanazt az egy `shared/ers-core.<hash>.js` fájlt tölti. Indexelhető, statikus leckeoldalak is készülnek (`magyar|tori|matek/lecke/<id>.html`, `sitemap.xml`, `robots.txt`).
 
 A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a címen a többi tantárgyra visz, az „érettségi” felirat a közös kezdőoldalra. A build ehhez minden tantárgyi oldalba beírja a `window.__SITE__ = { home, sibling, subjects }` objektumot; a `subjects` a három tantárgy (`k`: `m` magyar, `t` töri, `e` matek; `short`, `title`, `href`), a `sibling` a régi, kéttantárgyas változat kedvéért maradt. A kezdőoldal mindhárom tantárgy böngészőben tárolt haladását mutatja (matek: `emm.status`, `emm.steps`, `emm.lastlesson`), a témabeállítás (`erettsegi:theme`) közös. Az önálló buildek változatlanok.
 
@@ -53,7 +62,7 @@ A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a c�
 A közös oldal telefonra telepíthető (ikon a kezdőképernyőn), és internet nélkül is működik. A `build-combined.mjs` ehhez a következőket állítja elő:
 
 - `manifest.webmanifest`: név, ikonok (`assets/icons/`), gyorsindítók a tantárgyakhoz (a matekhoz is) és a szóbeli tételekhez;
-- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval. Telepítéskor a négy HTML-oldal (kezdőoldal, magyar, töri, matek) és az ikonok töltődnek le (kb. 14 MB). A képek és a PDF-ek megnyitáskor kerülnek a tárba, vagy egyszerre, a kezdőoldal „Képek és feladatlapok letöltése” gombjával. Ami egy új kiadásban megváltozott, az automatikusan cserélődik;
+- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval és útvonal→hash jegyzékkel. Telepítéskor csak a kezdőoldal és az ikonok töltődnek le (11 fájl, kb. 0,6 MB). Egy tantárgy (vagy a közös Ismétlés) fájljai akkor kerülnek a tárba, amikor először megnyitod (a lap `{warm: '<tantárgy>'}` üzenetet küld). A képek és a PDF-ek megnyitáskor, vagy tantárgyanként egyszerre, a kezdőoldal letöltés-gombjával. Új kiadásnál csak a megváltozott fájlok jönnek le újra, és csak a már használt tantárgyakból;
 - `offline-assets.json`: a képek és PDF-ek listája méretekkel;
 - `portal/pwa.js`: mind a négy oldalba beágyazva regisztrálja a service workert, és új kiadásnál „Új változat érhető el – Frissítés” értesítést mutat.
 
@@ -63,9 +72,50 @@ iPhone-on a telepített app a Safaritól külön tárolja a haladást: átvitelh
 
 Próba: `node scripts/check-pwa.mjs [--shots]`. Alútvonalon szolgálja ki az oldalt, mint a GitHub Pages, és ellenőrzi a telepíthetőséget, az internet nélküli betöltést, az offline csomagot, a frissítést és a beágyazott módot.
 
+### Közös terv és eligazítás
+
+Első alkalommal a kezdőoldal „Közös terv” része (vagy bármelyik tantárgy Mai terve mellett a „Beállítom” gomb) megkérdezi, mely tárgyakból készülsz, mennyi a napi időd és hány napot tanulsz egy héten. A napi idő a tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában oszlik meg (`ERS.onboard.split`). A tárgyak saját beállításai ezt mentésenként egyszer átveszik (töri: napi perc, heti cél; magyar: heti napok; matek: a tanulási terv heti óraszáma), utána a tantárgyban kézzel állított érték marad. Tárolás: `erettsegi:profile`, `erettsegi:adopt:<m|t|e>`.
+
+### Közös Ismétlés és PDF-feladatsor
+
+Az `ismetles.html` mindhárom tantárgy ismétlőkártyáit egy helyen kezeli; a tantárgyak Ismétlés oldala is ide linkel.
+
+- **Állapot:** tárgyanként és témakörönként a lejárt, a mai, az 1–3 napon belül esedékes és a gyenge (1. dobozos) kártyák, témakörönként „Gyakorold” gombbal.
+- **Ismétlés:** a kiválasztott tárgyak kártyái keverve; elöl a lejártak, a vizsgához közelebbi tárgy nagyobb súllyal. Új kártya csak elkezdett vagy kész leckéből jön, tárgyanként legfeljebb 5. Értékelés: Nem tudtam / Bizonytalan / Tudtam, a tantárgyak saját tárolási formátumában visszaírva (töri: ISO-nap, magyar és matek: ms). Az ütemező a közös `ERS.srs`: 1, 3, 8, 21, 45 napos időközök, a vizsga előtti második napnál nem később.
+- **Feladatsor-összeállító:** tárgyak, témakörök, rész (I./II.), darabszám, „csak még nem megoldott”. A lista a tárgy feladatoldalára linkel; a **PDF letöltése** gomb A4-es PDF-et készít (címoldal a feladatlistával; feladatonként a hivatalos feladatlapról kivágott kép, a feladatsor, a témakör, a pontszám és a forrás: Oktatási Hivatal, feladatlap- és javítási útmutató-oldal; a végén a felhasznált feladatsorok). Csak a projektben meglévő hivatalos feladatképek kerülnek bele, saját feladat nem. A PDF képekből áll, a szövege nem jelölhető ki.
+- Az adatot a build írja: `review/cards-<m|t|e>.<hash>.json` (a kártyák ugyanazzal az `ERS.cards` függvénnyel, amellyel az alkalmazások, így az azonosítók egyeznek) és `review/tasks-<m|t|e>.<hash>.json`. Hiányzó kép vagy PDF, illetve ismétlődő kártyaazonosító esetén a build leáll.
+
+### Mentés és visszatöltés
+
+A kezdőoldalon és a három tantárgy Haladás oldalán: **Mentőfájl letöltése** (`erettsegi-mentes-ÉÉÉÉ-HH-NN.json`). A fájlban van mindhárom tantárgy haladása, az ismétlési ütemezés, a lecke- és feladatállapot, valamint a közös beállítások, SHA-256 és FNV ellenőrzőösszeggel. **Visszatöltés:**
+
+- a sérült, módosított, csonka vagy idegen fájlt elutasítja, és ilyenkor a meglévő adatokhoz nem nyúl;
+- tantárgyanként összevetést mutat (kész leckék, kártyák, utolsó módosítás itt és a fájlban), és tantárgyanként választhatsz („megtartom” / „a fájlból”);
+- felülírás előtt biztonsági másolatot készít, amely letölthető és visszaállítható;
+- csendes felülírás nincs.
+
+Ha 7 napja nem mentettél, de azóta tanultál, nem blokkoló emlékeztető jelenik meg („Mentés most” / „Később”, 3 nap halasztás). A közös Ismétlés írásait a nyitott tantárgyi fülek a `storage` eseményből átveszik. Eszközök közti felhős szinkron nincs: a statikus oldal mögött nincs háttérszolgáltatás.
+
 ### Gyengeségtérkép
 
 Mindkét tantárgy Szóbeli oldalán színes rács mutatja a tételeket: zöld = megy, sárga = bizonytalan, piros = még nem, szürke = nincs adat. A szín az önértékelésből, a felmondás / felelet-gyakorló eredményéből, (töriben) a tételhúzás-szimulátorból és a kapcsolódó leckék kérdéseiből számolódik. Alatta „Ezzel foglalkozz most” lista áll. A közös kód a két `app.js` `GY-BEGIN … GY-END` blokkja, a részletek a `SCHEMA.md`-ben. A kezdőoldal a tantárgyak `erettsegi:gy:*` összegzését mutatja.
+
+## Ellenőrzések
+
+```bash
+node scripts/validate.mjs           # adatellenőrzés
+node scripts/check_official.mjs     # hivatalos feladatok, besorolás, megoldások
+node scripts/check-learn.mjs        # leckekérdések
+node scripts/check-shared.mjs       # a közös modul egységtesztjei (ütemező, formátumok, kártyák, mentés, eligazítás) – böngésző nélkül
+node scripts/smoke.mjs              # magyar oldal, minden útvonal (build/site)
+node scripts/check-srs.mjs          # ismétlés, mentés-emlékeztető, fülek közti szinkron
+node scripts/check-interactive.mjs  # lépcsőzetes segítség, mondatelemző, „Próbáld ki”, ok–okozati ábrák
+node scripts/check-review.mjs       # közös Ismétlés, feladatsor, PDF-szerkezet, eligazítás (build/combined)
+node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előtöltés, offline, frissítés (build/combined)
+node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
+```
+
+Az `a11y.mjs`-hez az axe-core kell: `npm i --no-save axe-core`, vagy `AXE_CORE=/út/axe.min.js`.
 
 ## Források és jogok
 

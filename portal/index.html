@@ -12,7 +12,7 @@
 <style>/*__FONTS__*/
 /* ===== érettségi – közös kezdőoldal (Truffle-ihletésű rendszer, 7. változat) ===== */
 :root{
-  --bg:#ffffff; --bg2:#f2f2f2; --sunk:#f7f7f7; --ink:#000000; --ink2:#333333; --muted:#666666;
+  --bg:#ffffff; --bg2:#f2f2f2; --sunk:#f7f7f7; --card:#ffffff; --ink:#000000; --ink2:#333333; --muted:#666666;
   --line:#e6e6e6; --line2:#b3b3b3; --btn:#333333; --btn-hover:#000000; --btn-ink:#ffffff; --btn2:#ededed; --btn2-hover:#d9d9d9;
   --cream:#f2ebe2; --cream2:#f8f4ee; --fog:#e4ebef; --fog2:#f3f6f8; --orange:#fc4c02; --slate:#46708a; --violet:#6a55b5;
   --dock:rgba(0,0,0,.8); --dock-ink:#ffffff; --dock-muted:rgba(255,255,255,.6); --dock-hover:rgba(255,255,255,.1);
@@ -21,19 +21,19 @@
   color-scheme:light;
 }
 :root[data-theme="dark"]{
-  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --card:#0f0f0f; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
   --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
   --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf; --violet:#a898e6;
   --dock:rgba(26,26,26,.86); color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --card:#0f0f0f; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
   --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
   --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf; --violet:#a898e6;
   --dock:rgba(26,26,26,.86); color-scheme:dark;
 }}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}

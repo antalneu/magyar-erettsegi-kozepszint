@@ -837,7 +837,7 @@ details.sec > :not(summary) + :not(summary) { margin-top: .6rem; }
 .memo-t { color: var(--ok); background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
 .memo-k { color: var(--accent); background: var(--accent-weak); border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
 .memo-e { color: var(--muted); background: transparent; border-color: var(--line-strong); }
-.memo-oh { font-weight: 600; opacity: .85; }
+.memo-oh { font-weight: 600; }
 .memo-row { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; margin-top: .45rem; font-family: var(--font-ui); font-size: var(--step--1); }
 .ftab { display: inline-flex; align-items: center; gap: .35rem; color: var(--muted); cursor: pointer; }
 .ftab input { width: 1.05rem; height: 1.05rem; accent-color: var(--ok); margin: 0; }
