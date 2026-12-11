@@ -275,7 +275,6 @@ p.prose, span.prose { display: block; }
 .problem-head .done-toggle { margin-left: auto; }
 .done-toggle { display: inline-flex; gap: .4rem; align-items: center; color: var(--muted); }
 .done-toggle input { width: 1rem; height: 1rem; accent-color: var(--ok); }
-.hintbox { display: grid; gap: .45rem; }
 .hint { border-left: 2px solid var(--accent); padding-left: .8rem; }
 .hint b { font-family: var(--font-ui); }
 .solution { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; display: block; }
@@ -502,9 +501,6 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); }
 .attempt label { font-family: var(--font-ui); font-size: var(--step--1); font-weight: 600; color: var(--muted); }
 textarea { font: inherit; font-size: var(--step-0); color: var(--text); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: .45rem .6rem; width: 100%; max-width: 100%; resize: vertical; }
 textarea:focus-visible, input[type="file"]:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
-.btn.locked { color: var(--muted); border-style: dashed; }
-.lockmsg { margin: 0; }
-.flash-note { color: var(--text); }
 .lvl-head { font-family: var(--font-ui); font-size: var(--step-0); font-weight: 600; margin: 1.2rem 0 .3rem; display: flex; gap: .5rem; align-items: baseline; }
 .selfcheck-block { display: grid; gap: .4rem; }
 .selfcheck li > * + * { margin-top: .35rem; }

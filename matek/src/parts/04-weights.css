@@ -344,7 +344,6 @@ main{padding-block:40px 64px}
 .btn.big{min-height:44px;padding:6px 22px;font-size:.75rem}
 .btn.warn{background:var(--bad-soft);color:var(--warn);box-shadow:none}
 .btn.warn:hover{background:var(--bad-soft);color:var(--warn);filter:saturate(1.2)}
-.btn.locked{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--u-line-2)}
 .btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
 .btn .small,.btn .muted{text-transform:none;letter-spacing:.01em;opacity:.75}
 @media (pointer:coarse){.btn.small{min-height:44px}}

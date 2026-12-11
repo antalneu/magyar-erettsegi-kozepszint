@@ -2106,13 +2106,11 @@ function viewOffTask(id) {
   h += '</div><div class="btnrow">' + pdfLink(s.fl, t.flPage, 'Feladatlap PDF (' + t.flPage + '. oldal)') + '<span id="utlink"' + (tried ? '' : ' hidden') + '>' + pdfLink(s.ut, t.utPage, 'Javítási útmutató PDF (' + t.utPage + '. oldal)') + '</span></div>';
   if (D.meta.officialSource) h += '<p class="small muted">Forrás: Oktatási Hivatal, ' + esc(s.label) + ' középszintű feladatlap és javítási-értékelési útmutató. Eredeti: <a href="' + esc(D.meta.officialSource) + '" target="_blank" rel="noopener noreferrer">oktatas.hu – érettségi feladatsorok</a></p>';
   if ((t.solution || t.classOnly) && t.points > 0) {
-    h += '<div class="card attempt" data-off="' + esc(id) + '"><h2 style="margin-top:0">Előbb oldd meg</h2><p class="small muted">Írd le a válaszodat (elég pár kulcsszó), vagy jelöld, hogy papíron megoldottad. A megoldás ezután nyílik meg.</p><div class="field"><label for="offans">A válaszod</label><textarea id="offans" data-act="offattempt" data-key="' + esc(okey) + '" data-id="' + esc(id) + '">' + esc(drafts[okey] || '') + '</textarea></div><div class="btnrow"><button class="btn secondary" data-act="offpaper" data-id="' + esc(id) + '"' + (tried ? ' hidden' : '') + '>Papíron megoldottam</button></div></div>';
+    h += '<div class="card attempt" data-off="' + esc(id) + '"><h2 style="margin-top:0">Előbb oldd meg</h2><p class="small muted">Írd le a válaszodat (elég pár kulcsszó), vagy jelöld, hogy papíron megoldottad. Ha elakadsz, lent lépésenként kérhetsz segítséget; a részlépések és a teljes megoldás a próbálkozásod után nyílnak meg.</p><div class="field"><label for="offans">A válaszod</label><textarea id="offans" data-act="offattempt" data-key="' + esc(okey) + '" data-id="' + esc(id) + '">' + esc(drafts[okey] || '') + '</textarea></div><div class="btnrow"><button class="btn secondary" data-act="offpaper" data-id="' + esc(id) + '"' + (tried ? ' hidden' : '') + '>Papíron megoldottam</button></div></div>';
   }
-  if (t.classOnly && t.points > 0) {
-    h += '<div class="card" id="offsol"' + (tried ? '' : ' hidden') + '><h2 style="margin-top:0">Megoldás és pontozás</h2><p>Ehhez a feladathoz nem írtunk saját megoldást: a hivatalos javítási-értékelési útmutató <strong>' + t.utPage + '. oldalán</strong> találod az elfogadható válaszokat és a pontozást.</p><div class="btnrow">' + pdfLink(s.ut, t.utPage, 'Javítási útmutató, ' + t.utPage + '. oldal') + '</div></div>';
-  }
-  if (t.solution) {
-    h += '<details class="card" id="offsol"' + (tried || !t.points ? '' : ' hidden') + '><summary>Megoldás és pontozás (saját megfogalmazás, a hivatalos útmutató alapján)</summary><div class="inner"><div class="prose">' + md(t.solution.summary) + '</div>';
+  if ((t.solution || t.classOnly) && t.points > 0) h += offLadder(t, srcT);
+  else if (t.solution) {
+    h += '<details class="card" id="offsol"><summary>Megoldás és pontozás (saját megfogalmazás, a hivatalos útmutató alapján)</summary><div class="inner"><div class="prose">' + md(t.solution.summary) + '</div>';
     if (t.solution.parts && t.solution.parts.length) h += '<div class="tablewrap soltable"><table><thead><tr><th scope="col">Rész</th><th scope="col">Pont</th><th scope="col">Elvárt válasz / szempont</th></tr></thead><tbody>' + t.solution.parts.map(function (pp) { return '<tr><td>' + esc(pp.label) + '</td><td>' + esc(pp.points) + '<span class="soltable-u"> pont</span></td><td>' + (/\n/.test(pp.text) ? '<div class="prose cellprose">' + md(pp.text) + '</div>' : inline(pp.text)) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     h += '<p class="small muted">A pontos, kötelező érvényű szöveg a hivatalos javítási-értékelési útmutatóban található.</p></div></details>';
   }
@@ -2124,10 +2122,54 @@ function viewOffTask(id) {
     h += '<div class="card"><h2 style="margin-top:0">Hol csúszott el?</h2><fieldset class="whyset"><legend class="small muted">Válaszd ki a fő okot, és megmutatjuk, mit nézz át.</legend>' + Object.keys(WHY).map(function (k) { return '<label class="opt"><input type="radio" name="why" data-act="why" data-id="' + esc(id) + '" value="' + k + '"' + (why === k ? ' checked' : '') + '> <span>' + esc(WHY[k][0]) + '</span></label>'; }).join('') + '</fieldset>' + (why ? whyAdvice(t, why) : '') + '</div>';
   }
   // szomszédok
+  if ((t.solution || t.classOnly) && t.points > 0) afterRender = function () { ERS.ladder.mount($('#main'), { id: 'magyar:' + id, gate: { from: 3, open: !!tried, onBlocked: function () { var a = $('#offans'); if (a) a.focus(); } } }); };
   rememberRecent('#/erettsegi/' + id, t.title, 'Érettségi feladat, ' + (s.label || ''));
   var same = OFF.tasks.filter(function (x) { return x.set === t.set; }), i = same.indexOf(t);
   h += '<div class="pager">' + (i > 0 ? '<a class="btn ghost" href="#/erettsegi/' + esc(same[i - 1].id) + '">Előző feladat</a>' : '<span></span>') + (i < same.length - 1 ? '<a class="btn ghost" href="#/erettsegi/' + esc(same[i + 1].id) + '">Következő feladat</a>' : '') + '</div>';
   return { title: t.title, html: h };
+}
+
+/* lépcsőzetes segítség egy hivatalos feladathoz. I. rész: értelmezés = rész és pontbontás, támpont = a kapcsolt lecke
+   fogalmai közül azok, amelyek a feladat szövegében is előfordulnak, részlépések = a megoldás részei. II. rész: értelmezés =
+   a fogalmazástípus útmutatója, támpont = a bevezetés felépítése és indító kérdések, részlépések = a tartalmi minőség elvárásai egyenként. */
+function offLadder(t, srcT) {
+  var s = SETS[t.set] || {}, sol = t.solution || {}, parts = sol.parts || [], isII = t.part === 'II', kz = szkOf(t), gd = kz ? FG.guides[kz.id] : null;
+  var ls = (t.lessons || []).filter(function (x) { return has(L, x); });
+  var read = '<p><strong>Mit kér a feladat?</strong> ' + esc(t.title) + '</p><ul><li>' + esc(PARTS[t.part] || t.part) + ', <strong>' + t.points + ' pont</strong>' +
+    (parts.length > 1 ? (isII ? '; értékelési szempontok: ' : '; ' + parts.length + ' részfeladat: ') + parts.map(function (pp) { return esc(pp.label) + ' (' + esc(pp.points) + ' p)'; }).join(' · ') : '') + '</li>' +
+    (gd ? '<li>Fogalmazástípus: <strong>' + esc(kz.long) + '</strong>. ' + inline(gd.rovid || '') + '</li>' : '') +
+    (srcT ? '<li>A válaszhoz a feladatsor forrásszövegét használd (fent, a „Forrásszöveg” dobozban).</li>' : '') +
+    (ls.length ? '<li>Kapcsolódó lecke: ' + ls.map(function (x) { return refLink(x); }).join(', ') + '</li>' : '') + '</ul>' +
+    (gd && gd.mikor ? '<div class="prose">' + md(gd.mikor) + '</div><p class="small"><a href="#/gyakorlas/fogalmazas/' + esc(kz.id) + '">A fogalmazástípus teljes útmutatója →</a></p>' : '');
+  var hint = '';
+  if (isII && gd) {
+    var sb = (gd.sablon || [])[0];
+    hint = (sb ? '<p><strong>Kezdd így – ' + esc(sb.resz) + (sb.szo ? ' (' + esc(sb.szo) + ' szó)' : '') + ':</strong> ' + inline(sb.mit) + '</p>' : '') +
+      ((gd.kerdesek || []).length ? '<p><strong>Kérdések, amelyekkel elindulhatsz:</strong></p><ul>' + gd.kerdesek.slice(0, 3).map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : '');
+  } else {
+    var txt = ' ' + norm(t.searchText || t.title) + ' ', seen = {}, cs = [];
+    ls.forEach(function (x) { (L[x].concepts || []).forEach(function (c) { var k = norm(c.term); if (k.length > 2 && !seen[k] && txt.indexOf(' ' + k) >= 0) { seen[k] = 1; cs.push({ c: c, l: x }); } }); });
+    if (!cs.length && ls.length) cs = (L[ls[0]].concepts || []).slice(0, 3).map(function (c) { return { c: c, l: ls[0] }; });
+    if (cs.length) hint = '<p>Ezek a fogalmak segítenek a válaszban:</p><ul>' + cs.slice(0, 4).map(function (x) { return '<li><strong>' + inline(x.c.term) + '</strong> – ' + inline(x.c.def) + ' <span class="small">(<a href="#/tananyag/' + esc(x.l) + '/fogalmak?f=' + encodeURIComponent(norm(x.c.term)) + '">a leckében</a>)</span></li>'; }).join('') + '</ul>';
+  }
+  var steps = [];
+  if (isII) {
+    var tm = parts.filter(function (pp) { return /^Tartalmi/.test(pp.label); })[0];
+    var items = tm ? String(tm.text).split('\n').map(function (ln) { var m = ln.match(/^\s*(\d+)\.\s+(.+)$/); return m ? m[2] : null; }).filter(Boolean) : [];
+    if (items.length >= 2) steps = items.map(function (x, i) { return { label: (i + 1) + '. elvárás:', html: inline(x) }; });
+    else if (gd && (gd.sablon || []).length) steps = gd.sablon.map(function (x) { return { label: x.resz + (x.szo ? ' (' + x.szo + ' szó):' : ':'), html: inline(x.mit) }; });
+  } else {
+    steps = parts.map(function (pp) { return { label: pp.label, html: (/\n/.test(pp.text) ? '<div class="prose cellprose">' + md(pp.text) + '</div>' : inline(pp.text)) + ' <span class="badge">' + esc(pp.points) + ' pont</span>' }; });
+  }
+  var full = t.classOnly && !t.solution
+    ? '<p>Ehhez a feladathoz nem írtunk saját megoldást: a hivatalos javítási-értékelési útmutató <strong>' + t.utPage + '. oldalán</strong> találod az elfogadható válaszokat és a pontozást.</p><div class="btnrow">' + pdfLink(s.ut, t.utPage, 'Javítási útmutató, ' + t.utPage + '. oldal') + '</div>'
+    : '<div class="prose">' + md(sol.summary || '') + '</div>' +
+      (parts.length ? '<div class="tablewrap soltable"><table><thead><tr><th scope="col">Rész</th><th scope="col">Pont</th><th scope="col">Elvárt válasz / szempont</th></tr></thead><tbody>' + parts.map(function (pp) { return '<tr><td>' + esc(pp.label) + '</td><td>' + esc(pp.points) + '<span class="soltable-u"> pont</span></td><td>' + (/\n/.test(pp.text) ? '<div class="prose cellprose">' + md(pp.text) + '</div>' : inline(pp.text)) + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') +
+      '<p class="small muted">Saját megfogalmazás a hivatalos javítási-értékelési útmutató alapján; a pontos, kötelező érvényű szöveg az útmutatóban található.</p>';
+  return '<div id="offsol">' + ERS.ladder.html({ id: 'magyar:' + t.id, title: 'Segítség lépésenként',
+    lead: 'Mindig csak a következő lépcsőt nyisd ki: feladatértelmezés → első támpont → részlépések → teljes megoldás. Az első kettő már most nyitható, a részlépések és a megoldás a próbálkozásod után.',
+    read: read, hint: hint, steps: steps, full: full, fullLabel: t.classOnly && !t.solution ? 'Megoldás a hivatalos útmutatóban' : 'Teljes megoldás és pontozás',
+    gate: { from: 3, note: 'A részlépések és a teljes megoldás a próbálkozásod után nyílnak meg: írd le fent a válaszodat (legalább pár szót), vagy jelöld, hogy papíron megoldottad.' } }) + '</div>';
 }
 
 function whyAdvice(t, why) {
@@ -3278,7 +3320,7 @@ document.addEventListener('click', function (e) {
       if (v === 'new') delete S.official[oid]; else S.official[oid] = v; save(); render(); var fr = v === 'fail' ? $('input[name="why"]') : null;
       if (fr) { fr.focus(); toast('Elmentve a haladásba. Válaszd ki, hol csúszott el.'); break; }
       toast(v === 'new' ? 'Jelölés törölve.' : 'Elmentve a haladásba.'); var fb2 = $('[data-act="offmark"][data-v="' + v + '"]') || $('[data-act="offmark"]'); if (fb2) fb2.focus(); break;
-    case 'offpaper': LS.att[el.getAttribute('data-id')] = true; saveLearn(); render(); var os = $('#offsol'); if (os) { os.open = true; var ofx = os.querySelector('summary') || os.querySelector('a'); if (ofx) ofx.focus(); } break;
+    case 'offpaper': LS.att[el.getAttribute('data-id')] = true; saveLearn(); render(); var ofb = $('#offsol [data-lad-next]:not([hidden])') || $('#offsol summary'); if (ofb) ofb.focus(); $('#live').textContent = 'Lent, a Segítség lépésenként részben most már a részlépések és a teljes megoldás is nyitható.'; break;
     case 'timertoggle': if (el.getAttribute('data-ended') || TIMER.left <= 0) { TIMER.left = PHASES[TIMER.phase][1]; el.removeAttribute('data-ended'); var ck = $('#clock'); if (ck) ck.textContent = fmtMMSS(TIMER.left); }
       TIMER.running = !TIMER.running; if (TIMER.running) startTick(); else stopTimer(); el.textContent = TIMER.running ? 'Szünet' : 'Folytatás'; $('#clocklive').textContent = TIMER.running ? PHASES[TIMER.phase][0] + ' elindult, ' + Math.ceil(TIMER.left / 60) + ' perc.' : 'Szünet.'; break;
     case 'timerreset': stopTimer(); TIMER.running = false; TIMER.left = PHASES[TIMER.phase][1]; render(); var tb2 = $('[data-act="timertoggle"]'); if (tb2) tb2.focus(); break;
@@ -3320,7 +3362,7 @@ document.addEventListener('input', function (e) {
   if (e.target.matches('textarea[data-act="offattempt"]')) {
     var ok3 = e.target.getAttribute('data-key'), oid3 = e.target.getAttribute('data-id');
     if (e.target.value) drafts[ok3] = e.target.value; else delete drafts[ok3]; saveDrafts();
-    if (e.target.value.trim().length >= 15 && !LS.att[oid3]) { LS.att[oid3] = true; saveLearn(); ['#offsol', '#utlink', '#offmarkbox', '#offminta'].forEach(function (sel3) { var x = $(sel3); if (x) x.hidden = false; }); var pb = $('[data-act="offpaper"]'); if (pb) pb.hidden = true; $('#live').textContent = 'Megnyílt a megoldás és a pontozás a szövegmező alatt.'; }
+    if (e.target.value.trim().length >= 15 && !LS.att[oid3]) { LS.att[oid3] = true; saveLearn(); ['#utlink', '#offmarkbox', '#offminta'].forEach(function (sel3) { var x = $(sel3); if (x) x.hidden = false; }); ERS.ladder.unlock($('#main')); var pb = $('[data-act="offpaper"]'); if (pb) pb.hidden = true; $('#live').textContent = 'A lenti Segítség lépésenként részben most már a részlépések és a teljes megoldás is nyitható.'; }
     return;
   }
   if (e.target.matches('textarea[data-act="attempt"]')) {

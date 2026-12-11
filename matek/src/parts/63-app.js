@@ -446,7 +446,6 @@
   const unlocked = {};
   function problemHTML(x, opts) {
     const { lesson: l, p, key } = x; opts = opts || {};
-    const open = solUnlocked(key);
     const did = "pd-" + key.replace(/[^a-z0-9]/gi, "-");
     return '<article class="problem" data-key="' + key + '"><div class="problem-head"><span class="lvl l' + p.lvl + '">' + LVL[p.lvl] + "</span>" +
       (opts.showLesson ? '<span class="src">' + lessonLink(l, "gyakorlas") + "</span>" : '<span class="src">' + (x.i + 1) + ". feladat</span>") +
@@ -454,19 +453,41 @@
       (opts.inRun ? "" : '<span class="pstate" role="status" data-pstate="' + key + '">' + probResultText(key) + "</span>") + "</div>" +
       '<div class="pq">' + M(p.q) + "</div>" +
       '<div class="attempt"><label for="' + did + '">Az eredményed vagy az első lépésed <span class="muted">(csak neked, nem mentjük)</span></label><textarea id="' + did + '" rows="2" data-draft="' + key + '">' + esc(drafts[key] || "") + "</textarea></div>" +
-      '<div class="hintbox" aria-live="polite"></div>' +
-      '<div class="btnrow">' + (p.hints.length ? '<button type="button" class="btn ghost small" data-act="hint" data-key="' + key + '">' + (p.hints.length > 1 ? "Segítség: 1. tipp a " + p.hints.length + "-ből" : "Segítség: tipp") + "</button>" : "") +
-      '<button type="button" class="btn ghost small' + (open ? "" : " locked") + '" data-act="sol" data-key="' + key + '" aria-controls="sol-' + key + '" aria-expanded="false"' + (open ? "" : ' aria-disabled="true"') + ">" + (open ? "Teljes megoldás" : "Teljes megoldás (előbb próbálkozz)") + "</button></div>" +
-      '<p class="lockmsg small muted" data-lockmsg="' + key + '"' + (open ? " hidden" : "") + ">A teljes megoldás akkor nyílik meg, ha beírtad az eredményed vagy az első lépésed, vagy már végignézted a tippeket.</p>" +
-      '<div class="solution" id="sol-' + key + '" hidden><span class="ex-label">Teljes megoldás</span><div class="sol-body"></div></div>' +
+      ERS.ladder.html({ id: probLadId(key), level: opts.hl || 5, title: "Segítség lépésenként", lead: "Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: feladatértelmezés → első tipp → további tippek → teljes megoldás.",
+        read: true, hint: p.hints.length ? true : "", steps: p.hints.slice(1).map((_, i) => ({ label: (i + 2) + ". tipp:", html: true })), full: true, fullLabel: "Teljes megoldás",
+        gate: { from: 4, note: "A teljes megoldás akkor nyílik meg, ha beírtad az eredményed vagy az első lépésed, vagy végignézted a tippeket." } }) +
       (opts.inRun ? "" : '<div class="assess ui"><span>Hogy ment?</span><button type="button" class="btn small" data-act="p-ok" data-key="' + key + '">Sikerült</button><button type="button" class="btn ghost small" data-act="p-bad" data-key="' + key + '">Nem sikerült</button><button type="button" class="linkbtn" data-act="p-later" data-key="' + key + '">' + (isReview(key) ? "Levétel az ismétlésről" : "Ismétlésre jelölöm") + "</button></div>") +
       (opts.inRun ? "" : '<div class="diag-slot" data-diagslot="' + key + '">' + (probState(key) && probState(key).last === "bad" ? diagHTML(x, probState(key).m) : "") + "</div>") +
       "</article>";
   }
   function unlockSolution(key) {
     unlocked[key] = true;
-    document.querySelectorAll('[data-act="sol"][data-key="' + key + '"]').forEach(b => { if (b.classList.contains("locked")) { b.classList.remove("locked"); b.removeAttribute("aria-disabled"); b.textContent = "Teljes megoldás"; } });
-    document.querySelectorAll('[data-lockmsg="' + key + '"]').forEach(m => { m.hidden = true; });
+    document.querySelectorAll('.problem[data-key="' + key + '"] .ers-lad').forEach(b => { if (b._ersLad) b._ersLad.unlock(); });
+  }
+  // lépcsőzetes segítség egy saját feladathoz: 1. feladatértelmezés (szint, idő, pont, a lecke lényege), 2. első tipp,
+  // 3. további tippek egyenként, 4. teljes megoldás – ez az eredmény vagy az első lépés beírása, vagy az összes tipp után nyílik
+  const probLadId = key => "matek:" + key;
+  const lenyegHTML = l => LENYEG[l.id] ? M(LENYEG[l.id].replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"), "inline") : "";
+  function probReadHTML(x) {
+    const { lesson: l, p } = x;
+    return "<p><b>" + LVL[p.lvl] + " feladat</b>" + (p.t ? ", kb. " + p.t + " perc" : "") + (p.pts ? ", " + p.pts + " pont" : "") + ". Lecke: " + lessonLink(l) + ".</p>" +
+      (LENYEG[l.id] ? "<p><b>A lecke lényege:</b> " + lenyegHTML(l) + "</p>" : "") +
+      '<p class="small muted">Írd ki az adatokat és azt, amit keresel; utána döntsd el, melyik képlet vagy módszer köti össze őket.</p>';
+  }
+  function mountProbLadder(box) {
+    const art = box.closest(".problem"), key = art && art.dataset.key, x = PROB[key]; if (!x) return;
+    const p = x.p, seenOf = st => st.l >= 3 ? 1 + st.s : st.l >= 2 ? 1 : 0;
+    let last = ERS.ladder.get(probLadId(key));
+    ERS.ladder.mount(box, {
+      id: probLadId(key),
+      gate: { from: 4, open: solUnlocked(key) || (p.hints.length > 0 && seenOf(last) >= p.hints.length), onBlocked: () => { const ta = art.querySelector("textarea"); if (ta) ta.focus(); } },
+      fill: (lv, si) => lv === 1 ? probReadHTML(x) : lv === 2 ? M(p.hints[0]) : lv === 3 ? M(p.hints[si + 1]) : M(p.sol),
+      onChange: st => {
+        const now = seenOf(st), before = seenOf(last); last = st;
+        if (run && run.keys[run.i] === key && now > before) run.hints = (run.hints || 0) + (now - before);
+        if (p.hints.length && now >= p.hints.length) unlockSolution(key);
+      }
+    });
   }
   const NOTES = window.FORMULA_NOTES || {};
   // a képlet jelöléseinek magyarázata és egy rövid, számolt példa (ha van ilyen a kártyához)
@@ -1071,7 +1092,7 @@
     h += '<div class="run-head"><h1>' + (run.i + 1) + ". feladat / " + run.keys.length + '</h1><ol class="dots" aria-label="A menet állása">' + run.keys.map((k, i) => {
       const r = run.res[k]; return '<li class="' + (r || (i === run.i ? "cur" : "")) + '"><span class="sr-only">' + (i + 1) + ". " + (r === "ok" ? "sikerült" : r === "bad" ? "nem sikerült" : r === "skip" ? "kihagyva" : i === run.i ? "aktuális" : "hátravan") + "</span></li>";
     }).join("") + "</ol>" + (run.kind === "vizsga" ? '<p class="muted ui" id="timer"></p>' : "") + "</div>";
-    h += problemHTML(x, { inRun: true, showLesson: true });
+    h += problemHTML(x, { inRun: true, showLesson: true, hl: 2 });
     h += '<div class="assess run-assess ui"><span>Megoldottad? Nézd meg a megoldást, és értékeld magad őszintén.</span><div class="btnrow"><button type="button" class="btn" data-act="run-ok">Sikerült</button><button type="button" class="btn ghost" data-act="run-bad">Nem sikerült</button><button type="button" class="linkbtn" data-act="run-skip">Kihagyom</button></div></div>';
     h += '<p class="ui"><button type="button" class="linkbtn" data-act="run-end">Menet lezárása most</button></p>';
     return { html: h + "</div>", topic: x.lesson.topic };
@@ -1103,7 +1124,7 @@
     h += '<section class="prose"><h1>Összes feladat</h1><p class="lead">Böngészéshez. Értékelés után a feladat állapota itt és a menetekben is frissül.</p></section>';
     h += '<form class="filters" id="lfilter"><label for="l-tema">Témakör' + topicSelect("l-tema", top) + '</label><label for="l-szint">Szint<select id="l-szint" name="szint"><option value="">Mind</option>' + [1, 2, 3, 4].map(n => '<option value="' + n + '"' + (String(n) === lvl ? " selected" : "") + ">" + LVL[n] + "</option>").join("") + "</select></label></form>";
     const list = filterProblems({ tema: top, szint: lvl });
-    h += '<p class="count">' + list.length + " feladat</p><div class=\"problems\">" + list.map(x => problemHTML(x, { showLesson: true })).join("") + "</div>";
+    h += '<p class="count">' + list.length + " feladat</p><div class=\"problems\">" + list.map(x => problemHTML(x, { showLesson: true, hl: 2 })).join("") + "</div>";
     return { html: h + "</div>", topic: top || null };
   }
 
@@ -1583,11 +1604,30 @@
     return '<figure class="xf' + (tbl ? " xf-tbl" : "") + '" style="max-width:' + (f.w || 360) + 'px">' + (tbl ? '<div class="tablewrap">' + f.html + "</div>" : f.html) + "</figure>";
   }
   const xSolHTML = x => M((EXAM_SOL[x.ex.id] || {})[x.t.n + x.p.k] || "<p>Ehhez a részhez még nincs kidolgozott megoldás.</p>").replace(/<!--fig:([\w-]+)-->/g, (_, id) => xFigHTML(id));
+  // lépcsőzetes segítség egy hivatalos részfeladathoz: 1. pont, rész, fő téma, a pontozás lépésszáma; 2. a fő téma leckéjének lényege;
+  // 3. a kidolgozott megoldás bekezdései egyenként (a hivatalos részpontokkal); 4. a teljes megoldás „Más út”-tal és válasszal
+  function xLadderHTML(x) {
+    const full = xSolHTML(x), tpl = document.createElement("template"); tpl.innerHTML = full;
+    const main = BY_ID[x.tags[0]], others = x.tags.slice(1).map(g => BY_ID[g]).filter(Boolean), nPt = tpl.content.querySelectorAll(".pt").length;
+    const steps = [];
+    [...tpl.content.children].forEach(el => {
+      const t = (el.textContent || "").trim();
+      if (/^(Válasz|Más út)/.test(t)) return;
+      if (el.tagName === "FIGURE" && steps.length) { steps[steps.length - 1].html += el.outerHTML; return; }
+      steps.push({ label: (steps.length + 1) + ".", html: el.outerHTML });
+    });
+    const read = "<p><b>" + x.p.k + ") rész, " + x.p.pts + " pont.</b> " + (x.t.part === "I" ? "I. rész: mind a négy feladat kötelező." : "II. rész: az öt feladatból négyet kell választanod.") + "</p>" +
+      (main ? "<p>Fő témája: " + lessonLink(main) + (others.length ? "; érinti még: " + others.map(l => lessonLink(l)).join(", ") : "") + ".</p>" : "") +
+      (nPt > 1 ? "<p>A hivatalos pontozás " + nPt + " részre bontja a pontokat: ennyi kulcslépést vár a javító, mindegyiket írd le.</p>" : "");
+    const hint = main && LENYEG[main.id] ? "<p><b>A lecke lényege:</b> " + lenyegHTML(main) + "</p><p class=\"small\">" + lessonLink(main) + "</p>" : "";
+    return ERS.ladder.html({ id: "matek:x:" + x.key, level: 4, title: x.p.k + ") – segítség lépésenként", lead: "Előbb próbáld meg papíron. Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: feladatértelmezés → első támpont → a megoldás lépései egyenként → teljes megoldás.",
+      read, hint, steps: steps.length >= 2 ? steps : [], full, fullLabel: "Teljes megoldás a hivatalos pontozással" });
+  }
   function xPartRow(x, hl) {
     const up = xUtPage(x);
     return '<div class="xprow' + (hl ? " hl" : "") + '"><div class="xprow-h"><span class="xp-k">' + x.p.k + ')</span><span class="pmeta">' + x.p.pts + ' pont</span>' + (hl ? '<span class="xp-hl">ide tartozik</span>' : "") +
-      '<span class="xp-st" role="status" data-xst="' + x.key + '" data-v="' + (xprob[x.key] || "") + '">' + esc(xStateText(x.key)) + '</span><button type="button" class="btn ghost small" data-act="xsol" data-x="' + x.key + '" aria-controls="xsol-' + x.key + '" aria-expanded="false">Megoldás</button></div>' +
-      '<div class="solution xsol" id="xsol-' + x.key + '" hidden data-xsol="' + x.key + '"><span class="ex-label">' + x.p.k + ") megoldása a hivatalos pontozással</span><div class=\"sol-body\"></div>" +
+      '<span class="xp-st" role="status" data-xst="' + x.key + '" data-v="' + (xprob[x.key] || "") + '">' + esc(xStateText(x.key)) + '</span><button type="button" class="btn ghost small" data-act="xsol" data-x="' + x.key + '" aria-controls="xsol-' + x.key + '" aria-expanded="false">Segítség és megoldás</button></div>' +
+      '<div class="solution xsol" id="xsol-' + x.key + '" hidden data-xsol="' + x.key + '"><div class="xlad"></div>' +
       '<p class="srcline">A gondolatmenet és a részpontok az Oktatási Hivatal javítási-értékelési útmutatóját követik' + (up ? ' (<a href="' + xPdf(x.ex, "ut", up) + '" target="_blank" rel="noopener">PDF, ' + up + ". oldal</a>)" : "") + ", a megfogalmazás saját. Ha az útmutató több megoldási utat is elfogad, a „Más út” jelzi.</p>" +
       '<div class="assess ui"><span>Hogy ment?</span><button type="button" class="btn small" data-act="x-ok" data-x="' + x.key + '">Sikerült</button><button type="button" class="btn ghost small" data-act="x-bad" data-x="' + x.key + '">Nem sikerült</button></div></div></div>';
   }
@@ -1758,6 +1798,7 @@
     if (parts[0] === "kovetelmenyek") applyReqFilter(true);
     if (parts[0] === "kepletek") { const kr = document.getElementById("kqfl"); if (kr) ERS.filter.mount(kr, { noun: "kártya", onChange: q => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); if (q) p.set("q", q); else p.delete("q"); try { history.replaceState(null, "", "#/kepletek" + (p.toString() ? "?" + p : "")); } catch (e) { /* beágyazás */ } } }); }
     if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); }
+    app.querySelectorAll(".problem[data-key] .ers-lad").forEach(mountProbLadder);
     // ábrák csatolása
     app.querySelectorAll && app.querySelectorAll("[data-viz]").forEach(fig => { const v = vizList(window.VISUALS && window.VISUALS[fig.dataset.viz])[Number(fig.dataset.vi) || 0]; if (v) { try { v.mount(fig.querySelector(".viz-body")); } catch (e) { /* az ábra nélkül is olvasható */ } } });
     // vizsgaszerű menet órája
@@ -1840,25 +1881,7 @@
       return;
     }
     if (!act) return;
-    if (act === "hint") {
-      const box = b.closest(".problem").querySelector(".hintbox");
-      const p = PROB[key].p; const shown = box.children.length;
-      if (shown < p.hints.length) {
-        const d = document.createElement("p"); d.className = "hint"; d.innerHTML = "<b>" + (shown + 1) + ". tipp:</b> " + M(p.hints[shown]); box.appendChild(d);
-        const left = p.hints.length - shown - 1;
-        b.textContent = left ? "Következő tipp (" + (shown + 2) + ". a " + p.hints.length + "-ből)" : "Nincs több tipp"; if (!left) { b.disabled = true; unlockSolution(key); }
-      }
-      if (run && run.keys[run.i] === key) { run.hints = (run.hints || 0) + 1; }
-    } else if (act === "sol") {
-      if (b.getAttribute("aria-disabled") === "true") {
-        const m = b.closest(".problem").querySelector(".lockmsg"); if (m) { m.hidden = false; m.classList.add("flash-note"); }
-        const ta = b.closest(".problem").querySelector("textarea"); if (ta) ta.focus();
-        return;
-      }
-      const sol = b.closest(".problem").querySelector(".solution");
-      const sb = sol.querySelector(".sol-body"); if (sb && !sb.innerHTML && PROB[key]) sb.innerHTML = M(PROB[key].p.sol);
-      sol.hidden = !sol.hidden; b.setAttribute("aria-expanded", String(!sol.hidden)); b.textContent = sol.hidden ? "Teljes megoldás" : "Megoldás elrejtése";
-    } else if (act === "p-ok" || act === "p-bad" || act === "p-later") {
+    if (act === "p-ok" || act === "p-bad" || act === "p-later") {
       recordProblem(key, act === "p-ok" ? "ok" : act === "p-bad" ? "bad" : "later");
       if (act !== "p-later") unlockSolution(key);
       refreshProblemUI(key); renderSidebar(lastSidebar[0], lastSidebar[1]);
@@ -1866,8 +1889,8 @@
       const sel = document.querySelector("[data-status]"); if (sel && PROB[key] && sel.dataset.status === PROB[key].lesson.id) sel.value = String(getStatus(PROB[key].lesson.id));
     } else if (act === "xsol") {
       const x = XP[b.dataset.x]; const box = b.closest(".xprow") && b.closest(".xprow").querySelector(".xsol"); if (!x || !box) return;
-      const body = box.querySelector(".sol-body"); if (!body.innerHTML) body.innerHTML = xSolHTML(x);
-      box.hidden = !box.hidden; b.setAttribute("aria-expanded", String(!box.hidden)); b.textContent = box.hidden ? "Megoldás" : "Megoldás elrejtése";
+      const lad = box.querySelector(".xlad"); if (lad && !lad.firstChild) { lad.innerHTML = xLadderHTML(x); ERS.ladder.mount(lad, { id: "matek:x:" + x.key }); }
+      box.hidden = !box.hidden; b.setAttribute("aria-expanded", String(!box.hidden)); b.textContent = box.hidden ? "Segítség és megoldás" : "Segítség elrejtése";
     } else if (act === "x-ok" || act === "x-bad") {
       const k = b.dataset.x; if (!XP[k]) return; xprob[k] = act === "x-ok" ? "ok" : "bad"; store.set("xprob", xprob);
       document.querySelectorAll('[data-xst="' + k + '"]').forEach(el => { el.textContent = xStateText(k); el.dataset.v = xprob[k]; });
