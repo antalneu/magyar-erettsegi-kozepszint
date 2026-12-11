@@ -35,6 +35,9 @@
   window.addEventListener('load', function () {
     navigator.serviceWorker.register(root + 'sw.js', { scope: root }).then(function (reg) {
       window.__PWA.reg = reg; document.dispatchEvent(new CustomEvent('pwa:change'));
+      /* tantárgyi lap: a service worker ennek a tantárgynak a fájljait teszi el (a többit nem tölti le); a közös Ismétlés a saját csoportját */
+      var subj = !portal ? (location.pathname.match(/\/(magyar|tori|matek)\/(index\.html)?$/) || [])[1] : /\/ismetles\.html$/.test(location.pathname) ? 'review' : '';
+      if (subj) navigator.serviceWorker.ready.then(function (r) { if (r.active) r.active.postMessage({ warm: subj }); }).catch(function () {});
       if (reg.waiting && navigator.serviceWorker.controller) toast(reg.waiting);
       reg.addEventListener('updatefound', function () {
         var w = reg.installing; if (!w) return;
@@ -58,7 +61,7 @@
 
 /* ===== érettségi – közös kezdőoldal (Truffle-ihletésű rendszer, 7. változat) ===== */
 :root{
-  --bg:#ffffff; --bg2:#f2f2f2; --sunk:#f7f7f7; --ink:#000000; --ink2:#333333; --muted:#666666;
+  --bg:#ffffff; --bg2:#f2f2f2; --sunk:#f7f7f7; --card:#ffffff; --ink:#000000; --ink2:#333333; --muted:#666666;
   --line:#e6e6e6; --line2:#b3b3b3; --btn:#333333; --btn-hover:#000000; --btn-ink:#ffffff; --btn2:#ededed; --btn2-hover:#d9d9d9;
   --cream:#f2ebe2; --cream2:#f8f4ee; --fog:#e4ebef; --fog2:#f3f6f8; --orange:#fc4c02; --slate:#46708a; --violet:#6a55b5;
   --dock:rgba(0,0,0,.8); --dock-ink:#ffffff; --dock-muted:rgba(255,255,255,.6); --dock-hover:rgba(255,255,255,.1);
@@ -67,19 +70,19 @@
   color-scheme:light;
 }
 :root[data-theme="dark"]{
-  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --card:#0f0f0f; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
   --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
   --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf; --violet:#a898e6;
   --dock:rgba(26,26,26,.86); color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
+  --bg:#000000; --bg2:#1a1a1a; --sunk:#0d0d0d; --card:#0f0f0f; --ink:#ffffff; --ink2:#cccccc; --muted:#999999;
   --line:#262626; --line2:#4d4d4d; --btn:#cccccc; --btn-hover:#ffffff; --btn-ink:#000000; --btn2:#202020; --btn2-hover:#404040;
   --cream:#1c1915; --cream2:#120f0c; --fog:#121619; --fog2:#0b0e10; --orange:#ff6a2b; --slate:#7aa5bf; --violet:#a898e6;
   --dock:rgba(26,26,26,.86); color-scheme:dark;
 }}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
@@ -162,7 +165,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .spec div{display:grid;grid-template-columns:minmax(96px,.35fr) minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line2)}
 .spec dt{font-size:.8125rem;color:var(--muted)}
 .spec dd{margin:0;font-size:.9375rem}
-.spec span{font-size:.8125rem;color:var(--muted);white-space:nowrap}
+.spec dd.sp{font-size:.8125rem;color:var(--muted);white-space:nowrap}
 @media (max-width:560px){.spec div{grid-template-columns:minmax(0,1fr) auto}.spec dt{grid-column:1/-1}}
 .band{position:relative;margin-top:72px;padding-bottom:72px;isolation:isolate}
 .band::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--bg2);z-index:-1}
@@ -263,6 +266,7 @@ summary::after{transition:transform .32s var(--ease)}
     <p id="lead">Három tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
   </header>
   <div class="subjects rv" id="subjects"></div>
+  <section class="split" aria-labelledby="kth" id="terv"><div class="split-l"><h2 id="kth">Közös terv</h2><p>A napi időd a kiválasztott tárgyak között, a hátralévő leckék és a vizsgáig hátralévő napok arányában. Alatta az esedékes kártyák mindhárom tárgyból, és a közös ismétlés.</p></div><div class="split-r" id="ers-plan"><p class="app-note">A közös terv része nem töltődött be. Frissítsd az oldalt.</p></div></section>
   <section class="split" aria-labelledby="aph" id="app"><div class="split-l"><h2 id="aph">Telepítsd a telefonodra</h2><p>Ikon a kezdőképernyőn, és internet nélkül is működik: a leckék, a szóbeli tételek, a gyakorlás és a haladásod mind elérhető offline.</p></div><div class="split-r">
     <dl class="spec" id="app-status"></dl>
     <div class="app-act" id="app-act"></div>
@@ -271,15 +275,19 @@ summary::after{transition:transform .32s var(--ease)}
     <p class="app-note" id="app-note"></p>
   </div></section>
   <section class="split" aria-labelledby="exh"><div class="split-l"><h2 id="exh">Vizsgák</h2><p>A 2026/2027. tanév rendje szerinti időpontok.</p></div><div class="split-r"><dl class="spec" id="exams"></dl></div></section>
-  <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindhárom tantárgy haladása ebben a böngészőben tárolódik; mentést a tantárgyak Haladás oldalán készíthetsz.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
+  <section class="split band" aria-labelledby="pgh"><div class="split-l"><h2 id="pgh">Haladás</h2><p>Mindhárom tantárgy haladása ebben a böngészőben tárolódik. Lent egyetlen fájlba mentheted mindet.</p></div><div class="split-r"><dl class="spec" id="progress"></dl></div></section>
+  <section class="split" aria-labelledby="bkh" id="mentes"><div class="split-l"><h2 id="bkh">Mentés és visszaállítás</h2><p>Egy mentőfájl mindhárom tantárgy haladásával, az ismétlési ütemezéssel és a beállításokkal. Másik böngészőben vagy eszközön innen töltheted vissza.</p></div><div class="split-r"><div id="ers-bk"><p class="app-note">A mentéshez szükséges rész nem töltődött be. Frissítsd az oldalt; internet nélkül a tantárgyak Haladás oldalán is menthetsz.</p></div></div></section>
   <section class="split" aria-labelledby="fqh"><div class="split-l"><h2 id="fqh">Gyakori kérdések</h2></div><div class="split-r faq">
     <details><summary>Hogyan váltok a tantárgyak között?</summary><p>A tantárgyak kezdőlapján fent található kapcsolóval, a menüben vagy a láblécben a többi tantárgy linkjével. A fejléc „érettségi” feliratára kattintva visszajutsz ide.</p></details>
-    <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben, tantárgyanként külön. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át.</p></details>
+    <details><summary>Hol tárolódik a haladásom?</summary><p>Csak ebben a böngészőben. Másik eszközre a fenti „Mentés és visszaállítás” résszel viheted át: egy fájl mindhárom tantárgyat tartalmazza. Felhős szinkron nincs, mert az oldal fiók és szerver nélkül működik; a fájlt te tárolod, ahol szeretnéd.</p></details>
     <details><summary>Honnan valók a hivatalos feladatok?</summary><p>Az Oktatási Hivatal legutóbbi írásbeli feladatsoraiból (magyarból és történelemből középszintű, matekból emelt szintű), eredeti feladatlapokkal és javítási-értékelési útmutatókkal, hivatkozással.</p></details>
   </div></section>
 </main>
 <footer><nav aria-label="Lábléc"><a href="magyar/index.html">Magyar nyelv és irodalom</a><a href="tori/index.html">Történelem</a><a href="matek/index.html">Matematika (emelt szint)</a></nav><p>Érettségi felkészítő: magyar és történelem középszinten, matematika emelt szinten. A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.</p><p id="built"></p></footer>
-<script type="application/json" id="site-data">{"pub":"https://antalneu.github.io/magyar-erettsegi-kozepszint/","year":"2027","built":"2026. december 10","m":{"title":"Magyar nyelv és irodalom","short":"Irodalom","href":"magyar/index.html","total":47,"meta":"47 lecke · 3 terület · 20 témakör · szóbeli tételek","exam":"2027-05-03","examLabel":"2027. május 3.","lessons":{"sz-szovegertes":"Szövegértés: olvasási stratégiák és az I. feladatlap szövegértési-nyelvi feladatai","ny-kommunikacio":"A kommunikáció: tényezők, funkciók, pragmatika és tömegkommunikáció","ny-szoveg":"A szöveg: szövegösszefüggés, szerkezet, szövegtípusok, intertextualitás","ir-poetika":"Műnemek, műfajok, verstan és poétikai alapfogalmak","ny-stilus":"Stílus és jelentés: szójelentés, stílusárnyalatok, stílusrétegek","ny-stiluseszkozok":"Stíluseszközök: szóképek, alakzatok, hangszimbolika","ir-antik-biblia":"Az antikvitás és a Biblia","ny-nyelvtortenet":"A magyar nyelv története: rokonság, korszakok, nyelvemlékek, nyelvújítás","ir-vilag-kozepkor-felvilagosodas":"Világirodalmi korszakok a középkortól a felvilágosodásig","ir-regi-magyar":"Régi magyar irodalom: Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen","ir-csokonai":"Csokonai Vitéz Mihály és a felvilágosodás","ny-hangtan":"A nyelvi rendszer I.: nyelvi szintek és hangtan","ny-helyesiras":"Helyesírás és központozás a gyakorlatban","ir-berzsenyi-kolcsey":"Berzsenyi Dániel és Kölcsey Ferenc","ir-romantika":"A romantika: európai irodalom és a magyar reformkor","ir-vorosmarty":"Vörösmarty Mihály","ir-petofi":"Petőfi Sándor","ir-arany":"Arany János","sz-szovegalkotas-alapjai":"A szövegalkotás alapjai és az értékelési szempontok","sz-muertelmezo-lira":"Műértelmező szövegalkotás: lírai mű értelmezése","ny-alaktan-szofajok":"A nyelvi rendszer II.: szóelemek és szófajok","ir-jokai":"Jókai Mór","ir-realizmus":"A realizmus: európai regény és a magyar próza – Gárdonyi Géza","ir-mikszath":"Mikszáth Kálmán","sz-muertelmezo-epika":"Műértelmező szövegalkotás: novella, regényrészlet, drámarészlet értelmezése","ny-mondattan":"A nyelvi rendszer III.: szószerkezetek, mondatrészek, mondattan","ir-drama-vilag":"Színház és dráma a világirodalomban: Szophoklész, Shakespeare, Molière, Ibsen, Csehov","ir-drama-magyar":"Magyar dráma: Katona József, Madách Imre, Örkény István és a 20. századi magyar dráma","ny-retorika":"A retorika alapjai: a beszéd felépítése és az érvelés","ir-vilag-modern":"Világirodalom: a modernség a szimbolizmustól az avantgárdig és a 20. század","ir-ady":"Ady Endre","ir-babits":"Babits Mihály","ir-nyugat":"A Nyugat és a modernség: Juhász Gyula, Tóth Árpád, Karinthy Frigyes","ir-kosztolanyi":"Kosztolányi Dezső","ir-herczeg":"Herczeg Ferenc","ir-proza-20":"A 20. század első felének prózája: Móricz Zsigmond, Krúdy Gyula, Márai Sándor","ir-jozsef-attila":"József Attila","ir-lira-20":"Líra a két világháború között és a háborúban: Szabó Lőrinc, Illyés Gyula, Radnóti Miklós","ny-nyelv-tarsadalom":"Ember és nyelvhasználat: jelek, nyelvváltozatok, nyelvi norma","ir-masodik-felszazad":"A 20. század második fele: Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda","ir-hataron-tul":"A 20. századi határon túli magyar irodalom","ir-kortars":"A kortárs magyar irodalom","ny-digitalis":"Digitális kommunikáció: új szóbeliség, internetes szövegek, forráskritika","ir-hatarterulet":"Az irodalom határterületei és a regionális irodalom","sz-temakifejto-motivum":"Témakifejtő dolgozat/esszé: motívum, toposz, téma több szerző műveiben","sz-temakifejto-eletmu":"Témakifejtő dolgozat/esszé: egy életmű témája, egy verstípus vagy műfaj","sz-szobeli":"A szóbeli vizsga: tételkifejtés és felelettechnika"}},"t":{"title":"Történelem","short":"Történelem","href":"tori/index.html","total":44,"meta":"44 lecke · 7 korszak · térképek, idővonal, próbaérettségi","exam":"2027-05-05","examLabel":"2027. május 5. (szerda), 9:00","lessons":{"okor-athen-demokracia":"Népuralom Athénban: hogyan működött a demokrácia?","okor-gorog-romai-epiteszet":"Oszlopok, boltívek, amfiteátrumok: a görög és a római építészet","okor-zsido-vallas-keresztenyseg":"Egy Istenben hinni: a zsidó vallás és a kereszténység születése","kozepkor-iszlam-arab-hoditas":"Mohamed, a Korán és az arab hódítás","kozepkor-uradalom-es-varos":"Földesúr, jobbágy, polgár: falu és város a középkorban","kozepkor-egyhaz-szerzetesseg":"Pápa, püspök, szerzetes: az egyház a középkorban","kozepkor-epiteszeti-stilusok":"Román, gótikus vagy reneszánsz? Építészeti stílusok felismerése","kozepkor-honfoglalas-kalandozasok":"A honfoglalás és a kalandozások","kozepkor-allamalapitas":"Géza és Szent István: így született a keresztény magyar állam","kozepkor-aranybulla-tatarjaras":"Az Aranybulla és IV. Béla: válság és újjáépítés","kozepkor-anjou-karoly":"I. Károly: a királyi hatalom újjáépítése","kozepkor-hunyadiak-torokellenes-harcok":"Zsigmondtól Mátyásig: törökellenes harcok és Mátyás királysága","koraujkor-felfedezesek-korai-kapitalizmus":"Új világ a láthatáron: felfedezések és a korai kapitalizmus","koraujkor-reformacio-katolikus-megujulas":"Reformáció, katolikus megújulás és barokk","koraujkor-mohacs-harom-reszre-szakadas":"Mohácstól a három részre szakadásig","koraujkor-erdely":"Erdély, a népek és vallások földje","koraujkor-rakoczi-ujranepesules":"Rákóczi szabadságharca és az ország újranépesülése","koraujkor-alkotmanyos-allamok-felvilagosodas":"Alkotmányos monarchia, köztársaság és a felvilágosodás eszméi","koraujkor-maria-terezia-ii-jozsef":"Mária Terézia és II. József reformjai","ujkor-uj-eszmek":"Liberalizmus, nacionalizmus, konzervativizmus: az új eszmék","ujkor-ipari-forradalom":"Gőzgéptől az elektromosságig: az ipari forradalom két hulláma","ujkor-reformkor":"A reformkor: Széchenyi és Kossuth vitája","ujkor-1848-forradalom-aprilisi-torvenyek":"1848. március 15. és az áprilisi törvények","ujkor-szabadsagharc":"A szabadságharc 1848–1849","ujkor-polgari-nemzetallam-marxizmus":"Polgári nemzetállamok és a marxizmus","ujkor-kiegyezes-dualista-allam":"A kiegyezés és a dualista állam","ujkor-dualizmus-gazdasag-tarsadalom":"Gazdaság és társadalom a dualizmus korában","vilaghaboruk-elso-vilaghaboru":"A Nagy Háború: az első világháború","vilaghaboruk-forradalmak-1918-1920":"Forradalmak és ellenforradalom 1918–1920","vilaghaboruk-trianon":"Trianon: a békediktátum és következményei","vilaghaboruk-totalis-diktaturak":"Két totális diktatúra: a náci Németország és a Szovjetunió","vilaghaboruk-konszolidacio-kulturpolitika":"Konszolidáció és kultúrpolitika a Horthy-korszakban","vilaghaboruk-masodik-vilaghaboru":"A második világháború: kitörés, hadviselők, jellemzők","vilaghaboruk-magyarorszag-haboruban":"Magyarország a második világháborúban: revíziótól a pusztulásig","vilaghaboruk-holokauszt":"A holokauszt Európában és Magyarországon","hideghaboru-ketpolusu-vilag":"A hidegháború: két világrend szemben","hideghaboru-rakosi-diktatura":"A Rákosi-diktatúra: terror és mindennapok","hideghaboru-1956":"Az 1956-os forradalom és szabadságharc","hideghaboru-kadar-korszak":"A kádári diktatúra és a „kádári alku”","hideghaboru-ketpolusu-vilag-felbomlasa":"A kétpólusú világ vége","hideghaboru-rendszervaltoztatas":"A rendszerváltoztatás és a piacgazdaság","jelenkor-alaptorveny-europai-unio":"Hogyan működik az állam és az Európai Unió?","jelenkor-nepesseg-nepmozgasok":"Népesség és népmozgások 1945-től napjainkig","jelenkor-hataron-tuli-magyarok-nemzetisegek":"Határon túli magyarok és hazai nemzetiségek napjainkban"}},"exams":[{"subject":"Magyar – írásbeli","label":"2027. május 3.","date":"2027-05-03"},{"subject":"Matematika – emelt írásbeli","label":"2027. május 4. (kedd), 9:00","date":"2027-05-04"},{"subject":"Történelem – írásbeli","label":"2027. május 5. (szerda), 9:00","date":"2027-05-05"},{"subject":"Emelt szóbeli (matek)","label":"2027. június 2–9.","date":"2027-06-02"},{"subject":"Szóbeli (középszint)","label":"2027. június 14–30.","date":"2027-06-14"}],"e":{"title":"Matematika","short":"Matek · emelt szint","href":"matek/index.html","total":52,"meta":"52 lecke · 5 témakör · 6 hivatalos emelt feladatsor (2024–2026) megoldással · képlettár","exam":"2027-05-04","examLabel":"2027. május 4. (kedd)","lessons":{"halmazok":"Halmazok és halmazműveletek","szamossag":"Számosság","logika":"Matematikai logika","bizonyitas":"Bizonyítási módszerek","kombinatorika":"Kombinatorika","binomialis-tetel":"Binomiális tétel","grafok":"Gráfok","arany-szazalek":"Számolás, arányosság, százalék","oszthatosag":"Oszthatóság és prímek","szamrendszerek":"Számrendszerek","szamhalmazok":"Számhalmazok","hatvany-gyok":"Hatvány és gyök","logaritmus":"Logaritmus","algebrai-kifejezesek":"Algebrai kifejezések","egyenlet-alapok":"Egyenletmegoldási módszerek","linearis":"Elsőfokú egyenletek","masodfoku":"Másodfokú egyenletek","magasabb-gyokos":"Gyökös és abszolútértékes egyenletek","exp-log-egyenletek":"Exponenciális és logaritmusos egyenletek","trig-egyenletek":"Trigonometrikus egyenletek","egyenlotlensegek":"Egyenlőtlenségek","kozepertekek":"Középértékek","fuggveny-fogalom":"A függvény fogalma","alapfuggvenyek":"Alapfüggvények","transzformaciok":"Függvénytranszformációk","fuggveny-jellemzes":"Függvények jellemzése","sorozatok":"Sorozatok","szamtani-mertani":"Számtani és mértani sorozat","vegtelen-sor":"Végtelen mértani sor","penzugy":"Kamat és járadék","hatarertek":"Határérték, folytonosság","derivalt":"Differenciálszámítás","fuggvenyvizsgalat":"Függvényvizsgálat","integral":"Integrálszámítás","terelemek":"Térelemek, távolság, szög","ponthalmazok":"Nevezetes ponthalmazok","egybevagosag":"Egybevágóság","hasonlosag":"Hasonlóság","haromszogek":"Háromszögek","negyszog-sokszog":"Négyszögek, sokszögek","kor-geometria":"A kör","vektorok":"Vektorok","szogfuggvenyek":"Szögfüggvények","sin-cos-tetel":"Szinusz- és koszinusztétel","koord-pont-egyenes":"Pont és egyenes a koordinátasíkon","koord-kor-parabola":"Kör és parabola a koordinátasíkon","terulet":"Kerület, terület","terfogat":"Felszín, térfogat","stat-abrazolas":"Adatok ábrázolása","stat-mutatok":"Statisztikai mutatók","valoszinuseg":"Valószínűség","eloszlasok":"Nevezetes eloszlások"}}}</script>
+<script>window.__SITE__={"exams":{"m":"2027-05-03","t":"2027-05-05","e":"2027-05-04"},"totals":{"m":47,"t":44,"e":52},"review":"ismetles.html","subjects":[{"k":"m","short":"Irodalom","title":"Magyar nyelv és irodalom","href":"magyar/index.html"},{"k":"t","short":"Történelem","title":"Történelem","href":"tori/index.html"},{"k":"e","short":"Matek","title":"Matematika (emelt szint)","href":"matek/index.html"}]};</script>
+<link rel="stylesheet" href="shared/ers-core.1e8d816323.css">
+<script src="shared/ers-core.ac7f4c52e0.js"></script>
+<script type="application/json" id="site-data">{"pub":"https://antalneu.github.io/magyar-erettsegi-kozepszint/","year":"2027","built":"2026. december 11","m":{"title":"Magyar nyelv és irodalom","short":"Irodalom","href":"magyar/index.html","total":47,"meta":"47 lecke · 3 terület · 20 témakör · szóbeli tételek","exam":"2027-05-03","examLabel":"2027. május 3.","lessons":{"sz-szovegertes":"Szövegértés: olvasási stratégiák és az I. feladatlap szövegértési-nyelvi feladatai","ny-kommunikacio":"A kommunikáció: tényezők, funkciók, pragmatika és tömegkommunikáció","ny-szoveg":"A szöveg: szövegösszefüggés, szerkezet, szövegtípusok, intertextualitás","ir-poetika":"Műnemek, műfajok, verstan és poétikai alapfogalmak","ny-stilus":"Stílus és jelentés: szójelentés, stílusárnyalatok, stílusrétegek","ny-stiluseszkozok":"Stíluseszközök: szóképek, alakzatok, hangszimbolika","ir-antik-biblia":"Az antikvitás és a Biblia","ny-nyelvtortenet":"A magyar nyelv története: rokonság, korszakok, nyelvemlékek, nyelvújítás","ir-vilag-kozepkor-felvilagosodas":"Világirodalmi korszakok a középkortól a felvilágosodásig","ir-regi-magyar":"Régi magyar irodalom: Janus Pannonius, Balassi Bálint, Zrínyi Miklós, Mikes Kelemen","ir-csokonai":"Csokonai Vitéz Mihály és a felvilágosodás","ny-hangtan":"A nyelvi rendszer I.: nyelvi szintek és hangtan","ny-helyesiras":"Helyesírás és központozás a gyakorlatban","ir-berzsenyi-kolcsey":"Berzsenyi Dániel és Kölcsey Ferenc","ir-romantika":"A romantika: európai irodalom és a magyar reformkor","ir-vorosmarty":"Vörösmarty Mihály","ir-petofi":"Petőfi Sándor","ir-arany":"Arany János","sz-szovegalkotas-alapjai":"A szövegalkotás alapjai és az értékelési szempontok","sz-muertelmezo-lira":"Műértelmező szövegalkotás: lírai mű értelmezése","ny-alaktan-szofajok":"A nyelvi rendszer II.: szóelemek és szófajok","ir-jokai":"Jókai Mór","ir-realizmus":"A realizmus: európai regény és a magyar próza – Gárdonyi Géza","ir-mikszath":"Mikszáth Kálmán","sz-muertelmezo-epika":"Műértelmező szövegalkotás: novella, regényrészlet, drámarészlet értelmezése","ny-mondattan":"A nyelvi rendszer III.: szószerkezetek, mondatrészek, mondattan","ir-drama-vilag":"Színház és dráma a világirodalomban: Szophoklész, Shakespeare, Molière, Ibsen, Csehov","ir-drama-magyar":"Magyar dráma: Katona József, Madách Imre, Örkény István és a 20. századi magyar dráma","ny-retorika":"A retorika alapjai: a beszéd felépítése és az érvelés","ir-vilag-modern":"Világirodalom: a modernség a szimbolizmustól az avantgárdig és a 20. század","ir-ady":"Ady Endre","ir-babits":"Babits Mihály","ir-nyugat":"A Nyugat és a modernség: Juhász Gyula, Tóth Árpád, Karinthy Frigyes","ir-kosztolanyi":"Kosztolányi Dezső","ir-herczeg":"Herczeg Ferenc","ir-proza-20":"A 20. század első felének prózája: Móricz Zsigmond, Krúdy Gyula, Márai Sándor","ir-jozsef-attila":"József Attila","ir-lira-20":"Líra a két világháború között és a háborúban: Szabó Lőrinc, Illyés Gyula, Radnóti Miklós","ny-nyelv-tarsadalom":"Ember és nyelvhasználat: jelek, nyelvváltozatok, nyelvi norma","ir-masodik-felszazad":"A 20. század második fele: Pilinszky, Weöres, Nagy László, Örkény, Szabó Magda","ir-hataron-tul":"A 20. századi határon túli magyar irodalom","ir-kortars":"A kortárs magyar irodalom","ny-digitalis":"Digitális kommunikáció: új szóbeliség, internetes szövegek, forráskritika","ir-hatarterulet":"Az irodalom határterületei és a regionális irodalom","sz-temakifejto-motivum":"Témakifejtő dolgozat/esszé: motívum, toposz, téma több szerző műveiben","sz-temakifejto-eletmu":"Témakifejtő dolgozat/esszé: egy életmű témája, egy verstípus vagy műfaj","sz-szobeli":"A szóbeli vizsga: tételkifejtés és felelettechnika"}},"t":{"title":"Történelem","short":"Történelem","href":"tori/index.html","total":44,"meta":"44 lecke · 7 korszak · térképek, idővonal, próbaérettségi","exam":"2027-05-05","examLabel":"2027. május 5. (szerda), 9:00","lessons":{"okor-athen-demokracia":"Népuralom Athénban: hogyan működött a demokrácia?","okor-gorog-romai-epiteszet":"Oszlopok, boltívek, amfiteátrumok: a görög és a római építészet","okor-zsido-vallas-keresztenyseg":"Egy Istenben hinni: a zsidó vallás és a kereszténység születése","kozepkor-iszlam-arab-hoditas":"Mohamed, a Korán és az arab hódítás","kozepkor-uradalom-es-varos":"Földesúr, jobbágy, polgár: falu és város a középkorban","kozepkor-egyhaz-szerzetesseg":"Pápa, püspök, szerzetes: az egyház a középkorban","kozepkor-epiteszeti-stilusok":"Román, gótikus vagy reneszánsz? Építészeti stílusok felismerése","kozepkor-honfoglalas-kalandozasok":"A honfoglalás és a kalandozások","kozepkor-allamalapitas":"Géza és Szent István: így született a keresztény magyar állam","kozepkor-aranybulla-tatarjaras":"Az Aranybulla és IV. Béla: válság és újjáépítés","kozepkor-anjou-karoly":"I. Károly: a királyi hatalom újjáépítése","kozepkor-hunyadiak-torokellenes-harcok":"Zsigmondtól Mátyásig: törökellenes harcok és Mátyás királysága","koraujkor-felfedezesek-korai-kapitalizmus":"Új világ a láthatáron: felfedezések és a korai kapitalizmus","koraujkor-reformacio-katolikus-megujulas":"Reformáció, katolikus megújulás és barokk","koraujkor-mohacs-harom-reszre-szakadas":"Mohácstól a három részre szakadásig","koraujkor-erdely":"Erdély, a népek és vallások földje","koraujkor-rakoczi-ujranepesules":"Rákóczi szabadságharca és az ország újranépesülése","koraujkor-alkotmanyos-allamok-felvilagosodas":"Alkotmányos monarchia, köztársaság és a felvilágosodás eszméi","koraujkor-maria-terezia-ii-jozsef":"Mária Terézia és II. József reformjai","ujkor-uj-eszmek":"Liberalizmus, nacionalizmus, konzervativizmus: az új eszmék","ujkor-ipari-forradalom":"Gőzgéptől az elektromosságig: az ipari forradalom két hulláma","ujkor-reformkor":"A reformkor: Széchenyi és Kossuth vitája","ujkor-1848-forradalom-aprilisi-torvenyek":"1848. március 15. és az áprilisi törvények","ujkor-szabadsagharc":"A szabadságharc 1848–1849","ujkor-polgari-nemzetallam-marxizmus":"Polgári nemzetállamok és a marxizmus","ujkor-kiegyezes-dualista-allam":"A kiegyezés és a dualista állam","ujkor-dualizmus-gazdasag-tarsadalom":"Gazdaság és társadalom a dualizmus korában","vilaghaboruk-elso-vilaghaboru":"A Nagy Háború: az első világháború","vilaghaboruk-forradalmak-1918-1920":"Forradalmak és ellenforradalom 1918–1920","vilaghaboruk-trianon":"Trianon: a békediktátum és következményei","vilaghaboruk-totalis-diktaturak":"Két totális diktatúra: a náci Németország és a Szovjetunió","vilaghaboruk-konszolidacio-kulturpolitika":"Konszolidáció és kultúrpolitika a Horthy-korszakban","vilaghaboruk-masodik-vilaghaboru":"A második világháború: kitörés, hadviselők, jellemzők","vilaghaboruk-magyarorszag-haboruban":"Magyarország a második világháborúban: revíziótól a pusztulásig","vilaghaboruk-holokauszt":"A holokauszt Európában és Magyarországon","hideghaboru-ketpolusu-vilag":"A hidegháború: két világrend szemben","hideghaboru-rakosi-diktatura":"A Rákosi-diktatúra: terror és mindennapok","hideghaboru-1956":"Az 1956-os forradalom és szabadságharc","hideghaboru-kadar-korszak":"A kádári diktatúra és a „kádári alku”","hideghaboru-ketpolusu-vilag-felbomlasa":"A kétpólusú világ vége","hideghaboru-rendszervaltoztatas":"A rendszerváltoztatás és a piacgazdaság","jelenkor-alaptorveny-europai-unio":"Hogyan működik az állam és az Európai Unió?","jelenkor-nepesseg-nepmozgasok":"Népesség és népmozgások 1945-től napjainkig","jelenkor-hataron-tuli-magyarok-nemzetisegek":"Határon túli magyarok és hazai nemzetiségek napjainkban"}},"exams":[{"subject":"Magyar – írásbeli","label":"2027. május 3.","date":"2027-05-03"},{"subject":"Matematika – emelt írásbeli","label":"2027. május 4. (kedd), 9:00","date":"2027-05-04"},{"subject":"Történelem – írásbeli","label":"2027. május 5. (szerda), 9:00","date":"2027-05-05"},{"subject":"Emelt szóbeli (matek)","label":"2027. június 2–9.","date":"2027-06-02"},{"subject":"Szóbeli (középszint)","label":"2027. június 14–30.","date":"2027-06-14"}],"e":{"title":"Matematika","short":"Matek · emelt szint","href":"matek/index.html","total":52,"meta":"52 lecke · 5 témakör · 6 hivatalos emelt feladatsor (2024–2026) megoldással · képlettár","exam":"2027-05-04","examLabel":"2027. május 4. (kedd)","lessons":{"halmazok":"Halmazok és halmazműveletek","szamossag":"Számosság","logika":"Matematikai logika","bizonyitas":"Bizonyítási módszerek","kombinatorika":"Kombinatorika","binomialis-tetel":"Binomiális tétel","grafok":"Gráfok","arany-szazalek":"Számolás, arányosság, százalék","oszthatosag":"Oszthatóság és prímek","szamrendszerek":"Számrendszerek","szamhalmazok":"Számhalmazok","hatvany-gyok":"Hatvány és gyök","logaritmus":"Logaritmus","algebrai-kifejezesek":"Algebrai kifejezések","egyenlet-alapok":"Egyenletmegoldási módszerek","linearis":"Elsőfokú egyenletek","masodfoku":"Másodfokú egyenletek","magasabb-gyokos":"Gyökös és abszolútértékes egyenletek","exp-log-egyenletek":"Exponenciális és logaritmusos egyenletek","trig-egyenletek":"Trigonometrikus egyenletek","egyenlotlensegek":"Egyenlőtlenségek","kozepertekek":"Középértékek","fuggveny-fogalom":"A függvény fogalma","alapfuggvenyek":"Alapfüggvények","transzformaciok":"Függvénytranszformációk","fuggveny-jellemzes":"Függvények jellemzése","sorozatok":"Sorozatok","szamtani-mertani":"Számtani és mértani sorozat","vegtelen-sor":"Végtelen mértani sor","penzugy":"Kamat és járadék","hatarertek":"Határérték, folytonosság","derivalt":"Differenciálszámítás","fuggvenyvizsgalat":"Függvényvizsgálat","integral":"Integrálszámítás","terelemek":"Térelemek, távolság, szög","ponthalmazok":"Nevezetes ponthalmazok","egybevagosag":"Egybevágóság","hasonlosag":"Hasonlóság","haromszogek":"Háromszögek","negyszog-sokszog":"Négyszögek, sokszögek","kor-geometria":"A kör","vektorok":"Vektorok","szogfuggvenyek":"Szögfüggvények","sin-cos-tetel":"Szinusz- és koszinusztétel","koord-pont-egyenes":"Pont és egyenes a koordinátasíkon","koord-kor-parabola":"Kör és parabola a koordinátasíkon","terulet":"Kerület, terület","terfogat":"Felszín, térfogat","stat-abrazolas":"Adatok ábrázolása","stat-mutatok":"Statisztikai mutatók","valoszinuseg":"Valószínűség","eloszlasok":"Nevezetes eloszlások"}}}</script>
 <script>
 (function () {
   'use strict';
@@ -324,11 +332,44 @@ summary::after{transition:transform .32s var(--ease)}
       '<p class="cont">' + (s.last ? 'Folytasd: <b>' + esc(s.last) + '</b>' : s.done ? s.doing + ' lecke folyamatban' : 'Még nem kezdted el') + '</p>' + gyLine(s.gy) +
       '<div class="go"><small>' + (l != null && l >= 0 ? 'Írásbeli ' + l + ' nap múlva' : esc(s.d.examLabel)) + '</small><span class="btn">' + (s.done || s.doing ? 'Folytatás' : 'Megnyitás') + '</span></div></div></a>';
   }).join('');
-  document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><span>' + (l != null && l >= 0 ? l + ' nap' : '') + '</span></div>'; }).join('');
-  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><span>' + pct(s.done, s.d.total) + '%</span></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><span>' + pct(s.gy.ok, s.gy.n) + '%</span></div>' : ''); }).join('');
+  document.getElementById('exams').innerHTML = D.exams.map(function (e) { var l = left(e.date); return '<div><dt>' + esc(e.subject) + '</dt><dd>' + esc(e.label) + '</dd><dd class="sp">' + (l != null && l >= 0 ? l + ' nap' : '') + '</dd></div>'; }).join('');
+  document.getElementById('progress').innerHTML = subj.map(function (s) { return '<div><dt>' + esc(s.d.short) + '</dt><dd>' + s.done + ' / ' + s.d.total + ' lecke kész' + (s.doing ? ', ' + s.doing + ' folyamatban' : '') + '</dd><dd class="sp">' + pct(s.done, s.d.total) + '%</dd></div>' + (s.gy ? '<div><dt>' + esc(s.d.short) + ' – szóbeli</dt><dd>' + s.gy.ok + ' / ' + s.gy.n + ' tétel megy' + (s.gy.no ? ', ' + s.gy.no + ' még nem' : '') + '</dd><dd class="sp">' + pct(s.gy.ok, s.gy.n) + '%</dd></div>' : ''); }).join('');
   document.getElementById('built').textContent = 'Összeállítva: ' + D.built + '.';
+  /* közös mentés és visszaállítás (ERS.backup): letöltés, ellenőrzött visszatöltés tantárgyanként, emlékeztető */
+  if (window.ERS && ERS.backup) { ERS.backup.panel(document.getElementById('ers-bk')); ERS.backup.reminder(); }
+  /* közös terv (ERS.onboard): beágyazott űrlap első alkalommal, utána a mai idő tárgyanként, az esedékes kártyák és a közös ismétlés */
+  function renderPlan(edit, focus) {
+    var el = document.getElementById('ers-plan'); if (!el || !window.ERS || !ERS.onboard) return;
+    var p = ERS.profile.get(), E = window.ERS;
+    if (!p || !p.onboarded || edit) {
+      el.innerHTML = '<form id="pt-f" novalidate><p class="app-note" style="margin-top:0">' + (p && p.onboarded ? 'Módosítsd a beállításokat, és mentsd el.' : 'Egy perc: mely tárgyakból készülsz, és naponta mennyi időd van? A tantárgyak saját terve is ehhez igazodik.') + '</p>' +
+        E.onboard.formHTML(p, 'pt') + '<p class="app-note" id="pt-msg" role="status"></p><div class="app-act"><button class="btn" type="submit">Mentés</button>' + (p && p.onboarded ? '<button class="btn alt" type="button" id="pt-cancel">Mégse</button>' : '') + '</div></form>';
+      var f = document.getElementById('pt-f');
+      f.addEventListener('submit', function (ev) {
+        ev.preventDefault(); var v = E.onboard.read(f, 'pt');
+        if (!v.subjects.length) { document.getElementById('pt-msg').innerHTML = '<b>Legalább egy tárgyat jelölj be.</b>'; return; }
+        E.onboard.save(v); renderPlan(false, true);
+      });
+      var c = document.getElementById('pt-cancel'); if (c) c.onclick = function () { renderPlan(false, true); };
+      if (focus) { var i = f.querySelector('input'); if (i) i.focus(); }
+      return;
+    }
+    var sp = E.onboard.split(p) || {}, today = E.util.today(), items = [];
+    var rows = p.subjects.map(function (k) {
+      var s = subj.filter(function (x) { return x.k === k; })[0], st = E.subjects[k].readCards(null), od = 0, du = 0;
+      Object.keys(st).forEach(function (id) { var v = st[id], d = E.util.diffDays(v.dueDay, today); if (d < 0) od++; else if (d === 0) du++; items.push({ due: v.dueDay, box: v.box }); });
+      return '<div><dt>' + esc(s.d.short) + '</dt><dd>Ma kb. <b>' + (sp[k] || 0) + ' perc</b> · ' + (od + du ? (od + du) + ' esedékes kártya' + (od ? ' (ebből ' + od + ' lejárt)' : '') : 'nincs esedékes kártya') + (s.last ? '<br><span class="app-note" style="margin:0">Folytasd: ' + esc(s.last) + '</span>' : '') + '</dd><dd class="sp"><a href="' + esc(s.d.href) + '">Mai terv</a></dd></div>';
+    }).join('');
+    el.innerHTML = '<dl class="spec">' + rows + '</dl>' + E.srs.panelHTML(E.srs.overview(items, today), { label: 'Az ismétlés állása a kiválasztott tárgyakban' }) +
+      '<p class="app-note">Napi ' + p.dailyMin + ' perc, heti ' + p.days + ' nap. A napi idő a hátralévő leckék és a vizsgáig hátralévő napok szerint oszlik meg; ahogy haladsz, változik.</p>' +
+      '<div class="app-act"><a class="btn" href="ismetles.html">Közös ismétlés</a><button type="button" class="btn alt" id="pt-edit">Módosítom</button></div>';
+    document.getElementById('pt-edit').onclick = function () { renderPlan(true, true); };
+    if (focus) { var a = el.querySelector('.app-act a'); if (a) a.focus(); }
+  }
+  renderPlan(false);
 })();
-/* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben) */
+/* Telepítés és offline csomag (a service worker a közös oldal sw.js-e; a regisztráció a beágyazott pwa.js-ben).
+   Tantárgyanként: a service worker csak a megnyitott tantárgyak fájljait teszi el; itt egyenként előre is letölthetők a képekkel és feladatlapokkal együtt. */
 (function () {
   'use strict';
   var sec = document.getElementById('app'); if (!sec) return;
@@ -340,65 +381,94 @@ summary::after{transition:transform .32s var(--ease)}
   var standalone = function () { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; };
   var swOk = 'serviceWorker' in navigator && 'caches' in window && /^https?:$/.test(location.protocol);
   var mb = function (b) { return (b / 1048576).toLocaleString('hu-HU', { maximumFractionDigits: b < 10485760 ? 1 : 0 }) + ' MB'; };
-  var list = null, have = 0, haveB = 0, busy = false, done = 0, coreReady = false, installed = false;
-  function row(dt, dd, sp) { return '<div><dt>' + dt + '</dt><dd>' + dd + '</dd><span>' + (sp || '') + '</span></div>'; }
+  var SUBJ = [['magyar', 'Magyar'], ['tori', 'Történelem'], ['matek', 'Matek']];
+  var list = null, st = null, have = {}, busy = '', done = 0, todo = 0, installed = false, msg = '';
+  function row(dt, dd, sp) { return '<div><dt>' + dt + '</dt><dd>' + dd + '</dd>' + (sp ? '<dd class="sp">' + sp + '</dd>' : '') + '</div>'; }
+  function swCall(m) {
+    return navigator.serviceWorker.ready.then(function (r) {
+      return new Promise(function (res, rej) {
+        var ch = new MessageChannel(), t = setTimeout(function () { rej(new Error('Nem válaszol a háttérfolyamat.')); }, m.warm ? 300000 : 8000);
+        ch.port1.onmessage = function (e) { clearTimeout(t); if (e.data && e.data.error) rej(new Error(e.data.error)); else res(e.data); };
+        (navigator.serviceWorker.controller || r.active).postMessage(m, [ch.port2]);
+      });
+    });
+  }
+  var assetsOf = function (k) { return list ? list.files.filter(function (f) { return f[0].indexOf(k + '/') === 0; }) : []; };
+  var bytes = function (fs) { return fs.reduce(function (a, f) { return a + f[1]; }, 0); };
+  function subjState(k) {
+    var a = st && st.apps && st.apps[k], fs = assetsOf(k), h = have[k] || { n: 0, b: 0 };
+    var appOk = !!(a && a.total && a.have === a.total), assetOk = h.n >= fs.length;
+    var appB = list && list.apps && list.apps[k] ? list.apps[k].bytes : 0;
+    return { appOk: appOk, assetOk: assetOk, ok: appOk && assetOk, part: a && a.have > 0 && !appOk, need: (appOk ? 0 : appB) + bytes(fs) - h.b, fs: fs, h: h };
+  }
   function draw() {
-    var st = standalone() || installed, P = window.__PWA || {}, off = !swOk || P.err || framed;
-    var appTxt = st ? 'Telepítve, a kezdőképernyőről indul' : P.prompt ? 'Telepíthető erre az eszközre' : ios ? 'Telepíthető a Safari Megosztás menüjéből' : 'Böngészőben fut';
-    var offTxt = off ? 'Ebben a megnyitási módban nem érhető el' : coreReady ? 'Kész: a leckék, tételek és feladatok internet nélkül is működnek' : 'Előkészítés… (az első megnyitáskor kb. 14 MB töltődik le)';
-    var assetTxt = !list ? '–' : busy ? 'Letöltés: ' + done + ' / ' + list.files.length + ' fájl' : have + ' / ' + list.files.length + ' fájl a készüléken (' + mb(haveB) + ' / ' + mb(list.total) + ')';
-    $('app-status').innerHTML = row('Alkalmazás', appTxt) + row('Offline', offTxt) + (off ? '' : row('Képek, feladatlapok', assetTxt));
+    var stl = standalone() || installed, P = window.__PWA || {}, off = !swOk || P.err || framed;
+    var appTxt = stl ? 'Telepítve, a kezdőképernyőről indul' : P.prompt ? 'Telepíthető erre az eszközre' : ios ? 'Telepíthető a Safari Megosztás menüjéből' : 'Böngészőben fut';
+    var rows = row('Alkalmazás', appTxt);
+    if (off) rows += row('Offline', 'Ebben a megnyitási módban nem érhető el');
+    else if (!st) rows += row('Offline', 'Előkészítés…');
+    else SUBJ.forEach(function (x) {
+      var s = subjState(x[0]);
+      rows += row(x[1] + ' offline', s.ok ? 'Kész: internet nélkül is működik, képekkel és feladatlapokkal'
+        : s.appOk ? 'A tananyag kész; képek, feladatlapok: ' + s.h.n + ' / ' + s.fs.length
+        : s.part ? 'Részben letöltve (' + st.apps[x[0]].have + ' / ' + st.apps[x[0]].total + ' fájl)' : 'Még nincs letöltve – az első megnyitáskor magától eltárolódik',
+        s.ok ? '' : mb(Math.max(0, s.need)));
+    });
+    $('app-status').innerHTML = rows;
     var act = '';
-    if (P.prompt && !st) act += '<button type="button" class="btn" id="app-install">Telepítés</button>';
-    if (!off && list && have < list.files.length) act += '<button type="button" class="btn' + (P.prompt && !st ? ' alt' : '') + '" id="app-dl"' + (busy || !coreReady ? ' disabled' : '') + '>' + (busy ? 'Letöltés folyamatban…' : 'Képek és feladatlapok letöltése (' + mb(list.total - haveB) + ')') + '</button>';
+    if (P.prompt && !stl) act += '<button type="button" class="btn" id="app-install">Telepítés</button>';
+    if (!off && st && list) SUBJ.forEach(function (x) {
+      var s = subjState(x[0]); if (s.ok) return;
+      act += '<button type="button" class="btn alt" data-dl="' + x[0] + '"' + (busy ? ' disabled' : '') + '>' + (busy === x[0] ? 'Letöltés: ' + done + ' / ' + todo + '…' : x[1] + ' letöltése (' + mb(Math.max(0, s.need)) + ')') + '</button>';
+    });
     $('app-act').innerHTML = act; $('app-act').hidden = !act;
     var how = '';
     if (off && PUB && !onPub) how = '<b>Telepítéshez</b> nyisd meg a közös oldal webcímét a telefonod böngészőjében: <a href="' + PUB + '" target="_blank" rel="noopener">' + PUB.replace(/^https:\/\//, '').replace(/\/$/, '') + '</a>. Ott ikonként a kezdőképernyőre teheted, és internet nélkül is működik.';
-    else if (!st && !P.prompt) {
+    else if (!stl && !P.prompt) {
       if (ios) how = '<b>iPhone, iPad:</b><ol><li>Nyisd meg ezt az oldalt a <b>Safariban</b>.</li><li>Koppints a <b>Megosztás</b> gombra (négyzet felfelé mutató nyíllal).</li><li>Válaszd a <b>Főképernyőhöz adás</b> sort, majd a <b>Hozzáadás</b> gombot.</li></ol>';
       else if (android) how = '<b>Android:</b><ol><li>Nyisd meg ezt az oldalt a <b>Chrome</b>-ban.</li><li>Koppints a jobb felső <b>⋮</b> menüre.</li><li>Válaszd az <b>Alkalmazás telepítése</b> vagy a <b>Hozzáadás a kezdőképernyőhöz</b> sort.</li></ol>';
       else how = '<b>Számítógépen:</b> Chrome-ban vagy Edge-ben a címsor jobb szélén lévő telepítés ikonnal (képernyő lefelé nyíllal) önálló ablakként is megnyithatod.';
     }
     $('app-howto').innerHTML = how; $('app-howto').hidden = !how;
-    $('app-note').innerHTML = ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb a tantárgy <b>Haladás</b> oldalán készíts mentőkódot, és azt töltsd vissza a telepített appban.'
-      : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Másik eszközre a tantárgyak Haladás oldalán kóddal viheted át. Ha új változat érkezik, egy értesítésen frissítheted.';
-    if (!off && list && have < list.files.length) $('app-note').innerHTML += ' A képek és feladatlapok megnyitáskor maguktól is eltárolódnak; a gombbal mind egyszerre letöltheted (Wi-Fi-n érdemes).';
+    $('app-note').innerHTML = (msg ? '<b>' + msg + '</b> ' : '') + (ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb készíts mentést (lent, „Mentés és visszaállítás”), és azt töltsd vissza a telepített appban.'
+      : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Csak a megnyitott tantárgyak töltődnek le; új kiadásnál csak a megváltozott fájlok érkeznek újra.');
     var bi = $('app-install'); if (bi) bi.onclick = function () { var pr = (window.__PWA || {}).prompt; if (!pr) return; pr.prompt(); pr.userChoice.then(function (c) { if (c && c.outcome === 'accepted') installed = true; window.__PWA.prompt = null; draw(); }).catch(function () {}); };
-    var bd = $('app-dl'); if (bd) bd.onclick = download;
+    Array.prototype.forEach.call(document.querySelectorAll('#app-act [data-dl]'), function (b) { b.onclick = function () { download(b.getAttribute('data-dl')); }; });
   }
   function count() {
     if (!swOk || !list) return Promise.resolve();
     return caches.open('erettsegi-assets').then(function (c) { return c.keys(); }).then(function (ks) {
       var got = {}; ks.forEach(function (r) { got[r.url] = 1; });
-      have = 0; haveB = 0; list.files.forEach(function (f) { if (got[new URL(f[0], location.href).href]) { have++; haveB += f[1]; } });
+      have = {}; SUBJ.forEach(function (x) { var h = { n: 0, b: 0 }; assetsOf(x[0]).forEach(function (f) { if (got[new URL(f[0], location.href).href]) { h.n++; h.b += f[1]; } }); have[x[0]] = h; });
     }).catch(function () {});
   }
-  function checkCore() {
-    if (!swOk) return Promise.resolve();
-    return caches.keys().then(function (ks) { var k = ks.filter(function (x) { return x.indexOf('erettsegi-core-') === 0; })[0]; return k ? caches.open(k).then(function (c) { return c.keys(); }).then(function (r) { coreReady = r.length >= 3 && !!navigator.serviceWorker.controller; }) : null; }).catch(function () {});
-  }
-  function download() {
-    if (busy || !list) return; busy = true; done = 0; draw();
-    var bar = $('app-prog'); bar.hidden = false;
+  function refresh() { if (!swOk || !navigator.serviceWorker.controller) return Promise.resolve(); return swCall({ status: true }).then(function (r) { st = r; }, function () {}).then(count); }
+  function download(k) {
+    if (busy || !list) return; busy = k; msg = ''; var fs = assetsOf(k); done = 0; todo = fs.length + 1; draw();
+    var bar = $('app-prog'); bar.hidden = false; bar.firstChild.style.width = '0%';
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
-    caches.open('erettsegi-assets').then(function (c) {
-      var q = list.files.slice(), fails = 0;
-      function next() {
-        var f = q.shift(); if (!f) return Promise.resolve();
-        var u = new URL(f[0], location.href).href;
-        return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (r.status === 200) return c.put(u, r); fails++; }); }).catch(function () { fails++; })
-          .then(function () { done++; bar.firstChild.style.width = Math.round(done * 100 / list.files.length) + '%'; if (done % 5 === 0 || done === list.files.length) draw(); return next(); });
-      }
-      return Promise.all([next(), next(), next(), next()]).then(function () { return fails; });
-    }).then(function (fails) {
-      busy = false; bar.hidden = true; return count().then(function () { draw(); if (fails) $('app-note').innerHTML = '<b>' + fails + ' fájl nem töltődött le</b> (nincs internet?). Próbáld újra a gombbal.'; });
-    }).catch(function () { busy = false; bar.hidden = true; draw(); });
+    var fails = 0, step = function () { done++; bar.firstChild.style.width = Math.round(done * 100 / todo) + '%'; if (done % 5 === 0 || done === todo) draw(); };
+    swCall({ warm: k }).then(function (r) { st = r; fails += r.fails || 0; }, function () { fails++; }).then(function () {
+      step();
+      return caches.open('erettsegi-assets').then(function (c) {
+        var q = fs.slice();
+        function next() {
+          var f = q.shift(); if (!f) return Promise.resolve();
+          var u = new URL(f[0], location.href).href;
+          return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (r.status === 200) return c.put(u, r); fails++; }); }).catch(function () { fails++; }).then(function () { step(); return next(); });
+        }
+        return Promise.all([next(), next(), next(), next()]);
+      });
+    }).then(function () {
+      busy = ''; bar.hidden = true;
+      return refresh().then(function () { msg = fails ? fails + ' fájl nem töltődött le (nincs internet?). Próbáld újra a gombbal.' : ''; draw(); });
+    }).catch(function () { busy = ''; bar.hidden = true; msg = 'A letöltés megszakadt. Próbáld újra.'; draw(); });
   }
   draw();
-  document.addEventListener('pwa:change', function (e) { if (e.detail === 'installed') installed = true; checkCore().then(count).then(draw); });
+  document.addEventListener('pwa:change', function (e) { if (e.detail === 'installed') installed = true; refresh().then(draw); });
   if (swOk) {
-    navigator.serviceWorker.addEventListener('controllerchange', function () { checkCore().then(draw); });
-    fetch('offline-assets.json').then(function (r) { return r.json(); }).then(function (j) { if (j && Array.isArray(j.files)) list = j; return checkCore().then(count); }).then(draw).catch(function () { draw(); });
+    navigator.serviceWorker.addEventListener('controllerchange', function () { refresh().then(draw); });
+    fetch('offline-assets.json').then(function (r) { return r.json(); }).then(function (j) { if (j && Array.isArray(j.files)) list = j; return refresh(); }).then(draw).catch(function () { draw(); });
   }
 })();
 </script>

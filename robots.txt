@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antalneu.github.io/magyar-erettsegi-kozepszint/sitemap.xml
