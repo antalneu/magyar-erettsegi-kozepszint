@@ -36,6 +36,7 @@ const R = [
   ['ismetles.html', '#rv-topics fieldset.rv-tp'],
   ['ismetles.html', '#rv-topics fieldset.rv-tp', async p => { await p.click('#rv-make'); await p.waitForFunction(() => document.getElementById('rv-fmsg').textContent.length > 0); }, 'témakör nélkül (figyelmeztetés)'],
   ['ismetles.html?s=m', '#rv-topics fieldset.rv-tp', async p => { await p.click('#rv-topics [data-all="m"]'); await p.fill('#rv-n', '8'); await p.click('#rv-make'); await p.waitForSelector('.rv-g'); }, 'összeállított feladatsor'],
+  ['ismetles.html?s=t', '#rv-topics fieldset.rv-tp', async p => { await p.click('#rv-topics details.rv-ls summary >> nth=0'); await p.check('#rv-topics details.rv-ls[open] input[data-l] >> nth=0'); await p.click('#rv-make'); await p.waitForSelector('.rv-g'); }, 'leckékre szűkítve, nyitott leckelista'],
   ['ismetles.html', '#rv-topics fieldset.rv-tp', async p => { await p.check('#rv-untried'); await p.selectOption('#rv-part', 'II'); await p.click('#rv-topics [data-all="e"]'); await p.click('#rv-make'); await p.waitForSelector('#rv-tasks .rv-msg'); }, 'szűrők bekapcsolva'],
   ['tori/lecke/hideghaboru-1956.html', 'main h1'],
   ['magyar/lecke/ir-ady.html', 'main h1'],

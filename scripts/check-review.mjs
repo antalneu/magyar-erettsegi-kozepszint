@@ -4,7 +4,7 @@
 // - nincs kártyás ismétlés: nincs kártyafájl, az oldalon nincs „esedékes / doboz / kártya”; a régi kártyaadat a tárolóban
 //   érintetlen marad (a mentés része);
 // - tárgy- és témakörválasztás (Mind / Egyik sem, számláló), ?s= és ?t= előválasztás, darabszám, rész- és „csak még meg nem
-//   oldott” szűrő, témakörönként arányos válogatás, csoportosítás témakörönként (fejlécben darab és pont), Kiveszem, Újrasorsolás;
+//   oldott” szűrő, témakörön belül leckékre szűkítés (?l= előválasztás is), témakörönként arányos válogatás, csoportosítás témakörönként (fejlécben darab és pont), Kiveszem, Újrasorsolás;
 // - PDF (a letöltés elfogásával): fejléc, xref, oldalszám, metaadat, /Outlines a témakörökkel és a feladatokkal, /Annots URI- és
 //   GoTo-linkekkel; a könyvjelzők és a tartalomjegyzék ugyanarra az oldalra visznek; a megoldókulcs feladatonként sort ad;
 // - a tantárgyak régi kártyás címei (#/gyakorlas/kartyak, matek #/ismetles) átirányító oldalt adnak a közös Ismétlésre mutató linkkel;
@@ -42,6 +42,10 @@ const pool = (s, tp) => T[s].tasks.filter(t => topicsOf(t).includes(tp));
 // két jól feltöltött témakör két tárgyból (az arányos válogatáshoz)
 const big = s => Object.keys(T[s].topics).map(tp => [tp, pool(s, tp).length]).sort((a, b) => b[1] - a[1])[0][0];
 const TM = big('m'), TT = big('t');
+// a töri témakörön belül a két legtöbb feladatos lecke (a leckeszűkítéshez)
+const lcount = {}; pool('t', TT).forEach(t => t.lessons.forEach(l => { lcount[l] = (lcount[l] || 0) + 1; }));
+const TL = Object.keys(lcount).sort((a, b) => lcount[b] - lcount[a]).slice(0, 2);
+const inTL = h => pool('t', TT).some(t => t.href === h && t.lessons.some(l => TL.includes(l)));
 const OLD = { 'tortkozep.v1.leitner': JSON.stringify({ 'f:demokracia': { box: 3, due: '2026-12-20' } }), 'emm.cards': JSON.stringify({ 'halmazok:0': { box: 2, due: 1 } }) };
 const MSTATE = JSON.stringify({ v: 1, cards: { 'regi:k0': { box: 4, due: 1700000000000 } }, lessons: {}, official: {} });
 const NOCARD = /esedékes|doboz|ismétlőkártya|kártyá(k|t|ból)|Leitner/i;
@@ -84,18 +88,31 @@ try {
     ok(/legalább egy témakört/i.test(await p.textContent('#rv-fmsg')), 'témakör nélkül figyelmeztet');
     // Mind / Egyik sem
     await p.click('#rv-topics [data-all="e"]');
-    const eAll = await p.$$eval('#rv-topics fieldset[data-s="e"] .rv-tps input', is => [is.length, is.filter(i => i.checked).length]);
+    const eAll = await p.$$eval('#rv-topics fieldset[data-s="e"] input[data-t]', is => [is.length, is.filter(i => i.checked).length]);
     ok(eAll[0] > 3 && eAll[0] === eAll[1] && new RegExp(`${eAll[0]} / ${eAll[0]} témakör`).test(await p.textContent('#rv-topics fieldset[data-s="e"] legend')), `„Mind”: a matek mind a ${eAll[0]} témaköre bejelölve, a számláló követi`);
     await p.click('#rv-topics [data-none="e"]');
-    ok(await p.$$eval('#rv-topics fieldset[data-s="e"] .rv-tps input:checked', x => x.length) === 0, '„Egyik sem”: kijelölés törölve');
-    // két témakör, 6 feladat → mindkettőből, csoportosítva
-    await p.check(`#rv-topics input[value="m:${TM}"]`); await p.check(`#rv-topics input[value="t:${TT}"]`);
+    ok(await p.$$eval('#rv-topics fieldset[data-s="e"] input:checked', x => x.length) === 0, '„Egyik sem”: kijelölés törölve');
+    // egy egész témakör (magyar) + egy töri témakörön belül két lecke, 6 feladat → mindkettőből, csoportosítva
+    await p.check(`#rv-topics input[value="m:${TM}"]`);
+    await p.check(`#rv-topics input[value="t:${TT}"]`);   // előbb az egész témakör, utána szűkítés leckékre
+    const det = `#rv-topics details[data-g="t:${TT}"]`;
+    ok(await p.$eval(det, d => !d.open && d.querySelectorAll('input[data-l]').length >= 2), `„Leckék szerint”: a töri témakörben ${Object.keys(lcount).length} lecke, alapból becsukva`);
+    await p.click(det + ' summary');
+    for (const l of TL) await p.check(`${det} input[value="t:${TT}|${l}"]`);
+    const tri = await p.$eval(`#rv-topics input[value="t:${TT}"]`, i => [i.checked, i.indeterminate]);
+    ok(!tri[0] && tri[1], 'leckét választva a témakör négyzete félig jelölt (indeterminate), az egész témakör kijelölése megszűnt');
+    ok(/· 2 lecke/.test(await p.textContent('#rv-topics fieldset[data-s="t"] legend')), 'a számláló a leckéket is mutatja: ' + (await p.textContent('#rv-topics fieldset[data-s="t"] legend')).trim());
     await p.fill('#rv-n', '6'); await p.click('#rv-make'); await p.waitForSelector('.rv-g');
     const groups = await p.$$eval('.rv-g', gs => gs.map(g => ({ h: g.querySelector('h3').textContent, n: g.querySelectorAll('li').length, hrefs: [...g.querySelectorAll('li > a')].map(a => a.getAttribute('href')) })));
     const all = groups.flatMap(g => g.hrefs);
     ok(all.length === 6 && new Set(all).size === 6, 'összeállítás: 6 különböző feladat');
     ok(groups.length === 2 && groups.every(g => g.n >= 1) && groups.every(g => /\d+ feladat · \d+ pont/.test(g.h)), 'csoportosítás témakörönként, fejlécben darab és pont ' + JSON.stringify(groups.map(g => g.h.replace(/\s+/g, ' '))));
-    ok(all.every(h => pool('m', TM).some(t => t.href === h) || pool('t', TT).some(t => t.href === h)), 'minden feladat a kiválasztott témakörök egyikéből');
+    ok(all.every(h => pool('m', TM).some(t => t.href === h) || inTL(h)), 'minden feladat a kiválasztott témakörből, illetve a töriben a kiválasztott két lecke egyikéből');
+    const tg = groups.find(g => g.hrefs.some(h => h.startsWith('tori/')));
+    ok(tg && tg.hrefs.every(inTL), `a töri csoport ${tg ? tg.n : 0} feladata mind a kiválasztott leckékhez tartozik`);
+    const gl = await p.$$eval('.rv-g', gs => gs.map(g => (g.querySelector('.rv-gl') || {}).textContent || ''));
+    ok(gl.filter(Boolean).length === 1 && /^Leckék: .+, .+/.test(gl.find(Boolean)), 'a szűkített csoport fejléce alatt „Leckék: …” sor (az egész témakörnél nincs) ' + JSON.stringify(gl));
+    ok(await p.$$eval('.rv-tm', ms => ms.every(m => / · lecke: /.test(m.textContent))), 'minden feladatnál látszik a lecke');
     const gp = await p.$$eval('.rv-g', gs => gs.map(g => [+(/(\d+) pont/.exec(g.querySelector('h3 small').textContent) || [])[1], [...g.querySelectorAll('.rv-tm')].reduce((a, m) => a + (+(/(\d+) pont/.exec(m.textContent) || [0, 0])[1]), 0)]));
     ok(gp.every(([a, b]) => a === b), 'a csoportfejléc pontösszege egyezik a feladatok pontjaival ' + JSON.stringify(gp));
     const utRows = await p.$$eval('.rv-tl li', ls => ls.map(l => [l.querySelector('a').getAttribute('href'), /útmutató \d+(–\d+)?\. oldal/.test(l.querySelector('.rv-tm').textContent)]));
@@ -138,6 +155,11 @@ try {
       ok(keyGo.length >= nT, `PDF: a megoldókulcs minden feladatnál visszaugrik a feladatra (${keyGo.length})`);
       fs.rmSync(fp);
     }
+    // az egész témakör újra kijelölve: a leckeszűkítés megszűnik
+    await p.check(`#rv-topics input[value="t:${TT}"]`);
+    ok(await p.$eval(`#rv-topics input[value="t:${TT}"]`, i => i.checked && !i.indeterminate) && await p.$$eval(`#rv-topics details[data-g="t:${TT}"] input:checked`, x => x.length) === 0, 'a témakör négyzetét bepipálva a leckeszűkítés törlődik (egész témakör)');
+    await p.click('#rv-make'); await p.waitForSelector('.rv-g');
+    ok(!(await p.$('.rv-gl')), 'egész témakörökkel nincs „Leckék:” sor');
     // „csak még meg nem oldott” + rész: a magyar I. rész feladatai közül kettő kivételével mind jelölve → pontosan az a kettő jön
     const mI = T.m.tasks.filter(t => !/^II\./.test(t.part)), keepT = [mI[3], mI[7]];
     await p.evaluate(ids => { const s = JSON.parse(localStorage.getItem('mner1:state')); s.official = {}; ids.forEach((id, i) => { s.official[id] = i % 2 ? 'ok' : 'fail'; }); localStorage.setItem('mner1:state', JSON.stringify(s)); }, mI.filter(t => !keepT.includes(t)).map(t => t.id));
@@ -150,10 +172,16 @@ try {
     const zeroLbl = await p.$$eval('#rv-topics fieldset[data-s="m"] label.z', x => x.length);
     ok(zeroLbl > 0, 'a szűrő a témakörök feladatszámát is frissíti (üres témakör halványítva)');
     await p.uncheck('#rv-untried'); await p.waitForTimeout(150); await p.click('#rv-make'); await p.waitForFunction(() => document.querySelectorAll('.rv-tl li').length > 2);
-    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length) && await p.$$eval('.rv-tm', ms => ms.every(m => !/ II\./.test(m.textContent))), 'a szűrő kikapcsolva: csak I. részes magyar feladatok, a darabszámig');
+    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length) && await p.$$eval('.rv-tm', ms => ms.every(m => !/ · II\./.test(m.textContent.split(" · lecke:")[0]))), 'a szűrő kikapcsolva: csak I. részes magyar feladatok, a darabszámig');
     // ?t= előválasztás
     await p.goto(base + `ismetles.html?s=t&t=${encodeURIComponent(TT)}`); await p.waitForSelector('#rv-topics fieldset.rv-tp');
     ok(JSON.stringify(await p.$$eval('#rv-topics input:checked', x => x.map(i => i.value))) === JSON.stringify([`t:${TT}`]), '?s=t&t=…: a témakör előre bejelölve');
+    await p.goto(base + `ismetles.html?s=t&t=${encodeURIComponent(TT)}&l=${encodeURIComponent(TL[0])}`); await p.waitForSelector('#rv-topics fieldset.rv-tp');
+    const pre = await p.evaluate(({ TT, L }) => { const d = document.querySelector(`#rv-topics details[data-g="t:${TT}"]`), i = document.querySelector(`#rv-topics input[value="t:${TT}"]`); return [d && d.open, JSON.stringify([...document.querySelectorAll('#rv-topics input:checked')].map(x => x.value)), i.indeterminate]; }, { TT, L: TL[0] });
+    ok(pre[0] && pre[1] === JSON.stringify([`t:${TT}|${TL[0]}`]) && pre[2], '?s=t&t=…&l=…: a lecke előre bejelölve, a leckelista nyitva, a témakör félig jelölt');
+    await p.click('#rv-make'); await p.waitForSelector('.rv-g');
+    const lh = await p.$$eval('.rv-tl li > a', as => as.map(a => a.getAttribute('href')));
+    ok(lh.length >= 1 && lh.every(h => pool('t', TT).some(t => t.href === h && t.lessons.includes(TL[0]))), `?l=: csak a lecke feladatai (${lh.length})`);
     for (const v of ['m', 'e']) await p.check(`#rv-subj input[value="${v}"]`);
     ok(JSON.stringify((await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')).review)).sort()) === '["e","m","t"]', 'a tárgyválasztás a közös profilban marad');
     // régi kártyás címek → átirányító oldal; a régi kártyaadat érintetlen
