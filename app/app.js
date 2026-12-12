@@ -897,7 +897,8 @@ function buildToday() {
   var seen = LS.today.seen, items = [];
   var openedN = Object.keys(S.lessons).filter(function (x) { return has(L, x); }).length;
   if (openedN) items.push({ kind: 'Ismétlés', title: 'Vegyes kvíz, 10 kérdés', sub: 'Kérdések a már megnyitott leckéidből', href: '#/gyakorlas/kviz?csak=megnyitott', min: 6 });
-  else items.push({ kind: 'Ismétlés', title: 'Hivatalos feladatok témakörönként', sub: 'Válassz témakört, és gyűjtsd össze hozzá az érettségi feladatokat', href: reviewHref(), min: 6 });
+  /* aki még egy leckét sem nyitott meg, annak nincs mit ismételnie: először a vizsga felépítését nézze meg */
+  else items.push({ kind: 'Első lépés', title: 'Így néz ki a vizsga', sub: 'Feladatlapok, időbeosztás, pontozás – pár perc, és tudod, mire készülsz', href: '#/vizsga', min: 6 });
   var cont = S.last && has(L, S.last) && !lessonProg(S.last).done ? L[S.last] : null;
   var nl = cont || lessonOrder.filter(function (l) { return !lessonProg(l.id).done; })[0];
   if (nl) { var ns = nextStep(nl.id), nxx = lxNext(nl.id); items.push({ kind: 'Lecke', title: nl.title, sub: (nxx.n && nxx.next ? 'Folytatás itt: ' + nxx.next.t : ns ? 'Folytatás itt: ' + STEP_NAMES[ns] : 'Az egész lecke egy oldalon'), href: nxx.n ? lessonHref(nl.id) : '#/tananyag/' + nl.id + '/' + STEP_SLUGS[ns], min: Math.max(8, Math.round((nl.minutes || 42) / 7 * 2)) }); }
@@ -914,6 +915,10 @@ function buildToday() {
   }
   items.forEach(function (x, n) { x.done = !!seen[n]; });
   return items;
+}
+/* a közös oldalon beállított közös terv: ma hány perc jut a magyarra (0, ha nincs beállítva vagy önálló az oldal) */
+function obBudget() {
+  try { var p = window.ERS && ERS.profile && ERS.profile.get(); if (!p || !p.onboarded || p.subjects.indexOf('m') < 0 || !window.__SITE__) return 0; return (ERS.onboard.split(p) || {}).m || 0; } catch (e) { return 0; }
 }
 function greet() { var hr = new Date().getHours(); return hr >= 5 && hr < 10 ? 'Jó reggelt' : hr >= 10 && hr < 18 ? 'Szép napot' : hr >= 18 && hr < 23 ? 'Jó estét' : 'Szia'; }
 function areaStats(aid) {
@@ -954,20 +959,26 @@ function viewHome() {
   var doing = D.lessons.filter(function (l) { return !lessonProg(l.id).done && (lessonStatus(l.id) === 'tanulom' || lessonStarted(l.id)); }).length;
   var offAll = OFF.tasks.filter(function (t) { return t.points > 0; }), offOk = offAll.filter(function (t) { return S.official[t.id] === 'ok'; }).length;
   var plan = buildToday(), pdone = plan.filter(function (x) { return x.done; }).length, firstOpen = plan.filter(function (x) { return !x.done; })[0];
-  var totMin = plan.reduce(function (s2, x) { return s2 + x.min; }, 0);
+  var sumMin = function () { return plan.reduce(function (s2, x) { return s2 + x.min; }, 0); }, totMin = sumMin();
+  /* a közös terv (ha be van állítva) megmondja, ma hány perc jut a magyarra: a leckerész ehhez igazodik */
+  var budget = obBudget(), lessonItem = plan.filter(function (x) { return x.kind === 'Lecke'; })[0];
+  if (budget && totMin > budget && lessonItem) { lessonItem.min = Math.max(5, budget - (totMin - lessonItem.min)); totMin = sumMin(); }
+  var KIND_TXT = { 'Ismétlés': 'ismétlés', 'Első lépés': 'a vizsga áttekintése', 'Lecke': 'egy leckerész', 'Érettségi feladat': 'egy érettségi feladat', 'Szóbeli tétel': 'egy szóbeli tétel' };
+  var stepsTxt = plan.map(function (x) { return KIND_TXT[x.kind] || x.kind.toLowerCase(); }), stepsJoin = stepsTxt.length > 1 ? stepsTxt.slice(0, -1).join(', ') + ' és ' + stepsTxt[stepsTxt.length - 1] : stepsTxt.join('');
+  var overTxt = budget && totMin > budget ? ' A közös terv szerint ma kb. ' + budget + ' perc jut a magyarra: ha ennyi időd van, kezdd az elsővel, a többi várhat holnapig.' : '';
   var contL = S.last && has(L, S.last) && lessonProg(S.last).steps && !lessonProg(S.last).done ? S.last : '';
   var resL = contL ? L[contL] : tp.next;
   var quotes = memoQuotes(), qt = quotes.length ? quotes[Math.floor(today0().getTime() / 864e5) % quotes.length] : null;
   var h = '';
   if (startupNotice) h += '<div class="notice warn" role="status">' + esc(startupNotice) + '</div>';
   /* bevezető */
-  h += '<header class="intro">' + subjectSwitch() + '<span class="label">Középszintű érettségi</span><h1>Magyar nyelv és irodalom</h1><p class="intro-s">' + greet() + '. ' + (dl != null && dl >= 0 ? 'Még ' + dl + ' nap az írásbeliig. ' : '') + (pdone === plan.length ? 'A mai tervet teljesítetted.' : 'Mára kb. ' + totMin + ' perc tanulást terveztünk.') + '</p>' +
+  h += '<header class="intro">' + subjectSwitch() + '<span class="label">Középszintű érettségi</span><h1>Magyar nyelv és irodalom</h1><p class="intro-s">' + greet() + '. ' + (dl != null && dl >= 0 ? 'Még ' + dl + ' nap az írásbeliig. ' : '') + (pdone === plan.length ? 'A mai tervet teljesítetted.' : 'Mára kb. ' + (budget && budget < totMin ? budget : totMin) + ' perc tanulást terveztünk.') + '</p>' +
     '<div class="btnrow">' + (resL ? '<a class="btn" href="' + esc(lessonHref(resL.id)) + '">' + (contL ? 'Folytatás' : 'Első lecke') + '</a>' : '') + '<a class="btn secondary" href="#/tananyag">Tananyag</a></div></header>';
   /* színpad: a folytatás */
   if (resL) h += '<section class="stage wide" aria-label="' + (contL ? 'Folytasd, ahol abbahagytad' : 'Következő lecke') + '">' + stageCard(resL, contL ? 'Folytasd' : 'Következő lecke') + '</section>';
   if (qt) h += '<p class="stage-cap">„' + qt.lines.map(esc).join(' / ') + '”<br><span class="small">' + esc(qt.src) + '</span></p>';
   /* mai terv */
-  h += '<section class="split wide rv today" aria-labelledby="todayh"><div class="split-l"><h2 class="t-label" id="todayh">Mai terv</h2><p>' + (pdone === plan.length ? 'Mára kész. Ha van még kedved, jöhet egy vegyes kvíz.' : 'Kb. ' + totMin + ' perc, három lépésben: ismétlés, egy leckerész és egy érettségi feladat vagy szóbeli tétel.') + '</p>' +
+  h += '<section class="split wide rv today" aria-labelledby="todayh"><div class="split-l"><h2 class="t-label" id="todayh">Mai terv</h2><p>' + (pdone === plan.length ? 'Mára kész. Ha van még kedved, jöhet egy vegyes kvíz.' : 'Kb. ' + totMin + ' perc, ' + ['', 'egy', 'két', 'három', 'négy'][plan.length] + ' lépésben: ' + stepsJoin + '.' + overTxt) + '</p>' +
     (firstOpen ? '<a class="btn" href="' + esc(firstOpen.href) + '" data-today="' + plan.indexOf(firstOpen) + '">' + (pdone ? 'Folytatás' : 'Kezdés') + ': ' + esc(firstOpen.kind.toLowerCase()) + '</a>' : '<a class="btn" href="#/gyakorlas/kviz">Vegyes kvíz</a>') + '<div class="ers-ob-mount"></div></div>' +
     '<div class="split-r"><ol class="rows todaylist">' + plan.map(function (x, n) {
       return '<li class="' + (x.done ? 'done' : '') + '"><a class="row" href="' + esc(x.href) + '" data-today="' + n + '"><span class="row-k">' + esc(x.kind) + '</span><span class="row-t">' + esc(x.title) + '<small>' + esc(x.sub) + '</small></span><span class="row-m">' + x.min + ' perc' + (x.done ? '<span class="sr-only">; kész</span>' : '') + '<span class="row-a" aria-hidden="true">→</span></span></a></li>';
@@ -2223,7 +2234,8 @@ function viewErettsegi(p, q) {
 }
 function offChooser() {
   var scored = OFF.tasks.filter(function (t) { return t.points > 0; }), failN = scored.filter(function (t) { return S.official[t.id] === 'fail'; }).length, lt = lastTopic();
-  var h = '<h1>Érettségi feladatok</h1><p class="lead">Mind a ' + OFF.sets.length + ' hivatalos középszintű feladatsor ' + scored.length + ' feladata, témakörökhöz és leckékhez rendelve. Válaszd ki, mit gyakorolnál: egy témakört vagy közvetlenül egy leckét.</p>';
+  var h = '<h1>Érettségi feladatok</h1><p class="lead">Mind a ' + OFF.sets.length + ' hivatalos középszintű feladatsor ' + scored.length + ' feladata, témakörökhöz és leckékhez rendelve. Válaszd ki, mit gyakorolnál: egy témakört vagy közvetlenül egy leckét.</p>' +
+    '<div class="btnrow"><a class="btn secondary" href="#/proba">Próbaérettségi: teljes feladatsor időre</a><a class="btn secondary" href="' + esc(reviewHref()) + '">Ismétlés PDF-ben</a></div>';
   if (lt) { var ls0 = topicOffs(lt); h += '<div class="btnrow"><a class="btn" href="#/erettsegi?topic=' + esc(lt) + '">' + SV('arrow') + 'Folytatás: ' + esc(T[lt].title) + ' (' + ls0.length + ' feladat)</a></div>'; }
   h += '<h2 class="pick-h">Melyik témát gyakorolnád?</h2>';
   D.areas.forEach(function (a) {
@@ -2414,7 +2426,7 @@ function viewProba(p) {
     var ex = (D.meta.examFacts || {}).extra; if (ex) hs += '<li>' + esc(ex) + '</li>';
     hs += '<li>Az óra az indításkor indul, és akkor is fut, ha közben elhagyod az oldalt. A II. feladatlap ideje az I. feladatlap beadásakor indul.</li><li>Papíron dolgozz. A feladatokat az eredeti feladatlap képeként látod, a teljes feladatlap PDF-ben is megnyitható.</li><li>A beadás után a hivatalos javítási-értékelési útmutató alapján írt megoldásokkal pontozod magad.</li></ul>';
     hs += '<div class="btnrow"><button type="button" class="btn" id="pr-start">' + SV('timer') + 'Indítás – ' + (m1 + m2) + ' perc</button><a class="btn ghost" href="#/proba">Másik feladatsor</a></div>';
-    afterRender = function () { $('#pr-start').addEventListener('click', function () { S.proba[sid] = { start: Date.now(), scores: {}, rub: {} }; save(); render(); }); };
+    afterRender = function () { $('#pr-start').addEventListener('click', function () { S.proba[sid] = { start: Date.now(), scores: {}, rub: {} }; save(); prPhase(); }); };
     return { title: title, html: hs };
   }
   var phase = st.result != null ? 'res' : st.finished ? 'score' : st.p1end ? 'II' : 'I';
@@ -2430,7 +2442,7 @@ function viewProba(p) {
     h1 += '<div class="card"><p><strong>Kész vagy az I. feladatlappal?</strong> A beadás után indul a II. feladatlap ' + m2 + ' perce. Az I. feladatlap feladatait a pontozásnál látod újra.</p><div class="btnrow"><button type="button" class="btn" id="pr-p1">Beadom az I. feladatlapot</button></div></div>';
     afterRender = function () {
       prStartClock(end1, sid + ':I', 'I. feladatlap');
-      $('#pr-p1').addEventListener('click', function () { confirmModal('Beadod az I. feladatlapot?', 'Eltelt idő: ' + fmtMMSS(Math.round((Date.now() - st.start) / 1000)) + '. A beadás után indul a II. feladatlap ' + m2 + ' perce.', 'Beadom', function () { upd({ p1end: Date.now() }); render(); }); });
+      $('#pr-p1').addEventListener('click', function () { confirmModal('Beadod az I. feladatlapot?', 'Eltelt idő: ' + fmtMMSS(Math.round((Date.now() - st.start) / 1000)) + '. A beadás után indul a II. feladatlap ' + m2 + ' perce.', 'Beadom', function () { upd({ p1end: Date.now() }); prPhase(); }); });
     };
     return { title: title, html: h1 };
   }
@@ -2447,7 +2459,7 @@ function viewProba(p) {
     afterRender = function () {
       prStartClock(end2, sid + ':II', 'II. feladatlap');
       $$('[data-pr-ch]').forEach(function (b) { b.addEventListener('click', function () { upd({ choice: b.getAttribute('data-pr-ch') }); render(); }); });
-      $('#pr-fin').addEventListener('click', function () { if (!S.proba[sid].choice) return; confirmModal('Beadod a dolgozatot?', 'Eltelt idő a II. feladatlapon: ' + fmtMMSS(Math.round((Date.now() - st.p1end) / 1000)) + '. Ezután a hivatalos útmutató alapján pontozod magad.', 'Beadom', function () { upd({ finished: Date.now() }); render(); }); });
+      $('#pr-fin').addEventListener('click', function () { if (!S.proba[sid].choice) return; confirmModal('Beadod a dolgozatot?', 'Eltelt idő a II. feladatlapon: ' + fmtMMSS(Math.round((Date.now() - st.p1end) / 1000)) + '. Ezután a hivatalos útmutató alapján pontozod magad.', 'Beadom', function () { upd({ finished: Date.now() }); prPhase(); }); });
     };
     return { title: title, html: h2 };
   }
@@ -2484,7 +2496,7 @@ function viewProba(p) {
       $$('[data-prs],[data-prr]').forEach(function (i) { i.addEventListener('input', onIn); });
       showSum();
       $('#pr-res').addEventListener('click', function () {
-        var go2 = function () { upd({ result: prScore(sid, S.proba[sid]).total }); render(); }, miss = prMissing(sid, S.proba[sid]);
+        var go2 = function () { upd({ result: prScore(sid, S.proba[sid]).total }); prPhase(); }, miss = prMissing(sid, S.proba[sid]);
         if (miss) confirmModal('Hiányzó pontszámok', miss + ' helyen nem adtál meg pontot; ezeket 0-nak számítjuk.', 'Mehet', go2); else go2();
       });
       $('#pr-again').addEventListener('click', prAgain);
@@ -2504,7 +2516,7 @@ function viewProba(p) {
   hr += '<h2>Ezeket ismételd át</h2>' + (weak.length ? '<ul class="pr-weak">' + weak.map(function (t) { var ls = (t.lessons || []).filter(function (x) { return has(L, x); }); return '<li><a href="#/erettsegi/' + esc(t.id) + '">' + esc(prNum(t)) + ': ' + esc(t.title) + '</a> <span class="small muted">(' + got(t) + '/' + t.points + ' pont)</span>' + (ls.length ? ' → ' + ls.map(function (x) { return refLink(x); }).join(', ') : '') + '</li>'; }).join('') + '</ul>' : '<p>Minden feladatnál legalább 60%-ot értél el.</p>');
   hr += '<div class="btnrow"><button type="button" class="btn ghost" id="pr-again">Újrakezdés</button><a class="btn" href="#/proba">Másik feladatsor</a></div>';
   afterRender = function () { $('#pr-again').addEventListener('click', prAgain); };
-  function prAgain() { confirmModal('Újrakezded?', 'Ennek a próbaérettséginek az ideje, pontszámai és eredménye törlődik. A műhelyben írt szöveged megmarad.', 'Újrakezdés', function () { delete S.proba[sid]; save(); render(); }); }
+  function prAgain() { confirmModal('Újrakezded?', 'Ennek a próbaérettséginek az ideje, pontszámai és eredménye törlődik. A műhelyben írt szöveged megmarad.', 'Újrakezdés', function () { delete S.proba[sid]; save(); prPhase(); }); }
   return { title: 'Eredmény – ' + s.label, html: hr };
 }
 
@@ -3506,6 +3518,9 @@ function viewKereses(p, q) {
 var toastTimer;
 function toast(msg) { var t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.hidden = true; }, 4000); var lv = $('#live'); lv.textContent = ''; setTimeout(function () { lv.textContent = msg; }, 30); }
 function showStorageWarning() { var b = $('#storagewarn'); if (b) b.hidden = false; }
+/* próbaérettségi: a szakaszváltás (indítás, beadás, pontozás, eredmény) ugyanazon a címen történik, ezért a render nem görget;
+   az új szakasz a lap tetején kezdődik, a fókusz a címre kerül */
+function prPhase() { render(); window.scrollTo(0, 0); var h = $('#main h1'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 function confirmModal(title, text, okLabel, onOk) {
   var d = $('#modal');
   d.innerHTML = '<div class="mbody"><h2 id="mtitle">' + esc(title) + '</h2><p>' + esc(text) + '</p><div class="btnrow"><button class="btn" data-m="ok">' + esc(okLabel) + '</button><button class="btn ghost" data-m="cancel">Mégse</button></div></div>';

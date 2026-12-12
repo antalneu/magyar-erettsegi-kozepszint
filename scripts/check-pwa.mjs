@@ -40,6 +40,14 @@ try {
   const SUBS = ['magyar', 'tori', 'matek'];
   let c0 = await cached();
   ok(c0 && c0.files.filter(f => f !== '__files__.json').length === 11 && !c0.files.some(f => /^(magyar|tori|matek)\//.test(f)), `telepítéskor csak a kezdőoldal 11 fájlja töltődik le, tantárgy nem (${c0 && c0.files.length})`);
+  // internet nélkül egy még le nem töltött tantárgy: értesítő oldal, nem csendben a kezdőoldal
+  await ctx.setOffline(true);
+  for (const [u, what] of [['magyar/index.html#/proba', 'magyar'], ['ismetles.html', 'Ismétlés']]) {
+    await pg.goto(base + u); await pg.waitForSelector('h1');
+    const off = await pg.evaluate(() => [document.querySelector('h1').textContent, !!document.querySelector('#subjects'), [...document.querySelectorAll('a')].map(a => a.textContent).join('|')]);
+    ok(off[0] === 'Nincs internetkapcsolat' && !off[1] && /Kezdőoldal/.test(off[2]) && /Újrapróbálom/.test(off[2]), `internet nélkül, letöltés előtt: ${what} → „Nincs internetkapcsolat” oldal, Kezdőoldal + Újrapróbálom`);
+  }
+  await ctx.setOffline(false);
   // tantárgy megnyitása: csak annak a fájljai kerülnek a tárba
   const apps = JSON.parse(fs.readFileSync(path.join(SITE, 'sw.js'), 'utf8').match(/var APPS = (\{.*?\});/)[1]);
   await pg.goto(base + 'tori/index.html#/'); await pg.waitForSelector('main h1');

@@ -73,11 +73,15 @@ A kezdőoldal „Telepítsd a telefonodra” része mutatja az offline állapoto
 
 iPhone-on a telepített app a Safaritól külön tárolja a haladást: átvitelhez a Haladás oldal mentőkódját kell használni.
 
+Ha egy még meg nem nyitott tantárgyat (vagy az Ismétlést) internet nélkül nyitsz meg, a service worker „Nincs internetkapcsolat” oldalt ad (503). Az oldal megmondja, mi nincs még letöltve, és két gombot ad: „Kezdőoldal” és „Újrapróbálom”. Nem mutatja helyette csendben a kezdőoldalt.
+
 Próba: `node scripts/check-pwa.mjs [--shots]`. Alútvonalon szolgálja ki az oldalt, mint a GitHub Pages, és ellenőrzi a telepíthetőséget, az internet nélküli betöltést, az offline csomagot, a frissítést és a beágyazott módot.
 
 ### Közös terv és eligazítás
 
-Első alkalommal a kezdőoldal „Közös terv” része (vagy bármelyik tantárgy Mai terve mellett a „Beállítom” gomb) megkérdezi, mely tárgyakból készülsz, mennyi a napi időd és hány napot tanulsz egy héten. A napi idő a tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában oszlik meg (`ERS.onboard.split`). A tárgyak saját beállításai ezt mentésenként egyszer átveszik (töri: napi perc, heti cél; magyar: heti napok; matek: a tanulási terv heti óraszáma), utána a tantárgyban kézzel állított érték marad. Tárolás: `erettsegi:profile`, `erettsegi:adopt:<m|t|e>`.
+Első alkalommal a kezdőoldal „Közös terv” része (vagy bármelyik tantárgy Mai terve mellett a „Beállítom” gomb) megkérdezi, mely tárgyakból készülsz, mennyi a napi időd és hány napot tanulsz egy héten. A napi idő a tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában oszlik meg (`ERS.onboard.split`). A tárgyak saját beállításai ezt mentésenként egyszer átveszik (töri: napi perc, heti cél; magyar: heti napok; matek: a tanulási terv heti óraszáma), utána a tantárgyban kézzel állított érték marad. Tárolás: `erettsegi:profile`, `erettsegi:adopt:<m|t|e>`. A magyar Mai terv a közös terv magyarra jutó percéhez igazodik. Ha a lépések összesen többet adnak ki, a lecke rövidebb részt kap, és a terv megmondja, mivel kezdd, ha csak annyi időd van. Aki még egy leckét sem nyitott meg, az „Így néz ki a vizsga” áttekintéssel kezd.
+
+A kezdőoldal címe alatt gyors linkek vannak: az Ismétlés és a magyar, illetve a matek próbaérettségi. A magyar Érettségi feladatok oldal tetején ugyanígy van „Próbaérettségi” és „Ismétlés PDF-ben” gomb.
 
 ### Közös Ismétlés és PDF-feladatsor
 
@@ -121,7 +125,7 @@ Mindkét tantárgy Szóbeli oldalán színes rács mutatja a tételeket: zöld =
 
 Mindkét tárgyban a `#/proba` útvonalon, a menü „Tanulás” csoportjában, az „Érettségi feladatok” után. A töri saját próbaérettségijének menetét követi: feladatsor-választó → indítás → írás órával → önpontozás → eredmény.
 
-- **Közös szabályok:** az óra a kezdés időbélyegéből számol, ezért az oldal bezárása után is fut. 5 perccel a vége előtt és lejártkor a felolvasó (élő régió) szól, de az oldal semmit nem zár le. Írás közben a feladatok az eredeti feladatlap képeiként jelennek meg, a feladat címe, témaköre és megoldása nélkül. Beadni csak a kötelező választás után lehet. A pontozó mező csak 0 és a feladat pontszáma közötti egész számot ment, a hibás értéket jelöli (`aria-invalid`). A próba nem írja át a feladatonkénti „Sikerült / Nem sikerült” jelöléseket. Az újrakezdés (magyar: „Újrakezdés”, matek: „Elölről kezdem”, illetve „Újra megírom”) megerősítés után csak az adott feladatsor próbáját törli.
+- **Közös szabályok:** az óra a kezdés időbélyegéből számol, ezért az oldal bezárása után is fut. 5 perccel a vége előtt és lejártkor a felolvasó (élő régió) szól, de az oldal semmit nem zár le. Írás közben a feladatok az eredeti feladatlap képeiként jelennek meg, a feladat címe, témaköre és megoldása nélkül. Beadni csak a kötelező választás után lehet. Fázisváltáskor (I. lap beadása, II. lap beadása, eredmény) az oldal a tetejére ugrik, a fókusz a címre kerül. Telefonon így nem a régi görgetési helyzetben, egy üres vagy félbevágott képernyőn marad. A pontozó mező csak 0 és a feladat pontszáma közötti egész számot ment, a hibás értéket jelöli (`aria-invalid`). A próba nem írja át a feladatonkénti „Sikerült / Nem sikerült” jelöléseket. Az újrakezdés (magyar: „Újrakezdés”, matek: „Elölről kezdem”, illetve „Újra megírom”) megerősítés után csak az adott feladatsor próbáját törli.
 - **Magyar:** csak a 2024–2026-os hat teljes sor írható meg. A 2020–2023-as sorok régi szerkezetűek, és a megszűnt feladattípusok kimaradtak belőlük; az oldal ezt meg is mondja. Menete:
   - I. feladatlap 90 percig: a forrásszöveg, a szövegértési és az irodalmi feladatok;
   - beadás után a II. feladatlap 150 percig: a két szövegalkotási feladatból egyet kell választani, és a választott feladat a műhelyben (szószámlálóval) is megírható;

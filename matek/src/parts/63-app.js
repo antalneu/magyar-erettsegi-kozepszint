@@ -250,7 +250,7 @@
     if (!anyProgress) {
       h += split("h-start", "Így haladj", "Négy lépés az első naptól a vizsgáig.", "", '<ol class="rows">' +
         row("#/vizsga", "01", "Nézd meg a vizsgát", "Két perc, és tudod, mire készülsz. · A vizsga felépítése") +
-        row("#/lecke/" + PATH[0].id + "/attekintes", "02", "Tanulj leckénként", "Minden lecke " + STEPS.length + " lépés, a „Tovább” gombbal haladsz. · " + esc(PATH[0].num + " " + PATH[0].title)) +
+        row("#/lecke/" + PATH[0].id + "/attekintes", "02", "Tanulj leckénként", "Minden lecke egy oldal, számozott fejezetekkel: megértés, alkalmazás, ismétlés. · " + esc(PATH[0].num + " " + PATH[0].title)) +
         row("#/erettsegi", "03", "Gyakorolj", "Lecke után egy " + RUN_LEN + " feladatos menet, aztán hivatalos érettségi feladatok.") +
         row(reviewHref(), "04", "Ismételj témakörönként", "A kiválasztott témakörök hivatalos érettségi feladatai" + (SHARED_REVIEW ? ", PDF-ben." : ".")) + "</ol>");
     }
@@ -614,7 +614,7 @@
           '<details class="sec reqs"><summary><h3 class="sec-sum">Hivatalos követelmények ebben a leckében <span class="sec-count">(' + (l.reqs || []).length + " pont)</span></h3></summary><ul class=\"reqlist\">" +
           (l.reqs || []).map(r => REQ[r] ? "<li>" + reqTag(REQ[r].level) + '<div><span class="reqid">' + ohNum(REQ[r].sec) + " " + esc(REQ[r].secTitle) + ' <span class="muted">· ' + reqSub(r) + "</span></span><br>" + esc(REQ[r].text) + "</div></li>" : "").join("") +
           '</ul><p class="small muted">Az „OH” kezdetű szám a hivatalos követelménydokumentum pontja; a lecke száma (' + l.num + '.) az oldal saját sorrendje, a kettő nem azonos.</p><p class="srcline">Forrás: <a href="' + window.SOURCES[0].url + '" target="_blank" rel="noopener">Oktatási Hivatal, matematika részletes érettségi vizsgakövetelmény</a> (2024-től érvényes), ellenőrizve: ' + fmtDate(window.CHECKED) + "</p></details>" +
-          prereqHTML(l) + '<p class="muted ui">A lecke ' + STEPS.length + " lépésből áll. Haladj sorban a „Tovább” gombbal; a lépéseket bármikor átugorhatod a fenti listában.</p>";
+          prereqHTML(l) + "";
       case "fogalmak": {
         const fcards = (l.cards || []).map((c, i) => [c, l.id + ":" + i]).filter(x => NOTES[x[1]]);
         return plainHTML(l) + (X(l).plain ? '<h3 class="sub">Pontos megfogalmazás</h3>' : "") + '<dl class="concepts">' + (l.concepts || []).map(c => '<div class="concept"><dt>' + M(c[0], "inline") + "</dt><dd>" + M(c[1]) + "</dd></div>").join("") + "</dl>" + notationHTML(l) +
@@ -1416,7 +1416,7 @@
     h += '<section class="feature"><p class="eyebrow">' + (left >= 0 ? "Még " + left + " nap a vizsgáig" : "A vizsga napja elmúlt") + "</p>" +
       "<p>A terv " + plan.created.replace(/-/g, ". ") + ". állapot szerint " + plan.weeks.flat().length + " leckét oszt el " + plan.weeks.length + " hétre, összesen kb. " + Math.round(plan.total / 60) + " óra tanulással." + (plan.need > plan.hours ? ' <strong>A heti ' + plan.hours + " óra ehhez kevés: kb. " + huNum(plan.need) + " óra kellene hetente</strong>, különben az utolsó tanulási hétre túl sok lecke jut." : "") + "</p>" +
       (st.behind.length ? '<p class="plan-behind">Lemaradás: ' + st.behind.length + " lecke a korábbi hetekből (" + st.behind.map(id => BY_ID[id].num).join(", ") + '). Az „Újratervezés” gombbal a maradékot újraosztjuk.</p>' : (st.wi > 0 ? '<p class="plan-ok">Tartod a tervet.</p>' : "")) +
-      '<p class="muted small">Egy lecke akkor számít késznek, ha a 7 lépést végigcsináltad, vagy az állapotát „Gyakorlom” vagy „Tudom” értékre állítottad. A becsült idő a lecke példáinak és feladatainak becsült idejéből számolódik, ezért csak tájékoztató.</p></section>';
+      '<p class="muted small">Egy lecke akkor számít késznek, ha minden fejezetét végigcsináltad, vagy az állapotát „Gyakorlom” vagy „Tudom” értékre állítottad. A becsült idő a lecke példáinak és feladatainak becsült idejéből számolódik, ezért csak tájékoztató.</p></section>';
     // az üres heteknek egy-egy teljes hivatalos feladatsort adunk (a legrégebbitől)
     const spare = {}; { const papers = EXAMS.slice().reverse(); let pi = 0; plan.weeks.forEach((w, i) => { if (!w.some(id => BY_ID[id]) && i >= st.wi && papers[pi]) spare[i] = papers[pi++]; }); }
     h += '<ol class="plan-weeks">' + plan.weeks.map((w, i) => {

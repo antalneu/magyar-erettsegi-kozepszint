@@ -198,6 +198,10 @@ summary::after{transition:transform .32s var(--ease)}
 }
 @media print{details::details-content{block-size:auto!important;overflow:visible!important;transition:none!important}}
 @media (prefers-reduced-motion:reduce){.subj:hover,.subj:active{transform:none}}
+.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px auto 0;max-width:40rem}
+.quick a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:999px;background:var(--btn2);color:var(--ink);text-decoration:none;font-size:15px;transition:background-color .2s}
+.quick a:hover{background:var(--btn2-hover)}
+.quick a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -215,6 +219,7 @@ summary::after{transition:transform .32s var(--ease)}
     <span class="label">Érettségi · <span id="year"></span></span>
     <h1>Magyar, történelem, matek</h1>
     <p id="lead">Három tantárgy egy helyen: leckék, gyakorlás, hivatalos feladatsorok és a haladásod.</p>
+    <nav class="quick" aria-label="Gyors elérés"><a href="ismetles.html">Ismétlés: feladatsor PDF-ben</a><a href="magyar/index.html#/proba">Magyar próbaérettségi</a><a href="matek/index.html#/proba">Matek próbaérettségi</a></nav>
   </header>
   <div class="subjects rv" id="subjects"></div>
   <section class="split" aria-labelledby="kth" id="terv"><div class="split-l"><h2 id="kth">Közös terv</h2><p>A napi időd a kiválasztott tárgyak között, a hátralévő leckék és a vizsgáig hátralévő napok arányában. Alatta a tárgyak mai terve, és az Ismétlés: témakörönként összegyűjtött hivatalos feladatok PDF-ben.</p></div><div class="split-r" id="ers-plan"><p class="app-note">A közös terv része nem töltődött be. Frissítsd az oldalt.</p></div></section>
