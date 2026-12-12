@@ -37,12 +37,21 @@ const T = { t: rd('tasks-t'), e: rd('tasks-e'), m: rd('tasks-m') };
 // matek: a feladat témakörei a részek fő címkéiből (egy valószínűségi feladat mellékes másodfokú egyenlete nem teszi algebrai feladattá)
 ok(T.e.tasks.every(t => t.lessons.length && JSON.stringify([...new Set(t.lessons.map(l => T.e.ltopic[l]))].sort()) === JSON.stringify([...t.topics].sort())), 'matek: minden feladat témakörei pontosan a fő címkéi (leckéi) témakörei');
 ok((() => { const k = T.e.tasks.find(t => t.id === '24maj-3'); return k && JSON.stringify(k.topics) === '["t5"]'; })(), 'matek: a kockapóker-feladat (2024. május 3.) csak a valószínűség-számítás témakörben van, az algebrában nem');
+// matek részfeladatok (pt): betűjel, fő lecke, pont – ebből mutatja a lista és a PDF, melyik rész tartozik a témakörhöz
+ok(T.e.tasks.every(t => Array.isArray(t.pt) && t.pt.map(x => x.k).join() === t.parts.join() && t.pt.every(x => T.e.lessons[x.l] && x.p > 0) && t.pt.reduce((a, x) => a + x.p, 0) === t.points && t.pt.every(x => x.ls[0] === x.l && x.ls.every(l => T.e.ltopic[l] === T.e.ltopic[x.l])) && JSON.stringify([...new Set(t.pt.map(x => x.l))]) === JSON.stringify(t.lessons.slice(0, new Set(t.pt.map(x => x.l)).size)) && new Set(t.lessons).size === new Set(t.pt.flatMap(x => x.ls)).size && t.lessons.every(l => t.pt.some(x => x.ls.includes(l)))), `matek: mind a ${T.e.tasks.length} feladatnál részfeladatonként betűjel, fő lecke, a fő lecke témakörébe eső leckék és pont (összegük a feladat pontja)`);
+// magyar: a feladat a saját témakörén kívül a leckéi témakörében is megjelenik (2024 óta is: pl. régi magyar irodalom, ember és nyelvhasználat)
+ok(T.m.ltopic && T.m.tasks.every(t => t.topics[0] === t.topic && t.lessons.every(l => t.topics.includes(T.m.ltopic[l])) && t.topics.every(tp => tp === t.topic || t.lessons.some(l => T.m.ltopic[l] === tp))), 'magyar: minden feladat témakörei = a saját témaköre + a leckéi témakörei');
+ok(['ir-t1', 'ir-t2', 'ny-t3'].every(tp => T.m.tasks.filter(t => t.year >= 2024 && t.topics.includes(tp)).length > T.m.tasks.filter(t => t.year >= 2024 && t.topic === tp).length), 'magyar: a leckék szerinti besorolás 2024 óta is hozzáad feladatot (Életművek, régi magyar irodalom, Ember és nyelvhasználat)');
+ok(T.e.tasks.filter(t => t.topics.length > 1).length > 50 && T.m.tasks.every(t => !t.pt) && T.t.tasks.every(t => !t.pt), 'matek: sok feladat részei több témakörhöz tartoznak; magyarnál és törinél nincs részfeladat-adat');
+// a lista „ide tartozik: …” szövege a részek fő leckéiből (by: témakör vagy kiválasztott leckék)
+const kL = (ks, sep) => ks.length < 2 ? ks.map(k => k + ')').join('') : ks.slice(0, -1).map(k => k + ')').join(', ') + (sep || ' és ') + ks[ks.length - 1] + ')';
+const partsWant = (t, inP) => { const on = t.pt.filter(inP); return on.length === t.pt.length ? (t.pt.length > 1 ? `mind a ${t.pt.length} részfeladat ide tartozik` : 'a feladat ide tartozik') : `ide tartozik: ${kL(on.map(x => x.k))} részfeladat (${on.reduce((a, x) => a + x.p, 0)} pont)`; };
 // matek archívum (2015–2023): csak az Ismétlésben, saját képpel és PDF-fel, fő címke szerint besorolva
 const AR = T.e.tasks.filter(t => t.arch), ARS = JSON.parse(fs.readFileSync(path.join(ROOT, 'matek/archiv/feladatok.json'), 'utf8'));
 ok(AR.length === ARS.sets.reduce((a, x) => a + x.tasks.length, 0) && AR.length === 162 && new Set(AR.map(t => t.set)).size === 18, `matek archívum: ${AR.length} feladat ${new Set(AR.map(t => t.set)).size} feladatsorból (2015–2023, május és október)`);
 ok(AR.every(t => t.year >= 2015 && t.year <= 2023 && /^review\/archiv\/e\/pdf\/e_mat_\d\d(maj|okt)_fl\.pdf#page=\d+$/.test(t.href) && t.imgs.every(i => fs.existsSync(path.join(SITE, i.src))) && fs.existsSync(path.join(SITE, t.fl.pdf)) && fs.existsSync(path.join(SITE, t.ut.pdf)) && /_ut\.pdf$/.test(t.ut.pdf) && t.ut.pages.length && t.fl.pages.length), 'matek archívum: minden feladatnál kép, feladatlap-oldal, útmutató-oldal, a cím a feladatlap PDF-jére mutat');
 ok(ARS.sets.every(S => S.tasks.every(t => t.parts.every(p => p.tags.length && p.tags.every(g => T.e.lessons[g])))), 'matek archívum: minden részfeladatnak van fő címkéje, és minden címke létező lecke');
-ok(AR.every(t => { const S = ARS.sets.find(x => x.id === t.set), src = S.tasks.find(x => x.set === undefined && S.id + '-' + x.n === t.id); return src && t.points === src.parts.reduce((a, p) => a + p.pts, 0) && JSON.stringify(t.lessons) === JSON.stringify([...new Set(src.parts.map(p => p.tags[0]))]); }), 'matek archívum: a pontszám a részek összege, a leckék a részek fő címkéi');
+ok(AR.every(t => { const S = ARS.sets.find(x => x.id === t.set), src = S.tasks.find(x => x.set === undefined && S.id + '-' + x.n === t.id); return src && t.points === src.parts.reduce((a, p) => a + p.pts, 0) && JSON.stringify(t.lessons.slice(0, new Set(src.parts.map(p => p.tags[0])).size)) === JSON.stringify([...new Set(src.parts.map(p => p.tags[0]))]) && t.lessons.every(l => src.parts.some(p => p.tags.includes(l) && T.e.ltopic[l] === T.e.ltopic[p.tags[0]])); }), 'matek archívum: a pontszám a részek összege, a leckék elöl a részek fő címkéi, utánuk a velük egy témakörbe eső mellékcímkék');
 ok(['m', 't', 'e'].every(s => T[s].tasks.every(t => t.year >= 2015 && t.year <= 2030)) && T.e.tasks.filter(t => !t.arch).every(t => t.year >= 2024), 'minden feladatnak van éve (a „csak 2024 óta” szűrőhöz); a matek alkalmazás sorai 2024 utániak');
 ok((() => { const k = AR.find(t => t.id === '19okt-6'); return k && k.imgs.length === 2 && k.topics.join() === 't1'; })(), 'matek archívum: a kétoldalas 2019. októberi 6. feladat mindkét képe megvan, témaköre a halmazok–gráfok');
 for (const s of ['m', 't', 'e']) {
@@ -211,6 +220,9 @@ try {
     await p.check(`#rv-topics input[value="e:${ET}"]`); await p.fill('#rv-n', '12'); await p.click('#rv-make'); await p.waitForSelector('.rv-g');
     const h24 = await p.$$eval('.rv-tl li > a', as => as.map(a => a.getAttribute('href')));
     ok(h24.length === Math.min(12, n24) && h24.every(h => h.startsWith('matek/index.html#/erettsegi')), `„csak 2024 óta”: csak a matek alkalmazás feladatai (${h24.length})`);
+    const pm = await p.$$eval('.rv-tl li', ls => ls.map(l => [l.querySelector('a').getAttribute('href'), (l.querySelector('.rv-pt') || {}).textContent || '']));
+    const pmBad = pm.filter(([h, m]) => { const t = T.e.tasks.find(x => x.href === h); return !t || m !== partsWant(t, x => T.e.ltopic[x.l] === ET); });
+    ok(pm.length && !pmBad.length && pm.some(([, m]) => /^ide tartozik: /.test(m)), `matek lista: feladatonként „ide tartozik: …” – melyik részfeladat (a, b, c, d) tartozik a témakörhöz (${pm.length}, pl. „${(pm.find(([, m]) => /^ide/.test(m)) || ['', ''])[1]}”)${pmBad.length ? ' – eltér: ' + pmBad.slice(0, 3).join(' | ') : ''}`);
     await p.selectOption('#rv-yr', ''); await p.waitForTimeout(150);
     // egy olyan lecke, amelynek minden feladata archív (2–4 db): ezekből PDF
     const arL = Object.keys(T.e.lessons).map(l => [l, T.e.tasks.filter(t => t.lessons.includes(l) && topicsOf(t).includes(T.e.ltopic[l]))]).find(([l, ts]) => ts.length >= 2 && ts.length <= 4 && ts.every(t => t.arch));
@@ -223,6 +235,7 @@ try {
       await p.check(`${dE} input[value="e:${G0}|${L0}"]`); await p.fill('#rv-n', String(LT.length)); await p.click('#rv-make'); await p.waitForSelector('.rv-g');
       const ah = await p.$$eval('.rv-tl li', ls => ls.map(l => [l.querySelector('a').getAttribute('href'), l.querySelector('.rv-tm').textContent]));
       ok(ah.length === LT.length && ah.every(([h, m]) => LT.some(t => t.href === h) && /a cím a feladatlapot nyitja meg/.test(m) && /útmutató \d+(–\d+)?\. oldal/.test(m)), `archív feladatok a listában: a feladatlap PDF-jére mutatnak, az útmutató oldalával (${ah.length})`);
+      ok(ah.every(([h, m]) => { const t = LT.find(x => x.href === h); return t && m.includes(partsWant(t, x => x.ls.includes(L0))); }), 'leckeszűkítésnél a lista a kiválasztott lecke részfeladatait jelöli (' + ah.map(([, m]) => (/(ide tartozik[^·]*|mind a \d+ részfeladat ide tartozik)/.exec(m) || [''])[0].trim()).join('; ') + ')');
       if (W === 1280) {
         // az egyik kép betöltése meghiúsul: a PDF így is elkészül, a helyén a feladatlap neve és oldala
         const failImg = LT[0].imgs[0].src;
@@ -237,6 +250,8 @@ try {
         const P2 = parsePdf(fs.readFileSync(fp2)), u2 = P2.pages.flat().filter(l => l.uri).map(l => l.uri);
         ok(LT.every(t => u2.some(u => u.endsWith(t.ut.pdf + '#page=' + t.ut.pages[0]))) && !u2.some(u => /#\/erettsegi/.test(u)), `PDF archív feladatokkal: feladatonként útmutató-link (review/archiv/…_ut.pdf#page=N), „Megoldás online” link nincs`);
         ok(P2.outline.filter(o => /^\d+\. \d{4}\. (május|október) \(E\d{4}\)/.test(o.title)).length === LT.length, 'PDF archív feladatokkal: a könyvjelzőkben a feladatsor neve és kódja (pl. „2019. május (E1912)”)');
+        const okT = P2.outline.filter(o => /^\d+\. \d{4}\./.test(o.title)), wantT = LT.map(t => { const on = t.pt.filter(x => x.ls.includes(L0)); return on.length === t.pt.length ? '' : ' ' + kL(on.map(x => x.k), ', '); });
+        ok(okT.length === LT.length && okT.every(o => { const t = LT.find(x => o.title.includes(x.setLabel) && new RegExp(', ' + x.num + '\\. feladat').test(o.title)); return t && o.title.endsWith(t.num + '. feladat' + wantT[LT.indexOf(t)]); }), 'PDF könyvjelzők: ha csak egy része tartozik a leckéhez, a feladatszám mögött a részfeladatok betűjele (' + okT.map(o => o.title.replace(/^.*?, (?=\d+\. feladat)/, '')).join('; ') + ')');
         fs.rmSync(fp2);
       }
     }

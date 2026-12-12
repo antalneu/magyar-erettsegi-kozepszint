@@ -851,7 +851,7 @@ function topicStats(tid) {
     Object.keys(S.quick).forEach(function (k) { if (k.indexOf(lid + ':q') === 0) { qN++; if (S.quick[k]) qOk++; } });
     Object.keys(S.tasks).forEach(function (k) { if (k.split(':')[0] === lid) { if (S.tasks[k].status === 'ok') tOk++; if (S.tasks[k].status === 'fail') tFail++; } });
   });
-  OFF.tasks.forEach(function (o) { if (o.topic === tid && o.points > 0) { oN++; if (S.official[o.id] === 'ok') oOk++; if (S.official[o.id] === 'fail') oFail++; } });
+  OFF.tasks.forEach(function (o) { if (inTopic(o, tid) && o.points > 0) { oN++; if (S.official[o.id] === 'ok') oOk++; if (S.official[o.id] === 'fail') oFail++; } });
   return { n: ls.length, done: done, steps: steps, qOk: qOk, qN: qN, tOk: tOk, tFail: tFail, oOk: oOk, oFail: oFail, oN: oN };
 }
 /* Hol tart a diák egy leckében: az első még nem látott lépés */
@@ -2847,7 +2847,7 @@ function viewReview() {
   var h = '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Ismétlés</h1><p class="lead">Az ismétlés témakörönkénti feladatgyűjtő lett: kiválasztod a témaköröket, és összegyűjti hozzájuk a hivatalos érettségi feladatokat' + (shared ? ', átlátható, letölthető PDF-ben, a megoldások helyével.' : '.') + '</p>';
   if (shared) h += '<div class="btnrow"><a class="btn" href="' + esc(reviewHref()) + '">Témakörök kiválasztása</a></div>';
   else h += '<p>Ebben a változatban a témakör feladatait az Érettségi feladatok oldalon találod. A PDF-feladatsor a közös érettségi oldal Ismétlés részében készíthető.</p>';
-  var rows = D.topics.map(function (t) { return [t, OFF.tasks.filter(function (x) { return x.points > 0 && x.topic === t.id; }).length]; }).filter(function (x) { return x[1]; });
+  var rows = D.topics.map(function (t) { return [t, topicOffs(t.id).length]; }).filter(function (x) { return x[1]; });
   h += '<h2>Témakörök</h2><ol class="rows">' + rows.map(function (x, i) { return row(reviewHref(x[0].id), String(i + 1).padStart(2, '0'), esc(x[0].title), x[1] + ' hivatalos feladat', ''); }).join('') + '</ol>';
   return { title: 'Ismétlés', html: h };
 }
