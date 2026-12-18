@@ -1,0 +1,44 @@
+/* A töri térképek stílusa (../tori-erettsegi/src/styles.css, „Csendes atlaszlap”), változatlan szabályokkal, a mintaoldalakhoz. */
+:root{--map-sea:#e4ecef; --map-land:#f7f4ef; --map-coast:#a8a29a; --map-line:#a3988a; --map-text:#2f2c28; --map-text-2:#5c574f; --map-river:#7fa2b3; --map-water-ink:#3f6b7b; --map-halo:#f7f4ef; --map-mix:38%; --map-a:#9b3b55; --map-b:#3c6878; --map-c:#a87f33; --map-d:#6d5776; --map-e:#6e7f3e; --map-mix-a:36%; --map-mix-b:30%; --map-mix-c:40%; --map-mix-d:46%; --map-mix-e:30%; --map-key:#fc4c02; --map-key-ink:#a63300; --map-bat:#a8405d;--f-sans:'Geist',system-ui,sans-serif;--f-mono:ui-monospace,monospace}
+@media (prefers-color-scheme: dark){:root{--map-sea:#111a1e; --map-land:#1c1b19; --map-coast:#4f4b45; --map-line:#6c645a; --map-text:#ece7df; --map-text-2:#b8b0a5; --map-river:#5f8c9f; --map-water-ink:#8db5c6; --map-halo:#1c1b19; --map-mix:30%; --map-a:#d27b93; --map-b:#86b3c6; --map-c:#d6b264; --map-d:#b39cc0; --map-e:#a9b979; --map-mix-a:24%; --map-mix-b:38%; --map-mix-c:30%; --map-mix-d:28%; --map-mix-e:22%; --map-key:#ff6a2b; --map-key-ink:#ff9a6b; --map-bat:#e58ba3;}}
+.nmap{display:block;width:100%;height:auto}
+.nmap{font-family:var(--f-sans)}
+.nmap .m-sea{fill:var(--map-sea)}
+.nmap .m-land{fill:var(--map-land);stroke:var(--map-coast);stroke-width:.7px;vector-effect:non-scaling-stroke}
+.nmap .m-lake{fill:var(--map-sea);stroke:var(--map-river);stroke-width:.5px;vector-effect:non-scaling-stroke}
+.nmap .m-riv{fill:none;stroke:var(--map-river);stroke-width:1px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.nmap .m-bord{fill:none;stroke:var(--map-line);stroke-width:.7px;stroke-dasharray:3 2;vector-effect:non-scaling-stroke}
+.nmap .m-reg{stroke-width:.9px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-reg.a{fill:color-mix(in srgb,var(--map-a) var(--map-mix-a),var(--map-land));stroke:var(--map-a)}
+.nmap .m-reg.b{fill:color-mix(in srgb,var(--map-b) var(--map-mix-b),var(--map-land));stroke:var(--map-b)}
+.nmap .m-reg.c{fill:color-mix(in srgb,var(--map-c) var(--map-mix-c),var(--map-land));stroke:var(--map-c)}
+.nmap .m-reg.d{fill:color-mix(in srgb,var(--map-d) var(--map-mix-d),var(--map-land));stroke:var(--map-d)}
+.nmap .m-reg.e{fill:color-mix(in srgb,var(--map-e) var(--map-mix-e),var(--map-land));stroke:var(--map-e)}
+.nmap .m-reg.f{fill:color-mix(in srgb,var(--map-text) 10%,var(--map-land));stroke:var(--map-line)}
+.nmap .m-reg.ex{fill-opacity:.55;stroke-dasharray:4 3}
+.nmap .m-hatch{stroke:none}
+.nmap .hp line{stroke:var(--map-text);stroke-width:1.4;opacity:.5} .nmap .hp.a line{stroke:var(--map-a);opacity:.85} .nmap .hp.b line{stroke:var(--map-b);opacity:.85} .nmap .hp.c line{stroke:var(--map-c);opacity:.95} .nmap .hp.d line{stroke:var(--map-d);opacity:.85}
+.nmap .m-old{fill:none;stroke:var(--map-text);stroke-width:1.5px;stroke-dasharray:5 3.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-new{fill:none;stroke:var(--map-text);stroke-width:2.1px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-front{fill:none;stroke:var(--map-a);stroke-width:2.2px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.nmap .m-front.curtain{stroke:var(--map-text);stroke-dasharray:6 3.5}
+.nmap .m-route{fill:none;stroke:var(--map-text);stroke-width:1.8px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.nmap .m-route.a{stroke:var(--map-a)} .nmap .m-route.b{stroke:var(--map-b)} .nmap .m-route.c{stroke:var(--map-c)} .nmap .m-route.d{stroke:var(--map-d)} .nmap .m-route.e{stroke:var(--map-e)}
+.nmap .m-route.dash{stroke-dasharray:6 4}
+.nmap .mk path{fill:var(--map-text)} .nmap .mk.a path{fill:var(--map-a)} .nmap .mk.b path{fill:var(--map-b)} .nmap .mk.c path{fill:var(--map-c)} .nmap .mk.d path{fill:var(--map-d)} .nmap .mk.e path{fill:var(--map-e)}
+.nmap .m-new.key,.nmap .m-front.key,.nmap .m-route.key{stroke:var(--map-key);stroke-width:2.4px;filter:drop-shadow(0 0 .8px var(--map-halo)) drop-shadow(0 0 .8px var(--map-halo))}
+.nmap .m-route.key{stroke-width:2.2px}
+.nmap .mk.key path{fill:var(--map-key)}
+.nmap .m-pt{fill:var(--map-land);stroke:var(--map-text);stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.nmap .m-pt.cap{fill:var(--map-land)} .nmap .m-pt-in{fill:var(--map-text)}
+.nmap .m-battle path{stroke:var(--map-bat);stroke-width:2px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 .7px var(--map-halo))}
+.nmap .m-star{fill:var(--map-c);stroke:var(--map-text);stroke-width:.8px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-lbl{fill:var(--map-text);font-weight:550;paint-order:stroke;stroke:var(--map-halo);stroke-width:3px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.nmap .m-lbl.big,.nmap .m-lbl.country{font-weight:650;letter-spacing:.08em}
+.nmap .m-lbl.region{font-weight:500;font-style:italic;fill:var(--map-text-2)}
+.nmap .m-lbl.sea{fill:var(--map-water-ink);stroke:var(--map-sea);font-weight:500;font-style:italic;letter-spacing:.06em}
+.nmap .m-lbl.city{font-weight:600}
+.nmap .m-lbl.small,.nmap .m-lbl.b{font-weight:550}
+.nmap .m-lbl.note{font-weight:650;fill:var(--map-a)}
+.nmap .m-lbl.note.key{fill:var(--map-key-ink)}
+.nmap .m-lbl .y{font-family:var(--f-mono);font-size:.92em;font-weight:500;font-style:normal;letter-spacing:-.01em}

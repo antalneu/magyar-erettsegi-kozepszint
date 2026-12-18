@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ma – Magyar – érettségi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pg-ma s-m">
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header class="hd"><div class="hd-in">
+<a class="brand" href="portal.html">érettségi</a>
+<button class="subj" type="button" aria-haspopup="menu"><span class="sdot" aria-hidden="true"></span>Magyar<svg class="i i-s" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button>
+<nav class="prim" aria-label="Fő menü"><a href="ma.html" aria-current="page">Ma</a><a href="lecke-irodalom.html">Tananyag</a><a href="#">Gyakorlás</a><a href="#">Haladás</a></nav>
+<a class="search" href="#" aria-label="Keresés"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.25"/><path d="M19.5 19.5l-3.9-3.9"/></svg><span>Keresés</span></a>
+<button class="icon-btn hd-set" type="button" aria-label="Beállítások"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8h8.5M17.5 8h2M4.5 16h2M11 16h8.5"/><circle cx="15.25" cy="8" r="2.25"/><circle cx="8.75" cy="16" r="2.25"/></svg></button>
+</div></header>
+<main id="main">
+<div class="ma-grid">
+<div class="ma-main">
+<h1>Ma<span class="h1-sub">december 17., csütörtök</span></h1>
+<section class="cont" aria-labelledby="cont-h">
+<h2 id="cont-h" class="sr">Folytasd</h2>
+<p class="cont-t">Petőfi Sándor</p>
+<p class="cont-w">Itt tartasz: Így csináld, 2. példa</p>
+<div class="cont-act"><a class="btn primary" href="lecke-irodalom.html#igy">Folytasd a 2. példával</a></div>
+</section>
+<section class="plan" aria-labelledby="plan-h">
+<h2 id="plan-h">Mai terv<span class="h-aside">kb. 35 perc</span></h2>
+<ol class="plan-l"><li class="now"><a href="#"><span class="pl-t">Petőfi Sándor<span class="pl-w">Így csináld és Ellenőrizd magad</span></span><span class="pl-m">20 perc</span></a></li><li><a href="#"><span class="pl-t">2 érettségi feladat a leckéből<span class="pl-w">2024. október, 2. feladat; 2026. május, 6. feladat</span></span><span class="pl-m">10 perc</span></a></li><li><a href="#"><span class="pl-t">Vörösmarty Mihály<span class="pl-w">Ellenőrizd magad, a múlt heti lecke</span></span><span class="pl-m">5 perc</span></a></li></ol>
+</section>
+</div>
+<aside class="ma-side" aria-label="Haladás">
+<p class="prog-n"><span>12</span> / 47 lecke kész</p>
+<span class="bar" aria-hidden="true"><i style="width:25.5%"></i></span>
+<p class="note">Az életművek témakörből 3 lecke van hátra.</p>
+<p class="note">Az írásbeliig 137 nap.</p>
+</aside>
+</div>
+</main>
+<nav class="bb" aria-label="Fő menü (telefon)"><a href="ma.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.75" y="5" width="16.5" height="15.25" rx="2.5"/><path d="M3.75 9.75h16.5M8 3v4M16 3v4"/><circle cx="12" cy="14.75" r="1.4" fill="currentColor" stroke="none"/></svg><span>Ma</span></a><a href="lecke-irodalom.html"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.75C10.2 5.4 7.7 4.75 4.5 4.75v13c3.2 0 5.7.65 7.5 2 1.8-1.35 4.3-2 7.5-2v-13c-3.2 0-5.7.65-7.5 2z"/><path d="M12 6.75v13"/></svg><span>Tananyag</span></a><a href="#"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.75 5.25l4 4L8.5 19.5H4.5v-4z"/><path d="M12.5 7.5l4 4"/></svg><span>Gyakorlás</span></a><a href="#"><svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5h15"/><path d="M7.5 16v-4.5M12 16V7.5M16.5 16v-6"/></svg><span>Haladás</span></a></nav>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-next]'); if (!b) return;
+  var box = b.closest('[data-ladder]'), steps = box.querySelectorAll('[data-step]'), n = box.querySelectorAll('[data-step]:not([hidden])').length;
+  if (n < steps.length) steps[n].hidden = false;
+  n++; var left = steps.length - n;
+  if (left <= 0) { b.hidden = true; return; }
+  b.querySelector('.cnt').textContent = (n + 1) + '/' + steps.length;
+});
+</script>
+</body>
+</html>
