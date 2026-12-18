@@ -42,3 +42,7 @@ A matek eddigi színe (`#2b5c76`) túl közel volt a töri palakékjéhez; helye
 | Fő gomb | tintafekete | a tárgy színe |
 | Haladás | vékony csík, pipa | pontdoboz: elérhető | elért |
 | Töri idővonal | időrendi táblázat a hasábban | időarányos függőleges idővonal |
+
+## Döntés
+
+2026. december 18.: a diák először a B-t („Feladatlap”) választotta, aztán még aznap az A („Margó”) mellett döntött. A közös `DESIGN.md` (v8 „Margó”) az A irányt írja le; a B anyagai (`b/`) csak összevetésnek maradnak itt.

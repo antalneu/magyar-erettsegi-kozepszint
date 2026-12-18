@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hu" data-theme="light">
+<html lang="hu" data-theme="light" data-subj="m">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -15,24 +15,10 @@
 </head>
 <body>
 <a class="skip" href="#main" onclick="event.preventDefault();var m=document.getElementById('main');var h=m.querySelector('h1');(h||m).setAttribute('tabindex','-1');(h||m).focus();">Ugrás a tartalomra</a>
-<header class="topbar">
-  <div class="capsule">
-  <button class="iconbtn menubtn" id="menubtn" data-act="menu" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="drawer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8.5h16M4 15.5h16"/></svg></button>
-  <a class="brand" href="#/" aria-label="Magyar érettségi, középszint – kezdőlap"><span class="logo" aria-hidden="true">é</span><span class="brand-t"><b>érettségi</b><span class="brand-s">Magyar</span></span></a>
-  <nav class="topnav" id="topnav" aria-label="Fő menü"></nav>
-  <span class="spacer"></span>
-  <div class="topsearch" role="search"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="topq" role="combobox" aria-expanded="false" aria-controls="topsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Keresés" autocomplete="off"><div class="topsuggest" id="topsuggest" role="listbox" aria-label="Javaslatok" hidden></div></div>
-  <button class="iconbtn searchbtn" type="button" data-act="opensearch" aria-label="Keresés" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
-  <button class="iconbtn" id="themebtn" data-act="theme" aria-label="Téma váltása"></button>
-  </div>
-</header>
+<header class="ers-hd" id="ers-hd"></header>
 <div class="notice bad" id="storagewarn" role="alert" hidden >A böngésződ nem engedi menteni a haladást (pl. privát mód). Amit most csinálsz, az oldal bezárásakor elveszik – a Haladás oldalon kódként mentheted.</div>
-<div class="layout">
-  <aside class="sidenav" id="sidenav"></aside>
-  <main id="main" tabindex="-1"></main>
-</div>
-<div class="drawer" id="drawer" hidden><div class="panel" role="dialog" aria-modal="true" aria-label="Navigáció"></div></div>
-<nav class="bottomnav" id="bottomnav" aria-label="Gyors navigáció"></nav>
+<main id="main" tabindex="-1"></main>
+<nav class="ers-bb" id="ers-bb" aria-label="Fő menü"></nav>
 <dialog class="searchpanel" id="searchpanel" aria-label="Keresés"><div class="sp-head"><input type="search" id="spq" role="combobox" aria-expanded="false" aria-controls="spsuggest" aria-autocomplete="list" aria-label="Keresés: szerző, mű, fogalom, lecke" placeholder="Szerző, mű, fogalom…" autocomplete="off"><button class="btn ghost" type="button" data-sp="close">Bezárás</button></div><div class="sp-body"><div id="spsuggest" role="listbox" aria-label="Javaslatok"></div></div></dialog>
 <dialog class="modal" id="modal"></dialog>
 <dialog class="lightbox" id="lightbox" aria-label="Teljes méretű kép"></dialog>

@@ -35,7 +35,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'OK  ' : 'HIBA') + ' ' + 
   const kept = await p.evaluate(() => [localStorage.getItem('tortkozep.v1.leitner'), JSON.stringify(JSON.parse(localStorage.getItem('mner1:state')).cards), localStorage.getItem('emm.cards')]);
   ok(kept[0].includes('f:demokracia') && kept[1].includes('regi:k0') && kept[2].includes('halmazok:0'), 'a régi kártyaadat a tantárgyak megnyitása után is megvan');
   // --- kezdőoldal: mentés letöltése, majd visszatöltés tiszta böngészőben
-  await p.goto(base + 'index.html'); await p.waitForSelector('#ers-bk .ers-bk');
+  await p.goto(base + 'index.html#mentes'); await p.waitForSelector('#ers-bk .ers-bk');
   const [dl] = await Promise.all([p.waitForEvent('download'), p.click('[data-bk="save"]')]);
   const file = path.join(TMP, 'mentes-teszt.json'); await dl.saveAs(file);
   const j = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -46,7 +46,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'OK  ' : 'HIBA') + ' ' + 
   const bad = JSON.parse(JSON.stringify(j)); bad.keys['emm.cards'] = '{}';
   fs.writeFileSync(file + '.bad.json', JSON.stringify(bad));
   const p2ctx = await b.newContext(); const p2 = await p2ctx.newPage(); p2.on('pageerror', e => errs.push(e.message));
-  await p2.goto(base + 'index.html'); await p2.waitForSelector('#ers-bk .ers-bk');
+  await p2.goto(base + 'index.html#mentes'); await p2.waitForSelector('#ers-bk .ers-bk');
   await p2.setInputFiles('[data-bk="file"]', file + '.bad.json'); await p2.waitForSelector('.ers-note.bad');
   ok(/sérült/.test(await p2.textContent('.ers-note.bad')), 'visszatöltés: módosított fájl elutasítva');
   ok(await p2.evaluate(() => !localStorage.getItem('emm.cards')), 'visszatöltés: elutasításkor semmi nem íródott');

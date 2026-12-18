@@ -53,7 +53,7 @@ async function goHash(page, h) { await page.evaluate(x => { location.hash = x; }
 async function checkLayout(page, tag) {
   const r = await page.evaluate(() => {
     const out = { overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth, h1: !!document.querySelector('main h1'), small: [], err: !!document.querySelector('main [role=alert]') && /Hoppá/.test(document.querySelector('main h1')?.textContent || '') };
-    const sel = '.bottomnav a,.bottomnav button,.seg a,.erajump a,.chips a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.nav a,.steps a,.opt,.check,.iconbtn,.tile';
+    const sel = '.ers-bb a,.ers-hd a,.ers-hd button,.seg a,.erajump a,.chips a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.steps a,.opt,.check,.iconbtn,.tile';
     document.querySelectorAll(sel).forEach(el => { const b = el.getBoundingClientRect(); const st = getComputedStyle(el); if (!b.width || !b.height || st.visibility === 'hidden' || el.closest('[hidden]') || el.closest('dialog:not([open])')) return; if (b.height < 43.5 || (el.matches('button,.iconbtn,a.btn') && b.width < 43.5)) out.small.push((el.className || el.tagName) + ' ' + Math.round(b.width) + 'x' + Math.round(b.height) + ' "' + (el.textContent || '').trim().slice(0, 30) + '"'); });
     // vízszintesen kilógó elemek
     out.wide = []; const W = document.documentElement.clientWidth;
@@ -83,7 +83,7 @@ for (const width of [320, 390, 1280]) for (const scheme of ['light', 'dark']) {
       return out;
     });
     if (cc.length) F(`${tag}: alacsony kontraszt: ${cc.slice(0, 3).join(' | ')}`);
-    if (h === '#/') { const bnv = await page.isVisible('#bottomnav'); if (width < 980 && !bnv) F(`${tag}: nem látszik az alsó navigációs sáv`); if (width >= 980 && bnv) F(`${tag}: asztali nézetben is látszik az alsó sáv`); }
+    if (h === '#/') { const bnv = await page.isVisible('#ers-bb'); if (width <= 860 && !bnv) F(`${tag}: nem látszik az alsó navigációs sáv`); if (width > 860 && bnv) F(`${tag}: asztali nézetben is látszik az alsó sáv`); }
     if (shots) await page.screenshot({ path: path.join(SHOTS, `${width}-${scheme}-${h.replace(/[^a-z0-9]+/gi, '_').slice(0, 60)}.png`), fullPage: false });
   }
   for (const h of bad) { await goHash(page, h); const t = await page.textContent('main h1'); if (!/Hoppá/.test(t || '')) F(`${width}/${scheme} ${h}: nem a hibaoldal jelent meg`); }
@@ -203,7 +203,7 @@ if (!quick) {
   await goHash(page, '#/gyakorlas/muhely?feladat=24maj-II-02'); await page.fill('#mh-4', 'Feladathoz kötött szöveg'); await page.waitForTimeout(500); await goHash(page, '#/gyakorlas/muhely?cel=szabad'); if ((await page.inputValue('#mh-4')) === 'Feladathoz kötött szöveg') F('Műhely: a feladatok szövege nem válik szét'); await goHash(page, '#/gyakorlas/muhely?feladat=24maj-II-02'); if ((await page.inputValue('#mh-4')) !== 'Feladathoz kötött szöveg') F('Műhely: a feladathoz mentett szöveg elveszett');
   await goHash(page, '#/gyakorlas/fogalmazas/minta/' + D.fogalmazas.essays[0].id); if (!(await page.locator('#fgessay mark.mk-T').count())) F('Mintadolgozat: nincs tézis-jelölés'); await page.click('[data-act=mktoggle]'); if (!(await page.evaluate(() => document.getElementById('fgessay').classList.contains('mk-off')))) F('Mintadolgozat: a jelölés nem kapcsolható ki'); await page.click('[data-act=mktoggle]');
   // Átláthatóság: a Gyakorlás nem ismétli a hivatalos feladatlistát; több kiemelés az útmutatókban, leckékben, mintákban
-  await goHash(page, '#/gyakorlas'); if (!(await page.locator('main .gy-off').count())) F('Gyakorlás: nincs mutató a hivatalos feladatokra'); if (await page.locator('main a[href^="#/erettsegi?topic="]').count()) F('Gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista');
+  await goHash(page, '#/gyakorlas'); if (!(await page.locator('main a[href="#/erettsegi"]').count())) F('Gyakorlás: nincs mutató a hivatalos feladatokra'); if (await page.locator('main a[href^="#/erettsegi?topic="]').count()) F('Gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista');
   await goHash(page, '#/gyakorlas/fogalmazas/vers'); if ((await page.locator('.fg-mkp mark.mk').count()) < 5) F('Útmutató: a felépítés részeinél nincs jelölés-címke'); if ((await page.locator('main .hlx .hl').count()) < 10) F('Útmutató: kevés kiemelés');
   await goHash(page, '#/tananyag/ny-mondattan'); if (!(await page.locator('#sec-attekintes .hl').count())) F('Lecke: az Áttekintésben nincs kiemelés');
   // Letisztult nyelvtan és szövegalkotás: rövid változat elöl, a teljes szöveg összecsukva
@@ -240,7 +240,8 @@ if (!quick) {
   await page.setInputFiles('#importfile', tmp); await page.waitForTimeout(200); if (await page.isVisible('#modal[open]')) F('Hibás formájú fájl után megerősítő ablak nyílt');
   // billentyűzet: skip link, menü
   await page.goto(URL0 + '?ujra=1#/'); await page.waitForSelector('main h1'); await page.keyboard.press('Tab'); const fe = await page.evaluate(() => document.activeElement.className); if (!/skip/.test(fe)) F('Az első Tab nem a „Ugrás a tartalomra” linkre ugrik');
-  await page.keyboard.press('Tab'); await page.keyboard.press('Enter'); if (!(await page.isVisible('#drawer'))) F('Menü nem nyílik'); await page.keyboard.press('Escape'); if (await page.isVisible('#drawer')) F('Menü nem zárható Esc-kel');
+  await page.keyboard.press('Tab'); if (!(await page.evaluate(() => document.activeElement.classList.contains('ers-brand')))) F('A második Tab nem a fejléc szóvédjegyére ugrik');
+  await page.focus('[data-ers=settings]'); await page.keyboard.press('Enter'); if (!(await page.isVisible('.ers-dlg[open]'))) F('Beállítások nem nyílnak'); await page.keyboard.press('Escape'); await page.waitForTimeout(100); if (await page.isVisible('.ers-dlg[open]')) F('Beállítások nem zárhatók Esc-kel');
   // keresés ékezettűrés
   for (const [q, min] of [['petofi', 3], ['kolcsey', 2], ['ervelés', 1], ['metafora', 1]]) { await goHash(page, '#/kereses?q=' + encodeURIComponent(q)); const n1 = parseInt(await page.textContent('main [role=status]'), 10); if (!(n1 >= min)) F(`Keresés „${q}”: ${n1} találat (legalább ${min} kellene – ékezettűrés?)`); }
   // fókusz szűrés után
@@ -251,7 +252,7 @@ if (!quick) {
   if (T0) { await goHash(page, '#/erettsegi/' + T0.id); await page.click('.offimg:visible >> nth=0'); if (!(await page.isVisible('#lightbox[open]'))) F('Képnagyítás nem nyílik'); await page.keyboard.press('Escape'); }
   // élő keresés mobilon
   await page.goto(URL0 + '?k=1#/'); await page.waitForSelector('main h1');
-  await page.click('.searchbtn'); if (!(await page.isVisible('#searchpanel[open]'))) F('Mobil keresőpanel nem nyílik');
+  await page.click('[data-ers=search]'); if (!(await page.isVisible('#searchpanel[open]'))) F('Mobil keresőpanel nem nyílik');
   else { await page.fill('#spq', 'kolcsey'); await page.waitForTimeout(150); const n = await page.locator('#spsuggest [role=option]').count(); if (n < 2) F('Élő keresés (mobil): nincs javaslat „kolcsey”-re'); await page.keyboard.press('ArrowDown'); await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#searchpanel[open]')) F('Keresőpanel nem záródik választás után'); if (!/#\/(tananyag|szerzok|erettsegi|szobeli|kereses)/.test(await page.evaluate(() => location.hash))) F('Élő keresés: Enter nem navigált'); }
   if (errs.length) F('Interakciók: konzol hibák: ' + errs.slice(0, 3).join(' | '));
   await ctx.close();
@@ -260,11 +261,12 @@ if (!quick) {
 {
   const { ctx, page, errs } = await newPage(1280, 'light');
   await page.goto(URL0 + '#/'); await page.waitForSelector('main h1');
-  await page.click('#topq'); await page.keyboard.type('petofi'); await page.waitForTimeout(150);
-  const n = await page.locator('#topsuggest [role=option]').count(); if (n < 3) F('Élő keresés (asztali): kevés javaslat „petofi”-re: ' + n);
-  const exp = await page.getAttribute('#topq', 'aria-expanded'); if (exp !== 'true') F('Élő keresés: aria-expanded nem true');
-  await page.keyboard.press('ArrowDown'); const ad = await page.getAttribute('#topq', 'aria-activedescendant'); if (!ad) F('Élő keresés: nincs aria-activedescendant nyíl után');
-  await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#topsuggest')) F('Élő keresés: a javaslatlista nyitva maradt');
+  await page.click('[data-ers=search]'); if (!(await page.isVisible('#searchpanel[open]'))) F('Asztali keresőpanel nem nyílik');
+  await page.keyboard.type('petofi'); await page.waitForTimeout(150);
+  const n = await page.locator('#spsuggest [role=option]').count(); if (n < 3) F('Élő keresés (asztali): kevés javaslat „petofi”-re: ' + n);
+  const exp = await page.getAttribute('#spq', 'aria-expanded'); if (exp !== 'true') F('Élő keresés: aria-expanded nem true');
+  await page.keyboard.press('ArrowDown'); const ad = await page.getAttribute('#spq', 'aria-activedescendant'); if (!ad) F('Élő keresés: nincs aria-activedescendant nyíl után');
+  await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#searchpanel[open]')) F('Élő keresés: a keresőpanel nyitva maradt');
   if (errs.length) F('Asztali keresés: konzol hibák: ' + errs[0]);
   await ctx.close();
 }

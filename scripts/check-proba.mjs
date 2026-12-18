@@ -65,7 +65,7 @@ try {
     const rowsM = await p.$$eval('.pr-sets li', l => l.map(x => x.textContent));
     ok(rowsM.length === M_FULL.length && M_FULL.length === 6, `magyar lista: ${rowsM.length} teljes feladatsor (régi szerkezetű kimarad)`);
     ok(/Nem szerepel itt: .*2020/.test(await p.textContent('#main')), 'magyar lista: a kimaradó régi sorok és az ok megnevezve');
-    ok(await p.$$eval('#sidenav a[href="#/proba"][aria-current="page"]', l => l.length === 1), 'magyar menü: Próbaérettségi kijelölve');
+    ok(await p.$$eval('#ers-hd a[data-p="gyakorlas"][aria-current="page"], #ers-bb a[data-p="gyakorlas"][aria-current="page"]', l => l.length === 2), 'magyar fő menü: a próbaérettséginél a Gyakorlás van kijelölve');
     const sid = '24maj', S0 = mSet(sid);
     await p.goto(base + 'magyar/index.html#/proba/' + sid); await p.waitForSelector('#pr-start');
     ok(/90 perc/.test(await p.textContent('.pr-rules')) && /150 perc/.test(await p.textContent('.pr-rules')), 'magyar indítás: a szabályok a vizsgaleírás adataiból (90 + 150 perc)');
@@ -134,7 +134,7 @@ try {
     await p.evaluate(() => { Object.keys(localStorage).filter(k => k.startsWith('emm.')).forEach(k => localStorage.removeItem(k)); localStorage.setItem('emm.xprob', JSON.stringify({ '24maj-1a': 'ok' })); });
     await fresh(p, base + 'matek/index.html#/proba'); await p.waitForSelector('.pr-sets');
     ok(await p.$$eval('.pr-sets li', l => l.length) === EX.length && EX.length === 6, `matek lista: ${EX.length} feladatsor`);
-    ok(await p.$$eval('#drawer a[data-k="proba"]', l => l.length === 1), 'matek menü: Próbaérettségi menüpont');
+    ok(await p.$$eval('#ers-hd a[data-p="gyakorlas"][aria-current="page"], #ers-bb a[data-p="gyakorlas"][aria-current="page"]', l => l.length === 2), 'matek fő menü: a próbaérettséginél a Gyakorlás van kijelölve');
     const xid = '24maj', XE = EX.find(e => e.id === xid), SKIP = 7;
     await p.goto(base + 'matek/index.html#/proba/' + xid); await p.waitForSelector('[data-act="pr-start"]');
     const rules = await p.textContent('.pr-rules');
@@ -181,7 +181,7 @@ try {
     ok(bars[0].length === 2 && bars[0][0].includes(sI + ' / 51') && bars[0][1].includes('/ 64'), `matek eredmény: részsávok (I. ${sI}/51, II. …/64)`);
     ok(bars[1].length === tops, `matek eredmény: ${tops} témakörsáv`);
     const weakN = counted.filter((c, i) => i === counted.length - 1 || val(c, i) < c.pts * 0.6).length;
-    ok(await p.$$eval('.pr-weak li', l => l.length) === weakN && await p.$$eval('.pr-weak li a[href^="#/lecke/"]', l => l.length) === weakN, `matek eredmény: ${weakN} gyenge részfeladat leckelinkkel`);
+    ok(await p.$$eval('.pr-weak li', l => l.length) === weakN && await p.$$eval('.pr-weak li a[href^="#/tananyag/"]', l => l.length) === weakN, `matek eredmény: ${weakN} gyenge részfeladat leckelinkkel`);
     ok(!/jeles|elégséges/.test(await p.textContent('#app')) && /115 \+ 35 = 150/.test(await p.textContent('#app')), 'matek eredmény: jegysáv nincs (nincs rá forrás), a 115 + 35 pont tájékoztató ott van');
     ok(await noOverflow(p), 'matek eredmény: nincs vízszintes görgetés');
     await p.goto(base + 'matek/index.html#/proba'); await p.waitForSelector('.pr-sets');

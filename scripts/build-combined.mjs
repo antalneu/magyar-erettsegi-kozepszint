@@ -111,7 +111,7 @@ const ED = (() => {
     if (p.tag !== 'script') continue;
     const body = fs.readFileSync(path.join(SRC, 'parts', p.file), 'utf8');
     if (body.includes('Emelt matek tanulóoldal – egyoldalas alkalmazás')) { exam = (body.match(/const EXAM_DEFAULT = "(\d{4}-\d{2}-\d{2})"/) || [])[1]; break; }
-    if (body.includes('ERETTSEGI_SWITCH') || p.group === 'boot') continue; // a közös keret és a téma-szkript a DOM-hoz nyúl
+    if (body.includes('ERS.shell.mount') || p.group === 'boot') continue; // a közös keret és a téma-szkript a DOM-hoz nyúl
     vm.runInContext(body, ctx, { timeout: 10000, filename: p.file });
   }
   for (const k of ['TOPICS', 'LESSONS', 'EXAMS']) if (!Array.isArray(ctx[k]) || !ctx[k].length) throw new Error('matek/src: hiányzó adat ' + k);

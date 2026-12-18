@@ -4,7 +4,8 @@
 // - ERS.subjects: haladás röviden, megoldott hivatalos feladatok (a közös Ismétlés szűrője);
 // - ERS.backup: mentés → ellenőrzés → tantárgyankénti visszatöltés biztonsági másolattal → visszavonás; sérült, idegen és
 //   módosított fájl elutasítása, a meglévő adatok érintetlenek maradnak;
-// - ERS.onboard: a napi idő szétosztása és az egyszeri átvétel.
+// - ERS.onboard: a napi idő szétosztása és az egyszeri átvétel;
+// - ERS.migrate: sorrend, egyszeri futás, előtte másolat, hibánál visszagörgetés, idegen kulcs tiltása, a verzió a tárgy mentéscsoportjában.
 // Használat: node scripts/check-shared.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -37,7 +38,7 @@ const day = (base, n) => { const d = new Date(base + 'T00:00:00'); d.setDate(d.g
   ok(!ERS.srs && !ERS.cards && !ERS.subjects.t.readCards && !ERS.subjects.m.writeCard, 'a kártyás ismétlés kódja nincs a közös modulban');
   ls.setItem('mner1:state', JSON.stringify({ v: 1, cards: { old: { box: 4, due: 1700000000000 } }, lessons: { l1: { done: true }, l2: { steps: [1] } }, official: { a: 'ok', b: 'fail', c: 'todo' } }));
   ls.setItem('tortkozep.v1.lessons', JSON.stringify({ l1: { steps: [1, 2, 3, 4, 5, 6, 7] }, l2: { steps: [], ch: ['x'] } }));
-  ls.setItem('emm.status', JSON.stringify({ a: 2, b: 1, c: 0 }));
+  ls.setItem('emm.status', JSON.stringify({ a: 3, b: 2, c: 0 }));
   ok(JSON.stringify(['m', 't', 'e'].map(k => ERS.subjects[k].summary(null))) === '[{"done":1,"started":1,"tasks":2},{"done":1,"started":1,"tasks":0},{"done":1,"started":1,"tasks":0}]', 'haladás röviden: kész és elkezdett leckék, megoldott hivatalos feladatok (kártyaszám nélkül)');
   ok(JSON.stringify(ERS.subjects.m.triedTasks(null)) === '{"a":1,"b":1}', 'magyar: a jelölt hivatalos feladatok („csak még meg nem oldott” szűrő)');
   ls.setItem('tortkozep.v1.official', JSON.stringify({ x: { status: 'ok' }, y: { score: 3 }, z: {} }));
@@ -99,6 +100,40 @@ const day = (base, n) => { const d = new Date(base + 'T00:00:00'); d.setDate(d.g
   O.save({ subjects: ['m', 't'], dailyMin: 60, days: 3 });
   ok(O.adopt('t', () => { calls++; }) === true && calls === 2 && O.adopt('e', () => { calls++; }) === false, 'eligazítás: új mentés után újra átveszi; a kivett tárgy nem');
   ok(ERS.profile.get().days === 3 && ls.getItem('erettsegi:adopt:t') === String(ERS.profile.get().onboarded), 'eligazítás: profil és átvételi jel a közös előtag alatt (a mentőfájlba kerül)');
+}
+
+// ---------- tárolt haladás átalakítása ----------
+{
+  const { ERS, ls } = env({});
+  const G = ERS.migrate;
+  ls.setItem('mner1:state', JSON.stringify({ v: 1, lessons: { a: { steps: [0, 1, 2, 3, 4, 5, 6], done: true } } }));
+  ls.setItem('tortkozep.v1.lessons', JSON.stringify({ x: { steps: [5] } }));
+  ok(G.version('m') === 0 && G.latest('m') === 0 && G.run('m').ran.length === 0 && ls.getItem('erettsegi:schema:m') === null, 'átalakítás: regisztrált lépés nélkül nem ír semmit');
+  const order = [];
+  G.register('m', 2, 'második', io => { order.push(2); const s = io.get('mner1:state'); s.lessons.a.parts = s.lessons.a.steps.length; io.set('mner1:state', s); });
+  G.register('m', 1, 'első', io => { order.push(1); });
+  let threw = false; try { G.register('m', 1, 'dupla', () => {}); } catch (e) { threw = true; }
+  ok(threw, 'átalakítás: ugyanaz a verzió kétszer nem regisztrálható');
+  const r1 = G.run('m');
+  ok(JSON.stringify(order) === '[1,2]' && r1.to === 2 && G.version('m') === 2 && ls.getItem('erettsegi:schema:m') === '2', 'átalakítás: verziósorrendben fut, a verzió a végén 2');
+  ok(JSON.parse(ls.getItem('mner1:state')).lessons.a.parts === 7, 'átalakítás: az átírt érték tárolódott');
+  const snap = JSON.parse(ls.getItem('erettsegi:premigrate:m:0') || 'null');
+  ok(snap && snap.from === 0 && JSON.parse(snap.keys['mner1:state']).lessons.a.parts === undefined && !('tortkozep.v1.lessons' in snap.keys), 'átalakítás: futás előtt másolat a tárgy saját kulcsairól (csak a tárgyéról)');
+  ok(G.run('m').ran.length === 0 && order.length === 2, 'átalakítás: másodszor nem fut le');
+  G.register('t', 1, 'hibás', io => { io.set('tortkozep.v1.lessons', { x: { steps: [] } }); throw new Error('szándékos'); });
+  G.register('t', 2, 'utána', io => { io.set('tortkozep.v1.lessons', {}); });
+  const r2 = G.run('t');
+  ok(r2.error && /szándékos/.test(r2.error) && G.version('t') === 0 && JSON.parse(ls.getItem('tortkozep.v1.lessons')).x.steps[0] === 5, 'átalakítás: hibánál az írások visszaállnak, a verzió nem nő, a további lépés nem fut');
+  G.register('e', 1, 'idegen', io => { io.set('mner1:state', {}); });
+  const r3 = G.run('e');
+  ok(r3.error && G.version('e') === 0 && JSON.parse(ls.getItem('mner1:state')).lessons.a.done === true, 'átalakítás: más tárgy kulcsát nem írhatja');
+  const file = await ERS.backup.build(ERS.backup.collect());
+  ok(file.keys['erettsegi:schema:m'] === '2' && !Object.keys(file.keys).some(k => /premigrate/.test(k)), 'átalakítás: a verzió a mentőfájlba kerül, az előtte készült másolat nem');
+  ls.setItem('erettsegi:schema:m', '2');
+  const old = { v: file.v, keys: Object.assign({}, file.keys) }; delete old.keys['erettsegi:schema:m'];
+  const oldFile = await ERS.backup.build(old.keys);
+  const ap = await ERS.backup.apply(oldFile, ['m']);
+  ok(ap.ok && ls.getItem('erettsegi:schema:m') === null && G.version('m') === 0, 'átalakítás: régi (verzió nélküli) mentőfájl visszatöltése után a tárgy átalakításai újra lefutnak');
 }
 
 console.log(fails ? `\nKÖZÖS MODUL: ${fails} hiba` : '\nKÖZÖS MODUL: minden rendben');

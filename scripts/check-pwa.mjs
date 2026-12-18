@@ -70,10 +70,11 @@ try {
   // a kezdőoldal a szóbeli összegzést is mutatja
   await pg.evaluate(() => localStorage.setItem('erettsegi:gy:tori', JSON.stringify({ v: 1, ts: Date.now(), n: 20, ok: 4, mid: 3, no: 2, none: 11, top: [] })));
   await pg.reload(); await pg.waitForSelector('#subjects .subj.t .gyl');
-  ok(/4\s*megy/.test(await pg.textContent('#subjects .subj.t .gyl')) && /20 tétel megy/.test(await pg.textContent('#progress')), 'a kezdőoldalon látszik a töri szóbeli összegzése');
+  ok(/4\s*megy/.test(await pg.textContent('#subjects .subj.t .gyl')), 'a kezdőoldalon látszik a töri szóbeli összegzése');
   ok(await pg.evaluate(() => [...document.querySelectorAll('dl.spec > div')].every(d => [...d.children].every(c => c.tagName === 'DT' || c.tagName === 'DD'))), 'a <dl> sorai csak dt/dd elemeket tartalmaznak');
   // tantárgyi offline csomag a kezdőoldalról (magyar: tananyag + képek, feladatlapok)
   const mAssets = await pg.evaluate(async () => (await (await fetch('offline-assets.json')).json()).files.filter(f => f[0].startsWith('magyar/')).length);
+  await pg.evaluate(() => { document.getElementById('app').open = true; });   // a Telepítés sor lenyitva
   await pg.waitForSelector('#app-act [data-dl="magyar"]'); await pg.click('#app-act [data-dl="magyar"]');
   await pg.waitForFunction(() => !document.querySelector('#app-act [data-dl="magyar"]') && /Magyar offline\s*Kész/.test(document.getElementById('app-status').textContent), null, { timeout: 240000 });
   ok(true, `a magyar offline csomag (${apps.magyar.length} fájl + ${mAssets} kép/PDF) letöltődött`);
@@ -116,13 +117,13 @@ try {
   await ctx.close();
   // beágyazva (pl. előnézet keretben): nincs „Előkészítés…”, a webcímre mutat
   const fc = await b.newContext({ viewport: { width: 420, height: 900 } }); const fp = await fc.newPage();
-  await fp.goto(host + '/frame.html'); const fr = fp.frameLocator('iframe');
+  await fp.goto(host + '/frame.html'); const fr = fp.frameLocator('iframe'); await fr.locator('#app > summary').click();
   await fr.locator('#app-howto:not([hidden]) a').waitFor({ timeout: 15000 });
   ok(/github\.io/.test(await fr.locator('#app-howto a').getAttribute('href')) && /nem érhető el/.test(await fr.locator('#app-status').textContent()), 'beágyazva a telepítéshez a nyilvános webcímre irányít');
   await fc.close();
   // iPhone: telepítési lépések, külön tárolás figyelmeztetés
   const ip = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1', isMobile: true, hasTouch: true });
-  const mp = await ip.newPage(); await mp.goto(base); await mp.waitForSelector('#app-howto:not([hidden])');
+  const mp = await ip.newPage(); await mp.goto(base + '#app'); await mp.waitForSelector('#app-howto:not([hidden])');
   ok(/Főképernyőhöz adás/.test(await mp.textContent('#app-howto')) && /külön tárolja/.test(await mp.textContent('#app-note')), 'iPhone: telepítési lépések és a külön tárolás figyelmeztetés');
   const sw = await mp.evaluate(() => document.documentElement.scrollWidth); ok(sw <= 390, `mobil: nincs vízszintes görgetés (${sw})`);
   if (SHOTS) { await mp.waitForTimeout(800); await mp.locator('#app').screenshot({ path: path.join(SHOTS, 'telepites-iphone.png') }); }

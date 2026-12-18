@@ -144,13 +144,15 @@ Mindkét tárgyban a `#/proba` útvonalon, a menü „Tanulás” csoportjában,
 node scripts/validate.mjs           # adatellenőrzés
 node scripts/check_official.mjs     # hivatalos feladatok, besorolás, megoldások
 node scripts/check-learn.mjs        # leckekérdések
-node scripts/check-shared.mjs       # a közös modul egységtesztjei (ütemező, formátumok, kártyák, mentés, eligazítás) – böngésző nélkül
+node scripts/check-shared.mjs       # a közös modul egységtesztjei (formátumok, mentés, eligazítás, tárolt haladás átalakítása) – böngésző nélkül
 node scripts/smoke.mjs              # magyar oldal, minden útvonal (build/site)
 node scripts/check-srs.mjs          # közös mentés, visszatöltés, emlékeztető, fülek közti szinkron
 node scripts/check-interactive.mjs  # lépcsőzetes segítség, mondatelemző, „Próbáld ki”, ok–okozati ábrák
 node scripts/check-review.mjs       # közös Ismétlés: témakörök, szűrők, PDF (linkek, könyvjelzők), régi kártyás címek, eligazítás
 node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előtöltés, offline, frissítés (build/combined)
 node scripts/check-proba.mjs        # próbaérettségi (magyar + matek): óra, választás, pontozás, eredmény, tisztítás – 1280 és 390 px (build/combined)
+node scripts/check-old-urls.mjs     # minden régi cím (PDF-linkek, PWA-parancsikonok, statikus leckék, régi útvonalak) értelmes helyre visz (build/combined)
+node scripts/check-migrate.mjs      # az újratervezés előtti tárolt haladás (scripts/fixtures/) betöltése: semmi sem vész el, a haladás látszik (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
 ```
 

@@ -141,7 +141,7 @@ ${(l.concepts || []).length ? `<h2>Fogalmak</h2><dl>${l.concepts.map(c => `<div>
 ${l.blurb ? `<p class="lead">${inl(l.blurb)}</p>` : ''}
 ${len ? `<div class="lenyeg"><p><b>A lényeg:</b> ${inl(len)}</p></div>` : ''}
 ${goal}
-<p><a class="btn" href="../index.html#/lecke/${esc(l.id)}">Az interaktív lecke megnyitása</a><a class="btn alt" href="../index.html#/erettsegi">Érettségi feladatok</a></p>
+<p><a class="btn" href="../index.html#/tananyag/${esc(l.id)}">Az interaktív lecke megnyitása</a><a class="btn alt" href="../index.html#/erettsegi">Érettségi feladatok</a></p>
 ${(l.concepts || []).length ? `<h2>Fogalmak és tételek</h2><ul class="ls">${l.concepts.map(c => Array.isArray(c) ? c[0] : (c && c.name) || '').filter(n => plain(n)).map(n => `<li>${inl(n)}</li>`).join('')}</ul>` : ''}`;
       const canonical = `${PUB}matek/lecke/${l.id}.html`;
       fs.writeFileSync(path.join(dir, l.id + '.html'), page({ title: `${l.title} – Emelt matek érettségi`, desc: cut(len || l.blurb, 158), canonical, subj, body, css }));

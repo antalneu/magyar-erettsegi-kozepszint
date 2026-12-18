@@ -1,42 +1,7 @@
 
 /* Elrendezés: digitális tankönyv. Felül vékony fejléc (menü + kereső), bal oldalt tartalomjegyzék,
    jobb oldalt egyhasábos olvasósáv (~70 karakter). Telefonon a tartalomjegyzék lenyitható blokk a tartalom fölött.
-   Színek: törtfehér háttér, sötét szöveg, tompa kék kiemelés; jelölések visszafogott zöld, okker és téglavörös. */
-:root {
-  --bg: #f7f7f4;
-  --surface: #ffffff;
-  --text: #1d2125;
-  --muted: #4f555b;
-  --line: #dcddd8;
-  --line-strong: #c4c6c0;
-  --accent: #2b5c76;
-  --accent-weak: #e9eff2;
-  --ok: #2f6a4c;
-  --plus: #7d5a17;
-  --warn: #9b3b2f;
-  --mark: #f3ecd2;
-  --focus: #b06d00;
-  --font-body: "Literata", Georgia, "Times New Roman", serif;
-  --font-ui: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --step--2: 0.8125rem;
-  --step--1: 0.875rem;
-  --step-sm: 0.9375rem;
-  --step-0: 1.0625rem;
-  --step-05: 1.125rem;
-  --step-1: 1.25rem;
-  --step-2: 1.5rem;
-  --step-3: 1.875rem;
-  --radius: 4px;
-  --math-bg: #f1f5f6;
-  --math-line: #b9cdd7;
-  --ok-bg: #eef5f0;
-}
-:root[data-theme="dark"] {
-  --bg: #17191b; --surface: #1e2123; --text: #e3e5e6; --muted: #b1b7bc; --line: #33373b; --line-strong: #464b50;
-  --accent: #8fb5ca; --accent-weak: #22303a; --ok: #8cc4a6; --plus: #d6b273; --warn: #e3988c; --mark: #3b3624; --focus: #e0a64a;
-  --math-bg: #1a2328; --math-line: #3a5261; --ok-bg: #1b2822;
-  color-scheme: dark;
-}
+   A színek és a tokenek a közös rétegből (shared/ers-core.css) és a 04-weights.css matek-blokkjából jönnek. */
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -68,20 +33,7 @@ table { font-variant-numeric: tabular-nums; }
 .skip:focus { left: 16px; top: 16px; }
 
 /* ---------- Fejléc ---------- */
-.topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
-.topbar-inner {
-  max-width: 1240px; margin: 0 auto;
-  padding-block: .55rem;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  display: flex; align-items: center; gap: .5rem 1.5rem; flex-wrap: wrap;
-  font-family: var(--font-ui);
-}
-.brand { font-weight: 700; font-size: var(--step-05); color: var(--text); text-decoration: none; white-space: nowrap; }
-.mainnav { display: flex; gap: .25rem; flex: 1 1 auto; }
-.mainnav a { color: var(--muted); text-decoration: none; font-weight: 600; padding: .4rem .55rem; border-bottom: 2px solid transparent; white-space: nowrap; }
-.mainnav a:hover { color: var(--text); }
-.mainnav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+
 .search { display: flex; flex: 0 1 320px; min-width: 0; }
 .search input {
   flex: 1 1 auto; min-width: 0; font: inherit; font-size: var(--step-0); padding: .45rem .7rem;
@@ -95,13 +47,13 @@ table { font-variant-numeric: tabular-nums; }
   background: var(--accent); color: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; cursor: pointer;
 }
 @media (min-width: 900px) {
-  .topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; }
+  
   body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: var(--surface); }
 }
 @media (max-width: 899px) {
   .search { order: 2; flex: 1 1 100%; }
-  .mainnav { order: 3; flex: 1 1 100%; flex-wrap: wrap; gap: 0 .1rem; margin-inline: -.45rem; }
-  .mainnav a { padding: .35rem .45rem; }
+  
+  
 }
 
 /* ---------- Váz: tartalomjegyzék + tartalom ---------- */
@@ -435,7 +387,7 @@ details.reveal > summary { margin-top: .2rem; }
 
 /* Lábléc */
 footer.site { border-top: 1px solid var(--line); background: var(--surface); }
-.footer-inner { max-width: 1240px; margin: 0 auto; padding-block: 1.2rem 2rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: .5rem; font-family: var(--font-ui); font-size: var(--step-sm); color: var(--muted); }
+
 .footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
 
 @media (max-width: 640px) {
@@ -693,21 +645,18 @@ code.tex-fallback { overflow-wrap: anywhere; white-space: normal; }
 /* Fejléc: kereső a nagyító gomb mögött (csak telefonon/tableten) */
 .search-toggle { display: none; }
 @media (max-width: 899px) {
-  .topbar-inner { padding-block: .4rem 0; gap: 0 .75rem; }
+  
   .search-toggle {
     display: inline-grid; place-items: center; order: 1; margin-left: auto;
     width: 2.6rem; height: 2.6rem; border: 1px solid var(--line-strong); border-radius: var(--radius);
     background: var(--surface); color: var(--text); cursor: pointer;
   }
-  .topbar.search-open .search-toggle { background: var(--accent-weak); border-color: var(--accent); color: var(--accent); }
+  
   .search { display: none; }
-  .topbar.search-open .search { display: flex; order: 2; flex: 1 1 100%; padding: .45rem 0 .1rem; }
-  .mainnav {
-    order: 3; flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
-    margin-inline: -.45rem; padding-top: .15rem; -webkit-overflow-scrolling: touch;
-  }
-  .mainnav::-webkit-scrollbar { display: none; }
-  .mainnav a { padding: .45rem .5rem .5rem; }
+  
+  
+  
+  
 }
 
 /* Leckeoldal: kevesebb elem a tartalom fölött telefonon */
@@ -997,11 +946,6 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
 .shell { flex: 1 0 auto; width: 100%; }
 
 /* Telefonos menü: 3×2-es rács, minden menüpont látszik, nagy érintési cél */
-@media (max-width: 899px) {
-  .mainnav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; margin-inline: 0; gap: 0; padding-top: .25rem; }
-  .mainnav a { text-align: center; padding: .55rem .2rem; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: var(--step-sm); border-bottom-width: 2px; line-height: 1.2; }
-  .mainnav .nav-long { display: none; }
-}
 
 /* A táblázatbeli állapotválasztó egérrel is jól eltalálható (44 px) */
 select.ui { min-height: 44px; }
@@ -1016,8 +960,6 @@ select.ui { min-height: 44px; }
 }
 
 /* Sötét mód: a kártyák jobban elválnak a háttértől, a mezőkeretek láthatóbbak */
-:root[data-theme="dark"] { --surface: #212528; --line: #3a3f44; --line-strong: #5a6066; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --surface: #212528; --line: #3a3f44; --line-strong: #5a6066; } }
 
 /* Folyó szöveg serif, minden kezelőfelületi szöveg (táblázat, listák, meta) sans */
 td, th, .results, .xsub, .lesson-rows, .xpapers, .path-steps strong { font-family: var(--font-ui); }

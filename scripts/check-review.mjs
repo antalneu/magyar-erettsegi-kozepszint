@@ -291,11 +291,12 @@ try {
       await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob');
       const ts = await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')));
       ok(ts && ts.dailyMin === prof.split.t && ts.weekGoal === 4 && ts.onboarded === true, 'töri: átvette a napi időt és a heti célt ' + JSON.stringify(ts));
-      ok(await p.$$eval('a[href="../ismetles.html?s=t"]', x => x.length) > 0, 'töri: a menü Ismétlés pontja a közös Ismétlésre visz');
+      await p.goto(base + 'tori/index.html#/gyakorlas'); await p.waitForSelector('main h1');
+      ok(await p.$$eval('a[href="../ismetles.html?s=t"]', x => x.length) > 0, 'töri: a Gyakorlás oldal Ismétlés linkje a közös Ismétlésre visz');
       await p.goto(base + 'magyar/index.html#/'); await p.waitForSelector('.ers-ob');
       ok(await p.evaluate(() => JSON.parse(localStorage.getItem('mner1:state')).settings.daysPerWeek) === 4, 'magyar: átvette a heti napok számát');
       ok(await p.$eval('.ers-ob', el => !!el.closest('.today')), 'magyar: a közös terv kártyája a Mai terv mellett van');
-      ok(await p.$$eval('a[href="../ismetles.html?s=m"]', x => x.length) > 0, 'magyar: a menü Ismétlés pontja a közös Ismétlésre visz');
+      ok(await p.$$eval('a[href="../ismetles.html?s=m"]', x => x.length) > 0, 'magyar: a Ma oldal Ismétlés linkje a közös Ismétlésre visz');
       await p.click('.ers-ob [data-ob="open"]'); await p.waitForSelector('dialog.ers-dlg[open]');
       await p.check('dialog input[name="ers-obd-s"][value="e"]'); await p.click('dialog .ers-btn[value="yes"]');
       await p.waitForFunction(() => /Matek/.test(document.querySelector('.ers-ob').textContent));
@@ -303,7 +304,8 @@ try {
       await p.goto(base + 'matek/index.html#/terv'); await p.waitForSelector('#pl-hours');
       const sp = await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')).split);
       ok(+(await p.inputValue('#pl-hours')) === Math.min(40, Math.max(1, Math.round(sp.e * 4 / 30) / 2)), 'matek: a tanulási terv heti óraszáma a közös tervből jön (' + await p.inputValue('#pl-hours') + ' óra)');
-      ok(await p.$$eval('a[href="../ismetles.html?s=e"]', x => x.length) > 0, 'matek: a menü Ismétlés pontja a közös Ismétlésre visz');
+      await p.goto(base + 'matek/index.html#/gyakorlas'); await p.waitForSelector('#app h1');
+      ok(await p.$$eval('a[href="../ismetles.html?s=e"]', x => x.length) > 0, 'matek: a Gyakorlás oldal Ismétlés linkje a közös Ismétlésre visz');
       // egyszeri átvétel: a töriben kézzel átállított érték megmarad
       await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('tortkozep.v1.settings')); s.dailyMin = 25; localStorage.setItem('tortkozep.v1.settings', JSON.stringify(s)); });
       await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob'); await p.goto(base + 'tori/index.html#/terv'); await p.waitForSelector('main h1');

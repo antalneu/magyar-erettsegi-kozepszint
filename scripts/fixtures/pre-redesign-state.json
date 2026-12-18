@@ -1,0 +1,54 @@
+{
+ "_leiras": "Az újratervezés (2026. december) előtti, valósághű tárolt állapot mindhárom tárgyból. A scripts/check-migrate.mjs betölti, végigjárja az appokat, és ellenőrzi, hogy semmi sem veszett el és a haladás látszik. Ne írd át: ez a régi formátum rögzített mintája.",
+ "keys": {
+  "mner1:state": "{\"v\":1,\"lessons\":{\"ir-ady\":{\"steps\":[0,1,2,3,4,5,6],\"done\":true},\"ny-stilus\":{\"steps\":[0,1,2,3,4,5,6],\"done\":true},\"ir-arany\":{\"steps\":[0,1,2],\"done\":false},\"ir-babits\":{\"steps\":[],\"done\":false,\"st\":\"t\"}},\"tasks\":{\"ir-ady:0\":{\"tried\":true,\"status\":\"ok\"},\"ir-ady:1\":{\"tried\":true,\"status\":\"fail\"},\"ny-stilus:0\":{\"tried\":true,\"status\":null}},\"quick\":{\"ir-ady:0\":true,\"ir-ady:1\":false,\"ny-stilus:2\":true},\"official\":{\"24maj-I-sz-01\":\"ok\",\"24maj-I-sz-02\":\"fail\",\"24maj-I-sz-03\":\"ok\"},\"cards\":{\"ir-ady:f0\":{\"box\":3,\"due\":1763345600000},\"ny-stilus:f1\":{\"box\":1,\"due\":1763000000000}},\"rubric\":{\"24maj-II-02\":{\"c1\":true,\"c3\":true}},\"proba\":{},\"settings\":{\"theme\":\"dark\",\"daysPerWeek\":4,\"howtoHidden\":true},\"last\":\"ir-arany\"}",
+  "mner1:learn": "{\"v\":1,\"goals\":{\"ir-ady\":{\"0\":1,\"1\":1,\"2\":0}},\"sq\":{\"ir-ady:s1a\":true,\"ir-arany:s0b\":false},\"recent\":[{\"h\":\"#/tananyag/ir-arany\",\"t\":\"Arany János\",\"k\":\"Lecke\"},{\"h\":\"#/erettsegi/24maj-I-sz-02\",\"t\":\"2024. május, 2. feladat\",\"k\":\"Feladat\"}],\"why\":{\"24maj-I-sz-02\":\"szoveg\"},\"att\":{\"24maj-I-sz-02\":true},\"today\":null,\"ch\":{\"ir-arany\":[\"attekintes\",\"fogalmak\"]},\"or\":{\"irodalom:3\":{\"v\":\"mid\",\"ts\":1763000000000}},\"fm\":{\"irodalom:3\":{\"c\":4,\"m\":6,\"ts\":1763000000000}}}",
+  "mner1:drafts": "{\"24maj-II-02:0\":\"Ady Endre A föl-földobott kő című verse a hazához való viszonyt...\"}",
+  "tortkozep.v1.lessons": "{\"hideghaboru-1956\":{\"steps\":[0,1,2,3,4,5,6],\"last\":1763000000000},\"ujkor-reformkor\":{\"steps\":[0,1,2,3,4,5,6],\"last\":1763086400000},\"hideghaboru-kadar-korszak\":{\"steps\":[0,1],\"last\":1763172800000}}",
+  "tortkozep.v1.official": "{\"K2011-01\":{\"status\":\"ok\",\"score\":4},\"K2011-02\":{\"status\":\"bad\",\"score\":1}}",
+  "tortkozep.v1.quick": "{\"ujkor-reformkor#q1\":\"ok\"}",
+  "tortkozep.v1.leitner": "{\"fog:reformkor\":{\"box\":2,\"due\":\"2025-11-20\"}}",
+  "tortkozep.v1.settings": "{\"theme\":\"dark\",\"dailyMin\":45,\"weekGoal\":5,\"days\":[\"2025-11-12\",\"2025-11-13\"]}",
+  "tortkozep.v1.utolsoTema": "t6",
+  "emm.status": "{\"exp-log-egyenletek\":3,\"kombinatorika\":3,\"logaritmus\":1}",
+  "emm.steps": "{\"exp-log-egyenletek\":[\"attekintes\",\"fogalmak\",\"modszer\",\"peldak\",\"hibak\",\"osszegzes\",\"gyakorlas\"],\"logaritmus\":[\"attekintes\",\"fogalmak\"]}",
+  "emm.laststep": "{\"logaritmus\":\"fogalmak\"}",
+  "emm.lastlesson": "\"logaritmus\"",
+  "emm.xprob": "{\"24maj-1a\":\"ok\",\"24maj-1b\":\"bad\",\"24maj-2a\":\"ok\"}",
+  "emm.cards": "{\"logaritmus:0\":{\"box\":2,\"due\":1763172800000}}",
+  "emm.ftab": "{\"logaritmus:0\":true}",
+  "erettsegi:theme": "dark",
+  "erettsegi:profile": "{\"subjects\":[\"m\",\"t\",\"e\"],\"dailyMin\":60,\"days\":5,\"onboarded\":1763000000000}",
+  "erettsegi:adopt:m": "1763000000000",
+  "erettsegi:adopt:t": "1763000000000",
+  "erettsegi:adopt:e": "1763000000000"
+ },
+ "expect": {
+  "m": {
+   "done": 2,
+   "started": 2,
+   "tasks": 3
+  },
+  "t": {
+   "done": 2,
+   "started": 1,
+   "tasks": 2
+  },
+  "e": {
+   "done": 2,
+   "started": 1,
+   "tasks": 2
+  }
+ },
+ "activity": [
+  "mner1:state.last",
+  "mner1:learn.recent",
+  "mner1:learn.today",
+  "emm.lastlesson",
+  "emm.laststep",
+  "tortkozep.v1.settings.days",
+  "tortkozep.v1.settings.today",
+  "tortkozep.v1.utolsoTema"
+ ],
+ "_activity": "Ezeket a mezőket a bejárás maga írja át (utoljára nyitott lecke, legutóbbiak, mai nap): itt csak az számít, hogy érvényes formában megmaradnak."
+}
