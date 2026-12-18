@@ -110,7 +110,8 @@ Ilyen a matek `sumTable` mezője (mind az 52 leckében) és a `stepContent`, `ke
   - kidolgozott példa nélküli készségek: adathalmazok összehasonlítása, statisztikai következtetés, számológép-használat, másodfokú és visszavezethető egyenletrendszerek.
 
   Négy sor valóban két leckében is szerepel. A hivatalos PDF nem volt letölthető (a proxy megszakította), ezért a `07-reqs.js` teljességét a 4. fázisban kell ellenőrizni.
-- **Magyar és töri:** <!-- coverage-magyar.md / coverage-tori.md összegzése, ha elkészül -->
+- **Magyar:** 159 sorból 145 lefedve (91,2 %), 14 részben, hiányzó nincs; kézzel ellenőrizve 61 sor (38 %). Részleges: az ismeretterjesztő szöveg, a film- és műalkotásról szóló írás, a hozzászólás/pályázat (K-2-1, K-2-4, K-2-5); a memoriter (IR-1-alt-3, IR-3-alt-3) és az „olvasatok, vélemények” sorok (IR-1-alt-4, IR-4-alt-3, IR-7-alt-3); a szóbeli tételsor egyik leckében sincs. Ismétlés: a vizsgaszabályok a `#/vizsga` oldalon és az sz- leckékben is; az ir-romantika más leckék műveit sorolja; az ny- leckék a szövegben és a Fogalmakban kétszer tanítják ugyanazt. Ki nem írt mezők: `literature.interpretation`, `literature.motifs` (24 lecke). Részletek: `coverage-magyar.md`.
+- **Töri:** 93 sorból 82 lefedve (88 %), 9 részben, 2 hiányzik. Hiányzik: az A-4.1 (szabályszerűségek) és a vizsgaarányok (VL-aranyok: 35–45 % / 17–23 %), mert a vizsgaszabályok csak a `tematika.vizsgaleiras` mezőben vannak, amelyet a vizsgaoldal betölt, de nem mutat; további 5 vizsgaszabály részleges. 15 lexikaelem (főleg az 1. témakörből) egyik leckében sincs. A 108 lenyitható „Bővebben” csoportból 43 kötelező anyagot rejt (§2.4); az `osszefoglalas` (44 lecke) és a `bevezeto.szoveg` sehol sem jelenik meg. Részletek: `coverage-tori.md`.
 
 ## Javítások a kiinduló állapothoz
 
