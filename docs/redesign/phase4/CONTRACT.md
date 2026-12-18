@@ -19,6 +19,8 @@ Ez a dokumentum köti össze a 4. fázis hat munkatársát (REDESIGN-PROMPT.md �
 - Ellenőrizd magad az egyetlen önellenőrzés: kiváltja az Összefoglalás, Felidézés, Önellenőrzés, a fejezetenkénti kvízek és a „Megy már?” dobozokat. Ezek címei sehol nem jelennek meg többé.
 - A súgószöveg („Először gondold végig, aztán nyisd ki…”) oldalanként egyszer.
 
+DOM-szerződés (erre épül a `scripts/check-template.mjs`): minden szakasz `<section class="lxc" id="sec-<id>" data-sec="<id>">` egy `<h2>`-vel, a fenti sorrendben. „Teljes lecke egyben” módban (`localStorage['erettsegi:chapters'] = 'all'`) mind a DOM-ban van. Az oldalon pontosan egy `h2, h3, h4, summary` illeszkedik a `/ellenőrizd magad|önellenőrzés|felidézés|megy már|kérdések a leckéből|összefoglalás/i` mintára: az „Ellenőrizd magad” h2. A fejléc és az alsó sáv az `ERS.shell` része.
+
 ## 2. Mi hova kerül (mezőtérkép)
 
 A mezők neve és alakja nem változik. Ami nem jelenik meg, az az adatban maradhat (a validátor nem követeli meg a megjelenítését).

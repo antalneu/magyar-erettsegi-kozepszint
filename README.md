@@ -153,6 +153,7 @@ node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előt
 node scripts/check-proba.mjs        # próbaérettségi (magyar + matek): óra, választás, pontozás, eredmény, tisztítás – 1280 és 390 px (build/combined)
 node scripts/check-old-urls.mjs     # minden régi cím (PDF-linkek, PWA-parancsikonok, statikus leckék, régi útvonalak) értelmes helyre visz (build/combined)
 node scripts/check-migrate.mjs      # az újratervezés előtti tárolt haladás (scripts/fixtures/) betöltése: semmi sem vész el, a haladás látszik (build/combined)
+node scripts/check-template.mjs     # a lecke hat szakasza, egy önellenőrzés, nincs ismétlődés, azonos navigáció a három tárgyban (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
 ```
 
