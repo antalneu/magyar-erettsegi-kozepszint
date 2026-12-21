@@ -31,9 +31,9 @@ const PAGES = [
   ['Magyar: érettségi', 'magyar/index.html#/erettsegi'], ['Magyar: szóbeli', 'magyar/index.html#/szobeli'], ['Magyar: szerzők', 'magyar/index.html#/szerzok'],
   ['Töri: kezdőlap', 'tori/index.html#/'], ['Töri: tananyag', 'tori/index.html#/tananyag'], ['Töri: gyakorlás', 'tori/index.html#/gyakorlas'],
   ['Töri: érettségi', 'tori/index.html#/erettsegi'], ['Töri: szóbeli', 'tori/index.html#/szobeli'],
-  ['Matek: kezdőlap', 'matek/index.html#/'], ['Matek: tananyag', 'matek/index.html#/temak'], ['Matek: érettségi', 'matek/index.html#/erettsegi']
+  ['Matek: kezdőlap', 'matek/index.html#/'], ['Matek: tananyag', 'matek/index.html#/tananyag'], ['Matek: érettségi', 'matek/index.html#/erettsegi']
 ];
-const LESSON_LISTS = [['Magyar', 'magyar/index.html#/tananyag', /#\/tananyag\/(?!tema\/|korszakok)[a-z0-9-]+$/], ['Töri', 'tori/index.html#/tananyag', /#\/tananyag\/[a-z0-9-]+$/], ['Matek', 'matek/index.html#/temak', /#\/lecke\/[a-z0-9-]+$/]];
+const LESSON_LISTS = [['Magyar', 'magyar/index.html#/tananyag', /#\/tananyag\/(?!tema\/|korszakok)[a-z0-9-]+$/], ['Töri', 'tori/index.html#/tananyag', /#\/tananyag\/[a-z0-9-]+$/], ['Matek', 'matek/index.html#/tananyag', /#\/tananyag\/(?!tema\/)[a-z0-9-]+$/]];
 
 // oldalon belüli mérés (a böngészőben fut)
 function measure() {

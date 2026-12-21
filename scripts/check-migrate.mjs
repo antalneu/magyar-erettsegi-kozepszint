@@ -30,7 +30,10 @@ const base = `http://localhost:${srv.address().port}/`;
 let fails = 0; const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
 
 // a régi érték benne van-e az újban (objektum: minden régi mező; tömb, szám, szöveg: egyezés)
+/* a leckék fejezetpipáinál (…ch.<lecke>) az „hat szakasz” átalakítás új szakaszazonosítót fűzhet a régiek mögé; a régiek sorrendben maradnak */
+const SECS = ['lenyeg', 'tananyag', 'igy', 'ellenorizd', 'feladatok', 'kapcsolodik'];
 function within(oldV, newV, at, miss) {
+  if (/(^mner1:learn|^emm)\.ch\.[a-z0-9-]+$|^tortkozep\.v1\.lessons\.[a-z0-9-]+\.ch$/.test(at) && Array.isArray(oldV) && Array.isArray(newV) && JSON.stringify(newV.slice(0, oldV.length)) === JSON.stringify(oldV) && newV.slice(oldV.length).every(x => SECS.includes(x))) return;
   if (oldV && typeof oldV === 'object' && !Array.isArray(oldV)) {
     if (!newV || typeof newV !== 'object' || Array.isArray(newV)) { miss.push(at + ' (nem objektum)'); return; }
     for (const k of Object.keys(oldV)) { if (!(k in newV)) miss.push(at + '.' + k + ' (hiányzik)'); else within(oldV[k], newV[k], at + '.' + k, miss); }
@@ -90,6 +93,8 @@ for (const [k, v] of Object.entries(FX.keys)) {
   const miss = []; within(parse(v), parse(after[k]), k, miss);
   lost.push(...miss.filter(m => ![...ACT].some(a => m === a || m.startsWith(a + ':') || m.startsWith(a + '.') || m.startsWith(a + ' '))));
 }
+const mch = (parse(after['mner1:learn']).ch || {})['ir-arany'] || [];
+ok(mch.includes('lenyeg') && mch.includes('tananyag') && !mch.includes('igy'), 'Magyar: a régi fejezetpipák a Lényeg és a Tananyag szakaszon látszanak, az Így csináldon nem (' + mch.join(', ') + ')');
 ok(!lost.length, 'minden régi érték megmaradt' + (lost.length ? ':\n   ' + lost.slice(0, 20).join('\n   ') : ` (${Object.keys(FX.keys).length} kulcs)`));
 const cardsOk = parse(after['mner1:state']).cards && parse(after['mner1:state']).cards['ir-ady:f0'] && after['tortkozep.v1.leitner'] && after['emm.cards'];
 ok(!!cardsOk, 'a régi kártyaadat megmaradt mindhárom tárgyban');

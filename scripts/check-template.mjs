@@ -20,7 +20,7 @@ const SITE = path.resolve(argSite > 0 ? process.argv[argSite + 1] : path.join(RO
 if (!fs.existsSync(path.join(SITE, 'index.html'))) { console.error('Nincs build/combined – előbb: node scripts/build-combined.mjs'); process.exit(1); }
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ONLY = arg('--only', ''), LIMIT = parseInt(arg('--limit', '0'), 10) || 0;
-const WL = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/fixtures/clutter-whitelist.json'), 'utf8')).units || []);
+const WLF = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/fixtures/clutter-whitelist.json'), 'utf8')), WL = new Set(WLF.units || []), WLE = new Set(WLF.emojiLessons || []);
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.webmanifest': 'application/manifest+json' };
 const srv = http.createServer((q, r) => {
@@ -110,7 +110,7 @@ try {
         if (m.selfChecks.length !== 1) f(`${m.selfChecks.length} önellenőrző/összefoglaló cím (1 kell): ${m.selfChecks.join(' | ')}`);
         const d = m.dups.filter(([t]) => !WL.has(t)); if (d.length) f(`${d.length} ismétlődő egység, pl. ${d[0][1]}× „${d[0][0].slice(0, 70)}”`);
         if (m.upper.length) f('csupa nagybetűs elem: ' + m.upper.slice(0, 3).join(' | '));
-        if (m.pict.length) f('emoji: ' + m.pict.slice(0, 5).join(' '));
+        if (m.pict.length && !WLE.has(hf.split('/')[2])) f('emoji: ' + m.pict.slice(0, 5).join(' '));
         if (errs.length) f('JS-hiba: ' + errs[0]);
       }
       await p.close();

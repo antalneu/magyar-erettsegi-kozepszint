@@ -120,7 +120,7 @@ async function mondat(b, base, W) {
   const ctx = await b.newContext({ viewport: { width: W, height: 900 }, serviceWorkers: 'block' }); const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   const ok0 = ok; { const ok = (c, m) => ok0(c, `mondatelemző (${W} px): ${m}`);
-  await p.goto(base + 'magyar/index.html#/tananyag/ny-mondattan/elemzo'); await p.waitForSelector('#main .me .me-w', { state: 'visible' });
+  await p.goto(base + 'magyar/index.html#/tananyag/ny-mondattan/igy'); await p.waitForSelector('#main .me .me-w', { state: 'visible' });
   const press = async (txt) => { const h = p.locator('#main .me button.me-w', { hasText: new RegExp('^' + txt + '$') }).first(); await h.focus(); await p.keyboard.press('Space'); };
   const act = async (a) => { await p.locator(`#main .me [data-me="${a}"]`).first().focus(); await p.keyboard.press('Enter'); };
   ok(/1\. mondat/.test(await p.textContent('.me-count')), 'első mondat látszik');

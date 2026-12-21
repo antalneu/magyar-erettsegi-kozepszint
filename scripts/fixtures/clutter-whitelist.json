@@ -1,4 +1,8 @@
 {
- "_": "Szövegegységek (normalizált, kisbetűs, írásjel nélkül), amelyek egy leckén belül szándékosan ismétlődhetnek. Új elemet csak indoklással a commit üzenetében.",
- "units": []
+ "_": "Szövegegységek (normalizált, kisbetűs, írásjel nélkül), amelyek egy leckén belül szándékosan ismétlődhetnek, és leckék, amelyekben az emoji maga a tananyag. Új elemet csak indoklással a commit üzenetében.",
+ "units": [
+  "a nagy világon e kivűlnincsen számodra helyáldjon vagy verjen sors kezeitt élned halnod kell",
+  "már vénülő kezemmelfogom meg a kezedetmár vénülő szememmelőrizem a szemedet"
+ ],
+ "emojiLessons": ["ny-digitalis"]
 }
