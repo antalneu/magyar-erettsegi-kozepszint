@@ -58,7 +58,7 @@ A `callouts` a `step` mezője szerint a szakaszába kerül (0 → Lényeg, 1 →
 |---|---|
 | Lényeg | `LENYEG[id]` (kiemelt mondat) + `summary` 3–5 pontban, „Az érettségin így kérdezik”: `ENRICH[id].learn.exam`, előzmények |
 | Tananyag | Fogalmak és képletek: `concepts`, `plain`, a lecke képletei (`cards`, minden képlet egyszer, itt) → Szemléltetés: `VISUALS` + Próbáld ki → `MTABLES` táblázat → Mikor melyik módszer: `choose` |
-| Így csináld | `method` → legfeljebb 3 kidolgozott példa módszerenként (`examples` + az ENRICH példái) → `mistakes` beleszőve, `check` (így ellenőrizd a megoldást) |
+| Így csináld | módszer: `ENRICH[id].steps` (lépéssor), alatta a `method` egyedi kiegészítése, ha van → legfeljebb 3 kidolgozott példa módszerenként (`examples` + az ENRICH példái; az `extra: true` jelölésű egyedi többletpéldák egy összecsukott „További kidolgozott példák” sorban) → `mistakes` beleszőve, `check` (így ellenőrizd a megoldást) |
 | Ellenőrizd magad | `selfcheck`, `practice` szintenként, a `cards` mint felidézés (kérdés–válasz) |
 | Érettségi feladatok | a hivatalos 2024–2026-os részfeladatok + „Ismétlés PDF ebből a leckéből” |
 | Kapcsolódik | `links` |
@@ -110,6 +110,6 @@ A 7 régi lépés (0–6) mentett formája marad. A szakaszok így teljesülnek:
 | Matek felület | `matek/src/parts/{03,04,05}*.css`, `56–60*.js`, `63-app.js`, `matek/src/shell.html` | lecke- és enrich-adat |
 | Magyar tartalom | `data/lessons/*.json`, `data/works/*`, `data/oral*.json`, `docs/redesign/facts-magyar.md` | kód |
 | Töri tartalom | `../tori-erettsegi/src/data/leckek-*.json`, `docs/redesign/facts-tori.md` (a töri repóban) | kód, `feladatok-*` |
-| Matek tartalom | `matek/src/parts/09–30*.js`, `61-concept-plus.js`, `62-lenyeg.js`, `docs/redesign/facts-matek.md` | kód |
+| Matek tartalom | `matek/src/parts/09–30*.js`, `31-cardinfo.js`, `61-concept-plus.js`, `62-lenyeg.js`, `docs/redesign/facts-matek.md` | kód |
 
 A főszálé: `shared/*`, `portal/*`, `scripts/build-combined.mjs`, `scripts/check-old-urls.mjs`, `scripts/check-migrate.mjs`, `scripts/audit-clutter.mjs`, `scripts/check-shared.mjs`, `scripts/a11y.mjs`, `scripts/validate.mjs`, `DESIGN.md`, `SCHEMA.md`. Ha a felületnek ezekben kell változás, a munkatárs a jelentésében pontosan leírja, a főszál végzi el.
