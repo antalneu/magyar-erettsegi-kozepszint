@@ -45,7 +45,7 @@ A `callouts` a `step` mezője szerint a szakaszába kerül (0 → Lényeg, 1 →
 | Szakasz | Mezők |
 |---|---|
 | Lényeg | `bevezeto.lenyeg` (kiemelt mondat) + `osszefoglalas` (3–5 pont, az egyetlen összefoglaló), `attekintes.erettsegi`, `attekintes.elofeltetelek` |
-| Tananyag | `jellemzes` (elbeszélés; a `reszletek` ennek a végén Bővebben alatt) → Idővonal: `evszamok` (évszám csak itt) → Okok és következmények: `miert`, `kovetkezmenyek` → Térkép: térképek, `atlasz`, `abrak` → Szereplők és fogalmak: `szemelyek`, `fogalmak` (egyszer) |
+| Tananyag | `jellemzes` (elbeszélés; a `reszletek` ennek a végén Bővebben alatt) → Idővonal: `evszamok` (évszám**lista** csak itt; az elbeszélés mondataiban a fontos évszámok bent maradnak, mert évszám nélkül a történet nem követhető) → Okok és következmények: `miert`, `kovetkezmenyek` → Térkép: térképek, `atlasz`, `abrak` → Szereplők és fogalmak: `szemelyek`, `fogalmak` (egyszer) |
 | Így csináld | `modszer` → legfeljebb 3 `peldak` → `hibak` beleszőve |
 | Ellenőrizd magad | `onellenorzes` (gyors kérdések és saját feladatok) |
 | Érettségi feladatok | a leckéhez sorolt hivatalos feladatok + „Ismétlés PDF ebből a leckéből” |

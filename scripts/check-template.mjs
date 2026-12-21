@@ -85,30 +85,38 @@ try {
   // 2. leckék
   const ctx = await b.newContext({ viewport: { width: 1280, height: 800 }, serviceWorkers: 'block' });
   await ctx.addInitScript(() => { try { localStorage.setItem('erettsegi:chapters', 'all'); } catch (e) {} });
-  const p = await ctx.newPage(); let errs = []; p.on('pageerror', e => errs.push(e.message));
-  for (const [s, file, list, re] of SUBJECTS) {
-    await p.goto(base + file + list); await p.waitForTimeout(800);
-    const links = async () => p.$$eval('main a[href]', l => l.map(a => a.getAttribute('href')));
+  // a leckéket tárgyanként 4 lapon párhuzamosan nézi
+  await Promise.all(SUBJECTS.map(async ([s, file, list, re]) => {
+    const lp = await ctx.newPage();
+    await lp.goto(base + file + list); await lp.waitForSelector('main a[href*="#/tananyag/"]', { timeout: 15000 }).catch(() => {}); await lp.waitForTimeout(300);
+    const links = async () => lp.$$eval('main a[href]', l => l.map(a => a.getAttribute('href')));
     const all = await links(); let hrefs = all.filter(x => re.test(x));
-    for (const tp of [...new Set(all.filter(x => /#\/tananyag\/tema\//.test(x)))]) { await p.goto(base + file + tp); await p.waitForTimeout(400); hrefs.push(...(await links()).filter(x => re.test(x))); }
+    for (const tp of [...new Set(all.filter(x => /#\/tananyag\/tema\//.test(x)))]) { await lp.goto(base + file + tp); await lp.waitForTimeout(300); hrefs.push(...(await links()).filter(x => re.test(x))); }
+    await lp.close();
     hrefs = [...new Set(hrefs)]; if (LIMIT) hrefs = hrefs.slice(0, LIMIT);
     if (!hrefs.length) F(s, 'nem találtam leckét a listában');
-    for (const hf of hrefs) {
-      errs = []; await p.goto(base + file + hf); await p.waitForTimeout(600); nLessons++;
-      const m = await p.evaluate(measure), w = `${s} ${hf}`;
-      const ids = m.secs.map(x => x.id);
-      if (ids.length > 6) F(w, `${ids.length} szakasz (legfeljebb 6)`);
-      const bad = ids.filter(x => !SECS.includes(x)); if (bad.length) F(w, 'ismeretlen szakasz: ' + bad.join(', '));
-      const ord = ids.filter(x => SECS.includes(x)); if (ord.join() !== SECS.filter(x => ord.includes(x)).join() || new Set(ord).size !== ord.length) F(w, 'a szakaszok sorrendje: ' + ids.join(', '));
-      SECS.slice(0, 5).forEach(x => { if (!ids.includes(x)) F(w, 'hiányzik a szakasz: ' + x); });
-      if (m.secs.some(x => !x.h2)) F(w, 'szakasz h2 cím nélkül');
-      if (m.selfChecks.length !== 1) F(w, `${m.selfChecks.length} önellenőrző/összefoglaló cím (1 kell): ${m.selfChecks.join(' | ')}`);
-      const d = m.dups.filter(([t]) => !WL.has(t)); if (d.length) F(w, `${d.length} ismétlődő egység, pl. ${d[0][1]}× „${d[0][0].slice(0, 70)}”`);
-      if (m.upper.length) F(w, 'csupa nagybetűs elem: ' + m.upper.slice(0, 3).join(' | '));
-      if (m.pict.length) F(w, 'emoji: ' + m.pict.slice(0, 5).join(' '));
-      if (errs.length) F(w, 'JS-hiba: ' + errs[0]);
-    }
-  }
+    const q = [...hrefs], out = {};
+    await Promise.all(Array.from({ length: 4 }, async () => {
+      const p = await ctx.newPage(); let errs = []; p.on('pageerror', e => errs.push(e.message));
+      for (let hf; (hf = q.shift());) {
+        errs = []; const res = out[hf] = [], w = `${s} ${hf}`, f = m => res.push([w, m]);
+        await p.goto('about:blank'); await p.goto(base + file + hf); await p.waitForSelector('section.lxc[data-sec]', { state: 'attached', timeout: 15000 }).catch(() => {}); await p.waitForTimeout(350); nLessons++;
+        const m = await p.evaluate(measure), ids = m.secs.map(x => x.id);
+        if (ids.length > 6) f(`${ids.length} szakasz (legfeljebb 6)`);
+        const bad = ids.filter(x => !SECS.includes(x)); if (bad.length) f('ismeretlen szakasz: ' + bad.join(', '));
+        const ord = ids.filter(x => SECS.includes(x)); if (ord.join() !== SECS.filter(x => ord.includes(x)).join() || new Set(ord).size !== ord.length) f('a szakaszok sorrendje: ' + ids.join(', '));
+        SECS.slice(0, 5).forEach(x => { if (!ids.includes(x)) f('hiányzik a szakasz: ' + x); });
+        if (m.secs.some(x => !x.h2)) f('szakasz h2 cím nélkül');
+        if (m.selfChecks.length !== 1) f(`${m.selfChecks.length} önellenőrző/összefoglaló cím (1 kell): ${m.selfChecks.join(' | ')}`);
+        const d = m.dups.filter(([t]) => !WL.has(t)); if (d.length) f(`${d.length} ismétlődő egység, pl. ${d[0][1]}× „${d[0][0].slice(0, 70)}”`);
+        if (m.upper.length) f('csupa nagybetűs elem: ' + m.upper.slice(0, 3).join(' | '));
+        if (m.pict.length) f('emoji: ' + m.pict.slice(0, 5).join(' '));
+        if (errs.length) f('JS-hiba: ' + errs[0]);
+      }
+      await p.close();
+    }));
+    hrefs.forEach(h => (out[h] || []).forEach(([w, m]) => F(w, m)));
+  }));
   await ctx.close();
 } finally { await b.close(); srv.close(); }
 

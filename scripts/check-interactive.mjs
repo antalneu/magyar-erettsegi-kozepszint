@@ -192,10 +192,10 @@ async function okok(b, base, W) {
   const ids = [...new Set(await p.$$eval('a[href^="#/tananyag/"]', as => as.map(a => a.getAttribute('href').split('/')[2]).filter(x => /^[a-z0-9-]+$/.test(x) && x.includes('-'))))];
   let n = 0;
   for (const id of ids) {
-    await p.goto(base + 'tori/index.html#/tananyag/' + id + '/okok'); const has = await p.waitForSelector('#sec-okok .cx', { state: 'attached', timeout: 8000 }).then(() => true, () => false);
+    await p.goto(base + 'tori/index.html#/tananyag/' + id + '/okok'); const has = await p.waitForSelector('#sec-tananyag .cx', { state: 'attached', timeout: 8000 }).then(() => true, () => false);
     if (!has) continue;
     /* egyetlen ok–okozat ábra: a lánc és a hosszú távú lista elemszáma egyezik a (felolvasott) ábrafelirattal, minden sorban ok és következmény */
-    const r = await p.evaluate(() => { const sec = document.getElementById('sec-okok'), fs = sec.querySelectorAll('.cx'), f = fs[0], cap = f.querySelector('figcaption'), m = cap ? cap.textContent.match(/(\d+) ok\D+(\d+) hosszabb/) : null, rows = [...f.querySelectorAll('.cx-chain > li')];
+    const r = await p.evaluate(() => { const sec = document.getElementById('sec-tananyag'), fs = sec.querySelectorAll('.cx'), f = fs[0], cap = f.querySelector('figcaption'), m = cap ? cap.textContent.match(/(\d+) ok\D+(\d+) hosszabb/) : null, rows = [...f.querySelectorAll('.cx-chain > li')];
       return { n: fs.length, vis: !!f.offsetParent, cap: !!cap, wantOk: m ? +m[1] : -1, wantKv: m ? +m[2] : -1, ok: rows.length, kv: f.querySelectorAll('.cx-long > li').length, full: rows.every(li => (li.querySelector('.cx-ok') || {}).textContent && (li.querySelector('.cx-ef') || {}).textContent), ov: document.documentElement.scrollWidth > innerWidth }; });
     ok(r.n === 1 && r.vis && r.cap, `ok-okozat (${W} px) ${id}: nem pontosan egy látható, feliratos ábra (${r.n})`);
     ok(r.ok === r.wantOk && r.kv === r.wantKv, `ok-okozat (${W} px) ${id}: az elemek száma eltér a felirattól (${r.ok}/${r.wantOk}, ${r.kv}/${r.wantKv})`);

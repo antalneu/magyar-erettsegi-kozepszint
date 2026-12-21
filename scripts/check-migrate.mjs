@@ -74,9 +74,9 @@ texts.portal = await page.innerText('body');
 
 // látható haladás
 ok(/Kész leckék\s+2\/\d+/.test(texts['m#/haladas']), 'Magyar: a Haladás oldalon látszik a 2 kész lecke');
-ok(/2\/\d+\s+befejezett lecke/.test(texts['t#/haladas']), 'Töri: a Haladás oldalon látszik a 2 befejezett lecke');
+ok(/2\/\d+\s+lecke kész/.test(texts['t#/haladas']), 'Töri: a Haladás oldalon látszik a 2 befejezett lecke');
 ok(/2\/\d+\s+lecke kész/.test(texts['e#/haladas']), 'Matek: a Haladás oldalon látszik a 2 kész lecke');
-ok(/1\/\d+\s+sikerült hivatalos feladat/.test(texts['t#/haladas']), 'Töri: a Haladás oldalon látszik a sikerült hivatalos feladat');
+ok(/1\/\d+\s+hivatalos feladat sikerült/.test(texts['t#/haladas']), 'Töri: a Haladás oldalon látszik a sikerült hivatalos feladat');
 ok(/2\/\d+\s+érettségi részfeladat sikerült/.test(texts['e#/haladas']), 'Matek: a Haladás oldalon látszik a 2 sikerült érettségi részfeladat');
 ok(/A lecke kész/.test(texts['t#/tananyag/' + APPS.t.lesson]) && /A lecke kész/.test(texts['e#/tananyag/' + APPS.e.lesson]), 'Töri, Matek: a kész lecke oldalán „A lecke kész”');
 
