@@ -1658,6 +1658,8 @@ function lxBody(l, id) {
         if (t.context) h += H('Kor és irányzat') + lxEra(l) + '<div class="prose lx-ledewrap hlx">' + md(t.context) + '</div><p class="lx-note"><a href="#/tananyag/korszakok">Az irodalomtörténeti korszakok áttekintése</a></p>';
         if (au.length || t.career) h += H(au.length > 1 ? 'A szerzők' : 'A szerző') + '<div class="hlx">' + (au.length === 1 ? lxAuthorProfile(au[0]) : au.length ? lxLife(au) + lxPeople(au) : '') + '</div>' + (t.career ? lxCareerMore(l, au) : '') + lxPortraits(au, t.works);
         if (ws.length) h += H(ws.length > 1 ? 'A művek' : 'A mű') + '<div class="hlx">' + lxWorkList(ws) + '</div>';
+        /* témánkénti értelmezés és a motívumok: kiegészítés, összecsukva */
+        if (t.interpretation || (t.motifs || []).length) h += ERS.more('Értelmezés és motívumok', '<div class="hlx">' + (t.interpretation ? '<div class="prose">' + md(t.interpretation) + '</div>' : '') + ((t.motifs || []).length ? '<p><strong>Motívumok:</strong> ' + t.motifs.map(esc).join(', ') + '.</p>' : '') + '</div>');
         if ((l.fullTexts || []).length) h += ERS.more(l.fullTexts.length > 1 ? 'A versek teljes szövege' : 'A mű teljes szövege', poemsBlock(l));
         if ((l.samples || []).length) h += ERS.more('Mintadolgozatok', samplesBlock(l));
       } else if ((l.explanation || []).length) h += lxExplain(l.explanation);
