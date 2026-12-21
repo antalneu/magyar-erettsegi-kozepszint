@@ -282,7 +282,7 @@ if (!quick) {
     const r = await page.evaluate(() => {
       const secs = [...document.querySelectorAll('.wk section.lxc')].map(s => s.id.slice(3)), lede = (document.querySelector('.wk-hero-t') || {}).textContent || '';
       const firstList = (sel) => { const h = document.querySelector(sel); let n = h; while (n && !(n.tagName === 'UL')) n = n.nextElementSibling; return n ? n.children.length : 0; };
-      return { secs, toc: document.querySelectorAll('.wk-toc li').length, check: document.querySelectorAll('.wk-check, .wk-card, .wk-int').length, ledeN: lede ? document.querySelector('.wk .lx-main').innerText.split(lede.trim().slice(0, 50)).length - 1 : 0,
+      return { secs, toc: document.querySelectorAll('.wk .lx-map .lx-ml a[data-sec]').length, check: document.querySelectorAll('.wk-check, .wk-card, .wk-int').length, ledeN: lede ? document.querySelector('.wk .lx-main').innerText.split(lede.trim().slice(0, 50)).length - 1 : 0,
         q: firstList('#wk-kerdesek'), c: firstList('#wk-kapcsolatok'), ids: ['kerdesek', 'kapcsolatok', 'fogalmazas'].filter(x => document.getElementById('wk-' + x)).length, szinhaz: !!document.getElementById('wk-szinhaz'), title: (document.querySelector('#wkh-roviden') || {}).textContent };
     });
     if (JSON.stringify(r.secs) !== JSON.stringify(need) || r.toc !== need.length) F(`Mű-oldal ${wid}: a fejezetek ${r.secs.join(',')} (várt: ${need.join(',')})`);
