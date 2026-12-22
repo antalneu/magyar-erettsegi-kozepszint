@@ -15,7 +15,7 @@ window.LESSONS.push(
     ["Ekvivalens átalakítás", R`Olyan lépés, amely nem változtatja meg a megoldáshalmazt: mindkét oldalhoz ugyanazt adni, nem nulla számmal szorozni (mérlegelv).`],
     ["Következményegyenlet", R`Olyan átalakítás, amely bővítheti a megoldáshalmazt: négyzetre emelés, ismeretlent tartalmazó kifejezéssel szorzás, logaritmusok „elhagyása”. Ilyenkor <strong>hamis gyök</strong> keletkezhet – ezért ellenőrizni kell!`],
     ["Gyökvesztés", R`Ha ismeretlent tartalmazó kifejezéssel osztasz ($x^2=3x$ → $x=3$), elveszhet egy gyök ($x=0$). Osztás helyett emelj ki!`],
-    ["Új ismeretlen", R`Ismétlődő kifejezést új betűvel helyettesítünk: $4^x-3\cdot2^x-4=0$ esetén $t=2^x$.`],
+    ["Új ismeretlen", R`Ismétlődő kifejezést új betűvel helyettesítünk: $(x^2+1)^2-4(x^2+1)-5=0$ esetén $t=x^2+1$.`],
     ["ÉK-vizsgálat", R`Ha egy kifejezés nem vehet fel bizonyos értékeket (pl. $\sqrt{\ }\ge0$, $x^2\ge0$, $|\sin x|\le1$), abból sokszor azonnal kiderül, hogy nincs megoldás, vagy hol lehet.`]
   ],
   method: "",

@@ -110,9 +110,10 @@ const day = (base, n) => { const d = new Date(base + 'T00:00:00'); d.setDate(d.g
   const p = O.save({ subjects: ['m', 't', 'e'], dailyMin: 90, days: 5 });
   ok(p.onboarded > 0 && p.split && p.split.e > p.split.m && p.split.e > p.split.t, 'eligazítás: a közelebbi vizsgájú tárgy több időt kap ' + JSON.stringify(p.split));
   const sum = p.split.m + p.split.t + p.split.e;
-  ok(sum >= 80 && sum <= 100 && Object.values(p.split).every(v => v % 5 === 0), `eligazítás: a felosztás összege a keret körül marad (${sum}/90), 5 percre kerekítve`);
+  ok(sum === 90 && Object.values(p.split).every(v => v % 5 === 0), `eligazítás: a felosztás összege a megadott napi idő (${sum}/90), 5 percre kerekítve`);
+  for (const min of [20, 30, 45, 60, 90, 120, 180]) for (const subjects of [['m'], ['m', 't'], ['t', 'e'], ['m', 't', 'e']]) { const s = Object.values(O.split({ subjects, dailyMin: min, days: 5 })).reduce((a, b) => a + b, 0); if (s !== min) ok(false, `eligazítás: ${min} perc ${subjects} között: ${s}`); }
   const small = O.split({ subjects: ['m', 't', 'e'], dailyMin: 20, days: 5 });
-  ok(Object.values(small).reduce((a, b) => a + b, 0) <= 25, 'eligazítás: kis napi időnél sem lépi túl lényegesen a keretet ' + JSON.stringify(small));
+  ok(Object.values(small).reduce((a, b) => a + b, 0) === 20 && Object.values(small).every(v => v >= 5), 'eligazítás: kis napi időnél is pontosan a keretet osztja szét ' + JSON.stringify(small));
   let calls = 0, got = null;
   ok(O.adopt('t', (pr, min) => { calls++; got = min; }) === true && O.adopt('t', () => { calls++; }) === false && calls === 1 && got === p.split.t, 'eligazítás: a tárgy egy mentést egyszer vesz át, a saját perceivel');
   ok(O.adopt('x', () => { calls++; }) === false && calls === 1, 'eligazítás: ki nem választott tárgy nem vesz át semmit');

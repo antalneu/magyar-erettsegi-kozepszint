@@ -284,7 +284,7 @@ try {
     await p.uncheck('input[name="pt-s"][value="e"]'); await p.selectOption('#pt-min', '90'); await p.selectOption('#pt-days', '4');
     await p.click('#pt-f button[type=submit]'); await p.waitForSelector('#ers-plan dl.spec');
     const prof = await p.evaluate(() => JSON.parse(localStorage.getItem('erettsegi:profile')));
-    ok(prof.dailyMin === 90 && prof.days === 4 && JSON.stringify(prof.subjects) === '["m","t"]' && prof.split && prof.split.m + prof.split.t >= 80 && !prof.split.e, `${W}px: a portál menti a profilt és szétosztja a napi időt ${JSON.stringify(prof.split)}`);
+    ok(prof.dailyMin === 90 && prof.days === 4 && JSON.stringify(prof.subjects) === '["m","t"]' && prof.split && prof.split.m + prof.split.t === 90 && !prof.split.e, `${W}px: a portál menti a profilt és szétosztja a napi időt ${JSON.stringify(prof.split)}`);
     ok((await p.$$('#ers-plan dl.spec > div')).length === 2 && await p.$$eval('#ers-plan dl.spec > div', ds => ds.every(d => [...d.children].every(c => c.tagName === 'DT' || c.tagName === 'DD'))), `${W}px: a Közös terv tárgyanként egy sor, helyes <dl> szerkezettel`);
     ok(await p.$$eval('#ers-plan a[href^="ismetles.html"]', x => x.length) === 3 && !NOCARD.test(await p.textContent('#ers-plan')), `${W}px: a Közös tervben az Ismétlés linkjei, kártyás szöveg nélkül`);
     if (W === 1280) {
@@ -306,10 +306,12 @@ try {
       ok(+(await p.inputValue('#pl-hours')) === Math.min(40, Math.max(1, Math.round(sp.e * 4 / 30) / 2)), 'matek: a tanulási terv heti óraszáma a közös tervből jön (' + await p.inputValue('#pl-hours') + ' óra)');
       await p.goto(base + 'matek/index.html#/gyakorlas'); await p.waitForSelector('#app h1');
       ok(await p.$$eval('a[href="../ismetles.html?s=e"]', x => x.length) > 0, 'matek: a Gyakorlás oldal Ismétlés linkje a közös Ismétlésre visz');
-      // egyszeri átvétel: a töriben kézzel átállított érték megmarad
-      await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('tortkozep.v1.settings')); s.dailyMin = 25; localStorage.setItem('tortkozep.v1.settings', JSON.stringify(s)); });
-      await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob'); await p.goto(base + 'tori/index.html#/terv'); await p.waitForSelector('main h1');
-      ok(await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin) === 25, 'töri: egy mentést csak egyszer vesz át, a később kézzel állított érték megmarad');
+      // egyszeri átvétel: a Matek hozzáadása új mentés, ezt a töri még átveszi; az utána kézzel átállított érték (37: ilyet az elosztás nem adhat) megmarad
+      await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob');
+      ok(await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin) === sp.t, 'töri: a módosított közös tervet is átveszi (' + sp.t + ' perc)');
+      await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('tortkozep.v1.settings')); s.dailyMin = 37; localStorage.setItem('tortkozep.v1.settings', JSON.stringify(s)); });
+      await p.goto(base + 'tori/index.html#/'); await p.reload(); await p.waitForSelector('.ers-ob'); await p.goto(base + 'tori/index.html#/terv'); await p.waitForSelector('main h1');
+      ok(await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin) === 37, 'töri: egy mentést csak egyszer vesz át, a később kézzel állított érték megmarad');
     }
     const ov = await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - innerWidth);
     ok(ov <= 0, `${W}px: nincs vízszintes görgetés (${ov})`);

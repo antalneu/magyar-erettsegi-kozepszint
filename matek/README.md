@@ -75,7 +75,7 @@ A lap a tantárgyi prototípusból készült. A tartalma és a működése vált
 
 - **Fejléc:** sötét kapszula logóval, „Matek” felirattal, fő menüponttal (Kezdőlap, Tananyag, Gyakorlás, Feladatok, Képlettár), keresővel, témaváltóval és menügombbal. Az aktív menüpontot narancs pötty jelzi.
 - **Navigáció:** teljes képernyős menü három csoporttal (Tanulás, Saját, Vizsga) és a többi tantárgy linkjével. Telefonon alsó gyorssáv is van.
-- **Felület:** Geist betű, fekete szöveg, kis nagybetűs gombok, a közös színpaletta jelentésekkel:
+- **Felület:** Barlow betű (a címek Jost), fekete szöveg, kis nagybetűs gombok, a közös színpaletta jelentésekkel:
   - krém: „ezt tudnod kell” és haladás;
   - homok: tanulási célok, megjegyzések;
   - égszínkék: magyarázat, tipp;

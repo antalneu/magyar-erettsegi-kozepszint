@@ -1240,12 +1240,11 @@ a.badge:hover{background:var(--btn2-hover)}
 /* fejezettérkép: a kitöltés a lista saját belső margóján belül marad (nincs vízszintes görgetés) */
 /* fejléc-kereső: a szélesedés mellett jól látható fókuszkeret is (billentyűzetes használat) */
 /* UI-END */
-/* ===== Találhatóság: téma-oldal,lecke Gyakorold-sáv,témaválasztó{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+/* ===== Találhatóság: téma-oldal, témaválasztó, keresés ===== */
 #erettsegi-feladatok,#tema-feladatok,.sgrp{scroll-margin-top:calc(var(--top, 64px) + 24px)}
 .tema-go{margin-top:8px}
 .pick-h{margin-top:28px}
 .offpick{margin:8px 0 22px}
-.offpick h3{margin:18px 0 4px;font-size:.9375rem;color:var(--muted);font-weight:600}
 .offpick .topics>li{padding-bottom:10px}
 .tc-ls{margin:-4px 0 6px;gap:6px}
 .tc-ls a{min-height:var(--tap);font-size:.9375rem}

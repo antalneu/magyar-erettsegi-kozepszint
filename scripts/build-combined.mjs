@@ -257,6 +257,7 @@ const PH = { '/*__VERSION__*/': VERSION, '/*__PORTAL__*/[]': JSON.stringify(PORT
 let swOut = sw;
 for (const [k, v] of Object.entries(PH)) { if (!sw.includes(k)) throw new Error('portal/sw.js: hiányzó helyőrző ' + k); swOut = swOut.replace(k, () => v); }
 fs.writeFileSync(path.join(OUT, 'sw.js'), swOut);
+fs.copyFileSync(P('portal/README-gh-pages.md'), path.join(OUT, 'README.md'));   // a kiadási ág leírása
 const MB = (n) => (n / 1048576).toFixed(1) + ' MB';
 console.log(`PWA: sw.js ${VERSION}; telepítéskor ${PORTAL.length} fájl (${MB(PORTAL.reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0))}); tantárgyanként megnyitáskor: ` +
   Object.keys(APPS).map(k => `${k} ${APPS[k].length} fájl (${MB(appBytes[k])})`).join(', ') + `; ${files.length} kép/PDF igény szerint (${MB(files.reduce((a, f) => a + f[1], 0))})`);

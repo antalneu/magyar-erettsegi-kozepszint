@@ -893,9 +893,9 @@
     h += '<p><a href="#/gyakorlas/lista' + (o.tema ? "?tema=" + o.tema : "") + '">Az összes feladat listában</a></p>';
     const form = '<section class="eg-rm eg-lt n" aria-labelledby="gym-h">' + h + "</section>", rv = probStats(PROBLEMS).rev;
     const time = V.time({ [first ? "h" : "h1"]: "Mennyi időd van gyakorolni?",
-      5: [rowO("#/kepletek", "Képletek átnézése", "Mit kell fejből tudni, és mi van benne a függvénytáblában"), rowO("#/erettsegi?allapot=uj", "Egy érettségi részfeladat", "Hivatalos pontozással, megoldással")],
-      15: [rv ? rowO("#/gyakorlas?mod=ismetlendo", "Az ismétlendő feladatok", rv + " feladat vár újrapróbálásra") : rowO("#/gyakorlas?tema=" + (nx ? nx.topic : TOPICS[0].id), "Öt feladatos menet", "A mostani témakörödből"), rowO("#/szobeli", "Egy szóbeli tétel", "Mondd fel a vázlata alapján")],
-      45: (nx ? [rowO("#/tananyag/" + nx.id, esc(nx.title), "A következő lecke végig")] : []).concat([rowO("#/erettsegi", "Néhány érettségi feladat", "Témakörönként vagy feladatsoronként, megoldással")]),
+      5: [rowO("#/kepletek", "Képletek átnézése", "Mit kell fejből tudni, és mi van benne a függvénytáblában")],
+      15: (rv ? [rowO("#/gyakorlas?mod=ismetlendo", "Az ismétlendő feladatok", rv + " feladat vár újrapróbálásra")] : []).concat([rowO("#/erettsegi?allapot=uj", "Egy érettségi részfeladat", "Hivatalos pontozással, megoldással"), rowO("#/szobeli", "Egy szóbeli tétel", "Mondd fel a vázlata alapján")]),
+      45: (nx ? [rowO("#/tananyag/" + nx.id, esc(nx.title), "A következő lecke végig")] : []).concat([rowO("#/gyakorlas?tema=" + (nx ? nx.topic : TOPICS[0].id), "Öt feladatos menet", "A mostani témakörödből"), rowO("#/erettsegi", "Néhány érettségi feladat", "Témakörönként vagy feladatsoronként, megoldással")]),
       180: [rowO("#/proba", "Próbaérettségi", "Egy teljes feladatsor időre, pontozással")] });
     const pick = V.band("lt", "<h2>Vagy válassz magad</h2>" + V.tiles([{ img: "bizonyitas", href: "#/erettsegi", t: "Érettségi feladatok", s: "2024–2026, " + XPARTS.length + " részfeladat, hivatalos pontozással" }, { img: "derivalt", href: "#/proba", t: "Próbaérettségi", s: "Egy teljes feladatsor időre, pontozással" }, { img: "logika", href: "#/szobeli", t: "Szóbeli tételek", s: "A szóbeli tételek vázlatai" }]) +
       V.rows([rowO(esc(reviewHref()), "Ismétlés", "A kiválasztott témakörök hivatalos feladatai" + (SHARED_REVIEW ? ", PDF-ben" : ""))], 1));
@@ -1727,8 +1727,8 @@
       case "terv": html = pagePlan(); break;
       case "kovetelmenyek": html = pageRequirements(params); break;
       case "vizsga": html = pageExam(); break;
-      case "szobeli": html = pageOral(parts[1]); break;
-      case "erettsegi": r = pageExams(params); html = r.html; topic = r.topic; break;
+      case "szobeli": html = parts[1] && !(/^[1-9]\d*$/.test(parts[1]) && ORAL[parts[1] - 1]) ? pageNotFound() : pageOral(parts[1]); break;
+      case "erettsegi": if (parts[1]) { html = pageNotFound(); break; } r = pageExams(params); html = r.html; topic = r.topic; break;
       case "proba": html = pageProba(parts[1]); break;
       case "forrasok": html = pageSources(); break;
       default: html = pageNotFound();
@@ -1762,6 +1762,8 @@
     if (parts[0] === "proba" && document.getElementById("pr-clock")) { prTick(); timerId = setInterval(prTick, 1000); }
     window.scrollTo(0, 0); if (!(parts[0] === "haladas" && params.get("r") === "mentes") && !firstRoute) app.focus({ preventScroll: true });
     firstRoute = false;
+    // a keresőikonról jövet rögtön lehet gépelni; találatlistánál a fókusz a lap elején marad
+    if (parts[0] === "kereses" && !params.get("q")) { const si = document.getElementById("s-q"); if (si) si.focus(); }
     if (refocus) { const rf = document.querySelector("#" + refocus[0] + ' [name="' + refocus[1] + '"]'); refocus = null; if (rf) rf.focus(); }
     if (parts[0] === "szobeli" && parts[1]) { const el = document.getElementById("tetel-" + parts[1]); if (el) el.scrollIntoView({ block: "start" }); }
     if (lesson && app.querySelector(".lx")) wireLesson(BY_ID[lesson], parts[2] || "", parts[3] || "");
