@@ -738,7 +738,7 @@ window.CONCEPT_PLUS = {
 },
 "Alkalmazás szélsőértékre": {
 "j": [
-"Mindig mondd ki, hogy az egyenlőség valóban elérhető (itt $a=b=10$ megengedett) – különben csak felső becslésed van, nem maximumod."
+"Mindig mondd ki, hogy az egyenlőség valóban elérhető (például 40 méter kerítésnél $a=b=10$ m megengedett) – különben csak felső becslésed van, nem maximumod."
 ]
 }
 },

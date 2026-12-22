@@ -16,7 +16,7 @@ Object.assign(window.ENRICH, {
     [R`kitérő egyenesek szöge`, R`párhuzamos eltolás, amíg metszik egymást`, R`hajlásszög $\le90^\circ$`],
     [R`egyenes és sík szöge`, R`az egyenes és a vetülete által bezárt szög, derékszögű háromszögben`, R`–`],
     [R`két sík szöge`, R`a metszésvonalra merőleges egyenesek a két síkban`, R`–`],
-    [R`kitérő egyenesek távolsága`, R`közös merőleges, vagy pont–sík távolság egy párhuzamos síktól`, R`–`],
+    [R`kitérő egyenesek távolsága`, R`közös merőleges, vagy keress olyan síkot, amely az egyiket tartalmazza és a másikkal párhuzamos: a távolság a másik egyenes egy pontjának távolsága ettől a síktól`, R`–`],
     [R`vetület hossza, területe`, R`$a\cos\alpha$, $T\cos\alpha$`, R`$\alpha$ a hajlásszög`]
   ],
   steps: [

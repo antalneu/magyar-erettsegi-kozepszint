@@ -23,7 +23,7 @@ Object.assign(window.ENRICH, {
   steps: [
     [R`Alaphalmaz és értelmezési tartomány`, R`<p>Írd le a kikötéseket. Szöveges feladatnál: milyen számok értelmesek (pozitív, egész, egy határ alatt)?</p>`],
     [R`Gyors ÉK-vizsgálat`, R`<p>Lehet-e egyáltalán megoldás? Ha a bal oldal mindig nemnegatív, a jobb negatív, akkor nincs.</p>`],
-    [R`Módszer kiválasztása`, R`<p>Szorzattá alakítás, új ismeretlen, mérlegelv, grafikus megoldás – a fenti táblázat szerint.</p>`],
+    [R`Módszer kiválasztása`, R`<p>Szorzattá alakítás, új ismeretlen, mérlegelv, grafikus megoldás – a Tananyag „Mikor melyik módszer” táblázata szerint.</p>`],
     [R`Megoldás, a lépések jellegének figyelésével`, R`<p>Jelöld meg, ha következmény-átalakítást végeztél (négyzetre emelés, ismeretlennel szorzás).</p>`],
     [R`Ellenőrzés és válasz`, R`<p>Minden gyököt az eredeti egyenletbe helyettesíts, és nézd meg, benne van-e az ÉT-ben. Szöveges feladatnál válaszolj mondatban.</p>`]
   ],

@@ -208,7 +208,7 @@ Object.assign(window.ENRICH, {
   notWhen: [R`Teljes indukció csak egész számokon futó állításra használható (pl. valós $x$-re nem).`],
   steps: [
     [R`Írd le pontosan a feltételt és az állítást`, R`<p>„Feltétel: … Állítás: …” – különösen „ha…akkor” tételeknél. Ebből derül ki, honnan indulsz és hova kell eljutnod.</p>`],
-    [R`Válassz módszert`, R`<p>Használd a fenti táblát: $n$-től függő képlet → indukció; tagadó vagy végtelenséget állító tétel → indirekt; „van kettő” → skatulyaelv; egyébként direkt.</p>`],
+    [R`Válassz módszert`, R`<p>A Tananyag „Mikor melyik módszer” táblázata szerint: $n$-től függő képlet → indukció; tagadó vagy végtelenséget állító tétel → indirekt; „van kettő” → skatulyaelv; egyébként direkt.</p>`],
     [R`Írd fel az általános alakot`, R`<p>Páros szám: $2k$; páratlan: $2k+1$; 3-mal osztva 1 maradékot adó: $3k+1$. Indirektnél: „Tegyük fel indirekt módon, hogy …” (a tagadás). Indukciónál: kezdőlépés a legkisebb szóba jövő $n$-re, majd az indukciós feltevés képlettel („Tegyük fel, hogy $n=k$-ra igaz: …”), és írd fel, mit kell belátnod $n=k+1$-re.</p>`],
     [R`Haladj lépésenként, minden lépést indokolva`, R`<p>Minden sorhoz tartozzon ok: definíció, azonosság, korábbi tétel vagy a feltevés.</p>`],
     [R`Zárd le a bizonyítást`, R`<p>Indukciónál: „a teljes indukció elve szerint minden $n$-re igaz”. Indirektnél: „ez ellentmondás, tehát az állítás igaz”. Skatulyánál: „valamelyik skatulyába legalább kettő kerül, ezért…”.</p>`]

@@ -142,7 +142,7 @@ Object.assign(window.ENRICH, {
   ],
   notWhen: [R`$f'(a)=0$ önmagában nem elégséges a szélsőértékhez: kell az előjelváltás (vagy $f''(a)\ne0$).`],
   steps: [
-    [R`Értelmezési tartomány`, R`<p>Polinomnál $\mathbb R$; szöveges feladatnál a változó lehetséges értékei.</p>`],
+    [R`Értelmezési tartomány`, R`<p>Polinomnál $\mathbb R$; szöveges feladatnál a változó lehetséges értékei. Teljes vizsgálatnál itt jön a függvény zérushelye (ha meghatározható) és a határértéke $\pm\infty$-ben is.</p>`],
     [R`Első derivált és zérushelyei`, R`<p>Alakítsd szorzattá – így könnyebb az előjel.</p>`],
     [R`Előjeltáblázat`, R`<p>Az $f'$ zérushelyei intervallumokra bontják az ÉT-t; mindegyikben egy próbaszámmal döntsd el az előjelet. Ebből: monotonitás, helyi maximum és minimum.</p>`],
     [R`Szélsőértékek értéke`, R`<p>Helyettesítsd vissza az eredeti függvénybe a szélsőhelyeket.</p>`],

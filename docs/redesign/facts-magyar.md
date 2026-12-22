@@ -605,7 +605,7 @@ A felület most egy összecsukott sorban mutatja az `interpretation`-t és a `mo
 - törölve (ismétlés): `literature.interpretation` Pilinszky „a láger mint a teremtés megsebzése; passió-motívumok (szeg, kereszt, vér)” → megmarad: `concepts` „a láger mint »botrány«”, „tárgyias-szakrális líra”.
 - törölve (ismétlés): `literature.interpretation` Weöres „a ritmus és a hangzás önálló jelentése”, „(*Bóbita*)”, „szerepjáték és álarc (*Psyché*)” → megmarad: `concepts` „formaművészet…”, „szerepvers, álarcos költészet”, `oneMinute[2]`.
 - törölve (ismétlés): `literature.interpretation` Nagy László „a szépség és a méltóság védelmezője” → megmarad: `concepts` „mitikus-népi képvilág”.
-- törölve (ismétlés): `literature.interpretation` Örkény: groteszk, tömörség, hivatalos szövegtípusok, az olvasó mint társszerző, ellenpontozás (*Meddig él egy fa?*) → megmarad: `oneMinute[3]`, `concepts` „groteszk”, „egyperces novella”, „ellenpontozó szerkezet”. Maradt: a háború, a hatalom, a kiszolgáltatottság.
+- törölve (ismétlés): `literature.interpretation` Örkény: groteszk, tömörség, hivatalos szövegtípusok, az olvasó mint társszerző (a `concepts`-ben körülírva: az olvasónak kell kiegészítenie), ellenpontozás (*Meddig él egy fa?*) → megmarad: `oneMinute[3]`, `concepts` „groteszk”, „egyperces novella”, „ellenpontozó szerkezet”. Maradt: a háború, a hatalom, a kiszolgáltatottság.
 - törölve (ismétlés): `literature.interpretation` Szabó Magda „első személyű vallomás; emlékezés és bűntudat” → megmarad: `concepts` „lélektani regény (Szabó Magda)”, `oneMinute[4]`.
 
 ## ir-mikszath

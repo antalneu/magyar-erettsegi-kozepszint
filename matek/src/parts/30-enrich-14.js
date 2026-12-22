@@ -235,7 +235,7 @@ Object.assign(window.ENRICH, {
         R`<strong>Kiszámoljuk a tényezőket.</strong> $0{,}3^3=0{,}027$; $0{,}7^7=0{,}0823543$ (számológéppel: $0{,}7$, majd $x^y$, 7). Így $$P(X=3)=120\cdot0{,}027\cdot0{,}0823543=3{,}24\cdot0{,}0823543\approx0{,}2668.$$ Csak a végén kerekítünk: $\approx0{,}267$, azaz kb. 26,7%.`,
         R`<strong>Várható érték.</strong> Binomiális eloszlásnál $E(X)=np=10\cdot0{,}3=3$. Ez azt jelenti, hogy ha a kosaras nagyon sok 10-es sorozatot dob, akkor sorozatonként átlagosan 3 találata lesz. Egy konkrét sorozatban lehet több vagy kevesebb is – a 3 találat valószínűsége is csak kb. 27%.`
       ],
-      check: R`Az eredmény 0 és 1 közé esik. A $k=3$ a várható érték, ezért ennek kell a legvalószínűbbnek lennie: valóban $P(X=2)\approx0{,}233$ és $P(X=4)\approx0{,}200$ is kisebb. (Kipróbálhatod a fenti ábrán is: $n=10$, $p=0{,}3$.)`,
+      check: R`Az eredmény 0 és 1 közé esik. A $k=3$ a várható érték, ezért ennek kell a legvalószínűbbnek lennie: valóban $P(X=2)\approx0{,}233$ és $P(X=4)\approx0{,}200$ is kisebb. (Kipróbálhatod a Tananyag ábráján is: $n=10$, $p=0{,}3$.)`,
       ans: R`$P(X=3)=\binom{10}3\cdot0{,}3^3\cdot0{,}7^7\approx0{,}267$; átlagosan 3 sikeres dobás várható.` },
     { goal: R`Annak valószínűsége, hogy az 5 megjátszott számból pontosan 2 lesz a kihúzottak között.`,
       data: R`$N=90$ szám, ebből $M=5$-öt húznak ki („jó” számok), a többi $N-M=85$ „rossz”. A szelvényen $n=5$ szám van, a kérdés $k=2$ találat.`,

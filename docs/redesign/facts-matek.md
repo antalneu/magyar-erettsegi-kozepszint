@@ -83,7 +83,7 @@ Közös döntések (minden leckére):
 - törölve (ismétlés): plain módszer-meghatározásai (direkt, indirekt, skatulyaelv, teljes indukció dominósorral) → megmarad: C3, C4 (+K3), C5 (+K1), C6 (+C6+m dominóelv, K0)
 - törölve (ismétlés): CH1 feltétele „a tagadást pontosan írd fel” → megmarad: C4+j
 - törölve (ismétlés): CH4 feltétele „ellenpélda csak cáfolni tud” → megmarad: plain, M3
-- törölve (ismétlés): NW „Skatulyaelv csak létezést mutat meg…” → megmarad: C5+j
+- törölve (ismétlés): NW „Skatulyaelv csak létezést mutat meg…” → rokon állítás: C5+j (melyik skatulyában van a két elem, azt az elv nem mondja meg)
 - összevonva: method (teljes indukció négy része, az indirekt bizonyítás első és utolsó mondata) → S2 (kiegészítve a kezdőlépéssel és az indukciós feltevéssel), S4 (lezáró mondatok), K0, CH0 feltétele; a method üres
 - extra: E3 „Szükséges vagy elégséges?” és XA0 „Indirekt bizonyítás paritással” (mindkettő egyedi; az indirekt bizonyításra a Tananyagban C4+p a $\sqrt2$ példa); főpéldák: E0 (direkt), E1 (indukció), E2 (skatulyaelv)
 

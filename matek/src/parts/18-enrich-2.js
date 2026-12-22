@@ -22,7 +22,7 @@ Object.assign(window.ENRICH, {
   notWhen: [R`A kombinációs képlet nem jó, ha a kiválasztottak különböző szerepet kapnak – ilyenkor variáció kell (vagy kombináció szorozva a szerepek kiosztásával).`, R`Az $n^k$ nem jó, ha egy elem nem ismétlődhet.`],
   steps: [
     [R`Tisztázd, mi egy eset`, R`<p>Írj fel egy-két konkrét esetet (pl. „Anna–Béla–Cili mint elnök–titkár–pénztáros”). Ebből látszik, számít-e a sorrend.</p>`],
-    [R`Tedd fel a három kérdést`, R`<p>Mind vagy néhány? Sorrend? Ismétlés? A válaszok kijelölik a képletet a fenti táblázatból.</p>`],
+    [R`Tedd fel a három kérdést`, R`<p>Mind vagy néhány? Sorrend? Ismétlés? A válaszok kijelölik a képletet a Tananyag „Mikor melyik módszer” táblázatából.</p>`],
     [R`Bontsd lépésekre vagy esetekre`, R`<p>Lépések („először…, aztán…”) → szorzás. Kizáró esetek („vagy 0-ra végződik, vagy 2-re…”) → összeadás. Különleges helyekkel (első jegy, végződés) kezdd, mert ott van megkötés.</p>`],
     [R`Gondold végig a komplementert`, R`<p>„Legalább egy” kérdésnél általában egyszerűbb az „egy sem” eseteit megszámolni, és kivonni az összesből.</p>`],
     [R`Számolj, és ellenőrizz`, R`<p>Kis esetre írd fel az összes lehetőséget, vagy számold ki másik úton is (pl. variáció = kombináció $\cdot\,k!$).</p>`]
