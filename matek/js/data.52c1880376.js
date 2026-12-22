@@ -433,7 +433,7 @@ window.LESSONS.push(
   id: "halmazok", topic: "t1", title: "Halmazok és halmazműveletek",
   blurb: "Megadási módok, részhalmaz, komplementer, unió, metszet, különbség, de Morgan-azonosságok és a logikai szita.",
   reqs: ["1.1-K1","1.1-K2","1.1.1-K1","1.1.1-K2","1.1.1-E1","1.1.2-K1","1.1.2-K2"],
-  goal: R`<p>Az érettségin a halmazok szinte mindig egy szöveges feladat „csontvázaként” jelennek meg: hányan járnak angolra is és németre is, hány szám osztható 3-mal vagy 5-tel. Neked azt kell tudnod, hogyan adsz meg egy halmazt, mit jelent a részhalmaz és a komplementer, hogyan számolsz unióval, metszettel, különbséggel, és hogyan számolod meg két-három halmaz elemeit a <strong>logikai szitával</strong>.</p><p>Emelt szinten ehhez jön a <strong>de Morgan-azonosságok</strong> ismerete és használata, és a feladatok több ötletet kívánnak (például három halmazos szita hiányzó adatokkal).</p>`,
+  goal: R`<p>Tudnod kell, hogyan adsz meg egy halmazt, mit jelent a részhalmaz és a komplementer, hogyan számolsz unióval, metszettel, különbséggel, és hogyan számolod meg két-három halmaz elemeit a <strong>logikai szitával</strong>.</p><p>Emelt szinten ehhez jön a <strong>de Morgan-azonosságok</strong> ismerete és használata, és a feladatok több ötletet kívánnak (például három halmazos szita hiányzó adatokkal).</p>`,
   concepts: [
     ["Halmaz, elem", R`A halmaz alapfogalom: nem definiáljuk, csak azt kötjük ki, hogy minden dologról egyértelműen eldönthető legyen, beletartozik-e. Jelölés: $a \in A$ („$a$ eleme $A$-nak”), $b \notin A$ („$b$ nem eleme”).`],
     ["Megadási módok", R`<strong>Felsorolással:</strong> $A=\{2;4;6\}$. <strong>Tulajdonsággal:</strong> $A=\{x \in \mathbb{N} \mid x \text{ páros és } x<7,\ x\neq 0\}$. <strong>Ábrával:</strong> Venn-diagram, számegyenes, koordináta-rendszer.`],
@@ -445,12 +445,7 @@ window.LESSONS.push(
     ["de Morgan-azonosságok (emelt)", R`$\overline{A\cup B}=\overline{A}\cap\overline{B}$ és $\overline{A\cap B}=\overline{A}\cup\overline{B}$. Szavakkal: „nem igaz, hogy valamelyikben benne van” ugyanaz, mint „egyikben sincs benne”.`],
     ["Logikai szita", R`Két halmazra: $|A\cup B|=|A|+|B|-|A\cap B|$. Háromra: $|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$.`]
   ],
-  method: R`<p><strong>Mutatok egy biztos módszert a „hányan…” típusú halmazos szöveges feladatokra:</strong></p><ol>
-<li>Nevezd meg a halmazokat betűvel, és írd le, mi az alaphalmaz (pl. „az osztály tanulói”).</li>
-<li>Rajzolj Venn-diagramot (két vagy három egymásba érő kör egy téglalapban).</li>
-<li><strong>Mindig belülről kifelé töltsd ki:</strong> előbb a közös rész (metszet), aztán a csak két halmazban lévő részek, végül a „csak egyben” részek, legvégül a körökön kívüli rész.</li>
-<li>Ha egy tartomány ismeretlen, jelöld $x$-szel, és írj fel egyenletet az ismert összegekből.</li>
-<li>A végén add össze az összes tartományt – ki kell jönnie az alaphalmaz elemszámának.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Két halmaz szitával",
       q: R`Egy 32 fős osztályban 18-an járnak úszni, 14-en kosarazni, és 5-en egyiket sem csinálják. Hányan űzik mindkét sportot?`,
@@ -460,7 +455,7 @@ window.LESSONS.push(
         R`Ebből $|U\cap K|=18+14-27=5$.`,
         R`Ellenőrzés Venn-diagrammal: csak úszik $13$, csak kosarazik $9$, mindkettő $5$, egyik sem $5$: $13+9+5+5=32$. ✓`],
       ans: R`5 tanuló űzi mindkét sportot.` },
-    { lvl: "alap", title: "Halmazműveletek intervallumokkal",
+    { extra: true, lvl: "alap", title: "Halmazműveletek intervallumokkal",
       q: R`Legyen az alaphalmaz $\mathbb{R}$, $A=[-2;3[$, $B=]1;5]$. Add meg: $A\cap B$, $A\cup B$, $A\setminus B$, $\overline{A}$.`,
       steps: [R`Ábrázold a két intervallumot egy számegyenesen egymás fölött – így látod a közös részt.`,
         R`$A\cap B$: ahol mindkettő „be van satírozva”: $]1;3[$ (az 1 $B$-ből, a 3 $A$-ból hiányzik).`,
@@ -468,14 +463,6 @@ window.LESSONS.push(
         R`$A\setminus B$: $A$-nak az a része, ami nincs $B$-ben: $[-2;1]$ (az 1 benne van, mert $1\notin B$).`,
         R`$\overline{A}=]-\infty;-2[\ \cup\ [3;\infty[$.`],
       ans: R`$A\cap B=]1;3[$, $A\cup B=[-2;5]$, $A\setminus B=[-2;1]$, $\overline{A}=]-\infty;-2[\cup[3;\infty[$.` },
-    { lvl: "alap", title: "Ponthalmazok metszete a síkon",
-      q: R`Ábrázold a koordináta-rendszerben az $A=\{(x;y)\mid -1\le x\le 2\}$ és a $B=\{(x;y)\mid y> 1\}$ halmazt, majd az $A\cap B$ és az $A\setminus B$ halmazt!`,
-      steps: [R`$A$: az $x=-1$ és $x=2$ függőleges egyenesek közötti sáv, a két határegyenessel együtt (folytonos vonal).`,
-        R`$B$: az $y=1$ vízszintes egyenes feletti nyílt félsík; maga az egyenes nem tartozik hozzá (szaggatott vonal).`,
-        R`$A\cap B$: a sávnak az $y=1$ feletti része. Ez egy felfelé végtelen „félsáv”: a két függőleges határ hozzátartozik, az alsó határ nem.`,
-        R`$A\setminus B$: a sáv azon pontjai, amelyek nincsenek $B$-ben, vagyis ahol $y\le1$. Itt az $y=1$ határvonal <em>hozzátartozik</em> a halmazhoz.`,
-        R`Ellenőrzés próbapontokkal: $(0;3)\in A\cap B$, mert $-1\le0\le2$ és $3>1$; $(0;1)\in A\setminus B$, mert $1>1$ hamis; $(3;3)\notin A$.`],
-      ans: R`$A\cap B=\{(x;y)\mid -1\le x\le2 \text{ és } y>1\}$, $A\setminus B=\{(x;y)\mid -1\le x\le2 \text{ és } y\le1\}$.` },
     { lvl: "emelt", title: "Három halmaz, hiányos adatok",
       q: R`Az 1-től 300-ig terjedő egész számok közül hány nem osztható sem 2-vel, sem 3-mal, sem 5-tel?`,
       steps: [R`Legyen $A_2, A_3, A_5$ a 2-vel, 3-mal, 5-tel osztható számok halmaza. A kérdés: $\left|\overline{A_2\cup A_3\cup A_5}\right|$ – ez de Morgan szerint épp $\left|\overline{A_2}\cap\overline{A_3}\cap\overline{A_5}\right|$.`,
@@ -493,7 +480,7 @@ window.LESSONS.push(
     R`Komplementert képzel alaphalmaz megnevezése nélkül.`,
     R`A $\subseteq$ és a $\in$ összekeverése: $\{2\}\subseteq\{1;2\}$, de $2\in\{1;2\}$.`
   ],
-  check: R`<p>Venn-diagramnál add össze az összes tartomány számát: ki kell jönnie az alaphalmaz elemszámának. Intervallumoknál rajzolj számegyenest, és nézz meg egy-egy próbaszámot minden darabban (pl. benne van-e a $2$ az $A\cap B$-ben?).</p>`,
+  check: R`<p>Intervallumoknál rajzolj számegyenest, és nézz meg egy-egy próbaszámot minden darabban (pl. benne van-e a $2$ az $A\cap B$-ben?).</p>`,
   practice: [
     { lvl: 1, q: R`Legyen $H=\{1;2;\dots;10\}$, $A=\{\text{páros számok}\}$, $B=\{\text{prímszámok}\}$. Sorold fel: $A\cap B$, $A\cup B$, $B\setminus A$, $\overline{A\cup B}$.`,
       hints: [R`Írd fel mindkét halmazt elemenként: $A=\{2;4;6;8;10\}$, $B=\{2;3;5;7\}$.`, R`A komplementert a $H$-hoz képest képezd.`],
@@ -511,7 +498,7 @@ window.LESSONS.push(
       hints: [R`Ha $x$-szel jelölöd a „pontosan kettő” tartományok összegét, a páronkénti metszetek összege $x+3\cdot10$, mert a hármas metszet mindhárom páros metszetben benne van.`, R`$\sum|A\cap B|=35+30=65$.`],
       sol: R`A páros metszetek összege: a pontosan kettőt szeretők mindegyike egy páros metszetben van, a mindhármat szeretők háromban: $35+3\cdot10=65$. Szita: $|M\cup F\cup K|=60+50+45-65+10=100$. Tehát mindenki szeret legalább egyet, egyiket sem szereti $0$ diák. Ellenőrzés: pontosan egyet szeretők száma $100-35-10=55$, és $55+2\cdot35+3\cdot10=155=60+50+45$. ✓` }
   ],
-  summary: R`<ul><li>Halmazt felsorolással, tulajdonsággal vagy ábrával adhatsz meg.</li><li>$A\subseteq B$: $A$ minden eleme $B$-ben is benne van; $\emptyset$ minden halmaz részhalmaza.</li><li>Komplementer csak alaphalmazhoz képest értelmes.</li><li>de Morgan: a komplementer „megfordítja” az uniót és a metszetet.</li><li>Szita: összeadod az egyeseket, levonod a párosokat, visszaadod a hármast.</li><li>Venn-diagramot mindig belülről kifelé tölts ki.</li></ul>`,
+  summary: R`<ul><li>Halmazt felsorolással, tulajdonsággal vagy ábrával adhatsz meg.</li><li>Komplementer csak alaphalmazhoz képest értelmes.</li><li>de Morgan: a komplementer „megfordítja” az uniót és a metszetet.</li><li>Szita: összeadod az egyeseket, levonod a párosokat, visszaadod a hármast.</li></ul>`,
   cards: [
     [R`Logikai szita két halmazra`, R`$|A\cup B|=|A|+|B|-|A\cap B|$`],
     [R`Logikai szita három halmazra`, R`$|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$`],
@@ -531,18 +518,14 @@ window.LESSONS.push(
   id: "szamossag", topic: "t1", title: "Számosság",
   blurb: "Véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazok; bizonyítás kölcsönösen egyértelmű megfeleltetéssel.",
   reqs: ["1.1.2-E1","1.1.2-E2","1.1.2-E3"],
-  goal: R`<p>Ez tiszta emelt szintű anyag. Tudnod kell <strong>példát mondani</strong> véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra, <strong>pontosan kimondani</strong> a megszámlálhatóan végtelen halmaz definícióját, és <strong>egyszerű esetekben bizonyítani</strong>, hogy egy halmaz megszámlálhatóan végtelen. A szóbelin a 2. tétel („Racionális és irracionális számok… Halmazok számossága”) része.</p>`,
+  goal: R`<p>Ez tiszta emelt szintű anyag. Tudnod kell <strong>példát mondani</strong> véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra, <strong>pontosan kimondani</strong> a megszámlálhatóan végtelen halmaz definícióját, és <strong>egyszerű esetekben bizonyítani</strong>, hogy egy halmaz megszámlálhatóan végtelen.</p>`,
   concepts: [
     ["Kölcsönösen egyértelmű megfeleltetés (bijekció)", R`Két halmaz elemeit úgy párosítjuk, hogy mindkét halmaz minden eleméhez pontosan egy pár tartozzon. Ha van ilyen párosítás, a két halmaz <strong>egyenlő számosságú</strong>.`],
-    ["Megszámlálhatóan végtelen halmaz – definíció", R`Egy halmaz megszámlálhatóan végtelen, ha elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egész számoknak ($\mathbb{N}^+$). Szemléletesen: az elemeket sorba lehet rendezni (első, második, harmadik, …) úgy, hogy egy se maradjon ki.`],
+    ["Megszámlálhatóan végtelen halmaz – definíció", R`Egy halmaz megszámlálhatóan végtelen, ha elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egész számoknak ($\mathbb{N}^+$).`],
     ["Nem megszámlálhatóan végtelen", R`Végtelen halmaz, amely nem megszámlálható. Példa: a valós számok halmaza $\mathbb{R}$, vagy akár a $]0;1[$ intervallum (Cantor átlós eljárása mutatja meg).`],
     ["Példák", R`Véges: $\{x\in\mathbb{Z}\mid x^2<10\}$ (7 elem). Megszámlálhatóan végtelen: $\mathbb{N}$, $\mathbb{Z}$, a páros számok, $\mathbb{Q}$. Nem megszámlálható: $\mathbb{R}$, az irracionális számok halmaza.`]
   ],
-  method: R`<p><strong>Így bizonyítod, hogy egy halmaz megszámlálhatóan végtelen:</strong></p><ol>
-<li>Mutasd meg, hogy végtelen (pl. nincs legnagyobb eleme, vagy tartalmaz egy ismert végtelen halmazt).</li>
-<li>Adj meg egy <em>sorba rendezést</em> vagy képletet, amely minden pozitív egészhez egy elemet rendel: $1\mapsto\dots,\ 2\mapsto\dots$</li>
-<li>Indokold, hogy különböző sorszámokhoz különböző elem tartozik (nincs ismétlés).</li>
-<li>Indokold, hogy minden elem sorra kerül valahányadikként (nincs kihagyás).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "A páros pozitív egészek",
       q: R`Bizonyítsd, hogy a pozitív páros számok halmaza megszámlálhatóan végtelen.`,
@@ -574,7 +557,7 @@ window.LESSONS.push(
       hints: [R`Írd fel $A$ elemeit $a_1,a_2,\dots$, $B$ elemeit $b_1,b_2,\dots$ sorozatként.`, R`„Fésüld össze” a két sorozatot, ahogy $\mathbb{Z}$-nél tettük.`],
       sol: R`Legyen $A=\{a_1,a_2,\dots\}$, $B=\{b_1,b_2,\dots\}$ egy-egy sorba rendezés. Rendezzük $A\cup B$-t így: $a_1,b_1,a_2,b_2,\dots$ Az $a_k$ a $(2k-1)$-edik, a $b_k$ a $2k$-adik helyre kerül. Mivel a halmazok diszjunktak és a felsorolások ismétlés nélküliek, minden elem pontosan egyszer szerepel. $A\cup B$ végtelen, mert tartalmazza $A$-t. Tehát megszámlálhatóan végtelen.` }
   ],
-  summary: R`<ul><li>Két halmaz egyenlő számosságú, ha van köztük kölcsönösen egyértelmű megfeleltetés.</li><li>Megszámlálhatóan végtelen = kölcsönösen egyértelműen megfeleltethető $\mathbb{N}^+$-nak, azaz sorba rendezhető.</li><li>$\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ megszámlálható; $\mathbb{R}$ nem.</li><li>Bizonyításnál: adj sorrendet, és mutasd meg, hogy nincs ismétlés és nincs kihagyás.</li></ul>`,
+  summary: R`<ul><li>Emelt szintű anyag: a megszámlálhatóan végtelen halmaz definícióját pontosan, a „kölcsönösen egyértelmű” kitétellel együtt kell kimondanod.</li><li>A bizonyítás váza mindig ugyanaz: sorrend, nincs ismétlés, nincs kihagyás.</li><li>$\mathbb{R}$ nem megszámlálható voltát Cantor átlós eljárása mutatja meg, indirekt úton.</li></ul>`,
   cards: [
     [R`Megszámlálhatóan végtelen halmaz`, R`Elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egészeknek (sorba rendezhetők).`],
     [R`$\mathbb{Z}$ sorba rendezése`, R`$0,1,-1,2,-2,3,-3,\dots$`],
@@ -592,7 +575,7 @@ window.LESSONS.push(
   id: "logika", topic: "t1", title: "Matematikai logika",
   blurb: "Tagadás, „és”, „vagy”, „kizáró vagy”, „ha… akkor”, „akkor és csak akkor”, „minden” és „van olyan”.",
   reqs: ["1.2-K1","1.2-K2","1.2-K3","1.2-K4","1.2-K5"],
-  goal: R`<p>Az érettségin a logika rendszerint igaz–hamis kérdésekben és állítások tagadásában jelenik meg, de minden feladat szövegének pontos értelmezéséhez kell. Tudnod kell <strong>egyszerű matematikai szövegeket értelmezni</strong>, állítást <strong>tagadni</strong>, a <strong>logikai műveletek</strong> igazságértékét megállapítani és összekapcsolni őket a halmazműveletekkel, valamint helyesen használni a „minden” és a „van olyan” kifejezéseket.</p>`,
+  goal: R`<p>Tudnod kell <strong>egyszerű matematikai szövegeket értelmezni</strong>, állítást <strong>tagadni</strong>, a <strong>logikai műveletek</strong> igazságértékét megállapítani és összekapcsolni őket a halmazműveletekkel, valamint helyesen használni a „minden” és a „van olyan” kifejezéseket.</p>`,
   concepts: [
     ["Állítás (kijelentés)", R`Olyan kijelentő mondat, amelyről egyértelműen eldönthető, hogy igaz vagy hamis. „$7$ prímszám” állítás (igaz). „$x>3$” önmagában nem állítás, mert $x$-től függ (ez nyitott mondat).`],
     ["Tagadás (negáció)", R`$\neg A$ pontosan akkor igaz, ha $A$ hamis. Halmazokkal: a komplementer.`],
@@ -601,20 +584,15 @@ window.LESSONS.push(
     ["Kizáró vagy", R`Pontosan az egyik igaz. Halmazokkal: $(A\setminus B)\cup(B\setminus A)$ (szimmetrikus differencia).`],
     ["Implikáció („ha … akkor …”)", R`$A\Rightarrow B$ csak akkor hamis, ha $A$ igaz és $B$ hamis. Ha a feltétel hamis, az implikáció igaz! Halmazokkal: $A\Rightarrow B$ mindig igaz pontosan akkor, ha $A\subseteq B$.`],
     ["Ekvivalencia („akkor és csak akkor”)", R`$A\Leftrightarrow B$ akkor igaz, ha $A$ és $B$ igazságértéke megegyezik.`],
-    ["Kvantorok", R`„Minden” ($\forall$) és „van olyan” ($\exists$). Tagadásuk: $\neg(\forall x: P(x))\equiv \exists x: \neg P(x)$, és $\neg(\exists x: P(x))\equiv\forall x:\neg P(x)$.`]
-  ],
-  method: R`<p><strong>Állítás tagadása lépésről lépésre:</strong></p><ol>
-<li>Keresd meg a „gerincet”: van-e benne „minden” / „van olyan”, „és” / „vagy”, „ha … akkor”.</li>
-<li>„Minden” helyett „van olyan … , amelyre nem”, „van olyan” helyett „egyik sem” / „minden … nem”.</li>
-<li>„És” tagadása: „nem … vagy nem …”; „vagy” tagadása: „nem … és nem …” (de Morgan!).</li>
-<li>„Ha $A$, akkor $B$” tagadása: „$A$ és nem $B$”.</li>
-<li>Ellenőrzés: az eredeti és a tagadott állítás közül <em>pontosan egy</em> igaz minden esetben.</li></ol>
-<p>Igazságtáblázat ($i$ = igaz, $h$ = hamis):</p>
+    ["Kvantorok", R`„Minden” ($\forall$) és „van olyan” ($\exists$). Tagadásuk: $\neg(\forall x: P(x))\equiv \exists x: \neg P(x)$, és $\neg(\exists x: P(x))\equiv\forall x:\neg P(x)$.`],
+    [R`Igazságtáblázat`, R`<p>$i$ = igaz, $h$ = hamis.</p>
 <div class="tablewrap"><table><thead><tr><th>$A$</th><th>$B$</th><th>$A\wedge B$</th><th>$A\vee B$</th><th>kizáró vagy</th><th>$A\Rightarrow B$</th><th>$A\Leftrightarrow B$</th></tr></thead><tbody>
 <tr><td>i</td><td>i</td><td>i</td><td>i</td><td>h</td><td>i</td><td>i</td></tr>
 <tr><td>i</td><td>h</td><td>h</td><td>i</td><td>i</td><td>h</td><td>h</td></tr>
 <tr><td>h</td><td>i</td><td>h</td><td>i</td><td>i</td><td>i</td><td>h</td></tr>
-<tr><td>h</td><td>h</td><td>h</td><td>h</td><td>h</td><td>i</td><td>i</td></tr></tbody></table></div>`,
+<tr><td>h</td><td>h</td><td>h</td><td>h</td><td>h</td><td>i</td><td>i</td></tr></tbody></table></div>`]
+  ],
+  method: "",
   examples: [
     { lvl: "alap", title: "Kvantoros állítás tagadása",
       q: R`Tagadd az állítást: „Minden prímszám páratlan.” Melyik igaz, az eredeti vagy a tagadása?`,
@@ -650,7 +628,7 @@ window.LESSONS.push(
       hints: [R`Négy sor van: ii, ih, hi, hh.`, R`$\neg B\Rightarrow\neg A$ csak akkor hamis, ha $\neg B$ igaz és $\neg A$ hamis, azaz $B$ hamis és $A$ igaz.`],
       sol: R`Sorok ($A$,$B$): ii: $A\Rightarrow B$ i, $\neg B\Rightarrow\neg A$ i, $B\Rightarrow A$ i. ih: h, h, i. hi: i, i, h. hh: i, i, i. Az első két oszlop minden sorban egyezik, a harmadik a 2. és 3. sorban eltér. Ezért a kontrapozíció egyenértékű az eredetivel, a megfordítás nem. Ezen alapul az indirekt bizonyítás.` }
   ],
-  summary: R`<ul><li>Tagadás: az igazságérték megfordul. „Minden” ↔ „van olyan, amelyre nem”.</li><li>„És” = metszet, „vagy” = unió (megengedő), „nem” = komplementer.</li><li>$A\Rightarrow B$ csak akkor hamis, ha $A$ igaz és $B$ hamis.</li><li>$A\Leftrightarrow B$ igaz, ha egyforma az igazságértékük.</li><li>$A\Rightarrow B$ egyenértékű $\neg B\Rightarrow\neg A$-val, de nem a megfordításával.</li></ul>`,
+  summary: R`<ul><li>Tagadás: az igazságérték megfordul. „Minden” ↔ „van olyan, amelyre nem”.</li><li>„És” = metszet, „vagy” = unió (megengedő), „nem” = komplementer.</li><li>Az implikáció a kontrapozíciójával egyenértékű, a megfordításával nem.</li></ul>`,
   cards: [
     [R`„Minden $x$-re $P(x)$” tagadása`, R`„Van olyan $x$, amelyre nem $P(x)$.”`],
     [R`„Van olyan $x$, amelyre $P(x)$” tagadása`, R`„Minden $x$-re nem $P(x)$.” (Egyik sem.)`],
@@ -670,7 +648,7 @@ window.LESSONS.push(
   id: "bizonyitas", topic: "t1", title: "Bizonyítási módszerek",
   blurb: "Pontos megfogalmazás, megfordítás, szükséges és elégséges feltétel, direkt és indirekt bizonyítás, skatulyaelv, teljes indukció.",
   reqs: ["1.2.1-K1","1.2.1-K2","1.2.1-K3","1.2.1-E1","1.2.1-E2","1.2.1-E3"],
-  goal: R`<p>Az emelt szintű szóbelin <strong>minden tételben</strong> ki kell mondanod és be kell bizonyítanod egy tételt, és a 25. tétel kifejezetten a bizonyítási módszerekről szól. Az írásbelin is gyakori, hogy „Igazolja, hogy…”. Tudnod kell definíciót, tételt pontosan megfogalmazni, eldönteni egy állításról, hogy igaz-e, megfogalmazni a megfordítását, és emelt szinten ismerni és alkalmazni a <strong>direkt, indirekt bizonyítást, a skatulyaelvet és a teljes indukciót</strong>, valamint a <strong>szükséges, elégséges, szükséges és elégséges feltétel</strong> fogalmát.</p>`,
+  goal: R`<p>Tudnod kell definíciót, tételt pontosan megfogalmazni, eldönteni egy állításról, hogy igaz-e, megfogalmazni a megfordítását, és emelt szinten ismerni és alkalmazni a <strong>direkt, indirekt bizonyítást, a skatulyaelvet és a teljes indukciót</strong>, valamint a <strong>szükséges, elégséges, szükséges és elégséges feltétel</strong> fogalmát.</p>`,
   concepts: [
     ["Definíció, tétel, bizonyítás", R`A <strong>definíció</strong> egy új fogalmat korábbiakkal határoz meg (pl. „Prímszám az a pozitív egész, amelynek pontosan két pozitív osztója van”). A <strong>tétel</strong> bizonyított igaz állítás. A <strong>bizonyítás</strong> logikai lépések sorozata a feltételből a következményig.`],
     ["Megfordítás", R`A „Ha $A$, akkor $B$” tétel megfordítása: „Ha $B$, akkor $A$”. A megfordítás nem mindig igaz! (Pitagorasz-tétel megfordítása igaz, a „ha $6\mid n$, akkor $3\mid n$” megfordítása hamis.)`],
@@ -680,12 +658,7 @@ window.LESSONS.push(
     ["Skatulyaelv", R`Ha $n+1$ tárgyat $n$ skatulyába teszünk, akkor valamelyikbe legalább kettő kerül. Általánosan: $kn+1$ tárgynál valamelyikbe legalább $k+1$.`],
     ["Teljes indukció", R`Ha egy állítás igaz $n=1$-re (<em>kezdőlépés</em>), és abból, hogy igaz $n=k$-ra, következik, hogy igaz $n=k+1$-re is (<em>indukciós lépés</em>), akkor minden pozitív egész $n$-re igaz.`]
   ],
-  method: R`<p><strong>Teljes indukciós bizonyítás felépítése – mindig így írd le:</strong></p><ol>
-<li><strong>Kezdőlépés:</strong> ellenőrizd az állítást $n=1$-re (vagy a legkisebb szóba jövő $n$-re).</li>
-<li><strong>Indukciós feltevés:</strong> „Tegyük fel, hogy $n=k$-ra igaz: …” – írd le képlettel.</li>
-<li><strong>Indukciós lépés:</strong> írd fel, mit kell belátnod $n=k+1$-re, és a feltevést felhasználva vezesd le.</li>
-<li><strong>Következtetés:</strong> „Így a teljes indukció elve szerint minden $n\in\mathbb{N}^+$-ra igaz.”</li></ol>
-<p><strong>Indirekt bizonyításnál</strong> az első mondatod mindig: „Tegyük fel indirekt módon, hogy …” (az állítás tagadása), és az utolsó: „Ez ellentmondás, tehát a feltevésünk hamis, az állítás igaz.”</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Direkt bizonyítás",
       q: R`Bizonyítsd, hogy két páratlan szám összege páros.`,
@@ -699,7 +672,7 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy bármely 11 egész szám között van kettő, amelyek különbsége osztható 10-zel.`,
       steps: [R`A skatulyák: a 10-zel való osztási maradékok, $0,1,\dots,9$ – ez 10 skatulya.`, R`A 11 számot a maradékuk szerint tesszük a skatulyákba.`, R`11 szám, 10 skatulya, tehát valamelyik skatulyába legalább kettő kerül: van két szám, $a$ és $b$, azonos maradékkal.`, R`Ekkor $a-b$ maradéka $0$, vagyis $10\mid a-b$.`],
       ans: R`A 10 maradékosztály miatt két szám azonos maradékot ad, és ezek különbsége osztható 10-zel.` },
-    { lvl: "emelt", title: "Szükséges vagy elégséges?",
+    { extra: true, lvl: "emelt", title: "Szükséges vagy elégséges?",
       q: R`Egy négyszögre: „az átlói felezik egymást” szükséges, elégséges, vagy szükséges és elégséges feltétele annak, hogy téglalap legyen?`,
       steps: [R`Ha téglalap, akkor paralelogramma, és átlói felezik egymást. Tehát a feltétel <strong>szükséges</strong>.`, R`Fordítva: egy nem derékszögű paralelogramma átlói is felezik egymást, de nem téglalap. Tehát <strong>nem elégséges</strong>.`, R`Szükséges és elégséges feltétel például: „átlói felezik egymást és egyenlő hosszúak”.`],
       ans: R`Szükséges, de nem elégséges feltétel.` }
@@ -726,7 +699,7 @@ window.LESSONS.push(
       hints: [R`Tegyük fel, hogy csak véges sok prím van: $p_1,p_2,\dots,p_k$.`, R`Vizsgáld az $N=p_1p_2\cdots p_k+1$ számot.`],
       sol: R`Tegyük fel indirekt módon, hogy csak véges sok prím van: $p_1,\dots,p_k$. Legyen $N=p_1p_2\cdots p_k+1$. $N>1$, ezért van prímosztója, és ez a feltevés szerint valamelyik $p_i$. De $N$-et bármelyik $p_i$-vel osztva $1$ maradékot kapunk, tehát egyik $p_i$ sem osztója. Ellentmondás, tehát végtelen sok prím van.` }
   ],
-  summary: R`<ul><li>Tétel = bizonyított állítás; a megfordítása külön állítás, lehet hamis.</li><li>$A\Rightarrow B$: $A$ elégséges $B$-hez, $B$ szükséges $A$-hoz.</li><li>Indirekt: tagadás → ellentmondás.</li><li>Skatulyaelv: $n+1$ tárgy, $n$ skatulya → valahol legalább kettő.</li><li>Indukció: kezdőlépés + (igaz $k$-ra ⇒ igaz $k+1$-re).</li></ul>`,
+  summary: R`<ul><li>A szóbelin a 25. tétel kifejezetten a bizonyítási módszerekről szól.</li><li>A tétel megfordítása külön állítás, lehet hamis.</li><li>A módszert a tétel alakja dönti el: $n$-től függő állítás → indukció, „nincs”, „nem lehet” → indirekt, „van kettő” → skatulyaelv, egyébként direkt.</li></ul>`,
   cards: [
     [R`Teljes indukció két lépése`, R`1. Kezdőlépés: igaz $n=1$-re. 2. Indukciós lépés: ha igaz $n=k$-ra, akkor igaz $n=k+1$-re.`],
     [R`Skatulyaelv`, R`Ha $n$ skatulyába $n+1$ tárgyat teszünk, valamelyikbe legalább kettő kerül.`],
@@ -745,7 +718,7 @@ window.LESSONS.push(
   id: "kombinatorika", topic: "t1", title: "Kombinatorika",
   blurb: "Permutáció, variáció, kombináció (ismétléssel és anélkül), binomiális együtthatók, komplementer-módszer.",
   reqs: ["1.3-K1","1.3-K2","1.3-K3","1.3-E1"],
-  goal: R`<p>A kombinatorika az írásbeli egyik leggyakoribb témája, és a valószínűség-számítás alapja. Tudnod kell egyszerű sorbarendezési és kiválasztási feladatokat megoldani, a kedvező esetek számát a <strong>komplementer esetekkel</strong> is meghatározni, és binomiális együtthatót számolni. Emelt szinten a <strong>permutációk, variációk (ismétlés nélkül és ismétléssel) és az ismétlés nélküli kombinációk képleteit ismerned, bizonyítanod és alkalmaznod</strong> kell.</p>`,
+  goal: R`<p>Tudnod kell egyszerű sorbarendezési és kiválasztási feladatokat megoldani, a kedvező esetek számát a <strong>komplementer esetekkel</strong> is meghatározni, és binomiális együtthatót számolni.</p>`,
   concepts: [
     ["Ismétlés nélküli permutáció", R`$n$ különböző elem összes sorrendje: $P_n=n!=1\cdot2\cdots n$ (és $0!=1$).`],
     ["Ismétléses permutáció", R`$n$ elem, köztük $k_1,k_2,\dots,k_r$ egyforma csoportok: $P_n^{k_1,\dots,k_r}=\dfrac{n!}{k_1!\,k_2!\cdots k_r!}$.`],
@@ -754,18 +727,13 @@ window.LESSONS.push(
     ["Ismétlés nélküli kombináció", R`$n$ különböző elemből $k$ kiválasztása, a sorrend nem számít: $C_n^k=\binom nk=\dfrac{n!}{k!\,(n-k)!}$.`],
     ["Komplementer-módszer", R`Kedvező esetek = összes eset − kedvezőtlen esetek. Akkor jó, ha a kedvezőtlen esetek egyszerűbbek (pl. „legalább egy” helyett „egy sem”).`]
   ],
-  method: R`<p><strong>Döntési fa – melyik képlet kell?</strong></p><ol>
-<li>Az összes elemet sorba rendezem? → <strong>permutáció</strong> ($n!$; ha vannak egyforma elemek, osztok a csoportok faktoriálisaival).</li>
-<li>Csak $k$ elemet választok ki. Számít a sorrend (pl. dobogó, kód, tisztségek)? → <strong>variáció</strong>. Ha nem számít (bizottság, lottó, kéz kártyákból) → <strong>kombináció</strong>.</li>
-<li>Ismétlődhet egy elem (pl. PIN-kód számjegyei)? → ismétléses variáció, $n^k$.</li>
-<li>Összetett feladatnál: bontsd lépésekre (szorzási szabály: „és” → szorzás), vagy esetekre (összeadási szabály: „vagy” → összeadás).</li>
-<li>„Legalább/legfeljebb” kérdésnél gondold végig, rövidebb-e a komplementer.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Sorrend számít vagy nem?",
       q: R`Egy 20 fős osztályból (a) 3 fős küldöttséget, (b) elnököt, titkárt és pénztárost választunk. Hányféleképpen tehetjük meg?`,
       steps: [R`(a) A küldöttségben nincs sorrend: $\binom{20}{3}=\dfrac{20\cdot19\cdot18}{3\cdot2\cdot1}=1140$.`, R`(b) A tisztségek különböznek, tehát a sorrend számít: $20\cdot19\cdot18=6840$.`, R`Ellenőrzés: (b) $=$ (a) $\cdot 3!$, mert minden küldöttség tagjai $3!=6$-féleképpen oszthatók el a tisztségekre: $1140\cdot6=6840$. ✓`],
       ans: R`(a) 1140, (b) 6840.` },
-    { lvl: "alap", title: "Komplementer-módszer",
+    { extra: true, lvl: "alap", title: "Komplementer-módszer",
       q: R`Hány olyan négyjegyű szám van, amelyben van legalább egy 7-es számjegy?`,
       steps: [R`Összes négyjegyű szám: $9\cdot10\cdot10\cdot10=9000$ (az első jegy nem lehet 0).`, R`Kedvezőtlen: egyik jegy sem 7. Első jegy: 8-féle (nem 0, nem 7), a többi 9-féle: $8\cdot9^3=5832$.`, R`Kedvező: $9000-5832=3168$.`],
       ans: R`3168 ilyen szám van.` },
@@ -773,7 +741,7 @@ window.LESSONS.push(
       q: R`Hányféleképpen rendezhetők sorba a MATEMATIKA szó betűi? És hány esetben áll a két T egymás mellett?`,
       steps: [R`10 betű: M 2-szer, A 3-szor, T 2-szer, E, I, K egyszer.`, R`Összes sorrend: $\dfrac{10!}{2!\cdot3!\cdot2!}=\dfrac{3628800}{24}=151200$.`, R`A két T-t „ragasszuk össze” egyetlen TT-blokká: így 9 egység van, M 2-szer, A 3-szor: $\dfrac{9!}{2!\cdot3!}=\dfrac{362880}{12}=30240$.`],
       ans: R`151 200 sorrend; ebből 30 240-ben áll a két T egymás mellett.` },
-    { lvl: "emelt", title: "A kombinációs képlet bizonyítása",
+    { extra: true, lvl: "emelt", title: "A kombinációs képlet bizonyítása",
       q: R`Bizonyítsd, hogy $n$ különböző elemből $k$-t $\binom nk=\dfrac{n!}{k!(n-k)!}$-féleképpen választhatunk ki.`,
       steps: [R`Számoljuk meg kétféleképpen a $k$ elemű <em>sorba rendezett</em> kiválasztásokat (variációkat).`, R`Egyrészt: az első helyre $n$, a másodikra $n-1$, …, a $k$-adikra $n-k+1$ elem közül választhatunk: $V_n^k=\dfrac{n!}{(n-k)!}$.`, R`Másrészt: először kiválasztjuk a $k$ elemet sorrend nélkül ($C_n^k$-féleképpen), aztán sorba rendezzük őket ($k!$-féleképpen): $V_n^k=C_n^k\cdot k!$.`, R`A kettőt összevetve: $C_n^k=\dfrac{n!}{k!(n-k)!}$.`],
       ans: R`$C_n^k\cdot k!=V_n^k=\frac{n!}{(n-k)!}$, ebből következik a képlet.` }
@@ -799,7 +767,7 @@ window.LESSONS.push(
       hints: [R`Minden út 5 J és 5 F lépésből áll – ez egy betűsorozat.`, R`A $(2;2)$-n átmenő út két részből áll: odáig, és onnan tovább.`],
       sol: R`Minden út egy 10 hosszú J/F sorozat, amelyben 5 J van: $\binom{10}{5}=252$. A $(2;2)$-ig: $\binom42=6$ út, onnan $(5;5)$-ig 3 J és 3 F: $\binom63=20$. Átmenő utak: $6\cdot20=120$.` }
   ],
-  summary: R`<ul><li>Permutáció: $n!$; egyforma elemeknél $\frac{n!}{k_1!\cdots k_r!}$.</li><li>Variáció: $\frac{n!}{(n-k)!}$; ismétléssel $n^k$.</li><li>Kombináció: $\binom nk=\frac{n!}{k!(n-k)!}$.</li><li>Először döntsd el: mindet rendezem vagy kiválasztok, számít-e a sorrend, lehet-e ismétlés.</li><li>„Legalább egy” → komplementer.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a permutáció, a variáció és az ismétlés nélküli kombináció képletét bizonyítani is kell.</li><li>A pontokat többnyire a modellezésen veszíted el: előbb írj fel egy-két konkrét esetet, és csak utána válassz képletet.</li><li>„Legalább egy” → komplementer.</li></ul>`,
   cards: [
     [R`Ismétlés nélküli permutáció`, R`$P_n=n!$`],
     [R`Ismétléses permutáció`, R`$\dfrac{n!}{k_1!\,k_2!\cdots k_r!}$`],
@@ -820,18 +788,14 @@ window.LESSONS.push(
   id: "binomialis-tetel", topic: "t1", title: "Binomiális tétel",
   blurb: "Az $(a+b)^n$ kifejtése, a Pascal-háromszög szerkezete és tulajdonságai.",
   reqs: ["1.3-E2","1.3-E3"],
-  goal: R`<p>Emelt szinten ismerned és alkalmaznod kell a <strong>binomiális tételt</strong>, és ismerned a <strong>Pascal-háromszöget és alapvető tulajdonságait</strong>. Tipikus feladat: egy kifejtés adott tagjának vagy együtthatójának meghatározása, illetve binomiális együtthatókra vonatkozó azonosságok. A szóbelin a 23. tétel része.</p>`,
+  goal: R`<p>Emelt szinten ismerned és alkalmaznod kell a <strong>binomiális tételt</strong>, és ismerned a <strong>Pascal-háromszöget és alapvető tulajdonságait</strong>.</p>`,
   concepts: [
     ["Binomiális tétel", R`$$(a+b)^n=\sum_{k=0}^{n}\binom nk a^{n-k}b^k=\binom n0a^n+\binom n1a^{n-1}b+\dots+\binom nnb^n.$$ A $\sum$ jel összegzést jelent: $k$ végigfut $0$-tól $n$-ig.`],
     ["A $(k+1)$-edik tag", R`$T_{k+1}=\binom nk a^{n-k}b^k$. Figyelj: a sorszám eggyel nagyobb, mint $k$!`],
     ["Pascal-háromszög", R`A $n$-edik sorában (a csúcs a $0$. sor) a $\binom n0,\binom n1,\dots,\binom nn$ számok állnak. Minden belső szám a fölötte lévő kettő összege.`],
     ["Tulajdonságok", R`Szimmetria: $\binom nk=\binom n{n-k}$. Összegzés: $\binom nk+\binom n{k+1}=\binom{n+1}{k+1}$. Sorösszeg: $\sum_k\binom nk=2^n$. Váltakozó összeg: $\binom n0-\binom n1+\binom n2-\dots=0$ ($n\ge1$).`]
   ],
-  method: R`<p><strong>Adott tag meghatározása kifejtésben:</strong></p><ol>
-<li>Írd fel az általános tagot: $T_{k+1}=\binom nk a^{n-k}b^k$, ahol $a$ és $b$ a zárójel két tagja (előjellel együtt!).</li>
-<li>Hozd egyszerűbb alakra az ismeretlen (pl. $x$) kitevőjét $k$ függvényében.</li>
-<li>Oldd meg a kitevőre vonatkozó feltételt (pl. „$x^5$-es tag” vagy „konstans tag”) – $k$-nak $0$ és $n$ közötti egésznek kell lennie.</li>
-<li>Helyettesítsd vissza $k$-t az együtthatóba.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Kifejtés",
       q: R`Fejtsd ki: $(x-2)^4$.`,
@@ -863,7 +827,7 @@ window.LESSONS.push(
       hints: [R`Írd fel $(1+1)^{10}$ és $(1-1)^{10}$ kifejtését.`, R`Add össze a kettőt.`],
       sol: R`$(1+1)^{10}=\sum\binom{10}k=1024$, $(1-1)^{10}=\sum(-1)^k\binom{10}k=0$. Összeadva a páratlan indexű tagok kiesnek: $2\sum_{k\text{ páros}}\binom{10}k=1024$, tehát az összeg $512$.` }
   ],
-  summary: R`<ul><li>$(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k$.</li><li>A $(k+1)$-edik tag $\binom nka^{n-k}b^k$.</li><li>Pascal-háromszög: szimmetrikus, belső szám = fölötte lévő kettő összege, $n$-edik sor összege $2^n$.</li></ul>`,
+  summary: R`<ul><li>A kifejtésnek $n+1$ tagja van, és a tag sorszáma eggyel nagyobb, mint $k$.</li><li>Adott tagot vagy együtthatót az általános tagból keresel: a kitevőre írsz egyenletet.</li><li>Kis $n$-re a Pascal-háromszög sorából képlet nélkül is kifejtheted.</li></ul>`,
   cards: [
     [R`Binomiális tétel`, R`$(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k$`],
     [R`Pascal-háromszög képzési szabálya`, R`$\binom nk+\binom n{k+1}=\binom{n+1}{k+1}$`],
@@ -893,29 +857,16 @@ window.LESSONS.push(
     ["Izomorf gráfok", R`Két gráf izomorf, ha pontjaik kölcsönösen egyértelműen megfeleltethetők úgy, hogy két pont pontosan akkor szomszédos az egyikben, ha a megfelelőik a másikban.`],
     ["Fokszámösszeg tétele", R`Bármely gráfban a fokszámok összege az élek számának kétszerese. Következmény: a páratlan fokú pontok száma páros.`]
   ],
-  method: R`<p><strong>Gráfos szöveges feladat megoldása:</strong></p><ol>
-<li>Döntsd el, mik a pontok (emberek, városok, csapatok) és mik az élek (ismeretség, út, mérkőzés).</li>
-<li>Gondold végig, egyszerű-e a gráf (lehet-e hurokél, többszörös él).</li>
-<li>Ha fokszámok adottak, először ellenőrizd: páros-e az összegük? Ha nem, a gráf nem létezik.</li>
-<li>Élszám = fokszámösszeg / 2. Teljes gráf élszáma $\frac{n(n-1)}2$, fa élszáma $n-1$.</li>
-<li>Létezésnél rajzolj egy példát; nemlétezésnél adj indoklást (paritás, skatulyaelv, fokszám-korlát).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kézfogások",
       q: R`Egy 8 fős társaságban mindenki mindenkivel egyszer kezet fog. Hány kézfogás történik?`,
       steps: [R`Gráf: pont = ember, él = kézfogás. Ez a 8 pontú teljes gráf.`, R`Minden pont fokszáma $7$, a fokszámösszeg $8\cdot7=56$.`, R`Élszám $=56:2=28$, vagy $\binom82=28$.`],
       ans: R`28 kézfogás.` },
-    { lvl: "alap", title: "Létezik-e ilyen gráf?",
-      q: R`Létezik-e 5 pontú egyszerű gráf, amelyben a fokszámok $3,3,3,2,2$? És $3,3,3,3,1$?`,
-      steps: [R`Első: összeg $13$, páratlan. Nem létezik.`, R`Második: összeg $13$ – az is páratlan, nem létezik. (Ellenőrzés: páratlan fokú pontból 5 van, de páros sok kellene.)`],
-      ans: R`Egyik sem létezik, mert a fokszámösszeg páratlan.` },
     { lvl: "emelt", title: "Két azonos fokszámú pont",
       q: R`Bizonyítsd, hogy minden legalább kétpontú egyszerű gráfban van két azonos fokszámú pont.`,
       steps: [R`Legyen a pontok száma $n\ge2$. Egyszerű gráfban egy pont fokszáma $0,1,\dots,n-1$ lehet: ez $n$ lehetséges érték.`, R`A $0$ és az $n-1$ nem fordulhat elő egyszerre: ha valaki mindenkivel össze van kötve, akkor senki sem lehet izolált.`, R`Így a ténylegesen előforduló fokszámok legfeljebb $n-1$ különböző értéket vehetnek fel.`, R`$n$ pont, legfeljebb $n-1$ lehetséges érték: a skatulyaelv szerint két pontnak egyforma a fokszáma.`],
-      ans: R`A skatulyaelvvel: $n$ pont, legfeljebb $n-1$ lehetséges fokszám.` },
-    { lvl: "emelt", title: "Fa élszáma",
-      q: R`Egy úthálózat 12 települést köt össze úgy, hogy bármelyikből bármelyikbe pontosan egyféleképpen (ismétlés nélkül) el lehet jutni. Hány út van?`,
-      steps: [R`„Pontosan egy út bármely két pont között” azt jelenti, hogy a gráf összefüggő és körmentes – vagyis fa.`, R`$n$ pontú fának $n-1$ éle van: $12-1=11$.`],
-      ans: R`11 út.` }
+      ans: R`A skatulyaelvvel: $n$ pont, legfeljebb $n-1$ lehetséges fokszám.` }
   ],
   mistakes: [
     R`A fokszámösszeget egyenlőnek veszed az élszámmal – valójában a kétszerese.`,
@@ -938,7 +889,7 @@ window.LESSONS.push(
       hints: [R`Vegyél egy leghosszabb utat a fában.`, R`Mi lehet az út végpontjának szomszédja?`],
       sol: R`Vegyünk egy leghosszabb utat a fában, végpontjai $u$ és $v$ ($n\ge2$ és összefüggő, így van él, az út nem üres). Ha $u$-nak lenne az úton kívüli szomszédja, az utat meg lehetne hosszabbítani – ellentmondás. Ha $u$-nak lenne az úton lévő, de nem szomszédos szomszédja, kör keletkezne – ez fában nem lehet. Tehát $u$ foka 1, ugyanígy $v$-é is. Így legalább két levél van.` }
   ],
-  summary: R`<ul><li>Fokszámösszeg $=2\cdot$ élszám; a páratlan fokú pontok száma páros.</li><li>$K_n$ élszáma $\frac{n(n-1)}2$.</li><li>Fa: összefüggő, körmentes; $n$ pont, $n-1$ él.</li><li>Komplementer: a teljes gráf hiányzó élei.</li><li>Egyszerű gráfban mindig van két azonos fokszámú pont (skatulyaelv).</li></ul>`,
+  summary: R`<ul><li>Gráffal ismeretségeket, mérkőzéseket, útvonalakat modellezel: először mindig azt döntsd el, mi a pont és mi az él.</li><li>Emelt szinten a definíciókat (séta, út, kör, fa, komplementer, izomorf gráf) pontosan kell tudnod, és bizonyítanod kell, hogy egyszerű gráfban van két azonos fokszámú pont.</li><li>A „nem létezik” válaszhoz indok kell: paritás, fokszám-korlát vagy skatulyaelv.</li></ul>`,
   cards: [
     [R`Fokszámösszeg tétele`, R`$\sum \deg(v)=2\cdot|E|$`],
     [R`$n$ pontú teljes gráf élszáma`, R`$\dfrac{n(n-1)}2$`],
@@ -978,18 +929,13 @@ window.LESSONS.push(
     ["Változás szorzóval", R`$p\%$-os növekedés: szorzás $\left(1+\dfrac p{100}\right)$-zal; csökkenés: $\left(1-\dfrac p{100}\right)$-zal. Egymás utáni változásoknál a szorzók összeszorzódnak.`],
     ["Százalékpont", R`Két százalékos érték különbsége. Ha a kamat 4%-ról 5%-ra nő, az 1 százalékpontos, de 25%-os növekedés.`]
   ],
-  method: R`<p><strong>Százalékos feladatok biztos módszere – szorzóval:</strong></p><ol>
-<li>Döntsd el, mi az alap (mihez viszonyítunk). „Mennyivel több, mint X?” – az alap X.</li>
-<li>Minden változást írj át szorzóra: $+12\%\to1{,}12$, $-8\%\to0{,}92$.</li>
-<li>Több lépésnél szorozd össze a szorzókat; a végén vond le az 1-et, ha a teljes százalékos változás kell.</li>
-<li>Ha a végeredményből kell visszaszámolni, <em>oszd</em> el a szorzóval (ne vonj le százalékot!).</li></ol>
-<p><strong>Arányossági feladatnál</strong> előbb döntsd el: ha az egyik mennyiség kétszeresére nő, a másik kétszeresére nő (egyenes) vagy felére csökken (fordított)?</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Áremelés, majd árcsökkentés",
       q: R`Egy termék árát 20%-kal megemelték, majd az új árat 20%-kal csökkentették. Hány százalékkal tér el a végső ár az eredetitől?`,
       steps: [R`Szorzók: $1{,}2$ és $0{,}8$.`, R`Teljes szorzó: $1{,}2\cdot0{,}8=0{,}96$.`, R`$0{,}96=1-0{,}04$, tehát 4%-kal kisebb.`, R`Itt érdemes megjegyezned: a két 20% nem „üti ki” egymást, mert más az alapjuk.`],
       ans: R`A végső ár 4%-kal alacsonyabb az eredetinél.` },
-    { lvl: "alap", title: "Visszaszámolás",
+    { extra: true, lvl: "alap", title: "Visszaszámolás",
       q: R`Egy kabát 27%-os áfával 38 100 Ft. Mennyi a nettó (áfa nélküli) ára?`,
       steps: [R`Nettó $\cdot1{,}27=38\,100$.`, R`Nettó $=38\,100:1{,}27=30\,000$ Ft.`, R`Hibás út lenne $38\,100$ 27%-át levonni: ez $27\,813$ Ft-ot adna, mert az áfa a nettó árra vonatkozik.`],
       ans: R`30 000 Ft.` },
@@ -1015,7 +961,7 @@ window.LESSONS.push(
       hints: [R`A tiszta alkohol mennyisége vízöntéskor nem változik: $5\cdot0{,}4=2$ liter.`, R`Második rész: $2+0{,}7x=0{,}5(5+x)$.`],
       sol: R`Víz: $2=0{,}25(5+x)$, így $5+x=8$, $x=3$ liter víz. Második: $2+0{,}7x=2{,}5+0{,}5x$, $0{,}2x=0{,}5$, $x=2{,}5$ liter 70%-os oldat. Ellenőrzés: $\dfrac{2+1{,}75}{7{,}5}=0{,}5$. ✓` }
   ],
-  summary: R`<ul><li>Százalékos változás = szorzás $\left(1\pm \frac{p}{100}\right)$-zal; több lépésnél szorozz.</li><li>Visszafelé: osztás a szorzóval.</li><li>Egyenes arányosság: $\frac yx$ állandó, grafikon origón átmenő egyenes.</li><li>Fordított arányosság: $xy$ állandó, grafikon hiperbola.</li></ul>`,
+  summary: R`<ul><li>A százalékok nem adhatók össze: minden változás a pillanatnyi értékre vonatkozik.</li><li>Visszafelé a szorzóval osztasz, nem százalékot vonsz le.</li><li>Százalékpont és százalék nem ugyanaz.</li></ul>`,
   cards: [
     [R`Egyenes arányosság`, R`$\dfrac yx=k$ állandó; $y=kx$`],
     [R`Fordított arányosság`, R`$x\cdot y=k$ állandó; $y=\dfrac kx$`],
@@ -1042,13 +988,10 @@ window.LESSONS.push(
     ["Legnagyobb közös osztó, legkisebb közös többszörös", R`$(a;b)$: a közös prímtényezők a <em>kisebbik</em> kitevőn. $[a;b]$: az összes előforduló prímtényező a <em>nagyobbik</em> kitevőn. Mindig igaz: $(a;b)\cdot[a;b]=a\cdot b$.`],
     ["Relatív prímek", R`$a$ és $b$ relatív prímek, ha $(a;b)=1$. Pl. $8$ és $15$. Ha $a\mid n$ és $b\mid n$ és relatív prímek, akkor $ab\mid n$.`],
     ["Oszthatósági szabályok", R`2, 5, 10: az utolsó jegy alapján. 4: az utolsó két jegyből álló szám osztható 4-gyel. 8: az utolsó három jegyből álló szám osztható 8-cal. $10^k$: az utolsó $k$ jegy 0. 3, 9: a számjegyösszeg osztható 3-mal, 9-cel. 6: osztható 2-vel és 3-mal.`],
-    ["Pozitív osztók száma (emelt)", R`Ha $n=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r}$, akkor a pozitív osztók száma $d(n)=(\alpha_1+1)(\alpha_2+1)\cdots(\alpha_r+1)$, mert minden prím kitevője $0$-tól $\alpha_i$-ig választható.`]
+    ["Pozitív osztók száma (emelt)", R`Ha $n=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r}$, akkor a pozitív osztók száma $d(n)=(\alpha_1+1)(\alpha_2+1)\cdots(\alpha_r+1)$, mert minden prím kitevője $0$-tól $\alpha_i$-ig választható.`],
+    ["Végtelen sok prímszám van (emelt)", R`Nincs legnagyobb prímszám: akármilyen véges listát írsz fel a prímekből, van olyan prím, amelyik kimaradt belőle.`]
   ],
-  method: R`<p><strong>Összetett oszthatósági feladat (pl. „bizonyítsd, hogy $6\mid\dots$”):</strong></p><ol>
-<li>Bontsd az osztót relatív prím tényezőkre: $6=2\cdot3$, $12=3\cdot4$, $15=3\cdot5$.</li>
-<li>Mutasd meg külön az oszthatóságot mindegyikkel (gyakran szorzattá alakítással vagy maradékok szerinti esetszétválasztással).</li>
-<li>Szomszédos számok szorzata: két szomszédos között mindig van páros; háromból egyik osztható 3-mal.</li>
-<li>Maradékos esetszétválasztás: $n=3k$, $3k+1$, $3k+2$ – mindegyikre nézd meg a kifejezést.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Lnko és lkkt szöveges feladatban",
       q: R`Két busz egyszerre indul a végállomásról, az egyik 12, a másik 18 percenként. Mennyi idő múlva indulnak legközelebb egyszerre?`,
@@ -1058,7 +1001,7 @@ window.LESSONS.push(
       q: R`Hány pozitív osztója van a 360-nak? Ebből hány páros?`,
       steps: [R`$360=2^3\cdot3^2\cdot5$.`, R`$d(360)=(3+1)(2+1)(1+1)=24$.`, R`Páros osztó: a 2 kitevője 1, 2 vagy 3 (3 lehetőség): $3\cdot3\cdot2=18$.`],
       ans: R`24 osztó, ebből 18 páros.` },
-    { lvl: "emelt", title: "Összetett oszthatóság",
+    { extra: true, lvl: "emelt", title: "Összetett oszthatóság",
       q: R`Bizonyítsd, hogy ha $n$ páratlan, akkor $8\mid n^2-1$.`,
       steps: [R`$n^2-1=(n-1)(n+1)$.`, R`Ha $n$ páratlan, $n-1$ és $n+1$ két szomszédos páros szám.`, R`Két szomszédos páros szám közül az egyik osztható 4-gyel, a másik 2-vel, így szorzatuk osztható $4\cdot2=8$-cal.`],
       ans: R`$(n-1)(n+1)$ két szomszédos páros szám szorzata, ezért osztható 8-cal.` }
@@ -1069,7 +1012,7 @@ window.LESSONS.push(
     R`„Osztható 4-gyel és 6-tal, tehát 24-gyel” – hibás, mert 4 és 6 nem relatív prímek. Ellenpélda: 12.`,
     R`Az osztók számánál elfelejted, hogy a kitevő 0 is lehet, ezért $\alpha+1$ és nem $\alpha$ a tényező.`
   ],
-  check: R`<p>Lnko és lkkt után ellenőrizd: $(a;b)\cdot[a;b]=a\cdot b$. Oszthatósági állításnál próbáld ki 2-3 konkrét számra – ha ott nem jön ki, a bizonyításod biztosan hibás.</p>`,
+  check: R`<p>Oszthatósági állításnál próbáld ki 2-3 konkrét számra – ha ott nem jön ki, a bizonyításod biztosan hibás.</p>`,
   practice: [
     { lvl: 1, q: R`Bontsd prímtényezőkre a 756-ot, és határozd meg $(756;588)$-at és $[756;588]$-at.`,
       hints: [R`$756=2^2\cdot3^3\cdot7$.`, R`$588=2^2\cdot3\cdot7^2$.`],
@@ -1081,7 +1024,7 @@ window.LESSONS.push(
       hints: [R`$12=12=6\cdot2=4\cdot3=3\cdot2\cdot2$ – ezek a lehetséges kitevő+1 felbontások.`, R`A nagyobb kitevő mindig a kisebb prímre kerüljön.`],
       sol: R`Lehetőségek: $p^{11}$: $2^{11}=2048$; $p^5q$: $2^5\cdot3=96$; $p^3q^2$: $2^3\cdot3^2=72$; $p^2qr$: $2^2\cdot3\cdot5=60$. A legkisebb a $60$ ($d(60)=3\cdot2\cdot2=12$ ✓).` }
   ],
-  summary: R`<ul><li>Számelmélet alaptétele: egyértelmű prímtényezős felbontás.</li><li>lnko: közös prímek, kisebb kitevő; lkkt: minden prím, nagyobb kitevő.</li><li>Osztók száma: $(\alpha_1+1)\cdots(\alpha_r+1)$.</li><li>Összetett osztóval: bontsd relatív prím tényezőkre.</li><li>Végtelen sok prím van (indirekt bizonyítás, lásd a Bizonyítási módszerek leckét).</li></ul>`,
+  summary: R`<ul><li>Szöveges feladatban az „egyszerre, legközelebb újra” lkkt-t, a „legnagyobb egyforma részek” lnko-t kér.</li><li>Összetett osztónál relatív prím tényezőkre bontasz, és mindegyikre külön szabályt alkalmazol.</li><li>Végtelen sok prím van: indirekt úton bizonyítod (lásd a Bizonyítási módszerek leckét).</li></ul>`,
   cards: [
     [R`Számelmélet alaptétele`, R`Minden 1-nél nagyobb egész egyértelműen felírható prímek szorzataként (a sorrendtől eltekintve).`],
     [R`Pozitív osztók száma`, R`$n=p_1^{\alpha_1}\cdots p_r^{\alpha_r}$ esetén $(\alpha_1+1)\cdots(\alpha_r+1)$`],
@@ -1100,32 +1043,24 @@ window.LESSONS.push(
   id: "szamrendszerek", topic: "t2", title: "Számrendszerek",
   blurb: R`Helyiértékes írásmód, átváltás 10-es és $n$ alapú ($n\le9$) számrendszerek között, összeadás és kivonás $n$ alapú számrendszerben.`,
   reqs: ["2.2.2-K1","2.2.2-E1"],
-  goal: R`<p>Tudnod kell a számokat <strong>átírni 10-es alapúból $n$ alapú ($n\le9$) számrendszerbe és viszont</strong>, és érteni a helyiértékes írásmódot. Emelt szinten <strong>$n$ alapú számrendszerben összeadni és kivonni</strong> is tudnod kell.</p>`,
+  goal: R`<p>Tudnod kell a számokat <strong>átírni 10-es alapúból $n$ alapú ($n\le9$) számrendszerbe és viszont</strong>, és érteni a helyiértékes írásmódot.</p>`,
   concepts: [
     ["Helyiértékes írásmód", R`Egy számjegy értéke a helyétől függ. $n$ alapú számrendszerben a helyiértékek $n^0, n^1, n^2,\dots$, a számjegyek $0,1,\dots,n-1$. Például $2304_5=2\cdot5^3+3\cdot5^2+0\cdot5+4$.`],
     ["Átváltás 10-esbe", R`Szorozd minden jegyet a helyiértékével, és add össze.`],
     ["Átváltás $n$ alapúba", R`Ismételt maradékos osztás $n$-nel: a maradékok alulról felfelé olvasva adják a számjegyeket. (Vagy: a legnagyobb belefér helyiértéktől lefelé haladva.)`],
     ["Összeadás, kivonás $n$ alapban", R`Úgy, mint írásban 10-esben, de az átvitel $n$-nél történik: ha egy oszlop összege legalább $n$, leírod az $n$-nel csökkentett értéket és 1-et viszel; kivonásnál a kölcsön $n$-et ér.`]
   ],
-  method: R`<p><strong>Átváltás 10-esből $n$ alapúba – maradékos osztással:</strong></p><ol>
-<li>Oszd el a számot $n$-nel, írd fel a hányadost és a maradékot.</li>
-<li>A hányadossal ismételd, amíg 0 nem lesz a hányados.</li>
-<li>A maradékokat <strong>az utolsótól az elsőig</strong> olvasd össze.</li>
-<li>Ellenőrzésként váltsd vissza 10-esbe.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "10-esből 7-esbe",
       q: R`Írd fel a 2026-ot 7-es számrendszerben.`,
       steps: [R`$2026:7=289$, maradék $3$.`, R`$289:7=41$, maradék $2$.`, R`$41:7=5$, maradék $6$.`, R`$5:7=0$, maradék $5$.`, R`Alulról felfelé: $5623_7$. Ellenőrzés: $5\cdot343+6\cdot49+2\cdot7+3=1715+294+14+3=2026$. ✓`],
       ans: R`$2026=5623_7$` },
-    { lvl: "alap", title: "2-esből 10-esbe",
-      q: R`Mennyi $101101_2$ tízes számrendszerben?`,
-      steps: [R`Helyiértékek jobbról: $1,2,4,8,16,32$.`, R`$1\cdot32+0\cdot16+1\cdot8+1\cdot4+0\cdot2+1\cdot1=45$.`],
-      ans: R`$45$` },
     { lvl: "emelt", title: "Összeadás 5-ös számrendszerben",
       q: R`Végezd el 5-ös számrendszerben: $3421_5+1344_5$.`,
       steps: [R`Jobbról: $1+4=5=10_5$: leírok 0-t, viszek 1-et.`, R`$2+4+1=7=12_5$: leírok 2-t, viszek 1-et.`, R`$4+3+1=8=13_5$: leírok 3-at, viszek 1-et.`, R`$3+1+1=5=10_5$: leírok 0-t, viszek 1-et; végül leírom az 1-et.`, R`Eredmény: $10320_5$. Ellenőrzés 10-esben: $486+224=710$ és $10320_5=625+75+10=710$. ✓`],
       ans: R`$10320_5$` },
-    { lvl: "emelt", title: "Kivonás 6-os számrendszerben",
+    { extra: true, lvl: "emelt", title: "Kivonás 6-os számrendszerben",
       q: R`Végezd el: $5203_6-1425_6$.`,
       steps: [R`Egyesek: $3-5$ nem megy, kölcsön ($6$): $9-5=4$.`, R`Hatosok: $0-1$ (kölcsön) $=-1$; újabb kölcsön: $-1+6-2=3$.`, R`Harminchatosok: $2-1=1$, $1-4$ nem megy, kölcsön: $7-4=3$.`, R`Kétszáztizenhatosok: $5-1-1=3$.`, R`Eredmény: $3334_6$. Ellenőrzés: $1155-377=778$, és $3\cdot216+3\cdot36+3\cdot6+4=778$. ✓`],
       ans: R`$3334_6$` }
@@ -1145,7 +1080,7 @@ window.LESSONS.push(
       hints: [R`Legyen az alap $n$; a jegyek miatt $n\ge7$.`, R`$(4n+5)+(3n+6)=n^2+3$.`],
       sol: R`$7n+11=n^2+3$, $n^2-7n-8=0$, $(n-8)(n+1)=0$, $n=8$. Ellenőrzés: $45_8=37$, $36_8=30$, $103_8=67$, és $37+30=67$. ✓` }
   ],
-  summary: R`<ul><li>$n$ alapban a jegyek $0\dots n-1$, a helyiértékek $n$ hatványai.</li><li>Átváltás $n$-be: maradékos osztás, a maradékok alulról felfelé.</li><li>Átváltás 10-esbe: jegy × helyiérték összege.</li><li>Összeadásnál/kivonásnál az átvitel $n$-et ér.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten $n$ alapban összeadni és kivonni is kell: az átvitel és a kölcsön $n$-et ér, nem 10-et.</li><li>Ismeretlen alapnál a helyiértékekből $n$-re egyenletet írsz; $n$ nagyobb a legnagyobb jegynél.</li><li>2-es és 4-es (8-as) alak között a bináris jegyek csoportosításával is válthatsz.</li></ul>`,
   cards: [
     [R`$\overline{a_ka_{k-1}\dots a_0}_n$ értéke`, R`$a_kn^k+a_{k-1}n^{k-1}+\dots+a_1n+a_0$`],
     [R`Átváltás $n$ alapúba`, R`Ismételt osztás $n$-nel; a maradékok fordított sorrendben.`],
@@ -1162,7 +1097,7 @@ window.LESSONS.push(
   id: "szamhalmazok", topic: "t2", title: "Számhalmazok",
   blurb: R`Számhalmazok felépítése, tizedestörtek, $\sqrt2$ irracionalitása, intervallumok, abszolútérték, normálalak, kerekítés, műveleti zártság.`,
   reqs: ["2.3-K1","2.3-E1","2.3-E2","2.3-E3","2.4-K1","2.4-K2","2.4-K3","2.4-K4","2.4-K5","2.4-K6","2.4-E1"],
-  goal: R`<p>Ez a lecke a számfogalom alapjait rendszerezi. Tudnod kell definiálni a racionális és irracionális számokat és kapcsolatukat a tizedestörtekkel, ismerni a valós számkör felépítését, a számegyenest, az intervallumokat, az abszolútértéket, a normálalakot és a kerekítést. Emelt szinten: eldönteni, hogy $\sqrt n$ irracionális-e, <strong>bizonyítani, hogy $\sqrt2$ irracionális</strong>, végtelen szakaszos tizedestörtet közönséges törtté alakítani, és tudni, mit jelent a <strong>műveletekre zárt</strong> számhalmaz.</p>`,
+  goal: R`<p>Tudnod kell definiálni a racionális és irracionális számokat és kapcsolatukat a tizedestörtekkel, ismerni a valós számkör felépítését, a számegyenest, az intervallumokat, az abszolútértéket, a normálalakot és a kerekítést. Emelt szinten: eldönteni, hogy $\sqrt n$ irracionális-e és tudni, mit jelent a <strong>műveletekre zárt</strong> számhalmaz.</p>`,
   concepts: [
     ["Számhalmazok", R`$\mathbb{N}$ természetes számok ($0,1,2,\dots$), $\mathbb{Z}$ egészek, $\mathbb{Q}$ racionálisak, $\mathbb{Q}^*$ irracionálisak, $\mathbb{R}$ valósak. $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$ és $\mathbb{R}=\mathbb{Q}\cup\mathbb{Q}^*$, $\mathbb{Q}\cap\mathbb{Q}^*=\emptyset$.`],
     ["Racionális szám", R`Felírható $\dfrac pq$ alakban, ahol $p\in\mathbb{Z}$, $q\in\mathbb{Z}\setminus\{0\}$. Tizedestört alakja véges vagy végtelen szakaszos.`],
@@ -1173,13 +1108,9 @@ window.LESSONS.push(
     ["Abszolútérték", R`$|a|=a$, ha $a\ge0$, és $|a|=-a$, ha $a<0$. Szemléletesen: a szám távolsága a 0-tól a számegyenesen; $|a-b|$ az $a$ és $b$ távolsága.`],
     ["Normálalak", R`$a\cdot10^k$, ahol $1\le|a|<10$ és $k\in\mathbb{Z}$. Pl. $0{,}000\,345=3{,}45\cdot10^{-4}$.`]
   ],
-  method: R`<p><strong>Végtelen szakaszos tizedestört átírása közönséges törtté (emelt):</strong></p><ol>
-<li>Legyen $x$ a szám. Szorozd meg 10 olyan hatványával, hogy a tizedesvessző a szakasz elé kerüljön.</li>
-<li>Szorozd meg 10 olyan hatványával is, hogy a vessző egy szakasszal arrébb kerüljön.</li>
-<li>Vond ki a kettőt egymásból: a végtelen „farok” kiesik.</li>
-<li>Oszd el, és egyszerűsítsd a törtet.</li></ol>`,
+  method: "",
   examples: [
-    { lvl: "emelt", title: "Szakaszos tizedestört",
+    { extra: true, lvl: "emelt", title: "Szakaszos tizedestört",
       q: R`Írd fel közönséges tört alakban: $0{,}1\dot{6}$ (azaz $0{,}1666\dots$) és $2{,}\dot3\dot6$ (azaz $2{,}3636\dots$).`,
       steps: [R`$x=0{,}1666\dots$; $10x=1{,}666\dots$; $100x=16{,}666\dots$`, R`$100x-10x=15$, $x=\dfrac{15}{90}=\dfrac16$.`, R`$y=2{,}3636\dots$; $100y=236{,}3636\dots$; $100y-y=234$, $y=\dfrac{234}{99}=\dfrac{26}{11}$.`, R`Ellenőrzés: $26:11=2{,}3636\dots$ ✓`],
       ans: R`$\dfrac16$ és $\dfrac{26}{11}$.` },
@@ -1191,7 +1122,7 @@ window.LESSONS.push(
       q: R`Ábrázold a számegyenesen és add meg intervallummal: $\{x\in\mathbb{R}\mid |x-3|\le2\}$.`,
       steps: [R`$|x-3|$ az $x$ távolsága a 3-tól.`, R`A 3-tól legfeljebb 2 távolságra lévő számok: $1\le x\le5$.`],
       ans: R`$[1;5]$` },
-    { lvl: "alap", title: "Normálalak és kerekítés",
+    { extra: true, lvl: "alap", title: "Normálalak és kerekítés",
       q: R`A Föld tömege kb. $5{,}97\cdot10^{24}$ kg, a Holdé $7{,}35\cdot10^{22}$ kg. Hányszorosa a Föld tömege a Holdénak? Az eredményt egészre kerekítsd.`,
       steps: [R`$\dfrac{5{,}97\cdot10^{24}}{7{,}35\cdot10^{22}}=\dfrac{5{,}97}{7{,}35}\cdot10^2\approx0{,}8122\cdot100=81{,}22$.`, R`Egészre kerekítve: 81.`],
       ans: R`Kb. 81-szerese.` }
@@ -1215,7 +1146,7 @@ window.LESSONS.push(
       hints: [R`Ugyanúgy, mint $\sqrt2$-nél: $3q^2=p^2$, tehát $3\mid p$.`, R`Ha $1+\sqrt3=r$ racionális lenne, akkor $\sqrt3=r-1$ is racionális lenne.`],
       sol: R`Tegyük fel, $\sqrt3=\frac pq$ egyszerűsíthetetlen. $3q^2=p^2$, így $3\mid p^2$, és mivel 3 prím, $3\mid p$: $p=3k$. Ekkor $3q^2=9k^2$, $q^2=3k^2$, így $3\mid q$. Ellentmondás. Ha $1+\sqrt3=r\in\mathbb{Q}$ lenne, akkor $\sqrt3=r-1\in\mathbb{Q}$ (mert $\mathbb{Q}$ zárt a kivonásra) – ellentmondás. Tehát $1+\sqrt3$ irracionális.` }
   ],
-  summary: R`<ul><li>$\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$, $\mathbb{R}=\mathbb{Q}\cup\mathbb{Q}^*$.</li><li>Racionális ⇔ véges vagy végtelen szakaszos tizedestört.</li><li>$\sqrt n$ ($n\in\mathbb{N}$) racionális ⇔ $n$ négyzetszám.</li><li>$|a|$ a 0-tól mért távolság; $|a-b|$ két szám távolsága.</li><li>$\mathbb{Q}$ zárt a négy alapműveletre, $\mathbb{Q}^*$ egyikre sem.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten bizonyítanod kell, hogy $\sqrt2$ irracionális, és szakaszos tizedestörtet közönséges törtté kell alakítanod.</li><li>Halmazba sorolás előtt egyszerűsíts, és a legszűkebb halmazt add meg.</li><li>Abszolútértékes feltételt távolságként olvass, és ábrázold számegyenesen.</li><li>Nagyon nagy vagy kicsi számokkal normálalakban számolj.</li></ul>`,
   cards: [
     [R`Racionális szám definíciója`, R`$\frac pq$ alakban felírható, $p\in\mathbb{Z}$, $q\in\mathbb{Z}\setminus\{0\}$.`],
     [R`Abszolútérték definíciója`, R`$|a|=a$, ha $a\ge0$; $|a|=-a$, ha $a<0$.`],
@@ -1245,12 +1176,7 @@ window.LESSONS.push(
     ["Gyökvonás azonosságai (emelt)", R`Nemnegatív $a,b$ esetén: $\sqrt[n]{ab}=\sqrt[n]a\sqrt[n]b$; $\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}$ ($b>0$); $(\sqrt[n]a)^k=\sqrt[n]{a^k}$; $\sqrt[k]{\sqrt[n]a}=\sqrt[nk]a$; $\sqrt[n]{a^m}=\sqrt[nk]{a^{mk}}$.`],
     ["Irracionális kitevő (emelt)", R`$2^{\sqrt2}$ értelmezése: $\sqrt2$-t racionális számokkal közelítjük alulról és felülről ($1{,}4<\sqrt2<1{,}5$; $1{,}41<\sqrt2<1{,}42$…), és $2^{\sqrt2}$ az a szám, amely a $2^{1{,}4},2^{1{,}41},\dots$ és a $2^{1{,}5},2^{1{,}42},\dots$ közé esik. ($a>0$ esetén értelmezzük.)`]
   ],
-  method: R`<p><strong>Hatványos kifejezés egyszerűsítése:</strong></p><ol>
-<li>Írj minden gyököt törtkitevős hatvánnyá: $\sqrt[3]{x^2}=x^{2/3}$.</li>
-<li>Bontsd a számokat prímhatványokra: $8=2^3$, $\frac1{27}=3^{-3}$.</li>
-<li>Alkalmazd az azonosságokat azonos alapú hatványokra.</li>
-<li>A végén írd vissza a kért alakba (gyök vagy pozitív kitevő).</li></ol>
-<p><strong>Azonosság bizonyítása pozitív egész kitevőre</strong> (pl. $a^n a^m=a^{n+m}$): írd ki a definíció szerint a tényezőket: $n$ darab $a$ szorozva $m$ darab $a$-val – a szorzás asszociativitása miatt ez $n+m$ darab $a$ szorzata.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Törtkitevő",
       q: R`Számítsd ki: $8^{\frac23}$, $27^{-\frac23}$, $\left(\frac{16}{81}\right)^{-\frac34}$.`,
@@ -1260,11 +1186,11 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy $a^n\cdot a^m=a^{n+m}$ akkor is igaz, ha $n>0$ és $m<0$ egészek ($a\ne0$).`,
       steps: [R`Legyen $m=-k$, $k>0$. Ekkor $a^n\cdot a^{-k}=\dfrac{a^n}{a^k}$ (a negatív kitevő definíciója szerint).`, R`Ha $n>k$: a törtből $k$ tényezővel egyszerűsítve $a^{n-k}=a^{n+m}$.`, R`Ha $n=k$: $\frac{a^n}{a^n}=1=a^0=a^{n+m}$.`, R`Ha $n<k$: egyszerűsítés után $\dfrac1{a^{k-n}}=a^{-(k-n)}=a^{n-k}=a^{n+m}$.`],
       ans: R`Mindhárom esetben $a^{n+m}$ adódik.` },
-    { lvl: "emelt", title: "Négyzetgyök azonosságának bizonyítása",
+    { extra: true, lvl: "emelt", title: "Négyzetgyök azonosságának bizonyítása",
       q: R`Bizonyítsd, hogy $a,b\ge0$ esetén $\sqrt{ab}=\sqrt a\cdot\sqrt b$.`,
       steps: [R`$\sqrt a\cdot\sqrt b\ge0$, mert két nemnegatív szám szorzata.`, R`$\left(\sqrt a\cdot\sqrt b\right)^2=(\sqrt a)^2(\sqrt b)^2=ab$ (a $(xy)^2=x^2y^2$ azonosság miatt).`, R`Tehát $\sqrt a\sqrt b$ olyan nemnegatív szám, amelynek a négyzete $ab$ – a definíció szerint ez épp $\sqrt{ab}$.`],
       ans: R`A négyzetgyök definíciója szerint igazoltuk.` },
-    { lvl: "emelt", title: "Gyökös kifejezés egyszerűsítése",
+    { extra: true, lvl: "emelt", title: "Gyökös kifejezés egyszerűsítése",
       q: R`Hozd egyszerűbb alakra ($x>0$): $\dfrac{\sqrt[3]{x^2}\cdot\sqrt x}{\sqrt[6]{x}}$.`,
       steps: [R`Törtkitevőkkel: $\dfrac{x^{2/3}\cdot x^{1/2}}{x^{1/6}}$.`, R`Kitevők: $\frac23+\frac12-\frac16=\frac46+\frac36-\frac16=1$.`],
       ans: R`$x$` }
@@ -1291,7 +1217,7 @@ window.LESSONS.push(
       hints: [R`Emeld mindkettőt olyan hatványra, hogy egész számok jöjjenek ki: a 6. hatványra.`],
       sol: R`$(\sqrt[3]3)^6=3^2=9$, $(\sqrt2)^6=2^3=8$. Mivel mindkettő pozitív és a hatodik hatványozás pozitív számokon szigorúan növekvő, $\sqrt[3]3>\sqrt2$.` }
   ],
-  summary: R`<ul><li>Permanencia elv: $a^0=1$, $a^{-n}=\frac1{a^n}$, $a^{p/q}=\sqrt[q]{a^p}$ – így maradnak érvényben az azonosságok.</li><li>Az azonosságok szorzatra, hányadosra, hatványra szólnak, összegre nem.</li><li>$\sqrt{a^2}=|a|$.</li><li>Gyökös kifejezést törtkitevővel könnyebb egyszerűsíteni.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a permanencia elvvel indokolod, mit jelent a nulla, a negatív és a törtkitevő.</li><li>Az azonosságokat pozitív egész kitevőre a definícióból, egész kitevőre esetszétválasztással bizonyítod (5. tétel).</li><li>Gyökös kifejezést törtkitevős alakban egyszerűsíts, a végén írd vissza a kért alakba.</li></ul>`,
   cards: [
     [R`$a^0$, $a^{-n}$, $a^{p/q}$`, R`$1$; $\dfrac1{a^n}$; $\sqrt[q]{a^p}$ ($a>0$)`],
     [R`Hatványozás azonosságai`, R`$a^na^m=a^{n+m}$, $\frac{a^n}{a^m}=a^{n-m}$, $(a^n)^m=a^{nm}$, $(ab)^n=a^nb^n$`],
@@ -1310,7 +1236,7 @@ window.LESSONS.push(
   id: "logaritmus", topic: "t2", title: "Logaritmus",
   blurb: "A logaritmus definíciója, számolás 10-es alapú logaritmussal, a szorzat, hányados, hatvány logaritmusa, áttérés más alapra – bizonyításokkal.",
   reqs: ["2.5-K6","2.5-K7","2.5-E6","2.5-E7"],
-  goal: R`<p>Tudnod kell <strong>definiálni a logaritmust</strong> és használni feladatokban, és bármilyen alapú logaritmust kiszámolni a 10-es alapú (lg) segítségével. Emelt szinten <strong>ismerned, bizonyítanod és alkalmaznod</strong> kell a szorzat, hányados és hatvány logaritmusára vonatkozó azonosságokat és a <strong>más alapra való áttérés</strong> szabályát. A szóbelin a 6. tétel.</p>`,
+  goal: R`<p>Tudnod kell <strong>definiálni a logaritmust</strong> és használni feladatokban, és bármilyen alapú logaritmust kiszámolni a 10-es alapú (lg) segítségével. Emelt szinten <strong>ismerned, bizonyítanod és alkalmaznod</strong> kell a szorzat, hányados és hatvány logaritmusára vonatkozó azonosságokat és a <strong>más alapra való áttérés</strong> szabályát.</p>`,
   concepts: [
     ["Definíció", R`Legyen $a>0$, $a\ne1$, $b>0$. $\log_ab$ az a kitevő, amelyre $a$-t emelve $b$-t kapunk: $a^{\log_ab}=b$.`],
     ["Jelölések", R`$\lg b=\log_{10}b$ (tízes alapú), $\ln b=\log_eb$ (természetes alapú, $e\approx2{,}718$).`],
@@ -1318,18 +1244,13 @@ window.LESSONS.push(
     ["Áttérés más alapra (emelt)", R`$\log_ab=\dfrac{\log_cb}{\log_ca}$ ($c>0$, $c\ne1$). Speciálisan: $\log_ab=\dfrac{\lg b}{\lg a}$ – így számolsz számológéppel.`],
     ["Speciális értékek", R`$\log_a1=0$, $\log_aa=1$, $\log_aa^k=k$.`]
   ],
-  method: R`<p><strong>Azonosság bizonyításának mintája (szorzat logaritmusa):</strong></p><ol>
-<li>A definíció szerint $x=a^{\log_ax}$ és $y=a^{\log_ay}$.</li>
-<li>Szorozva: $xy=a^{\log_ax}\cdot a^{\log_ay}=a^{\log_ax+\log_ay}$ (hatványozás azonossága).</li>
-<li>Másrészt $xy=a^{\log_a(xy)}$.</li>
-<li>Az $a^t$ függvény kölcsönösen egyértelmű (szigorúan monoton), ezért a kitevők egyenlők: $\log_a(xy)=\log_ax+\log_ay$.</li></ol>
-<p>Ugyanígy bizonyítod a hányadosra; a hatványnál $x^k=\left(a^{\log_ax}\right)^k=a^{k\log_ax}$. Az áttérésnél: $b=a^{\log_ab}$, vedd mindkét oldal $c$ alapú logaritmusát: $\log_cb=\log_ab\cdot\log_ca$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Definíció alkalmazása",
       q: R`Számítsd ki: $\log_2 32$, $\log_3\dfrac19$, $\log_{\frac12}8$, $\lg0{,}001$.`,
       steps: [R`$2^5=32$, tehát $\log_232=5$.`, R`$3^{-2}=\frac19$, tehát $-2$.`, R`$\left(\frac12\right)^{-3}=8$, tehát $-3$.`, R`$10^{-3}=0{,}001$, tehát $-3$.`],
       ans: R`$5$, $-2$, $-3$, $-3$.` },
-    { lvl: "alap", title: "Számológéppel",
+    { extra: true, lvl: "alap", title: "Számológéppel",
       q: R`Számítsd ki $\log_2 12$ értékét négy tizedesjegyre.`,
       steps: [R`$\log_212=\dfrac{\lg12}{\lg2}\approx\dfrac{1{,}07918}{0{,}30103}\approx3{,}5850$.`, R`Ellenőrzés: $2^{3{,}585}\approx12{,}0$. ✓`],
       ans: R`$\approx3{,}5850$` },
@@ -1344,7 +1265,7 @@ window.LESSONS.push(
     R`$\log_ax^2=2\log_ax$ csak $x>0$-ra igaz; ha $x$ negatív is lehet, $2\log_a|x|$.`,
     R`Az értelmezési feltételek kihagyása: alap pozitív és nem 1, argumentum pozitív.`
   ],
-  check: R`<p>Hatványozással ellenőrizz: ha $\log_ab=c$, akkor $a^c$-nek $b$-t kell adnia. Számológéppel is kiszámolhatod a kifejezés két oldalát.</p>`,
+  check: R`<p>Számológéppel is kiszámolhatod a kifejezés két oldalát.</p>`,
   practice: [
     { lvl: 1, q: R`Mennyi $\log_5125$, $\log_7 1$, $\log_4 2$, $\lg\sqrt{10}$?`, hints: [R`Írd fel a számot az alap hatványaként.`],
       sol: R`$3$; $0$; $\frac12$ (mert $4^{1/2}=2$); $\frac12$.` },
@@ -1355,7 +1276,7 @@ window.LESSONS.push(
       hints: [R`Térj át 10-es alapra mindkét tényezőben.`, R`A szorzatban minden lg egyszer a számlálóban, egyszer a nevezőben szerepel – kivéve az elsőt és az utolsót.`],
       sol: R`$\log_ab\cdot\log_ba=\frac{\lg b}{\lg a}\cdot\frac{\lg a}{\lg b}=1$. A szorzat: $\frac{\lg3}{\lg2}\cdot\frac{\lg4}{\lg3}\cdots\frac{\lg32}{\lg31}=\frac{\lg32}{\lg2}=\log_232=5$.` }
   ],
-  summary: R`<ul><li>$\log_ab=c\iff a^c=b$ ($a>0$, $a\ne1$, $b>0$).</li><li>Szorzat → összeg, hányados → különbség, hatvány → szorzó.</li><li>Áttérés: $\log_ab=\frac{\lg b}{\lg a}$.</li><li>A bizonyítások a hatványozás azonosságaira és az exponenciális függvény kölcsönös egyértelműségére épülnek.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten az azonosságokat és az áttérést bizonyítani is kell: mind a hatványozás azonosságaiból és az exponenciális függvény kölcsönös egyértelműségéből következik.</li><li>Logaritmusok összegét, különbségét és szorzóját csak azonos alapnál vonhatod össze; különböző alapnál előbb térj át.</li><li>Minden logaritmusnál előbb írd fel a feltételeket, a végén hatványozással ellenőrizz.</li></ul>`,
   cards: [
     [R`A logaritmus definíciója`, R`$a^{\log_ab}=b$ ($a>0$, $a\neq1$, $b>0$)`],
     [R`Szorzat logaritmusa`, R`$\log_a(xy)=\log_ax+\log_ay$`],
@@ -1374,7 +1295,7 @@ window.LESSONS.push(
   id: "algebrai-kifejezesek", topic: "t2", title: "Algebrai kifejezések",
   blurb: "Polinom foka, rendezett alak, kiemelés, nevezetes azonosságok, $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítása, algebrai törtek.",
   reqs: ["2.6-E1","2.6.1-K1","2.6.1-K2","2.6.1-E1"],
-  goal: R`<p>Az algebrai átalakítások minden egyenletnél, függvényvizsgálatnál előkerülnek. Tudnod kell alkalmazni az <strong>$(a+b)^2$, $(a-b)^2$, $a^2-b^2$</strong> kifejtését és szorzattá alakítását, algebrai kifejezéseket egyszerűsíteni (összevonás, szorzás, osztás, kiemelés). Emelt szinten: a <strong>polinom fokszáma és rendezett alakja</strong>, valamint az <strong>$a^n-b^n$ és $a^{2n+1}+b^{2n+1}$</strong> szorzattá alakítása.</p>`,
+  goal: R`<p>Tudnod kell alkalmazni az <strong>$(a+b)^2$, $(a-b)^2$, $a^2-b^2$</strong> kifejtését és szorzattá alakítását, algebrai kifejezéseket egyszerűsíteni (összevonás, szorzás, osztás, kiemelés).</p>`,
   concepts: [
     ["Polinom (emelt)", R`$p(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0$, ahol $a_n\ne0$. A polinom foka $n$. Fokszám szerint (csökkenő hatványok szerint) rendezett alak: a fenti sorrend.`],
     ["Nevezetes azonosságok", R`$(a+b)^2=a^2+2ab+b^2$; $(a-b)^2=a^2-2ab+b^2$; $a^2-b^2=(a-b)(a+b)$.`],
@@ -1383,18 +1304,13 @@ window.LESSONS.push(
     ["$a^{2n+1}+b^{2n+1}$ (emelt)", R`Páratlan kitevőre: $a^{2n+1}+b^{2n+1}=(a+b)(a^{2n}-a^{2n-1}b+\dots-ab^{2n-1}+b^{2n})$ (váltakozó előjellel). Páros kitevőnél $a+b$ nem emelhető ki; $a^2+b^2$ valós együtthatókkal nem bontható szorzattá.`],
     ["Algebrai tört", R`Egyszerűsíteni csak szorzattá alakítás után, közös <em>tényezővel</em> lehet. Kikötés: a nevező nem lehet 0.`]
   ],
-  method: R`<p><strong>Szorzattá alakítás sorrendje – ezt érdemes mindig így végiggondolnod:</strong></p><ol>
-<li><strong>Kiemelés:</strong> van-e közös tényező? $6x^3-9x^2=3x^2(2x-3)$.</li>
-<li><strong>Nevezetes azonosság:</strong> két tag → $a^2-b^2$, $a^3\pm b^3$; három tag → teljes négyzet?</li>
-<li><strong>Csoportosítás:</strong> négy tagnál párosíts: $ax+ay+bx+by=(a+b)(x+y)$.</li>
-<li><strong>Másodfokú tag:</strong> gyöktényezős alak a megoldóképletből.</li>
-<li>Ellenőrzés: szorozd vissza.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Algebrai tört egyszerűsítése",
       q: R`Egyszerűsítsd: $\dfrac{x^2-9}{x^2+6x+9}$.`,
       steps: [R`Számláló: $(x-3)(x+3)$; nevező: $(x+3)^2$.`, R`Kikötés: $x\neq-3$.`, R`Egyszerűsítés $(x+3)$-mal: $\dfrac{x-3}{x+3}$.`],
       ans: R`$\dfrac{x-3}{x+3}$, ha $x\ne-3$.` },
-    { lvl: "alap", title: "Műveletek algebrai törtekkel",
+    { extra: true, lvl: "alap", title: "Műveletek algebrai törtekkel",
       q: R`Végezd el: $\dfrac{2}{x-1}-\dfrac{x+3}{x^2-1}$.`,
       steps: [R`$x^2-1=(x-1)(x+1)$, ez a közös nevező. Kikötés: $x\ne\pm1$.`, R`$\dfrac{2(x+1)-(x+3)}{(x-1)(x+1)}=\dfrac{x-1}{(x-1)(x+1)}$.`, R`Egyszerűsítve: $\dfrac1{x+1}$.`],
       ans: R`$\dfrac1{x+1}$, ha $x\ne\pm1$.` },
@@ -1402,7 +1318,7 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy $7^{10}-1$ osztható 6-tal és 8-cal is.`,
       steps: [R`$a^n-b^n$ mindig osztható $a-b$-vel: $7^{10}-1^{10}$ osztható $7-1=6$-tal.`, R`Másrészt $7^{10}-1=(7^2)^5-1=49^5-1$, ami osztható $49-1=48$-cal, tehát 8-cal is.`],
       ans: R`$7-1=6$ és $49-1=48$ osztója a kifejezésnek.` },
-    { lvl: "emelt", title: "$a^5+b^5$",
+    { extra: true, lvl: "emelt", title: "$a^5+b^5$",
       q: R`Alakítsd szorzattá: $x^5+32$.`,
       steps: [R`$32=2^5$, tehát $x^5+2^5$, páratlan kitevő.`, R`$x^5+2^5=(x+2)(x^4-2x^3+4x^2-8x+16)$.`, R`Ellenőrzés $x=1$-re: $33=3\cdot(1-2+4-8+16)=3\cdot11$. ✓`],
       ans: R`$(x+2)(x^4-2x^3+4x^2-8x+16)$` }
@@ -1423,7 +1339,7 @@ window.LESSONS.push(
       hints: [R`$n^5-n=n(n^4-1)=n(n-1)(n+1)(n^2+1)$.`, R`2-vel és 3-mal osztható a három szomszédos szám szorzata miatt. 5-tel: vizsgáld a maradékokat.`],
       sol: R`$n^5-n=(n-1)n(n+1)(n^2+1)$. Három szomszédos szám szorzata osztható 2-vel és 3-mal. 5-tel: ha $n$ maradéka 0, 1 vagy 4, akkor $n$, $n-1$ vagy $n+1$ osztható 5-tel; ha 2 vagy 3, akkor $n^2+1$ maradéka $4+1=5$ ill. $9+1=10$, osztható 5-tel. Mivel 2, 3, 5 páronként relatív prímek, $30\mid n^5-n$.` }
   ],
-  summary: R`<ul><li>Szorzattá alakítás: kiemelés → nevezetes azonosság → csoportosítás.</li><li>$a^n-b^n$ mindig osztható $(a-b)$-vel; páratlan $n$-re $a^n+b^n$ osztható $(a+b)$-vel.</li><li>Törtet csak közös tényezővel egyszerűsíts, és írd ki a kikötést.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a polinom fokát és rendezett alakját, valamint $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítását kell ismerned.</li><li>Szorzattá alakításnál a kiemeléssel kezdj, utána keress nevezetes azonosságot, négy tagnál csoportosíts.</li><li>Algebrai törtnél a kikötést az eredeti nevezőből írd fel, és vidd végig a válaszig.</li></ul>`,
   cards: [
     [R`$(a\pm b)^2$`, R`$a^2\pm2ab+b^2$`],
     [R`$a^2-b^2$`, R`$(a-b)(a+b)$`],
@@ -1463,23 +1379,17 @@ window.LESSONS.push(
     ["Új ismeretlen", R`Ismétlődő kifejezést új betűvel helyettesítünk: $4^x-3\cdot2^x-4=0$ esetén $t=2^x$.`],
     ["ÉK-vizsgálat", R`Ha egy kifejezés nem vehet fel bizonyos értékeket (pl. $\sqrt{\ }\ge0$, $x^2\ge0$, $|\sin x|\le1$), abból sokszor azonnal kiderül, hogy nincs megoldás, vagy hol lehet.`]
   ],
-  method: R`<p><strong>Általános menet bármilyen egyenletnél:</strong></p><ol>
-<li>Írd fel az alaphalmazt és az <strong>értelmezési tartományt</strong> (kikötések).</li>
-<li>Nézd meg, segít-e ÉK-vizsgálat (pl. két nemnegatív tag összege 0).</li>
-<li>Válassz módszert: szorzattá alakítás ($ab=0\iff a=0$ vagy $b=0$), új ismeretlen, mérlegelv.</li>
-<li>Jegyezd fel, ha következmény-átalakítást végeztél (négyzetre emelés stb.).</li>
-<li><strong>Ellenőrizz</strong>: a kapott gyökök benne vannak-e az ÉT-ben, és behelyettesítve igaz-e az eredeti egyenlet.</li>
-<li>Szöveges feladatnál: a megoldás értelmes-e (pozitív, egész stb.), és szöveges választ adj.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Hamis gyök kizárása",
       q: R`Oldd meg a valós számok halmazán: $\dfrac{x^2}{x-1}=\dfrac1{x-1}$.`,
       steps: [R`ÉT: $x\ne1$.`, R`Szorozzunk $(x-1)$-gyel (következmény-átalakítás): $x^2=1$, tehát $x=1$ vagy $x=-1$.`, R`$x=1$ nincs az ÉT-ben – hamis gyök.`, R`Ellenőrzés $x=-1$: $\frac1{-2}=\frac1{-2}$. ✓`],
       ans: R`$x=-1$` },
-    { lvl: "alap", title: "Szöveges feladat egyenletrendszerrel",
+    { extra: true, lvl: "alap", title: "Szöveges feladat egyenletrendszerrel",
       q: R`Egy mozijegy felnőttnek 2400 Ft, diáknak 1600 Ft. Egy csoport 25 jegyet vett 44 000 Ft-ért. Hány diákjegyet vettek?`,
       steps: [R`Legyen $f$ a felnőtt-, $d$ a diákjegyek száma; $f,d\in\mathbb{N}$.`, R`$f+d=25$ és $2400f+1600d=44\,000$.`, R`Első egyenletből $f=25-d$; behelyettesítve: $60\,000-2400d+1600d=44\,000$, $800d=16\,000$, $d=20$.`, R`$f=5$. Ellenőrzés: $5\cdot2400+20\cdot1600=12\,000+32\,000=44\,000$. ✓ Mindkettő természetes szám, tehát a megoldás értelmes.`],
       ans: R`20 diákjegyet vettek.` },
-    { lvl: "emelt", title: "ÉT-vizsgálat",
+    { extra: true, lvl: "emelt", title: "ÉT-vizsgálat",
       q: R`Oldd meg: $\sqrt{x-5}+\sqrt{3-x}=2$.`,
       steps: [R`ÉT: $x-5\ge0$ és $3-x\ge0$, azaz $x\ge5$ és $x\le3$.`, R`A két feltétel egyszerre nem teljesülhet: az ÉT üres.`],
       ans: R`Nincs megoldás.` },
@@ -1494,7 +1404,7 @@ window.LESSONS.push(
     R`Szöveges feladatnál negatív vagy tört megoldást elfogadsz, pedig darabszámról van szó.`,
     R`Az ÉT-t a végén próbálod kitalálni – írd fel az elején!`
   ],
-  check: R`<p>Helyettesíts vissza minden kapott értéket <strong>az eredeti egyenletbe</strong> (nem egy átalakított alakba). Az érettségin a javítókulcs pontot ad az ellenőrzésre vagy az ekvivalenciára való hivatkozásra.</p>`,
+  check: R`<p>Helyettesíts vissza minden kapott értéket <strong>az eredeti egyenletbe</strong> (nem egy átalakított alakba).</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^2=5x$.`, hints: [R`Ne ossz $x$-szel, emeld ki!`], sol: R`$x(x-5)=0$, így $x=0$ vagy $x=5$.` },
     { lvl: 2, q: R`Egy kétjegyű szám jegyeinek összege 11. Ha a jegyeket felcseréljük, 27-tel nagyobb számot kapunk. Melyik ez a szám?`,
@@ -1530,12 +1440,7 @@ window.LESSONS.push(
     ["Grafikus megoldás", R`Mindkét egyenlet egy-egy egyenes; a megoldás a metszéspont. Párhuzamos egyenesek → nincs megoldás; egybeesők → végtelen sok.`],
     ["Paraméter (emelt)", R`Olyan betű, amely rögzített, de ismeretlen szám. A megoldást a paraméter minden lehetséges értékére meg kell adni – ez esetszétválasztást jelent.`]
   ],
-  method: R`<p><strong>Paraméteres elsőfokú egyenlet:</strong></p><ol>
-<li>Rendezd $A(p)\cdot x=B(p)$ alakra, ahol $p$ a paraméter.</li>
-<li>Ha $A(p)\ne0$: $x=\frac{B(p)}{A(p)}$, egyértelmű megoldás.</li>
-<li>Ha $A(p)=0$: nézd meg $B(p)$-t – ha 0, minden $x$ megoldás, ha nem, nincs megoldás.</li>
-<li>Foglald össze az eseteket.</li></ol>
-<p><strong>Háromismeretlenes rendszer:</strong> két egyenletpárból ugyanazt az ismeretlent eltünteted, így kétismeretlenes rendszert kapsz; megoldod, majd visszahelyettesítesz.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kétismeretlenes rendszer",
       q: R`Oldd meg: $3x+2y=16$, $\ 5x-4y=1$.`,
@@ -1545,7 +1450,7 @@ window.LESSONS.push(
       q: R`Oldd meg az $a$ valós paraméter minden értékére: $a^2x-a=x+1$.`,
       steps: [R`Rendezés: $(a^2-1)x=a+1$.`, R`Ha $a\ne\pm1$: $x=\dfrac{a+1}{(a-1)(a+1)}=\dfrac1{a-1}$.`, R`Ha $a=1$: $0\cdot x=2$, nincs megoldás.`, R`Ha $a=-1$: $0\cdot x=0$, minden valós szám megoldás.`],
       ans: R`$a\ne\pm1$: $x=\frac1{a-1}$; $a=1$: nincs megoldás; $a=-1$: minden $x\in\mathbb{R}$.` },
-    { lvl: "emelt", title: "Háromismeretlenes rendszer",
+    { extra: true, lvl: "emelt", title: "Háromismeretlenes rendszer",
       q: R`Oldd meg: $x+y+z=6$, $\ 2x-y+z=3$, $\ x+2y-z=2$.`,
       steps: [R`Első + harmadik: $2x+3y=8$ ($z$ kiesett).`, R`Második + harmadik: $3x+y=5$ ($z$ kiesett).`, R`$y=5-3x$, behelyettesítve: $2x+15-9x=8$, $x=1$, $y=2$.`, R`Az elsőből $z=6-1-2=3$.`, R`Ellenőrzés: $2-2+3=3$ ✓, $1+4-3=2$ ✓.`],
       ans: R`$x=1$, $y=2$, $z=3$` }
@@ -1555,7 +1460,7 @@ window.LESSONS.push(
     R`Az egyenlő együtthatók módszerénél csak az egyik oldalt szorzod meg.`,
     R`Háromismeretlenes rendszernél két különböző ismeretlent ejtesz ki a két párban – akkor nem kapsz kétismeretlenes rendszert.`
   ],
-  check: R`<p>Helyettesíts vissza minden eredeti egyenletbe – rendszernél mindegyikbe, nem csak abba, amelyikből visszaszámoltál. Paraméteresnél próbálj ki egy konkrét paraméterértéket.</p>`,
+  check: R`<p>Paraméteresnél próbálj ki egy konkrét paraméterértéket.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $\dfrac{x-1}3-\dfrac{x+2}4=1$.`, hints: [R`Szorozz 12-vel.`],
       sol: R`$4(x-1)-3(x+2)=12$, $4x-4-3x-6=12$, $x=22$. Ellenőrzés: $7-6=1$. ✓` },
@@ -1566,7 +1471,7 @@ window.LESSONS.push(
       hints: [R`$x+y+z=30$, $2x=y+z+5$, $z=x-3$.`, R`Az első két egyenletből: $2x=30-x+5$.`],
       sol: R`$y+z=30-x$, így $2x=35-x$, $x=\frac{35}3$. $z=\frac{26}3$, $y=30-\frac{35}3-\frac{26}3=\frac{29}3$. Ellenőrzés: $2x=\frac{70}3$, $y+z+5=\frac{55}3+5=\frac{70}3$. ✓` }
   ],
-  summary: R`<ul><li>$ax=b$: $a\ne0$ → egy megoldás; $a=0$: $b=0$ → végtelen sok, $b\ne0$ → nincs.</li><li>Rendszer: behelyettesítés vagy egyenlő együtthatók; grafikusan egyenesek metszéspontja.</li><li>Paraméternél minden esetet külön vizsgálj.</li></ul>`,
+  summary: R`<ul><li>Rendszernél behelyettesítéssel vagy egyenlő együtthatókkal ejts ki egy ismeretlent; grafikusan a megoldás az egyenesek metszéspontja.</li><li>Háromismeretlenes rendszert két kiejtéssel vezetsz vissza kétismeretlenesre.</li><li>Paraméternél minden esetet külön vizsgálj.</li></ul>`,
   cards: [
     [R`$ax=b$ megoldásai`, R`$a\ne0$: $x=\frac ba$. $a=0,b=0$: minden $x$. $a=0,b\ne0$: nincs.`],
     [R`Mikor nincs megoldása egy 2×2-es lineáris rendszernek?`, R`Ha a két egyenes párhuzamos, de nem esik egybe.`],
@@ -1590,21 +1495,16 @@ window.LESSONS.push(
     ["Megoldóképlet", R`$$x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$`],
     ["Gyöktényezős alak", R`Ha $x_1,x_2$ a gyökök: $ax^2+bx+c=a(x-x_1)(x-x_2)$.`],
     ["Viète-formulák (emelt)", R`$x_1+x_2=-\dfrac ba$, $\quad x_1x_2=\dfrac ca$.`],
-    ["Teljes négyzetté alakítás", R`$x^2+px+q=\left(x+\frac p2\right)^2-\frac{p^2}4+q$. Így a csúcspont is leolvasható.`]
+    ["Teljes négyzetté alakítás", R`$x^2+px+q=\left(x+\frac p2\right)^2-\frac{p^2}4+q$. Így a csúcspont is leolvasható.`],
+    ["Másodfokú egyenletrendszer (emelt)", R`Az egyik (általában az elsőfokú) egyenletből kifejezed az egyik ismeretlent, és behelyettesíted a másikba. Így egyismeretlenes másodfokú egyenletet kapsz.`]
   ],
-  method: R`<p><strong>A megoldóképlet levezetése (emelt, a szóbelin gyakran kérik):</strong></p><ol>
-<li>Osszuk el $a$-val ($a\ne0$): $x^2+\frac bax+\frac ca=0$.</li>
-<li>Teljes négyzetté alakítás: $\left(x+\frac b{2a}\right)^2-\frac{b^2}{4a^2}+\frac ca=0$, azaz $\left(x+\frac b{2a}\right)^2=\frac{b^2-4ac}{4a^2}$.</li>
-<li>Ha $b^2-4ac<0$, a jobb oldal negatív, a bal nemnegatív – nincs valós megoldás.</li>
-<li>Ha $b^2-4ac\ge0$: gyököt vonva $x+\frac b{2a}=\pm\frac{\sqrt{b^2-4ac}}{2a}$ (az $|2a|$ helyett írhatunk $2a$-t, mert a $\pm$ miatt mindegy).</li>
-<li>Tehát $x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$.</li></ol>
-<p><strong>Viète igazolása:</strong> a két gyököt összeadva a gyökös tagok kiesnek: $\frac{-2b}{2a}=-\frac ba$; összeszorozva $\frac{b^2-(b^2-4ac)}{4a^2}=\frac ca$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Megoldóképlet és gyöktényezős alak",
       q: R`Oldd meg: $2x^2-5x-3=0$, és írd fel a bal oldalt szorzat alakban.`,
       steps: [R`$a=2$, $b=-5$, $c=-3$; $D=25+24=49$.`, R`$x_{1,2}=\dfrac{5\pm7}4$: $x_1=3$, $x_2=-\frac12$.`, R`Gyöktényezős alak: $2(x-3)\left(x+\frac12\right)=(x-3)(2x+1)$.`],
       ans: R`$x_1=3$, $x_2=-\frac12$; $2x^2-5x-3=(x-3)(2x+1)$.` },
-    { lvl: "alap", title: "Szöveges feladat",
+    { extra: true, lvl: "alap", title: "Szöveges feladat",
       q: R`Egy téglalap területe $60\ \text{cm}^2$, kerülete $34$ cm. Mekkorák az oldalai?`,
       steps: [R`$a+b=17$, $ab=60$. Ebből $a(17-a)=60$, $a^2-17a+60=0$.`, R`$D=289-240=49$, $a=\frac{17\pm7}2$: $12$ vagy $5$.`, R`A másik oldal $5$ vagy $12$ – ugyanaz a téglalap.`],
       ans: R`5 cm és 12 cm.` },
@@ -1612,11 +1512,11 @@ window.LESSONS.push(
       q: R`A $2x^2-6x+1=0$ egyenlet gyökei $x_1,x_2$. Számítsd ki a gyökök kiszámítása nélkül: $x_1^2+x_2^2$ és $\frac1{x_1}+\frac1{x_2}$.`,
       steps: [R`$D=36-8>0$, tehát vannak valós gyökök.`, R`$x_1+x_2=3$, $x_1x_2=\frac12$.`, R`$x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=9-1=8$.`, R`$\frac1{x_1}+\frac1{x_2}=\frac{x_1+x_2}{x_1x_2}=\dfrac3{\frac12}=6$.`],
       ans: R`$8$ és $6$.` },
-    { lvl: "emelt", title: "Törtes egyenlet",
+    { extra: true, lvl: "emelt", title: "Törtes egyenlet",
       q: R`Oldd meg: $\dfrac x{x-2}-\dfrac4{x+2}=\dfrac8{x^2-4}$.`,
       steps: [R`ÉT: $x\ne\pm2$. Közös nevező: $x^2-4$.`, R`$x(x+2)-4(x-2)=8$, $x^2-2x+8=8$, $x^2-2x=0$.`, R`$x(x-2)=0$: $x=0$ vagy $x=2$. A $2$ nincs az ÉT-ben.`, R`Ellenőrzés $x=0$: $0-2=-2$ és $\frac8{-4}=-2$. ✓`],
       ans: R`$x=0$` },
-    { lvl: "emelt", title: "Paraméteres másodfokú egyenlet",
+    { extra: true, lvl: "emelt", title: "Paraméteres másodfokú egyenlet",
       q: R`Az $m$ valós paraméter mely értékeire van az $mx^2-4x+1=0$ egyenletnek két különböző valós gyöke?`,
       steps: [R`Ha $m=0$, az egyenlet $-4x+1=0$, elsőfokú, egy gyöke van – nem jó.`, R`Ha $m\ne0$: két különböző gyök $\iff D>0$: $16-4m>0$, $m<4$.`],
       ans: R`$m<4$ és $m\ne0$.` }
@@ -1628,7 +1528,7 @@ window.LESSONS.push(
     R`Viète-formulát használsz anélkül, hogy ellenőriznéd, vannak-e valós gyökök ($D\ge0$).`,
     R`Törtes egyenletnél elfelejted kizárni a nevezőt nullává tevő értékeket.`
   ],
-  check: R`<p>A gyököket helyettesítsd vissza, vagy ellenőrizz a Viète-formulákkal: a gyökök összege $-\frac ba$, szorzata $\frac ca$ kell legyen. A gyöktényezős alakot szorozd vissza.</p>`,
+  check: R`<p>A gyöktényezős alakot szorozd vissza.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^2-7x+10=0$, és határozd meg az $x^2+6x+9=0$ megoldásait.`, hints: [R`Az elsőnél keress két számot, amelyek összege 7, szorzata 10.`, R`A második teljes négyzet.`],
       sol: R`$(x-2)(x-5)=0$: $x=2$, $x=5$. A második: $(x+3)^2=0$, egyetlen (kettős) gyök: $x=-3$.` },
@@ -1639,7 +1539,7 @@ window.LESSONS.push(
       hints: [R`Viète: $x_1+x_2=2-p$, $x_1x_2=p-3$.`, R`$x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$ – egy $p$-ben másodfokú kifejezés.`, R`Ne felejtsd ellenőrizni, hogy vannak-e valós gyökök.`],
       sol: R`$D=(p-2)^2-4(p-3)=p^2-8p+16=(p-4)^2\ge0$, tehát mindig vannak valós gyökök. $x_1^2+x_2^2=(2-p)^2-2(p-3)=p^2-6p+10=(p-3)^2+1$. Minimum $p=3$-nál, értéke $1$. Ellenőrzés: $p=3$: $x^2+x=0$, gyökök $0$ és $-1$, négyzetösszeg $1$. ✓` }
   ],
-  summary: R`<ul><li>$D=b^2-4ac$ dönti el a valós gyökök számát.</li><li>$x_{1,2}=\frac{-b\pm\sqrt D}{2a}$; levezetése teljes négyzetté alakítással.</li><li>$ax^2+bx+c=a(x-x_1)(x-x_2)$.</li><li>Viète: $x_1+x_2=-\frac ba$, $x_1x_2=\frac ca$.</li><li>Paraméteresnél külön eset: $a=0$.</li></ul>`,
+  summary: R`<ul><li>A megoldóképletet teljes négyzetté alakítással vezeted le (7. tétel); ugyanez az átalakítás adja a csúcspontot is.</li><li>Hiányos egyenletnél (nincs $b$ vagy $c$) kiemeléssel vagy gyökvonással gyorsabb.</li><li>Viète-tel a gyökök kiszámolása nélkül is válaszolhatsz, de csak ha $D\ge0$.</li><li>Paraméteresnél külön eset: $a=0$.</li></ul>`,
   cards: [
     [R`Megoldóképlet`, R`$x_{1,2}=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$`],
     [R`Diszkrimináns és gyökök száma`, R`$D>0$: 2; $D=0$: 1; $D<0$: 0 valós gyök.`],
@@ -1662,16 +1562,12 @@ window.LESSONS.push(
   concepts: [
     ["Új ismeretlen bevezetése", R`Ha az egyenletben egy kifejezés és a négyzete szerepel ($x^4$ és $x^2$; $(x^2+x)^2$ és $x^2+x$), legyen $t$ az a kifejezés – másodfokú egyenletet kapsz $t$-re. A végén vissza kell helyettesítened!`],
     ["Négyzetgyökös egyenlet", R`A gyököt elkülönítve négyzetre emelsz. Feltételek: a gyök alatt $\ge0$, és a gyökkel egyenlő oldal is $\ge0$ (mert a négyzetgyök nemnegatív). Négyzetre emelés következmény-átalakítás → ellenőrizni kell.`],
-    ["Abszolútértékes egyenlet", R`Az abszolútérték definíciója szerint esetekre bontasz aszerint, hogy a belső kifejezés nemnegatív vagy negatív. Minden esetben a kapott megoldásnak az adott esethez tartozó tartományba kell esnie.`]
+    ["Abszolútértékes egyenlet", R`Az abszolútérték definíciója szerint esetekre bontasz aszerint, hogy a belső kifejezés nemnegatív vagy negatív. Minden esetben a kapott megoldásnak az adott esethez tartozó tartományba kell esnie.`],
+    ["Másodfokúra visszavezethető egyenletrendszer (emelt)", R`Ha a két egyenletben $x$ és $y$ szerepe felcserélhető, legyen az új ismeretlen $s=x+y$ és $p=xy$ (ekkor $x^2+y^2=s^2-2p$). Ha $s$ és $p$ megvan, $x$ és $y$ a $t^2-st+p=0$ egyenlet két gyöke.`]
   ],
-  method: R`<p><strong>Gyökös egyenlet biztos menete:</strong></p><ol>
-<li>Kikötések: a gyök alatti kifejezés $\ge0$.</li>
-<li>Különítsd el a gyököt az egyik oldalon. Ha a másik oldal ismeretlent tartalmaz, kösd ki, hogy $\ge0$.</li>
-<li>Emelj négyzetre; ha még maradt gyök, különítsd el újra, és emelj ismét négyzetre.</li>
-<li>Oldd meg, majd <strong>ellenőrizz az eredeti egyenletben</strong>.</li></ol>
-<p><strong>Abszolútértékes egyenlet:</strong> keresd meg, hol vált előjelet minden abszolútérték belseje, ezek a pontok tartományokra bontják a számegyenest; minden tartományban hagyd el az abszolútértéket a megfelelő előjellel.</p>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Bikvadratikus egyenlet",
+    { extra: true, lvl: "alap", title: "Bikvadratikus egyenlet",
       q: R`Oldd meg: $x^4-5x^2+4=0$.`,
       steps: [R`Legyen $t=x^2\ge0$: $t^2-5t+4=0$, $t=1$ vagy $t=4$.`, R`$x^2=1$: $x=\pm1$; $x^2=4$: $x=\pm2$.`],
       ans: R`$x\in\{-2;-1;1;2\}$` },
@@ -1679,7 +1575,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $\sqrt{x+3}=x-3$.`,
       steps: [R`Kikötés: $x\ge-3$ és (mert a gyök nemnegatív) $x-3\ge0$, azaz $x\ge3$.`, R`Négyzetre emelve: $x+3=x^2-6x+9$, $x^2-7x+6=0$, $x=1$ vagy $x=6$.`, R`$x=1$ nem felel meg ($1<3$): $\sqrt4=2\ne-2$ – hamis gyök.`, R`$x=6$: $\sqrt9=3=6-3$. ✓`],
       ans: R`$x=6$` },
-    { lvl: "emelt", title: "Két négyzetre emelés",
+    { extra: true, lvl: "emelt", title: "Két négyzetre emelés",
       q: R`Oldd meg: $\sqrt{2x+3}-\sqrt{x+1}=1$.`,
       steps: [R`Kikötés: $x\ge-1$.`, R`Rendezés: $\sqrt{2x+3}=1+\sqrt{x+1}$ (a jobb oldal pozitív, rendben).`, R`Négyzetre: $2x+3=1+2\sqrt{x+1}+x+1$, azaz $x+1=2\sqrt{x+1}$.`, R`Legyen $t=\sqrt{x+1}\ge0$: $t^2=2t$, $t=0$ vagy $t=2$, tehát $x=-1$ vagy $x=3$.`, R`Ellenőrzés: $x=-1$: $1-0=1$ ✓; $x=3$: $3-2=1$ ✓.`],
       ans: R`$x=-1$ és $x=3$.` },
@@ -1687,7 +1583,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $|x-1|+|x+2|=5$.`,
       steps: [R`Töréspontok: $x=1$ és $x=-2$.`, R`$x\ge1$: $(x-1)+(x+2)=5$, $x=2$ (jó, $2\ge1$).`, R`$-2\le x<1$: $-(x-1)+(x+2)=3=5$ – ellentmondás, itt nincs megoldás.`, R`$x<-2$: $-(x-1)-(x+2)=5$, $-2x-1=5$, $x=-3$ (jó, $-3<-2$).`, R`Szemléletesen: a $1$-től és a $-2$-től mért távolságok összege 5; a két pont között ez mindig 3.`],
       ans: R`$x=-3$ és $x=2$.` },
-    { lvl: "emelt", title: "Visszavezethető egyenlet",
+    { extra: true, lvl: "emelt", title: "Visszavezethető egyenlet",
       q: R`Oldd meg: $(x^2+x)^2-8(x^2+x)+12=0$.`,
       steps: [R`$t=x^2+x$: $t^2-8t+12=0$, $t=2$ vagy $t=6$.`, R`$x^2+x-2=0$: $x=1$ vagy $x=-2$.`, R`$x^2+x-6=0$: $x=2$ vagy $x=-3$.`],
       ans: R`$x\in\{-3;-2;1;2\}$` }
@@ -1699,7 +1595,7 @@ window.LESSONS.push(
     R`$(1+\sqrt{x+1})^2$-et $1+(x+1)$-nek írod – a $2\sqrt{x+1}$ kétszeres szorzat kimarad.`,
     R`Abszolútértékes egyenletnél nem ellenőrzöd, hogy a megoldás az adott esethez tartozó tartományba esik-e.`
   ],
-  check: R`<p>Minden kapott megoldást az <strong>eredeti</strong> egyenletbe helyettesíts. Gyökös egyenletnél ez kötelező lépés, a javítókulcs pontot ad rá.</p>`,
+  check: R`<p>Minden kapott megoldást az <strong>eredeti</strong> egyenletbe helyettesíts.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^4-13x^2+36=0$.`, hints: [R`$t=x^2$.`], sol: R`$t^2-13t+36=0$, $t=4$ vagy $t=9$; $x\in\{-3;-2;2;3\}$.` },
     { lvl: 1, q: R`Oldd meg: $|2x-3|=x+1$.`, hints: [R`Két eset: $x\ge1{,}5$ és $x<1{,}5$.`],
@@ -1734,22 +1630,17 @@ window.LESSONS.push(
     ["Logaritmusos egyenlet kikötései", R`Minden logaritmus argumentuma pozitív, az alap pozitív és nem 1. Ha $\log_af(x)=\log_ag(x)$, akkor $f(x)=g(x)$ – de a kikötéseket ellenőrizni kell.`],
     ["Exponenciális folyamat", R`$N(t)=N_0\cdot q^t$, ahol $N_0$ a kezdőérték, $q$ az egységnyi idő alatti szorzó (pl. $1{,}03$ évi 3%-os növekedésnél). Felezési idő $T$ esetén $N(t)=N_0\cdot\left(\frac12\right)^{t/T}$.`]
   ],
-  method: R`<p><strong>Exponenciális egyenlet – melyik módszer?</strong></p><ol>
-<li>Közös alapra hozható? ($8=2^3$, $\frac1{9}=3^{-2}$, $\sqrt2=2^{1/2}$) → egyenlővé teszed a kitevőket.</li>
-<li>Különböző kitevőjű, de azonos alapú tagok összege ($3^{x+1}+3^x$)? → emeld ki a legkisebb hatványt.</li>
-<li>$a^{2x}$ és $a^x$ is szerepel? → új ismeretlen $t=a^x>0$.</li>
-<li>Különböző alapok, nem hozhatók közös alapra? → vedd mindkét oldal logaritmusát.</li></ol>
-<p><strong>Logaritmusos egyenletnél:</strong> kikötések → azonosságokkal egyetlen logaritmusra hozás mindkét oldalon → a definíció vagy a kölcsönös egyértelműség alkalmazása → ellenőrzés a kikötésekkel.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kiemelés",
       q: R`Oldd meg: $3^{x+1}+3^x=108$.`,
       steps: [R`$3^{x+1}=3\cdot3^x$, tehát $3^x(3+1)=108$.`, R`$3^x=27=3^3$.`],
       ans: R`$x=3$` },
-    { lvl: "alap", title: "Exponenciális folyamat",
+    { extra: true, lvl: "alap", title: "Exponenciális folyamat",
       q: R`A szén-14 izotóp felezési ideje 5730 év. Mennyi idő alatt csökken a mennyisége az eredeti 30%-ára?`,
       steps: [R`Modell: $N(t)=N_0\cdot\left(\frac12\right)^{t/5730}$.`, R`Feltétel: $\left(\frac12\right)^{t/5730}=0{,}3$.`, R`Logaritmálva: $\frac t{5730}=\log_{0{,}5}0{,}3=\dfrac{\lg0{,}3}{\lg0{,}5}\approx1{,}737$.`, R`$t\approx5730\cdot1{,}737\approx9950$ év.`, R`Józan ész ellenőrzés: 1 felezési idő után 50%, 2 után 25% marad, a 30% a kettő között van, és $9950$ év tényleg $5730$ és $11\,460$ közé esik.`],
       ans: R`Kb. 9950 év alatt.` },
-    { lvl: "emelt", title: "Új ismeretlen",
+    { extra: true, lvl: "emelt", title: "Új ismeretlen",
       q: R`Oldd meg: $4^x-3\cdot2^x-4=0$.`,
       steps: [R`$4^x=(2^x)^2$. Legyen $t=2^x>0$: $t^2-3t-4=0$.`, R`$t=4$ vagy $t=-1$. A $-1$ nem lehet, mert $2^x>0$.`, R`$2^x=4$, $x=2$.`],
       ans: R`$x=2$` },
@@ -1757,7 +1648,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $\log_2(x+1)+\log_2(x-1)=3$.`,
       steps: [R`Kikötés: $x+1>0$ és $x-1>0$, tehát $x>1$.`, R`Azonosság: $\log_2[(x+1)(x-1)]=3$, azaz $x^2-1=2^3=8$.`, R`$x=3$ vagy $x=-3$; a kikötés miatt csak $x=3$.`, R`Ellenőrzés: $\log_24+\log_22=2+1=3$. ✓`],
       ans: R`$x=3$` },
-    { lvl: "emelt", title: "Exponenciális egyenletrendszer",
+    { extra: true, lvl: "emelt", title: "Exponenciális egyenletrendszer",
       q: R`Oldd meg: $2^x\cdot4^y=32$, $\ \dfrac{3^x}{9^y}=\dfrac13$.`,
       steps: [R`$2^{x+2y}=2^5$, tehát $x+2y=5$.`, R`$3^{x-2y}=3^{-1}$, tehát $x-2y=-1$.`, R`Összeadva: $2x=4$, $x=2$; $y=1{,}5$.`],
       ans: R`$x=2$, $y=1{,}5$` }
@@ -1777,7 +1668,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Oldd meg: $\lg^2x-\lg x^2-3=0$.`, hints: [R`$\lg x^2=2\lg x$, mert a kikötés $x>0$ (az első tag miatt).`, R`$t=\lg x$.`],
       sol: R`Kikötés: $x>0$. $t=\lg x$: $t^2-2t-3=0$, $t=3$ vagy $t=-1$. $x=1000$ vagy $x=0{,}1$. Ellenőrzés: $9-6-3=0$ ✓; $1+2-3=0$ ✓.` }
   ],
-  summary: R`<ul><li>Közös alap → kitevők egyenlősége; kiemelés; új ismeretlen $t=a^x>0$; logaritmálás.</li><li>Logaritmusos egyenlet: kikötések először, ellenőrzés a végén.</li><li>Exponenciális folyamat: $N_0q^t$; felezési idő: $N_0\left(\frac12\right)^{t/T}$.</li></ul>`,
+  summary: R`<ul><li>Közös alap → kitevők egyenlősége; kiemelés; új ismeretlen $t=a^x>0$; logaritmálás.</li><li>Logaritmusos egyenlet: kikötések először, ellenőrzés a végén.</li><li>Exponenciális folyamatnál az ismeretlen időt logaritmálással kapod.</li></ul>`,
   cards: [
     [R`$a^{f(x)}=a^{g(x)}$`, R`$\iff f(x)=g(x)$ ($a>0$, $a\ne1$)`],
     [R`$a^x=b$ megoldása`, R`$x=\log_ab=\dfrac{\lg b}{\lg a}$ ($b>0$)`],
@@ -1803,12 +1694,7 @@ window.LESSONS.push(
     ["Hasznos azonosságok", R`$\sin^2x+\cos^2x=1$; $\sin2x=2\sin x\cos x$; $\cos2x=\cos^2x-\sin^2x=1-2\sin^2x=2\cos^2x-1$.`],
     ["Nevezetes értékek", R`$\sin\frac\pi6=\frac12$, $\sin\frac\pi4=\frac{\sqrt2}2$, $\sin\frac\pi3=\frac{\sqrt3}2$; $\mathrm{tg}\,\frac\pi4=1$, $\mathrm{tg}\,\frac\pi3=\sqrt3$.`]
   ],
-  method: R`<p><strong>Trigonometrikus egyenlet megoldása:</strong></p><ol>
-<li>Ha több szögfüggvény szerepel, azonossággal hozd egyetlen szögfüggvényre (pl. $\sin^2x=1-\cos^2x$).</li>
-<li>Ha egy szögfüggvény és a négyzete szerepel: új ismeretlen $t$, de $|t|\le1$ (szinusz, koszinusz esetén).</li>
-<li>Ha szorzattá alakítható (pl. $\cos x$ kiemelhető), alakítsd szorzattá – ne ossz $\cos x$-szel!</li>
-<li>Minden alapegyenletnél: egységkörön keresd meg az összes szöget egy perióduson belül, majd add hozzá a periódust.</li>
-<li>Ha intervallum adott, válaszd ki a megfelelő $k$ értékeket.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Alapegyenlet",
       q: R`Oldd meg a valós számok halmazán: $2\sin x=1$. Add meg a $[0;2\pi]$ intervallumba eső megoldásokat is.`,
@@ -1839,7 +1725,7 @@ window.LESSONS.push(
       hints: [R`$\cos2x=1-2\sin^2x$.`, R`$2\sin^2x+\sin x-1=0$.`],
       sol: R`$1-2\sin^2x=\sin x$, $2\sin^2x+\sin x-1=0$, $\sin x=\frac12$ vagy $\sin x=-1$. $[0;2\pi]$-ben: $\frac\pi6$, $\frac{5\pi}6$, $\frac{3\pi}2$ – három megoldás.` }
   ],
-  summary: R`<ul><li>$\sin x=a$: $\alpha+2k\pi$ és $\pi-\alpha+2k\pi$; $\cos x=a$: $\pm\alpha+2k\pi$; $\mathrm{tg}\,x=a$: $\alpha+k\pi$.</li><li>Egy szögfüggvényre hozd, új ismeretlen $|t|\le1$ feltétellel.</li><li>Ne ossz szögfüggvénnyel, emeld ki.</li></ul>`,
+  summary: R`<ul><li>Szinusznál és koszinusznál egy perióduson belül általában két megoldás van, tangensnél egy.</li><li>Egy szögfüggvényre hozd, új ismeretlen $|t|\le1$ feltétellel.</li><li>Ne ossz szögfüggvénnyel, emeld ki.</li></ul>`,
   cards: [
     [R`$\sin x=a$ összes megoldása`, R`$x=\alpha+2k\pi$ vagy $x=\pi-\alpha+2k\pi$`],
     [R`$\cos x=a$ összes megoldása`, R`$x=\pm\alpha+2k\pi$`],
@@ -1865,11 +1751,7 @@ window.LESSONS.push(
     ["Exponenciális / logaritmusos", R`$a>1$ alap: a függvény növekvő, a reláció megmarad. $0<a<1$ alap: csökkenő, a reláció megfordul. Logaritmusnál kikötés: argumentum $>0$.`],
     ["Rendszer", R`Az egyes egyenlőtlenségek megoldáshalmazainak <strong>metszete</strong>.`]
   ],
-  method: R`<p><strong>Előjeltáblázatos módszer (törtes és szorzat alakú egyenlőtlenség):</strong></p><ol>
-<li>Rendezd 0-ra: egyik oldalon egy tört vagy szorzat, a másikon 0.</li>
-<li>Keresd meg minden tényező zérushelyét – ezek felosztják a számegyenest.</li>
-<li>Minden tartományban határozd meg a tényezők előjelét, abból a szorzat/hányados előjelét.</li>
-<li>Válaszd ki a kért előjelű tartományokat; a végpontoknál figyelj: a nevező zérushelye sosem lehet benne.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú egyenlőtlenség",
       q: R`Oldd meg: $x^2-5x+6<0$.`,
@@ -1879,15 +1761,15 @@ window.LESSONS.push(
       q: R`Oldd meg: $\dfrac{x-1}{x+2}\ge0$.`,
       steps: [R`Zérushelyek: számláló $x=1$, nevező $x=-2$ (ez sosem lehet megoldás).`, R`$x<-2$: $\frac{-}{-}>0$ ✓; $-2<x<1$: $\frac{-}{+}<0$; $x>1$: $\frac+{+}>0$ ✓; $x=1$: a tört 0 ✓.`],
       ans: R`$x<-2$ vagy $x\ge1$.` },
-    { lvl: "emelt", title: "Négyzetgyökös egyenlőtlenség",
+    { extra: true, lvl: "emelt", title: "Négyzetgyökös egyenlőtlenség",
       q: R`Oldd meg: $\sqrt{x+2}>x$.`,
       steps: [R`ÉT: $x\ge-2$.`, R`Ha $x<0$: a bal oldal $\ge0>x$, tehát $[-2;0[$ minden eleme megoldás.`, R`Ha $x\ge0$: mindkét oldal nemnegatív, négyzetre emelhetünk (ekvivalens): $x+2>x^2$, $x^2-x-2<0$, $-1<x<2$; a feltétellel $[0;2[$.`, R`Összesítve: $[-2;2[$.`],
       ans: R`$-2\le x<2$` },
-    { lvl: "emelt", title: "Logaritmusos és exponenciális",
+    { extra: true, lvl: "emelt", title: "Logaritmusos és exponenciális",
       q: R`Oldd meg: (a) $\left(\frac12\right)^x>8$; (b) $\log_{\frac13}(x-1)\ge-2$.`,
       steps: [R`(a) $2^{-x}>2^3$; a $2^t$ növekvő, így $-x>3$, $x<-3$.`, R`(b) Kikötés: $x>1$. $-2=\log_{\frac13}9$. Az $\frac13$ alapú logaritmus csökkenő, ezért a reláció megfordul: $x-1\le9$, $x\le10$.`, R`(b) a kikötéssel: $1<x\le10$.`],
       ans: R`(a) $x<-3$; (b) $]1;10]$.` },
-    { lvl: "emelt", title: "Trigonometrikus egyenlőtlenség",
+    { extra: true, lvl: "emelt", title: "Trigonometrikus egyenlőtlenség",
       q: R`Oldd meg a $[0;2\pi]$ intervallumon: $\sin x>\frac12$.`,
       steps: [R`Egyenlőség: $x=\frac\pi6$ és $x=\frac{5\pi}6$.`, R`A szinuszgörbe a két pont között van az $y=\frac12$ egyenes felett.`],
       ans: R`$\frac\pi6<x<\frac{5\pi}6$.` }
@@ -1907,7 +1789,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Oldd meg: $\dfrac{x^2-4}{x-1}\le0$.`, hints: [R`Tényezők: $(x-2)(x+2)$ a számlálóban, $(x-1)$ a nevezőben.`, R`Zérushelyek: $-2$, $1$, $2$.`],
       sol: R`Előjelek: $x<-2$: $\frac{(-)(-)}{-}<0$ ✓; $-2<x<1$: $\frac{(-)(+)}{-}>0$; $1<x<2$: $\frac{(-)(+)}{+}<0$ ✓; $x>2$: $>0$. Végpontok: $\pm2$ jó (0), $1$ nem. Megoldás: $x\le-2$ vagy $1<x\le2$.` }
   ],
-  summary: R`<ul><li>Negatív számmal szorzás/osztás → reláció fordul.</li><li>Másodfokú: zérushelyek + parabola állása.</li><li>Törtes: előjeltáblázat, nevező zérushelye kizárva.</li><li>Exp./log.: $0<a<1$ alapnál fordul a reláció; log-nál kikötés.</li><li>Rendszer: metszet.</li></ul>`,
+  summary: R`<ul><li>Másodfokú: zérushelyek + parabola állása.</li><li>Törtes: előjeltáblázat, nevező zérushelye kizárva.</li><li>Exp./log.: $0<a<1$ alapnál fordul a reláció; log-nál kikötés.</li><li>Rendszer: metszet.</li></ul>`,
   cards: [
     [R`$ax^2+bx+c>0$, $a>0$, két gyök`, R`$x<x_1$ vagy $x>x_2$`],
     [R`$|x-a|<r$`, R`$a-r<x<a+r$`],
@@ -1931,12 +1813,7 @@ window.LESSONS.push(
     ["Nagyságrendi viszony", R`$\min(a,b)\le H\le G\le A\le Q\le\max(a,b)$, és bármelyik két közép pontosan akkor egyenlő, ha $a=b$.`],
     ["Alkalmazás szélsőértékre", R`Ha két pozitív szám <strong>összege állandó</strong>, a szorzatuk akkor a legnagyobb, ha egyenlők. Ha a <strong>szorzatuk állandó</strong>, az összegük akkor a legkisebb, ha egyenlők.`]
   ],
-  method: R`<p><strong>A számtani és mértani közép közötti egyenlőtlenség bizonyítása (szóbelin gyakori!):</strong></p><ol>
-<li>Legyen $a,b>0$. Kiindulunk egy biztosan igaz állításból: $(\sqrt a-\sqrt b)^2\ge0$.</li>
-<li>Kifejtve: $a-2\sqrt{ab}+b\ge0$, azaz $a+b\ge2\sqrt{ab}$.</li>
-<li>2-vel osztva: $\frac{a+b}2\ge\sqrt{ab}$.</li>
-<li>Egyenlőség pontosan akkor van, ha $\sqrt a=\sqrt b$, vagyis $a=b$.</li></ol>
-<p><strong>Szélsőérték-feladatnál:</strong> keresd a két pozitív mennyiséget, amelyek összege vagy szorzata állandó; írd fel az egyenlőtlenséget; és mutasd meg, hogy az egyenlőség (a szélsőérték) <em>meg is valósul</em> egy megengedett értéknél.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "A négy közép",
       q: R`Számítsd ki a 2 és a 8 számtani, mértani, harmonikus és négyzetes közepét, és ellenőrizd a sorrendet.`,
@@ -1956,7 +1833,7 @@ window.LESSONS.push(
     R`Nem ellenőrzöd, hogy az egyenlőség megvalósul-e. Ha nem, a becslés nem adja meg a szélsőértéket.`,
     R`Olyan két tagra alkalmazod, amelyek szorzata nem állandó – így a jobb oldal is függ $x$-től, nem kapsz számot.`
   ],
-  check: R`<p>Próbálj ki néhány értéket a szélsőérték közelében (pl. $x=1{,}5$; $2$; $2{,}5$): a minimumnál kisebbet nem szabad kapnod. A középértékeknél a sorrend mindig $H\le G\le A\le Q$.</p>`,
+  check: R`<p>Próbálj ki néhány értéket a szélsőérték közelében (pl. $x=1{,}5$; $2$; $2{,}5$): a minimumnál kisebbet nem szabad kapnod.</p>`,
   practice: [
     { lvl: 1, q: R`Számítsd ki a 4 és a 9 számtani és mértani közepét.`, hints: [R`$G=\sqrt{36}$.`], sol: R`$A=6{,}5$, $G=6$.` },
     { lvl: 2, q: R`Bizonyítsd, hogy minden pozitív $x$-re $x+\dfrac1x\ge2$. Mikor van egyenlőség?`, hints: [R`$x\cdot\frac1x=1$ állandó.`],
@@ -1965,7 +1842,7 @@ window.LESSONS.push(
       hints: [R`Alapél $a$, magasság $m$: $a^2m=1$, felszín $F=a^2+4am=a^2+\frac4a$.`, R`Írd fel: $a^2+\frac2a+\frac2a$ – három tag, szorzatuk állandó.`],
       sol: R`$F=a^2+\frac4a=a^2+\frac2a+\frac2a\ge3\sqrt[3]{a^2\cdot\frac2a\cdot\frac2a}=3\sqrt[3]4\approx4{,}76\ \text{dm}^2$. Egyenlőség: $a^2=\frac2a$, $a=\sqrt[3]2\approx1{,}26$ dm, $m=\frac1{a^2}=\frac{\sqrt[3]2}2\approx0{,}63$ dm. (Ellenőrizheted deriválással is.)` }
   ],
-  summary: R`<ul><li>$H\le G\le A\le Q$, egyenlőség csak $a=b$ esetén.</li><li>$\frac{a+b}2\ge\sqrt{ab}$ bizonyítása: $(\sqrt a-\sqrt b)^2\ge0$.</li><li>Állandó összeg → maximális szorzat egyenlő tagoknál; állandó szorzat → minimális összeg egyenlő tagoknál.</li></ul>`,
+  summary: R`<ul><li>A számtani és mértani közép egyenlőtlenségét egy biztosan igaz négyzetből bizonyítod (szóbelin gyakori).</li><li>Állandó összeg → maximális szorzat egyenlő tagoknál; állandó szorzat → minimális összeg egyenlő tagoknál.</li><li>Szélsőértéknél mindig mutasd meg, hogy az egyenlőség elérhető.</li></ul>`,
   cards: [
     [R`Számtani és mértani közép`, R`$\frac{a+b}2\ge\sqrt{ab}$ ($a,b\ge0$)`],
     [R`Harmonikus közép`, R`$\frac{2ab}{a+b}$`],
@@ -2005,12 +1882,7 @@ window.LESSONS.push(
     ["Inverzfüggvény (emelt)", R`Ha $f$ kölcsönösen egyértelmű, inverze $f^{-1}\colon R_f\to D_f$, amelyre $f^{-1}(f(x))=x$. Grafikonja $f$ grafikonjának tükörképe az $y=x$ egyenesre.`],
     ["Összetett függvény (emelt)", R`$(f\circ g)(x)=f(g(x))$: előbb $g$-t, aztán $f$-et alkalmazzuk. $g$ a belső, $f$ a külső függvény. Általában $f\circ g\ne g\circ f$.`]
   ],
-  method: R`<p><strong>Inverzfüggvény meghatározása:</strong></p><ol>
-<li>Ellenőrizd, hogy $f$ kölcsönösen egyértelmű (ha nem, szűkítsd le).</li>
-<li>Írd fel: $y=f(x)$, és fejezd ki $x$-et $y$-nal.</li>
-<li>Cseréld fel a betűket: $f^{-1}(x)=\dots$</li>
-<li>$D_{f^{-1}}=R_f$ és $R_{f^{-1}}=D_f$.</li>
-<li>Ellenőrzés: $f(f^{-1}(x))=x$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szöveges függvény",
       q: R`Egy taxi alapdíja 1000 Ft, és kilométerenként 450 Ft-ot számol. Írd fel a fizetendő összeget a megtett út függvényében! Hány km-t utazott, aki 6400 Ft-ot fizetett?`,
@@ -2020,7 +1892,7 @@ window.LESSONS.push(
       q: R`Határozd meg $f(x)=2x-3$ ($x\in\mathbb{R}$) és $g(x)=x^2+1$ ($x\ge0$) inverzét.`,
       steps: [R`$y=2x-3\Rightarrow x=\frac{y+3}2$, tehát $f^{-1}(x)=\frac{x+3}2$, $x\in\mathbb{R}$.`, R`$g$ a $[0;\infty[$-en szigorúan nő, így kölcsönösen egyértelmű, $R_g=[1;\infty[$.`, R`$y=x^2+1\Rightarrow x=\sqrt{y-1}$ (mert $x\ge0$). $g^{-1}(x)=\sqrt{x-1}$, $x\ge1$.`, R`Ellenőrzés: $g(g^{-1}(x))=(x-1)+1=x$. ✓`],
       ans: R`$f^{-1}(x)=\frac{x+3}2$; $g^{-1}(x)=\sqrt{x-1}$, $x\ge1$.` },
-    { lvl: "emelt", title: "Összetett függvény",
+    { extra: true, lvl: "emelt", title: "Összetett függvény",
       q: R`$f(x)=x^2$, $g(x)=x+1$. Add meg $f\circ g$ és $g\circ f$ hozzárendelési szabályát!`,
       steps: [R`$(f\circ g)(x)=f(x+1)=(x+1)^2$.`, R`$(g\circ f)(x)=g(x^2)=x^2+1$.`, R`$x=1$-re: $4\ne2$, tehát a sorrend számít.`],
       ans: R`$(x+1)^2$ és $x^2+1$.` }
@@ -2044,7 +1916,7 @@ window.LESSONS.push(
       hints: [R`$f(g(x))=\sqrt{4-x^2}$.`, R`A gyök alatt $\ge0$: $4-x^2\ge0$.`],
       sol: R`$(f\circ g)(x)=\sqrt{4-x^2}$. ÉT: $-2\le x\le2$. A gyök alatti kifejezés értékei $[0;4]$, így az értékkészlet $[0;2]$. (A grafikon egy félkör.)` }
   ],
-  summary: R`<ul><li>Függvény: az ÉT minden eleméhez pontosan egy érték.</li><li>Kölcsönösen egyértelmű → van inverz; grafikonja tükörkép az $y=x$-re.</li><li>$(f\circ g)(x)=f(g(x))$, a sorrend számít.</li><li>Leszűkítéssel nem kölcsönösen egyértelmű függvényből is képezhető inverz.</li></ul>`,
+  summary: R`<ul><li>Kölcsönösen egyértelmű → van inverz; grafikonja tükörkép az $y=x$-re.</li><li>Összetett függvénynél a sorrend számít.</li><li>Leszűkítéssel nem kölcsönösen egyértelmű függvényből is képezhető inverz.</li></ul>`,
   cards: [
     [R`Függvény definíciója`, R`Hozzárendelés, amely $A$ minden eleméhez $B$ pontosan egy elemét rendeli.`],
     [R`Inverzfüggvény feltétele`, R`A függvény kölcsönösen egyértelmű.`],
@@ -2076,9 +1948,7 @@ window.LESSONS.push(
     [R`$\sin x$, $\cos x$ (emelt)`, R`$D=\mathbb{R}$, $R=[-1;1]$, periódus $2\pi$. $\sin$ páratlan, zérushelyei $k\pi$; $\cos$ páros, zérushelyei $\frac\pi2+k\pi$.`],
     [R`$\mathrm{tg}\,x$ (emelt)`, R`$D=\mathbb{R}\setminus\{\frac\pi2+k\pi\}$, $R=\mathbb{R}$, periódus $\pi$, páratlan, a periódusokon belül szigorúan nő, függőleges aszimptoták.`]
   ],
-  method: R`<p><strong>Függvény jellemzésének szempontjai – mindig ebben a sorrendben haladj:</strong></p><ol>
-<li>Értelmezési tartomány.</li><li>Értékkészlet.</li><li>Zérushely(ek).</li><li>Monotonitás (hol nő, hol csökken).</li><li>Szélsőérték (hely és érték).</li><li>Emelt: paritás, periodicitás, korlátosság, konvexitás.</li></ol>
-<p>Ábrázolásnál keress jellemző pontokat (tengelymetszetek, csúcs, $(0;1)$, $(1;0)$), és ügyelj az aszimptotákra.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú függvény jellemzése",
       q: R`Jellemezd az $f(x)=x^2-4x+3$ függvényt!`,
@@ -2088,7 +1958,7 @@ window.LESSONS.push(
       q: R`Jellemezd az $f(x)=\log_{\frac12}x$ függvényt, és add meg, hol pozitív!`,
       steps: [R`$D=]0;\infty[$, $R=\mathbb{R}$, zérushely $x=1$.`, R`Az alap $\frac12<1$, ezért szigorúan csökkenő.`, R`Így $f(x)>0\iff x<1$, azaz $0<x<1$.`, R`Nincs szélsőértéke, nem korlátos, konvex.`],
       ans: R`Szigorúan csökkenő, $0<x<1$ esetén pozitív.` },
-    { lvl: "emelt", title: "Összetett függvény képzése",
+    { extra: true, lvl: "emelt", title: "Összetett függvény képzése",
       q: R`Írd fel az $f(x)=\sin x$ és $g(x)=|x|$ függvényekből képzett $f\circ g$ és $g\circ f$ függvényt, és mondj egy-egy tulajdonságot!`,
       steps: [R`$(f\circ g)(x)=\sin|x|$: páros függvény (mert $|{-x}|=|x|$), nem periodikus.`, R`$(g\circ f)(x)=|\sin x|$: periódusa $\pi$, értékkészlete $[0;1]$.`],
       ans: R`$\sin|x|$ páros; $|\sin x|$ periódusa $\pi$.` }
@@ -2136,20 +2006,16 @@ window.LESSONS.push(
     [R`$c\cdot f(x)$`, R`Nyújtás az $y$-tengely mentén $c$-szeresére; $c<0$ esetén tükrözés is az $x$-tengelyre.`],
     ["$|f(x)|$", R`Az $x$-tengely alatti részeket felfelé tükrözzük.`],
     ["$f(ax)$ (emelt)", R`Az $x$-tengely mentén $\frac1{|a|}$-szeresére változik ($|a|>1$: zsugorítás, $|a|<1$: nyújtás; $a<0$: tükrözés az $y$-tengelyre is). Pl. $\sin2x$ periódusa $\pi$.`],
-    ["Sorrend (emelt)", R`$c\cdot f(x+b)+d$ esetén: 1. eltolás vízszintesen ($-b$), 2. nyújtás $c$-vel, 3. eltolás függőlegesen ($d$). Belülről kifelé haladj!`]
+    ["Sorrend (emelt)", R`$c\cdot f(x+b)+d$ esetén: 1. eltolás vízszintesen ($-b$), 2. nyújtás $c$-vel, 3. eltolás függőlegesen ($d$). Belülről kifelé haladj!`],
+    ["Ábrázolás értéktáblázattal", R`Ha nem látod, melyik alapfüggvényből indulj, válassz néhány $x$ értéket, számítsd ki hozzájuk $f(x)$-et, ábrázold a pontokat, és kösd össze őket folytonos vonallal – de csak ott, ahol a függvény értelmezve van.`]
   ],
-  method: R`<p><strong>Ábrázolás lépésenként, pl. $g(x)=-2\sqrt{x+1}+3$:</strong></p><ol>
-<li>Azonosítsd az alapfüggvényt: $\sqrt x$.</li>
-<li>„Belső” transzformációk ($x$-re hatnak): $x+1$ → balra 1-gyel.</li>
-<li>„Külső” transzformációk az értékre: $\cdot(-2)$ → kétszeres nyújtás és tükrözés az $x$-tengelyre; $+3$ → fel 3-mal.</li>
-<li>Kövess végig egy-két jellemző pontot: $(0;0)\to(-1;0)\to(-1;0)\to(-1;3)$; $(1;1)\to(0;1)\to(0;-2)\to(0;1)$.</li>
-<li>Olvasd le az új tulajdonságokat: $D=[-1;\infty[$, $R=]-\infty;3]$, szigorúan csökken.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú transzformált",
       q: R`Ábrázold és jellemezd: $f(x)=2(x-1)^2-3$.`,
       steps: [R`Alapfüggvény $x^2$, jobbra 1-gyel, kétszeres nyújtás, le 3-mal.`, R`Csúcs: $(1;-3)$; minimum $-3$; $R=[-3;\infty[$.`, R`Zérushelyek: $(x-1)^2=1{,}5$, $x=1\pm\sqrt{1{,}5}\approx1\pm1{,}22$.`],
       ans: R`Csúcs $(1;-3)$, felfelé nyíló, „karcsúbb” parabola.` },
-    { lvl: "alap", title: "Abszolútérték",
+    { extra: true, lvl: "alap", title: "Abszolútérték",
       q: R`Ábrázold: $g(x)=|x^2-4|$. Hány megoldása van a $|x^2-4|=3$ egyenletnek?`,
       steps: [R`$x^2-4$ parabola, zérushelyek $\pm2$, csúcs $(0;-4)$.`, R`A $[-2;2]$ közötti részt (ami a tengely alatt van) felfelé tükrözzük: csúcs $(0;4)$ lesz.`, R`Az $y=3$ egyenes 4 pontban metszi a grafikont (kettő a „púpon”, kettő a szárakon).`],
       ans: R`4 megoldás: $x=\pm1$ és $x=\pm\sqrt7$.` },
@@ -2173,7 +2039,7 @@ window.LESSONS.push(
       hints: [R`$\frac x2-\frac\pi4=\frac12\left(x-\frac\pi2\right)$.`, R`A koszinusz maximuma ott, ahol a belső kifejezés $2k\pi$.`],
       sol: R`Periódus: $\dfrac{2\pi}{\frac12}=4\pi$. $R=[-3;3]$. Maximum: $\frac x2-\frac\pi4=2k\pi$, $x=\frac\pi2+4k\pi$, $k\in\mathbb{Z}$.` }
   ],
-  summary: R`<ul><li>Külső (érték) transzformációk: $+d$ fel, $\cdot c$ nyújtás, $|\cdot|$ felfelé tükrözés.</li><li>Belső ($x$-re ható): $x+b$ → eltolás $-b$-vel, $ax$ → zsugorítás $\frac1{|a|}$-szorosra.</li><li>Kövess végig jellemző pontokat.</li></ul>`,
+  summary: R`<ul><li>A függvényértékre ható (külső) transzformáció úgy hat, ahogy várnád: eltol, nyújt, tükröz.</li><li>A zárójelen belüli (belső) transzformáció fordítva hat; több lépésnél belülről kifelé haladj.</li><li>Kövess végig jellemző pontokat.</li></ul>`,
   cards: [
     [R`$f(x-c)$, $c>0$`, R`Eltolás jobbra $c$-vel.`],
     [R`$c\cdot f(x)$, $c<0$`, R`$|c|$-szeres nyújtás + tükrözés az $x$-tengelyre.`],
@@ -2200,18 +2066,13 @@ window.LESSONS.push(
     ["Korlátosság (emelt)", R`Felülről korlátos, ha van $K$, hogy $f(x)\le K$ mindenhol; alulról hasonlóan. Korlátos, ha mindkettő.`],
     ["Konvexitás (emelt)", R`Konvex egy intervallumon, ha bármely két pontját összekötő húr a grafikon fölött (nem alatta) halad. Konkáv, ha alatta. Pl. $x^2$ konvex, $\sqrt x$ konkáv.`]
   ],
-  method: R`<p><strong>Másodfokú szélsőérték-feladat (pl. legnagyobb terület):</strong></p><ol>
-<li>Válassz változót ($x$), és írd fel a vizsgált mennyiséget $x$ függvényeként.</li>
-<li>Add meg az $x$ lehetséges értékeit (ÉT a feladat szövegéből).</li>
-<li>Hozd teljes négyzetes alakra vagy számold ki a csúcsot: $x_0=-\frac b{2a}$.</li>
-<li>Ellenőrizd, hogy $x_0$ benne van-e az ÉT-ben; ha nincs, a szélsőérték a tartomány szélén van.</li>
-<li>Válaszolj a kérdésre (méretek és a szélsőérték is).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Grafikon alapján",
       q: R`Jellemezd a $[-3;3]$-on értelmezett $f(x)=x^2-2|x|$ függvényt.`,
       steps: [R`$x\ge0$: $x^2-2x=(x-1)^2-1$; $x<0$: $(x+1)^2-1$.`, R`Zérushelyek: $-2$, $0$, $2$.`, R`Minimum $-1$ az $x=\pm1$ helyeken; maximum $f(\pm3)=3$; helyi maximum $f(0)=0$.`, R`Csökken $[-3;-1]$-en és $[0;1]$-en, nő $[-1;0]$-n és $[1;3]$-on. $R=[-1;3]$.`],
       ans: R`$R=[-1;3]$, min. $-1$ ($x=\pm1$), max. $3$ ($x=\pm3$).` },
-    { lvl: "emelt", title: "Paritás",
+    { extra: true, lvl: "emelt", title: "Paritás",
       q: R`Páros vagy páratlan: (a) $f(x)=x^3-x$; (b) $g(x)=x^2+\cos x$; (c) $h(x)=x^2+x$?`,
       steps: [R`(a) $f(-x)=-x^3+x=-f(x)$: páratlan.`, R`(b) $g(-x)=x^2+\cos x=g(x)$: páros.`, R`(c) $h(-1)=0$, $h(1)=2$: sem $h(-1)=h(1)$, sem $h(-1)=-h(1)$: egyik sem.`],
       ans: R`(a) páratlan, (b) páros, (c) egyik sem.` },
@@ -2235,7 +2096,7 @@ window.LESSONS.push(
       hints: [R`Helyezd koordináta-rendszerbe: a befogók a tengelyeken, az átfogó egyenese $\frac x{16}+\frac y{12}=1$.`, R`A téglalap csúcsa az átfogón: $y=12-\frac34x$.`],
       sol: R`$T(x)=x\left(12-\frac34x\right)=-\frac34x^2+12x$, $0<x<16$. Csúcs: $x=8$, $T(8)=8\cdot6=48\ \text{cm}^2$ (a háromszög területének fele).` }
   ],
-  summary: R`<ul><li>Jellemzés: ÉT, ÉK, zérushely, monotonitás, szélsőérték; emelten paritás, periodicitás, korlátosság, konvexitás.</li><li>Páros: $f(-x)=f(x)$; páratlan: $f(-x)=-f(x)$.</li><li>Másodfokú szélsőérték: csúcspont, ellenőrizd az ÉT-t.</li></ul>`,
+  summary: R`<ul><li>A paritást általános $f(-x)$-szel vizsgáld, ne egy-két számmal.</li><li>Másodfokú szélsőérték: csúcspont, ellenőrizd az ÉT-t.</li><li>Szélsőérték-feladatnál a méreteket és a szélsőértéket is add meg.</li></ul>`,
   cards: [
     [R`Páros függvény`, R`$f(-x)=f(x)$; szimmetrikus az $y$-tengelyre.`],
     [R`Páratlan függvény`, R`$f(-x)=-f(x)$; szimmetrikus az origóra.`],
@@ -2262,11 +2123,7 @@ window.LESSONS.push(
     ["Határérték-tételek (emelt)", R`Ha $a_n\to A$ és $b_n\to B$, akkor $a_n\pm b_n\to A\pm B$, $a_nb_n\to AB$, és ha $B\ne0$, $b_n\ne0$: $\frac{a_n}{b_n}\to\frac AB$.`],
     ["Nevezetes határértékek", R`$\frac1n\to0$; $q^n\to0$, ha $|q|<1$; konstans sorozat a konstanshoz tart.`]
   ],
-  method: R`<p><strong>Tört alakú sorozat határértéke:</strong></p><ol>
-<li>Oszd el a számlálót és a nevezőt $n$ legmagasabb, a nevezőben szereplő hatványával.</li>
-<li>Használd: $\frac1n\to0$, $\frac1{n^2}\to0$.</li>
-<li>Alkalmazd a határérték-tételeket.</li></ol>
-<p><strong>Konvergencia igazolása definícióval:</strong> számold ki $|a_n-A|$-t, oldd meg a $|a_n-A|<\varepsilon$ egyenlőtlenséget $n$-re, és add meg a küszöbindexet.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Rekurzív sorozat",
       q: R`$a_1=2$, $a_{n+1}=3a_n-1$. Írd fel az első öt tagot!`,
@@ -2276,7 +2133,7 @@ window.LESSONS.push(
       q: R`Vizsgáld az $a_n=\dfrac{2n+1}{n+1}$ sorozatot!`,
       steps: [R`Átalakítás: $a_n=\dfrac{2(n+1)-1}{n+1}=2-\dfrac1{n+1}$.`, R`$\frac1{n+1}$ szigorúan csökken, tehát $a_n$ szigorúan nő.`, R`Korlátok: $a_1=1{,}5$ a legkisebb, és $a_n<2$ minden $n$-re: $1{,}5\le a_n<2$.`, R`Határérték: $\frac1{n+1}\to0$, tehát $a_n\to2$.`, R`Definícióval: $|a_n-2|=\frac1{n+1}<\varepsilon\iff n>\frac1\varepsilon-1$. Pl. $\varepsilon=0{,}01$: $N=99$.`],
       ans: R`Szigorúan növő, korlátos, határértéke 2.` },
-    { lvl: "emelt", title: "Határérték-tételek",
+    { extra: true, lvl: "emelt", title: "Határérték-tételek",
       q: R`Számítsd ki: $\lim\limits_{n\to\infty}\dfrac{3n^2-n+5}{2n^2+7}$.`,
       steps: [R`Osszunk $n^2$-tel: $\dfrac{3-\frac1n+\frac5{n^2}}{2+\frac7{n^2}}$.`, R`A számláló $3$-hoz, a nevező $2$-höz tart (és $2\ne0$).`],
       ans: R`$\frac32$` }
@@ -2325,16 +2182,13 @@ window.LESSONS.push(
     ["Összeg – mértani", R`$q\ne1$: $S_n=a_1\dfrac{q^n-1}{q-1}$; $q=1$: $S_n=na_1$.`],
     ["Közép-tulajdonság", R`Számtani: $a_n=\frac{a_{n-1}+a_{n+1}}2$. Mértani: $a_n^2=a_{n-1}a_{n+1}$ (pozitív tagoknál $a_n$ a szomszédok mértani közepe).`]
   ],
-  method: R`<p><strong>Az összegképletek bizonyítása (szóbelin és írásbelin is):</strong></p><ol>
-<li><strong>Számtani</strong> – Gauss-ötlet: írd fel $S_n$-t kétszer, egyszer növekvő, egyszer csökkenő sorrendben, és add össze a kettőt tagonként. Minden pár összege $a_1+a_n$ (mert $a_k+a_{n+1-k}=2a_1+(n-1)d$), $n$ pár van: $2S_n=n(a_1+a_n)$.</li>
-<li><strong>Mértani</strong>: $S_n=a_1+a_1q+\dots+a_1q^{n-1}$. Szorozd $q$-val: $qS_n=a_1q+\dots+a_1q^n$. Kivonva: $qS_n-S_n=a_1q^n-a_1$, így $q\ne1$ esetén $S_n=a_1\frac{q^n-1}{q-1}$.</li></ol>
-<p><strong>Feladatmegoldásnál:</strong> írj fel mindent $a_1$ és $d$ (vagy $q$) segítségével, így két ismeretlenes egyenletrendszert kapsz.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Számtani sorozat",
       q: R`Egy számtani sorozat első tagja 3, differenciája 4. Mennyi a 20. tag és az első 20 tag összege?`,
       steps: [R`$a_{20}=3+19\cdot4=79$.`, R`$S_{20}=\frac{3+79}2\cdot20=820$.`],
       ans: R`$a_{20}=79$, $S_{20}=820$.` },
-    { lvl: "alap", title: "Mértani sorozat",
+    { extra: true, lvl: "alap", title: "Mértani sorozat",
       q: R`Egy mértani sorozat első tagja 2, hányadosa 3. Mennyi a 6. tag és az első 6 tag összege?`,
       steps: [R`$a_6=2\cdot3^5=486$.`, R`$S_6=2\cdot\frac{3^6-1}{3-1}=729-1=728$.`, R`Ellenőrzés: $2+6+18+54+162+486=728$. ✓`],
       ans: R`$a_6=486$, $S_6=728$.` },
@@ -2342,7 +2196,7 @@ window.LESSONS.push(
       q: R`Egy számtani sorozat 5. tagja 17, első 10 tagjának összege 185. Add meg az első tagot és a differenciát!`,
       steps: [R`$a_1+4d=17$ és $\frac{2a_1+9d}2\cdot10=185$, azaz $2a_1+9d=37$.`, R`Az első kétszeresét kivonva: $d=3$, $a_1=5$.`],
       ans: R`$a_1=5$, $d=3$.` },
-    { lvl: "emelt", title: "Számtani és mértani együtt",
+    { extra: true, lvl: "emelt", title: "Számtani és mértani együtt",
       q: R`Három szám egy számtani sorozat egymást követő tagjai, összegük 15. Ha a harmadikhoz 4-et adunk, mértani sorozatot kapunk. Melyek a számok?`,
       steps: [R`Legyenek $5-d$, $5$, $5+d$ (a középső 5, mert az összeg $3\cdot5$).`, R`Mértani: $5-d$, $5$, $9+d$, tehát $25=(5-d)(9+d)$.`, R`$25=45+5d-9d-d^2$, $d^2+4d-20=0$, $d=-2\pm\sqrt{24}=-2\pm2\sqrt6$.`, R`$d=-2+2\sqrt6\approx2{,}90$: számok $\approx2{,}10;\ 5;\ 7{,}90$. $d=-2-2\sqrt6\approx-6{,}90$: $\approx11{,}90;\ 5;\ -1{,}90$.`, R`Ellenőrzés az első esetben: $(7-2\sqrt6)(7+2\sqrt6)=49-24=25$. ✓`],
       ans: R`$7-2\sqrt6;\ 5;\ 3+2\sqrt6$ vagy $7+2\sqrt6;\ 5;\ 3-2\sqrt6$.` }
@@ -2363,7 +2217,7 @@ window.LESSONS.push(
       hints: [R`$S_n=\frac{14+4(n-1)}2n=n(2n+5)$.`, R`$2n^2+5n-1000>0$.`],
       sol: R`$S_n=2n^2+5n>1000$. A $2n^2+5n-1000=0$ pozitív gyöke $\frac{-5+\sqrt{8025}}4\approx21{,}15$. Tehát $n=22$ tagot kell összeadni. Ellenőrzés: $S_{21}=21\cdot47=987$, $S_{22}=22\cdot49=1078$. ✓` }
   ],
-  summary: R`<ul><li>Számtani: $a_n=a_1+(n-1)d$, $S_n=\frac{a_1+a_n}2n$.</li><li>Mértani: $a_n=a_1q^{n-1}$, $S_n=a_1\frac{q^n-1}{q-1}$ ($q\ne1$).</li><li>Bizonyítás: Gauss-féle párosítás, illetve $qS_n-S_n$.</li><li>Feladatnál mindent $a_1$-gyel és $d$-vel/$q$-val fejezz ki.</li></ul>`,
+  summary: R`<ul><li>Az összegképleteket bizonyítani is kell: Gauss-féle párosítás, illetve $qS_n-S_n$.</li><li>Feladatnál mindent $a_1$-gyel és $d$-vel/$q$-val fejezz ki.</li><li>Ha a tagok száma az ismeretlen, egyenletet vagy egyenlőtlenséget oldasz meg $n$-re, és $n$ pozitív egész.</li></ul>`,
   cards: [
     [R`Számtani sorozat általános tagja`, R`$a_n=a_1+(n-1)d$`],
     [R`Számtani sorozat összege`, R`$S_n=\dfrac{a_1+a_n}2\cdot n$`],
@@ -2389,7 +2243,7 @@ window.LESSONS.push(
     ["Végtelen mértani sor összege", R`Ha $|q|<1$: $$a_1+a_1q+a_1q^2+\dots=\frac{a_1}{1-q}.$$ Ha $|q|\ge1$ (és $a_1\ne0$), a sor nem konvergens. A mértani sorozat miatt itt is $a_1\ne0$ és $q\ne0$; ha egy feladatban mégis $q=0$ adódik, a „sor” csak $a_1+0+0+\dots=a_1$, és a képlet ezt is helyesen adja.`],
     ["Miért?", R`$S_n=a_1\frac{1-q^n}{1-q}$, és $|q|<1$ esetén $q^n\to0$, így $S_n\to\frac{a_1}{1-q}$.`]
   ],
-  method: R`<ol><li>Azonosítsd az első tagot ($a_1$) és a hányadost ($q$) – ehhez osszd el a második tagot az elsővel.</li><li>Ellenőrizd: $|q|<1$?</li><li>Alkalmazd: $S=\frac{a_1}{1-q}$.</li><li>Geometriai feladatnál figyelj, hogy a sor az első alakzattól vagy csak a másodiktól indul.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Szakaszos tizedestört",
       q: R`Írd fel törtként a $0{,}\dot3$ és a $0{,}\dot1\dot2$ számot végtelen mértani sor segítségével.`,
@@ -2399,7 +2253,7 @@ window.LESSONS.push(
       q: R`Egy labdát 2 m magasról ejtünk le; minden pattanás után az előző magasság $\frac34$-ére emelkedik. Összesen mekkora utat tesz meg (elméletileg)?`,
       steps: [R`Lefelé először 2 m. Utána minden pattanás fel és le is: $2\cdot(1{,}5+1{,}125+\dots)$.`, R`A zárójelben végtelen mértani sor: $a_1=1{,}5$, $q=0{,}75$: összege $\frac{1{,}5}{0{,}25}=6$.`, R`Összesen: $2+2\cdot6=14$ m.`],
       ans: R`14 m.` },
-    { lvl: "emelt", title: "Egymásba írt négyzetek",
+    { extra: true, lvl: "emelt", title: "Egymásba írt négyzetek",
       q: R`Egy 4 cm oldalú négyzet oldalfelező pontjai újabb négyzetet határoznak meg, ennek oldalfelező pontjai újabbat, és így tovább. Mennyi az összes négyzet területének összege?`,
       steps: [R`Az új négyzet területe mindig a régi fele (oldala $\frac{\sqrt2}2$-szerese).`, R`Területek: $16, 8, 4, \dots$: $a_1=16$, $q=\frac12$.`, R`Összeg: $\frac{16}{1-\frac12}=32$.`],
       ans: R`$32\ \text{cm}^2$.` }
@@ -2413,7 +2267,7 @@ window.LESSONS.push(
       hints: [R`$q=x-1$, feltétel $|x-1|<1$.`],
       sol: R`Konvergens, ha $|x-1|<1$, azaz $0<x<2$. Összege $\frac1{1-(x-1)}=\frac1{2-x}$. $\frac1{2-x}=3$, $x=\frac53$ (ez a $]0;2[$-ben van). ✓ (Az $x=1$ esetben $q=0$: ekkor a sor $1+0+0+\dots=1$, és a képlet is $\frac1{2-1}=1$-et ad.)` }
   ],
-  summary: R`<ul><li>Konvergens, ha $|q|<1$; összege $\frac{a_1}{1-q}$.</li><li>A sor összege a részletösszegek határértéke.</li></ul>`,
+  summary: R`<ul><li>Szakaszos tizedestört, pattogó labda, egymásba írt alakzatok: mindig az első tagot és a hányadost keresd meg.</li><li>Geometriai feladatnál figyelj, hogy a sor az első alakzattól vagy csak a másodiktól indul.</li></ul>`,
   cards: [[R`Végtelen mértani sor összege`, R`$\dfrac{a_1}{1-q}$, ha $|q|<1$`], [R`A végtelen sor összegének jelentése`, R`A részletösszegek sorozatának határértéke.`]],
   selfcheck: [[R`Konvergens-e $1-1+1-1+\dots$?`, R`Nem, $q=-1$; a részletösszegek $1,0,1,0,\dots$ – nincs határérték.`]],
   links: [["szamtani-mertani","A mértani sorozat összegképlete."],["sorozatok","A határérték fogalma."],["szamhalmazok","Szakaszos tizedestörtek."]]
@@ -2430,18 +2284,13 @@ window.LESSONS.push(
     ["Törlesztőrészlet", R`$H$ hitel, periódusonkénti kamattényező $q$, $n$ egyenlő részlet a periódusok végén. A tartozás a végére nulla: $Hq^n=r\frac{q^n-1}{q-1}$, így $$r=H\cdot\frac{q^n(q-1)}{q^n-1}.$$`],
     ["THM, kockázat", R`A teljes hiteldíj mutató a kamaton felül minden költséget tartalmaz. Változó kamatozásnál a részlet nőhet. Befektetésnél a magasabb hozam általában nagyobb kockázattal jár; a megtakarítás reálértékét az infláció csökkenti.`]
   ],
-  method: R`<p><strong>Pénzügyi feladat menete:</strong></p><ol>
-<li>Rajzolj időtengelyt: mikor, mennyit fizetnek be vagy ki.</li>
-<li>Határozd meg a periódust (év, hónap) és a periódusonkénti kamattényezőt (havi kamatnál $q=1+\frac p{100}$ a havi kamatlábbal!).</li>
-<li>Minden összeget vigyél ugyanarra az időpontra (általában a végére) $q$ megfelelő hatványával.</li>
-<li>A mértani sorozat összegképletével add össze.</li>
-<li>Ismeretlen kitevőnél ($n$) logaritmálj.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kamatos kamat",
       q: R`1 000 000 Ft-ot évi 4%-os kamatos kamatra teszünk. Mennyi lesz 5 év múlva? Hány év alatt nő 1,5 millióra?`,
       steps: [R`$t_5=1\,000\,000\cdot1{,}04^5\approx1\,216\,653$ Ft.`, R`$1{,}04^n=1{,}5$, $n=\frac{\lg1{,}5}{\lg1{,}04}\approx10{,}34$.`, R`Tehát a 11. év végére haladja meg (a kamatot évente írják jóvá).`],
       ans: R`$\approx1\,216\,653$ Ft; 11 év.` },
-    { lvl: "alap", title: "Gyűjtőjáradék",
+    { extra: true, lvl: "alap", title: "Gyűjtőjáradék",
       q: R`Minden év elején 200 000 Ft-ot teszünk be évi 5%-os kamatra. Mennyi lesz a számlán a 10. év végén?`,
       steps: [R`Az első befizetés 10 évet kamatozik: $200\,000\cdot1{,}05^{10}$; az utolsó 1 évet: $200\,000\cdot1{,}05$.`, R`Összeg: $200\,000\cdot1{,}05\cdot\frac{1{,}05^{10}-1}{0{,}05}\approx2\,641\,357$ Ft.`],
       ans: R`Kb. 2 641 357 Ft.` },
@@ -2461,7 +2310,7 @@ window.LESSONS.push(
       hints: [R`Mindkettőnél számold ki a részletet a törlesztőképlettel.`],
       sol: R`(A) $q=1{,}012$, $q^{24}\approx1{,}3315$: $r\approx2\,000\,000\cdot\frac{1{,}3315\cdot0{,}012}{0{,}3315}\approx96\,404$ Ft, összesen $\approx2\,313\,700$ Ft. (B) $q=1{,}009$, $q^{24}\approx1{,}2399$: $r\approx2\,000\,000\cdot\frac{1{,}2399\cdot0{,}009}{0{,}2399}\approx93\,030$ Ft, összesen $\approx2\,232\,722+80\,000=2\,312\,722$ Ft. A (B) nagyon kicsivel (kb. 1000 Ft-tal) kedvezőbb, gyakorlatilag egyenértékűek. Kockázati szempont: ha a hitelt előbb visszafizetnéd, a kezelési díj már elveszett.` }
   ],
-  summary: R`<ul><li>Kamatos kamat: $t_0q^n$.</li><li>Gyűjtőjáradék (év eleji befizetés): $aq\frac{q^n-1}{q-1}$.</li><li>Törlesztőrészlet: $r=H\frac{q^n(q-1)}{q^n-1}$.</li><li>Időtengely + mindent egy időpontra vigyél.</li></ul>`,
+  summary: R`<ul><li>Időtengely + mindent egy időpontra vigyél.</li><li>A periódus és a kamatláb mindig ugyanarra az időegységre vonatkozzon.</li><li>Év eleji befizetésnél az első befizetés $n$, az utolsó 1 periódust kamatozik; év végi befizetésnél az utolsó nem kamatozik.</li><li>Ismeretlen futamidőnél logaritmálj, és felfelé kerekíts egész periódusra.</li></ul>`,
   cards: [[R`Kamatos kamat`, R`$t_n=t_0\left(1+\frac p{100}\right)^n$`], [R`Gyűjtőjáradék (év eleji befizetés)`, R`$S=aq\dfrac{q^n-1}{q-1}$`], [R`Törlesztőrészlet`, R`$r=H\dfrac{q^n(q-1)}{q^n-1}$`]],
   selfcheck: [[R`Ha a havi kamat 1%, nagyobb-e az éves kamat 12%-nál?`, R`Igen: $1{,}01^{12}\approx1{,}1268$, kb. 12,68%.`]],
   links: [["szamtani-mertani","A mértani sorozat összegképlete."],["exp-log-egyenletek","Az ismeretlen futamidő logaritmussal."],["arany-szazalek","Százalékos változás szorzóval."]]
@@ -2479,7 +2328,7 @@ window.LESSONS.push(
     ["Egyoldali határérték", R`$x\to a^+$ (jobbról) és $x\to a^-$ (balról). A határérték akkor létezik, ha a két egyoldali egyenlő.`],
     ["Folytonosság", R`$f$ folytonos az $a$ pontban, ha értelmezett ott, van határértéke, és $\lim_{x\to a}f(x)=f(a)$. Szemléletesen: a grafikon „ceruza felemelése nélkül” rajzolható meg az $a$ környezetében.`]
   ],
-  method: R`<ol><li>Próbáld behelyettesíteni $a$-t. Ha értelmes számot kapsz és a függvény ott folytonos, az a határérték.</li><li>Ha $\frac00$ alakot kapsz: alakítsd szorzattá és egyszerűsíts.</li><li>Végtelenben: oszd el a legmagasabb hatvánnyal (mint sorozatoknál).</li><li>Ha $\frac c0$ ($c\ne0$): vizsgáld az egyoldali határértékeket ($\pm\infty$).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Hézagpont",
       q: R`Számítsd ki: $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}$.`,
@@ -2501,7 +2350,7 @@ window.LESSONS.push(
     { lvl: 2, q: R`Számítsd ki: $\lim\limits_{x\to1}\dfrac{x^2+x-2}{x^2-1}$.`, hints: [R`Számláló: $(x-1)(x+2)$.`], sol: R`$\frac{(x-1)(x+2)}{(x-1)(x+1)}=\frac{x+2}{x+1}\to\frac32$.` },
     { lvl: 3, q: R`Milyen $a$ esetén folytonos az $f(x)=\begin{cases}\frac{x^2-9}{x-3},&x\ne3\\ a,&x=3\end{cases}$ függvény?`, hints: [R`$\lim_{x\to3}$ értéke?`], sol: R`$\lim_{x\to3}(x+3)=6$, tehát $a=6$.` }
   ],
-  summary: R`<ul><li>Határérték: mihez közelít $f(x)$, ha $x\to a$ (az $a$-beli érték nem számít).</li><li>$\frac00$ → szorzattá alakítás.</li><li>Folytonos: $\lim_{x\to a}f(x)=f(a)$.</li><li>Aszimptoták: vízszintes ($x\to\pm\infty$), függőleges (végtelen határérték).</li></ul>`,
+  summary: R`<ul><li>Határérték: mihez közelít $f(x)$, ha $x\to a$ (az $a$-beli érték nem számít).</li><li>$\frac00$ → szorzattá alakítás.</li><li>Folytonos: a határérték egyenlő a helyettesítési értékkel.</li><li>Aszimptoták: vízszintes ($x\to\pm\infty$), függőleges (végtelen határérték).</li></ul>`,
   cards: [[R`Folytonosság $a$-ban`, R`$\lim_{x\to a}f(x)=f(a)$`], [R`Vízszintes aszimptota`, R`$y=A$, ha $\lim_{x\to\pm\infty}f(x)=A$`], [R`$\lim_{x\to0^+}\frac1x$`, R`$+\infty$`]],
   selfcheck: [[R`Folytonos-e $\frac1x$ a teljes ÉT-jén?`, R`Igen, az ÉT minden pontjában folytonos ($0$ nincs az ÉT-ben).`]],
   links: [["sorozatok","A sorozatok határértéke."],["derivalt","A differenciálhányados határérték."],["alapfuggvenyek","Aszimptoták az alapfüggvényeknél."]]
@@ -2519,12 +2368,7 @@ window.LESSONS.push(
     ["Összetett függvény", R`$\big(f(g(x))\big)'=f'(g(x))\cdot g'(x)$ – „külső derivált a belső helyen, szorozva a belső deriválttal”.`],
     ["Nevezetes deriváltak", R`$(x^n)'=nx^{n-1}$; $(\sin x)'=\cos x$; $(\cos x)'=-\sin x$; $(\mathrm{tg}\,x)'=\frac1{\cos^2x}$.`]
   ],
-  method: R`<p><strong>$(x^n)'=nx^{n-1}$ bizonyítása ($n\in\mathbb{N}^+$):</strong></p><ol>
-<li>Differenciahányados: $\dfrac{x^n-a^n}{x-a}$.</li>
-<li>Az $x^n-a^n=(x-a)(x^{n-1}+x^{n-2}a+\dots+xa^{n-2}+a^{n-1})$ azonossággal egyszerűsítve ($x\ne a$): $x^{n-1}+x^{n-2}a+\dots+a^{n-1}$.</li>
-<li>$x\to a$ esetén mind az $n$ tag $a^{n-1}$-hez tart.</li>
-<li>Tehát $f'(a)=na^{n-1}$.</li></ol>
-<p><strong>Deriválás a gyakorlatban:</strong> bontsd a függvényt összegre, szorzatra, hányadosra, összetett függvényre, és alkalmazd a megfelelő szabályt.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Definíció alapján",
       q: R`Határozd meg a definíció alapján $f(x)=x^2$ deriváltját az $a=3$ helyen.`,
@@ -2549,7 +2393,7 @@ window.LESSONS.push(
       hints: [R`$f(x)g(x)-f(a)g(a)=f(x)g(x)-f(a)g(x)+f(a)g(x)-f(a)g(a)$.`, R`A deriválható függvény folytonos, ezért $g(x)\to g(a)$.`],
       sol: R`$\frac{f(x)g(x)-f(a)g(a)}{x-a}=\frac{f(x)-f(a)}{x-a}g(x)+f(a)\frac{g(x)-g(a)}{x-a}$. $x\to a$ esetén az első tag $f'(a)g(a)$-hoz tart (mert $g$ deriválható, így folytonos), a második $f(a)g'(a)$-hoz. Tehát $(fg)'(a)=f'(a)g(a)+f(a)g'(a)$.` }
   ],
-  summary: R`<ul><li>$f'(a)=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}$ – az érintő meredeksége.</li><li>Szorzat: $f'g+fg'$; hányados: $\frac{f'g-fg'}{g^2}$; lánc: $f'(g(x))g'(x)$.</li><li>$(x^n)'=nx^{n-1}$, $(\sin x)'=\cos x$, $(\cos x)'=-\sin x$.</li></ul>`,
+  summary: R`<ul><li>Átlagos változás: differenciahányados; pillanatnyi változás: differenciálhányados.</li><li>Deriválás előtt bontsd a függvényt összegre, szorzatra, hányadosra vagy összetett függvényre, és ahhoz válassz szabályt.</li><li>A hatványszabályt pozitív egész kitevőre az $x^n-a^n$ szorzattá alakításával bizonyítod.</li></ul>`,
   cards: [[R`Differenciálhányados definíciója`, R`$f'(a)=\lim\limits_{x\to a}\dfrac{f(x)-f(a)}{x-a}$`], [R`Szorzatszabály`, R`$(fg)'=f'g+fg'$`], [R`Hányadosszabály`, R`$\left(\frac fg\right)'=\dfrac{f'g-fg'}{g^2}$`], [R`Láncszabály`, R`$(f\circ g)'(x)=f'(g(x))\cdot g'(x)$`], [R`$(\sin x)'$, $(\cos x)'$`, R`$\cos x$; $-\sin x$`]],
   selfcheck: [[R`Mit jelent geometriailag $f'(a)$?`, R`Az $f$ grafikonjához az $(a;f(a))$ pontban húzott érintő meredekségét.`], [R`Deriválható-e $|x|$ a 0-ban?`, R`Nem: a bal oldali differenciahányados $-1$-hez, a jobb oldali $1$-hez tart.`]],
   links: [["hatarertek","A derivált határérték."],["fuggvenyvizsgalat","A derivált alkalmazásai."],["algebrai-kifejezesek","Az $a^n-b^n$ azonosság a bizonyításban."],["integral","A primitív függvény a deriválás megfordítása."]]
@@ -2566,13 +2410,7 @@ window.LESSONS.push(
     ["Szélsőérték", R`Szükséges feltétel (deriválható függvénynél): $f'(a)=0$. Elégséges: $f'$ előjelet vált $a$-ban (+ → −: maximum, − → +: minimum), vagy $f'(a)=0$ és $f''(a)<0$ (max.), $f''(a)>0$ (min.).`],
     ["Konvexitás, inflexió", R`$f''>0$: konvex; $f''<0$: konkáv. Inflexiós pont: ahol a konvexitás megváltozik ($f''$ előjelet vált).`]
   ],
-  method: R`<p><strong>Polinomfüggvény teljes vizsgálata:</strong></p><ol>
-<li>ÉT (polinomnál $\mathbb{R}$), zérushelyek (ha meghatározhatók), határérték $\pm\infty$-ben.</li>
-<li>$f'(x)$ és zérushelyei.</li>
-<li>Táblázat: $f'$ előjele a zérushelyek közötti intervallumokon → monotonitás, szélsőértékek (hely és érték!).</li>
-<li>$f''(x)$ előjele → konvexitás, inflexiós pont.</li>
-<li>Vázlatos grafikon a táblázat alapján.</li></ol>
-<p><strong>Szélsőérték-feladat:</strong> célfüggvény felírása egy változóval → ÉT → derivált zérushelye → ellenőrzés (előjelváltás vagy $f''$) → válasz.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Érintő",
       q: R`Írd fel az $f(x)=x^3-3x^2+2$ grafikonjához az $x=1$ pontban húzott érintő egyenletét!`,
@@ -2582,7 +2420,7 @@ window.LESSONS.push(
       q: R`Vizsgáld az $f(x)=x^3-3x+1$ függvényt!`,
       steps: [R`$f'(x)=3x^2-3=3(x-1)(x+1)$, zérushelyei $\pm1$.`, R`$x<-1$: $f'>0$, nő; $-1<x<1$: $f'<0$, csökken; $x>1$: $f'>0$, nő.`, R`Helyi maximum: $x=-1$, $f(-1)=3$. Helyi minimum: $x=1$, $f(1)=-1$.`, R`$f''(x)=6x$: $x<0$ konkáv, $x>0$ konvex; inflexiós pont $(0;1)$.`, R`$\lim_{x\to\infty}f(x)=\infty$, $\lim_{x\to-\infty}f(x)=-\infty$, ezért nincs abszolút szélsőérték. Három zérushelye van (a helyi max. pozitív, a helyi min. negatív).`],
       ans: R`Helyi max. $(-1;3)$, helyi min. $(1;-1)$, inflexió $(0;1)$.` },
-    { lvl: "emelt", title: "Doboz térfogata",
+    { extra: true, lvl: "emelt", title: "Doboz térfogata",
       q: R`Egy $30\times30$ cm-es kartonlap sarkaiból egyforma $x$ cm oldalú négyzeteket vágunk ki, majd felül nyitott dobozt hajtogatunk. Mekkora $x$ esetén maximális a térfogat?`,
       steps: [R`$V(x)=x(30-2x)^2$, $0<x<15$.`, R`$V'(x)=(30-2x)^2-4x(30-2x)=(30-2x)(30-6x)$.`, R`Zérushelyek: $x=15$ (nincs az ÉT-ben) és $x=5$.`, R`$x<5$: $V'>0$; $5<x<15$: $V'<0$ – tehát $x=5$-ben maximum.`, R`$V(5)=5\cdot20^2=2000\ \text{cm}^3$.`],
       ans: R`$x=5$ cm, $V=2000\ \text{cm}^3$.` }
@@ -2596,7 +2434,7 @@ window.LESSONS.push(
       hints: [R`Ha a henger magasságának fele $h$, akkor $r^2=100-h^2$, $V=\pi r^2\cdot2h$.`, R`$V(h)=2\pi(100h-h^3)$, $0<h<10$.`],
       sol: R`$V'(h)=2\pi(100-3h^2)=0$, $h=\frac{10}{\sqrt3}$. Előtte $V'>0$, utána $<0$: maximum. Magasság $2h=\frac{20}{\sqrt3}\approx11{,}55$ cm, $r^2=100-\frac{100}3=\frac{200}3$, $r\approx8{,}16$ cm. $V=\pi\cdot\frac{200}3\cdot\frac{20}{\sqrt3}=\frac{4000\pi}{3\sqrt3}\approx2418\ \text{cm}^3$.` }
   ],
-  summary: R`<ul><li>Érintő: $y-f(a)=f'(a)(x-a)$.</li><li>$f'>0$: nő; $f'<0$: csökken; előjelváltás: szélsőérték.</li><li>$f''>0$: konvex; $f''<0$: konkáv.</li><li>Szélsőérték-feladat: célfüggvény, ÉT, derivált, ellenőrzés, válasz.</li></ul>`,
+  summary: R`<ul><li>Szélsőértékhez az első derivált előjelváltása kell – az $f'=0$ önmagában kevés.</li><li>Zárt intervallumon a végpontokat is vizsgáld.</li><li>Szélsőérték-feladat: célfüggvény, ÉT, derivált, ellenőrzés, válasz.</li></ul>`,
   cards: [[R`Érintő egyenlete`, R`$y-f(a)=f'(a)(x-a)$`], [R`Szélsőérték elégséges feltétele`, R`$f'$ előjelet vált az $a$ helyen.`], [R`Konvexitás és második derivált`, R`$f''>0$: konvex; $f''<0$: konkáv.`]],
   selfcheck: [[R`Mi az inflexiós pont?`, R`Ahol a függvény konvexből konkávba (vagy fordítva) vált.`], [R`Van-e szélsőértéke $x^3$-nek 0-ban?`, R`Nincs, mert $f'(x)=3x^2$ nem vált előjelet.`]],
   links: [["derivalt","A deriválási szabályok."],["fuggveny-jellemzes","A jellemzés szempontjai."],["terfogat","Térgeometriai szélsőérték-feladatok."]]
@@ -2616,11 +2454,7 @@ window.LESSONS.push(
     ["Newton–Leibniz-tétel", R`Ha $f$ folytonos $[a;b]$-n és $F$ egy primitív függvénye, akkor $$\int_a^bf(x)\,dx=F(b)-F(a)=\big[F(x)\big]_a^b.$$`],
     ["Alap-primitív függvények", R`$\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$); $\int\sin x\,dx=-\cos x+C$; $\int\cos x\,dx=\sin x+C$.`]
   ],
-  method: R`<p><strong>Területszámítás integrállal:</strong></p><ol>
-<li>Rajzold fel a görbét (görbéket), keresd meg a metszéspontokat (határok).</li>
-<li>Nézd meg, hol van a görbe az $x$-tengely felett és alatt – ahol alatta van, az integrál negatív, a területhez az abszolútértéke kell.</li>
-<li>Két görbe közti terület: $\int_a^b(\text{felső}-\text{alsó})\,dx$.</li>
-<li>Keress primitív függvényt, alkalmazd a Newton–Leibniz-tételt.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Polinom alatti terület",
       q: R`Mekkora az $f(x)=x^2$ grafikonja alatti terület a $[0;2]$ intervallumon?`,
@@ -2643,7 +2477,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Mekkora a $\cos x$ és a $\sin x$ grafikonja által a $\left[0;\frac\pi4\right]$-en közrezárt terület (az $y$-tengellyel együtt)?`, hints: [R`$\left[0;\frac\pi4\right]$-en $\cos x\ge\sin x$.`],
       sol: R`$\int_0^{\pi/4}(\cos x-\sin x)\,dx=[\sin x+\cos x]_0^{\pi/4}=\sqrt2-1\approx0{,}414$.` }
   ],
-  summary: R`<ul><li>Határozott integrál: az alsó és felső közelítő összegek közös határértéke.</li><li>Newton–Leibniz: $\int_a^bf=F(b)-F(a)$.</li><li>Tengely alatti rész negatív előjellel számít.</li><li>Két görbe: $\int(\text{felső}-\text{alsó})$.</li></ul>`,
+  summary: R`<ul><li>Határozott integrál: az alsó és felső közelítő összegek közös határértéke.</li><li>Newton–Leibniz: a határozott integrált egy primitív függvény értékeinek különbségéből számolod.</li><li>Tengely alatti rész negatív előjellel számít.</li><li>Két görbe közti területnél a felső függvényből vonod ki az alsót.</li></ul>`,
   cards: [[R`Newton–Leibniz-tétel`, R`$\int_a^bf(x)\,dx=F(b)-F(a)$, ahol $F'=f$`], [R`$\int x^n\,dx$`, R`$\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$)`], [R`$\int\sin x\,dx$, $\int\cos x\,dx$`, R`$-\cos x+C$; $\sin x+C$`], [R`Primitív függvény`, R`$F$, amelyre $F'=f$.`]],
   selfcheck: [[R`Hány primitív függvénye van egy függvénynek?`, R`Végtelen sok, amelyek egy konstansban különböznek ($F+C$).`], [R`Mennyi $\int_{-1}^1x^3\,dx$, és miért?`, R`0, mert $x^3$ páratlan, a két rész kiegyenlíti egymást.`]],
   links: [["derivalt","A primitív függvény a derivált megfordítása."],["terulet","Területszámítás elemi úton."],["alapfuggvenyek","Az integrálandó függvények grafikonja."]]
@@ -2673,18 +2507,13 @@ window.LESSONS.push(
     ["Kitérő egyenesek (emelt)", R`Nem metszik egymást és nem párhuzamosak. Hajlásszögük: az egyik egyenessel párhuzamosan a másikat metsző egyenest húzunk, és ezek szöge. Távolságuk: a normáltranszverzális (mindkettőre merőleges, mindkettőt metsző egyenes) két egyenes közé eső szakaszának hossza.`],
     ["Merőleges vetítés (emelt)", R`Egy pont síkra eső merőleges vetülete a pontból a síkra bocsátott merőleges talppontja. Egy $d$ hosszú szakasz vetülete, ha a síkkal $\alpha$ szöget zár be: $d\cos\alpha$. Egy sokszög vetületének területe: $T\cdot\cos\varphi$, ahol $\varphi$ a két sík hajlásszöge.`]
   ],
-  method: R`<p><strong>Térgeometriai távolság és szög meghatározása:</strong></p><ol>
-<li>Rajzolj áttekinthető ábrát (kocka, hasáb), nevezd el a csúcsokat.</li>
-<li>Keress egy síkmetszetet vagy derékszögű háromszöget, amelyben a keresett szakasz vagy szög szerepel.</li>
-<li>Egyenes és sík szögénél először vetítsd az egyenest a síkra.</li>
-<li>Kitérő egyeneseknél told el az egyiket párhuzamosan, hogy metsszék egymást; a távolsághoz keress olyan síkot, amely az egyiket tartalmazza és a másikkal párhuzamos.</li>
-<li>Számolj Pitagorasz-tétellel, szögfüggvényekkel.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szögpárok",
       q: R`Két párhuzamos egyenest egy harmadik metsz; az egyik keletkező szög $65^\circ$. Mekkorák a többi szögek?`,
       steps: [R`A csúcsszöge $65^\circ$, mellékszögei $115^\circ$.`, R`A másik párhuzamosnál az egyállású és váltószögek miatt ugyanígy: négy $65^\circ$-os és négy $115^\circ$-os szög.`],
       ans: R`Négy $65^\circ$-os és négy $115^\circ$-os szög.` },
-    { lvl: "alap", title: "Testátló és alaplap szöge",
+    { extra: true, lvl: "alap", title: "Testátló és alaplap szöge",
       q: R`Mekkora szöget zár be egy kocka testátlója az alaplappal?`,
       steps: [R`Legyen az él $a$. A testátló alaplapra eső vetülete az alaplap átlója: $a\sqrt2$.`, R`A derékszögű háromszögben: $\mathrm{tg}\,\alpha=\frac a{a\sqrt2}=\frac1{\sqrt2}$.`, R`$\alpha\approx35{,}26^\circ$.`],
       ans: R`Kb. $35{,}26^\circ$.` },
@@ -2692,7 +2521,7 @@ window.LESSONS.push(
       q: R`Egy $ABCDEFGH$ kocka ($ABCD$ az alaplap, $E,F,G,H$ rendre $A,B,C,D$ fölött) éle 6 cm. Határozd meg az $AB$ és $CH$ egyenesek hajlásszögét és távolságát!`,
       steps: [R`$AB\parallel DC$, ezért $AB$ és $CH$ hajlásszöge egyenlő $DC$ és $CH$ szögével.`, R`$DCGH$ négyzet, $CH$ az átlója: a szög $45^\circ$.`, R`Távolság: $AB\parallel DC$, ezért $AB$ párhuzamos a $CH$-t tartalmazó $DCGH$ síkkal. A $BC$ él merőleges erre a síkra, tehát merőleges $CH$-ra és $AB$-re is, és mindkettőt metszi: $BC$ a normáltranszverzális. A távolság $BC=6$ cm.`],
       ans: R`$45^\circ$ és 6 cm.` },
-    { lvl: "emelt", title: "Merőleges vetítés",
+    { extra: true, lvl: "emelt", title: "Merőleges vetítés",
       q: R`Egy 10 cm hosszú szakasz $30^\circ$-os szöget zár be egy síkkal. Milyen hosszú a vetülete? Egy $20\ \text{cm}^2$ területű háromszög síkja $60^\circ$-ot zár be egy másik síkkal; mekkora a vetületének területe?`,
       steps: [R`Vetület: $10\cos30^\circ=5\sqrt3\approx8{,}66$ cm.`, R`Terület: $20\cdot\cos60^\circ=10\ \text{cm}^2$.`],
       ans: R`$\approx8{,}66$ cm; $10\ \text{cm}^2$.` }
@@ -2707,7 +2536,7 @@ window.LESSONS.push(
       hints: [R`Keress olyan síkot, amely tartalmazza $AF$-et és párhuzamos $BG$-vel. Figyeld meg: $AH\parallel BG$.`, R`A keresett távolság a $B$ pont és az $AFH$ sík távolsága.`, R`Az $AFH$ és a $BDG$ sík párhuzamos, mindkettő merőleges az $EC$ testátlóra, és harmadolják azt.`],
       sol: R`$AH\parallel BG$, ezért $BG$ párhuzamos az $AFH$ síkkal, így a két kitérő egyenes távolsága egyenlő $B$ és az $AFH$ sík távolságával. Az $AFH$ és a $BDG$ sík párhuzamos (pl. $AF\parallel DG$, $AH\parallel BG$), mindkettő merőleges az $EC$ testátlóra, és az $a\sqrt3$ hosszú testátlót három egyenlő részre osztják. Mivel $B$ a $BDG$ síkon van, a keresett távolság a két sík távolsága: $\frac{a\sqrt3}3=\frac a{\sqrt3}$. (Koordinátákkal is ellenőrizhető: $A$ az origó, az $AFH$ sík egyenlete $-x-y+z=0$, a $B(a;0;0)$ pont távolsága $\frac a{\sqrt3}$.)` }
   ],
-  summary: R`<ul><li>Távolság: a legrövidebb (merőleges) szakasz.</li><li>Egyenes–sík szöge: az egyenes és vetülete szöge.</li><li>Kitérő egyeneseknél párhuzamos eltolással mérjük a szöget; távolság a normáltranszverzálison.</li><li>Vetület hossza $d\cos\alpha$, területe $T\cos\varphi$.</li></ul>`,
+  summary: R`<ul><li>Távolság: a legrövidebb (merőleges) szakasz.</li><li>Egyenes–sík szöge: az egyenes és vetülete szöge.</li><li>Kitérő egyeneseknél párhuzamos eltolással mérjük a szöget; távolság a normáltranszverzálison.</li><li>Merőleges vetítésnél a hossz és a terület a hajlásszög koszinuszával szorzódik.</li></ul>`,
   cards: [[R`Kitérő egyenesek`, R`Nem metszők és nem párhuzamosak.`], [R`Egyenes és sík hajlásszöge`, R`Az egyenes és a síkra eső merőleges vetülete által bezárt szög.`], [R`Szakasz vetületének hossza`, R`$d\cdot\cos\alpha$`], [R`Axióma`, R`Bizonyítás nélkül elfogadott alapállítás.`]],
   selfcheck: [[R`Mekkora a csúcsszögek összege, ha az egyik $47^\circ$?`, R`$94^\circ$ (a csúcsszögek egyenlők).`], [R`Lehet-e két egyenes a térben se nem párhuzamos, se nem metsző?`, R`Igen, ezek a kitérő egyenesek.`]],
   links: [["terfogat","Térbeli alakzatok, felszín és térfogat."],["haromszogek","Pitagorasz-tétel a távolságszámításhoz."],["szogfuggvenyek","Szögszámítás derékszögű háromszögben."],["vektorok","Szögszámítás vektorokkal."]]
@@ -2725,17 +2554,13 @@ window.LESSONS.push(
     ["Parabola (emelt)", R`A sík azon pontjai, amelyek egy adott ponttól (fókusz) és egy rá nem illeszkedő egyenestől (vezéregyenes) egyenlő távolságra vannak. A fókusz és a vezéregyenes távolsága a paraméter ($p$).`],
     ["Ponthalmaz koordináta-rendszerben", R`Egyenlőtlenségekkel: pl. $y\ge x$ egy félsík; $x^2+y^2\le4$ egy körlap; $|x|\le1$ egy sáv. Metszet: mindkét feltétel; unió: legalább az egyik.`]
   ],
-  method: R`<p><strong>Szerkesztési / ponthalmaz-feladat:</strong></p><ol>
-<li>Fogalmazd át minden feltételt egy ismert ponthalmazzá („egyenlő távolságra két ponttól” → felezőmerőleges).</li>
-<li>Rajzold be mindegyiket.</li>
-<li>A keresett pontok a ponthalmazok <strong>metszetében</strong> vannak.</li>
-<li>Vizsgáld meg, hány megoldás van (diszkusszió).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Két feltétel metszete",
       q: R`Hol vannak azok a pontok, amelyek az $A$ és $B$ ponttól egyenlő távolságra, és az $A$-tól 5 cm-re vannak, ha $AB=6$ cm?`,
       steps: [R`Első feltétel: $AB$ felezőmerőlegese. Második: $A$ körüli 5 cm sugarú kör.`, R`A felezőmerőleges $A$-tól 3 cm-re halad, a kör sugara 5 cm $>3$ cm, így két metszéspont van.`, R`Ezek $AB$ felezőpontjától $\sqrt{25-9}=4$ cm-re vannak.`],
       ans: R`Két pont, a felezőmerőlegesen, $AB$ felezőpontjától 4-4 cm-re.` },
-    { lvl: "alap", title: "Ponthalmaz a koordináta-rendszerben",
+    { extra: true, lvl: "alap", title: "Ponthalmaz a koordináta-rendszerben",
       q: R`Ábrázold: $\{(x;y)\mid x^2+y^2\le4\text{ és }y\ge x\}$.`,
       steps: [R`$x^2+y^2\le4$: origó középpontú, 2 sugarú körlap (határral).`, R`$y\ge x$: az $y=x$ egyenes és fölötte lévő félsík.`, R`A metszet: a körlap $y=x$ feletti fele (félkörlap).`],
       ans: R`Félkörlap az $y=x$ egyenes felett.` },
@@ -2753,7 +2578,7 @@ window.LESSONS.push(
       hints: [R`Két oldalegyenestől egyenlő távolságra: a két szögfelező egyenes.`, R`A belső és a külső szögfelezők metszéspontjai.`],
       sol: R`Négy ilyen pont van: a beírt kör középpontja (belső szögfelezők metszéspontja) és a három hozzáírt kör középpontja (egy belső és két külső szögfelező metszéspontja).` }
   ],
-  summary: R`<ul><li>Kör/gömb: adott ponttól adott távolság.</li><li>Felezőmerőleges: két ponttól egyenlő távolság.</li><li>Szögfelező: két szártól egyenlő távolság.</li><li>Parabola: fókusztól és vezéregyenestől egyenlő távolság.</li><li>Több feltétel → metszet.</li></ul>`,
+  summary: R`<ul><li>Minden feltételt fogalmazz át egy ismert ponthalmazzá; több feltételnél a metszetet keresd, és vizsgáld a megoldások számát.</li><li>Koordináta-rendszerben a távolságfeltételből egyenlet vagy egyenlőtlenség lesz.</li><li>Térben a kör helyett gömb, a felezőmerőleges helyett felezőmerőleges sík adódik.</li></ul>`,
   cards: [[R`Szakaszfelező merőleges mint ponthalmaz`, R`A szakasz két végpontjától egyenlő távolságra lévő pontok.`], [R`Parabola definíciója`, R`Egy ponttól (fókusz) és egy egyenestől (vezéregyenes) egyenlő távolságra lévő pontok a síkban.`], [R`Szögfelező mint ponthalmaz`, R`A szög száraitól egyenlő távolságra lévő pontok a szögtartományban.`]],
   selfcheck: [[R`Hol vannak a térben két ponttól egyenlő távolságra lévő pontok?`, R`A szakasz felezőmerőleges síkjában.`]],
   links: [["haromszogek","A körülírt és beírt kör középpontja ponthalmazokból."],["koord-kor-parabola","A kör és a parabola egyenlete."],["halmazok","Ponthalmazok metszete, uniója."]]
@@ -2774,13 +2599,9 @@ window.LESSONS.push(
     ["Szimmetria", R`Tengelyesen szimmetrikus: van olyan tengely, amelyre tükrözve önmagába megy (pl. deltoid, szabályos sokszög). Középpontosan szimmetrikus: van ilyen középpont (paralelogramma, kör). Forgásszimmetrikus: valamilyen $0^\circ<\alpha<360^\circ$ forgatásra önmagába megy.`],
     ["Térbeli transzformációk (emelt)", R`Síkra tükrözés, egyenesre (tengelyre) tükrözés, pontra tükrözés, egyenes körüli forgatás, eltolás. Pl. a kocka síkra, tengelyre és középpontjára is szimmetrikus.`]
   ],
-  method: R`<p><strong>Bizonyítás egybevágósággal:</strong></p><ol>
-<li>Keress két háromszöget, amelyekben a bizonyítandó oldalak vagy szögek megfelelő helyen vannak.</li>
-<li>Gyűjtsd össze a három egyenlő adatot, és nevezd meg az alapesetet.</li>
-<li>Következtess: egybevágó háromszögekben a megfelelő elemek egyenlők.</li></ol>
-<p><strong>Transzformáció koordinátákkal</strong>: tükrözés az $x$-tengelyre $(x;y)\mapsto(x;-y)$; $y$-tengelyre $(-x;y)$; origóra $(-x;-y)$; $y=x$-re $(y;x)$; $90^\circ$-os forgatás az origó körül (pozitív irányban) $(-y;x)$; eltolás $(v_1;v_2)$-vel $(x+v_1;y+v_2)$.</p>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Transzformációk koordinátákkal",
+    { extra: true, lvl: "alap", title: "Transzformációk koordinátákkal",
       q: R`A $P(3;-2)$ pontot tükrözd az $x$-tengelyre, az origóra, majd forgasd el az origó körül $+90^\circ$-kal!`,
       steps: [R`$x$-tengelyre: $(3;2)$.`, R`Origóra: $(-3;2)$.`, R`$+90^\circ$ forgatás: $(x;y)\mapsto(-y;x)$: $(2;3)$.`],
       ans: R`$(3;2)$, $(-3;2)$, $(2;3)$.` },
@@ -2802,7 +2623,7 @@ window.LESSONS.push(
       hints: [R`Használd a szárak közti szög szögfelezőjét, vagy tükrözést.`],
       sol: R`Legyen $AC=BC$, és $f$ a $C$-nél lévő szög szögfelezője, amely $AB$-t $D$-ben metszi. $ACD$ és $BCD$ háromszögben $AC=BC$, $CD$ közös, $ACD\angle=BCD\angle$ – két oldal és a közbezárt szög egyenlő, tehát egybevágók. Így $CAD\angle=CBD\angle$, vagyis az alapon fekvő szögek egyenlők.` }
   ],
-  summary: R`<ul><li>Egybevágóság = távolságtartó transzformáció.</li><li>Négy alapeset: SSS, SZS (közbezárt szög), SSZ (nagyobbik oldallal szemközti), OSzO (oldal és két rajta fekvő szög).</li><li>Tengelyes tükrözés irányításváltó, a többi irányítástartó.</li><li>A transzformáció a sík pontjain értelmezett függvény.</li></ul>`,
+  summary: R`<ul><li>Bizonyításnál két háromszöget keresel, összegyűjtöd a három egyenlő adatot, és megnevezed az alapesetet.</li><li>Tengelyes tükrözés irányításváltó, a többi irányítástartó.</li><li>Koordinátás tükrözésnél és forgatásnál a pont koordinátáit cseréled, illetve előjelüket váltod.</li></ul>`,
   cards: [[R`Egybevágósági alapesetek`, R`SSS; két oldal + közbezárt szög; oldal + két rajta fekvő szög; két oldal + a nagyobbal szemközti szög.`], [R`Tengelyes tükrözés definíciója`, R`$t$ pontjai fixek; más $P$-re $t$ a $PP'$ felezőmerőlegese.`], [R`Két metsző tengelyre tükrözés egymásutánja`, R`Forgatás a metszéspont körül a tengelyek szögének kétszeresével.`], [R`$90^\circ$-os forgatás az origó körül`, R`$(x;y)\mapsto(-y;x)$`]],
   selfcheck: [[R`Irányítástartó-e a középpontos tükrözés?`, R`Igen (a síkban ez $180^\circ$-os forgatás).`], [R`Középpontosan szimmetrikus-e a szabályos háromszög?`, R`Nem (de $120^\circ$-os forgásszimmetriája van).`]],
   links: [["hasonlosag","A hasonlóság az egybevágóság általánosítása."],["transzformaciok","Függvénytranszformációk mint geometriai transzformációk."],["vektorok","Eltolás vektorral."],["haromszogek","Egybevágóságon alapuló bizonyítások."]]
@@ -2822,16 +2643,13 @@ window.LESSONS.push(
     ["Párhuzamos szelők tétele (emelt)", R`Ha egy szög szárait párhuzamos egyenesekkel metsszük, akkor az egyik száron keletkező szakaszok aránya egyenlő a másik szár megfelelő szakaszainak arányával. Megfordítása: ha az arányok egyenlők, az egyenesek párhuzamosak. <strong>Párhuzamos szelőszakaszok tétele:</strong> a párhuzamosokból kimetszett szakaszok aránya egyenlő a csúcstól mért megfelelő szakaszok arányával.`],
     ["Belső szögfelező tétel (emelt)", R`A háromszög belső szögfelezője a szemközti oldalt a szomszédos oldalak arányában osztja: ha a $C$-nél lévő szögfelező $AB$-t $D$-ben metszi, akkor $\frac{AD}{DB}=\frac{AC}{BC}=\frac ba$.`]
   ],
-  method: R`<p><strong>A belső szögfelező tétel bizonyítása:</strong></p><ol>
-<li>Húzz $B$-n át párhuzamost a $CD$ szögfelezővel; ez az $AC$ egyenesét $E$-ben metszi.</li>
-<li>Szögek: $CEB\angle=ACD\angle$ (egyállású), $CBE\angle=DCB\angle$ (váltószög), és $ACD\angle=DCB\angle$ (szögfelező). Tehát $CEB\triangle$ egyenlő szárú: $CE=CB=a$.</li>
-<li>Párhuzamos szelők tétele az $A$ csúcsú szögre: $\frac{AD}{DB}=\frac{AC}{CE}=\frac ba$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Árnyék",
       q: R`Egy 1,8 m magas ember árnyéka 2,4 m, ugyanekkor egy fa árnyéka 16 m. Milyen magas a fa?`,
       steps: [R`A napsugarak párhuzamosak, a két derékszögű háromszög hasonló (két szögük egyenlő).`, R`$\frac x{16}=\frac{1{,}8}{2{,}4}$, $x=12$.`],
       ans: R`12 m.` },
-    { lvl: "alap", title: "Térfogatarány",
+    { extra: true, lvl: "alap", title: "Térfogatarány",
       q: R`Egy kúp alakú pohár 12 cm magas, színültig 360 ml fér bele. Mennyi folyadék van benne, ha 6 cm magasan áll?`,
       steps: [R`A folyadék kúpja hasonló a pohárhoz, arány $\lambda=\frac6{12}=\frac12$.`, R`Térfogatarány: $\lambda^3=\frac18$.`, R`$360\cdot\frac18=45$ ml.`],
       ans: R`45 ml.` },
@@ -2839,7 +2657,7 @@ window.LESSONS.push(
       q: R`Egy háromszög oldalai $a=6$, $b=9$, $c=10$ cm. A $C$ csúcsnál lévő belső szögfelező mekkora részekre osztja a $c$ oldalt?`,
       steps: [R`$\frac{AD}{DB}=\frac ba=\frac96=\frac32$.`, R`$AD+DB=10$, így $AD=6$, $DB=4$.`],
       ans: R`6 cm ($A$ felől) és 4 cm ($B$ felől).` },
-    { lvl: "emelt", title: "Párhuzamos szelőszakaszok",
+    { extra: true, lvl: "emelt", title: "Párhuzamos szelőszakaszok",
       q: R`Egy trapéz párhuzamos oldalai 10 és 4 cm, szárai 6 és 5 cm. Mennyivel kell meghosszabbítani a szárakat (a rövidebb alap felől), hogy egyeneseik metsszék egymást?`,
       steps: [R`A szárak egyenesei $O$-ban metszik egymást. A rövidebb alap és a hosszabb alap a párhuzamos szelőszakaszok.`, R`Arány: $\frac4{10}=\frac25$. A 6 cm-es szár egyenesén: $\frac{x}{x+6}=\frac25$, $5x=2x+12$, $x=4$.`, R`Ellenőrzés: $\frac4{4+6}=0{,}4=\frac4{10}$ ✓. A másik száron: $\frac y{y+5}=\frac25$, $y=\frac{10}3$.`],
       ans: R`A 6 cm-es szárat 4 cm-rel, az 5 cm-est $\frac{10}3$ cm-rel kell meghosszabbítani.` }
@@ -2854,7 +2672,7 @@ window.LESSONS.push(
       hints: [R`Használd a párhuzamos szelők tételének megfordítását, vagy a középpontos hasonlóságot a csúcsból $\lambda=\frac12$-del.`],
       sol: R`Legyen $F$ az $AC$, $G$ a $BC$ felezőpontja. $\frac{CF}{CA}=\frac{CG}{CB}=\frac12$, ezért a $C$ középpontú, $\frac12$ arányú középpontos hasonlóság $A$-t $F$-be, $B$-t $G$-be viszi. Középpontos hasonlóságnál a kép egyenes párhuzamos az eredetivel, és a szakasz hossza a felére változik: $FG\parallel AB$ és $FG=\frac{AB}2$.` }
   ],
-  summary: R`<ul><li>Hasonlóság: szögtartó, aránytartó.</li><li>Alapesetek: oldalarányok; két oldal aránya + közbezárt szög; két szög; két oldal aránya + a nagyobbal szemközti szög.</li><li>Terület $\lambda^2$, térfogat $\lambda^3$.</li><li>Szögfelező tétel: $\frac{AD}{DB}=\frac ba$.</li></ul>`,
+  summary: R`<ul><li>Párhuzamos egyenesek egyenlő szögeket adnak: ilyenkor hasonló háromszögeket keress.</li><li>Arányt mindig megfelelő oldalak között írj fel.</li><li>A belső szögfelező tételt a párhuzamos szelők tételéből bizonyítod.</li></ul>`,
   cards: [[R`Hasonló síkidomok területaránya`, R`$\lambda^2$`], [R`Hasonló testek térfogataránya`, R`$\lambda^3$`], [R`Belső szögfelező tétel`, R`$\dfrac{AD}{DB}=\dfrac{AC}{BC}$`], [R`Párhuzamos szelők tétele`, R`A szög szárain a párhuzamosok által kimetszett szakaszok aránya a két száron egyenlő.`], [R`Középpontos hasonlóság`, R`$\overrightarrow{OP'}=\lambda\overrightarrow{OP}$`]],
   selfcheck: [[R`Hasonló-e bármely két négyzet? Bármely két téglalap?`, R`Bármely két négyzet igen; két téglalap csak akkor, ha oldalaik aránya egyenlő.`]],
   links: [["egybevagosag","Egybevágósági transzformációk."],["haromszogek","Magasságtétel, befogótétel hasonlósággal."],["terfogat","Csonkagúla és csonkakúp térfogata hasonlósággal."],["vektorok","A középpontos hasonlóság vektorral írható le."]]
@@ -2876,14 +2694,9 @@ window.LESSONS.push(
     ["Pitagorasz-tétel és megfordítása", R`Derékszögű háromszögben $a^2+b^2=c^2$ ($c$ az átfogó). Megfordítva: ha egy háromszögben $a^2+b^2=c^2$, akkor a $c$-vel szemközti szög derékszög.`],
     ["Magasságtétel, befogótétel (emelt)", R`Derékszögű háromszögben az átfogóhoz tartozó magasság az átfogót $p$ és $q$ részekre osztja: $m^2=pq$ (magasságtétel), $a^2=cp$ és $b^2=cq$ (befogótétel, $p$ az $a$ befogó vetülete).`]
   ],
-  method: R`<p><strong>Bizonyítások vázlata (szóbelire):</strong></p><ol>
-<li><strong>Körülírt kör:</strong> az $AB$ és $BC$ felezőmerőlegese metszi egymást $O$-ban (nem párhuzamosak). $O$ egyenlő távol van $A$-tól és $B$-től, illetve $B$-től és $C$-től, tehát $A$-tól és $C$-től is, így rajta van $AC$ felezőmerőlegesén is. $OA=OB=OC$: a kör középpontja.</li>
-<li><strong>Beírt kör:</strong> ugyanígy, a szögfelezőkkel és az oldalegyenesektől mért távolsággal.</li>
-<li><strong>Pitagorasz:</strong> egy $a+b$ oldalú négyzetet kétféleképpen bontunk fel: 4 egybevágó derékszögű háromszögre + egy $c$ oldalú négyzetre, illetve 4 háromszögre + egy $a$ és egy $b$ oldalú négyzetre. A 4 háromszöget elhagyva: $c^2=a^2+b^2$.</li>
-<li><strong>Megfordítás:</strong> szerkesszünk egy $a$, $b$ befogójú derékszögű háromszöget; átfogója Pitagorasz szerint $\sqrt{a^2+b^2}=c$. A két háromszög három oldala egyenlő, tehát egybevágók, így az eredeti háromszögben is derékszög van.</li>
-<li><strong>Magasság- és befogótétel:</strong> az átfogóhoz tartozó magasság a háromszöget két, az eredetihez hasonló háromszögre bontja; a megfelelő oldalak arányából: $\frac mp=\frac qm$, $\frac pa=\frac ac$.</li></ol>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Szerkeszthetőség",
+    { extra: true, lvl: "alap", title: "Szerkeszthetőség",
       q: R`Létezik-e háromszög 3, 5 és 9 cm-es oldalakkal? És 5, 7, 11 cm-rel? Ha igen, milyen a legnagyobb szöge?`,
       steps: [R`$3+5=8<9$: nem létezik.`, R`$5+7=12>11$ (a többi is teljesül): létezik.`, R`$5^2+7^2=74<121=11^2$: a legnagyobb szög tompaszög (koszinusztétellel is ellenőrizhető).`],
       ans: R`Az első nem, a második tompaszögű.` },
@@ -2906,7 +2719,7 @@ window.LESSONS.push(
       hints: [R`Legyen $S$ két súlyvonal ($AF_a$ és $BF_b$) metszéspontja. Az $F_aF_b$ középvonal párhuzamos $AB$-vel és fele akkora.`, R`$ABS$ és $F_aF_bS$ háromszögek hasonlók.`],
       sol: R`Legyen $S$ az $AF_a$ és $BF_b$ súlyvonalak metszéspontja. $F_aF_b$ középvonal: $F_aF_b\parallel AB$, $F_aF_b=\frac{AB}2$. Az $ABS$ és $F_aF_bS$ háromszögek szögei egyenlők (csúcsszögek, váltószögek), tehát hasonlók, arányuk $2:1$. Így $AS:SF_a=2:1$ és $BS:SF_b=2:1$. Ugyanígy a $C$-ből induló súlyvonal is az $AF_a$-t $2:1$ arányban metszi – de ilyen pont az $AF_a$-n csak egy van, tehát mindhárom súlyvonal átmegy $S$-en.` }
   ],
-  summary: R`<ul><li>Háromszög-egyenlőtlenség, szögösszeg $180^\circ$, külső szög tétele.</li><li>Felezőmerőlegesek → körülírt kör; szögfelezők → beírt kör; súlyvonalak → súlypont ($2:1$); magasságok → magasságpont.</li><li>Pitagorasz és megfordítása; $m^2=pq$, $a^2=cp$.</li></ul>`,
+  summary: R`<ul><li>A szóbelin a körülírt és a beírt kör létezését, a Pitagorasz-tételt és megfordítását, valamint a magasság- és befogótételt bizonyítani is kell.</li><li>Hogy a háromszög hegyes-, derék- vagy tompaszögű-e, a Pitagorasz-tétel megfordításával döntöd el.</li><li>Derékszögű háromszögben a terület kétféle felírása adja az átfogóhoz tartozó magasságot.</li></ul>`,
   cards: [[R`Pitagorasz-tétel`, R`$a^2+b^2=c^2$`], [R`Magasságtétel`, R`$m^2=p\cdot q$`], [R`Befogótétel`, R`$a^2=c\cdot p$, $b^2=c\cdot q$`], [R`Súlypont`, R`A súlyvonalakat $2:1$ arányban osztja (csúcs felől nagyobb).`], [R`Derékszögű háromszög beírt körének sugara`, R`$r=\dfrac{a+b-c}2$`]],
   selfcheck: [[R`Hol van a körülírt kör középpontja tompaszögű háromszögnél?`, R`A háromszögön kívül.`], [R`Melyik nevezetes pont van mindig a háromszög belsejében?`, R`A súlypont és a beírt kör középpontja.`]],
   links: [["sin-cos-tetel","Általános háromszögek: szinusz- és koszinusztétel."],["hasonlosag","A magasság- és befogótétel hasonlóságon alapul."],["ponthalmazok","Felezőmerőleges és szögfelező mint ponthalmaz."],["terulet","Háromszög területképletei."]]
@@ -2925,14 +2738,13 @@ window.LESSONS.push(
     ["Húrnégyszög (emelt)", R`Négyszög, amelynek csúcsai egy körön vannak. Tétel: konvex húrnégyszögben a szemközti szögek összege $180^\circ$. Megfordítás: ha egy konvex négyszögben a szemközti szögek összege $180^\circ$, akkor húrnégyszög.`],
     ["Érintőnégyszög (emelt)", R`Négyszög, amelynek oldalai egy kör érintői. Tétel: a szemközti oldalak összege egyenlő: $a+c=b+d$. Megfordítás: ha egy konvex négyszögben $a+c=b+d$, akkor érintőnégyszög.`]
   ],
-  method: R`<p><strong>A húrnégyszög-tétel bizonyítása:</strong> a $B$ és $D$ csúcsnál lévő szögek ugyanazon húr ($AC$) két kerületi szöge a kör két különböző ívén. A hozzájuk tartozó középponti szögek összege $360^\circ$, és a kerületi szög a középponti fele, így $\beta+\delta=180^\circ$.</p>
-<p><strong>Az érintőnégyszög-tétel bizonyítása:</strong> külső pontból húzott érintőszakaszok egyenlők. Jelölje $x,y,z,w$ a csúcsokból húzott érintőszakaszokat. Ekkor $a=x+y$, $b=y+z$, $c=z+w$, $d=w+x$, így $a+c=x+y+z+w=b+d$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szabályos sokszög",
       q: R`Hány oldalú az a szabályos sokszög, amelynek egy belső szöge $140^\circ$? Hány átlója van?`,
       steps: [R`Külső szög: $180^\circ-140^\circ=40^\circ$; a külső szögek összege $360^\circ$, így $n=\frac{360}{40}=9$.`, R`Átlók: $\frac{9\cdot6}2=27$.`],
       ans: R`Kilencszög, 27 átlóval.` },
-    { lvl: "alap", title: "Trapéz",
+    { extra: true, lvl: "alap", title: "Trapéz",
       q: R`Egy húrtrapéz alapjai 14 és 6 cm, szárai 5 cm. Mekkora a magassága és a területe?`,
       steps: [R`A szár vetülete az alapon: $\frac{14-6}2=4$.`, R`$m=\sqrt{25-16}=3$.`, R`$T=\frac{14+6}2\cdot3=30$.`],
       ans: R`$m=3$ cm, $T=30\ \text{cm}^2$.` },
@@ -2950,7 +2762,7 @@ window.LESSONS.push(
       hints: [R`A két adott szög lehet szemközti vagy szomszédos.`, R`Szemközti szögek összege $180^\circ$.`],
       sol: R`Ha szemköztiek lennének, összegük $180^\circ$ lenne, de $72+96=168$ – tehát szomszédosak. A $72^\circ$-kal szemközti szög $108^\circ$, a $96^\circ$-kal szemközti $84^\circ$. A szögek sorban: $72^\circ, 96^\circ, 108^\circ, 84^\circ$.` }
   ],
-  summary: R`<ul><li>Belső szögösszeg $(n-2)180^\circ$, külső $360^\circ$, átlók $\frac{n(n-3)}2$.</li><li>Húrnégyszög ⇔ szemközti szögek összege $180^\circ$.</li><li>Konvex négyszög érintőnégyszög ⇔ szemközti oldalainak összege egyenlő.</li></ul>`,
+  summary: R`<ul><li>Szabályos sokszögnél a külső szögből számolod ki az oldalszámot.</li><li>A húrnégyszög- és az érintőnégyszög-tételt bizonyítani is kell, és mindkettő megfordítva is igaz.</li><li>Trapéznál a szárból és az alapok különbségéből derékszögű háromszöget kapsz.</li></ul>`,
   cards: [[R`Konvex $n$-szög átlóinak száma`, R`$\dfrac{n(n-3)}2$`], [R`Belső szögösszeg`, R`$(n-2)\cdot180^\circ$`], [R`Húrnégyszög tétele`, R`Szemközti szögek összege $180^\circ$.`], [R`Érintőnégyszög tétele`, R`$a+c=b+d$`]],
   selfcheck: [[R`Húrnégyszög-e minden téglalap?`, R`Igen, szemközti szögeik összege $180^\circ$.`], [R`Érintőnégyszög-e minden rombusz?`, R`Igen, szemközti oldalaik összege egyenlő.`]],
   links: [["kor-geometria","A kerületi szögek tétele."],["grafok","Átlók száma és a teljes gráf élszáma."],["terulet","Négyszögek és szabályos sokszögek területe."]]
@@ -2971,17 +2783,13 @@ window.LESSONS.push(
     ["Látókör (emelt)", R`Azon pontok halmaza a síkban, amelyekből egy adott $AB$ szakasz adott $\alpha$ szögben látszik ($0^\circ<\alpha<180^\circ$): két, az $AB$-re szimmetrikus körív ($A$ és $B$ nélkül). $\alpha=90^\circ$ esetén a Thalész-kör.`],
     ["Thalész-tétel és megfordítása", R`Ha egy kör átmérőjének két végpontját a kör egy további pontjával összekötjük, derékszögű háromszöget kapunk. Megfordítva: a derékszögű háromszög köré írt kör középpontja az átfogó felezőpontja.`]
   ],
-  method: R`<p><strong>A kerületi és középponti szögek tételének bizonyítása – három eset:</strong></p><ol>
-<li><strong>A középpont a kerületi szög egyik szárán van:</strong> $OC=OB$ miatt az $OCB$ háromszög egyenlő szárú, a $C$-nél és $B$-nél lévő szögek $\gamma$-k. A középponti szög ennek külső szöge: $2\gamma$.</li>
-<li><strong>A középpont a kerületi szög belsejében van:</strong> húzd be a $C$-n és $O$-n átmenő átmérőt; két, az 1. esethez hasonló részre bomlik, az összegek: $2\gamma_1+2\gamma_2=2\gamma$.</li>
-<li><strong>A középpont a szögtartományon kívül van:</strong> ugyanígy az átmérővel, de különbséggel.</li></ol>
-<p><strong>Thalész-tétel bizonyítása:</strong> $OA=OB=OC$, így $AOC$ és $BOC$ egyenlő szárú; a szögek $\alpha,\alpha,\beta,\beta$, és $2\alpha+2\beta=180^\circ$, tehát $\alpha+\beta=90^\circ$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Érintőszakasz",
       q: R`Egy 5 cm sugarú kör középpontjától 13 cm-re lévő pontból érintőt húzunk. Milyen hosszú az érintőszakasz?`,
       steps: [R`Az érintő merőleges a sugárra, így derékszögű háromszög keletkezik: átfogó 13, egyik befogó 5.`, R`$e=\sqrt{169-25}=12$.`],
       ans: R`12 cm.` },
-    { lvl: "alap", title: "Körcikk",
+    { extra: true, lvl: "alap", title: "Körcikk",
       q: R`Mekkora a 6 cm sugarú kör $75^\circ$-os középponti szögéhez tartozó ívének hossza és a körcikk területe?`,
       steps: [R`$i=2\cdot6\pi\cdot\frac{75}{360}=2{,}5\pi\approx7{,}85$ cm.`, R`$t=36\pi\cdot\frac{75}{360}=7{,}5\pi\approx23{,}56\ \text{cm}^2$.`],
       ans: R`$\approx7{,}85$ cm és $\approx23{,}56\ \text{cm}^2$.` },
@@ -2989,7 +2797,7 @@ window.LESSONS.push(
       q: R`Egy körben az $AB$ húrhoz tartozó középponti szög $110^\circ$. Mekkora szögben látszik az $AB$ húr a kör egy $C$ pontjából?`,
       steps: [R`Ha $C$ a nagyobbik íven van: kerületi szög $=\frac{110^\circ}2=55^\circ$.`, R`Ha a kisebbik íven: a másik ívhez tartozó középponti szög $250^\circ$, a kerületi szög $125^\circ$ (és $55+125=180$, húrnégyszög!).`],
       ans: R`$55^\circ$ vagy $125^\circ$, attól függően, melyik íven van $C$.` },
-    { lvl: "emelt", title: "Radián",
+    { extra: true, lvl: "emelt", title: "Radián",
       q: R`Váltsd át: $135^\circ$ radiánba, $\frac{7\pi}6$ fokba. Mekkora az 1 rad középponti szöghöz tartozó ív egy 4 cm sugarú körben?`,
       steps: [R`$135\cdot\frac\pi{180}=\frac{3\pi}4$.`, R`$\frac{7\pi}6\cdot\frac{180}\pi=210^\circ$.`, R`$i=r\alpha=4$ cm.`],
       ans: R`$\frac{3\pi}4$; $210^\circ$; 4 cm.` }
@@ -3003,7 +2811,7 @@ window.LESSONS.push(
       hints: [R`A középponti szög $120^\circ$.`, R`Az $OAB$ egyenlő szárú háromszögben a szárszög $120^\circ$.`],
       sol: R`Két, az $AB$-re szimmetrikus körív (végpontok nélkül). A középponti szög $2\cdot60^\circ=120^\circ$; az $OAB$ háromszögben $\frac{AB}2=r\sin60^\circ$, $3=r\frac{\sqrt3}2$, $r=2\sqrt3\approx3{,}46$ cm.` }
   ],
-  summary: R`<ul><li>Érintő ⟂ sugár; érintőszakaszok egyenlők.</li><li>$180^\circ=\pi$ rad; $i=r\alpha$, $t=\frac{r^2\alpha}2$ (radiánban).</li><li>Kerületi szög = középponti szög fele; azonos ívhez tartozó kerületi szögek egyenlők.</li><li>Thalész: átmérő fölötti kerületi szög derékszög.</li></ul>`,
+  summary: R`<ul><li>A kerületi és középponti szögek tételét három esetre bontva, a Thalész-tételt egyenlő szárú háromszögekkel bizonyítod.</li><li>Húrnál a középpontból húzott merőleges felezi a húrt – derékszögű háromszöget kapsz.</li><li>Ívhossznál és körcikknél fokban arányossággal, radiánban képlettel számolj.</li></ul>`,
   cards: [[R`Kerületi és középponti szög tétele`, R`A kerületi szög fele az ugyanazon ívhez tartozó középponti szögnek.`], [R`Thalész-tétel`, R`A félkörívhez tartozó kerületi szög derékszög.`], [R`Fok → radián`, R`$\alpha_{rad}=\alpha^\circ\cdot\dfrac\pi{180}$`], [R`Ívhossz és körcikk radiánban`, R`$i=r\alpha$, $t=\dfrac{r^2\alpha}2$`], [R`Látókör`, R`Azon pontok, amelyekből egy szakasz adott szögben látszik: két szimmetrikus körív.`]],
   selfcheck: [[R`Mekkora szögben látszik az átmérő a kör egy pontjából?`, R`$90^\circ$.`], [R`Mi a látókör $90^\circ$ esetén?`, R`Az $AB$ fölé írt Thalész-kör ($A$ és $B$ nélkül).`]],
   links: [["negyszog-sokszog","Húrnégyszög tétele a kerületi szögekből."],["haromszogek","Körülírt kör."],["koord-kor-parabola","A kör egyenlete."],["szogfuggvenyek","Radián az egységkörön."]]
@@ -3035,11 +2843,7 @@ window.LESSONS.push(
     ["Koordinátákból (emelt)", R`$\vec a\cdot\vec b=a_1b_1+a_2b_2$. Szög: $\cos\gamma=\dfrac{a_1b_1+a_2b_2}{|\vec a||\vec b|}$.`],
     [R`$90^\circ$-os elforgatott (emelt)`, R`$\vec a(a_1;a_2)$ pozitív irányú $90^\circ$-os elforgatottja $\vec a'(-a_2;a_1)$, negatív irányúé $(a_2;-a_1)$.`]
   ],
-  method: R`<p><strong>A koordinátás skaláris szorzat bizonyítása:</strong></p><ol>
-<li>Ha a vektorok párhuzamosak vagy valamelyik nullvektor, külön ellenőrizhető. Egyébként vegyük fel őket közös kezdőpontból: a $\vec a$, $\vec b$ és $\vec a-\vec b$ háromszöget alkot.</li>
-<li>Koszinusztétel: $|\vec a-\vec b|^2=|\vec a|^2+|\vec b|^2-2|\vec a||\vec b|\cos\gamma$.</li>
-<li>Koordinátákkal: $(a_1-b_1)^2+(a_2-b_2)^2=a_1^2+a_2^2+b_1^2+b_2^2-2|\vec a||\vec b|\cos\gamma$.</li>
-<li>Kifejtve és egyszerűsítve: $-2a_1b_1-2a_2b_2=-2|\vec a||\vec b|\cos\gamma$, tehát $|\vec a||\vec b|\cos\gamma=a_1b_1+a_2b_2$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Műveletek koordinátákkal",
       q: R`$\vec a(3;4)$, $\vec b(-2;1)$. Számítsd ki: $\vec a+\vec b$, $2\vec a-3\vec b$, $|\vec a|$.`,
@@ -3049,7 +2853,7 @@ window.LESSONS.push(
       q: R`Mekkora szöget zár be $\vec a(3;4)$ és $\vec b(-2;1)$? Add meg $\vec a$ $+90^\circ$-os elforgatottját is!`,
       steps: [R`$\vec a\cdot\vec b=-6+4=-2$.`, R`$\cos\gamma=\frac{-2}{5\sqrt5}\approx-0{,}1789$, $\gamma\approx100{,}3^\circ$.`, R`Elforgatott: $(-4;3)$. Ellenőrzés: $(3;4)\cdot(-4;3)=0$ – merőleges ✓, hossza 5 ✓.`],
       ans: R`$\approx100{,}3^\circ$; $(-4;3)$.` },
-    { lvl: "emelt", title: "Vektorfelbontás",
+    { extra: true, lvl: "emelt", title: "Vektorfelbontás",
       q: R`Bontsd fel a $\vec c(4;7)$ vektort az $\vec a(1;2)$ és $\vec b(2;1)$ irányú összetevőkre!`,
       steps: [R`$\vec c=\alpha\vec a+\beta\vec b$: $\alpha+2\beta=4$, $2\alpha+\beta=7$.`, R`$\alpha=\frac{10}3$, $\beta=\frac13$.`, R`Ellenőrzés: $\frac{10}3(1;2)+\frac13(2;1)=(4;7)$ ✓.`],
       ans: R`$\vec c=\frac{10}3\vec a+\frac13\vec b$.` }
@@ -3062,7 +2866,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Igazold vektorokkal, hogy a rombusz átlói merőlegesek egymásra!`, hints: [R`Az átlók: $\vec a+\vec b$ és $\vec a-\vec b$, ahol $|\vec a|=|\vec b|$.`],
       sol: R`Az oldalvektorok $\vec a$, $\vec b$, $|\vec a|=|\vec b|$. Az átlók $\vec a+\vec b$ és $\vec a-\vec b$. Skaláris szorzatuk $|\vec a|^2-|\vec b|^2=0$, tehát merőlegesek.` }
   ],
-  summary: R`<ul><li>Műveletek koordinátánként.</li><li>$\vec a\cdot\vec b=|\vec a||\vec b|\cos\gamma=a_1b_1+a_2b_2$.</li><li>Merőleges ⇔ skaláris szorzat 0.</li><li>$90^\circ$-os elforgatott: $(-a_2;a_1)$.</li><li>Nem párhuzamos $\vec a,\vec b$ szerint minden vektor egyértelműen felbontható.</li></ul>`,
+  summary: R`<ul><li>Műveletek koordinátánként.</li><li>Két vektor szögét a skaláris szorzat két alakjából számolod.</li><li>Merőleges ⇔ skaláris szorzat 0.</li><li>Nem párhuzamos $\vec a,\vec b$ szerint minden vektor egyértelműen felbontható.</li><li>A koordinátás skaláris szorzat képletét a koszinusztételből bizonyítod.</li></ul>`,
   cards: [[R`Skaláris szorzat definíciója`, R`$\vec a\cdot\vec b=|\vec a||\vec b|\cos\gamma$`], [R`Skaláris szorzat koordinátákból`, R`$a_1b_1+a_2b_2$`], [R`Vektor hossza`, R`$\sqrt{a_1^2+a_2^2}$`], [R`$+90^\circ$-os elforgatott`, R`$(a_1;a_2)\mapsto(-a_2;a_1)$`], [R`Vektorfelbontás tétele`, R`Nem párhuzamos $\vec a,\vec b$ esetén $\vec c=\alpha\vec a+\beta\vec b$ egyértelműen.`]],
   selfcheck: [[R`Mikor negatív a skaláris szorzat?`, R`Ha a vektorok szöge tompaszög.`], [R`Mennyi $\vec a\cdot\vec a$?`, R`$|\vec a|^2$.`]],
   links: [["koord-pont-egyenes","Normálvektor és irányvektor."],["sin-cos-tetel","A koszinusztétel a bizonyításban."],["egybevagosag","Eltolás vektorral."],["hasonlosag","Középpontos hasonlóság vektorral."]]
@@ -3081,11 +2885,7 @@ window.LESSONS.push(
     ["Előjelek negyedenként", R`I.: minden pozitív. II.: csak $\sin$. III.: csak $\mathrm{tg}$. IV.: csak $\cos$.`],
     ["Addíciós tételek (emelt)", R`$\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$; $\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta$; $\mathrm{tg}(\alpha+\beta)=\frac{\mathrm{tg}\,\alpha+\mathrm{tg}\,\beta}{1-\mathrm{tg}\,\alpha\,\mathrm{tg}\,\beta}$. Kétszeres szögek: $\sin2\alpha=2\sin\alpha\cos\alpha$, $\cos2\alpha=\cos^2\alpha-\sin^2\alpha$, $\mathrm{tg}\,2\alpha=\frac{2\,\mathrm{tg}\,\alpha}{1-\mathrm{tg}^2\alpha}$.`]
   ],
-  method: R`<p><strong>Tetszőleges szög szögfüggvénye:</strong></p><ol>
-<li>Vonj le $360^\circ$ többszöröseit, hogy a szög $0^\circ$ és $360^\circ$ közé essen.</li>
-<li>Állapítsd meg a negyedet → előjel.</li>
-<li>Keresd meg a hegyesszögű „redukált” szöget (az $x$-tengellyel bezárt szög).</li>
-<li>A redukált szög szögfüggvénye a megfelelő előjellel.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Derékszögű háromszög",
       q: R`Egy 5 m hosszú létra a fal tövétől 1,5 m-re áll. Mekkora szöget zár be a talajjal, és milyen magasan éri a falat?`,
@@ -3095,7 +2895,7 @@ window.LESSONS.push(
       q: R`Számítsd ki: $\sin210^\circ$, $\cos300^\circ$, $\mathrm{tg}\,135^\circ$, $\sin(-60^\circ)$.`,
       steps: [R`$210^\circ$: III. negyed, redukált $30^\circ$, $\sin<0$: $-\frac12$.`, R`$300^\circ$: IV. negyed, redukált $60^\circ$, $\cos>0$: $\frac12$.`, R`$135^\circ$: II. negyed, redukált $45^\circ$, $\mathrm{tg}<0$: $-1$.`, R`$-60^\circ$: IV. negyed: $-\frac{\sqrt3}2$.`],
       ans: R`$-\frac12$, $\frac12$, $-1$, $-\frac{\sqrt3}2$.` },
-    { lvl: "emelt", title: "Addíciós tétel",
+    { extra: true, lvl: "emelt", title: "Addíciós tétel",
       q: R`Számítsd ki pontosan $\sin75^\circ$ értékét. Ha $\alpha$ hegyesszög és $\sin\alpha=\frac35$, mennyi $\sin2\alpha$ és $\cos2\alpha$?`,
       steps: [R`$\sin75^\circ=\sin(45^\circ+30^\circ)=\frac{\sqrt2}2\cdot\frac{\sqrt3}2+\frac{\sqrt2}2\cdot\frac12=\frac{\sqrt6+\sqrt2}4\approx0{,}9659$.`, R`$\cos\alpha=\sqrt{1-\frac9{25}}=\frac45$ (hegyesszög, pozitív).`, R`$\sin2\alpha=2\cdot\frac35\cdot\frac45=\frac{24}{25}$; $\cos2\alpha=\frac{16}{25}-\frac9{25}=\frac7{25}$.`],
       ans: R`$\frac{\sqrt6+\sqrt2}4$; $\frac{24}{25}$ és $\frac7{25}$.` }
@@ -3107,7 +2907,7 @@ window.LESSONS.push(
     { lvl: 2, q: R`Ha $\cos\alpha=-\frac5{13}$ és $\alpha$ tompaszög, mennyi $\sin\alpha$ és $\mathrm{tg}\,\alpha$?`, hints: [R`Tompaszögnél $\sin>0$.`], sol: R`$\sin\alpha=\frac{12}{13}$, $\mathrm{tg}\,\alpha=-\frac{12}5$.` },
     { lvl: 3, q: R`Igazold: $\dfrac{\sin2\alpha}{1+\cos2\alpha}=\mathrm{tg}\,\alpha$ (ahol mindkét oldal értelmezett).`, hints: [R`$1+\cos2\alpha=2\cos^2\alpha$.`], sol: R`$\frac{2\sin\alpha\cos\alpha}{2\cos^2\alpha}=\frac{\sin\alpha}{\cos\alpha}=\mathrm{tg}\,\alpha$.` }
   ],
-  summary: R`<ul><li>Hegyesszögre: arányok a derékszögű háromszögben.</li><li>Általános definíció: az elforgatott egységvektor koordinátái.</li><li>$\sin^2+\cos^2=1$; kiegészítő szög: $\sin$ marad, $\cos$ előjelet vált.</li><li>Addíciós tételek a függvénytáblázatban.</li></ul>`,
+  summary: R`<ul><li>Hegyesszögre: arányok a derékszögű háromszögben.</li><li>Általános definíció: az elforgatott egységvektor koordinátái.</li><li>Kiegészítő szögnél a szinusz marad, a koszinusz előjelet vált.</li><li>Addíciós tételek a függvénytáblázatban.</li></ul>`,
   cards: [[R`Trigonometrikus Pitagorasz`, R`$\sin^2\alpha+\cos^2\alpha=1$`], [R`$\sin(180^\circ-\alpha)$, $\cos(180^\circ-\alpha)$`, R`$\sin\alpha$; $-\cos\alpha$`], [R`$\sin(\alpha+\beta)$`, R`$\sin\alpha\cos\beta+\cos\alpha\sin\beta$`], [R`$\cos(\alpha+\beta)$`, R`$\cos\alpha\cos\beta-\sin\alpha\sin\beta$`], [R`Általános definíció`, R`Az $\alpha$-val elforgatott egységvektor: $(\cos\alpha;\sin\alpha)$.`]],
   selfcheck: [[R`Melyik negyedben negatív a szinusz és pozitív a koszinusz?`, R`IV.`], [R`Mennyi $\cos90^\circ$ és $\mathrm{tg}\,90^\circ$?`, R`$0$; a tangens nem értelmezett.`]],
   links: [["sin-cos-tetel","Általános háromszögek."],["trig-egyenletek","Trigonometrikus egyenletek."],["alapfuggvenyek","A trigonometrikus függvények."],["kor-geometria","Radián, egységkör."]]
@@ -3123,11 +2923,7 @@ window.LESSONS.push(
     ["Koszinusztétel", R`$c^2=a^2+b^2-2ab\cos\gamma$. Akkor használd, ha két oldal és a közbezárt szög, vagy mindhárom oldal ismert. $\gamma=90^\circ$ esetén a Pitagorasz-tétel.`],
     ["Kétértelmű eset", R`Ha két oldal és a kisebbikkel szemközti szög adott, a szinusztétel két szöget adhat ($\alpha$ és $180^\circ-\alpha$). Mindkettő jó, ha a szögösszeg $180^\circ$ alatt marad.`]
   ],
-  method: R`<p><strong>Bizonyítások:</strong></p><ol>
-<li><strong>Szinusztétel:</strong> húzd be a $C$-ből induló $m_c$ magasságot. Két derékszögű háromszögből $m_c=b\sin\alpha$ és $m_c=a\sin\beta$ (tompaszögnél a kiegészítő szög szinusza ugyanaz). Tehát $\frac a{\sin\alpha}=\frac b{\sin\beta}$; ugyanígy a harmadik párra.</li>
-<li><strong>Koszinusztétel (vektorokkal):</strong> legyen $\vec a=\overrightarrow{CB}$, $\vec b=\overrightarrow{CA}$. Ekkor $\overrightarrow{AB}=\vec a-\vec b$, és $c^2=(\vec a-\vec b)^2=a^2+b^2-2\vec a\cdot\vec b=a^2+b^2-2ab\cos\gamma$.</li>
-<li><strong>Koszinusztétel (koordinátákkal):</strong> $C=(0;0)$, $B=(a;0)$, $A=(b\cos\gamma;b\sin\gamma)$; $c^2=(a-b\cos\gamma)^2+b^2\sin^2\gamma=a^2+b^2-2ab\cos\gamma$.</li></ol>
-<p><strong>Melyik tétel kell?</strong> Oldal–szemközti szög pár ismert → szinusz. Két oldal + közbezárt szög, vagy három oldal → koszinusz. Szöget koszinusztétellel érdemes számolni, mert az egyértelmű.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Koszinusztétel",
       q: R`Egy háromszögben $a=8$, $b=5$, $\gamma=60^\circ$. Számítsd ki a többi adatot!`,
@@ -3147,7 +2943,7 @@ window.LESSONS.push(
       hints: [R`A távolabbi pontnál $32^\circ$; a két pont és a toronycsúcs háromszögében a csúcsnál lévő szög $45^\circ-32^\circ=13^\circ$.`, R`Szinusztétel a közelebbi pont és a csúcs távolságára.`],
       sol: R`Legyen $P$ (távolabbi), $Q$ (közelebbi), $T$ a csúcs. $PQT$-ben $P$-nél $32^\circ$, $Q$-nál $135^\circ$, $T$-nél $13^\circ$. $QT=\frac{50\sin32^\circ}{\sin13^\circ}\approx117{,}8$ m. Magasság: $QT\sin45^\circ\approx83{,}3$ m.` }
   ],
-  summary: R`<ul><li>Szinusztétel: oldal–szemközti szög párok aránya állandó ($2R$).</li><li>Koszinusztétel: $c^2=a^2+b^2-2ab\cos\gamma$.</li><li>Szinusztételnél figyelj a kétértelmű esetre.</li></ul>`,
+  summary: R`<ul><li>Szinusztétel: oldal–szemközti szög párok aránya állandó ($2R$).</li><li>Koszinusztétel: két oldalból és a közbezárt szögből a harmadik oldal, három oldalból bármelyik szög.</li><li>Szinusztételnél figyelj a kétértelmű esetre.</li></ul>`,
   cards: [[R`Szinusztétel`, R`$\frac a{\sin\alpha}=\frac b{\sin\beta}=\frac c{\sin\gamma}=2R$`], [R`Koszinusztétel`, R`$c^2=a^2+b^2-2ab\cos\gamma$`], [R`Szög koszinusztétellel`, R`$\cos\gamma=\frac{a^2+b^2-c^2}{2ab}$`]],
   selfcheck: [[R`Miért biztonságosabb szöget koszinusztétellel számolni?`, R`Mert $0^\circ$ és $180^\circ$ között a koszinusz egyértelműen meghatározza a szöget, a szinusz nem.`]],
   links: [["szogfuggvenyek","A szögfüggvények."],["haromszogek","Háromszög-összefüggések, Pitagorasz."],["vektorok","A koszinusztétel vektoros bizonyítása."],["terulet",R`$t=\frac{ab\sin\gamma}2$.`]]
@@ -3183,7 +2979,7 @@ window.LESSONS.push(
       q: R`$A(1;2)$, $B(7;-6)$, $C(4;7)$. Írd fel $AB$ felezőmerőlegesét, add meg az $A$-hoz közelebbi harmadolópontot és a háromszög súlypontját!`,
       steps: [R`Normálvektor $\overrightarrow{AB}=(6;-8)\parallel(3;-4)$, pont $F(4;-2)$: $3x-4y=12+8=20$.`, R`Harmadolópont: $\frac{2A+B}3=\left(\frac{9}3;\frac{-2}3\right)=\left(3;-\frac23\right)$.`, R`Súlypont: $\left(\frac{12}3;\frac33\right)=(4;1)$.`],
       ans: R`$3x-4y=20$; $\left(3;-\frac23\right)$; $S(4;1)$.` },
-    { lvl: "emelt", title: "Hajlásszög",
+    { extra: true, lvl: "emelt", title: "Hajlásszög",
       q: R`Mekkora szöget zár be az $y=2x+1$ és az $y=-x+3$ egyenes? Hol metszik egymást?`,
       steps: [R`$\mathrm{tg}\,\varphi=\left|\frac{-1-2}{1+2\cdot(-1)}\right|=3$, $\varphi\approx71{,}57^\circ$.`, R`Metszéspont: $2x+1=-x+3$, $x=\frac23$, $y=\frac73$.`],
       ans: R`$\approx71{,}57^\circ$; $\left(\frac23;\frac73\right)$.` }
@@ -3199,7 +2995,7 @@ window.LESSONS.push(
       hints: [R`Írd fel a $P$-n átmenő, az egyenesre merőleges egyenest (irányvektora a normálvektor).`, R`Keresd meg a talppontot, majd a távolságot.`],
       sol: R`Merőleges egyenes: irányvektor $(3;4)$, normálvektor $(4;-3)$: $4x-3y=5$. Metszéspont: $3x+4y=10$ és $4x-3y=5$: $x=2$, $y=1$. Távolság: $\sqrt{9+16}=5$. (Képlettel: $\frac{|15+20-10|}{5}=5$ ✓.)` }
   ],
-  summary: R`<ul><li>Távolság Pitagorasszal, felezőpont átlaggal, súlypont három pont átlagával.</li><li>$y=mx+b$; normálvektoros alak $Ax+By=C$.</li><li>Párhuzamos: $m_1=m_2$; merőleges: $m_1m_2=-1$.</li><li>Hajlásszög irány- vagy normálvektorok szögéből.</li></ul>`,
+  summary: R`<ul><li>Távolság Pitagorasszal, felezőpont átlaggal, súlypont három pont átlagával.</li><li>Egyenest egy pontból és egy irány- vagy normálvektorból írsz fel.</li><li>Párhuzamosságot és merőlegességet a meredekségekből vagy a normálvektorokból döntöd el.</li><li>Hajlásszög irány- vagy normálvektorok szögéből.</li></ul>`,
   cards: [[R`Két pont távolsága`, R`$\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$`], [R`Súlypont koordinátái`, R`$\left(\frac{x_1+x_2+x_3}3;\frac{y_1+y_2+y_3}3\right)$`], [R`Normálvektoros egyenlet`, R`$Ax+By=Ax_0+By_0$`], [R`Merőlegesség meredekséggel`, R`$m_1\cdot m_2=-1$`], [R`Harmadolópont ($A$-hoz közelebb)`, R`$\frac{2A+B}3$`]],
   selfcheck: [[R`Mi a meredeksége a $2x-5y=7$ egyenesnek?`, R`$y=\frac25x-\frac75$, tehát $\frac25$.`]],
   links: [["vektorok","Vektorok, skaláris szorzat."],["linearis","Metszéspont egyenletrendszerrel."],["koord-kor-parabola","Kör és egyenes."],["haromszogek","Nevezetes vonalak és pontok."]]
@@ -3218,11 +3014,7 @@ window.LESSONS.push(
     ["Két kör (emelt)", R`$d$ a középpontok távolsága: $d>r_1+r_2$: kívül, nincs közös pont; $d=r_1+r_2$: kívülről érintik; $|r_1-r_2|<d<r_1+r_2$: két metszéspont; $d=|r_1-r_2|$: belülről érintik; $d<|r_1-r_2|$: egyik a másikban. Metszéspontok: a két egyenletet kivonva elsőfokú egyenletet (a közös húr egyenesét) kapunk.`],
     ["Parabola (emelt)", R`Fókusz $F\left(0;\frac p2\right)$, vezéregyenes $y=-\frac p2$: $\sqrt{x^2+\left(y-\frac p2\right)^2}=y+\frac p2$, négyzetre emelve $x^2=2py$. Eltolt alak: $y=\frac1{2p}(x-u)^2+v$, tengely $x=u$, csúcs $(u;v)$, fókusz $\left(u;v+\frac p2\right)$.`]
   ],
-  method: R`<p><strong>Kör és egyenes metszéspontja:</strong></p><ol>
-<li>Fejezd ki az egyenes egyenletéből az egyik ismeretlent.</li>
-<li>Helyettesítsd be a kör egyenletébe → másodfokú egyenlet.</li>
-<li>Diszkrimináns → hány közös pont; megoldás → $x$ értékek → $y$ értékek.</li>
-<li>Ellenőrizd mindkét egyenletben.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kör egyenlete",
       q: R`Írd fel a $C(3;-2)$ középpontú, $A(6;2)$ ponton átmenő kör egyenletét!`,
@@ -3232,11 +3024,11 @@ window.LESSONS.push(
       q: R`Határozd meg az $x^2+y^2-6x+4y-12=0$ kör középpontját és sugarát, metszéspontjait az $y=x$ egyenessel, és a $P(6;2)$ pontbeli érintőjét!`,
       steps: [R`$(x-3)^2-9+(y+2)^2-4-12=0$: $(x-3)^2+(y+2)^2=25$. $C(3;-2)$, $r=5$.`, R`$y=x$: $(x-3)^2+(x+2)^2=25$, $2x^2-2x-12=0$, $x^2-x-6=0$, $x=3$ vagy $x=-2$. Pontok: $(3;3)$, $(-2;-2)$.`, R`$P(6;2)$ a körön van ($9+16=25$). Normálvektor $\overrightarrow{CP}=(3;4)$: $3x+4y=18+8=26$.`],
       ans: R`$C(3;-2)$, $r=5$; $(3;3)$ és $(-2;-2)$; érintő: $3x+4y=26$.` },
-    { lvl: "emelt", title: "Két kör",
+    { extra: true, lvl: "emelt", title: "Két kör",
       q: R`Hol metszi egymást az $x^2+y^2=25$ és az $(x-6)^2+y^2=25$ kör?`,
       steps: [R`$d=6<10=r_1+r_2$, és $d>0=|r_1-r_2|$: két metszéspont.`, R`Kivonva: $x^2-(x-6)^2=0$, $12x-36=0$, $x=3$.`, R`$9+y^2=25$, $y=\pm4$.`],
       ans: R`$(3;4)$ és $(3;-4)$.` },
-    { lvl: "emelt", title: "Parabola",
+    { extra: true, lvl: "emelt", title: "Parabola",
       q: R`Add meg az $x^2=8y$ parabola fókuszát és vezéregyenesét, majd a metszéspontjait az $y=x+6$ egyenessel!`,
       steps: [R`$2p=8$, $p=4$: $F(0;2)$, vezéregyenes $y=-2$.`, R`$x^2=8x+48$, $x^2-8x-48=0$, $x=12$ vagy $x=-4$.`, R`Pontok: $(12;18)$, $(-4;2)$. Ellenőrzés: $144=8\cdot18$ ✓, $16=8\cdot2$ ✓.`],
       ans: R`$F(0;2)$, $y=-2$; $(12;18)$ és $(-4;2)$.` }
@@ -3249,7 +3041,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Milyen $b$ esetén érinti az $y=x+b$ egyenes az $x^2+y^2=8$ kört? Add meg az érintési pontokat!`, hints: [R`Behelyettesítés után $D=0$.`],
       sol: R`$x^2+(x+b)^2=8$, $2x^2+2bx+b^2-8=0$. $D=4b^2-8(b^2-8)=64-4b^2=0$, $b=\pm4$. $b=4$: $x=-2$, $y=2$; $b=-4$: $x=2$, $y=-2$.` }
   ],
-  summary: R`<ul><li>Kör: $(x-u)^2+(y-v)^2=r^2$.</li><li>Másodfokú kétismeretlenes egyenletből teljes négyzettel.</li><li>Kör–egyenes: behelyettesítés, diszkrimináns.</li><li>Érintő: normálvektor a sugárvektor.</li><li>Parabola: $x^2=2py$, fókusz $(0;\frac p2)$, vezéregyenes $y=-\frac p2$.</li></ul>`,
+  summary: R`<ul><li>A kör egyenlete a középponttól mért távolság képletének négyzetre emelt alakja.</li><li>Másodfokú kétismeretlenes egyenletből teljes négyzettel.</li><li>Kör–egyenes: behelyettesítés, diszkrimináns.</li><li>Érintő: normálvektor a sugárvektor.</li><li>Parabolánál a fókuszt és a vezéregyenest a $p$ paraméterből olvasod le.</li></ul>`,
   cards: [[R`Kör egyenlete`, R`$(x-u)^2+(y-v)^2=r^2$`], [R`Érintő a kör $P_0$ pontjában`, R`$\overrightarrow{CP_0}$ normálvektorú egyenes $P_0$-on át.`], [R`Parabola $x^2=2py$ fókusza és vezéregyenese`, R`$F(0;\frac p2)$, $y=-\frac p2$`], [R`Két kör kívülről érinti egymást`, R`$d=r_1+r_2$`]],
   selfcheck: [[R`Hány közös pontja lehet egy körnek és egy egyenesnek?`, R`0, 1 vagy 2.`]],
   links: [["koord-pont-egyenes","Egyenesek egyenlete."],["ponthalmazok","Kör és parabola mint ponthalmaz."],["masodfoku","A metszéspontok másodfokú egyenletből."],["kor-geometria","A kör elemi geometriája."]]
@@ -3266,17 +3058,13 @@ window.LESSONS.push(
     ["Szabályos $n$-szög", R`$n$ egybevágó egyenlő szárú háromszögre bontható: $t=n\cdot\frac{a\cdot\varrho}2$ ($\varrho$ a beírt kör sugara), vagy $t=n\cdot\frac{R^2\sin\frac{360^\circ}n}2$.`],
     ["Kör és részei", R`Kerület $2r\pi$, terület $r^2\pi$. Körcikk: $\frac{r^2\pi\alpha}{360^\circ}$. Körszelet: körcikk − háromszög $=\frac{r^2\pi\alpha}{360^\circ}-\frac{r^2\sin\alpha}2$. Körgyűrű: $(R^2-r^2)\pi$.`]
   ],
-  method: R`<p><strong>Bizonyítások:</strong></p><ol>
-<li>$t=\frac{ab\sin\gamma}2$: $m_a=b\sin\gamma$ (derékszögű háromszögből), és $t=\frac{a\cdot m_a}2$.</li>
-<li>$t=sr$: a beírt kör középpontját a csúcsokkal összekötve három háromszöget kapunk, magasságuk $r$: $t=\frac{ar}2+\frac{br}2+\frac{cr}2=sr$.</li>
-<li>Trapéz: az egyik átló két háromszögre bontja: $\frac{am}2+\frac{cm}2$.</li>
-<li>Deltoid: a szimmetriaátló két egybevágó háromszögre bontja, mindkettő alapja $f$, magasságaik összege $e$: $\frac{ef}2$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Hérón-képlet",
       q: R`Egy háromszög oldalai 13, 14, 15 cm. Mekkora a területe és a beírt kör sugara?`,
       steps: [R`$s=21$.`, R`$t=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7056}=84$.`, R`$r=\frac ts=4$.`],
       ans: R`$84\ \text{cm}^2$, $r=4$ cm.` },
-    { lvl: "alap", title: "Szabályos hatszög",
+    { extra: true, lvl: "alap", title: "Szabályos hatszög",
       q: R`Mekkora a 4 cm oldalú szabályos hatszög területe?`,
       steps: [R`6 szabályos háromszögre bomlik: $6\cdot\frac{\sqrt3}4\cdot16=24\sqrt3\approx41{,}57$.`],
       ans: R`$24\sqrt3\approx41{,}57\ \text{cm}^2$.` },
@@ -3293,7 +3081,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy 10 cm sugarú körbe szabályos nyolcszöget írunk. Hány százaléka a nyolcszög területe a kör területének?`, hints: [R`8 háromszög, szárak $R=10$, szárszög $45^\circ$.`],
       sol: R`$t=8\cdot\frac{100\sin45^\circ}2=200\sqrt2\approx282{,}84$. Kör: $100\pi\approx314{,}16$. Arány: $\approx90{,}0\%$.` }
   ],
-  summary: R`<ul><li>Háromszög: $\frac{am_a}2=\frac{ab\sin\gamma}2=sr=\sqrt{s(s-a)(s-b)(s-c)}$.</li><li>Trapéz $\frac{a+c}2m$, deltoid $\frac{ef}2$.</li><li>Körcikk $\frac{r^2\pi\alpha}{360^\circ}$, körszelet = körcikk − háromszög.</li></ul>`,
+  summary: R`<ul><li>A háromszög területképletét az ismert adatok döntik el: alap és magasság, két oldal és a közbezárt szög, három oldal vagy a beírt kör sugara.</li><li>Bonyolult alakzatot háromszögekre, téglalapokra, körcikkekre bontasz, és a részeket összeadod vagy kivonod.</li><li>A négyszögek és a szabályos sokszögek képletei háromszögekre bontásból jönnek.</li></ul>`,
   cards: [[R`Hérón-képlet`, R`$t=\sqrt{s(s-a)(s-b)(s-c)}$`], [R`Beírt kör és terület`, R`$t=s\cdot r$`], [R`Háromszög két oldal és szög`, R`$t=\frac{ab\sin\gamma}2$`], [R`Trapéz területe`, R`$\frac{a+c}2\cdot m$`], [R`Körszelet`, R`$\frac{r^2\pi\alpha}{360^\circ}-\frac{r^2\sin\alpha}2$`]],
   selfcheck: [[R`Hányszorosára nő a kör területe, ha a sugara háromszorosára nő?`, R`Kilencszeresére.`]],
   links: [["integral","Görbe vonalú alakzatok területe integrállal."],["haromszogek","Magasságok, beírt kör."],["hasonlosag","Hasonló síkidomok területaránya."],["sin-cos-tetel","Háromszögek hiányzó adatai."]]
@@ -3310,20 +3098,16 @@ window.LESSONS.push(
     ["Gömb", R`$V=\frac43r^3\pi$, $A=4r^2\pi$.`],
     ["Csonkagúla", R`$V=\frac m3\left(T+\sqrt{Tt}+t\right)$, ahol $T$ és $t$ a két alaplap területe.`],
     ["Csonkakúp", R`$V=\frac{m\pi}3(R^2+Rr+r^2)$, palást $(R+r)\pi a$, $A=R^2\pi+r^2\pi+(R+r)\pi a$.`],
-    ["Testek részei", R`Alaplap, fedőlap, oldallap, palást, él, csúcs, magasság, alkotó (kúp, henger), testátló.`]
+    ["Testek részei", R`Alaplap, fedőlap, oldallap, palást, él, csúcs, magasság, alkotó (kúp, henger), testátló.`],
+    ["Testek csoportosítása", R`A poliédert sokszöglapok határolják: ilyen a hasáb, a gúla és a csonkagúla. A forgástest egy síkidom tengely körüli megforgatásával keletkezik: ilyen az egyenes körhenger, az egyenes körkúp, a csonkakúp és a gömb.`]
   ],
-  method: R`<p><strong>A csonkagúla térfogatképletének bizonyítása (emelt):</strong></p><ol>
-<li>Egészítsük ki a csonkagúlát teljes gúlává; a kiegészítő kis gúla magassága $x$, a nagyé $m+x$.</li>
-<li>A kis gúla hasonló a nagyhoz, a területek aránya a magasságok arányának négyzete: $\frac tT=\left(\frac x{m+x}\right)^2$, így $\frac{\sqrt t}{\sqrt T}=\frac x{m+x}$, ebből $x=\frac{m\sqrt t}{\sqrt T-\sqrt t}$.</li>
-<li>$V=\frac{T(m+x)}3-\frac{tx}3=\frac{Tm}3+\frac{(T-t)x}3$.</li>
-<li>$(T-t)x=(\sqrt T-\sqrt t)(\sqrt T+\sqrt t)\cdot\frac{m\sqrt t}{\sqrt T-\sqrt t}=m(\sqrt{Tt}+t)$.</li>
-<li>Tehát $V=\frac m3(T+\sqrt{Tt}+t)$. A csonkakúpnál $T=R^2\pi$, $t=r^2\pi$, $\sqrt{Tt}=Rr\pi$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kúp",
       q: R`Egy kúp alapkörének sugara 3 cm, magassága 4 cm. Mekkora a térfogata és a felszíne?`,
       steps: [R`$V=\frac{9\pi\cdot4}3=12\pi\approx37{,}7\ \text{cm}^3$.`, R`Alkotó: $a=\sqrt{9+16}=5$.`, R`$A=9\pi+3\pi\cdot5=24\pi\approx75{,}4\ \text{cm}^2$.`],
       ans: R`$12\pi\ \text{cm}^3$, $24\pi\ \text{cm}^2$.` },
-    { lvl: "alap", title: "Gömb",
+    { extra: true, lvl: "alap", title: "Gömb",
       q: R`Mekkora a 6 cm sugarú gömb térfogata és felszíne?`,
       steps: [R`$V=\frac43\cdot216\pi=288\pi\approx904{,}8\ \text{cm}^3$.`, R`$A=4\cdot36\pi=144\pi\approx452{,}4\ \text{cm}^2$.`],
       ans: R`$288\pi\ \text{cm}^3$, $144\pi\ \text{cm}^2$.` },
@@ -3331,7 +3115,7 @@ window.LESSONS.push(
       q: R`Egy vödör csonkakúp alakú: alsó sugara 2 dm, felső 5 dm, magassága 4 dm. Hány liter fér bele, és mekkora a palástja?`,
       steps: [R`$V=\frac{4\pi}3(25+10+4)=52\pi\approx163{,}4\ \text{dm}^3$, azaz kb. 163 liter.`, R`Alkotó: $a=\sqrt{16+(5-2)^2}=5$ dm.`, R`Palást: $(5+2)\pi\cdot5=35\pi\approx110\ \text{dm}^2$.`],
       ans: R`$\approx163$ liter; palást $35\pi\approx110\ \text{dm}^2$.` },
-    { lvl: "emelt", title: "Csonkagúla",
+    { extra: true, lvl: "emelt", title: "Csonkagúla",
       q: R`Egy négyzet alapú csonkagúla alapélei 6 és 3 cm, magassága 4 cm. Mekkora a térfogata?`,
       steps: [R`$T=36$, $t=9$, $\sqrt{Tt}=18$.`, R`$V=\frac43(36+18+9)=84\ \text{cm}^3$.`],
       ans: R`$84\ \text{cm}^3$` }
@@ -3344,7 +3128,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy gömbbe írt kocka térfogata $64\ \text{cm}^3$. Mekkora a gömb térfogata? Hány százalékát tölti ki a kocka?`, hints: [R`A testátló a gömb átmérője.`],
       sol: R`$a=4$, testátló $4\sqrt3$, $R=2\sqrt3$. $V_g=\frac43(2\sqrt3)^3\pi=\frac43\cdot24\sqrt3\pi=32\sqrt3\pi\approx174{,}1\ \text{cm}^3$. Arány: $\frac{64}{174{,}1}\approx36{,}8\%$.` }
   ],
-  summary: R`<ul><li>Hasáb, henger: $Tm$; gúla, kúp: $\frac{Tm}3$; gömb: $\frac43r^3\pi$.</li><li>Csonkagúla: $\frac m3(T+\sqrt{Tt}+t)$; csonkakúp: $\frac{m\pi}3(R^2+Rr+r^2)$.</li><li>Bizonyítás: két hasonló gúla különbsége.</li></ul>`,
+  summary: R`<ul><li>Hasáb és henger egyforma rétegekből áll; a gúla és a kúp térfogata az ugyanakkora alapú és magasságú hasáb harmada.</li><li>Hiányzó magasságot, alkotót síkmetszetben, derékszögű háromszögből számolsz.</li><li>Bizonyítás: két hasonló gúla különbsége.</li><li>Literhez előbb $\text{dm}^3$-re váltasz.</li></ul>`,
   cards: [[R`Gúla térfogata`, R`$V=\frac{T\cdot m}3$`], [R`Gömb térfogata és felszíne`, R`$\frac43r^3\pi$; $4r^2\pi$`], [R`Kúp felszíne`, R`$r^2\pi+r\pi a$`], [R`Csonkagúla térfogata`, R`$\frac m3(T+\sqrt{Tt}+t)$`], [R`Csonkakúp térfogata`, R`$\frac{m\pi}3(R^2+Rr+r^2)$`]],
   selfcheck: [[R`Hányszorosa a henger térfogata a vele azonos alapú és magasságú kúpénak?`, R`Háromszorosa.`]],
   links: [["hasonlosag","Hasonló testek térfogataránya."],["terelemek","Térelemek szöge, távolsága."],["fuggvenyvizsgalat","Térgeometriai szélsőérték-feladatok."],["terulet","Alaplapok területe."]]
@@ -3373,18 +3157,13 @@ window.LESSONS.push(
     ["Véletlenszerű mintavétel", R`A teljes sokaságból úgy választunk mintát, hogy minden elemnek egyenlő esélye legyen bekerülni. Csak így lehet a mintából a sokaságra következtetni (pl. ne csak egy iskola diákjait kérdezd az ország véleményéről).`],
     ["Grafikus manipuláció", R`Félrevezető ábrázolás: nem nullától induló függőleges tengely, torzított arányú (térhatású) kördiagram, nem arányos méretű képek, egyenlőtlen beosztású tengely. Javítás: nullától induló tengely vagy jelzett tengelyszakadás, arányos ábrázolás.`]
   ],
-  method: R`<p><strong>Sodrófa-diagram készítése:</strong></p><ol>
-<li>Rendezd növekvő sorrendbe az adatokat.</li>
-<li>Határozd meg: minimum, maximum, medián.</li>
-<li>Alsó kvartilis: az alsó félhez tartozó adatok mediánja; felső kvartilis: a felső félé. (Páratlan elemszámnál a mediánt egyik félhez sem soroljuk – a tankönyvek ebben eltérhetnek, mindig a tanult módszert alkalmazd következetesen.)</li>
-<li>Rajzold fel: számegyenes fölött doboz a két kvartilis között, benne a medián vonala, „bajuszok” a minimumig és maximumig.</li>
-<li>Összehasonlításnál: medián (közép), doboz szélessége (a középső 50% szóródása), terjedelem.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kördiagram",
       q: R`Egy 40 fős osztályban 14-en busszal, 10-en villamossal, 12-en gyalog, 4-en biciklivel járnak iskolába. Mekkora középponti szögek tartoznak a kategóriákhoz?`,
       steps: [R`Egy tanuló $\frac{360^\circ}{40}=9^\circ$.`, R`Busz $126^\circ$, villamos $90^\circ$, gyalog $108^\circ$, bicikli $36^\circ$.`, R`Ellenőrzés: $126+90+108+36=360$ ✓.`],
       ans: R`$126^\circ$, $90^\circ$, $108^\circ$, $36^\circ$.` },
-    { lvl: "alap", title: "Manipuláció felismerése",
+    { extra: true, lvl: "alap", title: "Manipuláció felismerése",
       q: R`Egy cég bevétele 2025-ben 102, 2026-ban 108 millió Ft. Az oszlopdiagram függőleges tengelye 100-nál kezdődik, így a 2026-os oszlop négyszer olyan magas. Mi a probléma?`,
       steps: [R`A valódi növekedés $\frac{108}{102}\approx1{,}059$, kb. 6%.`, R`A 100-ról induló tengelyen az oszlopok magassága 2 és 8 egység – a négyszeres arány félrevezető.`, R`Javítás: a tengely induljon 0-tól, vagy jelezzük egyértelműen a tengelyszakadást.`],
       ans: R`A nem nullától induló tengely eltúlozza a kb. 6%-os növekedést.` },
@@ -3402,7 +3181,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy felmérés egy sportcentrum látogatói között azt kérdezte, mennyit sportolnak hetente az emberek, és ebből a teljes lakosságra következtettek. Mi a hiba, és hogyan javítanád?`, hints: [R`Kik kerültek a mintába?`],
       sol: R`A minta nem véletlenszerű: a sportcentrum látogatói valószínűleg többet sportolnak az átlagnál, így a becslés felfelé torzít. Javítás: a teljes lakosságból véletlenszerűen (pl. lakcímlistából sorsolással) válassz mintát, és legyen elég nagy.` }
   ],
-  summary: R`<ul><li>Relatív gyakoriság = gyakoriság / adatok száma.</li><li>Kördiagram: arányok; oszlop: összehasonlítás; vonal: időbeli változás; sodrófa: eloszlás.</li><li>Sodrófa: min, $Q_1$, medián, $Q_3$, max.</li><li>Manipuláció: tengely, arányok, torzítás.</li></ul>`,
+  summary: R`<ul><li>Gyakorisági táblázattal kezdesz; a relatív gyakoriság teszi összehasonlíthatóvá a különböző méretű csoportokat.</li><li>Kördiagram: arányok; oszlop: összehasonlítás; vonal: időbeli változás; sodrófa: eloszlás.</li><li>Sodrófán a mediánt, a doboz szélességét és a terjedelmet hasonlítod össze.</li><li>Manipuláció: tengely, arányok, torzítás.</li></ul>`,
   cards: [[R`Relatív gyakoriság`, R`$\dfrac{\text{gyakoriság}}{\text{összes adat}}$`], [R`Kördiagram középponti szöge`, R`$\dfrac{k}{n}\cdot360^\circ$`], [R`Sodrófa-diagram öt értéke`, R`Minimum, alsó kvartilis, medián, felső kvartilis, maximum.`], [R`Véletlenszerű minta`, R`A sokaság minden elemének egyenlő esélye van bekerülni.`]],
   selfcheck: [[R`Milyen diagram jó egy város havi középhőmérsékleteinek bemutatására?`, R`Vonaldiagram (időbeli változás) vagy oszlopdiagram.`]],
   links: [["stat-mutatok","Statisztikai mutatók."],["valoszinuseg","Relatív gyakoriság és valószínűség."],["arany-szazalek","Százalékszámítás."]]
@@ -3421,20 +3200,16 @@ window.LESSONS.push(
     ["Szórás", R`$\sigma=\sqrt{\dfrac{(x_1-\bar x)^2+\dots+(x_n-\bar x)^2}n}$ – az átlagtól való eltérések négyzetes közepe.`],
     ["Súlyozott átlag (emelt)", R`$\bar x=\dfrac{w_1x_1+\dots+w_kx_k}{w_1+\dots+w_k}$, ahol $w_i$ a súlyok (pl. gyakoriságok, kreditek).`],
     ["Átlagos abszolút eltérés (emelt)", R`Az adatok egy középértéktől mért eltérései abszolútértékének átlaga: $\dfrac{|x_1-c|+\dots+|x_n-c|}n$, ahol $c$ általában az átlag (a mediántól mérve a lehető legkisebb értéket kapjuk). Mindig a feladat szövege szerint számolj.`],
-    ["Középérték választása (emelt)", R`Kiugró értékek (pl. fizetések) esetén a medián jobban jellemzi a „tipikus” adatot, mint az átlag. Kategóriaadatoknál (pl. kedvenc szín) csak a módusz értelmes.`]
+    ["Középérték választása (emelt)", R`Kiugró értékek (pl. fizetések) esetén a medián jobban jellemzi a „tipikus” adatot, mint az átlag. Kategóriaadatoknál (pl. kedvenc szín) csak a módusz értelmes.`],
+    ["Adathalmazok összehasonlítása, következtetés", R`Két adathalmazt egy középértékkel és egy szóródási mutatóval együtt hasonlíts össze: az egyik azt mutatja, hol van a közepük, a másik azt, mennyire egységesek.`]
   ],
-  method: R`<p><strong>Szórás kiszámítása táblázattal:</strong></p><ol>
-<li>Számold ki az átlagot.</li>
-<li>Minden adatnál írd fel az eltérést az átlagtól ($x_i-\bar x$), és ennek négyzetét.</li>
-<li>Add össze a négyzeteket, oszd el $n$-nel (ez a variancia).</li>
-<li>Vonj gyököt.</li>
-<li>Számológéppel ellenőrizd (statisztikai mód, a $\sigma_n$ vagy $\sigma x$ érték kell, nem az $s_{n-1}$!).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Mutatók egy adatsoron",
       q: R`Adatok: 3, 5, 7, 7, 8, 9, 10, 12, 13, 16. Számítsd ki a mutatókat!`,
       steps: [R`Átlag: $\frac{90}{10}=9$. Medián: $\frac{8+9}2=8{,}5$. Módusz: 7. Terjedelem: $16-3=13$.`, R`Kvartilisek (alsó és felső fél mediánja): $Q_1=7$, $Q_3=12$.`, R`Eltérések: $-6,-4,-2,-2,-1,0,1,3,4,7$; négyzetek összege: $36+16+4+4+1+0+1+9+16+49=136$.`, R`$\sigma=\sqrt{13{,}6}\approx3{,}69$.`],
       ans: R`$\bar x=9$, medián $8{,}5$, módusz 7, terjedelem 13, $\sigma\approx3{,}69$.` },
-    { lvl: "alap", title: "Egyesített átlag",
+    { extra: true, lvl: "alap", title: "Egyesített átlag",
       q: R`Az A osztály 20 tanulójának átlaga 3,5, a B osztály 30 tanulójáé 4,0. Mi a két osztály együttes átlaga?`,
       steps: [R`Összpontszámok: $20\cdot3{,}5=70$ és $30\cdot4=120$.`, R`$\frac{70+120}{50}=3{,}8$.`, R`Nem $3{,}75$ – a két átlag egyszerű átlaga hibás lenne, mert a csoportok különböző méretűek.`],
       ans: R`$3{,}8$` },
@@ -3451,7 +3226,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Öt szám átlaga 10, szórása 2. Hozzáveszünk egy hatodik számot, a 10-et. Hogyan változik az átlag és a szórás?`, hints: [R`Az átlag nem változik.`, R`A négyzetes eltérések összege $5\cdot4=20$ marad, de 6-tal osztunk.`],
       sol: R`Átlag: $\frac{50+10}6=10$, nem változik. Négyzetes eltérések összege: $5\cdot2^2=20$, az új szám eltérése 0. Új szórás: $\sqrt{\frac{20}6}\approx1{,}83$ – csökken.` }
   ],
-  summary: R`<ul><li>Átlag, medián, módusz: középértékek; terjedelem, szórás, átlagos abszolút eltérés: szóródási mutatók.</li><li>Kiugró értékeknél a medián megbízhatóbb.</li><li>Egyesített átlag = összes összeg / összes elemszám.</li><li>Szórás: eltérések négyzetes közepe.</li></ul>`,
+  summary: R`<ul><li>Átlag, medián, módusz: középértékek; terjedelem, szórás, átlagos abszolút eltérés: szóródási mutatók.</li><li>Kiugró értékeknél a medián megbízhatóbb.</li><li>Két eltérő létszámú csoport együttes átlaga nem a két átlag egyszerű átlaga.</li><li>Szórást eltéréstáblázattal számolsz, és számológéppel ($\sigma_n$) ellenőrzöd.</li></ul>`,
   cards: [[R`Szórás`, R`$\sigma=\sqrt{\dfrac{\sum(x_i-\bar x)^2}n}$`], [R`Súlyozott átlag`, R`$\dfrac{\sum w_ix_i}{\sum w_i}$`], [R`Medián`, R`A rendezett adatsor középső eleme (páros $n$-nél a két középső átlaga).`], [R`Egyesített átlag`, R`$\dfrac{n_1\bar x_1+n_2\bar x_2}{n_1+n_2}$`]],
   selfcheck: [[R`Mikor 0 a szórás?`, R`Ha minden adat egyenlő.`], [R`Hogyan változik az átlag és a szórás, ha minden adathoz 5-öt adunk?`, R`Az átlag 5-tel nő, a szórás nem változik.`]],
   links: [["stat-abrazolas","Ábrázolás, kvartilisek, sodrófa."],["kozepertekek","A számtani közép és a négyzetes közep."],["eloszlasok","Várható érték."]]
@@ -3473,22 +3248,17 @@ window.LESSONS.push(
     ["Feltételes valószínűség (emelt)", R`$A$ valószínűsége $B$ feltétel mellett: $P(A\mid B)=\dfrac{P(AB)}{P(B)}$, ha $P(B)>0$. Függetlenség esetén $P(A\mid B)=P(A)$.`],
     ["Várható érték", R`Ha egy $X$ mennyiség $x_1,\dots,x_k$ értékeket vesz fel $p_1,\dots,p_k$ valószínűséggel: $E(X)=x_1p_1+\dots+x_kp_k$ – sok ismétlés átlagos értéke.`]
   ],
-  method: R`<p><strong>Valószínűségi feladat menete:</strong></p><ol>
-<li>Írd le az eseményteret: mi egy elemi esemény? (Pl. két dobás rendezett pár → 36 eset.) Ellenőrizd, egyformán valószínűek-e.</li>
-<li>Számold meg a kedvező eseteket (kombinatorika!), vagy mérd meg a kedvező tartományt.</li>
-<li>„Legalább egy” → komplementer: $1-P(\text{egy sem})$.</li>
-<li>Független lépéseknél szorozz; kizáró eseteknél adj össze.</li>
-<li>Józan ész: $0$ és $1$ közé esik-e az eredmény, és reális-e?</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Két kocka",
       q: R`Két szabályos dobókockával dobunk. Mi a valószínűsége, hogy a dobott számok összege 7? És hogy legalább az egyik hatos?`,
       steps: [R`Eseménytér: 36 rendezett pár, egyformán valószínűek.`, R`Összeg 7: $(1;6),(2;5),\dots,(6;1)$ – 6 eset: $\frac6{36}=\frac16$.`, R`Egyik sem hatos: $5\cdot5=25$ eset. Legalább egy hatos: $1-\frac{25}{36}=\frac{11}{36}$.`],
       ans: R`$\frac16$ és $\frac{11}{36}$.` },
-    { lvl: "alap", title: "Visszatevés nélküli mintavétel",
+    { extra: true, lvl: "alap", title: "Visszatevés nélküli mintavétel",
       q: R`Egy dobozban 5 piros és 7 kék golyó van. Hármat húzunk visszatevés nélkül. Mi a valószínűsége, hogy pontosan 2 piros?`,
       steps: [R`Összes eset: $\binom{12}3=220$.`, R`Kedvező: 2 piros a 5-ből és 1 kék a 7-ből: $\binom52\binom71=70$.`, R`$P=\frac{70}{220}=\frac7{22}\approx0{,}318$.`],
       ans: R`$\frac7{22}\approx0{,}318$` },
-    { lvl: "alap", title: "Geometriai valószínűség",
+    { extra: true, lvl: "alap", title: "Geometriai valószínűség",
       q: R`Egy 2 egység oldalú négyzetben véletlenszerűen kiválasztunk egy pontot. Mi a valószínűsége, hogy a középponttól legfeljebb 1 egységre van?`,
       steps: [R`Kedvező tartomány: az 1 sugarú, középpont körüli kör(lap), amely belefér a négyzetbe. Területe $\pi$.`, R`Teljes terület: 4.`],
       ans: R`$\frac\pi4\approx0{,}785$` },
@@ -3496,7 +3266,7 @@ window.LESSONS.push(
       q: R`Egy családban két gyerek van, és tudjuk, hogy legalább az egyik fiú. Mi a valószínűsége, hogy mindkettő fiú? (A fiú és lány születését tekintsük egyformán valószínűnek és függetlennek.)`,
       steps: [R`Eseménytér: FF, FL, LF, LL – mind $\frac14$.`, R`$B$: legalább egy fiú: $\{FF,FL,LF\}$, $P(B)=\frac34$.`, R`$A$: mindkettő fiú; $AB=\{FF\}$, $P(AB)=\frac14$.`, R`$P(A\mid B)=\dfrac{\frac14}{\frac34}=\frac13$.`],
       ans: R`$\frac13$ (nem $\frac12$!).` },
-    { lvl: "emelt", title: "Várható érték",
+    { extra: true, lvl: "emelt", title: "Várható érték",
       q: R`Egy játékban 200 Ft-ért egyszer dobhatsz egy kockával. Hatosnál 900 Ft-ot, ötösnél 300 Ft-ot kapsz, egyébként semmit. Megéri-e hosszú távon játszani?`,
       steps: [R`A nyeremény várható értéke: $900\cdot\frac16+300\cdot\frac16+0\cdot\frac46=200$ Ft.`, R`A nettó nyereség várható értéke: $200-200=0$ Ft.`],
       ans: R`Igazságos játék: hosszú távon átlagosan se nem nyersz, se nem veszítesz.` }
@@ -3511,7 +3281,7 @@ window.LESSONS.push(
       hints: [R`$P(\text{pozitív})=0{,}02\cdot0{,}95+0{,}98\cdot0{,}10$.`, R`$P(\text{beteg}\mid\text{pozitív})=\frac{P(\text{beteg és pozitív})}{P(\text{pozitív})}$.`],
       sol: R`$P(B\cdot\text{poz})=0{,}02\cdot0{,}95=0{,}019$. $P(\text{poz})=0{,}019+0{,}098=0{,}117$. $P(B\mid\text{poz})=\frac{0{,}019}{0{,}117}\approx0{,}162$. Csak kb. 16%, mert a betegség ritka – ezért kell megerősítő vizsgálat.` }
   ],
-  summary: R`<ul><li>Klasszikus: kedvező/összes, egyformán valószínű elemi eseményeknél.</li><li>$P(\overline A)=1-P(A)$; „legalább egy” → komplementer.</li><li>Geometriai: mértékek aránya.</li><li>Független: $P(AB)=P(A)P(B)$; feltételes: $P(A\mid B)=\frac{P(AB)}{P(B)}$.</li><li>Várható érték: $\sum x_ip_i$.</li></ul>`,
+  summary: R`<ul><li>Klasszikus: kedvező/összes, egyformán valószínű elemi eseményeknél – előbb az eseményteret írod le.</li><li>„Legalább egy” → komplementer.</li><li>Geometriai: mértékek aránya.</li><li>Független lépéseknél szorzol, kizáró eseteknél összeadsz; „ha tudjuk, hogy…” → feltételes valószínűség.</li><li>„Megéri-e?” kérdésnél a várható értéket számolod.</li></ul>`,
   cards: [[R`Klasszikus valószínűség`, R`$P(A)=\dfrac{\text{kedvező}}{\text{összes}}$`], [R`Komplementer valószínűsége`, R`$P(\overline A)=1-P(A)$`], [R`Független események`, R`$P(AB)=P(A)\cdot P(B)$`], [R`Feltételes valószínűség`, R`$P(A\mid B)=\dfrac{P(AB)}{P(B)}$`], [R`Várható érték`, R`$E(X)=\sum x_ip_i$`], [R`$P(A+B)$ általában`, R`$P(A)+P(B)-P(AB)$`]],
   selfcheck: [[R`Lehet-e egy esemény valószínűsége 1,2?`, R`Nem, $0\le P\le1$.`], [R`Függetlenek-e a „páros” és a „hatos” események egy kockadobásnál?`, R`Nem: $P(AB)=\frac16$, de $P(A)P(B)=\frac12\cdot\frac16=\frac1{12}$.`]],
   links: [["kombinatorika","Esetek számlálása."],["halmazok","Események műveletei halmazműveletek."],["eloszlasok","Binomiális és hipergeometriai eloszlás."],["stat-abrazolas","Relatív gyakoriság."]]
@@ -3527,7 +3297,7 @@ window.LESSONS.push(
     ["Hipergeometriai eloszlás", R`$N$ elemből $M$ kedvező (a többi $N-M$ nem). $n$-et húzunk visszatevés nélkül. Annak valószínűsége, hogy pontosan $k$ kedvező: $$P(X=k)=\frac{\binom Mk\binom{N-M}{n-k}}{\binom Nn}.$$ Várható érték: $n\frac MN$.`],
     ["Miért binomiális?", R`Egy konkrét sorrend (pl. $k$ siker, majd $n-k$ kudarc) valószínűsége $p^k(1-p)^{n-k}$ a függetlenség miatt, és a $k$ siker helyét $\binom nk$-féleképpen választhatjuk ki.`]
   ],
-  method: R`<ol><li>Visszateszünk-e (vagy független ismétlésekről van szó)? → binomiális. Nem teszünk vissza, véges sokaságból húzunk? → hipergeometriai.</li><li>Azonosítsd a paramétereket: $n$, $p$ (illetve $N$, $M$, $n$).</li><li>„Pontosan $k$” → egy tag; „legfeljebb $k$” → több tag összege; „legalább egy” → $1-P(X=0)$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Binomiális",
       q: R`Egy kosaras 30% valószínűséggel dob hárompontost. 10 próbálkozásból mi a valószínűsége, hogy pontosan 3 sikerül? Hány sikeres dobás várható?`,
@@ -3537,7 +3307,7 @@ window.LESSONS.push(
       q: R`Az ötöslottón 90 számból 5-öt húznak. Mi a valószínűsége, hogy egy szelvénnyel pontosan 2 találatunk lesz?`,
       steps: [R`$N=90$, $M=5$ (a kihúzott számok), $n=5$ (a megjátszott számok), $k=2$.`, R`$P=\dfrac{\binom52\binom{85}3}{\binom{90}5}=\dfrac{10\cdot98\,770}{43\,949\,268}\approx0{,}0225$.`],
       ans: R`Kb. 2,25%.` },
-    { lvl: "emelt", title: "Ugyanaz kétféle modellben",
+    { extra: true, lvl: "emelt", title: "Ugyanaz kétféle modellben",
       q: R`Egy dobozban 4 piros és 6 fehér golyó van, hármat húzunk. Mi a valószínűsége, hogy pontosan egy piros lesz, (a) visszatevéssel, (b) visszatevés nélkül?`,
       steps: [R`(a) $n=3$, $p=0{,}4$: $\binom31\cdot0{,}4\cdot0{,}6^2=0{,}432$.`, R`(b) $\dfrac{\binom41\binom62}{\binom{10}3}=\dfrac{4\cdot15}{120}=0{,}5$.`],
       ans: R`(a) $0{,}432$; (b) $0{,}5$.` }
@@ -3550,7 +3320,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy 32 lapos magyar kártyában 8 piros lap van. 4 lapot osztanak. Mi a valószínűsége, hogy legalább 2 piros lesz?`, hints: [R`Hipergeometriai: $N=32$, $M=8$, $n=4$.`, R`$1-P(X=0)-P(X=1)$.`],
       sol: R`$\binom{32}4=35\,960$. $P(0)=\frac{\binom{24}4}{35960}=\frac{10\,626}{35\,960}\approx0{,}2955$. $P(1)=\frac{8\cdot\binom{24}3}{35960}=\frac{8\cdot2024}{35960}=\frac{16\,192}{35\,960}\approx0{,}4503$. $P(X\ge2)\approx1-0{,}2955-0{,}4503=0{,}2542$.` }
   ],
-  summary: R`<ul><li>Binomiális (visszatevéses, független): $\binom nkp^k(1-p)^{n-k}$, várható érték $np$.</li><li>Hipergeometriai (visszatevés nélküli): $\frac{\binom Mk\binom{N-M}{n-k}}{\binom Nn}$.</li></ul>`,
+  summary: R`<ul><li>Független ismétlés vagy visszatevéses húzás → binomiális eloszlás.</li><li>Visszatevés nélküli húzás véges dobozból → hipergeometriai eloszlás.</li><li>A kérdést előbb $X$ értékeire fordítod le; „legalább egy” esetén a komplementerrel számolsz.</li><li>A várható érték az átlagos sikerszám sok ismétlés után.</li></ul>`,
   cards: [[R`Binomiális eloszlás`, R`$P(X=k)=\binom nkp^k(1-p)^{n-k}$`], [R`Hipergeometriai eloszlás`, R`$P(X=k)=\dfrac{\binom Mk\binom{N-M}{n-k}}{\binom Nn}$`], [R`Binomiális eloszlás várható értéke`, R`$np$`]],
   selfcheck: [[R`Ha a sokaság nagyon nagy a mintához képest, mit mondhatunk a két eloszlásról?`, R`A hipergeometriai eloszlás jól közelíthető a binomiálissal.`]],
   links: [["valoszinuseg","Alapfogalmak, várható érték."],["kombinatorika","Kombinációk."],["binomialis-tetel","A binomiális valószínűségek összege $(p+(1-p))^n=1$."]]
@@ -3574,7 +3344,7 @@ Object.assign(window.ENRICH, {
     aims: [R`halmazt felsorolással, tulajdonsággal és ábrával megadni;`, R`unióval, metszettel, különbséggel, komplementerrel dolgozni számhalmazokon, intervallumokon és a síkon;`, R`két- és háromhalmazos szöveges feladatokat Venn-diagrammal és logikai szitával megoldani;`, R`emelt szinten: a de Morgan-azonosságokat használni és igazolni.`],
     exam: R`A „hányan…” típusú szöveges feladatok és az oszthatósági számlálások (pl. „hány szám nem osztható 2-vel, 3-mal…”) biztos pontok. Ugyanezek a műveletek jelennek meg a valószínűség-számításban (esemény = halmaz) és az egyenlőtlenségek megoldáshalmazában.`
   },
-  plain: R`<p>Egy halmaz egyszerűen „dolgok gyűjteménye”: számoké, pontoké, tanulóké. A műveletek a hétköznapi kötőszavaknak felelnek meg:</p><ul><li><strong>unió</strong> ($\cup$) = „vagy”: legalább az egyik halmazban benne van;</li><li><strong>metszet</strong> ($\cap$) = „és”: mindkettőben benne van;</li><li><strong>különbség</strong> ($\setminus$) = „de nem”: az elsőben benne van, a másodikban nincs;</li><li><strong>komplementer</strong> (felülvonás) = „nem”: az alaphalmaz többi eleme.</li></ul><p>Számolásnál a legfontosabb gondolat: ha két csoport létszámát összeadjuk, a közös részt kétszer számoltuk – ezért egyszer le kell vonni. Ez a <strong>logikai szita</strong>.</p>`,
+  plain: R`<p>Egy halmaz egyszerűen „dolgok gyűjteménye”: számoké, pontoké, tanulóké. A műveletek a hétköznapi kötőszavaknak felelnek meg:</p><ul><li><strong>unió</strong> ($\cup$) = „vagy”;</li><li><strong>metszet</strong> ($\cap$) = „és”;</li><li><strong>különbség</strong> ($\setminus$) = „de nem”;</li><li><strong>komplementer</strong> (felülvonás) = „nem”.</li></ul><p>Az elemek megszámlálására a <strong>logikai szita</strong> való.</p>`,
   notation: [[R`$a\in A$`, R`$a$ eleme az $A$ halmaznak; $a\notin A$: nem eleme`], [R`$A\subseteq B$`, R`$A$ részhalmaza $B$-nek (minden eleme $B$-ben is benne van)`], [R`$\emptyset$`, R`üres halmaz (egyetlen eleme sincs)`], [R`$|A|$`, R`az $A$ véges halmaz elemszáma`], [R`$H$`, R`alaphalmaz: ehhez képest képezzük a komplementert`], [R`$\overline A$`, R`$A$ komplementere: $H$ azon elemei, amelyek nincsenek $A$-ban`], [R`$[a;b]$, $]a;b[$`, R`zárt, illetve nyílt intervallum; a szögletes zárójel „befelé” nézése jelzi, hogy a végpont benne van`]],
   choose: [
     [R`két csoport, „mindkettő”, „egyik sem” – létszámok`, R`két halmaz szitája: $|A\cup B|=|A|+|B|-|A\cap B|$`, R`a „18-an úsznak” az összes úszót jelenti, nem csak azokat, akik csak úsznak`],
@@ -3583,18 +3353,17 @@ Object.assign(window.ENRICH, {
     [R`intervallumok műveletei`, R`számegyenes, a végpontokat külön vizsgálva`, R`különbségnél a végpont akkor marad, ha a kivont halmazból hiányzik`],
     [R`két halmazkifejezés egyenlőségének igazolása`, R`tartományokra bontott Venn-diagram, vagy de Morgan-azonosságok`, R`minden tartományt mindkét oldalon ellenőrizz`]
   ],
-  notWhen: [R`A kéthalmazos szita nem elég, ha három halmaz átfedései is szerepelnek.`, R`Komplementer csak megnevezett alaphalmazon belül képezhető.`],
+  notWhen: [R`A kéthalmazos szita nem elég, ha három halmaz átfedései is szerepelnek.`],
   steps: [
     [R`Nevezd meg a halmazokat és az alaphalmazt`, R`<p>Betűvel jelöld a csoportokat ($A$: angolosok, $N$: németesek), és írd le, mi az alaphalmaz. Ezzel a szöveg fordítása matematikára már félig kész.</p>`],
     [R`Fordítsd le a kérdést halmazműveletre`, R`<p>„Mindkettő” = metszet, „legalább az egyik” = unió, „egyik sem” = az unió komplementere, „csak az egyik” = különbség.</p>`],
-    [R`Rajzolj Venn-diagramot, és töltsd ki belülről kifelé`, R`<p>Először a legtöbb halmaz közös része, majd a páronkénti metszetek „csak két halmazos” része, végül a „csak egy halmazos” részek. Így egyetlen tartományt sem számolsz kétszer.</p>`],
+    [R`Rajzolj Venn-diagramot, és töltsd ki belülről kifelé`, R`<p>Először a legtöbb halmaz közös része, majd a páronkénti metszetek „csak két halmazos” része, végül a „csak egy halmazos” részek, legvégül a körökön kívüli rész. Így egyetlen tartományt sem számolsz kétszer.</p>`],
     [R`Ismeretlent vezess be, ha kell`, R`<p>Ha egy tartomány nem ismert, jelöld $x$-szel, és a megadott összegekből írj fel egyenletet. Szitával: írd be a képletbe az ismert értékeket.</p>`],
     [R`Ellenőrizd az összeget`, R`<p>Az összes tartomány összege az alaphalmaz elemszáma. Ha valamelyik tartomány negatív lett, hibás a kitöltés.</p>`]
   ],
   exMeta: [
     { goal: R`A mindkét sportot űzők száma, $|U\cap K|$.`, data: R`$|H|=32$, $|U|=18$, $|K|=14$, egyik sem: 5. Szita: $|U\cup K|=|U|+|K|-|U\cap K|$.`, why: R`Két halmaz uniójának elemszáma és a két elemszám ismert, a metszet az egyetlen ismeretlen – erre való a szita.`, check: R`A négy tartomány összege $13+9+5+5=32$, és egyik sem negatív ✓.` },
     { goal: R`Négy halmazművelet eredménye intervallumként.`, data: R`$A=[-2;3[$, $B=]1;5]$, alaphalmaz $\mathbb R$.`, why: R`Intervallumoknál a számegyenes megmutatja az átfedést; a végpontokat egyesével döntjük el.`, check: R`Próbaszámok: $2\in A\cap B$ ✓; $1\in A\setminus B$, mert $1\notin B$ ✓; $3\in\overline A$, mert $3\notin A$ ✓.` },
-    { goal: R`Két ponthalmaz és két művelet eredményének ábrázolása.`, data: R`$A$: $-1\le x\le2$ (függőleges sáv), $B$: $y>1$ (nyílt félsík).`, why: R`A síkbeli ponthalmazoknál is ugyanaz a logika: metszet = mindkét feltétel, különbség = az első igen, a második nem.`, check: R`Próbapontok: $(0;3)$ mindkét feltételnek eleget tesz, $(0;1)$ csak az elsőnek, $(3;3)$ az elsőnek sem ✓.` },
     { goal: R`Azoknak az 1 és 300 közötti egészeknek a száma, amelyek egyik prímmel sem oszthatók.`, data: R`$|A_2|=150$, $|A_3|=100$, $|A_5|=60$; a metszetek a szorzatokkal oszthatók halmazai.`, why: R`A „sem…, sem…” az unió komplementere; a komplementer elemszáma $300-|A_2\cup A_3\cup A_5|$, az unióét pedig háromhalmazos szitával kapjuk.`, check: R`Más úton, a 30-as periódus alapján is 80 jön ki ✓.` }
   ],
   exAdd: [
@@ -3639,7 +3408,7 @@ Object.assign(window.ENRICH, {
     aims: [R`példát mondani véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra;`, R`pontosan kimondani a megszámlálhatóan végtelen halmaz definícióját;`, R`kölcsönösen egyértelmű megfeleltetést (sorba rendezést) adni, és indokolni, hogy nincs ismétlés és nincs kihagyás.`],
     exam: R`Emelt szintű, főleg szóbeli anyag (2. tétel). Az írásbelin ritkán önálló feladat, de a definíció pontos kimondása és egy egyszerű bizonyítás (pl. $\mathbb Z$ megszámlálható) biztos pontot ér.`
   },
-  plain: R`<p>Két véges halmazt úgy hasonlítunk össze, hogy megszámoljuk az elemeiket. Végtelen halmazoknál ez nem megy, ezért mást csinálunk: <strong>párokba állítjuk</strong> az elemeiket. Ha minden elemnek pontosan egy párja van a másik halmazban, akkor a két halmaz „ugyanakkora” – egyenlő számosságú.</p><p>Egy halmaz <strong>megszámlálhatóan végtelen</strong>, ha az elemei párba állíthatók az 1, 2, 3, … számokkal, azaz <em>sorba rendezhetők</em> úgy, hogy minden elem pontosan egyszer kerüljön sorra. Meglepő módon ilyen a páros számok, az egészek és a racionális számok halmaza is. A valós számok viszont nem rendezhetők így sorba.</p>`,
+  plain: R`<p>Két véges halmazt úgy hasonlítunk össze, hogy megszámoljuk az elemeiket. Végtelen halmazoknál ez nem megy, ezért mást csinálunk: <strong>párokba állítjuk</strong> az elemeiket. Ha minden elemnek pontosan egy párja van a másik halmazban, akkor a két halmaz „ugyanakkora” – egyenlő számosságú.</p><p>Egy halmaz <strong>megszámlálhatóan végtelen</strong>, ha az elemei párba állíthatók az 1, 2, 3, … számokkal, azaz <em>sorba rendezhetők</em> úgy, hogy minden elem pontosan egyszer kerüljön sorra.</p>`,
   notation: [[R`$\mathbb N^+$`, R`a pozitív egész számok: 1, 2, 3, …`], [R`$n\mapsto f(n)$`, R`hozzárendelés: az $n$ sorszámhoz az $f(n)$ elemet rendeljük`], [R`bijekció`, R`kölcsönösen egyértelmű megfeleltetés: nincs ismétlés (injektív) és nincs kihagyás (szürjektív)`], [R`$\mathbb Z$, $\mathbb Q$, $\mathbb R$`, R`egész, racionális, valós számok halmaza`]],
   choose: [
     [R`„bizonyítsd, hogy megszámlálhatóan végtelen”`, R`adj képletet vagy sorrendet $n\mapsto\dots$, és indokold: nincs ismétlés, nincs kihagyás`, R`azt is mondd ki, hogy a halmaz végtelen`],
@@ -3661,7 +3430,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A pozitív racionális számok sorba rendezése.`, data: R`Minden pozitív racionális szám $\frac pq$ alakú egyszerűsíthetetlen tört, $p,q\in\mathbb N^+$.`, why: R`Egy sor vagy oszlop végtelen, ezért soronként haladva sosem érnénk a következő sorhoz; az átlókon viszont véges sok elem van.`, check: R`A $\frac37$ a $p+q=10$ összegű átlón van, és véges sok lépés után sorra kerül ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Két intervallum egyenlő számossága",
+    { extra: true, lvl: "kozep", title: "Két intervallum egyenlő számossága",
       q: R`Mutasd meg, hogy a $]0;1[$ és a $]0;2[$ intervallum egyenlő számosságú!`,
       goal: R`Kölcsönösen egyértelmű megfeleltetés a két intervallum között.`,
       data: R`A számosság-egyenlőséghez elég egy bijekció; a két intervallum hossza különbözik, de ez a számosságot nem befolyásolja.`,
@@ -3698,7 +3467,7 @@ Object.assign(window.ENRICH, {
     aims: [R`eldönteni, mi állítás, és megállapítani az igazságértékét;`, R`összetett állítások („és”, „vagy”, „ha…akkor”, „akkor és csak akkor”) igazságértékét igazságtáblával meghatározni;`, R`állításokat – kvantoros („minden”, „van olyan”) állításokat is – helyesen tagadni;`, R`a logikai műveleteket a halmazműveletekkel összekapcsolni.`],
     exam: R`Az írásbeli első részében gyakori az igaz–hamis döntés és a „Fogalmazza meg a tagadását” típusú kérdés. A pontos szövegértés minden más feladatban is számít: egy rosszul értett „vagy” vagy „legalább” az egész megoldást elviheti.`
   },
-  plain: R`<p>A matematikai logika a köznyelvi kötőszavakat pontosítja. Egy <strong>állítás</strong> vagy igaz, vagy hamis – nincs harmadik lehetőség.</p><p>A legtöbb hiba a <strong>tagadásnál</strong> történik. A „Minden diák szereti a matekot” tagadása nem az, hogy „Egy diák sem szereti”, hanem csak annyi: „Van olyan diák, aki nem szereti”. A tagadásnak ugyanis pontosan akkor kell igaznak lennie, amikor az eredeti hamis – és ehhez egyetlen kivétel is elég.</p><p>A „ha…akkor” (implikáció) csak egyetlen esetben hamis: ha a feltétel teljesül, de a következmény nem. Ha a feltétel nem teljesül, az ígéretet nem szegtük meg, ezért az állítás igaz.</p>`,
+  plain: R`<p>A matematikai logika a köznyelvi kötőszavakat pontosítja. Egy <strong>állítás</strong> vagy igaz, vagy hamis – nincs harmadik lehetőség.</p><p>A legtöbb hiba a <strong>tagadásnál</strong> történik. A „Minden diák szereti a matekot” tagadása nem az, hogy „Egy diák sem szereti”, hanem csak annyi: „Van olyan diák, aki nem szereti”. A tagadásnak ugyanis pontosan akkor kell igaznak lennie, amikor az eredeti hamis – és ehhez egyetlen kivétel is elég.</p>`,
   notation: [[R`$\neg A$`, R`„nem $A$” (tagadás)`], [R`$A\wedge B$`, R`„$A$ és $B$” (konjunkció)`], [R`$A\vee B$`, R`„$A$ vagy $B$”, megengedő vagy (diszjunkció)`], [R`$A\Rightarrow B$`, R`„ha $A$, akkor $B$” (implikáció); $A$ a feltétel, $B$ a következmény`], [R`$A\Leftrightarrow B$`, R`„$A$ akkor és csak akkor, ha $B$” (ekvivalencia)`], [R`$\forall x$`, R`„minden $x$-re” (univerzális kvantor)`], [R`$\exists x$`, R`„van olyan $x$” (egzisztenciális kvantor)`], [R`i, h`, R`igaz, hamis (igazságértékek)`]],
   choose: [
     [R`„Tagadd az állítást!”, kvantor van benne`, R`„minden” ↔ „van olyan…, amelyre nem”; „van olyan” ↔ „egyik sem”`, R`belülről is tagadni kell, ha több kvantor van`],
@@ -3721,7 +3490,7 @@ Object.assign(window.ENRICH, {
     { goal: R`Két kvantoros állítás tagadása és igazságértéke.`, data: R`$\forall x\ \exists y: (x+y=0\wedge y>0)$.`, why: R`Kívülről befelé haladva a kvantorok cserélődnek, a belső „és” de Morgan szerint „vagy”-gyá válik.`, check: R`Az $x=1$ példa a tagadást igazolja, tehát az eredeti hamis; a kettő közül pontosan egy igaz ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Kontrapozíció és megfordítás",
+    { extra: true, lvl: "kozep", title: "Kontrapozíció és megfordítás",
       q: R`Tekintsük az állítást: „Ha $n^2$ páros, akkor $n$ páros” ($n$ egész). Fogalmazd meg a megfordítását és a kontrapozícióját, és döntsd el mindhárom igazságértékét!`,
       goal: R`Három állítás megfogalmazása és igazságértéke.`,
       data: R`Megfordítás: $B\Rightarrow A$. Kontrapozíció: $\neg B\Rightarrow\neg A$, amely mindig ugyanazt jelenti, mint $A\Rightarrow B$.`,
@@ -3761,7 +3530,7 @@ Object.assign(window.ENRICH, {
     aims: [R`definíciót és tételt pontosan megfogalmazni, és a tétel megfordítását felírni;`, R`eldönteni, hogy egy feltétel szükséges, elégséges, vagy szükséges és elégséges;`, R`direkt és indirekt bizonyítást írni;`, R`a skatulyaelvet és a teljes indukciót alkalmazni, a bizonyítás minden kötelező részével.`],
     exam: R`Az emelt szintű szóbeli minden tételében kell bizonyítani, az írásbeliben pedig gyakori az „Igazolja, hogy…” feladatrész. Bizonyításnál a pontozás a gondolatmenet lépéseit nézi: a kezdőlépés, az indukciós feltevés, a „tegyük fel indirekt módon” mondat külön-külön pontot ér.`
   },
-  plain: R`<p>Bizonyítani azt jelenti, hogy egy állításról <strong>minden esetre</strong> megmutatjuk, hogy igaz – ismert tényekből, logikus lépésekkel. Néhány kipróbált példa ezért soha nem bizonyítás, de egyetlen ellenpélda elég a cáfolathoz.</p><p>A leggyakoribb módszerek:</p><ul><li><strong>direkt</strong>: a feltételből egyenesen eljutunk az állításhoz;</li><li><strong>indirekt</strong>: feltesszük, hogy az állítás hamis, és ellentmondásra jutunk;</li><li><strong>skatulyaelv</strong>: ha több tárgy van, mint doboz, valamelyik dobozba legalább kettő kerül;</li><li><strong>teljes indukció</strong>: mint a dominósor – ha az első eldől, és mindegyik eldönti a következőt, akkor mind eldől.</li></ul>`,
+  plain: R`<p>Bizonyítani azt jelenti, hogy egy állításról <strong>minden esetre</strong> megmutatjuk, hogy igaz – ismert tényekből, logikus lépésekkel. Néhány kipróbált példa ezért soha nem bizonyítás, de egyetlen ellenpélda elég a cáfolathoz.</p><p>A leggyakoribb módszerek a direkt és az indirekt bizonyítás, a skatulyaelv és a teljes indukció; lent mindegyiket pontosan is megfogalmazzuk.</p>`,
   notation: [[R`$A\Rightarrow B$`, R`$A$ a feltétel (elégséges $B$-hez), $B$ a következmény (szükséges $A$-hoz)`], [R`$A\Leftrightarrow B$`, R`$A$ szükséges és elégséges feltétele $B$-nek`], [R`$n=k$`, R`indukciós feltevés: feltesszük, hogy az állítás $k$-ra igaz`], [R`$n=k+1$`, R`indukciós lépés: ezt kell belátni a feltevés felhasználásával`], [R`$a\mid b$`, R`$a$ osztója $b$-nek`], [R`$\mathbb N^+$`, R`pozitív egészek; az indukció ezekre (vagy egy kezdőértéktől nagyobbakra) bizonyít`]],
   choose: [
     [R`képlet minden pozitív egész $n$-re (összeg, oszthatóság)`, R`teljes indukció`, R`kezdőlépés + feltevés + lépés + következtetés`],
@@ -3771,11 +3540,11 @@ Object.assign(window.ENRICH, {
     [R`„igaz-e…?” általános állítás`, R`bizonyítás, vagy egy ellenpélda`, R`ellenpélda csak cáfolni tud`],
     [R`„szükséges vagy elégséges?”`, R`vizsgáld külön $A\Rightarrow B$-t és $B\Rightarrow A$-t`, R`egy irányhoz egy ellenpélda elég a cáfolathoz`]
   ],
-  notWhen: [R`Teljes indukció csak egész számokon futó állításra használható (pl. valós $x$-re nem).`, R`Skatulyaelv csak létezést mutat meg, azt nem, hogy melyik két elem a jó.`],
+  notWhen: [R`Teljes indukció csak egész számokon futó állításra használható (pl. valós $x$-re nem).`],
   steps: [
     [R`Írd le pontosan a feltételt és az állítást`, R`<p>„Feltétel: … Állítás: …” – különösen „ha…akkor” tételeknél. Ebből derül ki, honnan indulsz és hova kell eljutnod.</p>`],
-    [R`Válassz módszert`, R`<p>Használd a fenti táblát: $n$-től függő képlet → indukció; tagadó vagy végtelenséget állító tétel → indirekt; „van kettő” → skatulyaelv; egyébként direkt.</p>`],
-    [R`Írd fel az általános alakot`, R`<p>Páros szám: $2k$; páratlan: $2k+1$; 3-mal osztva 1 maradékot adó: $3k+1$. Indirektnél: „Tegyük fel, hogy …” (a tagadás).</p>`],
+    [R`Válassz módszert`, R`<p>A Tananyag „Mikor melyik módszer” táblázata szerint: $n$-től függő képlet → indukció; tagadó vagy végtelenséget állító tétel → indirekt; „van kettő” → skatulyaelv; egyébként direkt.</p>`],
+    [R`Írd fel az általános alakot`, R`<p>Páros szám: $2k$; páratlan: $2k+1$; 3-mal osztva 1 maradékot adó: $3k+1$. Indirektnél: „Tegyük fel indirekt módon, hogy …” (a tagadás). Indukciónál: kezdőlépés a legkisebb szóba jövő $n$-re, majd az indukciós feltevés képlettel („Tegyük fel, hogy $n=k$-ra igaz: …”), és írd fel, mit kell belátnod $n=k+1$-re.</p>`],
     [R`Haladj lépésenként, minden lépést indokolva`, R`<p>Minden sorhoz tartozzon ok: definíció, azonosság, korábbi tétel vagy a feltevés.</p>`],
     [R`Zárd le a bizonyítást`, R`<p>Indukciónál: „a teljes indukció elve szerint minden $n$-re igaz”. Indirektnél: „ez ellentmondás, tehát az állítás igaz”. Skatulyánál: „valamelyik skatulyába legalább kettő kerül, ezért…”.</p>`]
   ],
@@ -3786,7 +3555,7 @@ Object.assign(window.ENRICH, {
     { goal: R`Annak eldöntése, hogy az „átlói felezik egymást” feltétel szükséges, elégséges vagy mindkettő a téglalapsághoz.`, data: R`$A$: a négyszög téglalap; $B$: átlói felezik egymást.`, why: R`A két irányt ($A\Rightarrow B$ és $B\Rightarrow A$) külön kell vizsgálni.`, check: R`A rombusz (nem négyzet) átlói is felezik egymást, de nem téglalap – a $B\Rightarrow A$ irány tényleg hamis ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Indirekt bizonyítás paritással",
+    { extra: true, lvl: "kozep", title: "Indirekt bizonyítás paritással",
       q: R`Bizonyítsd indirekt módon: ha $n$ egész szám és $n^2$ páros, akkor $n$ is páros.`,
       goal: R`Az implikáció igazolása ellentmondásra vezetéssel.`,
       data: R`Feltétel: $n^2$ páros. Állítás: $n$ páros. Páratlan szám alakja: $n=2k+1$.`,
@@ -3850,7 +3619,7 @@ Object.assign(window.ENRICH, {
   notWhen: [R`A kombinációs képlet nem jó, ha a kiválasztottak különböző szerepet kapnak – ilyenkor variáció kell (vagy kombináció szorozva a szerepek kiosztásával).`, R`Az $n^k$ nem jó, ha egy elem nem ismétlődhet.`],
   steps: [
     [R`Tisztázd, mi egy eset`, R`<p>Írj fel egy-két konkrét esetet (pl. „Anna–Béla–Cili mint elnök–titkár–pénztáros”). Ebből látszik, számít-e a sorrend.</p>`],
-    [R`Tedd fel a három kérdést`, R`<p>Mind vagy néhány? Sorrend? Ismétlés? A válaszok kijelölik a képletet a fenti táblázatból.</p>`],
+    [R`Tedd fel a három kérdést`, R`<p>Mind vagy néhány? Sorrend? Ismétlés? A válaszok kijelölik a képletet a Tananyag „Mikor melyik módszer” táblázatából.</p>`],
     [R`Bontsd lépésekre vagy esetekre`, R`<p>Lépések („először…, aztán…”) → szorzás. Kizáró esetek („vagy 0-ra végződik, vagy 2-re…”) → összeadás. Különleges helyekkel (első jegy, végződés) kezdd, mert ott van megkötés.</p>`],
     [R`Gondold végig a komplementert`, R`<p>„Legalább egy” kérdésnél általában egyszerűbb az „egy sem” eseteit megszámolni, és kivonni az összesből.</p>`],
     [R`Számolj, és ellenőrizz`, R`<p>Kis esetre írd fel az összes lehetőséget, vagy számold ki másik úton is (pl. variáció = kombináció $\cdot\,k!$).</p>`]
@@ -3923,7 +3692,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A Pascal-háromszög képzési szabályának igazolása.`, data: R`$\binom nk=\frac{n!}{k!(n-k)!}$; közös nevező: $(k+1)!(n-k)!$.`, why: R`Két törtet összeadva közös nevezőre hozunk, és a számlálót kiemeléssel egyszerűsítjük.`, check: R`$n=4$, $k=1$: $\binom41+\binom42=4+6=10=\binom52$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Közelítés a binomiális tétellel",
+    { extra: true, lvl: "kozep", title: "Közelítés a binomiális tétellel",
       q: R`Számítsd ki $1{,}02^6$ közelítő értékét a binomiális tétel első három tagjával! Mekkora a következő (4.) tag, és ez mit mond a pontosságról?`,
       goal: R`$1{,}02^6$ közelítése és a hiba becslése.`,
       data: R`$1{,}02^6=(1+0{,}02)^6$; $a=1$, $b=0{,}02$, $n=6$.`,
@@ -3960,7 +3729,7 @@ Object.assign(window.ENRICH, {
     aims: [R`hétköznapi helyzeteket (ismeretség, mérkőzés, úthálózat) gráffal modellezni;`, R`a fokszámösszeg tételével eldönteni, létezik-e egy gráf, és kiszámolni az élek számát;`, R`a teljes gráf és a fa élszámát használni;`, R`emelt szinten: a definíciókat (út, kör, fa, komplementer, izomorfia) pontosan kimondani és az alaptételeket bizonyítani.`],
     exam: R`Középszinten jellemzően egy-két rövid kérdés (mérkőzések, kézfogások száma, létezik-e gráf). Emelt szinten indoklást kérnek: miért nem létezik, miért van két azonos fokú pont, miért $n-1$ éle van egy fának.`
   },
-  plain: R`<p>Egy gráf pontokból és vonalakból (élekből) áll. A pontok lehetnek emberek, városok, csapatok; az élek a kapcsolatok köztük. A <strong>fokszám</strong> megmondja, hány él indul ki egy pontból – például hány ismerőse van valakinek.</p><p>A legfontosabb összefüggés: minden él két pontot köt össze, ezért ha minden pont fokszámát összeadjuk, minden élt kétszer számoltunk. Így a <strong>fokszámok összege mindig az élek számának kétszerese</strong> – tehát páros szám.</p>`,
+  plain: R`<p>Egy gráf pontokból és vonalakból (élekből) áll. A pontok lehetnek emberek, városok, csapatok; az élek a kapcsolatok köztük. A <strong>fokszám</strong> megmondja, hány él indul ki egy pontból – például hány ismerőse van valakinek.</p>`,
   notation: [[R`$G$`, R`a gráf`], [R`$n$`, R`a pontok (csúcsok) száma`], [R`$e$ vagy $|E|$`, R`az élek száma`], [R`$\deg(v)$`, R`a $v$ pont fokszáma`], [R`$K_n$`, R`$n$ pontú teljes gráf`], [R`$\overline G$`, R`a $G$ egyszerű gráf komplementere`]],
   choose: [
     [R`„mindenki mindenkivel” (kézfogás, körmérkőzés)`, R`teljes gráf: $\binom n2=\frac{n(n-1)}2$ él`, R`egyszerű gráf`],
@@ -3976,13 +3745,11 @@ Object.assign(window.ENRICH, {
     [R`Rajzolj vázlatot`, R`<p>Kisebb esetekben a rajz azonnal megmutatja a szerkezetet; nagyobbaknál elég egy részlet.</p>`],
     [R`Írd fel a fokszámokat, és ellenőrizd a paritást`, R`<p>Páratlan fokszámösszeg → nincs ilyen gráf. Egyszerű gráfban egy fok sem lehet nagyobb $n-1$-nél.</p>`],
     [R`Számolj élszámot a megfelelő képlettel`, R`<p>$e=\frac{\sum\deg}2$; teljes gráfnál $\binom n2$; fánál $n-1$; komplementernél $\binom n2-e$.</p>`],
-    [R`Létezésnél adj példát, nemlétezésnél indokot`, R`<p>Ha létezik, rajzolj egy konkrét gráfot, és számold meg rajta a fokokat. Ha nem, mondd ki, melyik feltétel sérül.</p>`]
+    [R`Létezésnél adj példát, nemlétezésnél indokot`, R`<p>Ha létezik, rajzolj egy konkrét gráfot, és számold meg rajta a fokokat. Ha nem, mondd ki, melyik feltétel sérül (paritás, fokszám-korlát, skatulyaelv).</p>`]
   ],
   exMeta: [
     { goal: R`A kézfogások száma.`, data: R`8 ember, mindenki mindenkivel pontosan egyszer.`, why: R`„Mindenki mindenkivel egyszer” → teljes gráf; az élszám kétféleképpen is számolható.`, check: R`A fokszámösszeg ($56$) és a $\binom82$ ugyanazt adja ✓.` },
-    { goal: R`Annak eldöntése, létezik-e a megadott fokszámú gráf.`, data: R`Két fokszámsorozat, mindkettő 5 elemű.`, why: R`A fokszámösszeg tétele szerint az összeg páros kell legyen – ez a leggyorsabb próba.`, check: R`A páratlan fokú pontok száma mindkét sorozatban páratlan (3, illetve 5) – ez is mutatja, hogy nem létezhetnek ✓.` },
-    { goal: R`Két azonos fokszámú pont létezésének bizonyítása.`, data: R`$n$ pont, egyszerű gráf: a fokszám $0$ és $n-1$ közé esik.`, why: R`„Van kettő, amelyek…” → skatulyaelv. A kulcs, hogy a lehetséges értékek száma valójában csak $n-1$.`, check: R`Kis eset: 3 pontú út fokszámai 1, 2, 1 – valóban van két egyforma ✓.` },
-    { goal: R`Az utak száma a 12 település között.`, data: R`Bármely két település között pontosan egy út vezet.`, why: R`Ez a fa jellemző tulajdonsága, ezért a fa élszám-tételét használjuk.`, check: R`Ha egy éllel több lenne, kör keletkezne, és két település között két út lenne; ha eggyel kevesebb, a hálózat szétesne ✓.` }
+    { goal: R`Két azonos fokszámú pont létezésének bizonyítása.`, data: R`$n$ pont, egyszerű gráf: a fokszám $0$ és $n-1$ közé esik.`, why: R`„Van kettő, amelyek…” → skatulyaelv. A kulcs, hogy a lehetséges értékek száma valójában csak $n-1$.`, check: R`Kis eset: 3 pontú út fokszámai 1, 2, 1 – valóban van két egyforma ✓.` }
   ],
   exAdd: [
     { lvl: "kozep", title: "Hiányzó fokszám és egy példagráf",
@@ -4035,7 +3802,7 @@ Object.assign(window.ENRICH, {
     aims: [R`egymás utáni százalékos változásokat szorzóval kezelni;`, R`a végeredményből visszaszámolni az eredeti értéket;`, R`eldönteni, hogy két mennyiség egyenesen vagy fordítottan arányos, és ennek megfelelően számolni;`, R`megkülönböztetni a százalékot és a százalékpontot;`, R`keverési és munkavégzési feladatokat megoldani.`],
     exam: R`Az emelt szintű írásbeli szöveges feladatainak jó része árváltozással, kamattal, keveréssel vagy méretaránnyal indul. Ha a szorzós gondolkodás biztos, ezek a részpontok gyorsan és hibátlanul megszerezhetők.`
   },
-  plain: R`<p>A százalék a „századrész”: $1\%=\frac1{100}$. A legbiztosabb módszer, ha minden százalékos változást <strong>szorzóval</strong> írunk le: ami 12%-kal nő, az az eredeti 112%-a lesz, tehát $1{,}12$-dal szorzódik; ami 8%-kal csökken, az $0{,}92$-vel.</p><p>Így az egymás utáni változásokat egyszerűen összeszorozzuk, és visszafelé is könnyű számolni: osztunk a szorzóval. A gyakori hiba az, hogy a százalékokat összeadjuk – pedig minden változás a <em>pillanatnyi</em> értékre vonatkozik, nem az eredetire.</p><p>Két mennyiség <strong>egyenesen arányos</strong>, ha az egyik kétszeresére nőve a másik is kétszeresére nő (pl. ár és mennyiség). <strong>Fordítottan arányos</strong>, ha az egyik kétszeresére nőve a másik felére csökken (pl. munkások száma és a munka ideje).</p>`,
+  plain: R`<p>A százalék a „századrész”: $1\%=\frac1{100}$. A legbiztosabb módszer, ha minden százalékos változást <strong>szorzóval</strong> írunk le: ami 12%-kal nő, az az eredeti 112%-a lesz, tehát $1{,}12$-dal szorzódik; ami 8%-kal csökken, az $0{,}92$-vel.</p><p>Így az egymás utáni változásokat egyszerűen összeszorozzuk, és visszafelé is könnyű számolni: osztunk a szorzóval.</p>`,
   notation: [[R`$A$`, R`alap: amihez viszonyítunk (100%)`], [R`$p$`, R`százalékláb (a % jel előtti szám)`], [R`$É$`, R`százalékérték: $É=A\cdot\frac p{100}$`], [R`$q=1\pm\frac p{100}$`, R`szorzó (növekedési vagy csökkenési tényező)`], [R`$k$`, R`arányossági tényező: $y=kx$ vagy $xy=k$`], [R`százalékpont`, R`két százalékos érték különbsége`]],
   choose: [
     [R`„$p\%$-kal nő / csökken”`, R`szorzás $1+\frac p{100}$-zal, illetve $1-\frac p{100}$-zal`, R`mindig a pillanatnyi értékre vonatkozik`],
@@ -4097,7 +3864,7 @@ Object.assign(window.ENRICH, {
     aims: [R`prímtényezőkre bontani, és ebből lnko-t, lkkt-t és az osztók számát meghatározni;`, R`az oszthatósági szabályokat használni, és összetett osztót relatív prím tényezőkre bontani;`, R`lnko- és lkkt-feladatokat felismerni szöveges helyzetekben;`, R`emelt szinten: oszthatósági állításokat bizonyítani (szorzattá alakítás, maradékok szerinti esetek).`],
     exam: R`Számelméleti feladat az emelt írásbelin rendszeresen van: osztók száma, ismeretlen számjegy, oszthatóság bizonyítása. A szóbelin a 3. tétel (számelmélet alaptétele, végtelen sok prím) tartozik ide.`
   },
-  plain: R`<p>Minden 1-nél nagyobb egész szám prímszámok szorzatára bontható – ez a számok „építőkocka-készlete”, és egyértelmű. Ebből szinte minden kiolvasható:</p><ul><li>a <strong>legnagyobb közös osztó</strong>ba csak a <em>közös</em> kockák kerülnek, mindegyik annyiszor, ahányszor <em>mindkét</em> számban megvan (kisebb kitevő);</li><li>a <strong>legkisebb közös többszörös</strong>be minden kocka bekerül annyiszor, ahányszor a több helyen szerepel (nagyobb kitevő);</li><li>egy <strong>osztó</strong> minden prímből $0$-tól a teljes kitevőig bármennyit tartalmazhat – innen jön az osztók számának képlete.</li></ul>`,
+  plain: R`<p>Minden 1-nél nagyobb egész szám prímszámok szorzatára bontható – ez a számok „építőkocka-készlete”, és egyértelmű.</p>`,
   notation: [[R`$a\mid b$`, R`$a$ osztója $b$-nek (van $k\in\mathbb Z$, hogy $b=ka$)`], [R`$(a;b)$`, R`legnagyobb közös osztó (lnko)`], [R`$[a;b]$`, R`legkisebb közös többszörös (lkkt)`], [R`$p_1^{\alpha_1}\cdots p_r^{\alpha_r}$`, R`prímtényezős felbontás: $p_i$ prímek, $\alpha_i$ kitevők`], [R`$d(n)$`, R`$n$ pozitív osztóinak száma`], [R`$n=3k+r$`, R`maradékos alak: $k$ egész, $r\in\{0;1;2\}$`]],
   choose: [
     [R`„egyszerre”, „legközelebb újra együtt”`, R`legkisebb közös többszörös`, R`–`],
@@ -4106,12 +3873,12 @@ Object.assign(window.ENRICH, {
     [R`ismeretlen számjegy, „osztható 12-vel / 15-tel / 36-tal”`, R`bontás relatív prím tényezőkre + szabályok`, R`$4\cdot6$ nem jó a 24-hez, mert nem relatív prímek`],
     [R`„bizonyítsd, hogy minden $n$-re $m\mid f(n)$”`, R`szorzattá alakítás (szomszédos számok), maradékos esetek, vagy indukció`, R`minden maradékosztályt vizsgálj`]
   ],
-  notWhen: [R`„Osztható $a$-val és $b$-vel ⇒ osztható $ab$-vel” csak relatív prím $a$, $b$ esetén igaz.`],
+  notWhen: [],
   steps: [
     [R`Bonts prímtényezőkre`, R`<p>Kis prímekkel (2, 3, 5, 7, …) sorban osztva; a felbontást kitevős alakban írd fel.</p>`],
     [R`Olvasd ki a keresett mennyiséget`, R`<p>lnko: közös prímek, kisebb kitevő. lkkt: minden prím, nagyobb kitevő. Osztók száma: $(\alpha_i+1)$-ek szorzata.</p>`],
     [R`Összetett osztónál bonts relatív prím tényezőkre`, R`<p>$12=3\cdot4$, $36=4\cdot9$, $60=3\cdot4\cdot5$. Mindegyikre külön szabályt alkalmazz.</p>`],
-    [R`Bizonyításnál válassz eszközt`, R`<p>Szorzattá alakítás (pl. $n^3-n=(n-1)n(n+1)$), szomszédos számok tulajdonságai, vagy maradék szerinti esetek ($n=5k,5k+1,\dots$).</p>`],
+    [R`Bizonyításnál válassz eszközt`, R`<p>Szorzattá alakítás (pl. $n^3-n=(n-1)n(n+1)$), szomszédos számok tulajdonságai (két szomszédos között mindig van páros; háromból egyik osztható 3-mal), vagy maradék szerinti esetek ($n=5k,5k+1,\dots$).</p>`],
     [R`Ellenőrizz`, R`<p>$(a;b)\cdot[a;b]=ab$; számjegyfeladatnál ellenőrizd a kapott számot osztással.</p>`]
   ],
   exMeta: [
@@ -4176,7 +3943,6 @@ Object.assign(window.ENRICH, {
   ],
   exMeta: [
     { goal: R`2026 felírása 7-es számrendszerben.`, data: R`Helyiértékek: $1,7,49,343$; $2401>2026$, így négyjegyű lesz.`, why: R`Ismételt maradékos osztás minden lépésben egy jegyet ad, a legkisebb helyiértéktől kezdve.`, check: R`Visszaváltva $1715+294+14+3=2026$ ✓.` },
-    { goal: R`$101101_2$ értéke 10-esben.`, data: R`A 2-es helyiértékek: 1, 2, 4, 8, 16, 32.`, why: R`Minden jegyet a helyiértékével szorzunk, és összeadjuk.`, check: R`45 páratlan, és a bináris szám 1-re végződik ✓.` },
     { goal: R`Két 5-ös számrendszerbeli szám összege 5-ös alakban.`, data: R`Az átvitel 5-nél történik.`, why: R`Az írásbeli összeadás algoritmusa minden alapban ugyanaz, csak a köteg mérete más.`, check: R`10-esben $486+224=710$ ✓.` },
     { goal: R`Két 6-os számrendszerbeli szám különbsége.`, data: R`A kölcsön 6-ot ér.`, why: R`Az írásbeli kivonás algoritmusa itt is működik, a kölcsönzéskor 6 egységet kapunk.`, check: R`10-esben $1155-377=778$ ✓.` }
   ],
@@ -4218,7 +3984,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a számhalmazokat ($\mathbb N$, $\mathbb Z$, $\mathbb Q$, $\mathbb Q^*$, $\mathbb R$) és kapcsolatukat ismerni;`, R`eldönteni, racionális vagy irracionális egy szám, és szakaszos tizedestörtet törtté alakítani;`, R`intervallummal, abszolútértékkel, normálalakkal és kerekítéssel biztosan dolgozni;`, R`emelt szinten: bizonyítani, hogy $\sqrt2$ irracionális, és érteni a műveleti zártságot.`],
     exam: R`Az első részben gyakori rövid kérdés (melyik halmazba tartozik, normálalak, intervallum). Emelt szinten a $\sqrt2$ irracionalitásának bizonyítása és a szakaszos tizedestört átírása is szerepelhet; a szóbelin a 2. tétel része.`
   },
-  plain: R`<p>A számhalmazok egymásba épülnek: a természetes számokból a kivonás miatt jönnek a negatívak (egészek), az osztás miatt a törtek (racionálisak), végül a gyökvonás és a geometria (pl. a négyzet átlója) miatt az irracionálisak. Együtt adják a valós számokat – a számegyenes összes pontját.</p><p>Egy szám pontosan akkor racionális, ha tizedestört alakja <strong>véges vagy ismétlődő (szakaszos)</strong>. Az irracionálisak végtelen, nem ismétlődő tizedestörtek.</p><p>Az <strong>abszolútérték</strong> egy szám távolsága a 0-tól; $|a-b|$ pedig két szám távolsága a számegyenesen. Ez a szemlélet sok egyenlőtlenséget azonnal megold.</p>`,
+  plain: R`<p>A számhalmazok egymásba épülnek: a természetes számokból a kivonás miatt jönnek a negatívak (egészek), az osztás miatt a törtek (racionálisak), végül a gyökvonás és a geometria (pl. a négyzet átlója) miatt az irracionálisak. Együtt adják a valós számokat – a számegyenes összes pontját.</p>`,
   notation: [[R`$\mathbb N$, $\mathbb Z$, $\mathbb Q$, $\mathbb R$`, R`természetes, egész, racionális, valós számok`], [R`$\mathbb Q^*$`, R`irracionális számok ($\mathbb R\setminus\mathbb Q$)`], [R`$0{,}1\dot6$`, R`szakaszos tizedestört: a pont jelzi az ismétlődő jegyet (szakaszt)`], [R`$[a;b]$, $]a;b[$`, R`zárt, illetve nyílt intervallum`], [R`$|a|$`, R`abszolútérték: távolság a 0-tól`], [R`$a\cdot10^k$`, R`normálalak, $1\le|a|<10$, $k\in\mathbb Z$`]],
   choose: [
     [R`szakaszos tizedestört → tört`, R`$x$-et 10 hatványaival szorozd, és vonj ki, hogy a szakasz kiessen`, R`a két szorzó különbsége a szakasz hossza`],
@@ -4291,7 +4057,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a hatványt egész és racionális kitevőre értelmezni, és tudni, miért éppen így (permanencia elv);`, R`a hatványozás és a gyökvonás azonosságaival kifejezéseket egyszerűsíteni;`, R`gyökjel alól kihozni, gyökjel alá bevinni és a nevezőt gyökteleníteni;`, R`emelt szinten: az azonosságokat egész kitevőre, illetve a négyzetgyökre bizonyítani.`],
     exam: R`Az azonosságokra minden exponenciális, logaritmusos és gyökös egyenlet épül. A szóbelin az 5. tétel a hatványozásról szól, bizonyítással.`
   },
-  plain: R`<p>A hatvány eredetileg ismételt szorzás: $2^3=2\cdot2\cdot2$. De mit jelentsen $2^0$, $2^{-3}$ vagy $2^{\frac12}$? Ezeket úgy definiáljuk, hogy a jól bevált szabályok (pl. $a^n\cdot a^m=a^{n+m}$) továbbra is igazak maradjanak – ez a <strong>permanencia elv</strong>.</p><p>Ebből jön, hogy $2^0=1$ (mert $\frac{2^3}{2^3}=1$), $2^{-3}=\frac1{2^3}$ (mert $2^{-3}\cdot2^3=2^0=1$), és $2^{\frac12}=\sqrt2$ (mert $\left(2^{\frac12}\right)^2=2^1$).</p><p>A gyökvonás a hatványozás „visszafelé” iránya: $\sqrt[n]a$ az a szám, amelynek $n$-edik hatványa $a$. Gyökös kifejezéseket általában úgy a legkönnyebb egyszerűsíteni, ha törtkitevős hatvánnyá írjuk őket.</p>`,
+  plain: R`<p>A hatvány eredetileg ismételt szorzás: $2^3=2\cdot2\cdot2$. De mit jelentsen $2^0$, $2^{-3}$ vagy $2^{\frac12}$? Ezeket úgy definiáljuk, hogy a jól bevált szabályok (pl. $a^n\cdot a^m=a^{n+m}$) továbbra is igazak maradjanak – ez a <strong>permanencia elv</strong>.</p><p>Ebből jön, hogy $2^0=1$ (mert $\frac{2^3}{2^3}=1$), $2^{-3}=\frac1{2^3}$ (mert $2^{-3}\cdot2^3=2^0=1$), és $2^{\frac12}=\sqrt2$ (mert $\left(2^{\frac12}\right)^2=2^1$).</p><p>A gyökvonás a hatványozás „visszafelé” iránya: $\sqrt[n]a$ az a szám, amelynek $n$-edik hatványa $a$.</p>`,
   notation: [[R`$a^n$`, R`hatvány: $a$ az alap, $n$ a kitevő`], [R`$a^{-n}$`, R`$\frac1{a^n}$ ($a\ne0$) – pozitív szám, ha $a>0$`], [R`$a^{\frac pq}$`, R`$\sqrt[q]{a^p}$ ($a>0$, $q\ge2$ egész)`], [R`$\sqrt[n]a$`, R`$n$-edik gyök; páros $n$-nél csak $a\ge0$-ra, és értéke $\ge0$`], [R`$|a|$`, R`abszolútérték; $\sqrt{a^2}=|a|$`]],
   choose: [
     [R`törtkitevő vagy negatív kitevő számértéke`, R`$a^{\frac pq}=\left(\sqrt[q]a\right)^p$, $a^{-n}=\frac1{a^n}$`, R`előbb a gyököt vond, aztán hatványozz – kisebb számokkal`],
@@ -4301,7 +4067,7 @@ Object.assign(window.ENRICH, {
     [R`gyök a nevezőben`, R`bővítés: $\sqrt a$-val vagy a konjugálttal ($\sqrt a\pm b$)`, R`$(x-y)(x+y)=x^2-y^2$`],
     [R`két gyökös szám összehasonlítása`, R`közös hatványra emelés (pozitív számoknál)`, R`a hatványozás pozitív számokon monoton`]
   ],
-  notWhen: [R`Az azonosságok összegre nem érvényesek: $(a+b)^n\ne a^n+b^n$, $\sqrt{a+b}\ne\sqrt a+\sqrt b$.`, R`Törtkitevőt negatív alapra nem értelmezünk.`],
+  notWhen: [],
   steps: [
     [R`Írd át a gyököket törtkitevőre`, R`<p>$\sqrt x=x^{\frac12}$, $\sqrt[3]{x^2}=x^{\frac23}$, $\frac1{\sqrt x}=x^{-\frac12}$.</p>`],
     [R`Bonts prímhatványokra`, R`<p>A számokat írd ugyanazon prím hatványaként, amennyire lehet: $8=2^3$, $\frac1{27}=3^{-3}$.</p>`],
@@ -4356,7 +4122,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a logaritmust definiálni, és a definícióból egyszerű értékeket kiszámolni;`, R`tetszőleges alapú logaritmust számológéppel kiszámolni ($\lg$ és áttérés);`, R`a logaritmus azonosságaival kifejezéseket átalakítani;`, R`emelt szinten: az azonosságokat és az áttérés szabályát bizonyítani.`],
     exam: R`A logaritmus az exponenciális egyenletek („hány év alatt…”) eszköze, és önálló azonosságos feladatok is vannak. A szóbelin a 6. tétel.`
   },
-  plain: R`<p>A logaritmus egy kérdésre adott válasz: <strong>„milyen kitevőre kell emelni az alapot, hogy a megadott számot kapjuk?”</strong> Például $\log_2 8=3$, mert $2^3=8$.</p><p>Mivel a logaritmus kitevő, a szabályai a hatványozás szabályaiból jönnek: szorzáskor a kitevők összeadódnak, ezért a szorzat logaritmusa a logaritmusok összege; hatványozáskor a kitevő szorzódik, ezért a hatvány logaritmusa szorzóként jön ki.</p><p>A számológépen általában csak $\lg$ (10-es alap) és $\ln$ van. Más alapú logaritmust áttéréssel számolunk: $\log_2 12=\frac{\lg12}{\lg2}$.</p>`,
+  plain: R`<p>A logaritmus egy kérdésre adott válasz: <strong>„milyen kitevőre kell emelni az alapot, hogy a megadott számot kapjuk?”</strong> Például $\log_2 8=3$, mert $2^3=8$.</p><p>Mivel a logaritmus kitevő, a szabályai a hatványozás szabályaiból jönnek: szorzáskor a kitevők összeadódnak, ezért a szorzat logaritmusa a logaritmusok összege; hatványozáskor a kitevő szorzódik, ezért a hatvány logaritmusa szorzóként jön ki.</p>`,
   notation: [[R`$\log_ab$`, R`$a$ alapú logaritmus $b$: az a kitevő, amelyre $a^x=b$`], [R`$a$`, R`alap: $a>0$, $a\ne1$`], [R`$b$`, R`argumentum (amiből logaritmust veszünk): $b>0$`], [R`$\lg b$`, R`10-es alapú logaritmus`], [R`$\ln b$`, R`$e\approx2{,}718$ alapú (természetes) logaritmus`]],
   choose: [
     [R`„mennyi $\log_ab$?” egyszerű számokkal`, R`definíció: írd fel $b$-t $a$ hatványaként`, R`tört és gyök is lehet: $\frac19=3^{-2}$, $2=4^{\frac12}$`],
@@ -4365,7 +4131,7 @@ Object.assign(window.ENRICH, {
     [R`különböző alapú logaritmusok szorzata, hányadosa`, R`áttérés közös (pl. 10-es) alapra`, R`–`],
     [R`„hány jegyű” egy nagy hatvány`, R`$\lg$ egészrésze $+1$`, R`pozitív számra`]
   ],
-  notWhen: [R`Az azonosságok összegre nem érvényesek: $\log(x+y)$ nem bontható.`, R`Negatív szám vagy 0 logaritmusa nem értelmezett.`],
+  notWhen: [],
   steps: [
     [R`Írd fel a feltételeket`, R`<p>Alap: $a>0$, $a\ne1$; argumentum: $b>0$. Ezek nélkül a kifejezés nem értelmes.</p>`],
     [R`Próbáld a definíciót`, R`<p>Ha $b$ az alap egy „szép” hatványa, közvetlenül leolvasható: $\log_{\frac12}8=-3$, mert $\left(\frac12\right)^{-3}=8$.</p>`],
@@ -4417,7 +4183,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a nevezetes azonosságokat mindkét irányban (kifejtés és szorzattá alakítás) használni;`, R`algebrai kifejezéseket kiemeléssel, csoportosítással szorzattá alakítani;`, R`algebrai törtekkel számolni, kikötéssel együtt;`, R`emelt szinten: polinom fokát és rendezett alakját megadni, $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítását alkalmazni.`],
     exam: R`Ritkán önálló feladat, de szinte minden egyenletben, egyenlőtlenségben és függvényvizsgálatban szükség van rá. Egy elrontott előjel vagy egy kihagyott kikötés több pontba kerülhet.`
   },
-  plain: R`<p>Az algebrai átalakítások célja, hogy egy kifejezést <strong>kezelhetőbb alakra</strong> hozzunk. A két irány:</p><ul><li><strong>kifejtés</strong> (zárójelbontás): szorzatból összeg – pl. $(x+3)^2=x^2+6x+9$;</li><li><strong>szorzattá alakítás</strong>: összegből szorzat – pl. $x^2-9=(x-3)(x+3)$.</li></ul><p>A szorzattá alakítás azért fontos, mert egy szorzat akkor és csak akkor 0, ha valamelyik tényezője 0 – így oldunk meg egyenleteket, és szorzat alakban egyszerűsíthetünk törteket. Összegből egyszerűsíteni soha nem szabad!</p>`,
+  plain: R`<p>Az algebrai átalakítások célja, hogy egy kifejezést <strong>kezelhetőbb alakra</strong> hozzunk. A két irány:</p><ul><li><strong>kifejtés</strong> (zárójelbontás): szorzatból összeg – pl. $(x+3)^2=x^2+6x+9$;</li><li><strong>szorzattá alakítás</strong>: összegből szorzat – pl. $x^2-9=(x-3)(x+3)$.</li></ul><p>A szorzattá alakítás azért fontos, mert egy szorzat akkor és csak akkor 0, ha valamelyik tényezője 0 – így oldunk meg egyenleteket, és szorzat alakban egyszerűsíthetünk törteket.</p>`,
   notation: [[R`$p(x)$`, R`polinom, pl. $3x^4-x+2$`], [R`$\deg p$`, R`a polinom foka: a legmagasabb nem nulla együtthatós tag kitevője`], [R`$a_n$`, R`főegyüttható (a legmagasabb fokú tag együtthatója)`], [R`kikötés`, R`azok az értékek, amelyeket a változó nem vehet fel (pl. a nevező nem 0)`]],
   choose: [
     [R`minden tagban van közös tényező`, R`kiemelés`, R`mindig ezzel kezdj`],
@@ -4427,11 +4193,11 @@ Object.assign(window.ENRICH, {
     [R`négy tag`, R`csoportosítás párokba, majd közös tényező`, R`próbálj több párosítást`],
     [R`algebrai törtek összege`, R`közös nevező a nevezők szorzattá alakítása után`, R`kikötés: a nevezők nem 0`]
   ],
-  notWhen: [R`Összegből nem lehet egyszerűsíteni: $\frac{x+3}{x+5}$ nem egyszerűsíthető.`],
+  notWhen: [],
   steps: [
     [R`Rendezd a kifejezést`, R`<p>Csökkenő hatványok szerint rendezve könnyebb észrevenni a mintákat.</p>`],
     [R`Emelj ki`, R`<p>Számot és változót is: $6x^3-9x^2=3x^2(2x-3)$.</p>`],
-    [R`Keress nevezetes azonosságot`, R`<p>Két tag: különbség? köbök? Három tag: teljes négyzet? Ha nem, gyöktényezős alak a megoldóképletből.</p>`],
+    [R`Keress nevezetes azonosságot`, R`<p>Két tag: különbség? köbök? Három tag: teljes négyzet? Négy tag: csoportosíts, pl. $ax+ay+bx+by=(a+b)(x+y)$. Ha nem, gyöktényezős alak a megoldóképletből.</p>`],
     [R`Törteknél: kikötés és közös nevező`, R`<p>Írd fel, mely értékeknél 0 a nevező, bontsd szorzattá a nevezőket, és a legkisebb közös többszöröst vedd közös nevezőnek.</p>`],
     [R`Ellenőrizz visszaszorzással`, R`<p>Vagy helyettesíts egy megengedett számot az eredeti és a kapott alakba.</p>`]
   ],
@@ -4491,7 +4257,7 @@ Object.assign(window.ENRICH, {
     aims: [R`megadni egy egyenlet alaphalmazát és értelmezési tartományát;`, R`megkülönböztetni az ekvivalens és a következmény-átalakítást, és tudni, mikor kell ellenőrizni;`, R`elkerülni a gyökvesztést (kiemelés osztás helyett);`, R`új ismeretlent bevezetni, és értékkészlet-vizsgálattal kizárni a lehetetlen eseteket;`, R`szöveges feladatból egyenletet felírni, és a megoldást a szöveggel összevetni.`],
     exam: R`A javítókulcs sok egyenletes feladatnál külön pontot ad az értelmezési tartományra, az ellenőrzésre vagy az ekvivalenciára való hivatkozásra, és szöveges feladatnál a szöveges válaszra. Ezek „ingyen” pontok, ha rutinból leírod őket.`
   },
-  plain: R`<p>Egyenletet megoldani azt jelenti: megkeresni az összes olyan számot (az alaphalmazból), amelyre az egyenlőség igaz. A megoldás során az egyenletet egyszerűbb alakokra hozzuk – a kérdés az, hogy egy-egy lépés megtartja-e a megoldásokat.</p><ul><li>Ha mindkét oldalhoz ugyanazt adjuk, vagy ugyanazzal a <strong>nem nulla számmal</strong> szorzunk, a megoldások nem változnak (<strong>ekvivalens</strong> lépés).</li><li>Ha négyzetre emelünk, vagy <strong>ismeretlent tartalmazó kifejezéssel</strong> szorzunk, új, hamis megoldások jöhetnek be – ezért a végén ellenőrizni kell.</li><li>Ha ismeretlent tartalmazó kifejezéssel <strong>osztunk</strong>, megoldás veszhet el – ezért inkább emeljünk ki.</li></ul>`,
+  plain: R`<p>Egyenletet megoldani azt jelenti: megkeresni az összes olyan számot (az alaphalmazból), amelyre az egyenlőség igaz. A megoldás során az egyenletet egyszerűbb alakokra hozzuk – a kérdés az, hogy egy-egy lépés megtartja-e a megoldásokat.</p>`,
   notation: [[R`$H$`, R`alaphalmaz: ahol a megoldást keressük (pl. $\mathbb R$, $\mathbb N$)`], [R`ÉT`, R`értelmezési tartomány: ahol az egyenlet mindkét oldala értelmes`], [R`ÉK`, R`értékkészlet: milyen értékeket vehet fel egy kifejezés`], [R`$M$`, R`megoldáshalmaz`], [R`$\iff$`, R`ekvivalens (oda-vissza következik)`], [R`$\Rightarrow$`, R`következik (csak egy irányban)`]],
   choose: [
     [R`törtes, gyökös, logaritmusos egyenlet`, R`ÉT felírása az elején`, R`nevező $\ne0$, páros gyök alatt $\ge0$, log argumentuma $>0$`],
@@ -4505,7 +4271,7 @@ Object.assign(window.ENRICH, {
   steps: [
     [R`Alaphalmaz és értelmezési tartomány`, R`<p>Írd le a kikötéseket. Szöveges feladatnál: milyen számok értelmesek (pozitív, egész, egy határ alatt)?</p>`],
     [R`Gyors ÉK-vizsgálat`, R`<p>Lehet-e egyáltalán megoldás? Ha a bal oldal mindig nemnegatív, a jobb negatív, akkor nincs.</p>`],
-    [R`Módszer kiválasztása`, R`<p>Szorzattá alakítás, új ismeretlen, mérlegelv, grafikus megoldás – a fenti táblázat szerint.</p>`],
+    [R`Módszer kiválasztása`, R`<p>Szorzattá alakítás, új ismeretlen, mérlegelv, grafikus megoldás – a Tananyag „Mikor melyik módszer” táblázata szerint.</p>`],
     [R`Megoldás, a lépések jellegének figyelésével`, R`<p>Jelöld meg, ha következmény-átalakítást végeztél (négyzetre emelés, ismeretlennel szorzás).</p>`],
     [R`Ellenőrzés és válasz`, R`<p>Minden gyököt az eredeti egyenletbe helyettesíts, és nézd meg, benne van-e az ÉT-ben. Szöveges feladatnál válaszolj mondatban.</p>`]
   ],
@@ -4554,7 +4320,7 @@ Object.assign(window.ENRICH, {
     aims: [R`elsőfokú egyismeretlenes egyenletet biztosan megoldani, törtekkel is;`, R`kétismeretlenes lineáris rendszert behelyettesítéssel, egyenlő együtthatókkal és grafikusan megoldani;`, R`eldönteni, mikor van 0, 1 vagy végtelen sok megoldás;`, R`emelt szinten: paraméteres egyenletet esetszétválasztással és háromismeretlenes rendszert megoldani.`],
     exam: R`Szöveges feladatok (keverés, ár, mozgás) szinte mindig lineáris rendszerre vezetnek. Emelt szinten a paraméteres esetszétválasztás gyakori részfeladat.`
   },
-  plain: R`<p>Az elsőfokú egyenletben az ismeretlen csak első hatványon szerepel. Rendezés után mindig $ax=b$ alakú lesz – és ennek megoldása attól függ, hogy $a$ nulla-e.</p><p>Két ismeretlenhez általában két független egyenlet kell. Grafikusan mindkét egyenlet egy egyenes, a megoldás a metszéspontjuk. Két egyenes metszheti egymást (egy megoldás), lehet párhuzamos (nincs megoldás), vagy egybeeshet (végtelen sok megoldás).</p><p>A <strong>paraméter</strong> egy rögzített, de ismeretlen szám. Ha vele osztanánk, előbb meg kell vizsgálni, nulla-e – ezért kell esetekre bontani.</p>`,
+  plain: R`<p>Az elsőfokú egyenletben az ismeretlen csak első hatványon szerepel. Rendezés után mindig $ax=b$ alakú lesz – és ennek megoldása attól függ, hogy $a$ nulla-e.</p><p>Két ismeretlenhez általában két független egyenlet kell.</p>`,
   notation: [[R`$ax=b$`, R`az elsőfokú egyenlet rendezett alakja`], [R`$p$, $a$, $m$`, R`paraméter: rögzített, de nem ismert szám`], [R`$(x;y)$`, R`rendezett számpár: a rendszer egy megoldása`], [R`$A(p)$, $B(p)$`, R`a paramétertől függő együtthatók`]],
   choose: [
     [R`törtes elsőfokú egyenlet`, R`szorzás a nevezők legkisebb közös többszörösével`, R`minden tagot szorozz`],
@@ -4614,7 +4380,7 @@ Object.assign(window.ENRICH, {
     aims: [R`másodfokú egyenletet megoldóképlettel, szorzattá alakítással és teljes négyzetté alakítással megoldani;`, R`a diszkriminánsból megmondani a valós gyökök számát;`, R`a gyöktényezős alakot felírni és használni;`, R`emelt szinten: a megoldóképletet és a Viète-formulákat levezetni, paraméteres, törtes egyenletet és egyszerű másodfokú rendszert megoldani.`],
     exam: R`Szinte minden feladatsorban van legalább egy másodfokú egyenlet, sokszor egy szöveges vagy geometriai feladat belsejében. A szóbelin a 7. tétel a megoldóképlet levezetése.`
   },
-  plain: R`<p>A másodfokú egyenlet általános alakja $ax^2+bx+c=0$ ($a\ne0$). A megoldások száma a <strong>diszkriminánson</strong> múlik: $D=b^2-4ac$. Szemléletesen: a $y=ax^2+bx+c$ parabola $D>0$ esetén két pontban metszi az $x$-tengelyt, $D=0$ esetén érinti, $D<0$ esetén nem éri el.</p><p>A megoldóképlet a <strong>teljes négyzetté alakításból</strong> jön: az $x^2+px$ kifejezést egy teljes négyzetté egészítjük ki, és utána csak gyököt kell vonni. Ezt a lépést érdemes megérteni, mert a szélsőérték-feladatoknál is ezt használjuk.</p><p>A Viète-formulák szerint a gyökök összege $-\frac ba$, szorzata $\frac ca$ – így sokszor a gyökök kiszámolása nélkül is válaszolhatunk.</p>`,
+  plain: R`<p>A megoldóképlet a <strong>teljes négyzetté alakításból</strong> jön: az $x^2+px$ kifejezést egy teljes négyzetté egészítjük ki, és utána csak gyököt kell vonni. Ezt a lépést érdemes megérteni, mert a szélsőérték-feladatoknál is ezt használjuk.</p>`,
   notation: [[R`$a$, $b$, $c$`, R`együtthatók: $a$ a négyzetes tagé ($a\ne0$), $b$ az elsőfokúé, $c$ a konstans`], [R`$D$`, R`diszkrimináns, $b^2-4ac$`], [R`$x_1$, $x_2$`, R`a gyökök (megoldások)`], [R`$\pm$`, R`„plusz-mínusz”: a két gyök egyszerre írva`], [R`$a(x-x_1)(x-x_2)$`, R`gyöktényezős alak`]],
   choose: [
     [R`hiányzik a konstans ($c=0$)`, R`kiemelés: $x(ax+b)=0$`, R`ne ossz $x$-szel`],
@@ -4680,7 +4446,7 @@ Object.assign(window.ENRICH, {
     aims: [R`másodfokúra visszavezethető egyenleteket új ismeretlennel megoldani, és visszahelyettesíteni;`, R`gyökös egyenletet kikötéssel, a gyök elkülönítésével és négyzetre emeléssel megoldani;`, R`a hamis gyököket ellenőrzéssel kiszűrni;`, R`emelt szinten: két négyzetre emelést igénylő gyökös egyenletet és abszolútértékes egyenletet esetszétválasztással megoldani.`],
     exam: R`Emelt szinten gyakori részfeladat; a javítókulcs külön pontot ad a kikötésre és az ellenőrzésre. A legtöbb pont a hamis gyök bennhagyásán vész el.`
   },
-  plain: R`<p>Ezek az egyenletek első ránézésre bonyolultak, de egy-két lépés után <strong>másodfokúvá</strong> válnak:</p><ul><li>ha az egyenletben egy kifejezés és annak négyzete szerepel, <strong>új ismeretlent</strong> vezetünk be;</li><li>ha négyzetgyök van benne, a gyököt egyedül hagyjuk az egyik oldalon, és <strong>négyzetre emelünk</strong>;</li><li>ha abszolútérték van benne, <strong>esetekre bontunk</strong> aszerint, hogy a belseje pozitív vagy negatív.</li></ul><p>A négyzetre emelés veszélyes lépés: a $-3$ és a $3$ négyzete is 9, így olyan „megoldások” is bejöhetnek, amelyek az eredeti egyenletet nem elégítik ki. Ezért itt az ellenőrzés kötelező.</p>`,
+  plain: R`<p>A négyzetre emelés veszélyes lépés: a $-3$ és a $3$ négyzete is 9, így olyan „megoldások” is bejöhetnek, amelyek az eredeti egyenletet nem elégítik ki. Ezért itt az ellenőrzés kötelező.</p>`,
   notation: [[R`$t$`, R`új ismeretlen (pl. $t=x^2$, $t=\sqrt x$, $t=x^2+x$)`], [R`$\sqrt{f(x)}$`, R`négyzetgyök: értelmes, ha $f(x)\ge0$, és értéke mindig $\ge0$`], [R`$|f(x)|$`, R`abszolútérték: $f(x)$, ha $f(x)\ge0$; $-f(x)$, ha $f(x)<0$`], [R`töréspont`, R`ahol az abszolútérték belseje előjelet vált`]],
   choose: [
     [R`$x^4$ és $x^2$ (bikvadratikus)`, R`$t=x^2\ge0$`, R`negatív $t$ nem ad megoldást`],
@@ -4757,7 +4523,7 @@ Object.assign(window.ENRICH, {
     aims: [R`exponenciális egyenletet közös alapra hozással, kiemeléssel, új ismeretlennel vagy logaritmálással megoldani;`, R`logaritmusos egyenletet kikötésekkel és ellenőrzéssel megoldani;`, R`exponenciális folyamatot (növekedés, bomlás, értékcsökkenés) $N_0q^t$ alakban felírni;`, R`„hány év alatt…” kérdésre logaritmussal válaszolni, a relációjel helyes kezelésével.`],
     exam: R`Az exponenciális folyamatok (kamat, népesség, bomlás) szinte minden évben előkerülnek közép- és emelt szinten is. Emelt szinten a logaritmusos egyenletnél a kikötés és az ellenőrzés külön pontot ér.`
   },
-  plain: R`<p>Az exponenciális egyenletben az ismeretlen a <strong>kitevőben</strong> van. A legegyszerűbb, ha mindkét oldalt ugyanazon alap hatványaként írjuk fel – ekkor a kitevők egyenlők. Ha ez nem megy, mindkét oldal logaritmusát vesszük, és a kitevő „lejön” szorzóként.</p><p>Az <strong>exponenciális folyamatokban</strong> egy mennyiség egyenlő időközönként ugyanannyi<em>szorosára</em> változik: évi 3%-os növekedésnél minden évben $1{,}03$-szorosára. $t$ év után tehát $N_0\cdot1{,}03^t$ lesz. Felezési időnél minden $T$ idő alatt a felére csökken.</p><p>Logaritmusos egyenletnél azért kell kikötés, mert negatív számnak és a nullának nincs logaritmusa – az átalakítások során viszont ilyen „megoldások” is bejöhetnek.</p>`,
+  plain: R`<p>Az exponenciális egyenletben az ismeretlen a <strong>kitevőben</strong> van. A legegyszerűbb, ha mindkét oldalt ugyanazon alap hatványaként írjuk fel – ekkor a kitevők egyenlők. Ha ez nem megy, mindkét oldal logaritmusát vesszük, és a kitevő „lejön” szorzóként.</p>`,
   notation: [[R`$N_0$`, R`kezdőérték (a folyamat elején, $t=0$-kor)`], [R`$q$`, R`időegységenkénti szorzó: $1+\frac p{100}$ vagy $1-\frac p{100}$`], [R`$t$`, R`eltelt idő (időegységben)`], [R`$T$`, R`felezési (vagy duplázódási) idő`], [R`$t=a^x$`, R`új ismeretlen; $t>0$`]],
   choose: [
     [R`a két oldal ugyanazon alap hatványa`, R`kitevők egyenlővé tétele`, R`$a>0$, $a\ne1$`],
@@ -4821,7 +4587,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a $\sin x=a$, $\cos x=a$, $\mathrm{tg}\,x=a$ alapegyenletek összes megoldását felírni;`, R`azonosságokkal egyetlen szögfüggvényre hozni az egyenletet;`, R`másodfokúra visszavezethető trigonometrikus egyenletet megoldani a $|t|\le1$ feltétellel;`, R`egy adott intervallumba eső megoldásokat kiválasztani.`],
     exam: R`Emelt szinten szinte minden évben van trigonometrikus egyenlet. A pontok egy részét az „összes megoldás” helyes felírása ($+2k\pi$, $k\in\mathbb Z$) és mindkét „ág” megtalálása adja.`
   },
-  plain: R`<p>A szögfüggvények <strong>periodikusak</strong>: a szinusz és a koszinusz $2\pi$ (360°) után, a tangens $\pi$ (180°) után ismétli magát. Ezért egy trigonometrikus egyenletnek általában végtelen sok megoldása van – elég egy perióduson belül megtalálni őket, és hozzáadni a periódus egész számú többszöröseit.</p><p>Egy perióduson belül a $\sin x=a$ egyenletnek (ha $|a|<1$) <strong>két</strong> megoldása van, mert az egységkörön két pontnak van ugyanakkora $y$ koordinátája: az egyik $\alpha$, a másik $\pi-\alpha$. Koszinusznál a két pont $x$ koordinátája egyezik: $\alpha$ és $-\alpha$.</p>`,
+  plain: R`<p>A szögfüggvények <strong>periodikusak</strong>: a szinusz és a koszinusz $2\pi$ (360°) után, a tangens $\pi$ (180°) után ismétli magát. Ezért egy trigonometrikus egyenletnek általában végtelen sok megoldása van – elég egy perióduson belül megtalálni őket, és hozzáadni a periódus egész számú többszöröseit.</p>`,
   notation: [[R`$k\in\mathbb Z$`, R`tetszőleges egész szám; minden $k$ egy-egy megoldást ad`], [R`$2k\pi$`, R`a szinusz és koszinusz periódusának többszörösei`], [R`$k\pi$`, R`a tangens periódusának többszörösei`], [R`$\alpha$`, R`egy (alap)megoldás, pl. a számológép által adott érték vagy nevezetes szög`], [R`$t=\sin x$`, R`új ismeretlen; $-1\le t\le1$`]],
   choose: [
     [R`$\sin x=a$`, R`$x=\alpha+2k\pi$ vagy $x=\pi-\alpha+2k\pi$`, R`$|a|\le1$, különben nincs megoldás`],
@@ -4846,7 +4612,7 @@ Object.assign(window.ENRICH, {
     { goal: R`$\sin2x=\cos x$ összes megoldása.`, data: R`$\sin2x=2\sin x\cos x$.`, why: R`Az azonosság után mindkét tagban szerepel $\cos x$, ezért kiemeléssel szorzattá alakítunk.`, check: R`$x=\frac\pi2$: $\sin\pi=0=\cos\frac\pi2$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Kétszeres szög az argumentumban",
+    { extra: true, lvl: "kozep", title: "Kétszeres szög az argumentumban",
       q: R`Oldd meg a valós számok halmazán: $\sin2x=\dfrac{\sqrt3}2$. Add meg a $[0;\pi]$ intervallumba eső megoldásokat is!`,
       goal: R`Az összes megoldás, és a $[0;\pi]$-be esők.`,
       data: R`$\sin u=\frac{\sqrt3}2$ megoldásai: $u=\frac\pi3+2k\pi$ vagy $u=\frac{2\pi}3+2k\pi$; itt $u=2x$.`,
@@ -4952,7 +4718,7 @@ Object.assign(window.ENRICH, {
     aims: [R`két pozitív szám számtani, mértani, harmonikus és négyzetes közepét kiszámolni;`, R`a közepek sorrendjét ismerni és alkalmazni;`, R`a számtani és mértani közép közötti egyenlőtlenséget bizonyítani;`, R`szélsőérték-feladatot megoldani a közepekkel, az egyenlőség esetének ellenőrzésével.`],
     exam: R`Emelt szinten a bizonyítás a szóbelin gyakori; az írásbelin szélsőérték-feladatokban használható gyors eszköz (állandó összeg vagy szorzat).`
   },
-  plain: R`<p>Két szám „közepe” sokféleképpen értelmezhető. A <strong>számtani közép</strong> az átlag, a <strong>mértani közép</strong> az a szám, amelyet kétszer összeszorozva ugyanazt kapjuk, mint a két szám szorzatát (pl. egy téglalappal azonos területű négyzet oldala). A <strong>harmonikus közép</strong> az átlagsebességnél jön elő, a <strong>négyzetes közép</strong> a szórásnál.</p><p>A legfontosabb tény: a mértani közép soha nem nagyobb a számtaninál. Ebből jön a gyakorlati szabály: ha két pozitív szám <strong>összege rögzített</strong>, a szorzatuk akkor a legnagyobb, ha egyenlők – ezért a legnagyobb területű téglalap adott kerület mellett a négyzet.</p>`,
+  plain: R`<p>Két szám „közepe” sokféleképpen értelmezhető. A <strong>számtani közép</strong> az átlag, a <strong>mértani közép</strong> az a szám, amelyet kétszer összeszorozva ugyanazt kapjuk, mint a két szám szorzatát (pl. egy téglalappal azonos területű négyzet oldala). A <strong>harmonikus közép</strong> az átlagsebességnél jön elő, a <strong>négyzetes közép</strong> a szórásnál.</p>`,
   notation: [[R`$A$`, R`számtani közép: $\frac{a+b}2$`], [R`$G$`, R`mértani közép: $\sqrt{ab}$`], [R`$H$`, R`harmonikus közép: $\frac{2ab}{a+b}$`], [R`$Q$`, R`négyzetes közép: $\sqrt{\frac{a^2+b^2}2}$`], [R`$a,b>0$`, R`a közepeket pozitív számokra értelmezzük`]],
   choose: [
     [R`két pozitív mennyiség, összegük állandó, szorzat maximuma kell`, R`$\sqrt{ab}\le\frac{a+b}2$`, R`az egyenlőség ($a=b$) legyen megengedett`],
@@ -4975,7 +4741,7 @@ Object.assign(window.ENRICH, {
     { goal: R`$2x+\frac8x$ legkisebb értéke $x>0$ esetén.`, data: R`A két tag szorzata $2x\cdot\frac8x=16$ (állandó).`, why: R`Állandó szorzatú pozitív tagok összegének minimumát keressük.`, check: R`$x=1$: $10$; $x=3$: $6+\frac83\approx8{,}67$; mindkettő nagyobb 8-nál ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Átlagsebesség – a harmonikus közép",
+    { extra: true, lvl: "kozep", title: "Átlagsebesség – a harmonikus közép",
       q: R`Egy autó A-ból B-be 60 km/h, visszafelé 40 km/h átlagsebességgel halad. Mekkora a teljes út átlagsebessége?`,
       goal: R`A teljes út átlagsebessége.`,
       data: R`Legyen az A–B távolság $s$ km. Átlagsebesség $=\frac{\text{teljes út}}{\text{teljes idő}}$.`,
@@ -5145,7 +4911,7 @@ Object.assign(window.ENRICH, {
     aims: [R`egy függvény grafikonját az alapfüggvényből eltolással, nyújtással, tükrözéssel előállítani;`, R`a transzformációk sorrendjét helyesen követni (belülről kifelé);`, R`a transzformált függvény tulajdonságait (csúcs, aszimptota, értékkészlet, periódus) leolvasni;`, R`grafikonhoz képletet, képlethez grafikont rendelni.`],
     exam: R`Szinte minden függvényes feladat első része egy transzformált függvény ábrázolása vagy jellemzése. Emelt szinten a periódus ($\sin2x$) és az $f(ax)$ típus is előfordul.`
   },
-  plain: R`<p>A transzformációk az alapfüggvény grafikonját mozgatják. Két fajtájuk van:</p><ul><li><strong>Külső</strong> (a függvényértékre hat): $f(x)+d$ felfelé tol, $c\cdot f(x)$ függőlegesen nyújt. Ezek „úgy működnek, ahogy várnánk”.</li><li><strong>Belső</strong> (az $x$-re hat, a zárójelen belül): $f(x+b)$ vízszintesen tol, $f(ax)$ vízszintesen zsugorít. Ezek „fordítva” működnek: $f(x-2)$ <em>jobbra</em> tol, $f(2x)$ <em>összenyom</em>.</li></ul><p>Miért fordítva? Mert $f(x-2)$ az $x=2$-nél veszi fel azt az értéket, amit $f$ a 0-nál – tehát minden pont 2-vel jobbra kerül.</p>`,
+  plain: R`<p>A transzformációk az alapfüggvény grafikonját mozgatják. Két fajtájuk van:</p><ul><li><strong>Külső</strong> (a függvényértékre hat): $f(x)+d$ felfelé tol, $c\cdot f(x)$ függőlegesen nyújt. Ezek „úgy működnek, ahogy várnánk”.</li><li><strong>Belső</strong> (az $x$-re hat, a zárójelen belül): $f(x+b)$ vízszintesen tol, $f(ax)$ vízszintesen zsugorít. Ezek „fordítva” működnek: $f(x-2)$ <em>jobbra</em> tol, $f(2x)$ <em>összenyom</em>.</li></ul>`,
   notation: [[R`$f(x)+d$`, R`függőleges eltolás $d$-vel`], [R`$f(x+b)$`, R`vízszintes eltolás $-b$-vel`], [R`$c\cdot f(x)$`, R`függőleges nyújtás $c$-szeresére ($c<0$: tükrözés is)`], [R`$f(ax)$`, R`vízszintes zsugorítás $\frac1{|a|}$-szeresére`], [R`$|f(x)|$`, R`az $x$-tengely alatti rész tükrözése felfelé`], [R`$f(|x|)$`, R`a jobb oldali rész tükrözése az $y$-tengelyre`]],
   choose: [
     [R`$+d$ a függvényen kívül`, R`fel/le tolás`, R`$d>0$: fel`],
@@ -5159,8 +4925,8 @@ Object.assign(window.ENRICH, {
     [R`Keresd meg az alapfüggvényt`, R`<p>Pl. $-2\sqrt{x+1}+3$-ban a $\sqrt x$.</p>`],
     [R`Belső transzformációk`, R`<p>Ami a zárójelen belül van: eltolás (ellentétes irányba), zsugorítás.</p>`],
     [R`Külső transzformációk belülről kifelé`, R`<p>Előbb a szorzó (nyújtás, tükrözés), aztán az összeadás (eltolás).</p>`],
-    [R`Kövess végig jellemző pontokat`, R`<p>Csúcs, $(0;0)$, $(1;1)$, aszimptota – mindegyiket lépésről lépésre mozgasd.</p>`],
-    [R`Olvasd le az új tulajdonságokat`, R`<p>ÉT, ÉK, zérushely, monotonitás, szélsőérték; trigonometrikusnál periódus és amplitúdó.</p>`]
+    [R`Kövess végig jellemző pontokat`, R`<p>Csúcs, $(0;0)$, $(1;1)$, aszimptota – mindegyiket lépésről lépésre mozgasd. Pl. $-2\sqrt{x+1}+3$: $(0;0)\to(-1;0)\to(-1;0)\to(-1;3)$; $(1;1)\to(0;1)\to(0;-2)\to(0;1)$.</p>`],
+    [R`Olvasd le az új tulajdonságokat`, R`<p>ÉT, ÉK, zérushely, monotonitás, szélsőérték; trigonometrikusnál periódus és amplitúdó. Az előző példában $D=[-1;\infty[$, $R=]-\infty;3]$, szigorúan csökken.</p>`]
   ],
   exMeta: [
     { goal: R`$2(x-1)^2-3$ grafikonja és jellemzői.`, data: R`Alap: $x^2$; belső: $x-1$; külső: $\cdot2$, $-3$.`, why: R`A transzformációk sorrendjéből a csúcs közvetlenül adódik: $(0;0)\to(1;0)\to(1;0)\to(1;-3)$.`, check: R`$f(1)=-3$ ✓; $f(2)=2-3=-1$, és ez a csúcs mellett 1-gyel jobbra „kétszer olyan meredek” pont ✓.` },
@@ -5340,7 +5106,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a számtani és a mértani sorozat általános tagjának és összegének képletét alkalmazni;`, R`az összegképleteket bizonyítani, emelt szinten az általános tag képletét is levezetni;`, R`két adatból (két tag, tag és összeg) egyenletrendszerrel meghatározni $a_1$-et és $d$-t vagy $q$-t;`, R`„hányadik tag”, „hány tagot kell összeadni” típusú kérdéseket megoldani.`],
     exam: R`Közép- és emelt szinten is szinte minden évben van sorozatos feladat, gyakran szöveges köntösben (ülések száma soronként, megtakarítás, növekedés). A szóbelin a 9. és 10. tétel.`
   },
-  plain: R`<p>A <strong>számtani sorozatban</strong> mindig ugyanannyit <em>adunk hozzá</em> (ez a $d$ differencia): 3, 7, 11, 15, … A <strong>mértani sorozatban</strong> mindig ugyanannyival <em>szorzunk</em> (ez a $q$ hányados): 2, 6, 18, 54, …</p><p>Az $n$-edik taghoz az elsőből $n-1$ lépés vezet, ezért a képletekben $n-1$ szerepel: $a_n=a_1+(n-1)d$, illetve $a_n=a_1q^{n-1}$.</p><p>Az összegképletek ötlete: számtani sorozatnál az első és az utolsó, a második és az utolsó előtti stb. tagok összege mindig ugyanannyi, ezért az összeg „átlag szorozva darabszám”. Mértani sorozatnál az összeget $q$-val szorozva majdnem ugyanazt kapjuk, ezért kivonással szinte minden tag kiesik.</p>`,
+  plain: R`<p>A <strong>számtani sorozatban</strong> mindig ugyanannyit <em>adunk hozzá</em> (ez a $d$ differencia): 3, 7, 11, 15, … A <strong>mértani sorozatban</strong> mindig ugyanannyival <em>szorzunk</em> (ez a $q$ hányados): 2, 6, 18, 54, …</p><p>Az $n$-edik taghoz az elsőből $n-1$ lépés vezet, ezért a képletekben $n-1$ szerepel.</p>`,
   notation: [[R`$a_1$`, R`első tag`], [R`$d$`, R`differencia (számtani): $a_{n+1}-a_n$`], [R`$q$`, R`hányados (mértani): $\frac{a_{n+1}}{a_n}$; $q\ne0$`], [R`$a_n$`, R`$n$-edik tag`], [R`$S_n$`, R`az első $n$ tag összege`], [R`$n$`, R`tagok száma vagy sorszám – pozitív egész!`]],
   choose: [
     [R`állandó különbség (minden lépésben $+d$)`, R`számtani: $a_n=a_1+(n-1)d$, $S_n=\frac{a_1+a_n}2n$`, R`–`],
@@ -5404,7 +5170,7 @@ Object.assign(window.ENRICH, {
     aims: [R`megérteni, mit jelent egy végtelen sor összege (a részletösszegek határértéke);`, R`eldönteni, konvergens-e egy végtelen mértani sor ($|q|<1$);`, R`kiszámolni az összegét: $\frac{a_1}{1-q}$;`, R`alkalmazni szakaszos tizedestörtre, egymásba írt alakzatokra, pattogó labdára.`],
     exam: R`Emelt szinten egy-egy rövid feladat vagy egy hosszabb feladat része (pl. egymásba írt alakzatok területösszege). A pontok egy része a $|q|<1$ feltétel kimondásán múlik.`
   },
-  plain: R`<p>Hogyan lehet végtelen sok számot összeadni? Úgy, hogy egyre több tagot adunk össze ($S_1$, $S_2$, $S_3$, …), és megnézzük, közelít-e ez valamilyen számhoz. Ha igen, ez a szám a sor összege.</p><p>Mértani sornál ez pontosan akkor történik, ha a tagok egyre kisebbek, vagyis $|q|<1$. Ekkor $q^n$ a 0-hoz tart, és az összegképletből $\frac{a_1}{1-q}$ marad.</p><p>Szemléletes példa: $1+\frac12+\frac14+\frac18+\dots$ – minden lépésben a hátralévő út felét tesszük meg 2-ig, így egyre közelebb jutunk a 2-höz, de túl sosem lépünk rajta.</p>`,
+  plain: R`<p>Hogyan lehet végtelen sok számot összeadni? Úgy, hogy egyre több tagot adunk össze ($S_1$, $S_2$, $S_3$, …), és megnézzük, közelít-e ez valamilyen számhoz. Ha igen, ez a szám a sor összege.</p>`,
   notation: [[R`$\sum_{k=1}^\infty a_k$`, R`végtelen sor: $a_1+a_2+a_3+\dots$`], [R`$S_n$`, R`$n$-edik részletösszeg (az első $n$ tag összege)`], [R`$S$`, R`a sor összege: $\lim S_n$`], [R`$|q|<1$`, R`a konvergencia feltétele mértani sornál`]],
   choose: [
     [R`végtelen mértani sor, $|q|<1$`, R`$S=\frac{a_1}{1-q}$`, R`$q$ a második és az első tag hányadosa`],
@@ -5538,7 +5304,7 @@ Object.assign(window.ENRICH, {
     aims: [R`megérteni a végesben és végtelenben vett határérték, valamint a végtelen határérték szemléletes jelentését;`, R`$\frac00$ alakú határértéket szorzattá alakítással (vagy gyöktelenítéssel) kiszámolni;`, R`aszimptotákat határértékkel meghatározni;`, R`folytonosságot vizsgálni, akár paraméter meghatározásával.`],
     exam: R`Emelt szinten ritkán önálló feladat, de a deriválás és a függvényvizsgálat (aszimptoták, viselkedés a végtelenben) erre épül.`
   },
-  plain: R`<p>A határérték azt írja le, <strong>mihez közelít</strong> a függvény értéke, ha $x$ egy adott számhoz (vagy a végtelenhez) közelít. Az, hogy maga a pont értelmezett-e, nem számít – csak a környezete.</p><p>Például $\frac{x^2-4}{x-2}$ az $x=2$-ben nem értelmezett (0-val osztanánk), de minden más helyen ugyanaz, mint $x+2$. Ezért ha $x$ a 2-höz közelít, a függvényérték a 4-hez közelít: a grafikon egy egyenes, amelyből egyetlen pont hiányzik.</p><p>Egy függvény <strong>folytonos</strong> egy pontban, ha ott a grafikonja „nem szakad meg”: a határérték megegyezik a függvényértékkel.</p>`,
+  plain: R`<p>A határérték azt írja le, <strong>mihez közelít</strong> a függvény értéke, ha $x$ egy adott számhoz (vagy a végtelenhez) közelít. Az, hogy maga a pont értelmezett-e, nem számít – csak a környezete.</p><p>Egy függvény <strong>folytonos</strong> egy pontban, ha ott a grafikonja „nem szakad meg”: a határérték megegyezik a függvényértékkel.</p>`,
   notation: [[R`$\lim\limits_{x\to a}f(x)=A$`, R`ha $x$ közelít $a$-hoz, $f(x)$ közelít $A$-hoz`], [R`$x\to a^+$, $x\to a^-$`, R`jobbról, illetve balról közelítünk`], [R`$\lim\limits_{x\to\infty}f(x)$`, R`viselkedés a végtelenben`], [R`$\pm\infty$`, R`a függvényérték minden határon túl nő (csökken)`], [R`$\frac00$`, R`határozatlan alak: átalakítás kell`]],
   choose: [
     [R`behelyettesítve véges szám jön ki, a függvény ott folytonos`, R`a határérték a helyettesítési érték`, R`–`],
@@ -5561,7 +5327,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A szakaszos függvény folytonossága a 0-ban.`, data: R`Két képlet: $x+1$ ($x<0$), $x^2+1$ ($x\ge0$).`, why: R`A „törésponton” mindkét oldali határértéket és a függvényértéket össze kell vetni.`, check: R`Mindhárom érték 1 ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Határérték gyöktelenítéssel",
+    { extra: true, lvl: "kozep", title: "Határérték gyöktelenítéssel",
       q: R`Számítsd ki: $\lim\limits_{x\to0}\dfrac{\sqrt{x+4}-2}{x}$.`,
       goal: R`A határérték értéke.`,
       data: R`Behelyettesítve $\frac{2-2}0=\frac00$; konjugált: $\sqrt{x+4}+2$.`,
@@ -5622,7 +5388,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A gyökfüggvény és egy hatvány deriváltja.`, data: R`$\sqrt x=x^{\frac12}$; $(2x-1)^5$: külső $u^5$, belső $2x-1$.`, why: R`Hatvány alakra írva a hatványszabály, összetett függvénynél a láncszabály alkalmazható.`, check: R`$x=4$: $f'(4)=\frac14$; numerikusan $\frac{\sqrt{4{,}001}-2}{0{,}001}\approx0{,}25$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Átlagsebesség és pillanatnyi sebesség",
+    { extra: true, lvl: "kozep", title: "Átlagsebesség és pillanatnyi sebesség",
       q: R`Egy szabadon eső test $t$ másodperc alatt kb. $s(t)=5t^2$ métert tesz meg. Mekkora az átlagsebessége a $[3;4]$ időközben, és mekkora a pillanatnyi sebessége a 3. másodpercben?`,
       goal: R`Átlagsebesség (m/s) a $[3;4]$-en és pillanatnyi sebesség $t=3$-kor.`,
       data: R`Átlagsebesség: $\frac{s(4)-s(3)}{4-3}$ (differenciahányados). Pillanatnyi: $s'(3)$.`,
@@ -5671,7 +5437,7 @@ Object.assign(window.ENRICH, {
   ],
   notWhen: [R`$f'(a)=0$ önmagában nem elégséges a szélsőértékhez: kell az előjelváltás (vagy $f''(a)\ne0$).`],
   steps: [
-    [R`Értelmezési tartomány`, R`<p>Polinomnál $\mathbb R$; szöveges feladatnál a változó lehetséges értékei.</p>`],
+    [R`Értelmezési tartomány`, R`<p>Polinomnál $\mathbb R$; szöveges feladatnál a változó lehetséges értékei. Teljes vizsgálatnál itt jön a függvény zérushelye (ha meghatározható) és a határértéke $\pm\infty$-ben is.</p>`],
     [R`Első derivált és zérushelyei`, R`<p>Alakítsd szorzattá – így könnyebb az előjel.</p>`],
     [R`Előjeltáblázat`, R`<p>Az $f'$ zérushelyei intervallumokra bontják az ÉT-t; mindegyikben egy próbaszámmal döntsd el az előjelet. Ebből: monotonitás, helyi maximum és minimum.</p>`],
     [R`Szélsőértékek értéke`, R`<p>Helyettesítsd vissza az eredeti függvénybe a szélsőhelyeket.</p>`],
@@ -5745,7 +5511,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A parabola és az egyenes közti terület.`, data: R`Metszéspontok: $-1$ és $2$; az egyenes van felül.`, why: R`Két görbe közti területnél a felső mínusz alsó függvényt integráljuk a metszéspontok között.`, check: R`$x=0$-ban $0+2>0^2$, tehát valóban az egyenes van felül ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Integrál és terület különbsége",
+    { extra: true, lvl: "kozep", title: "Integrál és terület különbsége",
       q: R`Számítsd ki $\int_{-1}^2x^3\,dx$ értékét, és az $y=x^3$ grafikonja, az $x$-tengely és az $x=-1$, $x=2$ egyenesek által közrezárt terület nagyságát!`,
       goal: R`A határozott integrál értéke és a terület.`,
       data: R`$F(x)=\frac{x^4}4$; $x^3<0$, ha $x<0$, és $x^3>0$, ha $x>0$.`,
@@ -5801,7 +5567,7 @@ Object.assign(window.ENRICH, {
     [R`kitérő egyenesek szöge`, R`párhuzamos eltolás, amíg metszik egymást`, R`hajlásszög $\le90^\circ$`],
     [R`egyenes és sík szöge`, R`az egyenes és a vetülete által bezárt szög, derékszögű háromszögben`, R`–`],
     [R`két sík szöge`, R`a metszésvonalra merőleges egyenesek a két síkban`, R`–`],
-    [R`kitérő egyenesek távolsága`, R`közös merőleges, vagy pont–sík távolság egy párhuzamos síktól`, R`–`],
+    [R`kitérő egyenesek távolsága`, R`közös merőleges, vagy keress olyan síkot, amely az egyiket tartalmazza és a másikkal párhuzamos: a távolság a másik egyenes egy pontjának távolsága ettől a síktól`, R`–`],
     [R`vetület hossza, területe`, R`$a\cos\alpha$, $T\cos\alpha$`, R`$\alpha$ a hajlásszög`]
   ],
   steps: [
@@ -6301,7 +6067,7 @@ Object.assign(window.ENRICH, {
     [R`azonosság igazolása`, R`az egyik oldal átalakítása a másikká`, R`kikötések`]
   ],
   steps: [
-    [R`Határozd meg a szög helyét`, R`<p>Hegyesszög? Melyik síknegyedben van?</p>`],
+    [R`Határozd meg a szög helyét`, R`<p>Hegyesszög? Melyik síknegyedben van? Előbb vonj le $360^\circ$ többszöröseit, hogy a szög $0^\circ$ és $360^\circ$ közé essen.</p>`],
     [R`Vezesd vissza nevezetes vagy hegyesszögre`, R`<p>$\sin(180^\circ-\alpha)=\sin\alpha$, $\cos(180^\circ-\alpha)=-\cos\alpha$, $\sin(-\alpha)=-\sin\alpha$ stb.</p>`],
     [R`Alkalmazd az összefüggéseket`, R`<p>Pitagoraszi azonosság, addíciós tételek.</p>`],
     [R`Döntsd el az előjelet`, R`<p>A negyed alapján (I.: mind pozitív; II.: csak $\sin$; III.: csak $\mathrm{tg}$; IV.: csak $\cos$).</p>`]
@@ -6380,7 +6146,7 @@ Object.assign(window.ENRICH, {
       steps: [R`$\alpha=60^\circ$.`, R`$b=\frac{a\sin\beta}{\sin\alpha}=\frac{7\sin50^\circ}{\sin60^\circ}\approx6{,}19$ cm.`, R`$c=\frac{7\sin70^\circ}{\sin60^\circ}\approx7{,}60$ cm.`, R`$2R=\frac a{\sin\alpha}=\frac7{\sin60^\circ}\approx8{,}08$, $R\approx4{,}04$ cm.`],
       check: R`Koszinusztétellel: $b^2+c^2-2bc\cos60^\circ\approx38{,}34+57{,}69-47{,}03=49{,}0=a^2$ ✓.`,
       ans: R`$b\approx6{,}19$ cm, $c\approx7{,}60$ cm, $R\approx4{,}04$ cm.` },
-    { lvl: "emelt", title: "Három oldalból minden adat",
+    { extra: true, lvl: "emelt", title: "Három oldalból minden adat",
       q: R`Egy háromszög oldalai 5, 6 és 7 cm. Számítsd ki a szögeit, a területét és a körülírt kör sugarát!`,
       goal: R`A három szög, a terület és $R$.`,
       data: R`Három oldal: koszinusztétel; terület: $\frac12ab\sin\gamma$; $2R=\frac c{\sin\gamma}$.`,
@@ -6552,7 +6318,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a háromszög területét többféleképpen kiszámolni ($\frac{am}2$, $\frac{ab\sin\gamma}2$, Hérón-képlet, $r\cdot s$, $\frac{abc}{4R}$);`, R`a négyszögek és szabályos sokszögek területét háromszögekre bontással meghatározni;`, R`a kör, a körcikk és a körszelet területét és kerületét számolni.`],
     exam: R`Szinte minden geometriai feladat végső kérdése egy terület; a különböző képletek közötti választás sok időt takarít meg. Szóbeli: 22. tétel.`
   },
-  plain: R`<p>A terület kiszámításának alapötlete a <strong>felbontás</strong>: bonyolultabb alakzatot háromszögekre, téglalapokra, körcikkekre bontunk.</p><p>A háromszögre több képlet van, attól függően, mi ismert: alap és magasság, két oldal és közbezárt szög, vagy mindhárom oldal (Hérón). A beírt kör sugara a $T=r\cdot s$ összefüggésből jön ($s$ a félkerület).</p><p>A körszelet a körcikkből a háromszöget levonva kapható (ha a középponti szög kisebb $180^\circ$-nál).</p>`,
+  plain: R`<p>A <strong>kerület</strong> a síkidomot határoló vonal hossza. A <strong>terület</strong> mérőszáma azt mondja meg, hány egységnégyzettel (például 1 cm oldalú négyzettel) fedhető le a síkidom hézag és átfedés nélkül: egy 3 cm × 4 cm-es téglalap kerülete 14 cm, területe 12 cm². Egybevágó síkidomok területe egyenlő, és ha egy síkidomot részekre bontasz, a részek területe összeadódik.</p><p>A terület kiszámításának alapötlete a <strong>felbontás</strong>: bonyolultabb alakzatot háromszögekre, téglalapokra, körcikkekre bontunk.</p><p>A háromszögre több képlet van, attól függően, mi ismert: alap és magasság, két oldal és közbezárt szög, vagy mindhárom oldal (Hérón). A beírt kör sugara a $T=r\cdot s$ összefüggésből jön ($s$ a félkerület).</p><p>A körszelet a körcikkből a háromszöget levonva kapható (ha a középponti szög kisebb $180^\circ$-nál).</p>`,
   notation: [[R`$s=\frac{a+b+c}2$`, R`félkerület`], [R`$T=\sqrt{s(s-a)(s-b)(s-c)}$`, R`Hérón-képlet`], [R`$T=\frac{ab\sin\gamma}2$`, R`két oldal és a közbezárt szög`], [R`$T=r\cdot s$`, R`beírt kör sugarával`], [R`$T_{\text{cikk}}=r^2\pi\frac{\alpha}{360^\circ}$`, R`körcikk`], [R`$T_{\text{szelet}}=T_{\text{cikk}}-\frac{r^2\sin\alpha}2$`, R`körszelet ($\alpha<180^\circ$)`]],
   choose: [
     [R`alap és magasság`, R`$\frac{am}2$`, R`–`],
@@ -6612,7 +6378,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a hasáb, henger, gúla, kúp, csonkagúla, csonkakúp és gömb felszínét és térfogatát kiszámolni;`, R`a szükséges hosszakat (magasság, alkotó, oldalmagasság) síkmetszetből, Pitagorasz-tétellel meghatározni;`, R`mértékegységeket átváltani (különösen térfogat ↔ liter);`, R`beírt és körülírt testekkel kapcsolatos feladatokat megoldani.`],
     exam: R`Az emelt írásbeli II. részében szinte mindig van térgeometriai feladat (gyakran 16 pontos), amely felszín- vagy térfogatszámításra fut ki. Szóbeli: 21. tétel.`
   },
-  plain: R`<p>A hasábok és hengerek térfogata „alapterület × magasság”: a test egyforma szeletekből áll. A gúla és a kúp ennek <strong>harmada</strong>, mert csúcsba futnak.</p><p>A felszín a határoló felületek területének összege. A kúp palástja kiterítve körcikk, amelynek sugara az <strong>alkotó</strong> (nem a magasság!).</p><p>A legtöbb feladat kulcsa egy jól választott <strong>síkmetszet</strong> (pl. a tengelyen átmenő metszet), amelyben derékszögű háromszögekből megkapjuk a hiányzó hosszakat.</p>`,
+  plain: R`<p>A <strong>térfogat</strong> mérőszáma azt mondja meg, hány egységkockával (például 1 cm élűvel) tölthető ki a test: egy 2 cm × 3 cm × 4 cm-es téglatestbe 24 darab fér, a térfogata 24 cm³.</p><p>A hasábok és hengerek térfogata „alapterület × magasság”: a test egyforma szeletekből áll. A gúla és a kúp ennek <strong>harmada</strong>, mert csúcsba futnak.</p><p>A felszín a határoló felületek területének összege. A kúp palástja kiterítve körcikk, amelynek sugara az <strong>alkotó</strong> (nem a magasság!).</p><p>A legtöbb feladat kulcsa egy jól választott <strong>síkmetszet</strong> (pl. a tengelyen átmenő metszet), amelyben derékszögű háromszögekből megkapjuk a hiányzó hosszakat.</p>`,
   notation: [[R`$T$, $t$`, R`alapterület (csonkatesteknél alsó és felső)`], [R`$m$`, R`magasság`], [R`$a$ (kúpnál)`, R`alkotó: $a=\sqrt{r^2+m^2}$`], [R`$V=\frac{T\cdot m}3$`, R`gúla, kúp`], [R`$V=\frac m3\left(T+\sqrt{Tt}+t\right)$`, R`csonkagúla, csonkakúp`], [R`$V=\frac43r^3\pi$, $A=4r^2\pi$`, R`gömb`]],
   choose: [
     [R`hasáb, henger`, R`$V=Tm$`, R`–`],
@@ -6700,7 +6466,7 @@ Object.assign(window.ENRICH, {
     [R`Olvasd ki, mi az adat és mi a kérdés`, R`<p>Mi egy adat (egy tanuló, egy nap, egy mérés)? Számok vagy kategóriák? A kérdés arányra, összehasonlításra vagy változásra vonatkozik? Ez dönti el a diagram típusát.</p>`],
     [R`Készíts gyakorisági táblázatot`, R`<p>Értékenként (vagy osztályonként) számold meg az előfordulásokat. <strong>Ellenőrzés:</strong> a gyakoriságok összege $n$.</p>`],
     [R`Számold ki a relatív gyakoriságokat`, R`<p>Minden gyakoriságot ossz el $n$-nel. Összegük 1 (vagy 100%) – ha nem jön ki, számolási hiba van (kerekítésnél legfeljebb néhány tized eltérés lehet).</p>`],
-    [R`Ha kell, számold ki a diagram méreteit`, R`<p>Kördiagramnál a szög $\frac{k_i}{n}\cdot360^\circ$, összegük $360^\circ$. Sodrófánál rendezd az adatokat, és határozd meg az öt jellemző értéket.</p>`],
+    [R`Ha kell, számold ki a diagram méreteit`, R`<p>Kördiagramnál a szög $\frac{k_i}{n}\cdot360^\circ$, összegük $360^\circ$. Sodrófánál rendezd az adatokat, és határozd meg az öt jellemző értéket. Alsó kvartilis: az alsó félhez tartozó adatok mediánja; felső kvartilis: a felső félé. (Páratlan elemszámnál a mediánt egyik félhez sem soroljuk – a tankönyvek ebben eltérhetnek, mindig a tanult módszert alkalmazd következetesen.)</p>`],
     [R`Rajzolj, és írd rá a feliratokat`, R`<p>Tengelyfeliratok, mértékegység, jelmagyarázat. Az ábra akkor jó, ha egy idegen is megérti magyarázat nélkül.</p>`],
     [R`Értelmezd egy-két mondatban`, R`<p>Mit mutat a diagram? Hol van a legtöbb adat, mekkora a szóródás, mi tér el? Sodrófánál hasonlítsd össze a mediánokat, a doboz szélességét és a terjedelmet.</p>`]
   ],
@@ -6910,7 +6676,7 @@ Object.assign(window.ENRICH, {
         R`<strong>Kiszámoljuk a tényezőket.</strong> $0{,}3^3=0{,}027$; $0{,}7^7=0{,}0823543$ (számológéppel: $0{,}7$, majd $x^y$, 7). Így $$P(X=3)=120\cdot0{,}027\cdot0{,}0823543=3{,}24\cdot0{,}0823543\approx0{,}2668.$$ Csak a végén kerekítünk: $\approx0{,}267$, azaz kb. 26,7%.`,
         R`<strong>Várható érték.</strong> Binomiális eloszlásnál $E(X)=np=10\cdot0{,}3=3$. Ez azt jelenti, hogy ha a kosaras nagyon sok 10-es sorozatot dob, akkor sorozatonként átlagosan 3 találata lesz. Egy konkrét sorozatban lehet több vagy kevesebb is – a 3 találat valószínűsége is csak kb. 27%.`
       ],
-      check: R`Az eredmény 0 és 1 közé esik. A $k=3$ a várható érték, ezért ennek kell a legvalószínűbbnek lennie: valóban $P(X=2)\approx0{,}233$ és $P(X=4)\approx0{,}200$ is kisebb. (Kipróbálhatod a fenti ábrán is: $n=10$, $p=0{,}3$.)`,
+      check: R`Az eredmény 0 és 1 közé esik. A $k=3$ a várható érték, ezért ennek kell a legvalószínűbbnek lennie: valóban $P(X=2)\approx0{,}233$ és $P(X=4)\approx0{,}200$ is kisebb. (Kipróbálhatod a Tananyag ábráján is: $n=10$, $p=0{,}3$.)`,
       ans: R`$P(X=3)=\binom{10}3\cdot0{,}3^3\cdot0{,}7^7\approx0{,}267$; átlagosan 3 sikeres dobás várható.` },
     { goal: R`Annak valószínűsége, hogy az 5 megjátszott számból pontosan 2 lesz a kihúzottak között.`,
       data: R`$N=90$ szám, ebből $M=5$-öt húznak ki („jó” számok), a többi $N-M=85$ „rossz”. A szelvényen $n=5$ szám van, a kérdés $k=2$ találat.`,
@@ -6986,14 +6752,14 @@ Object.assign(window.ENRICH, {
 window.FORMULA_NOTES = (function () {
   const R = String.raw;
   return {
-    "halmazok:0": [R`$|A|$ az $A$ halmaz elemeinek száma, $A\cap B$ a közös elemek halmaza.`, R`$|A|=18$, $|B|=14$, $|A\cap B|=5$, így $|A\cup B|=18+14-5=27$.`],
-    "halmazok:1": [R`Az egyes halmazok elemszámát összeadjuk, a páronkénti metszeteket levonjuk, a hármas metszetet visszaadjuk.`, R`$70+50+30-20-15-10+5=110$ tanuló tanul legalább egy nyelvet.`],
+    "halmazok:0": [R`$|A|$ az $A$ halmaz elemeinek száma, $A\cap B$ a közös elemek halmaza.`, R`$A=\{1;2;3;4\}$, $B=\{3;4;5\}$: $|A\cup B|=4+3-2=5$.`],
+    "halmazok:1": [R`Az egyes halmazok elemszámát összeadjuk, a páronkénti metszeteket levonjuk, a hármas metszetet visszaadjuk.`, R`Egy mindhárom halmazban lévő elem $3-3+1=1$-szer számolódik.`],
     "halmazok:2": [R`A felülvonás a komplementer: az alaphalmaz azon elemei, amelyek nincsenek a halmazban.`, R`$H=\{1;\dots;6\}$, $A=\{1;2\}$, $B=\{2;3\}$: $\overline{A\cup B}=\{4;5;6\}=\overline A\cap\overline B$.`],
     "halmazok:3": [R`$A\setminus B$: azok az elemek, amelyek $A$-ban benne vannak, $B$-ben nincsenek.`, R`$A=\{1;2;3\}$, $B=\{2;4\}$: $A\setminus B=\{1;3\}$.`],
     "kombinatorika:0": [R`$n!=1\cdot2\cdots n$, $n$ különböző elem összes sorrendje.`, R`5 könyv sorba rakása: $5!=120$-féle.`],
     "kombinatorika:1": [R`$n$ elem, amelyek között $k_1, k_2,\dots$ darab egyforma van.`, R`Az ANNA betűi: $\dfrac{4!}{2!\,2!}=6$ sorrend.`],
     "kombinatorika:2": [R`$n$ különböző elemből $k$-t választunk, és a sorrend számít; ismétlés nincs.`, R`10 futóból az első három hely: $\dfrac{10!}{7!}=10\cdot9\cdot8=720$.`],
-    "kombinatorika:3": [R`$n$-féle elemből $k$ helyre, ismétlés megengedett, a sorrend számít.`, R`4 jegyű PIN-kód: $10^4=10\,000$.`],
+    "kombinatorika:3": [R`$n$-féle elemből $k$ helyre, ismétlés megengedett, a sorrend számít.`, R`Két kockával dobva a dobáspárok száma: $6^2=36$.`],
     "kombinatorika:4": [R`„$n$ alatt a $k$”: $n$ elemből $k$ kiválasztása, a sorrend nem számít.`, R`$\dbinom52=\dfrac{5!}{2!\,3!}=10$ kétfős csapat 5 emberből.`],
     "binomialis-tetel:0": [R`$\binom nk$ a binomiális együttható; a $(k+1)$-edik tagban (a $k$ indexű tagban) $a$ kitevője $n-k$, $b$ kitevője $k$.`, R`$(a+b)^3=a^3+3a^2b+3ab^2+b^3$.`],
     "binomialis-tetel:1": [R`A Pascal-háromszögben minden szám a fölötte álló két szám összege.`, R`$\dbinom42+\dbinom43=6+4=10=\dbinom53$.`],
@@ -7003,150 +6769,150 @@ window.FORMULA_NOTES = (function () {
     "grafok:1": [R`Minden pont minden másikkal össze van kötve; ez $\binom n2$.`, R`$n=6$: $\dfrac{6\cdot5}2=15$ él.`],
     "grafok:2": [R`A fa összefüggő és körmentes gráf.`, R`12 pontú fának 11 éle van.`],
     "arany-szazalek:0": [R`$k$ az arányossági tényező; a két mennyiség hányadosa állandó.`, R`3 kg alma 900 Ft, akkor $k=300$, és 5 kg ára $300\cdot5=1500$ Ft.`],
-    "arany-szazalek:1": [R`A két mennyiség szorzata állandó: ha az egyik kétszeres, a másik a fele.`, R`6 munkás 12 nap: $k=72$, 8 munkás $\dfrac{72}8=9$ nap.`],
+    "arany-szazalek:1": [R`A két mennyiség szorzata állandó: ha az egyik kétszeres, a másik a fele.`, R`A $k$ itt az összes munka, például munkásnapban mérve.`],
     "arany-szazalek:2": [R`$p$ a százalékláb; csökkenésnél $1-\frac p{100}$.`, R`$20\%$-os emelés szorzója $1{,}2$; $15\%$-os csökkenésé $0{,}85$.`],
     "arany-szazalek:3": [R`$É$ a százalékérték, $A$ az alap, $p$ a százalékláb.`, R`$45\,000$ Ft $15\%$-a: $45\,000\cdot\dfrac{15}{100}=6750$ Ft.`],
     "arany-szazalek:4": [R`A szorzás tagonként végezhető el egy összegen.`, R`$3(x+4)=3x+12$.`],
-    "oszthatosag:1": [R`$p_i$ a prímtényezők, $\alpha_i$ a kitevőik.`, R`$360=2^3\cdot3^2\cdot5$: $(3+1)(2+1)(1+1)=24$ osztó.`],
-    "oszthatosag:2": [R`$(a;b)$ a legnagyobb közös osztó, $[a;b]$ a legkisebb közös többszörös.`, R`$(12;18)=6$, $[12;18]=36$, és $6\cdot36=216=12\cdot18$.`],
-    "szamrendszerek:0": [R`$a_i$ a számjegyek, $n$ a számrendszer alapja.`, R`$5623_7=5\cdot343+6\cdot49+2\cdot7+3=2026$.`],
+    "oszthatosag:1": [R`$p_i$ a prímtényezők, $\alpha_i$ a kitevőik.`, R`$84=2^2\cdot3\cdot7$: $(2+1)(1+1)(1+1)=12$ osztó.`],
+    "oszthatosag:2": [R`$(a;b)$ a legnagyobb közös osztó, $[a;b]$ a legkisebb közös többszörös.`, R`$(72;60)=12$, $[72;60]=360$, és $12\cdot360=4320=72\cdot60$.`],
+    "szamrendszerek:0": [R`$a_i$ a számjegyek, $n$ a számrendszer alapja.`, R`$2304_5=2\cdot125+3\cdot25+0\cdot5+4=329$.`],
     "szamrendszerek:2": [R`Az $n$ alapú számrendszerben a $1000$ az alap harmadik hatványa.`, R`$1000_2=8$, $1000_5=125$.`],
     "szamhalmazok:0": [R`$p$ egész, $q$ nem nulla egész.`, R`$0{,}25=\dfrac14$, $-3=\dfrac{-3}{1}$.`],
     "szamhalmazok:1": [R`$|a|$ az $a$ távolsága a 0-tól a számegyenesen.`, R`$|-5|=5$, $|\sqrt5-3|=3-\sqrt5$.`],
-    "szamhalmazok:2": [R`$a$ az együttható, $k$ egész kitevő.`, R`$5{,}97\cdot10^{24}$ kg (a Föld tömege); $0{,}0042=4{,}2\cdot10^{-3}$.`],
-    "hatvany-gyok:0": [R`$a$ az alap; a negatív kitevő reciprokot, a törtkitevő gyököt jelent.`, R`$5^0=1$, $2^{-3}=\dfrac18$, $8^{\frac23}=\sqrt[3]{8^2}=4$.`],
+    "szamhalmazok:2": [R`$a$ az együttható, $k$ egész kitevő.`, R`$0{,}0042=4{,}2\cdot10^{-3}$.`],
+    "hatvany-gyok:0": [R`$a$ az alap; a negatív kitevő reciprokot, a törtkitevő gyököt jelent.`, R`$5^0=1$, $2^{-3}=\dfrac18$.`],
     "hatvany-gyok:1": [R`Azonos alapú hatványoknál a kitevőkkel számolunk.`, R`$2^3\cdot2^4=2^7=128$, $(3^2)^3=3^6=729$.`],
     "hatvany-gyok:2": [R`A négyzetgyök mindig nemnegatív, ezért abszolútérték kell.`, R`$\sqrt{(-3)^2}=\sqrt9=3=|-3|$.`],
     "hatvany-gyok:3": [R`A gyökkitevők összeszorzódnak.`, R`$\sqrt{\sqrt[3]{64}}=\sqrt[6]{64}=2$.`],
-    "logaritmus:0": [R`$\log_ab$ az a kitevő, amelyre $a$-t emelve $b$-t kapunk.`, R`$\log_2 32=5$, mert $2^5=32$.`],
-    "logaritmus:1": [R`Szorzat logaritmusa a logaritmusok összege ($x,y>0$).`, R`$\log_6 9+\log_6 4=\log_6 36=2$.`],
+    "logaritmus:0": [R`$\log_ab$ az a kitevő, amelyre $a$-t emelve $b$-t kapunk.`, R`$\lg1000=3$, mert $10^3=1000$.`],
+    "logaritmus:1": [R`Szorzat logaritmusa a logaritmusok összege ($x,y>0$).`, R`$\lg2+\lg5=\lg10=1$.`],
     "logaritmus:2": [R`Hányados logaritmusa a logaritmusok különbsége ($x,y>0$).`, R`$\lg 500-\lg 5=\lg 100=2$.`],
     "logaritmus:3": [R`A kitevő szorzóként kihozható ($x>0$).`, R`$\log_3 81=\log_3 3^4=4\log_3 3=4$.`],
-    "logaritmus:4": [R`$c$ tetszőleges új alap (pl. 10); így a számológép $\lg$ gombjával számolhatsz.`, R`$\log_2 12=\dfrac{\lg12}{\lg2}\approx3{,}585$.`],
-    "algebrai-kifejezesek:0": [R`Két tag összegének (különbségének) négyzete.`, R`$(x+3)^2=x^2+6x+9$.`],
+    "logaritmus:4": [R`$c$ tetszőleges új alap (pl. 10); így a számológép $\lg$ gombjával számolhatsz.`, R`$\log_8 2=\dfrac{\lg2}{\lg8}=\dfrac13$.`],
+    "algebrai-kifejezesek:0": [R`Két tag összegének (különbségének) négyzete.`, R`$x^2-6x+9=(x-3)^2$.`],
     "algebrai-kifejezesek:1": [R`Két négyzet különbsége szorzattá alakítható.`, R`$4x^2-25=(2x-5)(2x+5)$.`],
     "algebrai-kifejezesek:2": [R`Két köb különbsége és összege.`, R`$x^3-8=(x-2)(x^2+2x+4)$.`],
-    "algebrai-kifejezesek:3": [R`Minden pozitív egész $n$-re kiemelhető az $a-b$ tényező.`, R`$7^{10}-1$ osztható $7-1=6$-tal.`],
+    "algebrai-kifejezesek:3": [R`Minden pozitív egész $n$-re kiemelhető az $a-b$ tényező.`, R`$5^3-2^3=117$ osztható $5-2=3$-mal.`],
     "egyenlet-alapok:3": [R`Egy szorzat pontosan akkor nulla, ha legalább egy tényezője nulla.`, R`$x(x-5)=0$, így $x=0$ vagy $x=5$.`],
     "linearis:0": [R`$a$ az ismeretlen együtthatója, $b$ a jobb oldal.`, R`$3x=12$: $x=4$; $0\cdot x=5$: nincs megoldás.`],
-    "masodfoku:0": [R`$a,b,c$ az $ax^2+bx+c=0$ ($a\ne0$) egyenlet együtthatói; $b^2-4ac$ a diszkrimináns.`, R`$2x^2-5x-3=0$: $x_{1,2}=\dfrac{5\pm7}4$, azaz $3$ és $-\frac12$.`],
+    "masodfoku:0": [R`$a,b,c$ az $ax^2+bx+c=0$ ($a\ne0$) egyenlet együtthatói; $b^2-4ac$ a diszkrimináns.`, R`$x^2+3x-10=0$: $x_{1,2}=\dfrac{-3\pm7}2$, azaz $2$ és $-5$.`],
     "masodfoku:1": [R`$D=b^2-4ac$; az előjele dönti el a valós gyökök számát.`, R`$x^2+6x+9=0$: $D=36-36=0$, egy (kétszeres) gyök.`],
     "masodfoku:2": [R`$x_1, x_2$ az $ax^2+bx+c=0$ gyökei.`, R`$x^2-7x+10=0$: $x_1+x_2=7$, $x_1x_2=10$ (a gyökök 2 és 5).`],
-    "masodfoku:3": [R`$x_1, x_2$ a gyökök, $a$ a főegyüttható.`, R`$2x^2-5x-3=2(x-3)\left(x+\frac12\right)=(x-3)(2x+1)$.`],
-    "masodfoku:4": [R`A gyökök négyzetösszege a gyökök kiszámítása nélkül.`, R`$x_1+x_2=3$, $x_1x_2=\frac12$: $9-1=8$.`],
-    "magasabb-gyokos:0": [R`A gyök alatti kifejezés és a gyök értéke is nemnegatív.`, R`$\sqrt{x+3}=x-3$-nál $x\ge3$ kell, ezért az $x=1$ hamis gyök.`],
+    "masodfoku:3": [R`$x_1, x_2$ a gyökök, $a$ a főegyüttható.`, R`$x^2-7x+10=(x-2)(x-5)$.`],
+    "masodfoku:4": [R`A gyökök négyzetösszege a gyökök kiszámítása nélkül.`, R`$x_1+x_2=7$, $x_1x_2=10$: $49-20=29$.`],
+    "magasabb-gyokos:0": [R`A gyök alatti kifejezés és a gyök értéke is nemnegatív.`, R`$\sqrt x=-2$-nek nincs megoldása, mert a jobb oldal negatív.`],
     "magasabb-gyokos:1": [R`Az abszolútérték-jelet az előjel szerint két esetre bontjuk.`, R`$|2x-3|=x+1$: $x\ge1{,}5$-re $x=4$, $x<1{,}5$-re $x=\frac23$.`],
-    "magasabb-gyokos:2": [R`Csak páros kitevők szerepelnek; $t=x^2$ új ismeretlen.`, R`$x^4-5x^2+4=0$: $t=1$ vagy $t=4$, így $x\in\{-2;-1;1;2\}$.`],
+    "magasabb-gyokos:2": [R`Csak páros kitevők szerepelnek; $t=x^2$ új ismeretlen.`, R`$x^4-10x^2+9=0$: $t=1$ vagy $t=9$, így $x\in\{-3;-1;1;3\}$.`],
     "exp-log-egyenletek:0": [R`Azonos alapú hatványok pontosan akkor egyenlők, ha a kitevők egyenlők.`, R`$5^{2x-1}=5^3$, tehát $2x-1=3$, $x=2$.`],
     "exp-log-egyenletek:1": [R`$\lg$ a 10-es alapú logaritmus.`, R`$2^x=12$: $x=\dfrac{\lg12}{\lg2}\approx3{,}585$.`],
     "exp-log-egyenletek:2": [R`$N_0$ a kezdeti érték, $q$ az időegységenkénti szorzó, $t$ az idő.`, R`Évi $5\%$-os növekedés: $q=1{,}05$; 10 év után $N_0\cdot1{,}05^{10}\approx1{,}63\,N_0$.`],
     "exp-log-egyenletek:3": [R`$T$ a felezési idő; $T$ idő alatt a mennyiség a felére csökken.`, R`$T=5730$ év, $t=11\,460$ év: $N=N_0\cdot\left(\frac12\right)^2=\frac{N_0}4$.`],
-    "trig-egyenletek:0": [R`$\alpha$ egy megoldás (pl. $\alpha=\arcsin a$), $k$ tetszőleges egész.`, R`$\sin x=\frac12$: $x=\frac\pi6+2k\pi$ vagy $x=\frac{5\pi}6+2k\pi$.`],
-    "trig-egyenletek:1": [R`$\alpha$ egy megoldás a $[0;\pi]$ intervallumból, $k$ egész.`, R`$\cos x=-\frac12$: $x=\pm\frac{2\pi}3+2k\pi$.`],
+    "trig-egyenletek:0": [R`$\alpha$ egy megoldás (pl. $\alpha=\arcsin a$), $k$ tetszőleges egész.`, R`$\sin x=\frac{\sqrt2}2$: $x=\frac\pi4+2k\pi$ vagy $x=\frac{3\pi}4+2k\pi$.`],
+    "trig-egyenletek:1": [R`$\alpha$ egy megoldás a $[0;\pi]$ intervallumból, $k$ egész.`, R`$\cos x=\frac12$: $x=\pm\frac\pi3+2k\pi$.`],
     "trig-egyenletek:2": [R`A tangens periódusa $\pi$, ezért itt $k\pi$ szerepel.`, R`$\mathrm{tg}\,x=\sqrt3$: $x=\frac\pi3+k\pi$.`],
     "trig-egyenletek:3": [R`Mindig azt az alakot válaszd, amelyben csak egyféle szögfüggvény marad.`, R`$\cos2x=\sin x$ esetén $1-2\sin^2x=\sin x$.`],
-    "egyenlotlensegek:0": [R`$x_1<x_2$ a gyökök; felfelé nyíló parabola a gyökökön kívül pozitív.`, R`$x^2-5x+6>0$: $x<2$ vagy $x>3$.`],
+    "egyenlotlensegek:0": [R`$x_1<x_2$ a gyökök; felfelé nyíló parabola a gyökökön kívül pozitív.`, R`$x^2-x-6>0$: $x<-2$ vagy $x>3$.`],
     "egyenlotlensegek:1": [R`Az $x$ távolsága az $a$ ponttól kisebb $r$-nél.`, R`$|x-2|<3$: $-1<x<5$.`],
     "egyenlotlensegek:2": [R`Ha az alap 0 és 1 közé esik, a függvény csökken, a reláció megfordul.`, R`$\left(\frac12\right)^x>\left(\frac12\right)^3$: $x<3$.`],
     "kozepertekek:0": [R`$\frac{a+b}2$ a számtani, $\sqrt{ab}$ a mértani közép; egyenlőség csak $a=b$-nél.`, R`$a=4$, $b=9$: $6{,}5\ge6$.`],
-    "kozepertekek:1": [R`$a,b>0$; átlagsebességnél használjuk.`, R`$60$ és $40$ km/h: $\dfrac{2\cdot60\cdot40}{100}=48$ km/h.`],
-    "kozepertekek:2": [R`A négyzetek átlagának gyöke.`, R`$a=2$, $b=8$: $\sqrt{\dfrac{4+64}2}=\sqrt{34}\approx5{,}83$.`],
-    "kozepertekek:3": [R`$H$ harmonikus, $G$ mértani, $A$ számtani, $Q$ négyzetes közép.`, R`$2$ és $8$: $3{,}2\le4\le5\le5{,}83$.`],
-    "fuggveny-fogalom:3": [R`Előbb $g$-t alkalmazzuk, aztán az eredményre $f$-et.`, R`$f(x)=x^2$, $g(x)=x+1$: $(f\circ g)(x)=(x+1)^2$.`],
+    "kozepertekek:1": [R`$a,b>0$; átlagsebességnél használjuk.`, R`$30$ és $60$ km/h: $\dfrac{2\cdot30\cdot60}{90}=40$ km/h.`],
+    "kozepertekek:2": [R`A négyzetek átlagának gyöke.`, R`$a=1$, $b=7$: $\sqrt{\dfrac{1+49}2}=5$.`],
+    "kozepertekek:3": [R`$H$ harmonikus, $G$ mértani, $A$ számtani, $Q$ négyzetes közép.`, R`$1$ és $7$: $1{,}75\le\sqrt7\le4\le5$.`],
+    "fuggveny-fogalom:3": [R`Előbb $g$-t alkalmazzuk, aztán az eredményre $f$-et.`, R`$f(x)=2x$, $g(x)=x+3$: $(f\circ g)(x)=2x+6$.`],
     "fuggveny-fogalom:4": [R`$D_f$ az értelmezési tartomány, $R_f$ a felvett értékek halmaza.`, R`$f(x)=x^2$, $D_f=\mathbb{R}$: $R_f=[0;\infty[$.`],
-    "alapfuggvenyek:0": [R`$a,b$ az $ax^2+bx+c$ együtthatói; a csúcs $y$-koordinátája $f(x_0)$.`, R`$x^2-4x+3$: $x_0=2$, csúcs $(2;-1)$.`],
+    "alapfuggvenyek:0": [R`$a,b$ az $ax^2+bx+c$ együtthatói; a csúcs $y$-koordinátája $f(x_0)$.`, R`$x^2-6x+5$: $x_0=3$, csúcs $(3;-4)$.`],
     "alapfuggvenyek:1": [R`$D$ az értelmezési tartomány, $R$ az értékkészlet ($a>0$, $a\ne1$).`, R`$2^x$ minden értéke pozitív, és $2^0=1$.`],
     "alapfuggvenyek:2": [R`A $\log_ax$ az $a^x$ inverze, ezért $D$ és $R$ helyet cserél.`, R`$\log_2 1=0$, $\log_2 8=3$.`],
     "alapfuggvenyek:3": [R`A tangens ott nem értelmezett, ahol a koszinusz 0.`, R`$\mathrm{tg}\,\frac\pi4=1$, de $\mathrm{tg}\,\frac\pi2$ nem értelmezett.`],
     "alapfuggvenyek:4": [R`$k$ tetszőleges egész szám.`, R`$\sin0=\sin\pi=\sin2\pi=0$.`],
-    "transzformaciok:3": [R`$a$ a belső szorzó; nagyobb $|a|$ esetén sűrűbb hullám.`, R`$\sin(2x)$ periódusa $\dfrac{2\pi}2=\pi$.`],
-    "fuggveny-jellemzes:0": [R`Az ellentett helyen ugyanaz az érték.`, R`$f(x)=x^2+\cos x$: $f(-x)=f(x)$.`],
-    "fuggveny-jellemzes:1": [R`Az ellentett helyen az ellentett érték.`, R`$f(x)=x^3-x$: $f(-x)=-x^3+x=-f(x)$.`],
+    "transzformaciok:3": [R`$a$ a belső szorzó; nagyobb $|a|$ esetén sűrűbb hullám.`, R`$\sin(3x)$ periódusa $\dfrac{2\pi}3$.`],
+    "fuggveny-jellemzes:0": [R`Az ellentett helyen ugyanaz az érték.`, R`$f(x)=x^4$: $f(-x)=x^4=f(x)$.`],
+    "fuggveny-jellemzes:1": [R`Az ellentett helyen az ellentett érték.`, R`$f(x)=\frac1x$: $f(-x)=-\frac1x=-f(x)$.`],
     "fuggveny-jellemzes:3": [R`$p$ a periódus (pozitív szám).`, R`$\sin(x+2\pi)=\sin x$, a periódus $2\pi$.`],
     "sorozatok:0": [R`$A$ a határérték, $\varepsilon$ tetszőleges pozitív hibakorlát, $N$ a küszöbindex.`, R`$a_n=2-\frac1{n+1}$, $\varepsilon=0{,}01$: $N=99$ jó küszöbindex.`],
     "sorozatok:1": [R`$q$ rögzített szám, $n\to\infty$.`, R`$\left(\frac23\right)^{10}\approx0{,}017$, egyre közelebb a 0-hoz.`],
-    "sorozatok:2": [R`$A$ és $B$ a két sorozat határértéke, $B\ne0$.`, R`$\dfrac{3n^2-n+5}{2n^2+7}\to\dfrac32$.`],
+    "sorozatok:2": [R`$A$ és $B$ a két sorozat határértéke, $B\ne0$.`, R`$\dfrac{4n+1}{2n-3}\to\dfrac42=2$.`],
     "sorozatok:3": [R`Minden tag nagyobb az előzőnél.`, R`$a_n=2n+1$: $3;5;7;\dots$`],
-    "szamtani-mertani:0": [R`$a_1$ az első tag, $d$ a különbség (differencia), $n$ a tag sorszáma.`, R`$a_1=3$, $d=4$: $a_{20}=3+19\cdot4=79$.`],
-    "szamtani-mertani:1": [R`$S_n$ az első $n$ tag összege, $a_n$ az $n$-edik tag.`, R`$S_{20}=\dfrac{3+79}2\cdot20=820$.`],
-    "szamtani-mertani:2": [R`$a_1$ az első tag, $q$ a hányados ($a_1\ne0$, $q\ne0$).`, R`$a_1=2$, $q=3$: $a_6=2\cdot3^5=486$.`],
-    "szamtani-mertani:3": [R`$S_n$ az első $n$ tag összege; $q=1$-re $S_n=na_1$.`, R`$S_6=2\cdot\dfrac{3^6-1}{3-1}=728$.`],
+    "szamtani-mertani:0": [R`$a_1$ az első tag, $d$ a különbség (differencia), $n$ a tag sorszáma.`, R`$a_1=5$, $d=3$: $a_{10}=5+9\cdot3=32$.`],
+    "szamtani-mertani:1": [R`$S_n$ az első $n$ tag összege, $a_n$ az $n$-edik tag.`, R`$a_1=5$, $a_{10}=32$: $S_{10}=\dfrac{5+32}2\cdot10=185$.`],
+    "szamtani-mertani:2": [R`$a_1$ az első tag, $q$ a hányados ($a_1\ne0$, $q\ne0$).`, R`$a_1=4$, $q=\frac52$: $a_3=4\cdot\frac{25}4=25$.`],
+    "szamtani-mertani:3": [R`$S_n$ az első $n$ tag összege; $q=1$-re $S_n=na_1$.`, R`$a_1=1$, $q=3$: $S_9=\dfrac{3^9-1}2=9841$.`],
     "szamtani-mertani:4": [R`A hányados csak nem nulla tagokkal értelmezhető.`, R`$3;0;0;\dots$ nem mértani sorozat.`],
     "vegtelen-sor:0": [R`$a_1$ az első tag, $q$ a hányados; csak $|q|<1$ esetén konvergens.`, R`$1+\frac12+\frac14+\dots=\dfrac1{1-\frac12}=2$.`],
-    "penzugy:0": [R`$t_0$ a kezdőtőke, $p$ az éves kamatláb, $n$ az évek száma.`, R`$1\,000\,000\cdot1{,}04^5\approx1\,216\,653$ Ft.`],
-    "penzugy:1": [R`$a$ az évenkénti befizetés, $q=1+\frac p{100}$, $n$ a befizetések száma.`, R`$a=200\,000$, $q=1{,}05$, $n=10$: $S\approx2\,641\,357$ Ft.`],
-    "penzugy:2": [R`$H$ a hitel összege, $q$ a havi kamattényező, $n$ a részletek száma.`, R`$H=3$ millió, $q=1{,}01$, $n=36$: $r\approx99\,643$ Ft.`],
+    "penzugy:0": [R`$t_0$ a kezdőtőke, $p$ az éves kamatláb, $n$ az évek száma.`, R`$500\,000\cdot1{,}1^2=605\,000$ Ft.`],
+    "penzugy:1": [R`$a$ az évenkénti befizetés, $q=1+\frac p{100}$, $n$ a befizetések száma.`, R`$a=100\,000$, $q=1{,}1$, $n=2$: $S=100\,000\cdot1{,}1\cdot\dfrac{1{,}21-1}{0{,}1}=231\,000$ Ft.`],
+    "penzugy:2": [R`$H$ a hitel összege, $q$ a havi kamattényező, $n$ a részletek száma.`, R`$H=210\,000$, $q=1{,}1$, $n=2$: $r=210\,000\cdot\dfrac{1{,}21\cdot0{,}1}{0{,}21}=121\,000$ Ft.`],
     "hatarertek:0": [R`A határérték létezik, és megegyezik a helyettesítési értékkel.`, R`$f(x)=x^2+1$: $\lim\limits_{x\to0}f(x)=1=f(0)$.`],
-    "hatarertek:1": [R`$A$ véges szám, amelyhez a függvény a végtelenben közelít.`, R`$\dfrac{3x+1}{x-2}\to3$, ha $x\to\infty$: aszimptota $y=3$.`],
+    "hatarertek:1": [R`$A$ véges szám, amelyhez a függvény a végtelenben közelít.`, R`$\dfrac{2x-5}{x+1}\to2$, ha $x\to\infty$: aszimptota $y=2$.`],
     "hatarertek:2": [R`Jobbról közelítve a 0-hoz a tört korlátlanul nő.`, R`$\frac1{0{,}001}=1000$, $\frac1{0{,}000001}=10^6$.`],
-    "derivalt:0": [R`$f'(a)$ az érintő meredeksége az $a$ helyen; a tört a szelő meredeksége.`, R`$f(x)=x^2$, $a=3$: $\dfrac{x^2-9}{x-3}=x+3\to6$.`],
-    "derivalt:1": [R`$f'$, $g'$ a két függvény deriváltja.`, R`$(x^2\sin x)'=2x\sin x+x^2\cos x$.`],
-    "derivalt:2": [R`A számlálóban „deriváltszor nevező mínusz számlálószor derivált”.`, R`$\left(\dfrac x{x^2+1}\right)'=\dfrac{1-x^2}{(x^2+1)^2}$.`],
+    "derivalt:0": [R`$f'(a)$ az érintő meredeksége az $a$ helyen; a tört a szelő meredeksége.`, R`$f(x)=x^2$, $a=1$: $\dfrac{x^2-1}{x-1}=x+1\to2$.`],
+    "derivalt:1": [R`$f'$, $g'$ a két függvény deriváltja.`, R`$(x\cos x)'=\cos x-x\sin x$.`],
+    "derivalt:2": [R`A számlálóban „deriváltszor nevező mínusz számlálószor derivált”.`, R`$\left(\dfrac1{x+1}\right)'=-\dfrac1{(x+1)^2}$.`],
     "derivalt:3": [R`A külső függvény deriváltját a belső helyen vesszük, és szorozzuk a belső deriváltjával.`, R`$(\sin3x^2)'=\cos(3x^2)\cdot6x$.`],
     "derivalt:4": [R`$x$ radiánban értendő.`, R`$(2\sin x)'=2\cos x$.`],
-    "fuggvenyvizsgalat:0": [R`$(a;f(a))$ az érintési pont, $f'(a)$ a meredekség.`, R`$f(x)=x^3-3x^2+2$, $a=1$: $y=-3x+3$.`],
+    "fuggvenyvizsgalat:0": [R`$(a;f(a))$ az érintési pont, $f'(a)$ a meredekség.`, R`$f(x)=x^2$, $a=1$: $y=2x-1$.`],
     "fuggvenyvizsgalat:2": [R`$f''$ a második derivált.`, R`$f(x)=x^3$: $f''(x)=6x$, $x>0$-ra konvex.`],
-    "integral:0": [R`$F$ az $f$ egy primitív függvénye, $a$ és $b$ a határok.`, R`$\displaystyle\int_0^2x^2\,dx=\frac{2^3}3-0=\frac83$.`],
+    "integral:0": [R`$F$ az $f$ egy primitív függvénye, $a$ és $b$ a határok.`, R`$\displaystyle\int_0^1x^2\,dx=\frac13$.`],
     "integral:1": [R`$C$ tetszőleges konstans; $n\ne-1$.`, R`$\displaystyle\int x^3\,dx=\frac{x^4}4+C$.`],
-    "integral:2": [R`$C$ tetszőleges konstans.`, R`$\displaystyle\int_0^\pi\sin x\,dx=[-\cos x]_0^\pi=2$.`],
-    "terelemek:2": [R`$d$ a szakasz hossza, $\alpha$ a szakasz és a sík hajlásszöge.`, R`$10\cdot\cos30^\circ=5\sqrt3\approx8{,}66$ cm.`],
-    "egybevagosag:3": [R`Az $(x;y)$ pont képe pozitív irányú $90^\circ$-os forgatásnál.`, R`$(3;-2)\mapsto(2;3)$.`],
+    "integral:2": [R`$C$ tetszőleges konstans.`, R`$\displaystyle\int_0^{\frac\pi2}\cos x\,dx=[\sin x]_0^{\frac\pi2}=1$.`],
+    "terelemek:2": [R`$d$ a szakasz hossza, $\alpha$ a szakasz és a sík hajlásszöge.`, R`$6\cdot\cos60^\circ=3$ cm.`],
+    "egybevagosag:3": [R`Az $(x;y)$ pont képe pozitív irányú $90^\circ$-os forgatásnál.`, R`$(1;4)\mapsto(-4;1)$.`],
     "hasonlosag:0": [R`$\lambda$ a hasonlóság aránya (a megfelelő szakaszok aránya).`, R`$\lambda=3$: a terület $9$-szeres.`],
-    "hasonlosag:1": [R`$\lambda$ a hasonlóság aránya.`, R`Fél magasságig töltött kúp alakú pohár: $\lambda=\frac12$, térfogat $\frac18$.`],
-    "hasonlosag:2": [R`$CD$ a $C$ csúcsnál lévő belső szögfelező, $D$ az $AB$ oldalon van.`, R`$AC=9$, $BC=6$, $AB=10$: $AD=6$, $DB=4$.`],
+    "hasonlosag:1": [R`$\lambda$ a hasonlóság aránya.`, R`$\lambda=2$: a térfogat $8$-szoros.`],
+    "hasonlosag:2": [R`$CD$ a $C$ csúcsnál lévő belső szögfelező, $D$ az $AB$ oldalon van.`, R`$AC=6$, $BC=4$, $AB=5$: $AD=3$, $DB=2$.`],
     "hasonlosag:4": [R`$O$ a középpont, $\lambda$ az arány; $P'$ a $P$ képe.`, R`$\lambda=2$: minden pont kétszer olyan messze kerül $O$-tól.`],
-    "haromszogek:0": [R`$a,b$ a befogók, $c$ az átfogó.`, R`$6^2+8^2=100=10^2$.`],
+    "haromszogek:0": [R`$a,b$ a befogók, $c$ az átfogó.`, R`$5^2+12^2=169=13^2$.`],
     "haromszogek:1": [R`$m$ az átfogóhoz tartozó magasság, $p,q$ az átfogó két szelete.`, R`$p=4$, $q=9$: $m=\sqrt{36}=6$.`],
-    "haromszogek:2": [R`$p$ az $a$ befogó vetülete az átfogón.`, R`$c=10$, $a=6$: $p=\dfrac{36}{10}=3{,}6$.`],
+    "haromszogek:2": [R`$p$ az $a$ befogó vetülete az átfogón.`, R`$c=5$, $a=3$: $p=\dfrac95=1{,}8$.`],
     "haromszogek:4": [R`$a,b$ befogók, $c$ átfogó.`, R`$6;8;10$: $r=\dfrac{6+8-10}2=2$.`],
     "negyszog-sokszog:0": [R`$n$ a csúcsok száma; minden csúcsból $n-3$ átló indul.`, R`$n=12$: $\dfrac{12\cdot9}2=54$ átló.`],
     "negyszog-sokszog:1": [R`$n$ az oldalak száma.`, R`Hatszög: $4\cdot180^\circ=720^\circ$.`],
-    "negyszog-sokszog:3": [R`$a,b,c,d$ a négyszög oldalai sorban.`, R`$5;7;9;7$: $5+9=7+7$.`],
-    "kor-geometria:2": [R`$\alpha^\circ$ a szög fokban, $\alpha_{rad}$ radiánban.`, R`$135^\circ=135\cdot\dfrac\pi{180}=\dfrac{3\pi}4$.`],
-    "kor-geometria:3": [R`$r$ a sugár, $\alpha$ a középponti szög radiánban.`, R`$r=4$, $\alpha=1$: $i=4$, $t=8$.`],
+    "negyszog-sokszog:3": [R`$a,b,c,d$ a négyszög oldalai sorban.`, R`$4;6;8;6$: $4+8=6+6$.`],
+    "kor-geometria:2": [R`$\alpha^\circ$ a szög fokban, $\alpha_{rad}$ radiánban.`, R`$60^\circ=60\cdot\dfrac\pi{180}=\dfrac\pi3$.`],
+    "kor-geometria:3": [R`$r$ a sugár, $\alpha$ a középponti szög radiánban.`, R`$r=2$, $\alpha=\pi$: $i=2\pi$, $t=2\pi$.`],
     "vektorok:0": [R`$|\vec a|$ a vektor hossza, $\gamma$ a két vektor szöge.`, R`$|\vec a|=2$, $|\vec b|=3$, $\gamma=60^\circ$: $2\cdot3\cdot\frac12=3$.`],
-    "vektorok:1": [R`$\vec a(a_1;a_2)$ és $\vec b(b_1;b_2)$ koordinátái.`, R`$(3;4)\cdot(-2;1)=-6+4=-2$.`],
-    "vektorok:2": [R`$a_1, a_2$ a vektor koordinátái.`, R`$|(3;4)|=\sqrt{9+16}=5$.`],
-    "vektorok:3": [R`Pozitív (az óramutatóval ellentétes) irányú forgatás.`, R`$(3;4)\mapsto(-4;3)$.`],
+    "vektorok:1": [R`$\vec a(a_1;a_2)$ és $\vec b(b_1;b_2)$ koordinátái.`, R`$(2;1)\cdot(1;3)=2+3=5$.`],
+    "vektorok:2": [R`$a_1, a_2$ a vektor koordinátái.`, R`$|(6;8)|=\sqrt{36+64}=10$.`],
+    "vektorok:3": [R`Pozitív (az óramutatóval ellentétes) irányú forgatás.`, R`$(1;2)\mapsto(-2;1)$.`],
     "szogfuggvenyek:0": [R`Bármely $\alpha$ szögre igaz.`, R`$\sin\alpha=\frac35$ esetén $\cos^2\alpha=1-\frac9{25}=\frac{16}{25}$.`],
     "szogfuggvenyek:1": [R`$180^\circ-\alpha$ az $\alpha$ kiegészítő szöge.`, R`$\sin150^\circ=\sin30^\circ=\frac12$, $\cos150^\circ=-\frac{\sqrt3}2$.`],
-    "szogfuggvenyek:2": [R`Addíciós tétel a szinuszra.`, R`$\sin75^\circ=\sin(45^\circ+30^\circ)=\dfrac{\sqrt6+\sqrt2}4$.`],
+    "szogfuggvenyek:2": [R`Addíciós tétel a szinuszra.`, R`$\sin105^\circ=\sin(60^\circ+45^\circ)=\dfrac{\sqrt6+\sqrt2}4$.`],
     "szogfuggvenyek:3": [R`Addíciós tétel a koszinuszra.`, R`$\cos90^\circ=\cos(60^\circ+30^\circ)=\frac14\sqrt3-\frac14\sqrt3=0$.`],
     "sin-cos-tetel:0": [R`$a,b,c$ az oldalak, $\alpha,\beta,\gamma$ a szemközti szögek, $R$ a körülírt kör sugara.`, R`$a=10$, $\alpha=30^\circ$: $2R=\dfrac{10}{0{,}5}=20$.`],
-    "sin-cos-tetel:1": [R`$\gamma$ a $c$ oldallal szemközti szög.`, R`$a=8$, $b=5$, $\gamma=60^\circ$: $c^2=64+25-40=49$, $c=7$.`],
-    "sin-cos-tetel:2": [R`Három oldalból a szög; a koszinusz egyértelműen megadja a szöget.`, R`$5;7;8$: $\cos\gamma=\dfrac{25+49-64}{70}=\dfrac17$.`],
-    "koord-pont-egyenes:0": [R`$(x_1;y_1)$ és $(x_2;y_2)$ a két pont.`, R`$A(1;2)$, $B(7;-6)$: $\sqrt{36+64}=10$.`],
-    "koord-pont-egyenes:1": [R`A három csúcs koordinátáinak átlaga.`, R`$(1;2)$, $(7;-6)$, $(4;7)$: $S(4;1)$.`],
-    "koord-pont-egyenes:2": [R`$(A;B)$ a normálvektor, $(x_0;y_0)$ az egyenes egy pontja.`, R`$\vec n(3;-4)$, $P(4;-2)$: $3x-4y=20$.`],
+    "sin-cos-tetel:1": [R`$\gamma$ a $c$ oldallal szemközti szög.`, R`$a=3$, $b=5$, $\gamma=120^\circ$: $c^2=9+25+15=49$, $c=7$.`],
+    "sin-cos-tetel:2": [R`Három oldalból a szög; a koszinusz egyértelműen megadja a szöget.`, R`$3;5;7$: $\cos\gamma=\dfrac{9+25-49}{30}=-\dfrac12$.`],
+    "koord-pont-egyenes:0": [R`$(x_1;y_1)$ és $(x_2;y_2)$ a két pont.`, R`$A(0;0)$, $B(3;4)$: $\sqrt{9+16}=5$.`],
+    "koord-pont-egyenes:1": [R`A három csúcs koordinátáinak átlaga.`, R`$(0;0)$, $(6;0)$, $(0;3)$: $S(2;1)$.`],
+    "koord-pont-egyenes:2": [R`$(A;B)$ a normálvektor, $(x_0;y_0)$ az egyenes egy pontja.`, R`$\vec n(1;2)$, $P(3;1)$: $x+2y=5$.`],
     "koord-pont-egyenes:3": [R`$m_1, m_2$ a két egyenes meredeksége.`, R`$m_1=3$, a rá merőleges egyenesé $m_2=-\frac13$.`],
-    "koord-pont-egyenes:4": [R`$A, B$ a szakasz végpontjainak koordinátái.`, R`$A(1;2)$, $B(7;-6)$: $\left(3;-\frac23\right)$.`],
-    "koord-kor-parabola:0": [R`$(u;v)$ a középpont, $r$ a sugár.`, R`$C(3;-2)$, $r=5$: $(x-3)^2+(y+2)^2=25$.`],
-    "koord-kor-parabola:2": [R`$p$ a fókusz és a vezéregyenes távolsága.`, R`$x^2=8y$: $p=4$, $F(0;2)$, vezéregyenes $y=-2$.`],
+    "koord-pont-egyenes:4": [R`$A, B$ a szakasz végpontjainak koordinátái.`, R`$A(0;0)$, $B(6;3)$: $(2;1)$.`],
+    "koord-kor-parabola:0": [R`$(u;v)$ a középpont, $r$ a sugár.`, R`$C(0;1)$, $r=2$: $x^2+(y-1)^2=4$.`],
+    "koord-kor-parabola:2": [R`$p$ a fókusz és a vezéregyenes távolsága.`, R`$x^2=4y$: $p=2$, $F(0;1)$, vezéregyenes $y=-1$.`],
     "koord-kor-parabola:3": [R`$d$ a középpontok távolsága, $r_1, r_2$ a sugarak.`, R`$r_1=3$, $r_2=5$, $d=8$: kívülről érintik egymást.`],
-    "terulet:0": [R`$a,b,c$ az oldalak, $s=\frac{a+b+c}2$ a fél kerület.`, R`$13;14;15$: $s=21$, $t=\sqrt{21\cdot8\cdot7\cdot6}=84$.`],
-    "terulet:1": [R`$s$ a fél kerület, $r$ a beírt kör sugara.`, R`$t=84$, $s=21$: $r=4$.`],
+    "terulet:0": [R`$a,b,c$ az oldalak, $s=\frac{a+b+c}2$ a fél kerület.`, R`$3;4;5$: $s=6$, $t=\sqrt{6\cdot3\cdot2\cdot1}=6$.`],
+    "terulet:1": [R`$s$ a fél kerület, $r$ a beírt kör sugara.`, R`$t=6$, $s=6$: $r=1$.`],
     "terulet:2": [R`$a,b$ két oldal, $\gamma$ a közbezárt szögük.`, R`$a=8$, $b=11$, $\gamma=130^\circ$: $t\approx33{,}71$.`],
     "terulet:3": [R`$a,c$ a párhuzamos oldalak, $m$ a magasság.`, R`$a=14$, $c=6$, $m=3$: $t=30$.`],
-    "terulet:4": [R`$r$ a sugár, $\alpha$ a középponti szög fokban (itt $\alpha\le180^\circ$).`, R`$r=6$, $\alpha=60^\circ$: $6\pi-9\sqrt3\approx3{,}26$.`],
+    "terulet:4": [R`$r$ a sugár, $\alpha$ a középponti szög fokban (itt $\alpha\le180^\circ$).`, R`$r=2$, $\alpha=90^\circ$: $\pi-2\approx1{,}14$.`],
     "terfogat:0": [R`$T$ az alaplap területe, $m$ a magasság.`, R`$T=100$, $m\approx10{,}91$: $V\approx363{,}6$.`],
-    "terfogat:1": [R`$r$ a gömb sugara.`, R`$r=6$: $V=288\pi$, $A=144\pi$.`],
-    "terfogat:2": [R`$r$ az alapkör sugara, $a$ az alkotó.`, R`$r=3$, $a=5$: $9\pi+15\pi=24\pi$.`],
-    "terfogat:3": [R`$T$ és $t$ a két alaplap területe, $m$ a magasság.`, R`$T=36$, $t=9$, $m=4$: $V=\frac43(36+18+9)=84$.`],
-    "terfogat:4": [R`$R, r$ a két alapkör sugara, $m$ a magasság.`, R`$R=5$, $r=2$, $m=4$: $V=52\pi$.`],
+    "terfogat:1": [R`$r$ a gömb sugara.`, R`$r=3$: $V=36\pi$, $A=36\pi$.`],
+    "terfogat:2": [R`$r$ az alapkör sugara, $a$ az alkotó.`, R`$r=5$, $a=13$: $25\pi+65\pi=90\pi$.`],
+    "terfogat:3": [R`$T$ és $t$ a két alaplap területe, $m$ a magasság.`, R`$T=16$, $t=4$, $m=3$: $V=1\cdot(16+8+4)=28$.`],
+    "terfogat:4": [R`$R, r$ a két alapkör sugara, $m$ a magasság.`, R`$R=2$, $r=1$, $m=3$: $V=7\pi$.`],
     "stat-abrazolas:0": [R`Egy érték előfordulásainak aránya az összes adathoz.`, R`30 dobásból 7 hatos: $\dfrac7{30}\approx0{,}233$.`],
-    "stat-abrazolas:1": [R`$k$ a kategória gyakorisága, $n$ az adatok száma.`, R`40 tanulóból 14: $\dfrac{14}{40}\cdot360^\circ=126^\circ$.`],
+    "stat-abrazolas:1": [R`$k$ a kategória gyakorisága, $n$ az adatok száma.`, R`20 tanulóból 5: $\dfrac5{20}\cdot360^\circ=90^\circ$.`],
     "stat-mutatok:0": [R`$x_i$ az adatok, $\bar x$ az átlaguk, $n$ az adatok száma.`, R`$2;4;6$: $\bar x=4$, $\sigma=\sqrt{\dfrac{4+0+4}3}\approx1{,}63$.`],
     "stat-mutatok:1": [R`$x_i$ az értékek, $w_i$ a súlyaik.`, R`$4$ és $3$ kétszeres, $5;5;2$ egyszeres súllyal: $\dfrac{26}7\approx3{,}71$.`],
-    "stat-mutatok:3": [R`$n_1, n_2$ a csoportok mérete, $\bar x_1, \bar x_2$ az átlaguk.`, R`$\dfrac{20\cdot3{,}5+30\cdot4}{50}=3{,}8$.`],
-    "valoszinuseg:0": [R`Csak akkor használható, ha az elemi események egyformán valószínűek.`, R`Két kockával 7 az összeg: $\dfrac6{36}=\dfrac16$.`],
-    "valoszinuseg:1": [R`$\overline A$ az $A$ ellentett eseménye.`, R`Legalább egy hatos két dobásból: $1-\dfrac{25}{36}=\dfrac{11}{36}$.`],
+    "stat-mutatok:3": [R`$n_1, n_2$ a csoportok mérete, $\bar x_1, \bar x_2$ az átlaguk.`, R`$\dfrac{10\cdot4+30\cdot2}{40}=2{,}5$.`],
+    "valoszinuseg:0": [R`Csak akkor használható, ha az elemi események egyformán valószínűek.`, R`Kockával prímszámot dobunk: $\dfrac36=\dfrac12$.`],
+    "valoszinuseg:1": [R`$\overline A$ az $A$ ellentett eseménye.`, R`Legalább egy hatos három dobásból: $1-\dfrac{125}{216}=\dfrac{91}{216}$.`],
     "valoszinuseg:2": [R`$AB$ az „$A$ és $B$ is bekövetkezik” esemény.`, R`Két érme, mindkettő fej: $\frac12\cdot\frac12=\frac14$.`],
-    "valoszinuseg:3": [R`$P(A\mid B)$: $A$ valószínűsége, ha tudjuk, hogy $B$ bekövetkezett.`, R`Két gyerek, legalább egy fiú: $P(\text{két fiú})=\dfrac{\frac14}{\frac34}=\dfrac13$.`],
-    "valoszinuseg:4": [R`$x_i$ a lehetséges értékek, $p_i$ a valószínűségük.`, R`$900\cdot\frac16+300\cdot\frac16=200$ Ft.`],
+    "valoszinuseg:3": [R`$P(A\mid B)$: $A$ valószínűsége, ha tudjuk, hogy $B$ bekövetkezett.`, R`Kockadobás, páros, feltéve, hogy $3$-nál nagyobb: $\dfrac{2/6}{3/6}=\dfrac23$.`],
+    "valoszinuseg:4": [R`$x_i$ a lehetséges értékek, $p_i$ a valószínűségük.`, R`Érmedobás, fejnél 10 Ft: $10\cdot\frac12=5$ Ft.`],
     "valoszinuseg:5": [R`$A+B$: legalább az egyik bekövetkezik; $AB$: mindkettő.`, R`Kockadobás, páros vagy 5-nél nagyobb: $\frac36+\frac16-\frac16=\frac12$.`],
     "eloszlasok:0": [R`$n$ független kísérlet, $p$ a siker valószínűsége, $k$ a sikerek száma.`, R`$n=6$, $p=\frac12$, $k=3$: $\dbinom63\dfrac1{64}=\dfrac5{16}$.`],
-    "eloszlasok:1": [R`$N$ elemből $M$ „jó”; $n$ elemet húzunk visszatevés nélkül, $k$ a jók száma.`, R`$N=10$, $M=4$, $n=3$, $k=1$: $\dfrac{4\cdot15}{120}=0{,}5$.`],
-    "eloszlasok:2": [R`$n$ a kísérletek száma, $p$ a siker valószínűsége.`, R`$n=10$, $p=0{,}3$: 3 siker várható.`]
+    "eloszlasok:1": [R`$N$ elemből $M$ „jó”; $n$ elemet húzunk visszatevés nélkül, $k$ a jók száma.`, R`$N=10$, $M=4$, $n=2$, $k=0$: $\dfrac{15}{45}=\dfrac13$.`],
+    "eloszlasok:2": [R`$n$ a kísérletek száma, $p$ a siker valószínűsége.`, R`$n=20$, $p=\frac14$: 5 siker várható.`]
   };
 })();
 
