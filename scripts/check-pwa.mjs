@@ -125,7 +125,7 @@ try {
   const ip = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1', isMobile: true, hasTouch: true });
   const mp = await ip.newPage(); await mp.goto(base + '#app'); await mp.waitForSelector('#app-howto:not([hidden])');
   ok(/Főképernyőhöz adás/.test(await mp.textContent('#app-howto')) && /külön tárolja/.test(await mp.textContent('#app-note')), 'iPhone: telepítési lépések és a külön tárolás figyelmeztetés');
-  const sw = await mp.evaluate(() => document.documentElement.scrollWidth); ok(sw <= 390, `mobil: nincs vízszintes görgetés (${sw})`);
+  const sw = await mp.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement)); ok(sw <= 390, `mobil: nincs vízszintes görgetés (${sw})`);
   if (SHOTS) { await mp.waitForTimeout(800); await mp.locator('#app').screenshot({ path: path.join(SHOTS, 'telepites-iphone.png') }); }
   await ip.close();
 } finally { await b.close(); srv.close(); }

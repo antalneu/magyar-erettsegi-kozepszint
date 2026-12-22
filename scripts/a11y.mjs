@@ -119,7 +119,7 @@ try {
       const info = await p.evaluate(() => {
         const hs = [...document.querySelectorAll('h1,h2,h3,h4,h5')].filter(h => h.offsetParent || h.closest('dialog[open]')).map(h => +h.tagName[1]);
         let skips = 0; for (let i = 1; i < hs.length; i++) if (hs[i] > hs[i - 1] + 1) skips++;
-        return { h1: hs.filter(x => x === 1).length, skips, ov: document.documentElement.scrollWidth - innerWidth };
+        return { h1: hs.filter(x => x === 1).length, skips, ov: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - innerWidth };
       });
       const bad = !good || ax.length || errs.length || info.ov > 0 || info.h1 !== 1;
       if (bad) fails++;

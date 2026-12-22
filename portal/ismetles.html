@@ -26,6 +26,7 @@ main fieldset{margin:0;padding:0;border:0;min-width:0}
 .rv-chip{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--line)}
 .rv-chip:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
 .rv-chip i{order:1;margin-left:auto}
+#rv-topics[aria-busy=true]{min-height:80vh}
 .rv-msg{margin:12px 0 0;font-size:14px;color:var(--ink-3)}
 .rv-msg:empty{display:none}
 .rv-msg b{font-weight:500;color:var(--ink)}
@@ -207,7 +208,7 @@ main fieldset{margin:0;padding:0;border:0;min-width:0}
         });
         var tops = Object.keys(j.topics).filter(function (t) { return all[t]; });
         return '<fieldset class="rv-tp" data-s="' + s + '"><legend>' + dot(s) + esc(D.subjects[s].name) + ' <small data-cnt></small></legend>' +
-          '<div class="rv-tpb"><button type="button" class="btn alt" data-all="' + s + '" aria-label="Mind kijelölöm: ' + esc(D.subjects[s].short) + '">Mind</button><button type="button" class="btn alt" data-none="' + s + '" aria-label="Egyiket sem: ' + esc(D.subjects[s].short) + '">Egyik sem</button></div>' +
+          '<div class="rv-tpb"><button type="button" class="btn alt" data-all="' + s + '" aria-label="Mind: ' + esc(D.subjects[s].short) + '">Mind</button><button type="button" class="btn alt" data-none="' + s + '" aria-label="Egyik sem: ' + esc(D.subjects[s].short) + '">Egyik sem</button></div>' +
           '<div class="rv-tps">' + tops.map(function (t) {
             var v = s + ':' + t, c = cnt[t] || 0, ls = lorder.filter(function (l) { return lall[t + '|' + l]; }), chosenL = lsOf(v);
             return '<div class="rv-ti"><label' + (c ? '' : ' class="z"') + '><input type="checkbox" data-t value="' + esc(v) + '"' + (keep[v] ? ' checked' : '') + '><span>' + esc(j.topics[t]) + ' <small>(' + c + ')</small></span></label>' +

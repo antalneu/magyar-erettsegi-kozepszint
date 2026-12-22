@@ -52,7 +52,7 @@ async function newPage(width, scheme, init) {
 async function goHash(page, h) { await page.evaluate(x => { location.hash = x; }, h); await page.waitForTimeout(40); }
 async function checkLayout(page, tag) {
   const r = await page.evaluate(() => {
-    const out = { overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth, h1: !!document.querySelector('main h1'), small: [], err: !!document.querySelector('main [role=alert]') && /Hoppá/.test(document.querySelector('main h1')?.textContent || '') };
+    const out = { overflow: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - document.documentElement.clientWidth, h1: !!document.querySelector('main h1'), small: [], err: !!document.querySelector('main [role=alert]') && /Hoppá/.test(document.querySelector('main h1')?.textContent || '') };
     const sel = '.ers-bb a,.ers-hd a,.ers-hd button,.seg a,.erajump a,.chips a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.steps a,.opt,.check,.iconbtn,.tile';
     document.querySelectorAll(sel).forEach(el => { const b = el.getBoundingClientRect(); const st = getComputedStyle(el); if (!b.width || !b.height || st.visibility === 'hidden' || el.closest('[hidden]') || el.closest('dialog:not([open])')) return; if (b.height < 43.5 || (el.matches('button,.iconbtn,a.btn') && b.width < 43.5)) out.small.push((el.className || el.tagName) + ' ' + Math.round(b.width) + 'x' + Math.round(b.height) + ' "' + (el.textContent || '').trim().slice(0, 30) + '"'); });
     // vízszintesen kilógó elemek
@@ -119,7 +119,7 @@ if (!quick) {
   let n = 0;
   for (const h of all) {
     await page.evaluate(x => { location.hash = x; }, h);
-    const r = await page.evaluate(() => ({ err: /Hoppá/.test(document.querySelector('main h1')?.textContent || ''), ov: document.documentElement.scrollWidth - document.documentElement.clientWidth, broken: [...document.querySelectorAll('main a[href^="#/"]')].length, raw: /\[\[|\*\*|<\/?[a-z]+>/.test(document.querySelector('main').innerText) }));
+    const r = await page.evaluate(() => ({ err: /Hoppá/.test(document.querySelector('main h1')?.textContent || ''), ov: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - document.documentElement.clientWidth, broken: [...document.querySelectorAll('main a[href^="#/"]')].length, raw: /\[\[|\*\*|<\/?[a-z]+>/.test(document.querySelector('main').innerText) }));
     if (r.err) F(`adatoldal ${h}: hibaoldal`); if (r.ov > 1) F(`adatoldal ${h}: vízszintes görgetés ${r.ov}px`); if (r.raw) F(`adatoldal ${h}: feldolgozatlan jelölés ([[, ** vagy HTML) látszik`);
     n++;
   }
@@ -168,10 +168,10 @@ if (!quick) {
   if (!st.tasks[L0.id + ':0'] || st.tasks[L0.id + ':0'].status !== 'ok') { const k = Object.keys(st.tasks); if (!k.length) F('Saját feladat jelölése nem mentődött'); }
   if (T0 && st.official[T0.id] !== 'fail') F('Hivatalos feladat jelölése nem mentődött');
   // export → törlés → import
-  await goHash(page, '#/haladas'); await page.click('[data-act=export-code]'); const code = await page.inputValue('#codebox'); if (!/^MNER1:/.test(code)) F('Mentési kód hibás');
+  await goHash(page, '#/haladas'); await page.click('details:has([data-act=export-code])>summary'); await page.click('[data-act=export-code]'); const code = await page.inputValue('#codebox'); if (!/^MNER1:/.test(code)) F('Mentési kód hibás');
   await page.click('[data-act=reset]'); await page.click('#modal [data-m=ok]');
   let st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (Object.keys(st2.official).length) F('Törlés nem működött');
-  await page.fill('#codebox', 'MNER1:szemét'); await page.click('[data-act=import-code]'); st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (Object.keys(st2.official).length) F('Hibás kód mégis betöltődött');
+  await page.click('details:has([data-act=export-code])>summary'); await page.fill('#codebox', 'MNER1:szemét'); await page.click('[data-act=import-code]'); st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (Object.keys(st2.official).length) F('Hibás kód mégis betöltődött');
   await page.fill('#codebox', code); await page.click('[data-act=import-code]');
   if (!(await page.isVisible('#modal[open]'))) F('Visszatöltés előtt nincs megerősítés'); else await page.click('#modal [data-m=ok]');
   st2 = await page.evaluate(() => JSON.parse(localStorage.getItem('mner1:state'))); if (T0 && st2.official[T0.id] !== 'fail') F('Visszatöltés nem állította vissza az adatot');
@@ -255,7 +255,7 @@ if (!quick) {
   // lightbox
   if (T0) { await goHash(page, '#/erettsegi/' + T0.id); await page.click('.offimg:visible >> nth=0'); if (!(await page.isVisible('#lightbox[open]'))) F('Képnagyítás nem nyílik'); await page.keyboard.press('Escape'); }
   // élő keresés mobilon
-  await page.goto(URL0 + '?k=1#/'); await page.waitForSelector('main h1');
+  await page.waitForFunction(() => !(history.state && history.state.ersDlg)); await page.waitForTimeout(150); await page.goto(URL0 + '?k=1#/'); await page.waitForSelector('main h1');
   await page.click('[data-ers=search]'); if (!(await page.isVisible('#searchpanel[open]'))) F('Mobil keresőpanel nem nyílik');
   else { await page.fill('#spq', 'kolcsey'); await page.waitForTimeout(150); const n = await page.locator('#spsuggest [role=option]').count(); if (n < 2) F('Élő keresés (mobil): nincs javaslat „kolcsey”-re'); await page.keyboard.press('ArrowDown'); await page.keyboard.press('Enter'); await page.waitForTimeout(150); if (await page.isVisible('#searchpanel[open]')) F('Keresőpanel nem záródik választás után'); if (!/#\/(tananyag|szerzok|erettsegi|szobeli|kereses)/.test(await page.evaluate(() => location.hash))) F('Élő keresés: Enter nem navigált'); }
   if (errs.length) F('Interakciók: konzol hibák: ' + errs.slice(0, 3).join(' | '));

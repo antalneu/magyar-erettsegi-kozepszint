@@ -107,7 +107,7 @@ function offlinePage(path) {
   var what = PAGE_NAMES[path] || 'Ez az oldal';
   var html = '<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nincs internet – Érettségi</title>' +
     '<style>:root{color-scheme:light dark}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f6f3;color:#1d1c1a}main{max-width:34rem;margin:0 auto;padding:12vh 20px 40px}h1{font-size:1.6rem;line-height:1.25;margin:0 0 .6em}p{margin:0 0 1em;color:#4a4844}a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#1d1c1a;color:#fff;text-decoration:none;font-weight:600;margin:4px 8px 0 0}a.s{background:transparent;color:#1d1c1a;border:1px solid #c9c6bf}@media (prefers-color-scheme:dark){body{background:#151514;color:#eceae6}p{color:#b9b6b0}a{background:#eceae6;color:#151514}a.s{background:transparent;color:#eceae6;border-color:#4a4844}}</style></head>' +
-    '<body><main><h1>Nincs internetkapcsolat</h1><p>' + what + ' még nincs letöltve erre az eszközre, ezért internet nélkül nem nyílik meg.</p><p>Ha újra lesz net, nyisd meg egyszer: utána internet nélkül is működik. A kezdőoldalon a „Telepítsd a telefonodra” résznél az egész tantárgyat előre letöltheted.</p>' +
+    '<body><main><h1>Nincs internetkapcsolat</h1><p>' + what + ' még nincs letöltve erre az eszközre, ezért internet nélkül nem nyílik meg.</p><p>Ha újra lesz net, nyisd meg egyszer: utána internet nélkül is működik. A kezdőoldalon a „Telepítés és offline” résznél az egész tantárgyat előre letöltheted.</p>' +
     '<p><a href="' + BASE + '">Kezdőoldal</a><a class="s" href="' + BASE + encodeURI(path) + '">Újrapróbálom</a></p></main></body></html>';
   return new Response(html, { status: 503, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 }
@@ -137,7 +137,7 @@ self.addEventListener('fetch', function (e) {
         }).catch(function () {
           if (req.mode !== 'navigate') return Response.error();
           /* ismert, de még le nem töltött oldal (pl. egy még meg nem nyitott tantárgy vagy az Ismétlés): ne a kezdőoldal jelenjen meg szó nélkül */
-          if (FILES[path] && path !== 'index.html') return offlinePage(path);
+          if (path !== 'index.html') return FILES[path + '/index.html'] ? Response.redirect(abs(path + '/'), 302) : offlinePage(path);
           return c.match(abs('index.html')).then(function (r) { return r || Response.error(); });
         });
       });

@@ -78,7 +78,7 @@ main:focus, main:focus-visible { outline: none; }
 .toc .done::after { content: " ✓"; color: var(--ok); }
 
 /* ---------- Általános tartalmi elemek ---------- */
-.page { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); }
+.page { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); max-width: 880px; margin: 0 auto; }
 .lesson, .lesson > section, .concepts, .solution, .sol-body, .fblock, .mistakes, .block, .block-sm, .prose, .feature, .viz, .viz-body, .problem, .example, .method, .reqs{ grid-template-columns: minmax(0, 1fr); }
 .prose { max-width: 70ch; display: grid; gap: .75rem; }
 p.prose, span.prose { display: block; }
@@ -206,7 +206,7 @@ tr.miss td { color: var(--warn); }
 .results li { border-bottom: 1px solid var(--line); padding: .7rem 0; display: grid; gap: .15rem; }
 .results .kind { font-family: var(--font-ui); font-size: var(--step--2); color: var(--muted); }
 .results .rt { font-family: var(--font-ui); font-weight: 600; }
-mark { background: var(--mark); color: inherit; padding: 0 .1em; }
+mark { background: var(--hilite); color: var(--ink); padding: 0 .1em; }
 
 .twocol { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
 .twocol > * { min-width: 0; display: grid; gap: .6rem; align-content: start; }
@@ -241,8 +241,6 @@ a.plain:hover { color: var(--accent); text-decoration: underline; }
 .feature { border: 1px solid var(--line); border-left: 3px solid var(--accent); background: var(--surface); border-radius: var(--radius); padding: 1rem 1.2rem; display: grid; gap: .55rem; max-width: 72ch; }
 .feature h2 { font-size: var(--step-1); }
 .feature .bar { max-width: 360px; }
-.stats { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; color: var(--muted); font-size: var(--step-sm); }
-.stats strong { color: var(--text); }
 .toc .started::after { content: " ·"; color: var(--accent); font-weight: 700; }
 details.reveal > summary { margin-top: .2rem; }
 
@@ -312,7 +310,7 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); }
 .v-bd { fill: none; stroke: var(--accent); stroke-width: 2.4; }
 .v-bd-open { fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 7 5; }
 .v-cell-sel { fill: var(--accent); fill-opacity: .2; stroke: var(--accent); stroke-width: 1.5; }
-.v-cell-par { fill: var(--mark); stroke: var(--line-strong); stroke-width: 1; }
+.v-cell-par { fill: var(--hilite); stroke: var(--line-strong); stroke-width: 1; }
 .v-dim { opacity: .45; }
 .v-grid-strong { stroke: var(--line-strong); stroke-width: 1.2; stroke-dasharray: 3 4; }
 .v-stem { stroke: var(--line-strong); stroke-width: 1.5; }
@@ -484,7 +482,7 @@ code.tex-fallback { overflow-wrap: anywhere; white-space: normal; }
 .v-dash-ok { fill: none; stroke: var(--ok); stroke-width: 3; stroke-dasharray: 7 4; }
 .v-img { fill: var(--plus); fill-opacity: .18; stroke: var(--plus); stroke-width: 2; }
 .v-c3 { fill: var(--muted); fill-opacity: .45; }
-.v-c4 { fill: var(--mark); stroke: var(--line-strong); stroke-width: 1; }
+.v-c4 { fill: var(--hilite); stroke: var(--line-strong); stroke-width: 1; }
 .v-plot svg .v-on-dark { fill: var(--surface); stroke: none; }
 
 /* ======================================================================
@@ -549,7 +547,7 @@ details.sec > :not(summary) + :not(summary) { margin-top: .6rem; }
 }
 .lvl.l1, .lvl.alap { color: var(--ok); background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 30%, transparent); }
 .lvl.l2, .lvl.kozep { color: var(--accent); background: var(--accent-weak); border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
-.lvl.l3, .lvl.emelt { color: var(--plus); background: var(--mark); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
+.lvl.l3, .lvl.emelt { color: var(--plus); background: var(--hilite); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
 
 /* Kezdőlap: „Folytasd ott, ahol abbahagytad” */
 .feature.continue { border-left-width: 4px; }
@@ -566,7 +564,7 @@ details.sec > :not(summary) + :not(summary) { margin-top: .6rem; }
 /* ---------- Fejből / függvénytábla jelölések ---------- */
 .memo { display: inline-block; font-family: var(--font-ui); font-size: var(--step--2); font-weight: 700; line-height: 1.35; padding: .08rem .5rem; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
 .memo-b { color: var(--warn); background: color-mix(in srgb, var(--warn) 10%, var(--surface)); border-color: color-mix(in srgb, var(--warn) 35%, transparent); }
-.memo-d { color: var(--plus); background: var(--mark); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
+.memo-d { color: var(--plus); background: var(--hilite); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
 .memo-t { color: var(--ok); background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
 .memo-k { color: var(--accent); background: var(--accent-weak); border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
 .memo-e { color: var(--muted); background: transparent; border-color: var(--line-strong); }
@@ -714,7 +712,6 @@ details.sec.oral .sec-sum { font-size: var(--step-0); line-height: 1.4; }
 .xprow { border-bottom: 1px solid var(--line); padding: .45rem 0; display: grid; gap: .5rem; min-width: 0; }
 .xprow-h { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; font-family: var(--font-ui); }
 .xprow-h .btn { margin-left: auto; }
-.xprow.hl { background: linear-gradient(90deg, var(--accent-weak), transparent 70%); padding-left: .5rem; border-left: 3px solid var(--accent); }
 .xp-hl { font-size: var(--step--2); font-weight: 600; color: var(--accent); }
 .xpapers-pdf a { white-space: nowrap; }
 .xparts, .xprow { grid-template-columns: minmax(0, 1fr); }
@@ -768,7 +765,7 @@ td a:hover { text-decoration: underline; }
 /* A témakör-oldal ALAP/EMELT címkéi ugyanabban a pirula-stílusban, mint a szintek */
 .tag { border-radius: 999px; padding: .05rem .55rem;  }
 .tag.K { color: var(--ok); background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 30%, transparent); }
-.tag.E { color: var(--plus); background: var(--mark); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
+.tag.E { color: var(--plus); background: var(--hilite); border-color: color-mix(in srgb, var(--plus) 30%, transparent); }
 
 /* Szóbeli tételek: a címek nem egy kék fal; csak a sorszám kiemelt */
 details.sec.oral .sec-sum { color: var(--text); font-weight: 600; }
@@ -799,14 +796,6 @@ details.sec.oral .sec-sum { color: var(--text); font-weight: 600; }
 .btn.big { padding: .7rem 1.2rem; font-size: var(--step-0); }
 
 /* Haladás: összesítő számok és az érettségi feladatok sávjai */
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: .8rem; max-width: 920px; }
-.stat { display: grid; gap: .2rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); font-family: var(--font-ui); }
-.stat b { font-size: var(--step-3); line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--text); }
-.stat span { color: var(--muted); font-size: var(--step-sm); }
-.xprog { list-style: none; padding: 0; display: grid; gap: .55rem; max-width: 640px; font-family: var(--font-ui); }
-.xprog li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .8rem; align-items: baseline; }
-.xprog .bar { grid-column: 1 / -1; }
-.xprog .num { color: var(--muted); font-variant-numeric: tabular-nums; font-size: var(--step-sm); }
 
 /* Lecke: előismeretek */
 
@@ -817,7 +806,7 @@ details.sec.oral .sec-sum { color: var(--text); font-weight: 600; }
 .plain-list { list-style: none; padding: 0; }
 
 /* QA-javítások (2026. november) */
-.storage-warn { margin: 0; padding: .6rem 1rem; background: var(--mark); color: inherit; border-bottom: 1px solid var(--line); font-family: var(--font-ui); font-size: var(--step--1); text-align: center; }
+.storage-warn { margin: 0; padding: .6rem 1rem; background: var(--hilite); color: inherit; border-bottom: 1px solid var(--line); font-family: var(--font-ui); font-size: var(--step--1); text-align: center; }
 .rq { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .diag-item .rq { -webkit-line-clamp: 3; margin: 0 0 .4rem; }
 

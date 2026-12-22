@@ -266,7 +266,7 @@ try {
     const bad = await p.evaluate(() => Object.keys(localStorage).filter(k => /hibas/.test(k)));
     ok(!bad.length, 'a tantárgyak hibátlanul olvassák a régi kártyaadatot (nincs .hibas kulcs) ' + bad.join(','));
     await p.goto(base + 'ismetles.html'); await p.waitForSelector('#rv-topics fieldset.rv-tp');
-    const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    const ov = await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - innerWidth);
     ok(ov <= 0, `nincs vízszintes görgetés (${ov})`);
     ok(!errs.length, 'nincs JS-hiba ' + errs.slice(0, 3).join(' | '));
     await ctx.close();
@@ -278,8 +278,8 @@ try {
     const ctx = await b.newContext({ viewport: { width: W, height: 900 }, serviceWorkers: 'block' });
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
-    await p.goto(base + 'index.html'); await p.evaluate(() => { localStorage.clear(); localStorage.setItem('erettsegi:lastbackup', String(Date.now())); }); await p.reload();
-    await p.waitForSelector('#pt-f');
+    await p.goto(base + 'index.html#terv'); await p.evaluate(() => { localStorage.clear(); localStorage.setItem('erettsegi:lastbackup', String(Date.now())); }); await p.reload();
+    await p.waitForSelector('#pt-f');   // a Közös terv sora csukva indul; a #terv link nyitja
     ok(await p.$$eval('#pt-f select', s => s.every(x => x.labels.length && x.getBoundingClientRect().height >= 44)), `${W}px: a választómezőknek van címkéje és legalább 44 px magasak`);
     await p.uncheck('input[name="pt-s"][value="e"]'); await p.selectOption('#pt-min', '90'); await p.selectOption('#pt-days', '4');
     await p.click('#pt-f button[type=submit]'); await p.waitForSelector('#ers-plan dl.spec');
@@ -311,7 +311,7 @@ try {
       await p.goto(base + 'tori/index.html#/'); await p.waitForSelector('.ers-ob'); await p.goto(base + 'tori/index.html#/terv'); await p.waitForSelector('main h1');
       ok(await p.evaluate(() => JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin) === 25, 'töri: egy mentést csak egyszer vesz át, a később kézzel állított érték megmarad');
     }
-    const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    const ov = await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - innerWidth);
     ok(ov <= 0, `${W}px: nincs vízszintes görgetés (${ov})`);
     ok(!errs.length, `${W}px: nincs JS-hiba ` + errs.slice(0, 3).join(' | '));
     await ctx.close();

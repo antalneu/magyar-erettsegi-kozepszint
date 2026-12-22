@@ -94,6 +94,7 @@ footer p{margin:0}
   footer{padding:20px}
 }
 @media print{.pt-hd,.more,.skip{display:none}}
+.subjects:empty{min-height:330px}.pt-plan:empty{min-height:1.6em}
 </style>
 </head>
 <body>
@@ -183,9 +184,9 @@ footer p{margin:0}
     var el = $('ers-plan'); planLine(); if (!el || !window.ERS || !ERS.onboard) return;
     var p = ERS.profile.get(), E = window.ERS;
     if (!p || !p.onboarded || edit) {
-      $('terv').open = true; $('sum-terv').textContent = 'Még nincs beállítva';
-      el.innerHTML = '<form id="pt-f" novalidate><p class="app-note" style="margin-top:0">' + (p && p.onboarded ? 'Módosítsd a beállításokat, és mentsd el.' : 'Mely tárgyakból készülsz, és naponta mennyi időd van?') + '</p>' +
-        E.onboard.formHTML(p, 'pt') + '<p class="app-note" id="pt-msg" role="status"></p><div class="app-act"><button class="btn" type="submit">Mentés</button>' + (p && p.onboarded ? '<button class="btn alt" type="button" id="pt-cancel">Mégse</button>' : '') + '</div></form>';
+      $('sum-terv').textContent = 'Még nincs beállítva';
+      el.innerHTML = '<form id="pt-f" novalidate><p class="app-note" style="margin-top:0">' + (p && p.onboarded ? 'Módosítsd a beállításokat, és mentsd el.' : 'A napi időt szétosztjuk a tárgyak között.') + '</p>' +
+        E.onboard.formHTML(p, 'pt') + '<p class="app-note" id="pt-msg" role="status"></p><div class="app-act"><button class="btn" type="submit">Terv mentése</button>' + (p && p.onboarded ? '<button class="btn alt" type="button" id="pt-cancel">Mégse</button>' : '') + '</div></form>';
       var f = $('pt-f');
       f.addEventListener('submit', function (ev) {
         ev.preventDefault(); var v = E.onboard.read(f, 'pt');

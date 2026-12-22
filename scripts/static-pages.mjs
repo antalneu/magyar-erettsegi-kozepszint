@@ -23,23 +23,22 @@ function makeInline(katex, links) {
 }
 const paras = (inl, s) => String(s ?? '').split(/\n\s*\n/).filter(x => x.trim()).map(b => `<p>${inl(b.replace(/\n/g, ' '))}</p>`).join('');
 
-const CSS = `:root{color-scheme:light dark;--bg:#f8f4ee;--card:#fffdf9;--ink:#161615;--muted:#5c5a55;--line:#ddd6cb;--accent:#161615;--accent-ink:#fff;--mark:#fff1c2}
-@media (prefers-color-scheme:dark){:root{--bg:#121211;--card:#1b1b1a;--ink:#f1efe9;--muted:#b4b0a8;--line:#34322f;--accent:#f1efe9;--accent-ink:#121211;--mark:#4a3f12}}
+const CSS = `:root{color-scheme:light dark;--bg:#fff;--ink:#171717;--muted:#5f5f5f;--line:#e2e2e2;--accent:#171717;--accent-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--ink:#ededed;--muted:#a3a3a3;--line:#333;--accent:#ededed;--accent-ink:#121212}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-underline-offset:3px}a:focus-visible,.btn:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .wrap{max-width:46rem;margin:0 auto;padding:16px 16px 64px}
 .top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:8px 0 20px;font-size:.9375rem;color:var(--muted)}
-.top a{font-weight:600;color:var(--ink)}
-h1{font-size:clamp(1.75rem,5vw,2.5rem);line-height:1.15;margin:.2em 0 .3em;letter-spacing:-.01em}
-h2{font-size:1.25rem;margin:2em 0 .6em}
-.kicker{font-size:.8125rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0}
-.lead{font-size:1.1875rem;color:var(--muted)}
-.lenyeg{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:12px;padding:14px 18px;margin:20px 0}
-.lenyeg strong{background:var(--mark);padding:0 2px;border-radius:3px}
-dl{margin:0;border-top:1px solid var(--line)}dl div{padding:10px 0;border-bottom:1px solid var(--line)}dt{font-weight:650}dd{margin:2px 0 0;color:var(--ink)}
+.top a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--ink)}
+h1{font-size:clamp(1.75rem,5vw,2rem);font-weight:500;line-height:1.2;margin:.2em 0 .3em;letter-spacing:-.01em}
+h2{font-size:1.375rem;font-weight:500;margin:2em 0 .6em}
+.kicker{font-size:.875rem;color:var(--muted);margin:0}
+.lead{font-size:1.0625rem;color:var(--muted)}
+.lenyeg{margin:20px 0}
+dl{margin:0;border-top:1px solid var(--line)}dl div{padding:10px 0;border-bottom:1px solid var(--line)}dt{font-weight:500}dd{margin:2px 0 0;color:var(--ink)}
 ul.ls{padding-left:1.2em}ul.ls li{margin:.3em 0}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:650;text-decoration:none;margin:8px 8px 0 0}
-.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:500;text-decoration:none;margin:8px 8px 0 0}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .idx li{margin:.35em 0}.idx small{color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:.875rem;color:var(--muted)}
 .katex{font-size:1.05em}`;

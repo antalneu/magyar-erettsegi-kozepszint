@@ -73,7 +73,7 @@
   const CARDS = PATH.flatMap(l => (l.cards || []).map((c, i) => ({ key: l.id + ":" + i, lesson: l, c })));
   const CARD = Object.fromEntries(CARDS.map(x => [x.key, x]));
 
-  const STATUS = ["Még nem kezdtem", "Tanulom", "Gyakorlom", "Tudom"];
+  const STATUS = ["Még nem kezdted", "Tanulom", "Gyakorlom", "Kész"];
   const LVL = { 1: "Alapozó", 2: "Közepes", 3: "Érettségi szint", 4: "16 pontos (II. rész)" }; // ugyanaz a három szint, mint a kidolgozott példáknál
   // A 7 régi lépés (emm.steps, emm.laststep): a mentett alak nem változik, a lecke hat szakasza ezeket jelöli (CONTRACT §4).
   const STEPS = ["attekintes", "fogalmak", "modszer", "peldak", "hibak", "osszegzes", "gyakorlas"];
@@ -182,8 +182,8 @@
   function lessonsForReq(id) { return LESSONS.filter(l => (l.reqs || []).includes(id)); }
   // hol folytassa: az utoljára nyitott szakasz, különben az első még nem kész
   function resumeSec(l) {
-    const last = SEC_OF[lastStep[l.id]]; if (last) return last;
-    const seen = lxSeen(l), s = lxSecs(l).find(x => !seen.includes(x[0])); return s ? s[0] : "lenyeg";
+    const last = SEC_OF[lastStep[l.id]], seen = lxSeen(l); if (last && !seen.includes(last)) return last;
+    const s = lxSecs(l).find(x => !seen.includes(x[0])); return s ? s[0] : "lenyeg";
   }
   function nextLesson() {
     if (lastLesson && BY_ID[lastLesson] && getStatus(lastLesson) < 3) return BY_ID[lastLesson];
@@ -212,7 +212,7 @@
       const secs = lxSecs(nx), seen = lxSeen(nx), sec = resumeSec(nx), started = getStatus(nx.id) > 0 || stepsDone(nx.id).length > 0 || seen.length > 0;
       const href = "#/tananyag/" + nx.id + (started ? "/" + sec : "");
       h += '<section class="stage" aria-labelledby="fo-h"><h2 id="fo-h">' + (started ? "Folytasd" : anyProgress ? "Következő lecke" : "Kezdd itt") + '</h2><div class="stage-card"><a class="stage-t" href="' + href + '">' + esc(nx.title) + "</a>" +
-        '<p class="stage-m">' + esc(topicOf(nx.topic).num + ". " + topicOf(nx.topic).short) + ". " + (started ? seen.length + " / " + secs.length + " rész kész, következik: " + esc(SEC_T[sec]) + ". " : "") + "Kb. " + remainingMinutes(nx) + " perc.</p>" +
+        '<p class="stage-m">' + esc(topicOf(nx.topic).num + ". " + topicOf(nx.topic).short) + ". " + (started ? seen.length + " / " + secs.length + " rész kész, következik: " + esc(SEC_T[sec]) + ". " : "") + "Kb. " + Math.max(5, remainingMinutes(nx)) + " perc.</p>" +
         '<div class="stage-f"><ul class="dots" aria-hidden="true">' + secs.map(x => "<li" + (seen.includes(x[0]) ? ' class="on"' : started && x[0] === sec ? ' class="cur"' : "") + "></li>").join("") + '</ul><a class="btn" href="' + href + '">' + (started ? "Folytasd" : "Kezdd el") + "</a></div></div></section>";
     } else h += '<section class="stage" aria-labelledby="fo-h"><h2 id="fo-h">Minden lecke kész</h2><div class="stage-card"><p class="stage-m">Most a hivatalos feladatsorok és az ismétlés jön.</p><a class="btn" href="#/erettsegi">Érettségi feladatok</a></div></section>';
     // Mai terv: egy leckerész, egy ismétlés (ha van mit), egy hivatalos részfeladat a legutóbb tanult leckéből
@@ -237,7 +237,7 @@
     return ids.length ? '<p class="lx-pre">Előtte: ' + ids.map(id => '<a href="#/tananyag/' + id + '">' + esc(BY_ID[id].num + " " + BY_ID[id].title) + "</a>" + (getStatus(id) === 3 ? " (kész)" : "")).join(", ") + "</p>" : "";
   }
   // a lecke állapota egy szóban, a részek számával
-  const lessonState = l => { const s = getStatus(l.id), n = lxSecs(l).length, k = lxSeen(l).length; return s === 3 ? "Tudom" : s || k ? STATUS[s || 1] + ", " + k + " / " + n + " rész" : ""; };
+  const lessonState = l => { const s = getStatus(l.id), n = lxSecs(l).length, k = lxSeen(l).length; return s === 3 ? "Kész" : s || k ? STATUS[s || 1] + ", " + k + " / " + n + " rész" : ""; };
   // témakörlista-sor: lecke száma és címe (link), alatta a tartalma, jobbra az állapot
   const lessonRow = (l, withDesc) => lxRow("#/tananyag/" + l.id, l.num, esc(l.title), withDesc ? M(l.blurb || "", "inline") : "", lessonState(l), getStatus(l.id) === 3 ? 'data-done=""' : "");
   function pagePath() {
@@ -269,7 +269,7 @@
   // kidolgozott példa: cím, szint, feladat; a megoldás egy nyitható blokkban
   function exampleHTML(ex) {
     const lv = EX_LVL[ex.lvl] || EX_LVL.alap;
-    const part = (label, body) => body ? '<div class="ex-sec"><p class="ex-label">' + label + "</p>" + M(body) + "</div>" : "";
+    const part = (label, body) => body ? '<div class="ex-sec"><p class="ex-label">' + label + "</p><div>" + M(body) + "</div></div>" : "";
     const st = ex.check ? (ex.steps || []).filter((s, k) => !(k === ex.steps.length - 1 && /^\s*(<[^>]+>\s*)*Ellenőrzés\b/.test(s))) : (ex.steps || []);
     return '<article class="example"><h4>' + M(ex.title, "inline") + '</h4><p class="ex-lv">' + lv[1] + '</p><div class="ex-q">' + M(ex.q) + "</div>" +
       "<details><summary>Megoldás</summary>" + part("Mit keresünk?", ex.goal) + part("Adatok", ex.data) + part("Miért ez a módszer?", ex.why) +
@@ -475,7 +475,7 @@
   // a lecke saját hivatalos feladatai (fő téma = a lecke), és amelyekben csak eszközként szerepel
   const xMain = lid => xByTask(XPARTS.filter(x => x.tags[0] === lid));
   const xSide = lid => xByTask(XPARTS.filter(x => x.tags.includes(lid) && x.tags[0] !== lid && !XPARTS.some(y => y.ex === x.ex && y.t === x.t && y.tags[0] === lid)));
-  const LX_ARR = '<span class="row-a" aria-hidden="true">→</span>';
+  const LX_ARR = '<span class="row-a" aria-hidden="true"></span>';
   const lxRow = (href, k, t, small, m, attr) => '<li><a class="row" href="' + href + '"' + (attr ? " " + attr : "") + ">" + (k ? '<span class="row-k">' + k + "</span>" : "") + '<span class="row-t">' + t + (small ? "<small>" + small + "</small>" : "") + '</span><span class="row-m">' + (m || "") + LX_ARR + "</span></a></li>";
   const lxLede = s => M(String(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"), "inline");
   const lxH3 = (t, id) => "<h3" + (id ? ' id="' + id + '"' : "") + ">" + t + "</h3>";
@@ -483,7 +483,7 @@
   function lxLenyeg(l) {
     const lr = X(l).learn || {}, main = xMain(l.id), sets = new Set(main.map(g => g.ex.id)).size;
     let pts = lxSummaryItems(l); if (!pts.length) pts = lr.aims || [];
-    let h = (LENYEG[l.id] ? '<p class="lx-lede hlx">' + lxLede(LENYEG[l.id]) + "</p>" : "") + '<aside class="mg"><p><b>Az érettségin.</b> ' + (lr.exam ? linkOral(M(lr.exam, "inline")) + " " : "") +
+    let h = (LENYEG[l.id] ? '<p class="lx-lede hlx">' + lxLede(LENYEG[l.id]) + "</p>" : "") + '<aside class="mg"><h3>Az érettségin így kérdezik</h3><p>' + (lr.exam ? linkOral(M(lr.exam, "inline")) + " " : "") +
       (sets ? "A 2024–2026-os " + EXAMS.length + " feladatsor közül " + sets + " tartalmazott olyan feladatot, amelynek ez a fő témája." : "") + "</p>" + prereqHTML(l) + "</aside>";
     if (pts.length) h += '<ul class="lx-pts hlx">' + pts.map(x => "<li>" + M(x, "inline") + "</li>").join("") + "</ul>";
     const rq = (l.reqs || []).filter(r => REQ[r]);
@@ -515,15 +515,14 @@
   }
   function lxEllenorizd(l) {
     const id = l.id, home = lxCardHome(l), sc = l.selfcheck || [];
-    const item = (k, q, a) => { const v = quick[k], aid = "rc-" + k.replace(/[^a-z0-9]/gi, "-");
-      return '<li class="lx-rc" data-q="' + k + '"><div class="lx-rc-q">' + q + '</div><button type="button" class="btn secondary small" data-act="rc-flip" aria-expanded="false" aria-controls="' + aid + '">Válasz</button>' +
-        '<div class="lx-rc-b" id="' + aid + '" hidden>' + a + '<p class="lx-rc-a"><button type="button" class="btn secondary small" data-act="rc-mark" data-v="ok">Tudtam</button><button type="button" class="btn secondary small" data-act="rc-mark" data-v="bad">Még nem</button></p></div>' +
-        '<span class="lx-rc-st" role="status">' + (v ? (v === "ok" ? "Tudtad" : "Még nem ment") : "") + "</span></li>"; };
-    const rc = sc.map((q, i) => item(id + ":" + i, M(q[0]), M(q[1])))
-      .concat((l.cards || []).map((c, i) => home[i] === -2 ? "" : item(id + ":k" + i, "<p>Mondd ki fejből: " + M(c[0], "inline") + "</p>", '<p><a href="#/tananyag/' + id + "/tananyag/kf-" + id + "-" + i + '" data-scroll="kf-' + id + "-" + i + '">Nézd meg a Tananyagban</a></p>' + memoTagHTML(id + ":" + i))));
+    const item = (k, q, a) => { const v = quick[k];
+      return '<li><details class="lx-rc" data-q="' + k + '"><summary><span>' + q + '</span><span class="lx-rc-s" role="status">' + (v ? (v === "ok" ? "Tudtam" : "Még nem") : "Válasz") + '</span></summary>' +
+        '<div class="lx-rc-b">' + a + '<p class="lx-rc-a"><button type="button" class="btn secondary small" data-act="rc-mark" data-v="ok">Tudtam</button><button type="button" class="btn secondary small" data-act="rc-mark" data-v="bad">Még nem</button></p></div></details></li>'; };
+    const rc = sc.map((q, i) => item(id + ":" + i, M(q[0], "inline"), M(q[1])))
+      .concat((l.cards || []).map((c, i) => home[i] === -2 ? "" : item(id + ":k" + i, "Mondd ki fejből: " + M(c[0], "inline"), '<p><a href="#/tananyag/' + id + "/tananyag/kf-" + id + "-" + i + '" data-scroll="kf-' + id + "-" + i + '">Nézd meg a Tananyagban</a></p>' + memoTagHTML(id + ":" + i))));
     const list = PROBLEMS.filter(x => x.lesson.id === id), lv = [1, 2, 3, 4].map(n => [n, list.filter(x => x.p.lvl === n)]).filter(g => g[1].length);
     return '<p class="lx-help">Először gondold végig, aztán nyisd ki a választ. A feladatoknál a segítség lépésenként nyílik; a teljes megoldás akkor, ha beírtad az eredményed (ezt nem mentjük) vagy végignézted a tippeket.</p>' +
-      (rc.length ? '<ol class="lx-rcl">' + rc.join("") + "</ol>" : "") +
+      (rc.length ? '<ul class="lx-recall">' + rc.join("") + "</ul>" : "") +
       (lv.length ? lxH3("Feladatok") + lv.map(g => "<h4>" + LVL[g[0]] + " (" + g[1].length + ")</h4>" + '<div class="problems">' + g[1].map(x => problemHTML(x, { noLvl: true, lazy: true })).join("") + "</div>").join("") +
         '<p class="lx-run"><a href="#/gyakorlas?lecke=' + id + '">5 feladatos gyakorlómenet ebből a leckéből</a></p>' : "");
   }
@@ -608,7 +607,7 @@
     };
     return window.MTABLES[l.id].map((t, i) => {
       const hid = "mt-" + l.id + "-" + i;
-      return '<section class="mt" aria-labelledby="' + hid + '"><h3 class="lx-sub-h" id="' + hid + '">' + esc(t.t) + "</h3>" +
+      return '<section class="mt"><h3 class="lx-sub-h" id="' + hid + '">' + esc(t.t) + "</h3>" +
         (t.intro ? '<p class="lx-note">' + M(t.intro, "inline") + "</p>" : "") +
         '<div class="mt-wrap" role="region" tabindex="0" aria-labelledby="' + hid + '"><table class="mt-t' + (t.sign ? " mt-sign" : "") + '"><thead><tr>' + t.head.map(h => '<th scope="col">' + M(h, "inline") + "</th>").join("") + "</tr></thead><tbody>" +
         lxTBody(t, cell) + "</tbody></table></div>" +
@@ -663,7 +662,7 @@
     setTitle(l.num + " " + l.title);
     const left = remainingMinutes(l);
     let h = '<div class="page lesson-lx"><div class="lx" data-lid="' + id + '"><header class="lx-head">' + crumbs([["Tananyag", "#/tananyag"], [t.num + ". " + t.short, "#/tananyag/tema/" + t.id], [l.num + " " + l.title]]) +
-      '<h1 class="lesson-h1">' + esc(l.title) + '</h1><p class="lx-meta">' + l.num + ". lecke. " + (left ? "Kb. " + left + " perc van hátra." : "A lecke kész.") + "</p></header>";
+      '<h1 class="lesson-h1">' + esc(l.title) + '</h1><p class="lx-meta">' + l.num + ". lecke. " + (s === 3 ? "A lecke kész." : left ? "Kb. " + left + " perc van hátra." : "Minden részét elolvastad.") + "</p></header>";
     h += '<nav class="lx-map" aria-label="A lecke részei"><button type="button" class="lx-mt" aria-expanded="false" aria-controls="lx-ml"><span class="lx-mt-t" data-curt>' + esc(S[0][1]) + '</span><span class="lx-mt-c">Tartalom</span></button><div class="lx-ml" id="lx-ml"><ol>' +
       S.map(x => '<li><a href="#/tananyag/' + id + "/" + x[0] + '" data-scroll="sec-' + x[0] + '" data-sec="' + x[0] + '"' + (seen.includes(x[0]) ? ' class="seen"' : "") + ">" + esc(x[1]) + LX_TICK + (seen.includes(x[0]) ? '<span class="sr-only"> (kész)</span>' : "") + "</a></li>").join("") +
       '</ol></div></nav><div class="lx-main">' + hlBarHTML();
@@ -671,9 +670,9 @@
       h += '<section class="lxc" id="sec-' + x[0] + '" data-sec="' + x[0] + '" tabindex="-1" aria-labelledby="h-' + x[0] + '"><h2 id="h-' + x[0] + '">' + esc(x[1]) + "</h2>" + LX_BODY[x[0]](l) + '<span class="lxc-end" aria-hidden="true"></span></section>';
     });
     const isDone = s === 3;
-    h += '<div class="lx-end">' + (isDone ? "<p>Ezt a leckét már késznek jelölted.</p>" : '<p><button type="button" class="btn" data-act="lx-done" data-lesson="' + id + '">' + (nextL ? "Kész, tovább: " + esc(nextL.title) : "A lecke kész") + "</button></p>") +
-      '<p class="lesson-meta"><label for="st-' + id + '">A lecke állapota</label> <select id="st-' + id + '" data-status="' + id + '">' + STATUS.map((n, i) => '<option value="' + i + '"' + (i === s ? " selected" : "") + ">" + n + "</option>").join("") + '</select> <span class="small" id="st-msg" aria-live="polite"></span></p>' +
-      (nextL && isDone ? '<ul class="rows lx-next">' + lxRow("#/tananyag/" + nextL.id, nextL.num, esc(nextL.title), esc(topicOf(nextL.topic).short), "", 'id="next-lesson"') + "</ul>" : "") + "</div>";
+    h += '<section class="lx-end" aria-labelledby="end-h"><h2 id="end-h">' + (isDone ? "Ez a lecke kész" : "Végeztél a leckével?") + '</h2><div class="btnrow">' +
+      (!isDone ? '<button type="button" class="btn" data-act="lx-done" data-lesson="' + id + '">' + (nextL ? "Kész, tovább: " + esc(nextL.title) : "Kész") + "</button>" : nextL ? '<a class="btn" href="#/tananyag/' + nextL.id + '">Tovább: ' + esc(nextL.title) + "</a>" : "") +
+      '<button type="button" class="btn ghost" data-act="lx-learn" data-lesson="' + id + '">Még tanulom</button></div></section>';
     return h + "</div></div></div>";
   }
   function lxGo(tg) {
@@ -699,9 +698,11 @@
     const links = [...root.querySelectorAll(".lx-ml a[data-sec]")];
     const finish = sid => {
       const ch = Array.isArray(chs[l.id]) ? chs[l.id] : [];
+      const had = lxSeen(l).includes(sid);
       if (!ch.includes(sid)) { chs[l.id] = ch.concat(sid); store.set("ch", chs); }
       startLesson(l.id);
       (SEC_STEPS[sid] || []).forEach(k => markStep(l.id, k));
+      if (!had && getStatus(l.id) < 3 && lxSeen(l).length === S.length) setStatus(l.id, 3); // minden része kész: a lecke is az (mint a töriben)
       links.forEach(a => { if (a.dataset.sec === sid && !a.classList.contains("seen")) { a.classList.add("seen"); a.insertAdjacentHTML("beforeend", '<span class="sr-only"> (kész)</span>'); } });
     };
     // régi fejezet- és lépésazonosító, horgony (pl. kf-…) vagy szakasz
@@ -723,7 +724,7 @@
       if (k && lastStep[l.id] !== k) { lastStep[l.id] = k; store.set("laststep", lastStep); }
     };
     const io = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting && !en.target.hidden) setCur(en.target.dataset.sec); }), { rootMargin: "-30% 0px -60% 0px" });
-    const io2 = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting) { const x = en.target.closest(".lxc"); if (x) finish(x.dataset.sec); io2.unobserve(en.target); } }), { rootMargin: "-35% 0px -8% 0px" });
+    const io2 = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting) { const x = en.target.closest(".lxc"); if (x && (x.dataset.sec !== "ellenorizd" || ERS.chapters.pref() === "all")) finish(x.dataset.sec); io2.unobserve(en.target); } }), { rootMargin: "-35% 0px -8% 0px" });
     const seen0 = lxSeen(l);
     root.querySelectorAll(".lxc").forEach(x => { io.observe(x); const en = x.querySelector(".lxc-end"); if (en && !seen0.includes(x.dataset.sec)) io2.observe(en); });
     LESSON_IO = { disconnect() { io.disconnect(); io2.disconnect(); } };
@@ -885,7 +886,7 @@
     h += '<form class="filters" id="pfilter">' + (o.lecke ? '<input type="hidden" name="lecke" value="' + esc(o.lecke) + '"><p class="ui" style="flex-basis:100%">Lecke: <strong>' + esc(BY_ID[o.lecke].num + " " + BY_ID[o.lecke].title) + '</strong> · <a href="#/gyakorlas">minden lecke</a></p>' : '<label for="f-tema">Témakör' + topicSelect("f-tema", o.tema) + "</label>") +
       '<label for="f-szint">Szint<select id="f-szint" name="szint"><option value="">Mind</option>' + [1, 2, 3, 4].map(n => '<option value="' + n + '"' + (String(n) === o.szint ? " selected" : "") + ">" + LVL[n] + "</option>").join("") + "</select></label>" +
       '<label for="f-mod">Feladatok<select id="f-mod" name="mod"><option value="">Új és ismétlendő előnyben</option><option value="ismetlendo"' + (o.mod === "ismetlendo" ? " selected" : "") + ">Csak az ismétlendők</option></select></label></form>";
-    h += '<div class="stats ui"><span>Ebben a válogatásban: <strong>' + st.total + "</strong> feladat</span><span>Megpróbált: <strong>" + st.att + "</strong></span><span>Sikerült: <strong>" + st.ok + "</strong></span><span>Ismétlendő: <strong>" + st.rev + "</strong></span></div>";
+    h += '<p class="small muted">' + st.total + " feladat ebben a válogatásban" + (st.att ? "; megpróbáltál " + st.att + "-et, sikerült " + st.ok + ", ismétlendő " + st.rev : "") + ".</p>";
     const can = o.mod === "ismetlendo" ? st.rev > 0 : st.total > 0;
     h += '<div class="btnrow"><button type="button" class="btn" data-act="run-start" data-q="' + esc(new URLSearchParams(Object.entries(o).filter(e => e[1])).toString()) + '"' + (can ? "" : " disabled") + ">" + RUN_LEN + " feladatos menet indítása</button>" +
       (st.rev && o.mod !== "ismetlendo" ? '<a class="btn ghost" href="#/gyakorlas?' + new URLSearchParams(Object.entries(Object.assign({}, o, { mod: "ismetlendo" })).filter(e => e[1])).toString() + '">Csak az ismétlendők (' + st.rev + ")</a>" : "") + "</div>";
@@ -1002,7 +1003,7 @@
     let h = '<div class="page">' + crumbs([["Ismétlés"]]);
     h += '<section class="prose"><h1>Ismétlés</h1><p class="lead">Az ismétlés témakörönkénti feladatgyűjtő lett: kiválasztod a témaköröket, és összegyűjti hozzájuk a hivatalos érettségi feladatokat' + (SHARED_REVIEW ? ", átlátható, letölthető PDF-ben, a megoldások helyével." : ".") + "</p>" +
       (SHARED_REVIEW ? '<div class="btnrow"><a class="btn" href="' + esc(reviewHref()) + '">Témakörök kiválasztása</a></div>' : "<p>Ebben a változatban a témakör feladatait az Érettségi feladatok oldalon találod. A PDF-feladatsor a közös érettségi oldal Ismétlés részében készíthető.</p>") + "</section>";
-    const row = (href, k, t, small) => '<li><a class="row" href="' + esc(href) + '"><span class="row-k">' + k + '</span><span class="row-t">' + t + "<small>" + small + '</small></span><span class="row-m"><span class="row-a" aria-hidden="true">→</span></span></a></li>';
+    const row = (href, k, t, small) => '<li><a class="row" href="' + esc(href) + '"><span class="row-k">' + k + '</span><span class="row-t">' + t + "<small>" + small + '</small></span><span class="row-m"><span class="row-a" aria-hidden="true"></span></span></a></li>';
     h += '<section class="block"><h2 class="section-title">Témakörök</h2><ol class="rows">' + TOPICS.map(t => { const n = XPARTS.filter(x => x.topics.includes(t.id)).length; return n ? row(reviewHref(t.id), (Number(t.num) < 10 ? "0" : "") + t.num, esc(t.title), n + " hivatalos részfeladat") : ""; }).join("") + "</ol></section>";
     return { html: h + "</div>", topic: null };
   }
@@ -1012,7 +1013,7 @@
     setTitle("Keresés");
     const q = (params.get("q") || "").trim();
     let h = '<div class="page">' + crumbs([["Keresés"]]);
-    h += '<section class="prose"><h1>Keresés' + (q ? ": „" + esc(q) + "”" : "") + "</h1>" + (q ? "" : '<p class="lead">Írd be a keresett fogalmat a fenti keresőmezőbe, például: diszkrimináns, Thalész, szórás.</p>') + "</section>";
+    h += '<section class="prose"><h1>Keresés' + (q ? ": „" + esc(q) + "”" : "") + "</h1>" + '<form id="sform" class="sform" role="search"><label for="s-q">Fogalom, képlet vagy feladat, például: diszkrimináns, Thalész, szórás</label><span class="xq-row"><input id="s-q" name="q" type="search" value="' + esc(q) + '" autocomplete="off"><button type="submit" class="btn">Keresés</button></span></form></section>';
     if (!q) return h + "</div>";
     const nq = norm(q);
     const res = [];
@@ -1167,7 +1168,7 @@
     h += '<section class="feature"><p class="eyebrow">' + (left >= 0 ? "Még " + left + " nap a vizsgáig" : "A vizsga napja elmúlt") + "</p>" +
       "<p>A terv " + plan.created.replace(/-/g, ". ") + ". állapot szerint " + plan.weeks.flat().length + " leckét oszt el " + plan.weeks.length + " hétre, összesen kb. " + Math.round(plan.total / 60) + " óra tanulással." + (plan.need > plan.hours ? ' <strong>A heti ' + plan.hours + " óra ehhez kevés: kb. " + huNum(plan.need) + " óra kellene hetente</strong>, különben az utolsó tanulási hétre túl sok lecke jut." : "") + "</p>" +
       (st.behind.length ? '<p class="plan-behind">Lemaradás: ' + st.behind.length + " lecke a korábbi hetekből (" + st.behind.map(id => BY_ID[id].num).join(", ") + '). Az „Újratervezés” gombbal a maradékot újraosztjuk.</p>' : (st.wi > 0 ? '<p class="plan-ok">Tartod a tervet.</p>' : "")) +
-      '<p class="muted small">Egy lecke akkor számít késznek, ha minden fejezetét végigcsináltad, vagy az állapotát „Gyakorlom” vagy „Tudom” értékre állítottad. A becsült idő a lecke példáinak és feladatainak becsült idejéből számolódik, ezért csak tájékoztató.</p></section>';
+      '<p class="muted small">Egy lecke akkor számít késznek, ha minden fejezetét végigcsináltad, vagy az állapotát „Gyakorlom” vagy „Kész” értékre állítottad. A becsült idő a lecke példáinak és feladatainak becsült idejéből számolódik, ezért csak tájékoztató.</p></section>';
     // az üres heteknek egy-egy teljes hivatalos feladatsort adunk (a legrégebbitől)
     const spare = {}; { const papers = EXAMS.slice().reverse(); let pi = 0; plan.weeks.forEach((w, i) => { if (!w.some(id => BY_ID[id]) && i >= st.wi && papers[pi]) spare[i] = papers[pi++]; }); }
     h += '<ol class="plan-weeks">' + plan.weeks.map((w, i) => {
@@ -1198,25 +1199,22 @@
     h += '<section class="prose"><h1>Haladás</h1><p class="lead">Csak ez a böngésző tárolja. <button type="button" class="linkbtn" data-act="jump" data-target="ers-bk-h">Mentés és visszatöltés</button></p></section>';
     if (flash) { h += '<p class="flash" role="status">' + esc(flash) + "</p>"; flash = ""; }
     const xok = XPARTS.filter(x => xprob[x.key] === "ok").length, xbad = XPARTS.filter(x => xprob[x.key] === "bad").length;
-    h += '<div class="stats" role="list">' +
-      '<div class="stat" role="listitem"><b>' + c[3] + "/" + PATH.length + '</b><span>lecke kész</span></div>' +
-      '<div class="stat" role="listitem"><b>' + ps.ok + "/" + ps.total + '</b><span>saját feladat sikerült</span></div>' +
-      '<div class="stat" role="listitem"><b>' + xok + "/" + XPARTS.length + '</b><span>érettségi részfeladat sikerült</span></div></div>';
-    h += '<section class="block" aria-labelledby="xp-h"><h2 class="section-title" id="xp-h">Hivatalos érettségi feladatok</h2><p class="small muted">A 2024–2026-os feladatsorok részfeladatai, amelyeknél jelölted, hogy sikerült-e. ' +
-      (xbad ? '<a href="#/erettsegi?allapot=bad">A nem sikerült ' + xbad + " részfeladat</a> · " : "") + '<a href="#/erettsegi?allapot=uj">A még nem jelöltek</a></p><ul class="xprog">' +
-      TOPICS.map(t => { const tl = XPARTS.filter(x => x.topics.includes(t.id)), ok = tl.filter(x => xprob[x.key] === "ok").length; return '<li><a href="#/erettsegi?tema=' + t.id + '">' + t.num + ". " + esc(t.short) + '</a><span class="num">' + ok + "/" + tl.length + "</span>" + bar(ok, tl.length) + "</li>"; }).join("") + "</ul></section>";
-    if (ps.rev) h += '<p><a href="#/gyakorlas?mod=ismetlendo">' + ps.rev + " ismétlendő saját feladat gyakorlása</a></p>";
+    h += '<section class="block" aria-labelledby="hal-n"><h2 class="section-title" id="hal-n">Számokban</h2><dl class="hal-n">' +
+      "<div><dt>Kész leckék</dt><dd><b>" + c[3] + "/" + PATH.length + "</b></dd></div>" +
+      "<div><dt>Érettségi részfeladatok</dt><dd><b>" + xok + "/" + XPARTS.length + "</b> sikerült" + (xbad ? ', <a href="#/erettsegi?allapot=bad">' + xbad + " nem sikerült</a>" : "") + "</dd></div>" +
+      "<div><dt>Saját feladatok</dt><dd><b>" + ps.ok + "/" + ps.total + "</b> sikerült" + (ps.rev ? ', <a href="#/gyakorlas?mod=ismetlendo">' + ps.rev + " ismétlendő</a>" : "") + "</dd></div>" + prLast() + "</dl></section>";
+    h += '<section class="block" aria-labelledby="xp-h"><h2 class="section-title" id="xp-h">Érettségi részfeladatok témakörönként</h2><p class="small muted">Amelyeknél jelölted, hogy sikerült. <a href="#/erettsegi?allapot=uj">A még nem jelöltek</a></p>' +
+      TOPICS.map(t => { const tl = XPARTS.filter(x => x.topics.includes(t.id)), ok = tl.filter(x => xprob[x.key] === "ok").length; return '<div class="bar-row"><a href="#/erettsegi?tema=' + t.id + '">' + esc(t.title) + "</a>" + bar(ok, tl.length) + "<span>" + ok + "/" + tl.length + "</span></div>"; }).join("") + "</section>";
     h += suggestionsHTML(reviewSuggestions(8));
-    h += TOPICS.map(t => {
-      const ls = lessonsOf(t.id);
-      return '<section class="block"><h2 class="section-title"><a class="plain" href="#/tananyag/tema/' + t.id + '">' + t.num + ". " + esc(t.title) + '</a></h2><div class="tablewrap"><table><thead><tr><th>Lecke</th><th>Részek</th><th>Állapot</th><th>Feladatok</th></tr></thead><tbody>' +
-        ls.map(l => { const st = probStats(PROBLEMS.filter(x => x.lesson.id === l.id));
-          return "<tr><td>" + lessonLink(l) + '</td><td class="num">' + lxSeen(l).length + " / " + lxSecs(l).length + '</td><td><select data-status="' + l.id + '" aria-label="' + esc(l.title) + ' állapota" class="ui">' + STATUS.map((nm, i) => '<option value="' + i + '"' + (i === getStatus(l.id) ? " selected" : "") + ">" + nm + "</option>").join("") + '</select></td><td class="num">' + st.ok + " / " + st.total + (st.rev ? ', <span class="warn-text">' + st.rev + " ismétlendő</span>" : "") + "</td></tr>"; }).join("") +
-        "</tbody></table></div></section>";
-    }).join("");
+    h += '<section class="block" aria-labelledby="ls-h"><h2 class="section-title" id="ls-h">Leckék</h2><ul class="lx-recall">' + TOPICS.map(t => {
+      const ls = lessonsOf(t.id), d = ls.filter(l => getStatus(l.id) === 3).length;
+      return '<li><details class="lx-rc"><summary><span>' + esc(t.title) + '</span><span class="lx-rc-s">' + d + "/" + ls.length + " kész</span></summary>" + '<ol class="rows">' + ls.map(l => { const st = probStats(PROBLEMS.filter(x => x.lesson.id === l.id)), k = lxSeen(l).length;
+        return lxRow("#/tananyag/" + l.id, "", esc(l.title), k + "/" + lxSecs(l).length + " rész, " + st.ok + "/" + st.total + " saját feladat", STATUS[getStatus(l.id)] === STATUS[0] ? "" : STATUS[getStatus(l.id)]); }).join("") + "</ol></details></li>";
+    }).join("") + '</ul><form id="stform" class="stform"><label for="st-l">Lecke<select id="st-l">' + PATH.map(l => '<option value="' + l.id + '">' + esc(l.num + " " + l.title) + "</option>").join("") + '</select></label><label for="st-v">Állapota<select id="st-v" data-status="' + PATH[0].id + '">' +
+      STATUS.map((nm, i) => '<option value="' + i + '"' + (i === getStatus(PATH[0].id) ? " selected" : "") + ">" + nm + '</option>').join("") + '</select></label><span class="small" id="st-msg" role="status"></span></form></section>';
     const cnt = progressCounts();
     h += '<section class="prose" aria-labelledby="ers-bk-h"><h2 class="section-title" id="ers-bk-h">Közös mentőfájl (mindhárom tantárgy)</h2><div id="ers-bk"></div></section>';
-    h += '<section class="prose" aria-labelledby="save-h"><h2 class="section-title" id="save-h">Csak a matek: mentés és visszatöltés</h2><p>A haladásod csak ebben a böngészőben van. Ha gépet vagy böngészőt váltasz, vagy törlöd a böngészési adatokat, előtte mentsd el. A mentés egy kis JSON-fájl (vagy egy szövegként másolható mentési kód), amelyet később itt visszatölthetsz.</p>' +
+    h += '<section class="prose"><details class="lx-rc"><summary><span>Csak a matek mentése és visszatöltése</span></summary><div class="lx-rc-b"><p>A haladásod csak ebben a böngészőben van. Ha gépet vagy böngészőt váltasz, vagy törlöd a böngészési adatokat, előtte mentsd el. A mentés egy kis JSON-fájl (vagy egy szövegként másolható mentési kód), amelyet később itt visszatölthetsz.</p>' +
       '<p class="small muted">Most mentve lenne: ' + cnt.lessons + " lecke állapota, " + cnt.probs + " feladat eredménye és a többi jelölésed.</p>" +
       '<div class="btnrow"><button class="btn" type="button" data-act="export-file">Mentés fájlba</button><button class="btn ghost" type="button" data-act="export-code" aria-expanded="false" aria-controls="export-box">Mentési kód mutatása</button></div>' +
       '<div id="export-box" hidden><label for="export-text">Mentési kód – jelöld ki és másold egy biztonságos helyre</label><textarea id="export-text" rows="5" readonly></textarea><div class="btnrow"><button class="btn ghost small" type="button" data-act="export-copy">Másolás a vágólapra</button></div></div>' +
@@ -1226,7 +1224,7 @@
       '<div><label for="import-text">vagy illeszd be a mentési kódot</label><textarea id="import-text" rows="3"></textarea></div>' +
       '<div class="btnrow"><button class="btn ghost" type="button" data-act="import-check">Visszatöltés…</button></div>' +
       '<div id="import-confirm" class="confirm" role="group" aria-labelledby="import-q" hidden><p id="import-q"></p><div class="btnrow"><button class="btn warn" type="button" data-act="import-do">Igen, betöltöm</button><button class="btn ghost" type="button" data-act="import-cancel">Mégse</button></div></div>' +
-      '<p class="small" id="import-msg" aria-live="polite"></p></section>';
+      '<p class="small" id="import-msg" aria-live="polite"></p></div></details></section>';
     h += '<section class="prose" aria-labelledby="reset-h"><h2 class="section-title" id="reset-h">Újrakezdés</h2><p>Itt törölheted az összes jelölésedet: leckeállapotokat, lépéseket, feladateredményeket, ismétlendő jelöléseket és a többi beállítást. Ezt nem lehet visszavonni, ezért előtte érdemes menteni.</p>' +
       '<div class="btnrow"><button class="btn warn" data-act="reset1" type="button" aria-controls="reset2" aria-expanded="false">Összes jelölés törlése…</button></div>' +
       '<div id="reset2" class="confirm" role="group" aria-labelledby="reset-q" hidden><p id="reset-q"><strong>Biztosan törlöd az összes jelölést?</strong> Elvész ' + cnt.lessons + " lecke állapota, " + cnt.probs + ' feladat eredménye és minden más jelölésed. Ez nem vonható vissza.</p><div class="btnrow"><button class="btn warn" data-act="reset3" type="button">Igen, mindent törlök</button><button class="btn ghost" data-act="reset4" type="button">Mégse</button><button class="btn ghost" data-act="export-file" type="button">Előbb mentek</button></div></div>' +
@@ -1288,7 +1286,7 @@
     const E = window.EXAM;
     let h = '<div class="page">' + crumbs([["A vizsga"]]);
     h += '<section class="prose"><h1>A vizsga</h1><p class="lead">Ha tudod, hogyan épül fel a vizsga, jobban be tudod osztani az idődet és a gyakorlást. Az adatok a hivatalos vizsgaleírásból származnak.</p></section>';
-    h += '<div class="twocol"><section><h2 class="section-title">Írásbeli: ' + E.written.minutes + " perc, " + E.written.points + " pont</h2><ul>" + E.written.parts.map(p => "<li><strong>" + p.name + " (" + p.points + " pont):</strong> " + esc(p.text) + "</li>").join("") + "</ul><p>" + esc(E.written.textual) + "</p><p><strong>Segédeszközök:</strong> " + esc(E.written.tools) + "</p></section>" +
+    h += '<div class="onecol"><section><h2 class="section-title">Írásbeli: ' + E.written.minutes + " perc, " + E.written.points + " pont</h2><ul>" + E.written.parts.map(p => "<li><strong>" + p.name + " (" + p.points + " pont):</strong> " + esc(p.text) + "</li>").join("") + "</ul><p>" + esc(E.written.textual) + "</p><p><strong>Segédeszközök:</strong> " + esc(E.written.tools) + "</p></section>" +
       '<section><h2 class="section-title">Irányadó tartalmi arányok</h2><div class="tablewrap"><table><tbody>' + E.written.ratios.map(r => "<tr><td>" + esc(r[0]) + '</td><td class="num">' + r[1] + "%</td></tr>").join("") + '</tbody></table></div><p class="small muted">Hozzávetőleges arányok: sok feladat több témakört érint, és a választható feladatok miatt eltolódhatnak.</p><p><a href="#/gyakorlas">Vizsgaszerű vegyes menet ezekkel az arányokkal</a></p></section></div>';
     h += '<section class="block"><h2 class="section-title">Szóbeli: ' + E.oral.minutes + " perc, " + E.oral.points + ' pont</h2><p class="prose">' + esc(E.oral.text) + '</p><div class="tablewrap narrow"><table><thead><tr><th>Értékelési szempont</th><th>Pont</th></tr></thead><tbody>' + E.oral.scoring.map(r => "<tr><td>" + esc(r[0]) + '</td><td class="num">' + r[1] + "</td></tr>").join("") + "</tbody></table></div><p>" + esc(E.oral.total) + "</p></section>";
     h += '<section class="block"><h2 class="section-title">Emelt szintű szóbeli tételcímek</h2><p class="small muted prose">A 2026. októberi vizsgaidőszak hivatalos tételcímei, mellettük a kapcsolódó leckék. A 2027. május–júniusi tételcímek ' + fmtDate(window.CHECKED) + '-án még nem jelentek meg; a Hivatal legalább 60 nappal a vizsgaidőszak előtt teszi közzé őket. <a href="' + window.SOURCES[2].url + '" target="_blank" rel="noopener">Hivatalos PDF</a></p>' +
@@ -1384,7 +1382,7 @@
       (main ? "<p>Fő témája: " + lessonLink(main) + (others.length ? "; érinti még: " + others.map(l => lessonLink(l)).join(", ") : "") + ".</p>" : "") +
       (nPt > 1 ? "<p>A hivatalos pontozás " + nPt + " részre bontja a pontokat: ennyi kulcslépést vár a javító, mindegyiket írd le.</p>" : "");
     const hint = main && LENYEG[main.id] ? "<p><b>A lecke lényege:</b> " + lenyegHTML(main) + "</p><p class=\"small\">" + lessonLink(main) + "</p>" : "";
-    return ERS.ladder.html({ id: "matek:x:" + x.key, level: 4, title: x.p.k + ") – segítség lépésenként", lead: "Előbb próbáld meg papíron. Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: feladatértelmezés → első támpont → a megoldás lépései egyenként → teljes megoldás.",
+    return ERS.ladder.html({ id: "matek:x:" + x.key, level: 4, title: x.p.k + ") – segítség lépésenként", lead: "Előbb próbáld meg papíron. Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: feladatértelmezés, első támpont, a megoldás lépései egyenként, teljes megoldás.",
       read, hint, steps: steps.length >= 2 ? steps : [], full, fullLabel: "Teljes megoldás a hivatalos pontozással" });
   }
   function xPartRow(x, hl) {
@@ -1450,6 +1448,10 @@
     let got = 0, miss = 0;
     list.forEach(x => { const v = sc[x.t.n + x.p.k]; if (Number.isInteger(v)) got += v; else miss++; });
     return { got, miss, list };
+  }
+  function prLast() {
+    const ex = EXAMS.filter(e => proba[e.id] && proba[e.id].result != null).sort((a, b) => (proba[b.id].start || 0) - (proba[a.id].start || 0))[0];
+    return ex ? '<div><dt>Legutóbbi próba</dt><dd><a href="#/proba/' + ex.id + '"><b>' + prScore(ex, proba[ex.id]).got + "/" + PR_MAX + "</b> pont</a>, " + esc(ex.label) + "</dd></div>" : "";
   }
   const prSumTxt = s => "Eddig " + s.got + " / " + PR_MAX + " pont" + (s.miss ? " · még " + s.miss + " részfeladat pontozatlan" : " · minden részfeladat pontozva");
   function prStatusTxt(ex) {
@@ -1562,7 +1564,7 @@
     h += '<section class="block" aria-labelledby="pr-r1"><h2 class="section-title" id="pr-r1">Részenként</h2><ul class="pr-bars">' + row("I. rész", p1[0], p1[1]) + row("II. rész (a " + e0.skip + ". feladat nélkül)", p2[0], p2[1]) + "</ul></section>";
     h += '<section class="block" aria-labelledby="pr-r2"><h2 class="section-title" id="pr-r2">Témakörönként</h2><ul class="pr-bars">' + TOPICS.map(t => { const l = s.list.filter(x => x.topics[0] === t.id); if (!l.length) return ""; const v = sumOf(l); return row('<a href="#/erettsegi?tema=' + t.id + '">' + t.num + ". " + esc(t.short) + "</a>", v[0], v[1]); }).join("") + '</ul><p class="small muted">Minden részfeladat a fő témájánál számít.</p></section>';
     const weak = s.list.filter(x => got(x) < x.p.pts * 0.6).sort((a, b) => (b.p.pts - got(b)) - (a.p.pts - got(a)));
-    h += '<section class="block" aria-labelledby="pr-r3"><h2 class="section-title" id="pr-r3">Ezeket ismételd át</h2>' + (weak.length ? '<p class="small muted prose">Ahol a pontok 60%-ánál kevesebbet értél el; elöl azok, ahol a legtöbbet vesztetted.</p><ul class="pr-weak">' + weak.map(x => { const l = BY_ID[x.tags[0]]; return '<li><a href="#/erettsegi?x=' + x.key + '">' + x.t.n + ". feladat " + x.p.k + ')</a><span class="pmeta">' + got(x) + " / " + x.p.pts + " pont</span>" + (l ? '<span class="small">Fő téma: ' + lessonLink(l) + "</span>" : "") + "</li>"; }).join("") + "</ul>" : '<p>Minden részfeladatnál megszerezted a pontok legalább 60%-át.</p>') + "</section>";
+    h += '<section class="block" aria-labelledby="pr-r3"><h2 class="section-title" id="pr-r3">Ezeket ismételd át</h2>' + (weak.length ? '<p class="small muted prose">Ahol a pontok 60%-ánál kevesebbet értél el, leckénként; elöl azok, ahol a legtöbbet vesztetted.</p><ul class="pr-weak">' + [...new Set(weak.map(x => x.tags[0]))].map(id => '<li><span>' + (BY_ID[id] ? lessonLink(BY_ID[id]) : "Egyéb") + ': ' + weak.filter(x => x.tags[0] === id).map(x => '<a href="#/erettsegi?x=' + x.key + '">' + x.t.n + ". feladat " + x.p.k + ')</a> (' + got(x) + "/" + x.p.pts + " pont)").join(", ") + "</span></li>").join("") + "</ul>" : '<p>Minden részfeladatnál megszerezted a pontok legalább 60%-át.</p>') + "</section>";
     h += '<section class="block prose" aria-labelledby="pr-r4"><h2 class="section-title" id="pr-r4">Tájékoztató</h2><p>' + esc((window.EXAM.oral && window.EXAM.oral.total) || "") + " Ez a próba csak az írásbelit méri; a szóbeli " + ((window.EXAM.oral && window.EXAM.oral.points) || 35) + " pontjáért a <a href=\"#/szobeli\">szóbeli tételvázlatokkal</a> készülhetsz.</p><p class=\"small muted\">Az eredmény annyira pontos, amennyire szigorúan követted a javítókulcsot. A feladatonkénti „Sikerült / Nem sikerült” jelöléseidet a próba nem változtatja meg.</p></section>";
     h += '<div class="btnrow"><button type="button" class="btn ghost" data-act="pr-edit" data-sor="' + ex.id + '">Pontok javítása</button><button type="button" class="btn ghost" data-act="pr-again" data-sor="' + ex.id + '">Újra megírom</button><a class="btn ghost" href="#/proba">Másik feladatsor</a></div>' + prConfirm("again", ex);
     return h + "</div>";
@@ -1676,6 +1678,7 @@
   let timerId = null;
   let prevRoute = "", curRoute = "";
   const ROUTE_NAMES = ["tananyag", "kezikonyv", "gyakorlas", "kepletek", "ismetles", "kereses", "haladas", "terv", "kovetelmenyek", "vizsga", "szobeli", "erettsegi", "proba", "forrasok"];
+  let firstRoute = true; // betöltéskor a fókusz a lap elején marad (az első Tab a fejlécre visz)
   function route() {
     // régi (azóta átnevezett/törölt) feladatokra mutató félbehagyott menet
     if (run && !run.keys.every(k => PROB[k])) { run = null; store.set("run", null); }
@@ -1730,7 +1733,7 @@
     app.innerHTML = html;
     if (parts[0] === "kovetelmenyek") applyReqFilter(true);
     if (parts[0] === "kepletek") { const kr = document.getElementById("kqfl"); if (kr) ERS.filter.mount(kr, { noun: "kártya", onChange: q => { const p = new URLSearchParams(location.hash.split("?")[1] || ""); if (q) p.set("q", q); else p.delete("q"); try { history.replaceState(null, "", "#/kepletek" + (p.toString() ? "?" + p : "")); } catch (e) { /* beágyazás */ } } }); }
-    if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); if (params.get("r") === "mentes") { const m = document.getElementById("ers-bk-h"); if (m) { m.setAttribute("tabindex", "-1"); m.scrollIntoView(); setTimeout(() => m.focus({ preventScroll: true }), 0); } } }
+    if (parts[0] === "haladas") { const bk = document.getElementById("ers-bk"); if (bk) ERS.backup.panel(bk); if (params.get("r") === "mentes") { const m = document.getElementById("ers-bk-h"); if (m) { m.setAttribute("tabindex", "-1"); setTimeout(() => { m.scrollIntoView(); m.focus({ preventScroll: true }); }, 0); } } }
     { const obm = app.querySelector(".ers-ob-mount"); if (obm) { ERS.onboard.card(obm, "e"); obm.onsaved = route; } }
     app.querySelectorAll(".problem[data-key] .ers-lad").forEach(mountProbLadder);
     // ábrák csatolása
@@ -1743,7 +1746,8 @@
     }
     // próbaérettségi órája (csak az írási szakaszban van #pr-clock)
     if (parts[0] === "proba" && document.getElementById("pr-clock")) { prTick(); timerId = setInterval(prTick, 1000); }
-    window.scrollTo(0, 0); if (!(parts[0] === "haladas" && params.get("r") === "mentes")) app.focus({ preventScroll: true });
+    window.scrollTo(0, 0); if (!(parts[0] === "haladas" && params.get("r") === "mentes") && !firstRoute) app.focus({ preventScroll: true });
+    firstRoute = false;
     if (refocus) { const rf = document.querySelector("#" + refocus[0] + ' [name="' + refocus[1] + '"]'); refocus = null; if (rf) rf.focus(); }
     if (parts[0] === "szobeli" && parts[1]) { const el = document.getElementById("tetel-" + parts[1]); if (el) el.scrollIntoView({ block: "start" }); }
     if (lesson && app.querySelector(".lx")) wireLesson(BY_ID[lesson], parts[2] || "", parts[3] || "");
@@ -1758,7 +1762,8 @@
   document.addEventListener("change", e => {
     const t = e.target;
     if (t.form && ["xfilter", "pfilter", "kfilter", "lfilter"].includes(t.form.id) && t.name) refocus = [t.form.id, t.name];
-    if (t.dataset.status) {
+    if (t.id === "st-l") { const v = document.getElementById("st-v"); v.dataset.status = t.value; v.value = String(getStatus(t.value)); document.getElementById("st-msg").textContent = ""; }
+    else if (t.dataset.status) {
       setStatus(t.dataset.status, Number(t.value));
       const m = document.getElementById("st-msg"); if (m) m.textContent = "Mentve.";
     } else if (t.dataset && t.dataset.ftab) {
@@ -1836,7 +1841,6 @@
       if (act !== "p-later") unlockSolution(key);
       refreshProblemUI(key);
       if (act !== "p-later") document.querySelectorAll('[data-diagslot="' + key + '"]').forEach(el => { el.innerHTML = act === "p-bad" ? diagHTML(PROB[key], prob[key].m) : '<p class="ok-note small">Ha még bizonytalan vagy, oldj meg egy nehezebb feladatot is.</p>'; });
-      const sel = document.querySelector("[data-status]"); if (sel && PROB[key] && sel.dataset.status === PROB[key].lesson.id) sel.value = String(getStatus(PROB[key].lesson.id));
     } else if (act === "xsol") {
       const x = XP[b.dataset.x]; const box = b.closest(".xprow") && b.closest(".xprow").querySelector(".xsol"); if (!x || !box) return;
       const lad = box.querySelector(".xlad"); if (lad && !lad.firstChild) { lad.innerHTML = xLadderHTML(x); ERS.ladder.mount(lad, { id: "matek:x:" + x.key }); }
@@ -1861,22 +1865,22 @@
     } else if (act === "flip") {
       const f = b.querySelector(".front"), k = b.querySelector(".back");
       const flipped = f.hidden; f.hidden = !flipped; k.hidden = flipped; b.setAttribute("aria-pressed", String(!flipped));
-    } else if (act === "rc-flip") {
-      const rc = b.closest(".lx-rc"), back = rc && rc.querySelector(".lx-rc-b"); if (!back) return;
-      back.hidden = !back.hidden; b.setAttribute("aria-expanded", String(!back.hidden)); b.textContent = back.hidden ? "Válasz" : "Elrejtem";
     } else if (act === "rc-mark") {
       const rc = b.closest(".lx-rc"); if (!rc) return;
       const v = b.dataset.v === "ok" ? "ok" : "bad"; quick[rc.dataset.q] = v; store.set("quick", quick);
-      const stt = rc.querySelector(".lx-rc-st"); if (stt) stt.textContent = v === "ok" ? "Tudtad" : "Még nem ment";
+      const stt = rc.querySelector(".lx-rc-s"); if (stt) stt.textContent = v === "ok" ? "Tudtam" : "Még nem";
     } else if (act === "p-help") {
       const box = b.closest(".plad"), x = PROB[key]; if (!box || !x) return;
       box.innerHTML = probLadHTML(key, x.p); const lad = box.querySelector(".ers-lad"); if (lad) { mountProbLadder(lad); const f = lad.querySelector("button, summary"); if (f) f.focus(); }
     } else if (act === "lx-done") {
       const lid = b.dataset.lesson, l = BY_ID[lid]; if (!l) return;
-      STEPS.forEach(k => markStep(lid, k)); startLesson(lid);
+      STEPS.forEach(k => markStep(lid, k)); setStatus(lid, 3);
       chs[lid] = [...new Set((Array.isArray(chs[lid]) ? chs[lid] : []).concat(lxSecs(l).map(x => x[0])))]; store.set("ch", chs);
       const nxt = PATH[PATH.indexOf(l) + 1];
       location.hash = nxt ? "#/tananyag/" + nxt.id : "#/tananyag";
+    } else if (act === "lx-learn") {
+      const was = getStatus(b.dataset.lesson) === 3; setStatus(b.dataset.lesson, 1);
+      if (was) route(); else b.textContent = "A lecke folyamatban marad";
     } else if (act === "run-start") {
       const p = new URLSearchParams(b.dataset.q || ""); const o = Object.fromEntries(p.entries());
       const keys = pickRun(filterProblems(o), o.mod).map(x => x.key);
@@ -1962,6 +1966,7 @@
     e.preventDefault();
     const f = e.target;
     if (f.id === "xfilter") { xFilterGo(f); return; }
+    if (f.id === "sform") { const v = f.q.value.trim(); location.hash = "#/kereses" + (v ? "?q=" + encodeURIComponent(v) : ""); }
   });
 
 

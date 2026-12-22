@@ -390,7 +390,7 @@
           const D = bb * bb - 4 * a * c, u = -bb / (2 * a), v = f(u);
           s += pt(b, u, v, "v-pt2", 5);
           txt = "<strong>" + eq + "</strong>. D = b² − 4ac = " + fmt(bb * bb) + " − 4 · " + par(a) + " · " + par(c) + " = <strong>" + fmt(D) + "</strong>. ";
-          if (D > 0) { const x1 = (-bb - Math.sqrt(D)) / (2 * a), x2 = (-bb + Math.sqrt(D)) / (2 * a); s += pt(b, x1, 0) + pt(b, x2, 0); txt += "D > 0: két valós gyök, " + K("x_{1,2}=\\dfrac{-b\\pm\\sqrt D}{2a}") + ", azaz x₁ ≈ " + fmt(Math.min(x1, x2)) + ", x₂ ≈ " + fmt(Math.max(x1, x2)) + ". Ellenőrzés Viète-tel: " + K("x_1+x_2=-\\frac ba=" + kn(-bb / a)) + ", " + K("x_1x_2=\\frac ca=" + kn(c / a)) + ". "; }
+          if (D > 0) { const x1 = (-bb - Math.sqrt(D)) / (2 * a), x2 = (-bb + Math.sqrt(D)) / (2 * a); s += pt(b, x1, 0) + pt(b, x2, 0); txt += "D > 0: két valós gyök, " + K("x_{1,2}=\\dfrac{-b\\pm\\sqrt D}{2a}") + ", azaz " + [Math.min(x1, x2), Math.max(x1, x2)].map((x, i) => (i ? "x₂" : "x₁") + (Math.abs(x - Number(x.toFixed(2))) < 1e-9 ? " = " : " ≈ ") + fmt(x)).join(", ") + ". Ellenőrzés Viète-tel: " + K("x_1+x_2=-\\frac ba=" + kn(-bb / a)) + ", " + K("x_1x_2=\\frac ca=" + kn(c / a)) + ". "; }
           else if (D === 0) { s += pt(b, u, 0); txt += "D = 0: egy (kétszeres) gyök, x = " + fmt(u) + " – a parabola érinti az x tengelyt. "; }
           else txt += "D < 0: nincs valós gyök, a parabola nem metszi az x tengelyt. ";
           txt += "Csúcspont (üres kör): (" + fmt(u) + "; " + fmt(v) + "), " + (a > 0 ? "felfelé nyílik, ez a minimum." : "lefelé nyílik, ez a maximum.");

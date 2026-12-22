@@ -12,8 +12,8 @@
     if (document.getElementById('pwa-upd')) return;
     var d = document.createElement('div');
     d.id = 'pwa-upd'; d.setAttribute('role', 'status');
-    d.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(' + (portal ? 20 : 76) + 'px + env(safe-area-inset-bottom));z-index:9999;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 24px);padding:8px 8px 8px 16px;border-radius:14px;background:#161615;color:#f4f2ee;font:500 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 12px 40px -12px rgba(0,0,0,.55)';
-    d.innerHTML = '<span>Új változat érhető el.</span><button type="button" style="min-height:44px;padding:0 16px;border:0;border-radius:10px;background:#fc4c02;color:#fff;font:600 14px system-ui,-apple-system,sans-serif;cursor:pointer">Frissítés</button><button type="button" aria-label="Később" style="min-width:44px;min-height:44px;border:0;background:transparent;color:#bbb;font:20px/1 system-ui,sans-serif;cursor:pointer">×</button>';
+    d.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(' + (portal ? 20 : 76) + 'px + env(safe-area-inset-bottom));z-index:9999;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 24px);padding:8px 8px 8px 16px;border-radius:8px;background:#161615;color:#f4f2ee;font:500 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 12px 40px -12px rgba(0,0,0,.55)';
+    d.innerHTML = '<span>Új változat érhető el.</span><button type="button" style="min-height:44px;padding:0 16px;border:0;border-radius:8px;background:#fff;color:#161615;font:500 14px system-ui,-apple-system,sans-serif;cursor:pointer">Frissítés</button><button type="button" aria-label="Később" style="min-width:44px;min-height:44px;border:0;background:transparent;color:#bbb;font:20px/1 system-ui,sans-serif;cursor:pointer">×</button>';
     var bs = d.querySelectorAll('button');
     bs[0].onclick = function () { wantReload = true; bs[0].disabled = true; bs[0].textContent = 'Frissítés…'; w.postMessage('skipWaiting'); };
     bs[1].onclick = function () { d.remove(); };

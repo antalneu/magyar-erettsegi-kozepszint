@@ -41,7 +41,7 @@ const EX = mx.window.EXAMS, EXP = mx.window.EXAM_PAGES;
 const LTOP = Object.fromEntries((mx.window.LESSONS || []).map(l => [l.id, l.topic]));
 const hms = t => { const m = /(\d+):(\d\d):(\d\d)/.exec(t); return m ? +m[1] * 3600 + +m[2] * 60 + +m[3] : t; };
 
-const noOverflow = p => p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1);
+const noOverflow = p => p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) <= document.documentElement.clientWidth + 1);
 const confirmOk = async p => { await p.waitForSelector('#modal [data-m="ok"], dialog[open] [data-v="yes"], .ers-dlg[open] [data-v="yes"]', { state: 'visible' }); await p.click('#modal [data-m="ok"], dialog[open] [data-v="yes"], .ers-dlg[open] [data-v="yes"]'); };
 const clockSec = async p => { const t = (await p.textContent('#pr-clock')).trim(); const m = /^(\d+):(\d\d)$/.exec(t); return m ? +m[1] * 60 + +m[2] : t; };
 const setState = (p, key, fn) => p.evaluate(({ key, fn }) => { const s = JSON.parse(localStorage.getItem(key) || 'null'); const out = (new Function('s', 'return (' + fn + ')(s)'))(s); localStorage.setItem(key, JSON.stringify(out)); }, { key, fn: fn.toString() });
@@ -111,7 +111,7 @@ try {
     ok(st.result === totM && (await p.textContent('.pr-total .countdown')).includes(totM + ' / 100'), `magyar eredmény: ${st.result} pont, egyezik a beírt pontok összegével`);
     const topics = new Set(S0.I.concat([S0.II[1]]).map(t => t.topic)).size;
     ok(await p.$$eval('.pr-bars', l => l[0].querySelectorAll('.pr-bar').length) === 3 && await p.$$eval('.pr-bars', l => l[1].querySelectorAll('.pr-bar').length) === topics, `magyar eredmény: 3 vizsgarész-sáv és ${topics} témakörsáv`);
-    ok(await p.$$eval('.pr-weak li', l => l.length) === S0.I.filter((t, i) => i % 2).length, 'magyar eredmény: a 60% alatti feladatok az „Ezeket ismételd át” listában');
+    ok(await p.$$eval('.pr-weak a[href^="#/erettsegi/"]', l => new Set(l.map(a => a.getAttribute('href'))).size) === S0.I.filter((t, i) => i % 2).length && await p.$$eval('.pr-weak li>a:first-child[href^="#/tananyag/"]', l => new Set(l.map(a => a.getAttribute('href'))).size === l.length), 'magyar eredmény: minden 60% alatti feladat az „Ezeket ismételd át” listában, leckénként összevonva');
     ok(await noOverflow(p), 'magyar eredmény: nincs vízszintes görgetés');
     await p.goto(base + 'magyar/index.html#/proba'); await p.waitForSelector('.pr-sets');
     ok((await p.textContent('.pr-sets')).includes('Eredmény: ' + totM + '/100'), 'magyar lista: az eredmény a feladatsor mellett');
@@ -181,7 +181,7 @@ try {
     ok(bars[0].length === 2 && bars[0][0].includes(sI + ' / 51') && bars[0][1].includes('/ 64'), `matek eredmény: részsávok (I. ${sI}/51, II. …/64)`);
     ok(bars[1].length === tops, `matek eredmény: ${tops} témakörsáv`);
     const weakN = counted.filter((c, i) => i === counted.length - 1 || val(c, i) < c.pts * 0.6).length;
-    ok(await p.$$eval('.pr-weak li', l => l.length) === weakN && await p.$$eval('.pr-weak li a[href^="#/tananyag/"]', l => l.length) === weakN, `matek eredmény: ${weakN} gyenge részfeladat leckelinkkel`);
+    ok(await p.$$eval('.pr-weak a[href^="#/erettsegi?x="]', l => l.length) === weakN && await p.$$eval('.pr-weak li', l => l.every(x => x.querySelectorAll('a[href^="#/tananyag/"]').length === 1) && new Set(l.map(x => x.querySelector('a').getAttribute('href'))).size === l.length), `matek eredmény: ${weakN} gyenge részfeladat, leckénként egy sorban, leckelinkkel`);
     ok(!/jeles|elégséges/.test(await p.textContent('#app')) && /115 \+ 35 = 150/.test(await p.textContent('#app')), 'matek eredmény: jegysáv nincs (nincs rá forrás), a 115 + 35 pont tájékoztató ott van');
     ok(await noOverflow(p), 'matek eredmény: nincs vízszintes görgetés');
     await p.goto(base + 'matek/index.html#/proba'); await p.waitForSelector('.pr-sets');
@@ -191,7 +191,7 @@ try {
     const cl = counted[counted.length - 1]; await fill(p, '#prx-' + cl.k, cl.pts);
     await p.click('[data-act="pr-res"]'); await p.waitForSelector('.pr-total');
     ok((await getState(p, 'emm.proba'))[xid].result === sumX + cl.pts, 'matek: „Pontok javítása” után a pótolt pont is beszámít, megerősítés nélkül');
-    await p.goto(base + 'matek/index.html#/haladas'); await p.waitForSelector('[data-act="export-code"]');
+    await p.goto(base + 'matek/index.html#/haladas'); await p.click('details:has([data-act="export-code"])>summary'); await p.waitForSelector('[data-act="export-code"]');
     await p.click('[data-act="export-code"]');
     ok(JSON.parse(await p.$eval('#export-text', e => e.value)).data.proba[xid].result === sumX + cl.pts, 'matek: a mentési kód tartalmazza a próbaérettségit');
     await p.goto(base + 'matek/index.html#/erettsegi'); await p.waitForSelector('.xpapers');

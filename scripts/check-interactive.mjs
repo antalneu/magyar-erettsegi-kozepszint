@@ -108,7 +108,7 @@ async function ladderCase(b, base, W, name, url, prep) {
         ok(await p.evaluate(() => document.activeElement && /-h4$/.test(document.activeElement.id || '')), 'a fókusz a teljes megoldás címén');
       }
     }
-    const ov = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    const ov = await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - document.documentElement.clientWidth);
     ok(ov <= 1, 'nincs vízszintes túlcsordulás (' + ov + ' px)');
     const small = await lad.evaluate(x => [...x.querySelectorAll('button')].filter(e => !e.hidden && e.offsetParent).map(e => e.getBoundingClientRect()).filter(r => r.height < 44 || r.width < 44).length);
     ok(small === 0, 'minden látható gomb legalább 44 px');
@@ -151,7 +151,7 @@ async function mondat(b, base, W) {
   await act('check'); ok(/nincs tárgy/.test(await p.textContent('.me-fb')), '„nincs tárgy” jelölés nélkül elfogadva');
   // m4: csoport (csendes volt)
   await act('next'); await press('csendes'); await act('check'); ok(/Még 1 szó hiányzik \(egy mondatrész több szóból is állhat\)/.test(await p.textContent('.me-fb')), 'többszavas mondatrész jelzése');
-  const ov = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); ok(!ov, 'nincs vízszintes túlcsordulás');
+  const ov = await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) > innerWidth); ok(!ov, 'nincs vízszintes túlcsordulás');
   await p.evaluate(() => Promise.all(document.getAnimations().map(an => an.finished.catch(() => null)))); // a beúszó animáció alatt a méret átmenetileg kisebb
   const small = await p.evaluate(() => [...document.querySelectorAll('#main .me button')].filter(x => x.offsetParent && x.getBoundingClientRect().height < 44).map(x => x.textContent)); ok(!small.length, 'gombok ≥44 px ' + small.join(','));
   // a végére: m1 újra, és teljes ágrajz képernyőkép
@@ -181,7 +181,7 @@ async function probald(b, base, W) {
   await p.goto(base + `matek/index.html#/lecke/hasonlosag/szemleltetes`); await p.waitForTimeout(400);
   const fig = p.locator('figure.viz:has(.viz-try)').first(); await fig.locator('input[type=range]').first().focus(); await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight');
   await fig.locator('[data-try=check]').focus(); await p.keyboard.press('Space'); ok(/^Sikerült/.test(await fig.locator('.viz-try-fb').textContent()), 'billentyűzettel (nyíl + Szóköz) is megoldható');
-  ok(!(await p.evaluate(() => document.documentElement.scrollWidth > innerWidth)), 'nincs vízszintes túlcsordulás');
+  ok(!(await p.evaluate(() => (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) > innerWidth)), 'nincs vízszintes túlcsordulás');
   ok(!errs.length, 'JS-hiba: ' + errs.join(' | '));
   await ctx.close(); return n; }
 }
@@ -196,7 +196,7 @@ async function okok(b, base, W) {
     if (!has) continue;
     /* egyetlen ok–okozat ábra: a lánc és a hosszú távú lista elemszáma egyezik a (felolvasott) ábrafelirattal, minden sorban ok és következmény */
     const r = await p.evaluate(() => { const sec = document.getElementById('sec-tananyag'), fs = sec.querySelectorAll('.cx'), f = fs[0], cap = f.querySelector('figcaption'), m = cap ? cap.textContent.match(/(\d+) ok\D+(\d+) hosszabb/) : null, rows = [...f.querySelectorAll('.cx-chain > li')];
-      return { n: fs.length, vis: !!f.offsetParent, cap: !!cap, wantOk: m ? +m[1] : -1, wantKv: m ? +m[2] : -1, ok: rows.length, kv: f.querySelectorAll('.cx-long > li').length, full: rows.every(li => (li.querySelector('.cx-ok') || {}).textContent && (li.querySelector('.cx-ef') || {}).textContent), ov: document.documentElement.scrollWidth > innerWidth }; });
+      return { n: fs.length, vis: !!f.offsetParent, cap: !!cap, wantOk: m ? +m[1] : -1, wantKv: m ? +m[2] : -1, ok: rows.length, kv: f.querySelectorAll('.cx-long > li').length, full: rows.every(li => (li.querySelector('.cx-ok') || {}).textContent && (li.querySelector('.cx-ef') || {}).textContent), ov: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) > innerWidth }; });
     ok(r.n === 1 && r.vis && r.cap, `ok-okozat (${W} px) ${id}: nem pontosan egy látható, feliratos ábra (${r.n})`);
     ok(r.ok === r.wantOk && r.kv === r.wantKv, `ok-okozat (${W} px) ${id}: az elemek száma eltér a felirattól (${r.ok}/${r.wantOk}, ${r.kv}/${r.wantKv})`);
     ok(r.full, `ok-okozat (${W} px) ${id}: van sor ok vagy következmény nélkül`); ok(!r.ov, `ok-okozat (${W} px) ${id}: túlcsordulás`);

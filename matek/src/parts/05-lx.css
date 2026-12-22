@@ -7,7 +7,7 @@
 .lesson-h1{margin:0 0 .35em}
 .lx-meta{margin:8px 0 0;font-size:.875rem;color:var(--lx-ink3)}
 .lx-main{min-width:0}
-.lxc{position:relative;margin:48px 0 0;padding:20px 0 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--top,56px) + 56px)}
+.lxc{position:relative;margin:48px 0 0;padding:20px 0 0;border-top:1px solid var(--line);scroll-margin-top:40px}
 .lxc:focus{outline:none}
 .lxc>h2{font-size:1.375rem;font-weight:500;line-height:1.25;margin:0 0 16px}
 .ers-ch-one .lxc{margin-top:16px}
@@ -32,27 +32,7 @@
 .lx-ck{opacity:0;color:var(--ink)}
 .lx-ml a.seen .lx-ck{opacity:1}
 /* margójegyzet */
-.mg{margin:0 0 18px;padding:0 0 0 14px;border-left:1px solid var(--line-2,var(--line-strong));font-size:.875rem;line-height:1.5;color:var(--lx-ink2)}
-.mg p+p{margin-top:.5em}
 .lx-pre{font-size:.875rem}
-@media (min-width:1180px){
-  .lx{display:grid;grid-template-columns:208px 640px 232px;column-gap:48px;max-width:none;justify-content:center;align-items:start}
-  .lx-head{grid-column:2}
-  .lx-map{grid-column:1;grid-row:1/span 2;top:calc(var(--top,56px) + 24px);margin:0;border:0;background:none}
-  .lx-mt{display:none}
-  .lx-ml{display:block;padding:0}
-  .lx-ml a{min-height:36px;font-size:.875rem}
-  .lx-main{grid-column:2/span 2}
-  .lx-main>.ers-chbar,.lx-end{max-width:640px}
-  .lxc{display:grid;grid-template-columns:640px 232px;column-gap:40px;align-items:start}
-  .lxc{border-top:0;padding-top:0}
-  .lxc>h2{border-top:1px solid var(--line);padding-top:20px}
-  .lxc>*{grid-column:1}
-  .lxc>.mg{grid-column:2;grid-row:2/span 4;margin:0}
-}
-@media (min-width:860px) and (max-width:1179px){
-  .lx{max-width:640px}
-}
 /* Lényeg */
 .lx-lede{font-size:1.0625rem;line-height:1.6;margin:0 0 14px}
 .lx-lede strong{font-weight:500}
@@ -121,19 +101,10 @@
 .lx-warn .fix{display:block;color:var(--lx-ink2);font-size:1.0625rem}
 /* Ellenőrizd magad */
 .lx-help{font-size:.875rem;color:var(--lx-ink2);margin:0 0 12px}
-.lx-rcl{margin:0;padding-left:1.4em;display:block}
-.lx-rcl>li{padding:12px 0;border-bottom:1px solid var(--line)}
-.lx-rc-q{margin:0 0 8px}
-.lx-rc-b{margin:10px 0 0;padding:10px 0 0 14px;border-left:1px solid var(--line-2,var(--line-strong))}
-.lx-rc-a{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.lx-rc-st{display:block;font-size:.875rem;color:var(--lx-ink3);margin-top:6px}
-.lx-rc-st:empty{display:none}
 .lx-run{margin:18px 0 0}
 .plad{margin:10px 0 0}
 .ers-lad>.ers-sub:empty{display:none}
 /* lecke vége */
-.lx-end{margin:48px 0 0;padding:16px 0 0;border-top:1px solid var(--ink);display:grid;gap:12px}
-.lx-end select{min-height:44px}
 /* listasorok kulcs nélkül */
 .row:not(:has(.row-k)){grid-template-columns:minmax(0,1fr) auto}
 /* kezdőlap és témakörlista */
@@ -156,14 +127,16 @@
 .home-plan{margin:16px 0 0}
 .home-prog{margin:40px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--lx-ink2,var(--muted));font-size:.875rem}
 .list h2{font-size:1.0625rem;font-weight:500}
-.list{max-width:760px;gap:32px}
+.list{gap:32px}
 .tl-sec{display:grid;gap:8px}
+.tl-sec h2{font-size:1.375rem}
 .tl-n{font-size:.875rem;color:var(--muted)}
 @media print{.lx-map,.ers-chbar,.ers-chn{display:none!important}.lx{display:block}}
-footer.site{max-width:1240px;width:100%;margin:56px auto 0;padding:20px max(var(--margin,16px),env(safe-area-inset-left,0px)) calc(5rem + env(safe-area-inset-bottom,0px));font-size:.875rem;color:var(--muted);border-top:1px solid var(--line)}
+footer.site{max-width:calc(880px + 2*var(--margin,16px));width:100%;margin:56px auto 0;padding:20px max(var(--margin,16px),env(safe-area-inset-left,0px)) calc(5rem + env(safe-area-inset-bottom,0px));font-size:.875rem;color:var(--muted);border-top:1px solid var(--line)}
 @media (min-width:900px){footer.site{padding-bottom:32px}}
 .lxc>h2+h3{margin-top:0}
 .list .row,.lxc .row{grid-template-columns:3rem minmax(0,1fr) auto}.list .row:not(:has(.row-k)),.lxc .row:not(:has(.row-k)){grid-template-columns:minmax(0,1fr) auto}
+@media (max-width:560px){.list .row,.lxc .row{grid-template-columns:minmax(0,1fr) auto}}
 /* kiemelések (a töri és a magyar közös rendszere): összecsukott „Kiemelések” sor a lecke elején */
 :root{--hl-ev:rgba(252,76,2,.17);--hl-nv:rgba(18,128,168,.17);--hl-fo:rgba(146,84,186,.17);--hl-km:rgba(255,193,7,.5);--hl-ev-b:rgba(252,76,2,.6);--hl-nv-b:rgba(18,128,168,.65);--hl-fo-b:rgba(146,84,186,.6);--hl-km-b:rgba(214,158,0,.85)}
 :root[data-theme="dark"]{--hl-ev:rgba(255,122,64,.26);--hl-nv:rgba(110,205,235,.22);--hl-fo:rgba(206,160,236,.24);--hl-km:rgba(255,200,60,.36);--hl-ev-b:rgba(255,122,64,.75);--hl-nv-b:rgba(110,205,235,.75);--hl-fo-b:rgba(206,160,236,.75);--hl-km-b:rgba(255,200,60,.85)}
@@ -177,7 +150,7 @@ footer.site{max-width:1240px;width:100%;margin:56px auto 0;padding:20px max(var(
 .hlo-km .hl.hl-km{background-image:none}
 .mathblock.hl.hl-ev{background-color:var(--hl-ev);padding:.6rem .95rem}
 .hlo-ev .mathblock.hl.hl-ev{background-color:var(--math-bg)}
-.hl-skim .hlx :where(p,li,dd,dt,td,blockquote,div,span){color:color-mix(in srgb,var(--ink) 36%,transparent)}
+.hl-skim .hlx :where(p,li,dd,dt,td,blockquote,div,span){color:color-mix(in srgb,var(--ink) 64%,transparent)}
 .hl-skim .hlx .hl,.hl-skim .hlx .hl *{color:var(--ink)}
 .hl-skim .hlx .katex,.hl-skim .hlx .katex *{color:inherit}
 .hl-skim.hlo-ev .hlx .hl-ev,.hl-skim.hlo-nv .hlx .hl-nv,.hl-skim.hlo-fo .hlx .hl-fo,.hl-skim.hlo-km .hlx .hl-km{color:inherit}
@@ -206,3 +179,17 @@ footer.site{max-width:1240px;width:100%;margin:56px auto 0;padding:20px max(var(
 @media (max-width:480px){.hl-ts .hl-n{display:none}.hl-ts .hl-t{gap:6px;padding:0 10px}}
 @media (prefers-reduced-motion:reduce){.hl,.hl-t{transition:none}}
 @media print{.hl-dd{display:none!important}}
+.filters select,.xq-row input{min-height:44px}
+.sform{display:grid;gap:8px;max-width:640px}
+.sform label,.stform label{font-size:.875rem;color:var(--muted)}
+.stform{display:flex;flex-wrap:wrap;align-items:end;gap:12px 16px;margin:16px 0 0}
+.stform label{display:grid;gap:6px;min-width:0}
+.stform select{max-width:100%;min-height:44px}
+#app{min-height:100vh}
+.filters>*,.filters select,.filters input,.import-row,.import-row input,select{max-width:100%;min-width:0}
+.filters label{grid-template-columns:minmax(0,1fr)}
+.memo{white-space:normal;max-width:100%}
+.reqtable td a{display:inline-block;padding:3px 0}
+.h-small a{display:inline-flex;align-items:center;min-height:44px}
+.lead .linkbtn{min-height:44px}
+.onecol{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
