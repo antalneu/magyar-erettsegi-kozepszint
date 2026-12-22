@@ -8,7 +8,7 @@ window.LESSONS.push(
   id: "halmazok", topic: "t1", title: "Halmazok és halmazműveletek",
   blurb: "Megadási módok, részhalmaz, komplementer, unió, metszet, különbség, de Morgan-azonosságok és a logikai szita.",
   reqs: ["1.1-K1","1.1-K2","1.1.1-K1","1.1.1-K2","1.1.1-E1","1.1.2-K1","1.1.2-K2"],
-  goal: R`<p>Az érettségin a halmazok szinte mindig egy szöveges feladat „csontvázaként” jelennek meg: hányan járnak angolra is és németre is, hány szám osztható 3-mal vagy 5-tel. Neked azt kell tudnod, hogyan adsz meg egy halmazt, mit jelent a részhalmaz és a komplementer, hogyan számolsz unióval, metszettel, különbséggel, és hogyan számolod meg két-három halmaz elemeit a <strong>logikai szitával</strong>.</p><p>Emelt szinten ehhez jön a <strong>de Morgan-azonosságok</strong> ismerete és használata, és a feladatok több ötletet kívánnak (például három halmazos szita hiányzó adatokkal).</p>`,
+  goal: R`<p>Tudnod kell, hogyan adsz meg egy halmazt, mit jelent a részhalmaz és a komplementer, hogyan számolsz unióval, metszettel, különbséggel, és hogyan számolod meg két-három halmaz elemeit a <strong>logikai szitával</strong>.</p><p>Emelt szinten ehhez jön a <strong>de Morgan-azonosságok</strong> ismerete és használata, és a feladatok több ötletet kívánnak (például három halmazos szita hiányzó adatokkal).</p>`,
   concepts: [
     ["Halmaz, elem", R`A halmaz alapfogalom: nem definiáljuk, csak azt kötjük ki, hogy minden dologról egyértelműen eldönthető legyen, beletartozik-e. Jelölés: $a \in A$ („$a$ eleme $A$-nak”), $b \notin A$ („$b$ nem eleme”).`],
     ["Megadási módok", R`<strong>Felsorolással:</strong> $A=\{2;4;6\}$. <strong>Tulajdonsággal:</strong> $A=\{x \in \mathbb{N} \mid x \text{ páros és } x<7,\ x\neq 0\}$. <strong>Ábrával:</strong> Venn-diagram, számegyenes, koordináta-rendszer.`],
@@ -20,12 +20,7 @@ window.LESSONS.push(
     ["de Morgan-azonosságok (emelt)", R`$\overline{A\cup B}=\overline{A}\cap\overline{B}$ és $\overline{A\cap B}=\overline{A}\cup\overline{B}$. Szavakkal: „nem igaz, hogy valamelyikben benne van” ugyanaz, mint „egyikben sincs benne”.`],
     ["Logikai szita", R`Két halmazra: $|A\cup B|=|A|+|B|-|A\cap B|$. Háromra: $|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$.`]
   ],
-  method: R`<p><strong>Mutatok egy biztos módszert a „hányan…” típusú halmazos szöveges feladatokra:</strong></p><ol>
-<li>Nevezd meg a halmazokat betűvel, és írd le, mi az alaphalmaz (pl. „az osztály tanulói”).</li>
-<li>Rajzolj Venn-diagramot (két vagy három egymásba érő kör egy téglalapban).</li>
-<li><strong>Mindig belülről kifelé töltsd ki:</strong> előbb a közös rész (metszet), aztán a csak két halmazban lévő részek, végül a „csak egyben” részek, legvégül a körökön kívüli rész.</li>
-<li>Ha egy tartomány ismeretlen, jelöld $x$-szel, és írj fel egyenletet az ismert összegekből.</li>
-<li>A végén add össze az összes tartományt – ki kell jönnie az alaphalmaz elemszámának.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Két halmaz szitával",
       q: R`Egy 32 fős osztályban 18-an járnak úszni, 14-en kosarazni, és 5-en egyiket sem csinálják. Hányan űzik mindkét sportot?`,
@@ -35,7 +30,7 @@ window.LESSONS.push(
         R`Ebből $|U\cap K|=18+14-27=5$.`,
         R`Ellenőrzés Venn-diagrammal: csak úszik $13$, csak kosarazik $9$, mindkettő $5$, egyik sem $5$: $13+9+5+5=32$. ✓`],
       ans: R`5 tanuló űzi mindkét sportot.` },
-    { lvl: "alap", title: "Halmazműveletek intervallumokkal",
+    { extra: true, lvl: "alap", title: "Halmazműveletek intervallumokkal",
       q: R`Legyen az alaphalmaz $\mathbb{R}$, $A=[-2;3[$, $B=]1;5]$. Add meg: $A\cap B$, $A\cup B$, $A\setminus B$, $\overline{A}$.`,
       steps: [R`Ábrázold a két intervallumot egy számegyenesen egymás fölött – így látod a közös részt.`,
         R`$A\cap B$: ahol mindkettő „be van satírozva”: $]1;3[$ (az 1 $B$-ből, a 3 $A$-ból hiányzik).`,
@@ -43,14 +38,6 @@ window.LESSONS.push(
         R`$A\setminus B$: $A$-nak az a része, ami nincs $B$-ben: $[-2;1]$ (az 1 benne van, mert $1\notin B$).`,
         R`$\overline{A}=]-\infty;-2[\ \cup\ [3;\infty[$.`],
       ans: R`$A\cap B=]1;3[$, $A\cup B=[-2;5]$, $A\setminus B=[-2;1]$, $\overline{A}=]-\infty;-2[\cup[3;\infty[$.` },
-    { lvl: "alap", title: "Ponthalmazok metszete a síkon",
-      q: R`Ábrázold a koordináta-rendszerben az $A=\{(x;y)\mid -1\le x\le 2\}$ és a $B=\{(x;y)\mid y> 1\}$ halmazt, majd az $A\cap B$ és az $A\setminus B$ halmazt!`,
-      steps: [R`$A$: az $x=-1$ és $x=2$ függőleges egyenesek közötti sáv, a két határegyenessel együtt (folytonos vonal).`,
-        R`$B$: az $y=1$ vízszintes egyenes feletti nyílt félsík; maga az egyenes nem tartozik hozzá (szaggatott vonal).`,
-        R`$A\cap B$: a sávnak az $y=1$ feletti része. Ez egy felfelé végtelen „félsáv”: a két függőleges határ hozzátartozik, az alsó határ nem.`,
-        R`$A\setminus B$: a sáv azon pontjai, amelyek nincsenek $B$-ben, vagyis ahol $y\le1$. Itt az $y=1$ határvonal <em>hozzátartozik</em> a halmazhoz.`,
-        R`Ellenőrzés próbapontokkal: $(0;3)\in A\cap B$, mert $-1\le0\le2$ és $3>1$; $(0;1)\in A\setminus B$, mert $1>1$ hamis; $(3;3)\notin A$.`],
-      ans: R`$A\cap B=\{(x;y)\mid -1\le x\le2 \text{ és } y>1\}$, $A\setminus B=\{(x;y)\mid -1\le x\le2 \text{ és } y\le1\}$.` },
     { lvl: "emelt", title: "Három halmaz, hiányos adatok",
       q: R`Az 1-től 300-ig terjedő egész számok közül hány nem osztható sem 2-vel, sem 3-mal, sem 5-tel?`,
       steps: [R`Legyen $A_2, A_3, A_5$ a 2-vel, 3-mal, 5-tel osztható számok halmaza. A kérdés: $\left|\overline{A_2\cup A_3\cup A_5}\right|$ – ez de Morgan szerint épp $\left|\overline{A_2}\cap\overline{A_3}\cap\overline{A_5}\right|$.`,
@@ -68,7 +55,7 @@ window.LESSONS.push(
     R`Komplementert képzel alaphalmaz megnevezése nélkül.`,
     R`A $\subseteq$ és a $\in$ összekeverése: $\{2\}\subseteq\{1;2\}$, de $2\in\{1;2\}$.`
   ],
-  check: R`<p>Venn-diagramnál add össze az összes tartomány számát: ki kell jönnie az alaphalmaz elemszámának. Intervallumoknál rajzolj számegyenest, és nézz meg egy-egy próbaszámot minden darabban (pl. benne van-e a $2$ az $A\cap B$-ben?).</p>`,
+  check: R`<p>Intervallumoknál rajzolj számegyenest, és nézz meg egy-egy próbaszámot minden darabban (pl. benne van-e a $2$ az $A\cap B$-ben?).</p>`,
   practice: [
     { lvl: 1, q: R`Legyen $H=\{1;2;\dots;10\}$, $A=\{\text{páros számok}\}$, $B=\{\text{prímszámok}\}$. Sorold fel: $A\cap B$, $A\cup B$, $B\setminus A$, $\overline{A\cup B}$.`,
       hints: [R`Írd fel mindkét halmazt elemenként: $A=\{2;4;6;8;10\}$, $B=\{2;3;5;7\}$.`, R`A komplementert a $H$-hoz képest képezd.`],
@@ -86,7 +73,7 @@ window.LESSONS.push(
       hints: [R`Ha $x$-szel jelölöd a „pontosan kettő” tartományok összegét, a páronkénti metszetek összege $x+3\cdot10$, mert a hármas metszet mindhárom páros metszetben benne van.`, R`$\sum|A\cap B|=35+30=65$.`],
       sol: R`A páros metszetek összege: a pontosan kettőt szeretők mindegyike egy páros metszetben van, a mindhármat szeretők háromban: $35+3\cdot10=65$. Szita: $|M\cup F\cup K|=60+50+45-65+10=100$. Tehát mindenki szeret legalább egyet, egyiket sem szereti $0$ diák. Ellenőrzés: pontosan egyet szeretők száma $100-35-10=55$, és $55+2\cdot35+3\cdot10=155=60+50+45$. ✓` }
   ],
-  summary: R`<ul><li>Halmazt felsorolással, tulajdonsággal vagy ábrával adhatsz meg.</li><li>$A\subseteq B$: $A$ minden eleme $B$-ben is benne van; $\emptyset$ minden halmaz részhalmaza.</li><li>Komplementer csak alaphalmazhoz képest értelmes.</li><li>de Morgan: a komplementer „megfordítja” az uniót és a metszetet.</li><li>Szita: összeadod az egyeseket, levonod a párosokat, visszaadod a hármast.</li><li>Venn-diagramot mindig belülről kifelé tölts ki.</li></ul>`,
+  summary: R`<ul><li>Halmazt felsorolással, tulajdonsággal vagy ábrával adhatsz meg.</li><li>Komplementer csak alaphalmazhoz képest értelmes.</li><li>de Morgan: a komplementer „megfordítja” az uniót és a metszetet.</li><li>Szita: összeadod az egyeseket, levonod a párosokat, visszaadod a hármast.</li></ul>`,
   cards: [
     [R`Logikai szita két halmazra`, R`$|A\cup B|=|A|+|B|-|A\cap B|$`],
     [R`Logikai szita három halmazra`, R`$|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$`],
@@ -106,18 +93,14 @@ window.LESSONS.push(
   id: "szamossag", topic: "t1", title: "Számosság",
   blurb: "Véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazok; bizonyítás kölcsönösen egyértelmű megfeleltetéssel.",
   reqs: ["1.1.2-E1","1.1.2-E2","1.1.2-E3"],
-  goal: R`<p>Ez tiszta emelt szintű anyag. Tudnod kell <strong>példát mondani</strong> véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra, <strong>pontosan kimondani</strong> a megszámlálhatóan végtelen halmaz definícióját, és <strong>egyszerű esetekben bizonyítani</strong>, hogy egy halmaz megszámlálhatóan végtelen. A szóbelin a 2. tétel („Racionális és irracionális számok… Halmazok számossága”) része.</p>`,
+  goal: R`<p>Ez tiszta emelt szintű anyag. Tudnod kell <strong>példát mondani</strong> véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra, <strong>pontosan kimondani</strong> a megszámlálhatóan végtelen halmaz definícióját, és <strong>egyszerű esetekben bizonyítani</strong>, hogy egy halmaz megszámlálhatóan végtelen.</p>`,
   concepts: [
     ["Kölcsönösen egyértelmű megfeleltetés (bijekció)", R`Két halmaz elemeit úgy párosítjuk, hogy mindkét halmaz minden eleméhez pontosan egy pár tartozzon. Ha van ilyen párosítás, a két halmaz <strong>egyenlő számosságú</strong>.`],
-    ["Megszámlálhatóan végtelen halmaz – definíció", R`Egy halmaz megszámlálhatóan végtelen, ha elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egész számoknak ($\mathbb{N}^+$). Szemléletesen: az elemeket sorba lehet rendezni (első, második, harmadik, …) úgy, hogy egy se maradjon ki.`],
+    ["Megszámlálhatóan végtelen halmaz – definíció", R`Egy halmaz megszámlálhatóan végtelen, ha elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egész számoknak ($\mathbb{N}^+$).`],
     ["Nem megszámlálhatóan végtelen", R`Végtelen halmaz, amely nem megszámlálható. Példa: a valós számok halmaza $\mathbb{R}$, vagy akár a $]0;1[$ intervallum (Cantor átlós eljárása mutatja meg).`],
     ["Példák", R`Véges: $\{x\in\mathbb{Z}\mid x^2<10\}$ (7 elem). Megszámlálhatóan végtelen: $\mathbb{N}$, $\mathbb{Z}$, a páros számok, $\mathbb{Q}$. Nem megszámlálható: $\mathbb{R}$, az irracionális számok halmaza.`]
   ],
-  method: R`<p><strong>Így bizonyítod, hogy egy halmaz megszámlálhatóan végtelen:</strong></p><ol>
-<li>Mutasd meg, hogy végtelen (pl. nincs legnagyobb eleme, vagy tartalmaz egy ismert végtelen halmazt).</li>
-<li>Adj meg egy <em>sorba rendezést</em> vagy képletet, amely minden pozitív egészhez egy elemet rendel: $1\mapsto\dots,\ 2\mapsto\dots$</li>
-<li>Indokold, hogy különböző sorszámokhoz különböző elem tartozik (nincs ismétlés).</li>
-<li>Indokold, hogy minden elem sorra kerül valahányadikként (nincs kihagyás).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "A páros pozitív egészek",
       q: R`Bizonyítsd, hogy a pozitív páros számok halmaza megszámlálhatóan végtelen.`,
@@ -149,7 +132,7 @@ window.LESSONS.push(
       hints: [R`Írd fel $A$ elemeit $a_1,a_2,\dots$, $B$ elemeit $b_1,b_2,\dots$ sorozatként.`, R`„Fésüld össze” a két sorozatot, ahogy $\mathbb{Z}$-nél tettük.`],
       sol: R`Legyen $A=\{a_1,a_2,\dots\}$, $B=\{b_1,b_2,\dots\}$ egy-egy sorba rendezés. Rendezzük $A\cup B$-t így: $a_1,b_1,a_2,b_2,\dots$ Az $a_k$ a $(2k-1)$-edik, a $b_k$ a $2k$-adik helyre kerül. Mivel a halmazok diszjunktak és a felsorolások ismétlés nélküliek, minden elem pontosan egyszer szerepel. $A\cup B$ végtelen, mert tartalmazza $A$-t. Tehát megszámlálhatóan végtelen.` }
   ],
-  summary: R`<ul><li>Két halmaz egyenlő számosságú, ha van köztük kölcsönösen egyértelmű megfeleltetés.</li><li>Megszámlálhatóan végtelen = kölcsönösen egyértelműen megfeleltethető $\mathbb{N}^+$-nak, azaz sorba rendezhető.</li><li>$\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ megszámlálható; $\mathbb{R}$ nem.</li><li>Bizonyításnál: adj sorrendet, és mutasd meg, hogy nincs ismétlés és nincs kihagyás.</li></ul>`,
+  summary: R`<ul><li>Emelt szintű anyag: a megszámlálhatóan végtelen halmaz definícióját pontosan, a „kölcsönösen egyértelmű” kitétellel együtt kell kimondanod.</li><li>A bizonyítás váza mindig ugyanaz: sorrend, nincs ismétlés, nincs kihagyás.</li><li>$\mathbb{R}$ nem megszámlálható voltát Cantor átlós eljárása mutatja meg, indirekt úton.</li></ul>`,
   cards: [
     [R`Megszámlálhatóan végtelen halmaz`, R`Elemei kölcsönösen egyértelműen megfeleltethetők a pozitív egészeknek (sorba rendezhetők).`],
     [R`$\mathbb{Z}$ sorba rendezése`, R`$0,1,-1,2,-2,3,-3,\dots$`],
@@ -167,7 +150,7 @@ window.LESSONS.push(
   id: "logika", topic: "t1", title: "Matematikai logika",
   blurb: "Tagadás, „és”, „vagy”, „kizáró vagy”, „ha… akkor”, „akkor és csak akkor”, „minden” és „van olyan”.",
   reqs: ["1.2-K1","1.2-K2","1.2-K3","1.2-K4","1.2-K5"],
-  goal: R`<p>Az érettségin a logika rendszerint igaz–hamis kérdésekben és állítások tagadásában jelenik meg, de minden feladat szövegének pontos értelmezéséhez kell. Tudnod kell <strong>egyszerű matematikai szövegeket értelmezni</strong>, állítást <strong>tagadni</strong>, a <strong>logikai műveletek</strong> igazságértékét megállapítani és összekapcsolni őket a halmazműveletekkel, valamint helyesen használni a „minden” és a „van olyan” kifejezéseket.</p>`,
+  goal: R`<p>Tudnod kell <strong>egyszerű matematikai szövegeket értelmezni</strong>, állítást <strong>tagadni</strong>, a <strong>logikai műveletek</strong> igazságértékét megállapítani és összekapcsolni őket a halmazműveletekkel, valamint helyesen használni a „minden” és a „van olyan” kifejezéseket.</p>`,
   concepts: [
     ["Állítás (kijelentés)", R`Olyan kijelentő mondat, amelyről egyértelműen eldönthető, hogy igaz vagy hamis. „$7$ prímszám” állítás (igaz). „$x>3$” önmagában nem állítás, mert $x$-től függ (ez nyitott mondat).`],
     ["Tagadás (negáció)", R`$\neg A$ pontosan akkor igaz, ha $A$ hamis. Halmazokkal: a komplementer.`],
@@ -176,20 +159,15 @@ window.LESSONS.push(
     ["Kizáró vagy", R`Pontosan az egyik igaz. Halmazokkal: $(A\setminus B)\cup(B\setminus A)$ (szimmetrikus differencia).`],
     ["Implikáció („ha … akkor …”)", R`$A\Rightarrow B$ csak akkor hamis, ha $A$ igaz és $B$ hamis. Ha a feltétel hamis, az implikáció igaz! Halmazokkal: $A\Rightarrow B$ mindig igaz pontosan akkor, ha $A\subseteq B$.`],
     ["Ekvivalencia („akkor és csak akkor”)", R`$A\Leftrightarrow B$ akkor igaz, ha $A$ és $B$ igazságértéke megegyezik.`],
-    ["Kvantorok", R`„Minden” ($\forall$) és „van olyan” ($\exists$). Tagadásuk: $\neg(\forall x: P(x))\equiv \exists x: \neg P(x)$, és $\neg(\exists x: P(x))\equiv\forall x:\neg P(x)$.`]
-  ],
-  method: R`<p><strong>Állítás tagadása lépésről lépésre:</strong></p><ol>
-<li>Keresd meg a „gerincet”: van-e benne „minden” / „van olyan”, „és” / „vagy”, „ha … akkor”.</li>
-<li>„Minden” helyett „van olyan … , amelyre nem”, „van olyan” helyett „egyik sem” / „minden … nem”.</li>
-<li>„És” tagadása: „nem … vagy nem …”; „vagy” tagadása: „nem … és nem …” (de Morgan!).</li>
-<li>„Ha $A$, akkor $B$” tagadása: „$A$ és nem $B$”.</li>
-<li>Ellenőrzés: az eredeti és a tagadott állítás közül <em>pontosan egy</em> igaz minden esetben.</li></ol>
-<p>Igazságtáblázat ($i$ = igaz, $h$ = hamis):</p>
+    ["Kvantorok", R`„Minden” ($\forall$) és „van olyan” ($\exists$). Tagadásuk: $\neg(\forall x: P(x))\equiv \exists x: \neg P(x)$, és $\neg(\exists x: P(x))\equiv\forall x:\neg P(x)$.`],
+    [R`Igazságtáblázat`, R`<p>$i$ = igaz, $h$ = hamis.</p>
 <div class="tablewrap"><table><thead><tr><th>$A$</th><th>$B$</th><th>$A\wedge B$</th><th>$A\vee B$</th><th>kizáró vagy</th><th>$A\Rightarrow B$</th><th>$A\Leftrightarrow B$</th></tr></thead><tbody>
 <tr><td>i</td><td>i</td><td>i</td><td>i</td><td>h</td><td>i</td><td>i</td></tr>
 <tr><td>i</td><td>h</td><td>h</td><td>i</td><td>i</td><td>h</td><td>h</td></tr>
 <tr><td>h</td><td>i</td><td>h</td><td>i</td><td>i</td><td>i</td><td>h</td></tr>
-<tr><td>h</td><td>h</td><td>h</td><td>h</td><td>h</td><td>i</td><td>i</td></tr></tbody></table></div>`,
+<tr><td>h</td><td>h</td><td>h</td><td>h</td><td>h</td><td>i</td><td>i</td></tr></tbody></table></div>`]
+  ],
+  method: "",
   examples: [
     { lvl: "alap", title: "Kvantoros állítás tagadása",
       q: R`Tagadd az állítást: „Minden prímszám páratlan.” Melyik igaz, az eredeti vagy a tagadása?`,
@@ -225,7 +203,7 @@ window.LESSONS.push(
       hints: [R`Négy sor van: ii, ih, hi, hh.`, R`$\neg B\Rightarrow\neg A$ csak akkor hamis, ha $\neg B$ igaz és $\neg A$ hamis, azaz $B$ hamis és $A$ igaz.`],
       sol: R`Sorok ($A$,$B$): ii: $A\Rightarrow B$ i, $\neg B\Rightarrow\neg A$ i, $B\Rightarrow A$ i. ih: h, h, i. hi: i, i, h. hh: i, i, i. Az első két oszlop minden sorban egyezik, a harmadik a 2. és 3. sorban eltér. Ezért a kontrapozíció egyenértékű az eredetivel, a megfordítás nem. Ezen alapul az indirekt bizonyítás.` }
   ],
-  summary: R`<ul><li>Tagadás: az igazságérték megfordul. „Minden” ↔ „van olyan, amelyre nem”.</li><li>„És” = metszet, „vagy” = unió (megengedő), „nem” = komplementer.</li><li>$A\Rightarrow B$ csak akkor hamis, ha $A$ igaz és $B$ hamis.</li><li>$A\Leftrightarrow B$ igaz, ha egyforma az igazságértékük.</li><li>$A\Rightarrow B$ egyenértékű $\neg B\Rightarrow\neg A$-val, de nem a megfordításával.</li></ul>`,
+  summary: R`<ul><li>Tagadás: az igazságérték megfordul. „Minden” ↔ „van olyan, amelyre nem”.</li><li>„És” = metszet, „vagy” = unió (megengedő), „nem” = komplementer.</li><li>Az implikáció a kontrapozíciójával egyenértékű, a megfordításával nem.</li></ul>`,
   cards: [
     [R`„Minden $x$-re $P(x)$” tagadása`, R`„Van olyan $x$, amelyre nem $P(x)$.”`],
     [R`„Van olyan $x$, amelyre $P(x)$” tagadása`, R`„Minden $x$-re nem $P(x)$.” (Egyik sem.)`],
@@ -245,7 +223,7 @@ window.LESSONS.push(
   id: "bizonyitas", topic: "t1", title: "Bizonyítási módszerek",
   blurb: "Pontos megfogalmazás, megfordítás, szükséges és elégséges feltétel, direkt és indirekt bizonyítás, skatulyaelv, teljes indukció.",
   reqs: ["1.2.1-K1","1.2.1-K2","1.2.1-K3","1.2.1-E1","1.2.1-E2","1.2.1-E3"],
-  goal: R`<p>Az emelt szintű szóbelin <strong>minden tételben</strong> ki kell mondanod és be kell bizonyítanod egy tételt, és a 25. tétel kifejezetten a bizonyítási módszerekről szól. Az írásbelin is gyakori, hogy „Igazolja, hogy…”. Tudnod kell definíciót, tételt pontosan megfogalmazni, eldönteni egy állításról, hogy igaz-e, megfogalmazni a megfordítását, és emelt szinten ismerni és alkalmazni a <strong>direkt, indirekt bizonyítást, a skatulyaelvet és a teljes indukciót</strong>, valamint a <strong>szükséges, elégséges, szükséges és elégséges feltétel</strong> fogalmát.</p>`,
+  goal: R`<p>Tudnod kell definíciót, tételt pontosan megfogalmazni, eldönteni egy állításról, hogy igaz-e, megfogalmazni a megfordítását, és emelt szinten ismerni és alkalmazni a <strong>direkt, indirekt bizonyítást, a skatulyaelvet és a teljes indukciót</strong>, valamint a <strong>szükséges, elégséges, szükséges és elégséges feltétel</strong> fogalmát.</p>`,
   concepts: [
     ["Definíció, tétel, bizonyítás", R`A <strong>definíció</strong> egy új fogalmat korábbiakkal határoz meg (pl. „Prímszám az a pozitív egész, amelynek pontosan két pozitív osztója van”). A <strong>tétel</strong> bizonyított igaz állítás. A <strong>bizonyítás</strong> logikai lépések sorozata a feltételből a következményig.`],
     ["Megfordítás", R`A „Ha $A$, akkor $B$” tétel megfordítása: „Ha $B$, akkor $A$”. A megfordítás nem mindig igaz! (Pitagorasz-tétel megfordítása igaz, a „ha $6\mid n$, akkor $3\mid n$” megfordítása hamis.)`],
@@ -255,12 +233,7 @@ window.LESSONS.push(
     ["Skatulyaelv", R`Ha $n+1$ tárgyat $n$ skatulyába teszünk, akkor valamelyikbe legalább kettő kerül. Általánosan: $kn+1$ tárgynál valamelyikbe legalább $k+1$.`],
     ["Teljes indukció", R`Ha egy állítás igaz $n=1$-re (<em>kezdőlépés</em>), és abból, hogy igaz $n=k$-ra, következik, hogy igaz $n=k+1$-re is (<em>indukciós lépés</em>), akkor minden pozitív egész $n$-re igaz.`]
   ],
-  method: R`<p><strong>Teljes indukciós bizonyítás felépítése – mindig így írd le:</strong></p><ol>
-<li><strong>Kezdőlépés:</strong> ellenőrizd az állítást $n=1$-re (vagy a legkisebb szóba jövő $n$-re).</li>
-<li><strong>Indukciós feltevés:</strong> „Tegyük fel, hogy $n=k$-ra igaz: …” – írd le képlettel.</li>
-<li><strong>Indukciós lépés:</strong> írd fel, mit kell belátnod $n=k+1$-re, és a feltevést felhasználva vezesd le.</li>
-<li><strong>Következtetés:</strong> „Így a teljes indukció elve szerint minden $n\in\mathbb{N}^+$-ra igaz.”</li></ol>
-<p><strong>Indirekt bizonyításnál</strong> az első mondatod mindig: „Tegyük fel indirekt módon, hogy …” (az állítás tagadása), és az utolsó: „Ez ellentmondás, tehát a feltevésünk hamis, az állítás igaz.”</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Direkt bizonyítás",
       q: R`Bizonyítsd, hogy két páratlan szám összege páros.`,
@@ -274,7 +247,7 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy bármely 11 egész szám között van kettő, amelyek különbsége osztható 10-zel.`,
       steps: [R`A skatulyák: a 10-zel való osztási maradékok, $0,1,\dots,9$ – ez 10 skatulya.`, R`A 11 számot a maradékuk szerint tesszük a skatulyákba.`, R`11 szám, 10 skatulya, tehát valamelyik skatulyába legalább kettő kerül: van két szám, $a$ és $b$, azonos maradékkal.`, R`Ekkor $a-b$ maradéka $0$, vagyis $10\mid a-b$.`],
       ans: R`A 10 maradékosztály miatt két szám azonos maradékot ad, és ezek különbsége osztható 10-zel.` },
-    { lvl: "emelt", title: "Szükséges vagy elégséges?",
+    { extra: true, lvl: "emelt", title: "Szükséges vagy elégséges?",
       q: R`Egy négyszögre: „az átlói felezik egymást” szükséges, elégséges, vagy szükséges és elégséges feltétele annak, hogy téglalap legyen?`,
       steps: [R`Ha téglalap, akkor paralelogramma, és átlói felezik egymást. Tehát a feltétel <strong>szükséges</strong>.`, R`Fordítva: egy nem derékszögű paralelogramma átlói is felezik egymást, de nem téglalap. Tehát <strong>nem elégséges</strong>.`, R`Szükséges és elégséges feltétel például: „átlói felezik egymást és egyenlő hosszúak”.`],
       ans: R`Szükséges, de nem elégséges feltétel.` }
@@ -301,7 +274,7 @@ window.LESSONS.push(
       hints: [R`Tegyük fel, hogy csak véges sok prím van: $p_1,p_2,\dots,p_k$.`, R`Vizsgáld az $N=p_1p_2\cdots p_k+1$ számot.`],
       sol: R`Tegyük fel indirekt módon, hogy csak véges sok prím van: $p_1,\dots,p_k$. Legyen $N=p_1p_2\cdots p_k+1$. $N>1$, ezért van prímosztója, és ez a feltevés szerint valamelyik $p_i$. De $N$-et bármelyik $p_i$-vel osztva $1$ maradékot kapunk, tehát egyik $p_i$ sem osztója. Ellentmondás, tehát végtelen sok prím van.` }
   ],
-  summary: R`<ul><li>Tétel = bizonyított állítás; a megfordítása külön állítás, lehet hamis.</li><li>$A\Rightarrow B$: $A$ elégséges $B$-hez, $B$ szükséges $A$-hoz.</li><li>Indirekt: tagadás → ellentmondás.</li><li>Skatulyaelv: $n+1$ tárgy, $n$ skatulya → valahol legalább kettő.</li><li>Indukció: kezdőlépés + (igaz $k$-ra ⇒ igaz $k+1$-re).</li></ul>`,
+  summary: R`<ul><li>A szóbelin a 25. tétel kifejezetten a bizonyítási módszerekről szól.</li><li>A tétel megfordítása külön állítás, lehet hamis.</li><li>A módszert a tétel alakja dönti el: $n$-től függő állítás → indukció, „nincs”, „nem lehet” → indirekt, „van kettő” → skatulyaelv, egyébként direkt.</li></ul>`,
   cards: [
     [R`Teljes indukció két lépése`, R`1. Kezdőlépés: igaz $n=1$-re. 2. Indukciós lépés: ha igaz $n=k$-ra, akkor igaz $n=k+1$-re.`],
     [R`Skatulyaelv`, R`Ha $n$ skatulyába $n+1$ tárgyat teszünk, valamelyikbe legalább kettő kerül.`],
@@ -320,7 +293,7 @@ window.LESSONS.push(
   id: "kombinatorika", topic: "t1", title: "Kombinatorika",
   blurb: "Permutáció, variáció, kombináció (ismétléssel és anélkül), binomiális együtthatók, komplementer-módszer.",
   reqs: ["1.3-K1","1.3-K2","1.3-K3","1.3-E1"],
-  goal: R`<p>A kombinatorika az írásbeli egyik leggyakoribb témája, és a valószínűség-számítás alapja. Tudnod kell egyszerű sorbarendezési és kiválasztási feladatokat megoldani, a kedvező esetek számát a <strong>komplementer esetekkel</strong> is meghatározni, és binomiális együtthatót számolni. Emelt szinten a <strong>permutációk, variációk (ismétlés nélkül és ismétléssel) és az ismétlés nélküli kombinációk képleteit ismerned, bizonyítanod és alkalmaznod</strong> kell.</p>`,
+  goal: R`<p>Tudnod kell egyszerű sorbarendezési és kiválasztási feladatokat megoldani, a kedvező esetek számát a <strong>komplementer esetekkel</strong> is meghatározni, és binomiális együtthatót számolni.</p>`,
   concepts: [
     ["Ismétlés nélküli permutáció", R`$n$ különböző elem összes sorrendje: $P_n=n!=1\cdot2\cdots n$ (és $0!=1$).`],
     ["Ismétléses permutáció", R`$n$ elem, köztük $k_1,k_2,\dots,k_r$ egyforma csoportok: $P_n^{k_1,\dots,k_r}=\dfrac{n!}{k_1!\,k_2!\cdots k_r!}$.`],
@@ -329,18 +302,13 @@ window.LESSONS.push(
     ["Ismétlés nélküli kombináció", R`$n$ különböző elemből $k$ kiválasztása, a sorrend nem számít: $C_n^k=\binom nk=\dfrac{n!}{k!\,(n-k)!}$.`],
     ["Komplementer-módszer", R`Kedvező esetek = összes eset − kedvezőtlen esetek. Akkor jó, ha a kedvezőtlen esetek egyszerűbbek (pl. „legalább egy” helyett „egy sem”).`]
   ],
-  method: R`<p><strong>Döntési fa – melyik képlet kell?</strong></p><ol>
-<li>Az összes elemet sorba rendezem? → <strong>permutáció</strong> ($n!$; ha vannak egyforma elemek, osztok a csoportok faktoriálisaival).</li>
-<li>Csak $k$ elemet választok ki. Számít a sorrend (pl. dobogó, kód, tisztségek)? → <strong>variáció</strong>. Ha nem számít (bizottság, lottó, kéz kártyákból) → <strong>kombináció</strong>.</li>
-<li>Ismétlődhet egy elem (pl. PIN-kód számjegyei)? → ismétléses variáció, $n^k$.</li>
-<li>Összetett feladatnál: bontsd lépésekre (szorzási szabály: „és” → szorzás), vagy esetekre (összeadási szabály: „vagy” → összeadás).</li>
-<li>„Legalább/legfeljebb” kérdésnél gondold végig, rövidebb-e a komplementer.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Sorrend számít vagy nem?",
       q: R`Egy 20 fős osztályból (a) 3 fős küldöttséget, (b) elnököt, titkárt és pénztárost választunk. Hányféleképpen tehetjük meg?`,
       steps: [R`(a) A küldöttségben nincs sorrend: $\binom{20}{3}=\dfrac{20\cdot19\cdot18}{3\cdot2\cdot1}=1140$.`, R`(b) A tisztségek különböznek, tehát a sorrend számít: $20\cdot19\cdot18=6840$.`, R`Ellenőrzés: (b) $=$ (a) $\cdot 3!$, mert minden küldöttség tagjai $3!=6$-féleképpen oszthatók el a tisztségekre: $1140\cdot6=6840$. ✓`],
       ans: R`(a) 1140, (b) 6840.` },
-    { lvl: "alap", title: "Komplementer-módszer",
+    { extra: true, lvl: "alap", title: "Komplementer-módszer",
       q: R`Hány olyan négyjegyű szám van, amelyben van legalább egy 7-es számjegy?`,
       steps: [R`Összes négyjegyű szám: $9\cdot10\cdot10\cdot10=9000$ (az első jegy nem lehet 0).`, R`Kedvezőtlen: egyik jegy sem 7. Első jegy: 8-féle (nem 0, nem 7), a többi 9-féle: $8\cdot9^3=5832$.`, R`Kedvező: $9000-5832=3168$.`],
       ans: R`3168 ilyen szám van.` },
@@ -348,7 +316,7 @@ window.LESSONS.push(
       q: R`Hányféleképpen rendezhetők sorba a MATEMATIKA szó betűi? És hány esetben áll a két T egymás mellett?`,
       steps: [R`10 betű: M 2-szer, A 3-szor, T 2-szer, E, I, K egyszer.`, R`Összes sorrend: $\dfrac{10!}{2!\cdot3!\cdot2!}=\dfrac{3628800}{24}=151200$.`, R`A két T-t „ragasszuk össze” egyetlen TT-blokká: így 9 egység van, M 2-szer, A 3-szor: $\dfrac{9!}{2!\cdot3!}=\dfrac{362880}{12}=30240$.`],
       ans: R`151 200 sorrend; ebből 30 240-ben áll a két T egymás mellett.` },
-    { lvl: "emelt", title: "A kombinációs képlet bizonyítása",
+    { extra: true, lvl: "emelt", title: "A kombinációs képlet bizonyítása",
       q: R`Bizonyítsd, hogy $n$ különböző elemből $k$-t $\binom nk=\dfrac{n!}{k!(n-k)!}$-féleképpen választhatunk ki.`,
       steps: [R`Számoljuk meg kétféleképpen a $k$ elemű <em>sorba rendezett</em> kiválasztásokat (variációkat).`, R`Egyrészt: az első helyre $n$, a másodikra $n-1$, …, a $k$-adikra $n-k+1$ elem közül választhatunk: $V_n^k=\dfrac{n!}{(n-k)!}$.`, R`Másrészt: először kiválasztjuk a $k$ elemet sorrend nélkül ($C_n^k$-féleképpen), aztán sorba rendezzük őket ($k!$-féleképpen): $V_n^k=C_n^k\cdot k!$.`, R`A kettőt összevetve: $C_n^k=\dfrac{n!}{k!(n-k)!}$.`],
       ans: R`$C_n^k\cdot k!=V_n^k=\frac{n!}{(n-k)!}$, ebből következik a képlet.` }
@@ -374,7 +342,7 @@ window.LESSONS.push(
       hints: [R`Minden út 5 J és 5 F lépésből áll – ez egy betűsorozat.`, R`A $(2;2)$-n átmenő út két részből áll: odáig, és onnan tovább.`],
       sol: R`Minden út egy 10 hosszú J/F sorozat, amelyben 5 J van: $\binom{10}{5}=252$. A $(2;2)$-ig: $\binom42=6$ út, onnan $(5;5)$-ig 3 J és 3 F: $\binom63=20$. Átmenő utak: $6\cdot20=120$.` }
   ],
-  summary: R`<ul><li>Permutáció: $n!$; egyforma elemeknél $\frac{n!}{k_1!\cdots k_r!}$.</li><li>Variáció: $\frac{n!}{(n-k)!}$; ismétléssel $n^k$.</li><li>Kombináció: $\binom nk=\frac{n!}{k!(n-k)!}$.</li><li>Először döntsd el: mindet rendezem vagy kiválasztok, számít-e a sorrend, lehet-e ismétlés.</li><li>„Legalább egy” → komplementer.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a permutáció, a variáció és az ismétlés nélküli kombináció képletét bizonyítani is kell.</li><li>A pontokat többnyire a modellezésen veszíted el: előbb írj fel egy-két konkrét esetet, és csak utána válassz képletet.</li><li>„Legalább egy” → komplementer.</li></ul>`,
   cards: [
     [R`Ismétlés nélküli permutáció`, R`$P_n=n!$`],
     [R`Ismétléses permutáció`, R`$\dfrac{n!}{k_1!\,k_2!\cdots k_r!}$`],
@@ -395,18 +363,14 @@ window.LESSONS.push(
   id: "binomialis-tetel", topic: "t1", title: "Binomiális tétel",
   blurb: "Az $(a+b)^n$ kifejtése, a Pascal-háromszög szerkezete és tulajdonságai.",
   reqs: ["1.3-E2","1.3-E3"],
-  goal: R`<p>Emelt szinten ismerned és alkalmaznod kell a <strong>binomiális tételt</strong>, és ismerned a <strong>Pascal-háromszöget és alapvető tulajdonságait</strong>. Tipikus feladat: egy kifejtés adott tagjának vagy együtthatójának meghatározása, illetve binomiális együtthatókra vonatkozó azonosságok. A szóbelin a 23. tétel része.</p>`,
+  goal: R`<p>Emelt szinten ismerned és alkalmaznod kell a <strong>binomiális tételt</strong>, és ismerned a <strong>Pascal-háromszöget és alapvető tulajdonságait</strong>.</p>`,
   concepts: [
     ["Binomiális tétel", R`$$(a+b)^n=\sum_{k=0}^{n}\binom nk a^{n-k}b^k=\binom n0a^n+\binom n1a^{n-1}b+\dots+\binom nnb^n.$$ A $\sum$ jel összegzést jelent: $k$ végigfut $0$-tól $n$-ig.`],
     ["A $(k+1)$-edik tag", R`$T_{k+1}=\binom nk a^{n-k}b^k$. Figyelj: a sorszám eggyel nagyobb, mint $k$!`],
     ["Pascal-háromszög", R`A $n$-edik sorában (a csúcs a $0$. sor) a $\binom n0,\binom n1,\dots,\binom nn$ számok állnak. Minden belső szám a fölötte lévő kettő összege.`],
     ["Tulajdonságok", R`Szimmetria: $\binom nk=\binom n{n-k}$. Összegzés: $\binom nk+\binom n{k+1}=\binom{n+1}{k+1}$. Sorösszeg: $\sum_k\binom nk=2^n$. Váltakozó összeg: $\binom n0-\binom n1+\binom n2-\dots=0$ ($n\ge1$).`]
   ],
-  method: R`<p><strong>Adott tag meghatározása kifejtésben:</strong></p><ol>
-<li>Írd fel az általános tagot: $T_{k+1}=\binom nk a^{n-k}b^k$, ahol $a$ és $b$ a zárójel két tagja (előjellel együtt!).</li>
-<li>Hozd egyszerűbb alakra az ismeretlen (pl. $x$) kitevőjét $k$ függvényében.</li>
-<li>Oldd meg a kitevőre vonatkozó feltételt (pl. „$x^5$-es tag” vagy „konstans tag”) – $k$-nak $0$ és $n$ közötti egésznek kell lennie.</li>
-<li>Helyettesítsd vissza $k$-t az együtthatóba.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Kifejtés",
       q: R`Fejtsd ki: $(x-2)^4$.`,
@@ -438,7 +402,7 @@ window.LESSONS.push(
       hints: [R`Írd fel $(1+1)^{10}$ és $(1-1)^{10}$ kifejtését.`, R`Add össze a kettőt.`],
       sol: R`$(1+1)^{10}=\sum\binom{10}k=1024$, $(1-1)^{10}=\sum(-1)^k\binom{10}k=0$. Összeadva a páratlan indexű tagok kiesnek: $2\sum_{k\text{ páros}}\binom{10}k=1024$, tehát az összeg $512$.` }
   ],
-  summary: R`<ul><li>$(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k$.</li><li>A $(k+1)$-edik tag $\binom nka^{n-k}b^k$.</li><li>Pascal-háromszög: szimmetrikus, belső szám = fölötte lévő kettő összege, $n$-edik sor összege $2^n$.</li></ul>`,
+  summary: R`<ul><li>A kifejtésnek $n+1$ tagja van, és a tag sorszáma eggyel nagyobb, mint $k$.</li><li>Adott tagot vagy együtthatót az általános tagból keresel: a kitevőre írsz egyenletet.</li><li>Kis $n$-re a Pascal-háromszög sorából képlet nélkül is kifejtheted.</li></ul>`,
   cards: [
     [R`Binomiális tétel`, R`$(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k$`],
     [R`Pascal-háromszög képzési szabálya`, R`$\binom nk+\binom n{k+1}=\binom{n+1}{k+1}$`],
@@ -468,29 +432,16 @@ window.LESSONS.push(
     ["Izomorf gráfok", R`Két gráf izomorf, ha pontjaik kölcsönösen egyértelműen megfeleltethetők úgy, hogy két pont pontosan akkor szomszédos az egyikben, ha a megfelelőik a másikban.`],
     ["Fokszámösszeg tétele", R`Bármely gráfban a fokszámok összege az élek számának kétszerese. Következmény: a páratlan fokú pontok száma páros.`]
   ],
-  method: R`<p><strong>Gráfos szöveges feladat megoldása:</strong></p><ol>
-<li>Döntsd el, mik a pontok (emberek, városok, csapatok) és mik az élek (ismeretség, út, mérkőzés).</li>
-<li>Gondold végig, egyszerű-e a gráf (lehet-e hurokél, többszörös él).</li>
-<li>Ha fokszámok adottak, először ellenőrizd: páros-e az összegük? Ha nem, a gráf nem létezik.</li>
-<li>Élszám = fokszámösszeg / 2. Teljes gráf élszáma $\frac{n(n-1)}2$, fa élszáma $n-1$.</li>
-<li>Létezésnél rajzolj egy példát; nemlétezésnél adj indoklást (paritás, skatulyaelv, fokszám-korlát).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kézfogások",
       q: R`Egy 8 fős társaságban mindenki mindenkivel egyszer kezet fog. Hány kézfogás történik?`,
       steps: [R`Gráf: pont = ember, él = kézfogás. Ez a 8 pontú teljes gráf.`, R`Minden pont fokszáma $7$, a fokszámösszeg $8\cdot7=56$.`, R`Élszám $=56:2=28$, vagy $\binom82=28$.`],
       ans: R`28 kézfogás.` },
-    { lvl: "alap", title: "Létezik-e ilyen gráf?",
-      q: R`Létezik-e 5 pontú egyszerű gráf, amelyben a fokszámok $3,3,3,2,2$? És $3,3,3,3,1$?`,
-      steps: [R`Első: összeg $13$, páratlan. Nem létezik.`, R`Második: összeg $13$ – az is páratlan, nem létezik. (Ellenőrzés: páratlan fokú pontból 5 van, de páros sok kellene.)`],
-      ans: R`Egyik sem létezik, mert a fokszámösszeg páratlan.` },
     { lvl: "emelt", title: "Két azonos fokszámú pont",
       q: R`Bizonyítsd, hogy minden legalább kétpontú egyszerű gráfban van két azonos fokszámú pont.`,
       steps: [R`Legyen a pontok száma $n\ge2$. Egyszerű gráfban egy pont fokszáma $0,1,\dots,n-1$ lehet: ez $n$ lehetséges érték.`, R`A $0$ és az $n-1$ nem fordulhat elő egyszerre: ha valaki mindenkivel össze van kötve, akkor senki sem lehet izolált.`, R`Így a ténylegesen előforduló fokszámok legfeljebb $n-1$ különböző értéket vehetnek fel.`, R`$n$ pont, legfeljebb $n-1$ lehetséges érték: a skatulyaelv szerint két pontnak egyforma a fokszáma.`],
-      ans: R`A skatulyaelvvel: $n$ pont, legfeljebb $n-1$ lehetséges fokszám.` },
-    { lvl: "emelt", title: "Fa élszáma",
-      q: R`Egy úthálózat 12 települést köt össze úgy, hogy bármelyikből bármelyikbe pontosan egyféleképpen (ismétlés nélkül) el lehet jutni. Hány út van?`,
-      steps: [R`„Pontosan egy út bármely két pont között” azt jelenti, hogy a gráf összefüggő és körmentes – vagyis fa.`, R`$n$ pontú fának $n-1$ éle van: $12-1=11$.`],
-      ans: R`11 út.` }
+      ans: R`A skatulyaelvvel: $n$ pont, legfeljebb $n-1$ lehetséges fokszám.` }
   ],
   mistakes: [
     R`A fokszámösszeget egyenlőnek veszed az élszámmal – valójában a kétszerese.`,
@@ -513,7 +464,7 @@ window.LESSONS.push(
       hints: [R`Vegyél egy leghosszabb utat a fában.`, R`Mi lehet az út végpontjának szomszédja?`],
       sol: R`Vegyünk egy leghosszabb utat a fában, végpontjai $u$ és $v$ ($n\ge2$ és összefüggő, így van él, az út nem üres). Ha $u$-nak lenne az úton kívüli szomszédja, az utat meg lehetne hosszabbítani – ellentmondás. Ha $u$-nak lenne az úton lévő, de nem szomszédos szomszédja, kör keletkezne – ez fában nem lehet. Tehát $u$ foka 1, ugyanígy $v$-é is. Így legalább két levél van.` }
   ],
-  summary: R`<ul><li>Fokszámösszeg $=2\cdot$ élszám; a páratlan fokú pontok száma páros.</li><li>$K_n$ élszáma $\frac{n(n-1)}2$.</li><li>Fa: összefüggő, körmentes; $n$ pont, $n-1$ él.</li><li>Komplementer: a teljes gráf hiányzó élei.</li><li>Egyszerű gráfban mindig van két azonos fokszámú pont (skatulyaelv).</li></ul>`,
+  summary: R`<ul><li>Gráffal ismeretségeket, mérkőzéseket, útvonalakat modellezel: először mindig azt döntsd el, mi a pont és mi az él.</li><li>Emelt szinten a definíciókat (séta, út, kör, fa, komplementer, izomorf gráf) pontosan kell tudnod, és bizonyítanod kell, hogy egyszerű gráfban van két azonos fokszámú pont.</li><li>A „nem létezik” válaszhoz indok kell: paritás, fokszám-korlát vagy skatulyaelv.</li></ul>`,
   cards: [
     [R`Fokszámösszeg tétele`, R`$\sum \deg(v)=2\cdot|E|$`],
     [R`$n$ pontú teljes gráf élszáma`, R`$\dfrac{n(n-1)}2$`],

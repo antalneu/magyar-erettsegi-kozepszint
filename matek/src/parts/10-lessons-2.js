@@ -17,18 +17,13 @@ window.LESSONS.push(
     ["Változás szorzóval", R`$p\%$-os növekedés: szorzás $\left(1+\dfrac p{100}\right)$-zal; csökkenés: $\left(1-\dfrac p{100}\right)$-zal. Egymás utáni változásoknál a szorzók összeszorzódnak.`],
     ["Százalékpont", R`Két százalékos érték különbsége. Ha a kamat 4%-ról 5%-ra nő, az 1 százalékpontos, de 25%-os növekedés.`]
   ],
-  method: R`<p><strong>Százalékos feladatok biztos módszere – szorzóval:</strong></p><ol>
-<li>Döntsd el, mi az alap (mihez viszonyítunk). „Mennyivel több, mint X?” – az alap X.</li>
-<li>Minden változást írj át szorzóra: $+12\%\to1{,}12$, $-8\%\to0{,}92$.</li>
-<li>Több lépésnél szorozd össze a szorzókat; a végén vond le az 1-et, ha a teljes százalékos változás kell.</li>
-<li>Ha a végeredményből kell visszaszámolni, <em>oszd</em> el a szorzóval (ne vonj le százalékot!).</li></ol>
-<p><strong>Arányossági feladatnál</strong> előbb döntsd el: ha az egyik mennyiség kétszeresére nő, a másik kétszeresére nő (egyenes) vagy felére csökken (fordított)?</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Áremelés, majd árcsökkentés",
       q: R`Egy termék árát 20%-kal megemelték, majd az új árat 20%-kal csökkentették. Hány százalékkal tér el a végső ár az eredetitől?`,
       steps: [R`Szorzók: $1{,}2$ és $0{,}8$.`, R`Teljes szorzó: $1{,}2\cdot0{,}8=0{,}96$.`, R`$0{,}96=1-0{,}04$, tehát 4%-kal kisebb.`, R`Itt érdemes megjegyezned: a két 20% nem „üti ki” egymást, mert más az alapjuk.`],
       ans: R`A végső ár 4%-kal alacsonyabb az eredetinél.` },
-    { lvl: "alap", title: "Visszaszámolás",
+    { extra: true, lvl: "alap", title: "Visszaszámolás",
       q: R`Egy kabát 27%-os áfával 38 100 Ft. Mennyi a nettó (áfa nélküli) ára?`,
       steps: [R`Nettó $\cdot1{,}27=38\,100$.`, R`Nettó $=38\,100:1{,}27=30\,000$ Ft.`, R`Hibás út lenne $38\,100$ 27%-át levonni: ez $27\,813$ Ft-ot adna, mert az áfa a nettó árra vonatkozik.`],
       ans: R`30 000 Ft.` },
@@ -54,7 +49,7 @@ window.LESSONS.push(
       hints: [R`A tiszta alkohol mennyisége vízöntéskor nem változik: $5\cdot0{,}4=2$ liter.`, R`Második rész: $2+0{,}7x=0{,}5(5+x)$.`],
       sol: R`Víz: $2=0{,}25(5+x)$, így $5+x=8$, $x=3$ liter víz. Második: $2+0{,}7x=2{,}5+0{,}5x$, $0{,}2x=0{,}5$, $x=2{,}5$ liter 70%-os oldat. Ellenőrzés: $\dfrac{2+1{,}75}{7{,}5}=0{,}5$. ✓` }
   ],
-  summary: R`<ul><li>Százalékos változás = szorzás $\left(1\pm \frac{p}{100}\right)$-zal; több lépésnél szorozz.</li><li>Visszafelé: osztás a szorzóval.</li><li>Egyenes arányosság: $\frac yx$ állandó, grafikon origón átmenő egyenes.</li><li>Fordított arányosság: $xy$ állandó, grafikon hiperbola.</li></ul>`,
+  summary: R`<ul><li>A százalékok nem adhatók össze: minden változás a pillanatnyi értékre vonatkozik.</li><li>Visszafelé a szorzóval osztasz, nem százalékot vonsz le.</li><li>Százalékpont és százalék nem ugyanaz.</li></ul>`,
   cards: [
     [R`Egyenes arányosság`, R`$\dfrac yx=k$ állandó; $y=kx$`],
     [R`Fordított arányosság`, R`$x\cdot y=k$ állandó; $y=\dfrac kx$`],
@@ -83,11 +78,7 @@ window.LESSONS.push(
     ["Oszthatósági szabályok", R`2, 5, 10: az utolsó jegy alapján. 4: az utolsó két jegyből álló szám osztható 4-gyel. 8: az utolsó három jegyből álló szám osztható 8-cal. $10^k$: az utolsó $k$ jegy 0. 3, 9: a számjegyösszeg osztható 3-mal, 9-cel. 6: osztható 2-vel és 3-mal.`],
     ["Pozitív osztók száma (emelt)", R`Ha $n=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r}$, akkor a pozitív osztók száma $d(n)=(\alpha_1+1)(\alpha_2+1)\cdots(\alpha_r+1)$, mert minden prím kitevője $0$-tól $\alpha_i$-ig választható.`]
   ],
-  method: R`<p><strong>Összetett oszthatósági feladat (pl. „bizonyítsd, hogy $6\mid\dots$”):</strong></p><ol>
-<li>Bontsd az osztót relatív prím tényezőkre: $6=2\cdot3$, $12=3\cdot4$, $15=3\cdot5$.</li>
-<li>Mutasd meg külön az oszthatóságot mindegyikkel (gyakran szorzattá alakítással vagy maradékok szerinti esetszétválasztással).</li>
-<li>Szomszédos számok szorzata: két szomszédos között mindig van páros; háromból egyik osztható 3-mal.</li>
-<li>Maradékos esetszétválasztás: $n=3k$, $3k+1$, $3k+2$ – mindegyikre nézd meg a kifejezést.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Lnko és lkkt szöveges feladatban",
       q: R`Két busz egyszerre indul a végállomásról, az egyik 12, a másik 18 percenként. Mennyi idő múlva indulnak legközelebb egyszerre?`,
@@ -97,7 +88,7 @@ window.LESSONS.push(
       q: R`Hány pozitív osztója van a 360-nak? Ebből hány páros?`,
       steps: [R`$360=2^3\cdot3^2\cdot5$.`, R`$d(360)=(3+1)(2+1)(1+1)=24$.`, R`Páros osztó: a 2 kitevője 1, 2 vagy 3 (3 lehetőség): $3\cdot3\cdot2=18$.`],
       ans: R`24 osztó, ebből 18 páros.` },
-    { lvl: "emelt", title: "Összetett oszthatóság",
+    { extra: true, lvl: "emelt", title: "Összetett oszthatóság",
       q: R`Bizonyítsd, hogy ha $n$ páratlan, akkor $8\mid n^2-1$.`,
       steps: [R`$n^2-1=(n-1)(n+1)$.`, R`Ha $n$ páratlan, $n-1$ és $n+1$ két szomszédos páros szám.`, R`Két szomszédos páros szám közül az egyik osztható 4-gyel, a másik 2-vel, így szorzatuk osztható $4\cdot2=8$-cal.`],
       ans: R`$(n-1)(n+1)$ két szomszédos páros szám szorzata, ezért osztható 8-cal.` }
@@ -108,7 +99,7 @@ window.LESSONS.push(
     R`„Osztható 4-gyel és 6-tal, tehát 24-gyel” – hibás, mert 4 és 6 nem relatív prímek. Ellenpélda: 12.`,
     R`Az osztók számánál elfelejted, hogy a kitevő 0 is lehet, ezért $\alpha+1$ és nem $\alpha$ a tényező.`
   ],
-  check: R`<p>Lnko és lkkt után ellenőrizd: $(a;b)\cdot[a;b]=a\cdot b$. Oszthatósági állításnál próbáld ki 2-3 konkrét számra – ha ott nem jön ki, a bizonyításod biztosan hibás.</p>`,
+  check: R`<p>Oszthatósági állításnál próbáld ki 2-3 konkrét számra – ha ott nem jön ki, a bizonyításod biztosan hibás.</p>`,
   practice: [
     { lvl: 1, q: R`Bontsd prímtényezőkre a 756-ot, és határozd meg $(756;588)$-at és $[756;588]$-at.`,
       hints: [R`$756=2^2\cdot3^3\cdot7$.`, R`$588=2^2\cdot3\cdot7^2$.`],
@@ -120,7 +111,7 @@ window.LESSONS.push(
       hints: [R`$12=12=6\cdot2=4\cdot3=3\cdot2\cdot2$ – ezek a lehetséges kitevő+1 felbontások.`, R`A nagyobb kitevő mindig a kisebb prímre kerüljön.`],
       sol: R`Lehetőségek: $p^{11}$: $2^{11}=2048$; $p^5q$: $2^5\cdot3=96$; $p^3q^2$: $2^3\cdot3^2=72$; $p^2qr$: $2^2\cdot3\cdot5=60$. A legkisebb a $60$ ($d(60)=3\cdot2\cdot2=12$ ✓).` }
   ],
-  summary: R`<ul><li>Számelmélet alaptétele: egyértelmű prímtényezős felbontás.</li><li>lnko: közös prímek, kisebb kitevő; lkkt: minden prím, nagyobb kitevő.</li><li>Osztók száma: $(\alpha_1+1)\cdots(\alpha_r+1)$.</li><li>Összetett osztóval: bontsd relatív prím tényezőkre.</li><li>Végtelen sok prím van (indirekt bizonyítás, lásd a Bizonyítási módszerek leckét).</li></ul>`,
+  summary: R`<ul><li>Szöveges feladatban az „egyszerre, legközelebb újra” lkkt-t, a „legnagyobb egyforma részek” lnko-t kér.</li><li>Összetett osztónál relatív prím tényezőkre bontasz, és mindegyikre külön szabályt alkalmazol.</li><li>Végtelen sok prím van: indirekt úton bizonyítod (lásd a Bizonyítási módszerek leckét).</li></ul>`,
   cards: [
     [R`Számelmélet alaptétele`, R`Minden 1-nél nagyobb egész egyértelműen felírható prímek szorzataként (a sorrendtől eltekintve).`],
     [R`Pozitív osztók száma`, R`$n=p_1^{\alpha_1}\cdots p_r^{\alpha_r}$ esetén $(\alpha_1+1)\cdots(\alpha_r+1)$`],
@@ -139,32 +130,24 @@ window.LESSONS.push(
   id: "szamrendszerek", topic: "t2", title: "Számrendszerek",
   blurb: R`Helyiértékes írásmód, átváltás 10-es és $n$ alapú ($n\le9$) számrendszerek között, összeadás és kivonás $n$ alapú számrendszerben.`,
   reqs: ["2.2.2-K1","2.2.2-E1"],
-  goal: R`<p>Tudnod kell a számokat <strong>átírni 10-es alapúból $n$ alapú ($n\le9$) számrendszerbe és viszont</strong>, és érteni a helyiértékes írásmódot. Emelt szinten <strong>$n$ alapú számrendszerben összeadni és kivonni</strong> is tudnod kell.</p>`,
+  goal: R`<p>Tudnod kell a számokat <strong>átírni 10-es alapúból $n$ alapú ($n\le9$) számrendszerbe és viszont</strong>, és érteni a helyiértékes írásmódot.</p>`,
   concepts: [
     ["Helyiértékes írásmód", R`Egy számjegy értéke a helyétől függ. $n$ alapú számrendszerben a helyiértékek $n^0, n^1, n^2,\dots$, a számjegyek $0,1,\dots,n-1$. Például $2304_5=2\cdot5^3+3\cdot5^2+0\cdot5+4$.`],
     ["Átváltás 10-esbe", R`Szorozd minden jegyet a helyiértékével, és add össze.`],
     ["Átváltás $n$ alapúba", R`Ismételt maradékos osztás $n$-nel: a maradékok alulról felfelé olvasva adják a számjegyeket. (Vagy: a legnagyobb belefér helyiértéktől lefelé haladva.)`],
     ["Összeadás, kivonás $n$ alapban", R`Úgy, mint írásban 10-esben, de az átvitel $n$-nél történik: ha egy oszlop összege legalább $n$, leírod az $n$-nel csökkentett értéket és 1-et viszel; kivonásnál a kölcsön $n$-et ér.`]
   ],
-  method: R`<p><strong>Átváltás 10-esből $n$ alapúba – maradékos osztással:</strong></p><ol>
-<li>Oszd el a számot $n$-nel, írd fel a hányadost és a maradékot.</li>
-<li>A hányadossal ismételd, amíg 0 nem lesz a hányados.</li>
-<li>A maradékokat <strong>az utolsótól az elsőig</strong> olvasd össze.</li>
-<li>Ellenőrzésként váltsd vissza 10-esbe.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "10-esből 7-esbe",
       q: R`Írd fel a 2026-ot 7-es számrendszerben.`,
       steps: [R`$2026:7=289$, maradék $3$.`, R`$289:7=41$, maradék $2$.`, R`$41:7=5$, maradék $6$.`, R`$5:7=0$, maradék $5$.`, R`Alulról felfelé: $5623_7$. Ellenőrzés: $5\cdot343+6\cdot49+2\cdot7+3=1715+294+14+3=2026$. ✓`],
       ans: R`$2026=5623_7$` },
-    { lvl: "alap", title: "2-esből 10-esbe",
-      q: R`Mennyi $101101_2$ tízes számrendszerben?`,
-      steps: [R`Helyiértékek jobbról: $1,2,4,8,16,32$.`, R`$1\cdot32+0\cdot16+1\cdot8+1\cdot4+0\cdot2+1\cdot1=45$.`],
-      ans: R`$45$` },
     { lvl: "emelt", title: "Összeadás 5-ös számrendszerben",
       q: R`Végezd el 5-ös számrendszerben: $3421_5+1344_5$.`,
       steps: [R`Jobbról: $1+4=5=10_5$: leírok 0-t, viszek 1-et.`, R`$2+4+1=7=12_5$: leírok 2-t, viszek 1-et.`, R`$4+3+1=8=13_5$: leírok 3-at, viszek 1-et.`, R`$3+1+1=5=10_5$: leírok 0-t, viszek 1-et; végül leírom az 1-et.`, R`Eredmény: $10320_5$. Ellenőrzés 10-esben: $486+224=710$ és $10320_5=625+75+10=710$. ✓`],
       ans: R`$10320_5$` },
-    { lvl: "emelt", title: "Kivonás 6-os számrendszerben",
+    { extra: true, lvl: "emelt", title: "Kivonás 6-os számrendszerben",
       q: R`Végezd el: $5203_6-1425_6$.`,
       steps: [R`Egyesek: $3-5$ nem megy, kölcsön ($6$): $9-5=4$.`, R`Hatosok: $0-1$ (kölcsön) $=-1$; újabb kölcsön: $-1+6-2=3$.`, R`Harminchatosok: $2-1=1$, $1-4$ nem megy, kölcsön: $7-4=3$.`, R`Kétszáztizenhatosok: $5-1-1=3$.`, R`Eredmény: $3334_6$. Ellenőrzés: $1155-377=778$, és $3\cdot216+3\cdot36+3\cdot6+4=778$. ✓`],
       ans: R`$3334_6$` }
@@ -184,7 +167,7 @@ window.LESSONS.push(
       hints: [R`Legyen az alap $n$; a jegyek miatt $n\ge7$.`, R`$(4n+5)+(3n+6)=n^2+3$.`],
       sol: R`$7n+11=n^2+3$, $n^2-7n-8=0$, $(n-8)(n+1)=0$, $n=8$. Ellenőrzés: $45_8=37$, $36_8=30$, $103_8=67$, és $37+30=67$. ✓` }
   ],
-  summary: R`<ul><li>$n$ alapban a jegyek $0\dots n-1$, a helyiértékek $n$ hatványai.</li><li>Átváltás $n$-be: maradékos osztás, a maradékok alulról felfelé.</li><li>Átváltás 10-esbe: jegy × helyiérték összege.</li><li>Összeadásnál/kivonásnál az átvitel $n$-et ér.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten $n$ alapban összeadni és kivonni is kell: az átvitel és a kölcsön $n$-et ér, nem 10-et.</li><li>Ismeretlen alapnál a helyiértékekből $n$-re egyenletet írsz; $n$ nagyobb a legnagyobb jegynél.</li><li>2-es és 4-es (8-as) alak között a bináris jegyek csoportosításával is válthatsz.</li></ul>`,
   cards: [
     [R`$\overline{a_ka_{k-1}\dots a_0}_n$ értéke`, R`$a_kn^k+a_{k-1}n^{k-1}+\dots+a_1n+a_0$`],
     [R`Átváltás $n$ alapúba`, R`Ismételt osztás $n$-nel; a maradékok fordított sorrendben.`],
@@ -201,7 +184,7 @@ window.LESSONS.push(
   id: "szamhalmazok", topic: "t2", title: "Számhalmazok",
   blurb: R`Számhalmazok felépítése, tizedestörtek, $\sqrt2$ irracionalitása, intervallumok, abszolútérték, normálalak, kerekítés, műveleti zártság.`,
   reqs: ["2.3-K1","2.3-E1","2.3-E2","2.3-E3","2.4-K1","2.4-K2","2.4-K3","2.4-K4","2.4-K5","2.4-K6","2.4-E1"],
-  goal: R`<p>Ez a lecke a számfogalom alapjait rendszerezi. Tudnod kell definiálni a racionális és irracionális számokat és kapcsolatukat a tizedestörtekkel, ismerni a valós számkör felépítését, a számegyenest, az intervallumokat, az abszolútértéket, a normálalakot és a kerekítést. Emelt szinten: eldönteni, hogy $\sqrt n$ irracionális-e, <strong>bizonyítani, hogy $\sqrt2$ irracionális</strong>, végtelen szakaszos tizedestörtet közönséges törtté alakítani, és tudni, mit jelent a <strong>műveletekre zárt</strong> számhalmaz.</p>`,
+  goal: R`<p>Tudnod kell definiálni a racionális és irracionális számokat és kapcsolatukat a tizedestörtekkel, ismerni a valós számkör felépítését, a számegyenest, az intervallumokat, az abszolútértéket, a normálalakot és a kerekítést. Emelt szinten: eldönteni, hogy $\sqrt n$ irracionális-e és tudni, mit jelent a <strong>műveletekre zárt</strong> számhalmaz.</p>`,
   concepts: [
     ["Számhalmazok", R`$\mathbb{N}$ természetes számok ($0,1,2,\dots$), $\mathbb{Z}$ egészek, $\mathbb{Q}$ racionálisak, $\mathbb{Q}^*$ irracionálisak, $\mathbb{R}$ valósak. $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$ és $\mathbb{R}=\mathbb{Q}\cup\mathbb{Q}^*$, $\mathbb{Q}\cap\mathbb{Q}^*=\emptyset$.`],
     ["Racionális szám", R`Felírható $\dfrac pq$ alakban, ahol $p\in\mathbb{Z}$, $q\in\mathbb{Z}\setminus\{0\}$. Tizedestört alakja véges vagy végtelen szakaszos.`],
@@ -212,13 +195,9 @@ window.LESSONS.push(
     ["Abszolútérték", R`$|a|=a$, ha $a\ge0$, és $|a|=-a$, ha $a<0$. Szemléletesen: a szám távolsága a 0-tól a számegyenesen; $|a-b|$ az $a$ és $b$ távolsága.`],
     ["Normálalak", R`$a\cdot10^k$, ahol $1\le|a|<10$ és $k\in\mathbb{Z}$. Pl. $0{,}000\,345=3{,}45\cdot10^{-4}$.`]
   ],
-  method: R`<p><strong>Végtelen szakaszos tizedestört átírása közönséges törtté (emelt):</strong></p><ol>
-<li>Legyen $x$ a szám. Szorozd meg 10 olyan hatványával, hogy a tizedesvessző a szakasz elé kerüljön.</li>
-<li>Szorozd meg 10 olyan hatványával is, hogy a vessző egy szakasszal arrébb kerüljön.</li>
-<li>Vond ki a kettőt egymásból: a végtelen „farok” kiesik.</li>
-<li>Oszd el, és egyszerűsítsd a törtet.</li></ol>`,
+  method: "",
   examples: [
-    { lvl: "emelt", title: "Szakaszos tizedestört",
+    { extra: true, lvl: "emelt", title: "Szakaszos tizedestört",
       q: R`Írd fel közönséges tört alakban: $0{,}1\dot{6}$ (azaz $0{,}1666\dots$) és $2{,}\dot3\dot6$ (azaz $2{,}3636\dots$).`,
       steps: [R`$x=0{,}1666\dots$; $10x=1{,}666\dots$; $100x=16{,}666\dots$`, R`$100x-10x=15$, $x=\dfrac{15}{90}=\dfrac16$.`, R`$y=2{,}3636\dots$; $100y=236{,}3636\dots$; $100y-y=234$, $y=\dfrac{234}{99}=\dfrac{26}{11}$.`, R`Ellenőrzés: $26:11=2{,}3636\dots$ ✓`],
       ans: R`$\dfrac16$ és $\dfrac{26}{11}$.` },
@@ -230,7 +209,7 @@ window.LESSONS.push(
       q: R`Ábrázold a számegyenesen és add meg intervallummal: $\{x\in\mathbb{R}\mid |x-3|\le2\}$.`,
       steps: [R`$|x-3|$ az $x$ távolsága a 3-tól.`, R`A 3-tól legfeljebb 2 távolságra lévő számok: $1\le x\le5$.`],
       ans: R`$[1;5]$` },
-    { lvl: "alap", title: "Normálalak és kerekítés",
+    { extra: true, lvl: "alap", title: "Normálalak és kerekítés",
       q: R`A Föld tömege kb. $5{,}97\cdot10^{24}$ kg, a Holdé $7{,}35\cdot10^{22}$ kg. Hányszorosa a Föld tömege a Holdénak? Az eredményt egészre kerekítsd.`,
       steps: [R`$\dfrac{5{,}97\cdot10^{24}}{7{,}35\cdot10^{22}}=\dfrac{5{,}97}{7{,}35}\cdot10^2\approx0{,}8122\cdot100=81{,}22$.`, R`Egészre kerekítve: 81.`],
       ans: R`Kb. 81-szerese.` }
@@ -254,7 +233,7 @@ window.LESSONS.push(
       hints: [R`Ugyanúgy, mint $\sqrt2$-nél: $3q^2=p^2$, tehát $3\mid p$.`, R`Ha $1+\sqrt3=r$ racionális lenne, akkor $\sqrt3=r-1$ is racionális lenne.`],
       sol: R`Tegyük fel, $\sqrt3=\frac pq$ egyszerűsíthetetlen. $3q^2=p^2$, így $3\mid p^2$, és mivel 3 prím, $3\mid p$: $p=3k$. Ekkor $3q^2=9k^2$, $q^2=3k^2$, így $3\mid q$. Ellentmondás. Ha $1+\sqrt3=r\in\mathbb{Q}$ lenne, akkor $\sqrt3=r-1\in\mathbb{Q}$ (mert $\mathbb{Q}$ zárt a kivonásra) – ellentmondás. Tehát $1+\sqrt3$ irracionális.` }
   ],
-  summary: R`<ul><li>$\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$, $\mathbb{R}=\mathbb{Q}\cup\mathbb{Q}^*$.</li><li>Racionális ⇔ véges vagy végtelen szakaszos tizedestört.</li><li>$\sqrt n$ ($n\in\mathbb{N}$) racionális ⇔ $n$ négyzetszám.</li><li>$|a|$ a 0-tól mért távolság; $|a-b|$ két szám távolsága.</li><li>$\mathbb{Q}$ zárt a négy alapműveletre, $\mathbb{Q}^*$ egyikre sem.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten bizonyítanod kell, hogy $\sqrt2$ irracionális, és szakaszos tizedestörtet közönséges törtté kell alakítanod.</li><li>Halmazba sorolás előtt egyszerűsíts, és a legszűkebb halmazt add meg.</li><li>Abszolútértékes feltételt távolságként olvass, és ábrázold számegyenesen.</li><li>Nagyon nagy vagy kicsi számokkal normálalakban számolj.</li></ul>`,
   cards: [
     [R`Racionális szám definíciója`, R`$\frac pq$ alakban felírható, $p\in\mathbb{Z}$, $q\in\mathbb{Z}\setminus\{0\}$.`],
     [R`Abszolútérték definíciója`, R`$|a|=a$, ha $a\ge0$; $|a|=-a$, ha $a<0$.`],
@@ -284,12 +263,7 @@ window.LESSONS.push(
     ["Gyökvonás azonosságai (emelt)", R`Nemnegatív $a,b$ esetén: $\sqrt[n]{ab}=\sqrt[n]a\sqrt[n]b$; $\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}$ ($b>0$); $(\sqrt[n]a)^k=\sqrt[n]{a^k}$; $\sqrt[k]{\sqrt[n]a}=\sqrt[nk]a$; $\sqrt[n]{a^m}=\sqrt[nk]{a^{mk}}$.`],
     ["Irracionális kitevő (emelt)", R`$2^{\sqrt2}$ értelmezése: $\sqrt2$-t racionális számokkal közelítjük alulról és felülről ($1{,}4<\sqrt2<1{,}5$; $1{,}41<\sqrt2<1{,}42$…), és $2^{\sqrt2}$ az a szám, amely a $2^{1{,}4},2^{1{,}41},\dots$ és a $2^{1{,}5},2^{1{,}42},\dots$ közé esik. ($a>0$ esetén értelmezzük.)`]
   ],
-  method: R`<p><strong>Hatványos kifejezés egyszerűsítése:</strong></p><ol>
-<li>Írj minden gyököt törtkitevős hatvánnyá: $\sqrt[3]{x^2}=x^{2/3}$.</li>
-<li>Bontsd a számokat prímhatványokra: $8=2^3$, $\frac1{27}=3^{-3}$.</li>
-<li>Alkalmazd az azonosságokat azonos alapú hatványokra.</li>
-<li>A végén írd vissza a kért alakba (gyök vagy pozitív kitevő).</li></ol>
-<p><strong>Azonosság bizonyítása pozitív egész kitevőre</strong> (pl. $a^n a^m=a^{n+m}$): írd ki a definíció szerint a tényezőket: $n$ darab $a$ szorozva $m$ darab $a$-val – a szorzás asszociativitása miatt ez $n+m$ darab $a$ szorzata.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Törtkitevő",
       q: R`Számítsd ki: $8^{\frac23}$, $27^{-\frac23}$, $\left(\frac{16}{81}\right)^{-\frac34}$.`,
@@ -299,11 +273,11 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy $a^n\cdot a^m=a^{n+m}$ akkor is igaz, ha $n>0$ és $m<0$ egészek ($a\ne0$).`,
       steps: [R`Legyen $m=-k$, $k>0$. Ekkor $a^n\cdot a^{-k}=\dfrac{a^n}{a^k}$ (a negatív kitevő definíciója szerint).`, R`Ha $n>k$: a törtből $k$ tényezővel egyszerűsítve $a^{n-k}=a^{n+m}$.`, R`Ha $n=k$: $\frac{a^n}{a^n}=1=a^0=a^{n+m}$.`, R`Ha $n<k$: egyszerűsítés után $\dfrac1{a^{k-n}}=a^{-(k-n)}=a^{n-k}=a^{n+m}$.`],
       ans: R`Mindhárom esetben $a^{n+m}$ adódik.` },
-    { lvl: "emelt", title: "Négyzetgyök azonosságának bizonyítása",
+    { extra: true, lvl: "emelt", title: "Négyzetgyök azonosságának bizonyítása",
       q: R`Bizonyítsd, hogy $a,b\ge0$ esetén $\sqrt{ab}=\sqrt a\cdot\sqrt b$.`,
       steps: [R`$\sqrt a\cdot\sqrt b\ge0$, mert két nemnegatív szám szorzata.`, R`$\left(\sqrt a\cdot\sqrt b\right)^2=(\sqrt a)^2(\sqrt b)^2=ab$ (a $(xy)^2=x^2y^2$ azonosság miatt).`, R`Tehát $\sqrt a\sqrt b$ olyan nemnegatív szám, amelynek a négyzete $ab$ – a definíció szerint ez épp $\sqrt{ab}$.`],
       ans: R`A négyzetgyök definíciója szerint igazoltuk.` },
-    { lvl: "emelt", title: "Gyökös kifejezés egyszerűsítése",
+    { extra: true, lvl: "emelt", title: "Gyökös kifejezés egyszerűsítése",
       q: R`Hozd egyszerűbb alakra ($x>0$): $\dfrac{\sqrt[3]{x^2}\cdot\sqrt x}{\sqrt[6]{x}}$.`,
       steps: [R`Törtkitevőkkel: $\dfrac{x^{2/3}\cdot x^{1/2}}{x^{1/6}}$.`, R`Kitevők: $\frac23+\frac12-\frac16=\frac46+\frac36-\frac16=1$.`],
       ans: R`$x$` }
@@ -330,7 +304,7 @@ window.LESSONS.push(
       hints: [R`Emeld mindkettőt olyan hatványra, hogy egész számok jöjjenek ki: a 6. hatványra.`],
       sol: R`$(\sqrt[3]3)^6=3^2=9$, $(\sqrt2)^6=2^3=8$. Mivel mindkettő pozitív és a hatodik hatványozás pozitív számokon szigorúan növekvő, $\sqrt[3]3>\sqrt2$.` }
   ],
-  summary: R`<ul><li>Permanencia elv: $a^0=1$, $a^{-n}=\frac1{a^n}$, $a^{p/q}=\sqrt[q]{a^p}$ – így maradnak érvényben az azonosságok.</li><li>Az azonosságok szorzatra, hányadosra, hatványra szólnak, összegre nem.</li><li>$\sqrt{a^2}=|a|$.</li><li>Gyökös kifejezést törtkitevővel könnyebb egyszerűsíteni.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a permanencia elvvel indokolod, mit jelent a nulla, a negatív és a törtkitevő.</li><li>Az azonosságokat pozitív egész kitevőre a definícióból, egész kitevőre esetszétválasztással bizonyítod (5. tétel).</li><li>Gyökös kifejezést törtkitevős alakban egyszerűsíts, a végén írd vissza a kért alakba.</li></ul>`,
   cards: [
     [R`$a^0$, $a^{-n}$, $a^{p/q}$`, R`$1$; $\dfrac1{a^n}$; $\sqrt[q]{a^p}$ ($a>0$)`],
     [R`Hatványozás azonosságai`, R`$a^na^m=a^{n+m}$, $\frac{a^n}{a^m}=a^{n-m}$, $(a^n)^m=a^{nm}$, $(ab)^n=a^nb^n$`],
@@ -349,7 +323,7 @@ window.LESSONS.push(
   id: "logaritmus", topic: "t2", title: "Logaritmus",
   blurb: "A logaritmus definíciója, számolás 10-es alapú logaritmussal, a szorzat, hányados, hatvány logaritmusa, áttérés más alapra – bizonyításokkal.",
   reqs: ["2.5-K6","2.5-K7","2.5-E6","2.5-E7"],
-  goal: R`<p>Tudnod kell <strong>definiálni a logaritmust</strong> és használni feladatokban, és bármilyen alapú logaritmust kiszámolni a 10-es alapú (lg) segítségével. Emelt szinten <strong>ismerned, bizonyítanod és alkalmaznod</strong> kell a szorzat, hányados és hatvány logaritmusára vonatkozó azonosságokat és a <strong>más alapra való áttérés</strong> szabályát. A szóbelin a 6. tétel.</p>`,
+  goal: R`<p>Tudnod kell <strong>definiálni a logaritmust</strong> és használni feladatokban, és bármilyen alapú logaritmust kiszámolni a 10-es alapú (lg) segítségével. Emelt szinten <strong>ismerned, bizonyítanod és alkalmaznod</strong> kell a szorzat, hányados és hatvány logaritmusára vonatkozó azonosságokat és a <strong>más alapra való áttérés</strong> szabályát.</p>`,
   concepts: [
     ["Definíció", R`Legyen $a>0$, $a\ne1$, $b>0$. $\log_ab$ az a kitevő, amelyre $a$-t emelve $b$-t kapunk: $a^{\log_ab}=b$.`],
     ["Jelölések", R`$\lg b=\log_{10}b$ (tízes alapú), $\ln b=\log_eb$ (természetes alapú, $e\approx2{,}718$).`],
@@ -357,18 +331,13 @@ window.LESSONS.push(
     ["Áttérés más alapra (emelt)", R`$\log_ab=\dfrac{\log_cb}{\log_ca}$ ($c>0$, $c\ne1$). Speciálisan: $\log_ab=\dfrac{\lg b}{\lg a}$ – így számolsz számológéppel.`],
     ["Speciális értékek", R`$\log_a1=0$, $\log_aa=1$, $\log_aa^k=k$.`]
   ],
-  method: R`<p><strong>Azonosság bizonyításának mintája (szorzat logaritmusa):</strong></p><ol>
-<li>A definíció szerint $x=a^{\log_ax}$ és $y=a^{\log_ay}$.</li>
-<li>Szorozva: $xy=a^{\log_ax}\cdot a^{\log_ay}=a^{\log_ax+\log_ay}$ (hatványozás azonossága).</li>
-<li>Másrészt $xy=a^{\log_a(xy)}$.</li>
-<li>Az $a^t$ függvény kölcsönösen egyértelmű (szigorúan monoton), ezért a kitevők egyenlők: $\log_a(xy)=\log_ax+\log_ay$.</li></ol>
-<p>Ugyanígy bizonyítod a hányadosra; a hatványnál $x^k=\left(a^{\log_ax}\right)^k=a^{k\log_ax}$. Az áttérésnél: $b=a^{\log_ab}$, vedd mindkét oldal $c$ alapú logaritmusát: $\log_cb=\log_ab\cdot\log_ca$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Definíció alkalmazása",
       q: R`Számítsd ki: $\log_2 32$, $\log_3\dfrac19$, $\log_{\frac12}8$, $\lg0{,}001$.`,
       steps: [R`$2^5=32$, tehát $\log_232=5$.`, R`$3^{-2}=\frac19$, tehát $-2$.`, R`$\left(\frac12\right)^{-3}=8$, tehát $-3$.`, R`$10^{-3}=0{,}001$, tehát $-3$.`],
       ans: R`$5$, $-2$, $-3$, $-3$.` },
-    { lvl: "alap", title: "Számológéppel",
+    { extra: true, lvl: "alap", title: "Számológéppel",
       q: R`Számítsd ki $\log_2 12$ értékét négy tizedesjegyre.`,
       steps: [R`$\log_212=\dfrac{\lg12}{\lg2}\approx\dfrac{1{,}07918}{0{,}30103}\approx3{,}5850$.`, R`Ellenőrzés: $2^{3{,}585}\approx12{,}0$. ✓`],
       ans: R`$\approx3{,}5850$` },
@@ -383,7 +352,7 @@ window.LESSONS.push(
     R`$\log_ax^2=2\log_ax$ csak $x>0$-ra igaz; ha $x$ negatív is lehet, $2\log_a|x|$.`,
     R`Az értelmezési feltételek kihagyása: alap pozitív és nem 1, argumentum pozitív.`
   ],
-  check: R`<p>Hatványozással ellenőrizz: ha $\log_ab=c$, akkor $a^c$-nek $b$-t kell adnia. Számológéppel is kiszámolhatod a kifejezés két oldalát.</p>`,
+  check: R`<p>Számológéppel is kiszámolhatod a kifejezés két oldalát.</p>`,
   practice: [
     { lvl: 1, q: R`Mennyi $\log_5125$, $\log_7 1$, $\log_4 2$, $\lg\sqrt{10}$?`, hints: [R`Írd fel a számot az alap hatványaként.`],
       sol: R`$3$; $0$; $\frac12$ (mert $4^{1/2}=2$); $\frac12$.` },
@@ -394,7 +363,7 @@ window.LESSONS.push(
       hints: [R`Térj át 10-es alapra mindkét tényezőben.`, R`A szorzatban minden lg egyszer a számlálóban, egyszer a nevezőben szerepel – kivéve az elsőt és az utolsót.`],
       sol: R`$\log_ab\cdot\log_ba=\frac{\lg b}{\lg a}\cdot\frac{\lg a}{\lg b}=1$. A szorzat: $\frac{\lg3}{\lg2}\cdot\frac{\lg4}{\lg3}\cdots\frac{\lg32}{\lg31}=\frac{\lg32}{\lg2}=\log_232=5$.` }
   ],
-  summary: R`<ul><li>$\log_ab=c\iff a^c=b$ ($a>0$, $a\ne1$, $b>0$).</li><li>Szorzat → összeg, hányados → különbség, hatvány → szorzó.</li><li>Áttérés: $\log_ab=\frac{\lg b}{\lg a}$.</li><li>A bizonyítások a hatványozás azonosságaira és az exponenciális függvény kölcsönös egyértelműségére épülnek.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten az azonosságokat és az áttérést bizonyítani is kell: mind a hatványozás azonosságaiból és az exponenciális függvény kölcsönös egyértelműségéből következik.</li><li>Logaritmusok összegét, különbségét és szorzóját csak azonos alapnál vonhatod össze; különböző alapnál előbb térj át.</li><li>Minden logaritmusnál előbb írd fel a feltételeket, a végén hatványozással ellenőrizz.</li></ul>`,
   cards: [
     [R`A logaritmus definíciója`, R`$a^{\log_ab}=b$ ($a>0$, $a\neq1$, $b>0$)`],
     [R`Szorzat logaritmusa`, R`$\log_a(xy)=\log_ax+\log_ay$`],
@@ -413,7 +382,7 @@ window.LESSONS.push(
   id: "algebrai-kifejezesek", topic: "t2", title: "Algebrai kifejezések",
   blurb: "Polinom foka, rendezett alak, kiemelés, nevezetes azonosságok, $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítása, algebrai törtek.",
   reqs: ["2.6-E1","2.6.1-K1","2.6.1-K2","2.6.1-E1"],
-  goal: R`<p>Az algebrai átalakítások minden egyenletnél, függvényvizsgálatnál előkerülnek. Tudnod kell alkalmazni az <strong>$(a+b)^2$, $(a-b)^2$, $a^2-b^2$</strong> kifejtését és szorzattá alakítását, algebrai kifejezéseket egyszerűsíteni (összevonás, szorzás, osztás, kiemelés). Emelt szinten: a <strong>polinom fokszáma és rendezett alakja</strong>, valamint az <strong>$a^n-b^n$ és $a^{2n+1}+b^{2n+1}$</strong> szorzattá alakítása.</p>`,
+  goal: R`<p>Tudnod kell alkalmazni az <strong>$(a+b)^2$, $(a-b)^2$, $a^2-b^2$</strong> kifejtését és szorzattá alakítását, algebrai kifejezéseket egyszerűsíteni (összevonás, szorzás, osztás, kiemelés).</p>`,
   concepts: [
     ["Polinom (emelt)", R`$p(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0$, ahol $a_n\ne0$. A polinom foka $n$. Fokszám szerint (csökkenő hatványok szerint) rendezett alak: a fenti sorrend.`],
     ["Nevezetes azonosságok", R`$(a+b)^2=a^2+2ab+b^2$; $(a-b)^2=a^2-2ab+b^2$; $a^2-b^2=(a-b)(a+b)$.`],
@@ -422,18 +391,13 @@ window.LESSONS.push(
     ["$a^{2n+1}+b^{2n+1}$ (emelt)", R`Páratlan kitevőre: $a^{2n+1}+b^{2n+1}=(a+b)(a^{2n}-a^{2n-1}b+\dots-ab^{2n-1}+b^{2n})$ (váltakozó előjellel). Páros kitevőnél $a+b$ nem emelhető ki; $a^2+b^2$ valós együtthatókkal nem bontható szorzattá.`],
     ["Algebrai tört", R`Egyszerűsíteni csak szorzattá alakítás után, közös <em>tényezővel</em> lehet. Kikötés: a nevező nem lehet 0.`]
   ],
-  method: R`<p><strong>Szorzattá alakítás sorrendje – ezt érdemes mindig így végiggondolnod:</strong></p><ol>
-<li><strong>Kiemelés:</strong> van-e közös tényező? $6x^3-9x^2=3x^2(2x-3)$.</li>
-<li><strong>Nevezetes azonosság:</strong> két tag → $a^2-b^2$, $a^3\pm b^3$; három tag → teljes négyzet?</li>
-<li><strong>Csoportosítás:</strong> négy tagnál párosíts: $ax+ay+bx+by=(a+b)(x+y)$.</li>
-<li><strong>Másodfokú tag:</strong> gyöktényezős alak a megoldóképletből.</li>
-<li>Ellenőrzés: szorozd vissza.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Algebrai tört egyszerűsítése",
       q: R`Egyszerűsítsd: $\dfrac{x^2-9}{x^2+6x+9}$.`,
       steps: [R`Számláló: $(x-3)(x+3)$; nevező: $(x+3)^2$.`, R`Kikötés: $x\neq-3$.`, R`Egyszerűsítés $(x+3)$-mal: $\dfrac{x-3}{x+3}$.`],
       ans: R`$\dfrac{x-3}{x+3}$, ha $x\ne-3$.` },
-    { lvl: "alap", title: "Műveletek algebrai törtekkel",
+    { extra: true, lvl: "alap", title: "Műveletek algebrai törtekkel",
       q: R`Végezd el: $\dfrac{2}{x-1}-\dfrac{x+3}{x^2-1}$.`,
       steps: [R`$x^2-1=(x-1)(x+1)$, ez a közös nevező. Kikötés: $x\ne\pm1$.`, R`$\dfrac{2(x+1)-(x+3)}{(x-1)(x+1)}=\dfrac{x-1}{(x-1)(x+1)}$.`, R`Egyszerűsítve: $\dfrac1{x+1}$.`],
       ans: R`$\dfrac1{x+1}$, ha $x\ne\pm1$.` },
@@ -441,7 +405,7 @@ window.LESSONS.push(
       q: R`Bizonyítsd, hogy $7^{10}-1$ osztható 6-tal és 8-cal is.`,
       steps: [R`$a^n-b^n$ mindig osztható $a-b$-vel: $7^{10}-1^{10}$ osztható $7-1=6$-tal.`, R`Másrészt $7^{10}-1=(7^2)^5-1=49^5-1$, ami osztható $49-1=48$-cal, tehát 8-cal is.`],
       ans: R`$7-1=6$ és $49-1=48$ osztója a kifejezésnek.` },
-    { lvl: "emelt", title: "$a^5+b^5$",
+    { extra: true, lvl: "emelt", title: "$a^5+b^5$",
       q: R`Alakítsd szorzattá: $x^5+32$.`,
       steps: [R`$32=2^5$, tehát $x^5+2^5$, páratlan kitevő.`, R`$x^5+2^5=(x+2)(x^4-2x^3+4x^2-8x+16)$.`, R`Ellenőrzés $x=1$-re: $33=3\cdot(1-2+4-8+16)=3\cdot11$. ✓`],
       ans: R`$(x+2)(x^4-2x^3+4x^2-8x+16)$` }
@@ -462,7 +426,7 @@ window.LESSONS.push(
       hints: [R`$n^5-n=n(n^4-1)=n(n-1)(n+1)(n^2+1)$.`, R`2-vel és 3-mal osztható a három szomszédos szám szorzata miatt. 5-tel: vizsgáld a maradékokat.`],
       sol: R`$n^5-n=(n-1)n(n+1)(n^2+1)$. Három szomszédos szám szorzata osztható 2-vel és 3-mal. 5-tel: ha $n$ maradéka 0, 1 vagy 4, akkor $n$, $n-1$ vagy $n+1$ osztható 5-tel; ha 2 vagy 3, akkor $n^2+1$ maradéka $4+1=5$ ill. $9+1=10$, osztható 5-tel. Mivel 2, 3, 5 páronként relatív prímek, $30\mid n^5-n$.` }
   ],
-  summary: R`<ul><li>Szorzattá alakítás: kiemelés → nevezetes azonosság → csoportosítás.</li><li>$a^n-b^n$ mindig osztható $(a-b)$-vel; páratlan $n$-re $a^n+b^n$ osztható $(a+b)$-vel.</li><li>Törtet csak közös tényezővel egyszerűsíts, és írd ki a kikötést.</li></ul>`,
+  summary: R`<ul><li>Emelt szinten a polinom fokát és rendezett alakját, valamint $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítását kell ismerned.</li><li>Szorzattá alakításnál a kiemeléssel kezdj, utána keress nevezetes azonosságot, négy tagnál csoportosíts.</li><li>Algebrai törtnél a kikötést az eredeti nevezőből írd fel, és vidd végig a válaszig.</li></ul>`,
   cards: [
     [R`$(a\pm b)^2$`, R`$a^2\pm2ab+b^2$`],
     [R`$a^2-b^2$`, R`$(a-b)(a+b)$`],

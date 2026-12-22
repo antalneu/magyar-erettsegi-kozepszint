@@ -25,7 +25,7 @@ Object.assign(window.ENRICH, {
     [R`Olvasd ki, mi az adat és mi a kérdés`, R`<p>Mi egy adat (egy tanuló, egy nap, egy mérés)? Számok vagy kategóriák? A kérdés arányra, összehasonlításra vagy változásra vonatkozik? Ez dönti el a diagram típusát.</p>`],
     [R`Készíts gyakorisági táblázatot`, R`<p>Értékenként (vagy osztályonként) számold meg az előfordulásokat. <strong>Ellenőrzés:</strong> a gyakoriságok összege $n$.</p>`],
     [R`Számold ki a relatív gyakoriságokat`, R`<p>Minden gyakoriságot ossz el $n$-nel. Összegük 1 (vagy 100%) – ha nem jön ki, számolási hiba van (kerekítésnél legfeljebb néhány tized eltérés lehet).</p>`],
-    [R`Ha kell, számold ki a diagram méreteit`, R`<p>Kördiagramnál a szög $\frac{k_i}{n}\cdot360^\circ$, összegük $360^\circ$. Sodrófánál rendezd az adatokat, és határozd meg az öt jellemző értéket.</p>`],
+    [R`Ha kell, számold ki a diagram méreteit`, R`<p>Kördiagramnál a szög $\frac{k_i}{n}\cdot360^\circ$, összegük $360^\circ$. Sodrófánál rendezd az adatokat, és határozd meg az öt jellemző értéket. Alsó kvartilis: az alsó félhez tartozó adatok mediánja; felső kvartilis: a felső félé. (Páratlan elemszámnál a mediánt egyik félhez sem soroljuk – a tankönyvek ebben eltérhetnek, mindig a tanult módszert alkalmazd következetesen.)</p>`],
     [R`Rajzolj, és írd rá a feliratokat`, R`<p>Tengelyfeliratok, mértékegység, jelmagyarázat. Az ábra akkor jó, ha egy idegen is megérti magyarázat nélkül.</p>`],
     [R`Értelmezd egy-két mondatban`, R`<p>Mit mutat a diagram? Hol van a legtöbb adat, mekkora a szóródás, mi tér el? Sodrófánál hasonlítsd össze a mediánokat, a doboz szélességét és a terjedelmet.</p>`]
   ],

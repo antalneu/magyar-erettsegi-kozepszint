@@ -95,7 +95,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A Pascal-háromszög képzési szabályának igazolása.`, data: R`$\binom nk=\frac{n!}{k!(n-k)!}$; közös nevező: $(k+1)!(n-k)!$.`, why: R`Két törtet összeadva közös nevezőre hozunk, és a számlálót kiemeléssel egyszerűsítjük.`, check: R`$n=4$, $k=1$: $\binom41+\binom42=4+6=10=\binom52$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Közelítés a binomiális tétellel",
+    { extra: true, lvl: "kozep", title: "Közelítés a binomiális tétellel",
       q: R`Számítsd ki $1{,}02^6$ közelítő értékét a binomiális tétel első három tagjával! Mekkora a következő (4.) tag, és ez mit mond a pontosságról?`,
       goal: R`$1{,}02^6$ közelítése és a hiba becslése.`,
       data: R`$1{,}02^6=(1+0{,}02)^6$; $a=1$, $b=0{,}02$, $n=6$.`,
@@ -132,7 +132,7 @@ Object.assign(window.ENRICH, {
     aims: [R`hétköznapi helyzeteket (ismeretség, mérkőzés, úthálózat) gráffal modellezni;`, R`a fokszámösszeg tételével eldönteni, létezik-e egy gráf, és kiszámolni az élek számát;`, R`a teljes gráf és a fa élszámát használni;`, R`emelt szinten: a definíciókat (út, kör, fa, komplementer, izomorfia) pontosan kimondani és az alaptételeket bizonyítani.`],
     exam: R`Középszinten jellemzően egy-két rövid kérdés (mérkőzések, kézfogások száma, létezik-e gráf). Emelt szinten indoklást kérnek: miért nem létezik, miért van két azonos fokú pont, miért $n-1$ éle van egy fának.`
   },
-  plain: R`<p>Egy gráf pontokból és vonalakból (élekből) áll. A pontok lehetnek emberek, városok, csapatok; az élek a kapcsolatok köztük. A <strong>fokszám</strong> megmondja, hány él indul ki egy pontból – például hány ismerőse van valakinek.</p><p>A legfontosabb összefüggés: minden él két pontot köt össze, ezért ha minden pont fokszámát összeadjuk, minden élt kétszer számoltunk. Így a <strong>fokszámok összege mindig az élek számának kétszerese</strong> – tehát páros szám.</p>`,
+  plain: R`<p>Egy gráf pontokból és vonalakból (élekből) áll. A pontok lehetnek emberek, városok, csapatok; az élek a kapcsolatok köztük. A <strong>fokszám</strong> megmondja, hány él indul ki egy pontból – például hány ismerőse van valakinek.</p>`,
   notation: [[R`$G$`, R`a gráf`], [R`$n$`, R`a pontok (csúcsok) száma`], [R`$e$ vagy $|E|$`, R`az élek száma`], [R`$\deg(v)$`, R`a $v$ pont fokszáma`], [R`$K_n$`, R`$n$ pontú teljes gráf`], [R`$\overline G$`, R`a $G$ egyszerű gráf komplementere`]],
   choose: [
     [R`„mindenki mindenkivel” (kézfogás, körmérkőzés)`, R`teljes gráf: $\binom n2=\frac{n(n-1)}2$ él`, R`egyszerű gráf`],
@@ -148,13 +148,11 @@ Object.assign(window.ENRICH, {
     [R`Rajzolj vázlatot`, R`<p>Kisebb esetekben a rajz azonnal megmutatja a szerkezetet; nagyobbaknál elég egy részlet.</p>`],
     [R`Írd fel a fokszámokat, és ellenőrizd a paritást`, R`<p>Páratlan fokszámösszeg → nincs ilyen gráf. Egyszerű gráfban egy fok sem lehet nagyobb $n-1$-nél.</p>`],
     [R`Számolj élszámot a megfelelő képlettel`, R`<p>$e=\frac{\sum\deg}2$; teljes gráfnál $\binom n2$; fánál $n-1$; komplementernél $\binom n2-e$.</p>`],
-    [R`Létezésnél adj példát, nemlétezésnél indokot`, R`<p>Ha létezik, rajzolj egy konkrét gráfot, és számold meg rajta a fokokat. Ha nem, mondd ki, melyik feltétel sérül.</p>`]
+    [R`Létezésnél adj példát, nemlétezésnél indokot`, R`<p>Ha létezik, rajzolj egy konkrét gráfot, és számold meg rajta a fokokat. Ha nem, mondd ki, melyik feltétel sérül (paritás, fokszám-korlát, skatulyaelv).</p>`]
   ],
   exMeta: [
     { goal: R`A kézfogások száma.`, data: R`8 ember, mindenki mindenkivel pontosan egyszer.`, why: R`„Mindenki mindenkivel egyszer” → teljes gráf; az élszám kétféleképpen is számolható.`, check: R`A fokszámösszeg ($56$) és a $\binom82$ ugyanazt adja ✓.` },
-    { goal: R`Annak eldöntése, létezik-e a megadott fokszámú gráf.`, data: R`Két fokszámsorozat, mindkettő 5 elemű.`, why: R`A fokszámösszeg tétele szerint az összeg páros kell legyen – ez a leggyorsabb próba.`, check: R`A páratlan fokú pontok száma mindkét sorozatban páratlan (3, illetve 5) – ez is mutatja, hogy nem létezhetnek ✓.` },
-    { goal: R`Két azonos fokszámú pont létezésének bizonyítása.`, data: R`$n$ pont, egyszerű gráf: a fokszám $0$ és $n-1$ közé esik.`, why: R`„Van kettő, amelyek…” → skatulyaelv. A kulcs, hogy a lehetséges értékek száma valójában csak $n-1$.`, check: R`Kis eset: 3 pontú út fokszámai 1, 2, 1 – valóban van két egyforma ✓.` },
-    { goal: R`Az utak száma a 12 település között.`, data: R`Bármely két település között pontosan egy út vezet.`, why: R`Ez a fa jellemző tulajdonsága, ezért a fa élszám-tételét használjuk.`, check: R`Ha egy éllel több lenne, kör keletkezne, és két település között két út lenne; ha eggyel kevesebb, a hálózat szétesne ✓.` }
+    { goal: R`Két azonos fokszámú pont létezésének bizonyítása.`, data: R`$n$ pont, egyszerű gráf: a fokszám $0$ és $n-1$ közé esik.`, why: R`„Van kettő, amelyek…” → skatulyaelv. A kulcs, hogy a lehetséges értékek száma valójában csak $n-1$.`, check: R`Kis eset: 3 pontú út fokszámai 1, 2, 1 – valóban van két egyforma ✓.` }
   ],
   exAdd: [
     { lvl: "kozep", title: "Hiányzó fokszám és egy példagráf",

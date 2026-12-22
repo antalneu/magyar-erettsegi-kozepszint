@@ -19,12 +19,7 @@ window.LESSONS.push(
     ["Inverzfüggvény (emelt)", R`Ha $f$ kölcsönösen egyértelmű, inverze $f^{-1}\colon R_f\to D_f$, amelyre $f^{-1}(f(x))=x$. Grafikonja $f$ grafikonjának tükörképe az $y=x$ egyenesre.`],
     ["Összetett függvény (emelt)", R`$(f\circ g)(x)=f(g(x))$: előbb $g$-t, aztán $f$-et alkalmazzuk. $g$ a belső, $f$ a külső függvény. Általában $f\circ g\ne g\circ f$.`]
   ],
-  method: R`<p><strong>Inverzfüggvény meghatározása:</strong></p><ol>
-<li>Ellenőrizd, hogy $f$ kölcsönösen egyértelmű (ha nem, szűkítsd le).</li>
-<li>Írd fel: $y=f(x)$, és fejezd ki $x$-et $y$-nal.</li>
-<li>Cseréld fel a betűket: $f^{-1}(x)=\dots$</li>
-<li>$D_{f^{-1}}=R_f$ és $R_{f^{-1}}=D_f$.</li>
-<li>Ellenőrzés: $f(f^{-1}(x))=x$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szöveges függvény",
       q: R`Egy taxi alapdíja 1000 Ft, és kilométerenként 450 Ft-ot számol. Írd fel a fizetendő összeget a megtett út függvényében! Hány km-t utazott, aki 6400 Ft-ot fizetett?`,
@@ -34,7 +29,7 @@ window.LESSONS.push(
       q: R`Határozd meg $f(x)=2x-3$ ($x\in\mathbb{R}$) és $g(x)=x^2+1$ ($x\ge0$) inverzét.`,
       steps: [R`$y=2x-3\Rightarrow x=\frac{y+3}2$, tehát $f^{-1}(x)=\frac{x+3}2$, $x\in\mathbb{R}$.`, R`$g$ a $[0;\infty[$-en szigorúan nő, így kölcsönösen egyértelmű, $R_g=[1;\infty[$.`, R`$y=x^2+1\Rightarrow x=\sqrt{y-1}$ (mert $x\ge0$). $g^{-1}(x)=\sqrt{x-1}$, $x\ge1$.`, R`Ellenőrzés: $g(g^{-1}(x))=(x-1)+1=x$. ✓`],
       ans: R`$f^{-1}(x)=\frac{x+3}2$; $g^{-1}(x)=\sqrt{x-1}$, $x\ge1$.` },
-    { lvl: "emelt", title: "Összetett függvény",
+    { extra: true, lvl: "emelt", title: "Összetett függvény",
       q: R`$f(x)=x^2$, $g(x)=x+1$. Add meg $f\circ g$ és $g\circ f$ hozzárendelési szabályát!`,
       steps: [R`$(f\circ g)(x)=f(x+1)=(x+1)^2$.`, R`$(g\circ f)(x)=g(x^2)=x^2+1$.`, R`$x=1$-re: $4\ne2$, tehát a sorrend számít.`],
       ans: R`$(x+1)^2$ és $x^2+1$.` }
@@ -58,7 +53,7 @@ window.LESSONS.push(
       hints: [R`$f(g(x))=\sqrt{4-x^2}$.`, R`A gyök alatt $\ge0$: $4-x^2\ge0$.`],
       sol: R`$(f\circ g)(x)=\sqrt{4-x^2}$. ÉT: $-2\le x\le2$. A gyök alatti kifejezés értékei $[0;4]$, így az értékkészlet $[0;2]$. (A grafikon egy félkör.)` }
   ],
-  summary: R`<ul><li>Függvény: az ÉT minden eleméhez pontosan egy érték.</li><li>Kölcsönösen egyértelmű → van inverz; grafikonja tükörkép az $y=x$-re.</li><li>$(f\circ g)(x)=f(g(x))$, a sorrend számít.</li><li>Leszűkítéssel nem kölcsönösen egyértelmű függvényből is képezhető inverz.</li></ul>`,
+  summary: R`<ul><li>Kölcsönösen egyértelmű → van inverz; grafikonja tükörkép az $y=x$-re.</li><li>Összetett függvénynél a sorrend számít.</li><li>Leszűkítéssel nem kölcsönösen egyértelmű függvényből is képezhető inverz.</li></ul>`,
   cards: [
     [R`Függvény definíciója`, R`Hozzárendelés, amely $A$ minden eleméhez $B$ pontosan egy elemét rendeli.`],
     [R`Inverzfüggvény feltétele`, R`A függvény kölcsönösen egyértelmű.`],
@@ -90,9 +85,7 @@ window.LESSONS.push(
     [R`$\sin x$, $\cos x$ (emelt)`, R`$D=\mathbb{R}$, $R=[-1;1]$, periódus $2\pi$. $\sin$ páratlan, zérushelyei $k\pi$; $\cos$ páros, zérushelyei $\frac\pi2+k\pi$.`],
     [R`$\mathrm{tg}\,x$ (emelt)`, R`$D=\mathbb{R}\setminus\{\frac\pi2+k\pi\}$, $R=\mathbb{R}$, periódus $\pi$, páratlan, a periódusokon belül szigorúan nő, függőleges aszimptoták.`]
   ],
-  method: R`<p><strong>Függvény jellemzésének szempontjai – mindig ebben a sorrendben haladj:</strong></p><ol>
-<li>Értelmezési tartomány.</li><li>Értékkészlet.</li><li>Zérushely(ek).</li><li>Monotonitás (hol nő, hol csökken).</li><li>Szélsőérték (hely és érték).</li><li>Emelt: paritás, periodicitás, korlátosság, konvexitás.</li></ol>
-<p>Ábrázolásnál keress jellemző pontokat (tengelymetszetek, csúcs, $(0;1)$, $(1;0)$), és ügyelj az aszimptotákra.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú függvény jellemzése",
       q: R`Jellemezd az $f(x)=x^2-4x+3$ függvényt!`,
@@ -102,7 +95,7 @@ window.LESSONS.push(
       q: R`Jellemezd az $f(x)=\log_{\frac12}x$ függvényt, és add meg, hol pozitív!`,
       steps: [R`$D=]0;\infty[$, $R=\mathbb{R}$, zérushely $x=1$.`, R`Az alap $\frac12<1$, ezért szigorúan csökkenő.`, R`Így $f(x)>0\iff x<1$, azaz $0<x<1$.`, R`Nincs szélsőértéke, nem korlátos, konvex.`],
       ans: R`Szigorúan csökkenő, $0<x<1$ esetén pozitív.` },
-    { lvl: "emelt", title: "Összetett függvény képzése",
+    { extra: true, lvl: "emelt", title: "Összetett függvény képzése",
       q: R`Írd fel az $f(x)=\sin x$ és $g(x)=|x|$ függvényekből képzett $f\circ g$ és $g\circ f$ függvényt, és mondj egy-egy tulajdonságot!`,
       steps: [R`$(f\circ g)(x)=\sin|x|$: páros függvény (mert $|{-x}|=|x|$), nem periodikus.`, R`$(g\circ f)(x)=|\sin x|$: periódusa $\pi$, értékkészlete $[0;1]$.`],
       ans: R`$\sin|x|$ páros; $|\sin x|$ periódusa $\pi$.` }
@@ -152,18 +145,13 @@ window.LESSONS.push(
     ["$f(ax)$ (emelt)", R`Az $x$-tengely mentén $\frac1{|a|}$-szeresére változik ($|a|>1$: zsugorítás, $|a|<1$: nyújtás; $a<0$: tükrözés az $y$-tengelyre is). Pl. $\sin2x$ periódusa $\pi$.`],
     ["Sorrend (emelt)", R`$c\cdot f(x+b)+d$ esetén: 1. eltolás vízszintesen ($-b$), 2. nyújtás $c$-vel, 3. eltolás függőlegesen ($d$). Belülről kifelé haladj!`]
   ],
-  method: R`<p><strong>Ábrázolás lépésenként, pl. $g(x)=-2\sqrt{x+1}+3$:</strong></p><ol>
-<li>Azonosítsd az alapfüggvényt: $\sqrt x$.</li>
-<li>„Belső” transzformációk ($x$-re hatnak): $x+1$ → balra 1-gyel.</li>
-<li>„Külső” transzformációk az értékre: $\cdot(-2)$ → kétszeres nyújtás és tükrözés az $x$-tengelyre; $+3$ → fel 3-mal.</li>
-<li>Kövess végig egy-két jellemző pontot: $(0;0)\to(-1;0)\to(-1;0)\to(-1;3)$; $(1;1)\to(0;1)\to(0;-2)\to(0;1)$.</li>
-<li>Olvasd le az új tulajdonságokat: $D=[-1;\infty[$, $R=]-\infty;3]$, szigorúan csökken.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú transzformált",
       q: R`Ábrázold és jellemezd: $f(x)=2(x-1)^2-3$.`,
       steps: [R`Alapfüggvény $x^2$, jobbra 1-gyel, kétszeres nyújtás, le 3-mal.`, R`Csúcs: $(1;-3)$; minimum $-3$; $R=[-3;\infty[$.`, R`Zérushelyek: $(x-1)^2=1{,}5$, $x=1\pm\sqrt{1{,}5}\approx1\pm1{,}22$.`],
       ans: R`Csúcs $(1;-3)$, felfelé nyíló, „karcsúbb” parabola.` },
-    { lvl: "alap", title: "Abszolútérték",
+    { extra: true, lvl: "alap", title: "Abszolútérték",
       q: R`Ábrázold: $g(x)=|x^2-4|$. Hány megoldása van a $|x^2-4|=3$ egyenletnek?`,
       steps: [R`$x^2-4$ parabola, zérushelyek $\pm2$, csúcs $(0;-4)$.`, R`A $[-2;2]$ közötti részt (ami a tengely alatt van) felfelé tükrözzük: csúcs $(0;4)$ lesz.`, R`Az $y=3$ egyenes 4 pontban metszi a grafikont (kettő a „púpon”, kettő a szárakon).`],
       ans: R`4 megoldás: $x=\pm1$ és $x=\pm\sqrt7$.` },
@@ -187,7 +175,7 @@ window.LESSONS.push(
       hints: [R`$\frac x2-\frac\pi4=\frac12\left(x-\frac\pi2\right)$.`, R`A koszinusz maximuma ott, ahol a belső kifejezés $2k\pi$.`],
       sol: R`Periódus: $\dfrac{2\pi}{\frac12}=4\pi$. $R=[-3;3]$. Maximum: $\frac x2-\frac\pi4=2k\pi$, $x=\frac\pi2+4k\pi$, $k\in\mathbb{Z}$.` }
   ],
-  summary: R`<ul><li>Külső (érték) transzformációk: $+d$ fel, $\cdot c$ nyújtás, $|\cdot|$ felfelé tükrözés.</li><li>Belső ($x$-re ható): $x+b$ → eltolás $-b$-vel, $ax$ → zsugorítás $\frac1{|a|}$-szorosra.</li><li>Kövess végig jellemző pontokat.</li></ul>`,
+  summary: R`<ul><li>A függvényértékre ható (külső) transzformáció úgy hat, ahogy várnád: eltol, nyújt, tükröz.</li><li>A zárójelen belüli (belső) transzformáció fordítva hat; több lépésnél belülről kifelé haladj.</li><li>Kövess végig jellemző pontokat.</li></ul>`,
   cards: [
     [R`$f(x-c)$, $c>0$`, R`Eltolás jobbra $c$-vel.`],
     [R`$c\cdot f(x)$, $c<0$`, R`$|c|$-szeres nyújtás + tükrözés az $x$-tengelyre.`],
@@ -214,18 +202,13 @@ window.LESSONS.push(
     ["Korlátosság (emelt)", R`Felülről korlátos, ha van $K$, hogy $f(x)\le K$ mindenhol; alulról hasonlóan. Korlátos, ha mindkettő.`],
     ["Konvexitás (emelt)", R`Konvex egy intervallumon, ha bármely két pontját összekötő húr a grafikon fölött (nem alatta) halad. Konkáv, ha alatta. Pl. $x^2$ konvex, $\sqrt x$ konkáv.`]
   ],
-  method: R`<p><strong>Másodfokú szélsőérték-feladat (pl. legnagyobb terület):</strong></p><ol>
-<li>Válassz változót ($x$), és írd fel a vizsgált mennyiséget $x$ függvényeként.</li>
-<li>Add meg az $x$ lehetséges értékeit (ÉT a feladat szövegéből).</li>
-<li>Hozd teljes négyzetes alakra vagy számold ki a csúcsot: $x_0=-\frac b{2a}$.</li>
-<li>Ellenőrizd, hogy $x_0$ benne van-e az ÉT-ben; ha nincs, a szélsőérték a tartomány szélén van.</li>
-<li>Válaszolj a kérdésre (méretek és a szélsőérték is).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Grafikon alapján",
       q: R`Jellemezd a $[-3;3]$-on értelmezett $f(x)=x^2-2|x|$ függvényt.`,
       steps: [R`$x\ge0$: $x^2-2x=(x-1)^2-1$; $x<0$: $(x+1)^2-1$.`, R`Zérushelyek: $-2$, $0$, $2$.`, R`Minimum $-1$ az $x=\pm1$ helyeken; maximum $f(\pm3)=3$; helyi maximum $f(0)=0$.`, R`Csökken $[-3;-1]$-en és $[0;1]$-en, nő $[-1;0]$-n és $[1;3]$-on. $R=[-1;3]$.`],
       ans: R`$R=[-1;3]$, min. $-1$ ($x=\pm1$), max. $3$ ($x=\pm3$).` },
-    { lvl: "emelt", title: "Paritás",
+    { extra: true, lvl: "emelt", title: "Paritás",
       q: R`Páros vagy páratlan: (a) $f(x)=x^3-x$; (b) $g(x)=x^2+\cos x$; (c) $h(x)=x^2+x$?`,
       steps: [R`(a) $f(-x)=-x^3+x=-f(x)$: páratlan.`, R`(b) $g(-x)=x^2+\cos x=g(x)$: páros.`, R`(c) $h(-1)=0$, $h(1)=2$: sem $h(-1)=h(1)$, sem $h(-1)=-h(1)$: egyik sem.`],
       ans: R`(a) páratlan, (b) páros, (c) egyik sem.` },
@@ -249,7 +232,7 @@ window.LESSONS.push(
       hints: [R`Helyezd koordináta-rendszerbe: a befogók a tengelyeken, az átfogó egyenese $\frac x{16}+\frac y{12}=1$.`, R`A téglalap csúcsa az átfogón: $y=12-\frac34x$.`],
       sol: R`$T(x)=x\left(12-\frac34x\right)=-\frac34x^2+12x$, $0<x<16$. Csúcs: $x=8$, $T(8)=8\cdot6=48\ \text{cm}^2$ (a háromszög területének fele).` }
   ],
-  summary: R`<ul><li>Jellemzés: ÉT, ÉK, zérushely, monotonitás, szélsőérték; emelten paritás, periodicitás, korlátosság, konvexitás.</li><li>Páros: $f(-x)=f(x)$; páratlan: $f(-x)=-f(x)$.</li><li>Másodfokú szélsőérték: csúcspont, ellenőrizd az ÉT-t.</li></ul>`,
+  summary: R`<ul><li>A paritást általános $f(-x)$-szel vizsgáld, ne egy-két számmal.</li><li>Másodfokú szélsőérték: csúcspont, ellenőrizd az ÉT-t.</li><li>Szélsőérték-feladatnál a méreteket és a szélsőértéket is add meg.</li></ul>`,
   cards: [
     [R`Páros függvény`, R`$f(-x)=f(x)$; szimmetrikus az $y$-tengelyre.`],
     [R`Páratlan függvény`, R`$f(-x)=-f(x)$; szimmetrikus az origóra.`],
@@ -276,11 +259,7 @@ window.LESSONS.push(
     ["Határérték-tételek (emelt)", R`Ha $a_n\to A$ és $b_n\to B$, akkor $a_n\pm b_n\to A\pm B$, $a_nb_n\to AB$, és ha $B\ne0$, $b_n\ne0$: $\frac{a_n}{b_n}\to\frac AB$.`],
     ["Nevezetes határértékek", R`$\frac1n\to0$; $q^n\to0$, ha $|q|<1$; konstans sorozat a konstanshoz tart.`]
   ],
-  method: R`<p><strong>Tört alakú sorozat határértéke:</strong></p><ol>
-<li>Oszd el a számlálót és a nevezőt $n$ legmagasabb, a nevezőben szereplő hatványával.</li>
-<li>Használd: $\frac1n\to0$, $\frac1{n^2}\to0$.</li>
-<li>Alkalmazd a határérték-tételeket.</li></ol>
-<p><strong>Konvergencia igazolása definícióval:</strong> számold ki $|a_n-A|$-t, oldd meg a $|a_n-A|<\varepsilon$ egyenlőtlenséget $n$-re, és add meg a küszöbindexet.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Rekurzív sorozat",
       q: R`$a_1=2$, $a_{n+1}=3a_n-1$. Írd fel az első öt tagot!`,
@@ -290,7 +269,7 @@ window.LESSONS.push(
       q: R`Vizsgáld az $a_n=\dfrac{2n+1}{n+1}$ sorozatot!`,
       steps: [R`Átalakítás: $a_n=\dfrac{2(n+1)-1}{n+1}=2-\dfrac1{n+1}$.`, R`$\frac1{n+1}$ szigorúan csökken, tehát $a_n$ szigorúan nő.`, R`Korlátok: $a_1=1{,}5$ a legkisebb, és $a_n<2$ minden $n$-re: $1{,}5\le a_n<2$.`, R`Határérték: $\frac1{n+1}\to0$, tehát $a_n\to2$.`, R`Definícióval: $|a_n-2|=\frac1{n+1}<\varepsilon\iff n>\frac1\varepsilon-1$. Pl. $\varepsilon=0{,}01$: $N=99$.`],
       ans: R`Szigorúan növő, korlátos, határértéke 2.` },
-    { lvl: "emelt", title: "Határérték-tételek",
+    { extra: true, lvl: "emelt", title: "Határérték-tételek",
       q: R`Számítsd ki: $\lim\limits_{n\to\infty}\dfrac{3n^2-n+5}{2n^2+7}$.`,
       steps: [R`Osszunk $n^2$-tel: $\dfrac{3-\frac1n+\frac5{n^2}}{2+\frac7{n^2}}$.`, R`A számláló $3$-hoz, a nevező $2$-höz tart (és $2\ne0$).`],
       ans: R`$\frac32$` }
@@ -339,16 +318,13 @@ window.LESSONS.push(
     ["Összeg – mértani", R`$q\ne1$: $S_n=a_1\dfrac{q^n-1}{q-1}$; $q=1$: $S_n=na_1$.`],
     ["Közép-tulajdonság", R`Számtani: $a_n=\frac{a_{n-1}+a_{n+1}}2$. Mértani: $a_n^2=a_{n-1}a_{n+1}$ (pozitív tagoknál $a_n$ a szomszédok mértani közepe).`]
   ],
-  method: R`<p><strong>Az összegképletek bizonyítása (szóbelin és írásbelin is):</strong></p><ol>
-<li><strong>Számtani</strong> – Gauss-ötlet: írd fel $S_n$-t kétszer, egyszer növekvő, egyszer csökkenő sorrendben, és add össze a kettőt tagonként. Minden pár összege $a_1+a_n$ (mert $a_k+a_{n+1-k}=2a_1+(n-1)d$), $n$ pár van: $2S_n=n(a_1+a_n)$.</li>
-<li><strong>Mértani</strong>: $S_n=a_1+a_1q+\dots+a_1q^{n-1}$. Szorozd $q$-val: $qS_n=a_1q+\dots+a_1q^n$. Kivonva: $qS_n-S_n=a_1q^n-a_1$, így $q\ne1$ esetén $S_n=a_1\frac{q^n-1}{q-1}$.</li></ol>
-<p><strong>Feladatmegoldásnál:</strong> írj fel mindent $a_1$ és $d$ (vagy $q$) segítségével, így két ismeretlenes egyenletrendszert kapsz.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Számtani sorozat",
       q: R`Egy számtani sorozat első tagja 3, differenciája 4. Mennyi a 20. tag és az első 20 tag összege?`,
       steps: [R`$a_{20}=3+19\cdot4=79$.`, R`$S_{20}=\frac{3+79}2\cdot20=820$.`],
       ans: R`$a_{20}=79$, $S_{20}=820$.` },
-    { lvl: "alap", title: "Mértani sorozat",
+    { extra: true, lvl: "alap", title: "Mértani sorozat",
       q: R`Egy mértani sorozat első tagja 2, hányadosa 3. Mennyi a 6. tag és az első 6 tag összege?`,
       steps: [R`$a_6=2\cdot3^5=486$.`, R`$S_6=2\cdot\frac{3^6-1}{3-1}=729-1=728$.`, R`Ellenőrzés: $2+6+18+54+162+486=728$. ✓`],
       ans: R`$a_6=486$, $S_6=728$.` },
@@ -356,7 +332,7 @@ window.LESSONS.push(
       q: R`Egy számtani sorozat 5. tagja 17, első 10 tagjának összege 185. Add meg az első tagot és a differenciát!`,
       steps: [R`$a_1+4d=17$ és $\frac{2a_1+9d}2\cdot10=185$, azaz $2a_1+9d=37$.`, R`Az első kétszeresét kivonva: $d=3$, $a_1=5$.`],
       ans: R`$a_1=5$, $d=3$.` },
-    { lvl: "emelt", title: "Számtani és mértani együtt",
+    { extra: true, lvl: "emelt", title: "Számtani és mértani együtt",
       q: R`Három szám egy számtani sorozat egymást követő tagjai, összegük 15. Ha a harmadikhoz 4-et adunk, mértani sorozatot kapunk. Melyek a számok?`,
       steps: [R`Legyenek $5-d$, $5$, $5+d$ (a középső 5, mert az összeg $3\cdot5$).`, R`Mértani: $5-d$, $5$, $9+d$, tehát $25=(5-d)(9+d)$.`, R`$25=45+5d-9d-d^2$, $d^2+4d-20=0$, $d=-2\pm\sqrt{24}=-2\pm2\sqrt6$.`, R`$d=-2+2\sqrt6\approx2{,}90$: számok $\approx2{,}10;\ 5;\ 7{,}90$. $d=-2-2\sqrt6\approx-6{,}90$: $\approx11{,}90;\ 5;\ -1{,}90$.`, R`Ellenőrzés az első esetben: $(7-2\sqrt6)(7+2\sqrt6)=49-24=25$. ✓`],
       ans: R`$7-2\sqrt6;\ 5;\ 3+2\sqrt6$ vagy $7+2\sqrt6;\ 5;\ 3-2\sqrt6$.` }
@@ -377,7 +353,7 @@ window.LESSONS.push(
       hints: [R`$S_n=\frac{14+4(n-1)}2n=n(2n+5)$.`, R`$2n^2+5n-1000>0$.`],
       sol: R`$S_n=2n^2+5n>1000$. A $2n^2+5n-1000=0$ pozitív gyöke $\frac{-5+\sqrt{8025}}4\approx21{,}15$. Tehát $n=22$ tagot kell összeadni. Ellenőrzés: $S_{21}=21\cdot47=987$, $S_{22}=22\cdot49=1078$. ✓` }
   ],
-  summary: R`<ul><li>Számtani: $a_n=a_1+(n-1)d$, $S_n=\frac{a_1+a_n}2n$.</li><li>Mértani: $a_n=a_1q^{n-1}$, $S_n=a_1\frac{q^n-1}{q-1}$ ($q\ne1$).</li><li>Bizonyítás: Gauss-féle párosítás, illetve $qS_n-S_n$.</li><li>Feladatnál mindent $a_1$-gyel és $d$-vel/$q$-val fejezz ki.</li></ul>`,
+  summary: R`<ul><li>Az összegképleteket bizonyítani is kell: Gauss-féle párosítás, illetve $qS_n-S_n$.</li><li>Feladatnál mindent $a_1$-gyel és $d$-vel/$q$-val fejezz ki.</li><li>Ha a tagok száma az ismeretlen, egyenletet vagy egyenlőtlenséget oldasz meg $n$-re, és $n$ pozitív egész.</li></ul>`,
   cards: [
     [R`Számtani sorozat általános tagja`, R`$a_n=a_1+(n-1)d$`],
     [R`Számtani sorozat összege`, R`$S_n=\dfrac{a_1+a_n}2\cdot n$`],
@@ -403,7 +379,7 @@ window.LESSONS.push(
     ["Végtelen mértani sor összege", R`Ha $|q|<1$: $$a_1+a_1q+a_1q^2+\dots=\frac{a_1}{1-q}.$$ Ha $|q|\ge1$ (és $a_1\ne0$), a sor nem konvergens. A mértani sorozat miatt itt is $a_1\ne0$ és $q\ne0$; ha egy feladatban mégis $q=0$ adódik, a „sor” csak $a_1+0+0+\dots=a_1$, és a képlet ezt is helyesen adja.`],
     ["Miért?", R`$S_n=a_1\frac{1-q^n}{1-q}$, és $|q|<1$ esetén $q^n\to0$, így $S_n\to\frac{a_1}{1-q}$.`]
   ],
-  method: R`<ol><li>Azonosítsd az első tagot ($a_1$) és a hányadost ($q$) – ehhez osszd el a második tagot az elsővel.</li><li>Ellenőrizd: $|q|<1$?</li><li>Alkalmazd: $S=\frac{a_1}{1-q}$.</li><li>Geometriai feladatnál figyelj, hogy a sor az első alakzattól vagy csak a másodiktól indul.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Szakaszos tizedestört",
       q: R`Írd fel törtként a $0{,}\dot3$ és a $0{,}\dot1\dot2$ számot végtelen mértani sor segítségével.`,
@@ -413,7 +389,7 @@ window.LESSONS.push(
       q: R`Egy labdát 2 m magasról ejtünk le; minden pattanás után az előző magasság $\frac34$-ére emelkedik. Összesen mekkora utat tesz meg (elméletileg)?`,
       steps: [R`Lefelé először 2 m. Utána minden pattanás fel és le is: $2\cdot(1{,}5+1{,}125+\dots)$.`, R`A zárójelben végtelen mértani sor: $a_1=1{,}5$, $q=0{,}75$: összege $\frac{1{,}5}{0{,}25}=6$.`, R`Összesen: $2+2\cdot6=14$ m.`],
       ans: R`14 m.` },
-    { lvl: "emelt", title: "Egymásba írt négyzetek",
+    { extra: true, lvl: "emelt", title: "Egymásba írt négyzetek",
       q: R`Egy 4 cm oldalú négyzet oldalfelező pontjai újabb négyzetet határoznak meg, ennek oldalfelező pontjai újabbat, és így tovább. Mennyi az összes négyzet területének összege?`,
       steps: [R`Az új négyzet területe mindig a régi fele (oldala $\frac{\sqrt2}2$-szerese).`, R`Területek: $16, 8, 4, \dots$: $a_1=16$, $q=\frac12$.`, R`Összeg: $\frac{16}{1-\frac12}=32$.`],
       ans: R`$32\ \text{cm}^2$.` }
@@ -427,7 +403,7 @@ window.LESSONS.push(
       hints: [R`$q=x-1$, feltétel $|x-1|<1$.`],
       sol: R`Konvergens, ha $|x-1|<1$, azaz $0<x<2$. Összege $\frac1{1-(x-1)}=\frac1{2-x}$. $\frac1{2-x}=3$, $x=\frac53$ (ez a $]0;2[$-ben van). ✓ (Az $x=1$ esetben $q=0$: ekkor a sor $1+0+0+\dots=1$, és a képlet is $\frac1{2-1}=1$-et ad.)` }
   ],
-  summary: R`<ul><li>Konvergens, ha $|q|<1$; összege $\frac{a_1}{1-q}$.</li><li>A sor összege a részletösszegek határértéke.</li></ul>`,
+  summary: R`<ul><li>Szakaszos tizedestört, pattogó labda, egymásba írt alakzatok: mindig az első tagot és a hányadost keresd meg.</li><li>Geometriai feladatnál figyelj, hogy a sor az első alakzattól vagy csak a másodiktól indul.</li></ul>`,
   cards: [[R`Végtelen mértani sor összege`, R`$\dfrac{a_1}{1-q}$, ha $|q|<1$`], [R`A végtelen sor összegének jelentése`, R`A részletösszegek sorozatának határértéke.`]],
   selfcheck: [[R`Konvergens-e $1-1+1-1+\dots$?`, R`Nem, $q=-1$; a részletösszegek $1,0,1,0,\dots$ – nincs határérték.`]],
   links: [["szamtani-mertani","A mértani sorozat összegképlete."],["sorozatok","A határérték fogalma."],["szamhalmazok","Szakaszos tizedestörtek."]]
@@ -444,18 +420,13 @@ window.LESSONS.push(
     ["Törlesztőrészlet", R`$H$ hitel, periódusonkénti kamattényező $q$, $n$ egyenlő részlet a periódusok végén. A tartozás a végére nulla: $Hq^n=r\frac{q^n-1}{q-1}$, így $$r=H\cdot\frac{q^n(q-1)}{q^n-1}.$$`],
     ["THM, kockázat", R`A teljes hiteldíj mutató a kamaton felül minden költséget tartalmaz. Változó kamatozásnál a részlet nőhet. Befektetésnél a magasabb hozam általában nagyobb kockázattal jár; a megtakarítás reálértékét az infláció csökkenti.`]
   ],
-  method: R`<p><strong>Pénzügyi feladat menete:</strong></p><ol>
-<li>Rajzolj időtengelyt: mikor, mennyit fizetnek be vagy ki.</li>
-<li>Határozd meg a periódust (év, hónap) és a periódusonkénti kamattényezőt (havi kamatnál $q=1+\frac p{100}$ a havi kamatlábbal!).</li>
-<li>Minden összeget vigyél ugyanarra az időpontra (általában a végére) $q$ megfelelő hatványával.</li>
-<li>A mértani sorozat összegképletével add össze.</li>
-<li>Ismeretlen kitevőnél ($n$) logaritmálj.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kamatos kamat",
       q: R`1 000 000 Ft-ot évi 4%-os kamatos kamatra teszünk. Mennyi lesz 5 év múlva? Hány év alatt nő 1,5 millióra?`,
       steps: [R`$t_5=1\,000\,000\cdot1{,}04^5\approx1\,216\,653$ Ft.`, R`$1{,}04^n=1{,}5$, $n=\frac{\lg1{,}5}{\lg1{,}04}\approx10{,}34$.`, R`Tehát a 11. év végére haladja meg (a kamatot évente írják jóvá).`],
       ans: R`$\approx1\,216\,653$ Ft; 11 év.` },
-    { lvl: "alap", title: "Gyűjtőjáradék",
+    { extra: true, lvl: "alap", title: "Gyűjtőjáradék",
       q: R`Minden év elején 200 000 Ft-ot teszünk be évi 5%-os kamatra. Mennyi lesz a számlán a 10. év végén?`,
       steps: [R`Az első befizetés 10 évet kamatozik: $200\,000\cdot1{,}05^{10}$; az utolsó 1 évet: $200\,000\cdot1{,}05$.`, R`Összeg: $200\,000\cdot1{,}05\cdot\frac{1{,}05^{10}-1}{0{,}05}\approx2\,641\,357$ Ft.`],
       ans: R`Kb. 2 641 357 Ft.` },
@@ -475,7 +446,7 @@ window.LESSONS.push(
       hints: [R`Mindkettőnél számold ki a részletet a törlesztőképlettel.`],
       sol: R`(A) $q=1{,}012$, $q^{24}\approx1{,}3315$: $r\approx2\,000\,000\cdot\frac{1{,}3315\cdot0{,}012}{0{,}3315}\approx96\,404$ Ft, összesen $\approx2\,313\,700$ Ft. (B) $q=1{,}009$, $q^{24}\approx1{,}2399$: $r\approx2\,000\,000\cdot\frac{1{,}2399\cdot0{,}009}{0{,}2399}\approx93\,030$ Ft, összesen $\approx2\,232\,722+80\,000=2\,312\,722$ Ft. A (B) nagyon kicsivel (kb. 1000 Ft-tal) kedvezőbb, gyakorlatilag egyenértékűek. Kockázati szempont: ha a hitelt előbb visszafizetnéd, a kezelési díj már elveszett.` }
   ],
-  summary: R`<ul><li>Kamatos kamat: $t_0q^n$.</li><li>Gyűjtőjáradék (év eleji befizetés): $aq\frac{q^n-1}{q-1}$.</li><li>Törlesztőrészlet: $r=H\frac{q^n(q-1)}{q^n-1}$.</li><li>Időtengely + mindent egy időpontra vigyél.</li></ul>`,
+  summary: R`<ul><li>Időtengely + mindent egy időpontra vigyél.</li><li>A periódus és a kamatláb mindig ugyanarra az időegységre vonatkozzon.</li><li>Év eleji befizetésnél az első befizetés $n$, az utolsó 1 periódust kamatozik; év végi befizetésnél az utolsó nem kamatozik.</li><li>Ismeretlen futamidőnél logaritmálj, és felfelé kerekíts egész periódusra.</li></ul>`,
   cards: [[R`Kamatos kamat`, R`$t_n=t_0\left(1+\frac p{100}\right)^n$`], [R`Gyűjtőjáradék (év eleji befizetés)`, R`$S=aq\dfrac{q^n-1}{q-1}$`], [R`Törlesztőrészlet`, R`$r=H\dfrac{q^n(q-1)}{q^n-1}$`]],
   selfcheck: [[R`Ha a havi kamat 1%, nagyobb-e az éves kamat 12%-nál?`, R`Igen: $1{,}01^{12}\approx1{,}1268$, kb. 12,68%.`]],
   links: [["szamtani-mertani","A mértani sorozat összegképlete."],["exp-log-egyenletek","Az ismeretlen futamidő logaritmussal."],["arany-szazalek","Százalékos változás szorzóval."]]
@@ -493,7 +464,7 @@ window.LESSONS.push(
     ["Egyoldali határérték", R`$x\to a^+$ (jobbról) és $x\to a^-$ (balról). A határérték akkor létezik, ha a két egyoldali egyenlő.`],
     ["Folytonosság", R`$f$ folytonos az $a$ pontban, ha értelmezett ott, van határértéke, és $\lim_{x\to a}f(x)=f(a)$. Szemléletesen: a grafikon „ceruza felemelése nélkül” rajzolható meg az $a$ környezetében.`]
   ],
-  method: R`<ol><li>Próbáld behelyettesíteni $a$-t. Ha értelmes számot kapsz és a függvény ott folytonos, az a határérték.</li><li>Ha $\frac00$ alakot kapsz: alakítsd szorzattá és egyszerűsíts.</li><li>Végtelenben: oszd el a legmagasabb hatvánnyal (mint sorozatoknál).</li><li>Ha $\frac c0$ ($c\ne0$): vizsgáld az egyoldali határértékeket ($\pm\infty$).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Hézagpont",
       q: R`Számítsd ki: $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}$.`,
@@ -515,7 +486,7 @@ window.LESSONS.push(
     { lvl: 2, q: R`Számítsd ki: $\lim\limits_{x\to1}\dfrac{x^2+x-2}{x^2-1}$.`, hints: [R`Számláló: $(x-1)(x+2)$.`], sol: R`$\frac{(x-1)(x+2)}{(x-1)(x+1)}=\frac{x+2}{x+1}\to\frac32$.` },
     { lvl: 3, q: R`Milyen $a$ esetén folytonos az $f(x)=\begin{cases}\frac{x^2-9}{x-3},&x\ne3\\ a,&x=3\end{cases}$ függvény?`, hints: [R`$\lim_{x\to3}$ értéke?`], sol: R`$\lim_{x\to3}(x+3)=6$, tehát $a=6$.` }
   ],
-  summary: R`<ul><li>Határérték: mihez közelít $f(x)$, ha $x\to a$ (az $a$-beli érték nem számít).</li><li>$\frac00$ → szorzattá alakítás.</li><li>Folytonos: $\lim_{x\to a}f(x)=f(a)$.</li><li>Aszimptoták: vízszintes ($x\to\pm\infty$), függőleges (végtelen határérték).</li></ul>`,
+  summary: R`<ul><li>Határérték: mihez közelít $f(x)$, ha $x\to a$ (az $a$-beli érték nem számít).</li><li>$\frac00$ → szorzattá alakítás.</li><li>Folytonos: a határérték egyenlő a helyettesítési értékkel.</li><li>Aszimptoták: vízszintes ($x\to\pm\infty$), függőleges (végtelen határérték).</li></ul>`,
   cards: [[R`Folytonosság $a$-ban`, R`$\lim_{x\to a}f(x)=f(a)$`], [R`Vízszintes aszimptota`, R`$y=A$, ha $\lim_{x\to\pm\infty}f(x)=A$`], [R`$\lim_{x\to0^+}\frac1x$`, R`$+\infty$`]],
   selfcheck: [[R`Folytonos-e $\frac1x$ a teljes ÉT-jén?`, R`Igen, az ÉT minden pontjában folytonos ($0$ nincs az ÉT-ben).`]],
   links: [["sorozatok","A sorozatok határértéke."],["derivalt","A differenciálhányados határérték."],["alapfuggvenyek","Aszimptoták az alapfüggvényeknél."]]
@@ -533,12 +504,7 @@ window.LESSONS.push(
     ["Összetett függvény", R`$\big(f(g(x))\big)'=f'(g(x))\cdot g'(x)$ – „külső derivált a belső helyen, szorozva a belső deriválttal”.`],
     ["Nevezetes deriváltak", R`$(x^n)'=nx^{n-1}$; $(\sin x)'=\cos x$; $(\cos x)'=-\sin x$; $(\mathrm{tg}\,x)'=\frac1{\cos^2x}$.`]
   ],
-  method: R`<p><strong>$(x^n)'=nx^{n-1}$ bizonyítása ($n\in\mathbb{N}^+$):</strong></p><ol>
-<li>Differenciahányados: $\dfrac{x^n-a^n}{x-a}$.</li>
-<li>Az $x^n-a^n=(x-a)(x^{n-1}+x^{n-2}a+\dots+xa^{n-2}+a^{n-1})$ azonossággal egyszerűsítve ($x\ne a$): $x^{n-1}+x^{n-2}a+\dots+a^{n-1}$.</li>
-<li>$x\to a$ esetén mind az $n$ tag $a^{n-1}$-hez tart.</li>
-<li>Tehát $f'(a)=na^{n-1}$.</li></ol>
-<p><strong>Deriválás a gyakorlatban:</strong> bontsd a függvényt összegre, szorzatra, hányadosra, összetett függvényre, és alkalmazd a megfelelő szabályt.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Definíció alapján",
       q: R`Határozd meg a definíció alapján $f(x)=x^2$ deriváltját az $a=3$ helyen.`,
@@ -563,7 +529,7 @@ window.LESSONS.push(
       hints: [R`$f(x)g(x)-f(a)g(a)=f(x)g(x)-f(a)g(x)+f(a)g(x)-f(a)g(a)$.`, R`A deriválható függvény folytonos, ezért $g(x)\to g(a)$.`],
       sol: R`$\frac{f(x)g(x)-f(a)g(a)}{x-a}=\frac{f(x)-f(a)}{x-a}g(x)+f(a)\frac{g(x)-g(a)}{x-a}$. $x\to a$ esetén az első tag $f'(a)g(a)$-hoz tart (mert $g$ deriválható, így folytonos), a második $f(a)g'(a)$-hoz. Tehát $(fg)'(a)=f'(a)g(a)+f(a)g'(a)$.` }
   ],
-  summary: R`<ul><li>$f'(a)=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}$ – az érintő meredeksége.</li><li>Szorzat: $f'g+fg'$; hányados: $\frac{f'g-fg'}{g^2}$; lánc: $f'(g(x))g'(x)$.</li><li>$(x^n)'=nx^{n-1}$, $(\sin x)'=\cos x$, $(\cos x)'=-\sin x$.</li></ul>`,
+  summary: R`<ul><li>Átlagos változás: differenciahányados; pillanatnyi változás: differenciálhányados.</li><li>Deriválás előtt bontsd a függvényt összegre, szorzatra, hányadosra vagy összetett függvényre, és ahhoz válassz szabályt.</li><li>A hatványszabályt pozitív egész kitevőre az $x^n-a^n$ szorzattá alakításával bizonyítod.</li></ul>`,
   cards: [[R`Differenciálhányados definíciója`, R`$f'(a)=\lim\limits_{x\to a}\dfrac{f(x)-f(a)}{x-a}$`], [R`Szorzatszabály`, R`$(fg)'=f'g+fg'$`], [R`Hányadosszabály`, R`$\left(\frac fg\right)'=\dfrac{f'g-fg'}{g^2}$`], [R`Láncszabály`, R`$(f\circ g)'(x)=f'(g(x))\cdot g'(x)$`], [R`$(\sin x)'$, $(\cos x)'$`, R`$\cos x$; $-\sin x$`]],
   selfcheck: [[R`Mit jelent geometriailag $f'(a)$?`, R`Az $f$ grafikonjához az $(a;f(a))$ pontban húzott érintő meredekségét.`], [R`Deriválható-e $|x|$ a 0-ban?`, R`Nem: a bal oldali differenciahányados $-1$-hez, a jobb oldali $1$-hez tart.`]],
   links: [["hatarertek","A derivált határérték."],["fuggvenyvizsgalat","A derivált alkalmazásai."],["algebrai-kifejezesek","Az $a^n-b^n$ azonosság a bizonyításban."],["integral","A primitív függvény a deriválás megfordítása."]]
@@ -580,13 +546,7 @@ window.LESSONS.push(
     ["Szélsőérték", R`Szükséges feltétel (deriválható függvénynél): $f'(a)=0$. Elégséges: $f'$ előjelet vált $a$-ban (+ → −: maximum, − → +: minimum), vagy $f'(a)=0$ és $f''(a)<0$ (max.), $f''(a)>0$ (min.).`],
     ["Konvexitás, inflexió", R`$f''>0$: konvex; $f''<0$: konkáv. Inflexiós pont: ahol a konvexitás megváltozik ($f''$ előjelet vált).`]
   ],
-  method: R`<p><strong>Polinomfüggvény teljes vizsgálata:</strong></p><ol>
-<li>ÉT (polinomnál $\mathbb{R}$), zérushelyek (ha meghatározhatók), határérték $\pm\infty$-ben.</li>
-<li>$f'(x)$ és zérushelyei.</li>
-<li>Táblázat: $f'$ előjele a zérushelyek közötti intervallumokon → monotonitás, szélsőértékek (hely és érték!).</li>
-<li>$f''(x)$ előjele → konvexitás, inflexiós pont.</li>
-<li>Vázlatos grafikon a táblázat alapján.</li></ol>
-<p><strong>Szélsőérték-feladat:</strong> célfüggvény felírása egy változóval → ÉT → derivált zérushelye → ellenőrzés (előjelváltás vagy $f''$) → válasz.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Érintő",
       q: R`Írd fel az $f(x)=x^3-3x^2+2$ grafikonjához az $x=1$ pontban húzott érintő egyenletét!`,
@@ -596,7 +556,7 @@ window.LESSONS.push(
       q: R`Vizsgáld az $f(x)=x^3-3x+1$ függvényt!`,
       steps: [R`$f'(x)=3x^2-3=3(x-1)(x+1)$, zérushelyei $\pm1$.`, R`$x<-1$: $f'>0$, nő; $-1<x<1$: $f'<0$, csökken; $x>1$: $f'>0$, nő.`, R`Helyi maximum: $x=-1$, $f(-1)=3$. Helyi minimum: $x=1$, $f(1)=-1$.`, R`$f''(x)=6x$: $x<0$ konkáv, $x>0$ konvex; inflexiós pont $(0;1)$.`, R`$\lim_{x\to\infty}f(x)=\infty$, $\lim_{x\to-\infty}f(x)=-\infty$, ezért nincs abszolút szélsőérték. Három zérushelye van (a helyi max. pozitív, a helyi min. negatív).`],
       ans: R`Helyi max. $(-1;3)$, helyi min. $(1;-1)$, inflexió $(0;1)$.` },
-    { lvl: "emelt", title: "Doboz térfogata",
+    { extra: true, lvl: "emelt", title: "Doboz térfogata",
       q: R`Egy $30\times30$ cm-es kartonlap sarkaiból egyforma $x$ cm oldalú négyzeteket vágunk ki, majd felül nyitott dobozt hajtogatunk. Mekkora $x$ esetén maximális a térfogat?`,
       steps: [R`$V(x)=x(30-2x)^2$, $0<x<15$.`, R`$V'(x)=(30-2x)^2-4x(30-2x)=(30-2x)(30-6x)$.`, R`Zérushelyek: $x=15$ (nincs az ÉT-ben) és $x=5$.`, R`$x<5$: $V'>0$; $5<x<15$: $V'<0$ – tehát $x=5$-ben maximum.`, R`$V(5)=5\cdot20^2=2000\ \text{cm}^3$.`],
       ans: R`$x=5$ cm, $V=2000\ \text{cm}^3$.` }
@@ -610,7 +570,7 @@ window.LESSONS.push(
       hints: [R`Ha a henger magasságának fele $h$, akkor $r^2=100-h^2$, $V=\pi r^2\cdot2h$.`, R`$V(h)=2\pi(100h-h^3)$, $0<h<10$.`],
       sol: R`$V'(h)=2\pi(100-3h^2)=0$, $h=\frac{10}{\sqrt3}$. Előtte $V'>0$, utána $<0$: maximum. Magasság $2h=\frac{20}{\sqrt3}\approx11{,}55$ cm, $r^2=100-\frac{100}3=\frac{200}3$, $r\approx8{,}16$ cm. $V=\pi\cdot\frac{200}3\cdot\frac{20}{\sqrt3}=\frac{4000\pi}{3\sqrt3}\approx2418\ \text{cm}^3$.` }
   ],
-  summary: R`<ul><li>Érintő: $y-f(a)=f'(a)(x-a)$.</li><li>$f'>0$: nő; $f'<0$: csökken; előjelváltás: szélsőérték.</li><li>$f''>0$: konvex; $f''<0$: konkáv.</li><li>Szélsőérték-feladat: célfüggvény, ÉT, derivált, ellenőrzés, válasz.</li></ul>`,
+  summary: R`<ul><li>Szélsőértékhez az első derivált előjelváltása kell – az $f'=0$ önmagában kevés.</li><li>Zárt intervallumon a végpontokat is vizsgáld.</li><li>Szélsőérték-feladat: célfüggvény, ÉT, derivált, ellenőrzés, válasz.</li></ul>`,
   cards: [[R`Érintő egyenlete`, R`$y-f(a)=f'(a)(x-a)$`], [R`Szélsőérték elégséges feltétele`, R`$f'$ előjelet vált az $a$ helyen.`], [R`Konvexitás és második derivált`, R`$f''>0$: konvex; $f''<0$: konkáv.`]],
   selfcheck: [[R`Mi az inflexiós pont?`, R`Ahol a függvény konvexből konkávba (vagy fordítva) vált.`], [R`Van-e szélsőértéke $x^3$-nek 0-ban?`, R`Nincs, mert $f'(x)=3x^2$ nem vált előjelet.`]],
   links: [["derivalt","A deriválási szabályok."],["fuggveny-jellemzes","A jellemzés szempontjai."],["terfogat","Térgeometriai szélsőérték-feladatok."]]
@@ -630,11 +590,7 @@ window.LESSONS.push(
     ["Newton–Leibniz-tétel", R`Ha $f$ folytonos $[a;b]$-n és $F$ egy primitív függvénye, akkor $$\int_a^bf(x)\,dx=F(b)-F(a)=\big[F(x)\big]_a^b.$$`],
     ["Alap-primitív függvények", R`$\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$); $\int\sin x\,dx=-\cos x+C$; $\int\cos x\,dx=\sin x+C$.`]
   ],
-  method: R`<p><strong>Területszámítás integrállal:</strong></p><ol>
-<li>Rajzold fel a görbét (görbéket), keresd meg a metszéspontokat (határok).</li>
-<li>Nézd meg, hol van a görbe az $x$-tengely felett és alatt – ahol alatta van, az integrál negatív, a területhez az abszolútértéke kell.</li>
-<li>Két görbe közti terület: $\int_a^b(\text{felső}-\text{alsó})\,dx$.</li>
-<li>Keress primitív függvényt, alkalmazd a Newton–Leibniz-tételt.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Polinom alatti terület",
       q: R`Mekkora az $f(x)=x^2$ grafikonja alatti terület a $[0;2]$ intervallumon?`,
@@ -657,7 +613,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Mekkora a $\cos x$ és a $\sin x$ grafikonja által a $\left[0;\frac\pi4\right]$-en közrezárt terület (az $y$-tengellyel együtt)?`, hints: [R`$\left[0;\frac\pi4\right]$-en $\cos x\ge\sin x$.`],
       sol: R`$\int_0^{\pi/4}(\cos x-\sin x)\,dx=[\sin x+\cos x]_0^{\pi/4}=\sqrt2-1\approx0{,}414$.` }
   ],
-  summary: R`<ul><li>Határozott integrál: az alsó és felső közelítő összegek közös határértéke.</li><li>Newton–Leibniz: $\int_a^bf=F(b)-F(a)$.</li><li>Tengely alatti rész negatív előjellel számít.</li><li>Két görbe: $\int(\text{felső}-\text{alsó})$.</li></ul>`,
+  summary: R`<ul><li>Határozott integrál: az alsó és felső közelítő összegek közös határértéke.</li><li>Newton–Leibniz: a határozott integrált egy primitív függvény értékeinek különbségéből számolod.</li><li>Tengely alatti rész negatív előjellel számít.</li><li>Két görbe közti területnél a felső függvényből vonod ki az alsót.</li></ul>`,
   cards: [[R`Newton–Leibniz-tétel`, R`$\int_a^bf(x)\,dx=F(b)-F(a)$, ahol $F'=f$`], [R`$\int x^n\,dx$`, R`$\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$)`], [R`$\int\sin x\,dx$, $\int\cos x\,dx$`, R`$-\cos x+C$; $\sin x+C$`], [R`Primitív függvény`, R`$F$, amelyre $F'=f$.`]],
   selfcheck: [[R`Hány primitív függvénye van egy függvénynek?`, R`Végtelen sok, amelyek egy konstansban különböznek ($F+C$).`], [R`Mennyi $\int_{-1}^1x^3\,dx$, és miért?`, R`0, mert $x^3$ páratlan, a két rész kiegyenlíti egymást.`]],
   links: [["derivalt","A primitív függvény a derivált megfordítása."],["terulet","Területszámítás elemi úton."],["alapfuggvenyek","Az integrálandó függvények grafikonja."]]

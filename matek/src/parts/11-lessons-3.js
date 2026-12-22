@@ -18,23 +18,17 @@ window.LESSONS.push(
     ["Új ismeretlen", R`Ismétlődő kifejezést új betűvel helyettesítünk: $4^x-3\cdot2^x-4=0$ esetén $t=2^x$.`],
     ["ÉK-vizsgálat", R`Ha egy kifejezés nem vehet fel bizonyos értékeket (pl. $\sqrt{\ }\ge0$, $x^2\ge0$, $|\sin x|\le1$), abból sokszor azonnal kiderül, hogy nincs megoldás, vagy hol lehet.`]
   ],
-  method: R`<p><strong>Általános menet bármilyen egyenletnél:</strong></p><ol>
-<li>Írd fel az alaphalmazt és az <strong>értelmezési tartományt</strong> (kikötések).</li>
-<li>Nézd meg, segít-e ÉK-vizsgálat (pl. két nemnegatív tag összege 0).</li>
-<li>Válassz módszert: szorzattá alakítás ($ab=0\iff a=0$ vagy $b=0$), új ismeretlen, mérlegelv.</li>
-<li>Jegyezd fel, ha következmény-átalakítást végeztél (négyzetre emelés stb.).</li>
-<li><strong>Ellenőrizz</strong>: a kapott gyökök benne vannak-e az ÉT-ben, és behelyettesítve igaz-e az eredeti egyenlet.</li>
-<li>Szöveges feladatnál: a megoldás értelmes-e (pozitív, egész stb.), és szöveges választ adj.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Hamis gyök kizárása",
       q: R`Oldd meg a valós számok halmazán: $\dfrac{x^2}{x-1}=\dfrac1{x-1}$.`,
       steps: [R`ÉT: $x\ne1$.`, R`Szorozzunk $(x-1)$-gyel (következmény-átalakítás): $x^2=1$, tehát $x=1$ vagy $x=-1$.`, R`$x=1$ nincs az ÉT-ben – hamis gyök.`, R`Ellenőrzés $x=-1$: $\frac1{-2}=\frac1{-2}$. ✓`],
       ans: R`$x=-1$` },
-    { lvl: "alap", title: "Szöveges feladat egyenletrendszerrel",
+    { extra: true, lvl: "alap", title: "Szöveges feladat egyenletrendszerrel",
       q: R`Egy mozijegy felnőttnek 2400 Ft, diáknak 1600 Ft. Egy csoport 25 jegyet vett 44 000 Ft-ért. Hány diákjegyet vettek?`,
       steps: [R`Legyen $f$ a felnőtt-, $d$ a diákjegyek száma; $f,d\in\mathbb{N}$.`, R`$f+d=25$ és $2400f+1600d=44\,000$.`, R`Első egyenletből $f=25-d$; behelyettesítve: $60\,000-2400d+1600d=44\,000$, $800d=16\,000$, $d=20$.`, R`$f=5$. Ellenőrzés: $5\cdot2400+20\cdot1600=12\,000+32\,000=44\,000$. ✓ Mindkettő természetes szám, tehát a megoldás értelmes.`],
       ans: R`20 diákjegyet vettek.` },
-    { lvl: "emelt", title: "ÉT-vizsgálat",
+    { extra: true, lvl: "emelt", title: "ÉT-vizsgálat",
       q: R`Oldd meg: $\sqrt{x-5}+\sqrt{3-x}=2$.`,
       steps: [R`ÉT: $x-5\ge0$ és $3-x\ge0$, azaz $x\ge5$ és $x\le3$.`, R`A két feltétel egyszerre nem teljesülhet: az ÉT üres.`],
       ans: R`Nincs megoldás.` },
@@ -49,7 +43,7 @@ window.LESSONS.push(
     R`Szöveges feladatnál negatív vagy tört megoldást elfogadsz, pedig darabszámról van szó.`,
     R`Az ÉT-t a végén próbálod kitalálni – írd fel az elején!`
   ],
-  check: R`<p>Helyettesíts vissza minden kapott értéket <strong>az eredeti egyenletbe</strong> (nem egy átalakított alakba). Az érettségin a javítókulcs pontot ad az ellenőrzésre vagy az ekvivalenciára való hivatkozásra.</p>`,
+  check: R`<p>Helyettesíts vissza minden kapott értéket <strong>az eredeti egyenletbe</strong> (nem egy átalakított alakba).</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^2=5x$.`, hints: [R`Ne ossz $x$-szel, emeld ki!`], sol: R`$x(x-5)=0$, így $x=0$ vagy $x=5$.` },
     { lvl: 2, q: R`Egy kétjegyű szám jegyeinek összege 11. Ha a jegyeket felcseréljük, 27-tel nagyobb számot kapunk. Melyik ez a szám?`,
@@ -85,12 +79,7 @@ window.LESSONS.push(
     ["Grafikus megoldás", R`Mindkét egyenlet egy-egy egyenes; a megoldás a metszéspont. Párhuzamos egyenesek → nincs megoldás; egybeesők → végtelen sok.`],
     ["Paraméter (emelt)", R`Olyan betű, amely rögzített, de ismeretlen szám. A megoldást a paraméter minden lehetséges értékére meg kell adni – ez esetszétválasztást jelent.`]
   ],
-  method: R`<p><strong>Paraméteres elsőfokú egyenlet:</strong></p><ol>
-<li>Rendezd $A(p)\cdot x=B(p)$ alakra, ahol $p$ a paraméter.</li>
-<li>Ha $A(p)\ne0$: $x=\frac{B(p)}{A(p)}$, egyértelmű megoldás.</li>
-<li>Ha $A(p)=0$: nézd meg $B(p)$-t – ha 0, minden $x$ megoldás, ha nem, nincs megoldás.</li>
-<li>Foglald össze az eseteket.</li></ol>
-<p><strong>Háromismeretlenes rendszer:</strong> két egyenletpárból ugyanazt az ismeretlent eltünteted, így kétismeretlenes rendszert kapsz; megoldod, majd visszahelyettesítesz.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kétismeretlenes rendszer",
       q: R`Oldd meg: $3x+2y=16$, $\ 5x-4y=1$.`,
@@ -100,7 +89,7 @@ window.LESSONS.push(
       q: R`Oldd meg az $a$ valós paraméter minden értékére: $a^2x-a=x+1$.`,
       steps: [R`Rendezés: $(a^2-1)x=a+1$.`, R`Ha $a\ne\pm1$: $x=\dfrac{a+1}{(a-1)(a+1)}=\dfrac1{a-1}$.`, R`Ha $a=1$: $0\cdot x=2$, nincs megoldás.`, R`Ha $a=-1$: $0\cdot x=0$, minden valós szám megoldás.`],
       ans: R`$a\ne\pm1$: $x=\frac1{a-1}$; $a=1$: nincs megoldás; $a=-1$: minden $x\in\mathbb{R}$.` },
-    { lvl: "emelt", title: "Háromismeretlenes rendszer",
+    { extra: true, lvl: "emelt", title: "Háromismeretlenes rendszer",
       q: R`Oldd meg: $x+y+z=6$, $\ 2x-y+z=3$, $\ x+2y-z=2$.`,
       steps: [R`Első + harmadik: $2x+3y=8$ ($z$ kiesett).`, R`Második + harmadik: $3x+y=5$ ($z$ kiesett).`, R`$y=5-3x$, behelyettesítve: $2x+15-9x=8$, $x=1$, $y=2$.`, R`Az elsőből $z=6-1-2=3$.`, R`Ellenőrzés: $2-2+3=3$ ✓, $1+4-3=2$ ✓.`],
       ans: R`$x=1$, $y=2$, $z=3$` }
@@ -110,7 +99,7 @@ window.LESSONS.push(
     R`Az egyenlő együtthatók módszerénél csak az egyik oldalt szorzod meg.`,
     R`Háromismeretlenes rendszernél két különböző ismeretlent ejtesz ki a két párban – akkor nem kapsz kétismeretlenes rendszert.`
   ],
-  check: R`<p>Helyettesíts vissza minden eredeti egyenletbe – rendszernél mindegyikbe, nem csak abba, amelyikből visszaszámoltál. Paraméteresnél próbálj ki egy konkrét paraméterértéket.</p>`,
+  check: R`<p>Paraméteresnél próbálj ki egy konkrét paraméterértéket.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $\dfrac{x-1}3-\dfrac{x+2}4=1$.`, hints: [R`Szorozz 12-vel.`],
       sol: R`$4(x-1)-3(x+2)=12$, $4x-4-3x-6=12$, $x=22$. Ellenőrzés: $7-6=1$. ✓` },
@@ -121,7 +110,7 @@ window.LESSONS.push(
       hints: [R`$x+y+z=30$, $2x=y+z+5$, $z=x-3$.`, R`Az első két egyenletből: $2x=30-x+5$.`],
       sol: R`$y+z=30-x$, így $2x=35-x$, $x=\frac{35}3$. $z=\frac{26}3$, $y=30-\frac{35}3-\frac{26}3=\frac{29}3$. Ellenőrzés: $2x=\frac{70}3$, $y+z+5=\frac{55}3+5=\frac{70}3$. ✓` }
   ],
-  summary: R`<ul><li>$ax=b$: $a\ne0$ → egy megoldás; $a=0$: $b=0$ → végtelen sok, $b\ne0$ → nincs.</li><li>Rendszer: behelyettesítés vagy egyenlő együtthatók; grafikusan egyenesek metszéspontja.</li><li>Paraméternél minden esetet külön vizsgálj.</li></ul>`,
+  summary: R`<ul><li>Rendszernél behelyettesítéssel vagy egyenlő együtthatókkal ejts ki egy ismeretlent; grafikusan a megoldás az egyenesek metszéspontja.</li><li>Háromismeretlenes rendszert két kiejtéssel vezetsz vissza kétismeretlenesre.</li><li>Paraméternél minden esetet külön vizsgálj.</li></ul>`,
   cards: [
     [R`$ax=b$ megoldásai`, R`$a\ne0$: $x=\frac ba$. $a=0,b=0$: minden $x$. $a=0,b\ne0$: nincs.`],
     [R`Mikor nincs megoldása egy 2×2-es lineáris rendszernek?`, R`Ha a két egyenes párhuzamos, de nem esik egybe.`],
@@ -147,19 +136,13 @@ window.LESSONS.push(
     ["Viète-formulák (emelt)", R`$x_1+x_2=-\dfrac ba$, $\quad x_1x_2=\dfrac ca$.`],
     ["Teljes négyzetté alakítás", R`$x^2+px+q=\left(x+\frac p2\right)^2-\frac{p^2}4+q$. Így a csúcspont is leolvasható.`]
   ],
-  method: R`<p><strong>A megoldóképlet levezetése (emelt, a szóbelin gyakran kérik):</strong></p><ol>
-<li>Osszuk el $a$-val ($a\ne0$): $x^2+\frac bax+\frac ca=0$.</li>
-<li>Teljes négyzetté alakítás: $\left(x+\frac b{2a}\right)^2-\frac{b^2}{4a^2}+\frac ca=0$, azaz $\left(x+\frac b{2a}\right)^2=\frac{b^2-4ac}{4a^2}$.</li>
-<li>Ha $b^2-4ac<0$, a jobb oldal negatív, a bal nemnegatív – nincs valós megoldás.</li>
-<li>Ha $b^2-4ac\ge0$: gyököt vonva $x+\frac b{2a}=\pm\frac{\sqrt{b^2-4ac}}{2a}$ (az $|2a|$ helyett írhatunk $2a$-t, mert a $\pm$ miatt mindegy).</li>
-<li>Tehát $x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$.</li></ol>
-<p><strong>Viète igazolása:</strong> a két gyököt összeadva a gyökös tagok kiesnek: $\frac{-2b}{2a}=-\frac ba$; összeszorozva $\frac{b^2-(b^2-4ac)}{4a^2}=\frac ca$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Megoldóképlet és gyöktényezős alak",
       q: R`Oldd meg: $2x^2-5x-3=0$, és írd fel a bal oldalt szorzat alakban.`,
       steps: [R`$a=2$, $b=-5$, $c=-3$; $D=25+24=49$.`, R`$x_{1,2}=\dfrac{5\pm7}4$: $x_1=3$, $x_2=-\frac12$.`, R`Gyöktényezős alak: $2(x-3)\left(x+\frac12\right)=(x-3)(2x+1)$.`],
       ans: R`$x_1=3$, $x_2=-\frac12$; $2x^2-5x-3=(x-3)(2x+1)$.` },
-    { lvl: "alap", title: "Szöveges feladat",
+    { extra: true, lvl: "alap", title: "Szöveges feladat",
       q: R`Egy téglalap területe $60\ \text{cm}^2$, kerülete $34$ cm. Mekkorák az oldalai?`,
       steps: [R`$a+b=17$, $ab=60$. Ebből $a(17-a)=60$, $a^2-17a+60=0$.`, R`$D=289-240=49$, $a=\frac{17\pm7}2$: $12$ vagy $5$.`, R`A másik oldal $5$ vagy $12$ – ugyanaz a téglalap.`],
       ans: R`5 cm és 12 cm.` },
@@ -167,11 +150,11 @@ window.LESSONS.push(
       q: R`A $2x^2-6x+1=0$ egyenlet gyökei $x_1,x_2$. Számítsd ki a gyökök kiszámítása nélkül: $x_1^2+x_2^2$ és $\frac1{x_1}+\frac1{x_2}$.`,
       steps: [R`$D=36-8>0$, tehát vannak valós gyökök.`, R`$x_1+x_2=3$, $x_1x_2=\frac12$.`, R`$x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=9-1=8$.`, R`$\frac1{x_1}+\frac1{x_2}=\frac{x_1+x_2}{x_1x_2}=\dfrac3{\frac12}=6$.`],
       ans: R`$8$ és $6$.` },
-    { lvl: "emelt", title: "Törtes egyenlet",
+    { extra: true, lvl: "emelt", title: "Törtes egyenlet",
       q: R`Oldd meg: $\dfrac x{x-2}-\dfrac4{x+2}=\dfrac8{x^2-4}$.`,
       steps: [R`ÉT: $x\ne\pm2$. Közös nevező: $x^2-4$.`, R`$x(x+2)-4(x-2)=8$, $x^2-2x+8=8$, $x^2-2x=0$.`, R`$x(x-2)=0$: $x=0$ vagy $x=2$. A $2$ nincs az ÉT-ben.`, R`Ellenőrzés $x=0$: $0-2=-2$ és $\frac8{-4}=-2$. ✓`],
       ans: R`$x=0$` },
-    { lvl: "emelt", title: "Paraméteres másodfokú egyenlet",
+    { extra: true, lvl: "emelt", title: "Paraméteres másodfokú egyenlet",
       q: R`Az $m$ valós paraméter mely értékeire van az $mx^2-4x+1=0$ egyenletnek két különböző valós gyöke?`,
       steps: [R`Ha $m=0$, az egyenlet $-4x+1=0$, elsőfokú, egy gyöke van – nem jó.`, R`Ha $m\ne0$: két különböző gyök $\iff D>0$: $16-4m>0$, $m<4$.`],
       ans: R`$m<4$ és $m\ne0$.` }
@@ -183,7 +166,7 @@ window.LESSONS.push(
     R`Viète-formulát használsz anélkül, hogy ellenőriznéd, vannak-e valós gyökök ($D\ge0$).`,
     R`Törtes egyenletnél elfelejted kizárni a nevezőt nullává tevő értékeket.`
   ],
-  check: R`<p>A gyököket helyettesítsd vissza, vagy ellenőrizz a Viète-formulákkal: a gyökök összege $-\frac ba$, szorzata $\frac ca$ kell legyen. A gyöktényezős alakot szorozd vissza.</p>`,
+  check: R`<p>A gyöktényezős alakot szorozd vissza.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^2-7x+10=0$, és határozd meg az $x^2+6x+9=0$ megoldásait.`, hints: [R`Az elsőnél keress két számot, amelyek összege 7, szorzata 10.`, R`A második teljes négyzet.`],
       sol: R`$(x-2)(x-5)=0$: $x=2$, $x=5$. A második: $(x+3)^2=0$, egyetlen (kettős) gyök: $x=-3$.` },
@@ -194,7 +177,7 @@ window.LESSONS.push(
       hints: [R`Viète: $x_1+x_2=2-p$, $x_1x_2=p-3$.`, R`$x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$ – egy $p$-ben másodfokú kifejezés.`, R`Ne felejtsd ellenőrizni, hogy vannak-e valós gyökök.`],
       sol: R`$D=(p-2)^2-4(p-3)=p^2-8p+16=(p-4)^2\ge0$, tehát mindig vannak valós gyökök. $x_1^2+x_2^2=(2-p)^2-2(p-3)=p^2-6p+10=(p-3)^2+1$. Minimum $p=3$-nál, értéke $1$. Ellenőrzés: $p=3$: $x^2+x=0$, gyökök $0$ és $-1$, négyzetösszeg $1$. ✓` }
   ],
-  summary: R`<ul><li>$D=b^2-4ac$ dönti el a valós gyökök számát.</li><li>$x_{1,2}=\frac{-b\pm\sqrt D}{2a}$; levezetése teljes négyzetté alakítással.</li><li>$ax^2+bx+c=a(x-x_1)(x-x_2)$.</li><li>Viète: $x_1+x_2=-\frac ba$, $x_1x_2=\frac ca$.</li><li>Paraméteresnél külön eset: $a=0$.</li></ul>`,
+  summary: R`<ul><li>A megoldóképletet teljes négyzetté alakítással vezeted le (7. tétel); ugyanez az átalakítás adja a csúcspontot is.</li><li>Hiányos egyenletnél (nincs $b$ vagy $c$) kiemeléssel vagy gyökvonással gyorsabb.</li><li>Viète-tel a gyökök kiszámolása nélkül is válaszolhatsz, de csak ha $D\ge0$.</li><li>Paraméteresnél külön eset: $a=0$.</li></ul>`,
   cards: [
     [R`Megoldóképlet`, R`$x_{1,2}=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$`],
     [R`Diszkrimináns és gyökök száma`, R`$D>0$: 2; $D=0$: 1; $D<0$: 0 valós gyök.`],
@@ -219,14 +202,9 @@ window.LESSONS.push(
     ["Négyzetgyökös egyenlet", R`A gyököt elkülönítve négyzetre emelsz. Feltételek: a gyök alatt $\ge0$, és a gyökkel egyenlő oldal is $\ge0$ (mert a négyzetgyök nemnegatív). Négyzetre emelés következmény-átalakítás → ellenőrizni kell.`],
     ["Abszolútértékes egyenlet", R`Az abszolútérték definíciója szerint esetekre bontasz aszerint, hogy a belső kifejezés nemnegatív vagy negatív. Minden esetben a kapott megoldásnak az adott esethez tartozó tartományba kell esnie.`]
   ],
-  method: R`<p><strong>Gyökös egyenlet biztos menete:</strong></p><ol>
-<li>Kikötések: a gyök alatti kifejezés $\ge0$.</li>
-<li>Különítsd el a gyököt az egyik oldalon. Ha a másik oldal ismeretlent tartalmaz, kösd ki, hogy $\ge0$.</li>
-<li>Emelj négyzetre; ha még maradt gyök, különítsd el újra, és emelj ismét négyzetre.</li>
-<li>Oldd meg, majd <strong>ellenőrizz az eredeti egyenletben</strong>.</li></ol>
-<p><strong>Abszolútértékes egyenlet:</strong> keresd meg, hol vált előjelet minden abszolútérték belseje, ezek a pontok tartományokra bontják a számegyenest; minden tartományban hagyd el az abszolútértéket a megfelelő előjellel.</p>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Bikvadratikus egyenlet",
+    { extra: true, lvl: "alap", title: "Bikvadratikus egyenlet",
       q: R`Oldd meg: $x^4-5x^2+4=0$.`,
       steps: [R`Legyen $t=x^2\ge0$: $t^2-5t+4=0$, $t=1$ vagy $t=4$.`, R`$x^2=1$: $x=\pm1$; $x^2=4$: $x=\pm2$.`],
       ans: R`$x\in\{-2;-1;1;2\}$` },
@@ -234,7 +212,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $\sqrt{x+3}=x-3$.`,
       steps: [R`Kikötés: $x\ge-3$ és (mert a gyök nemnegatív) $x-3\ge0$, azaz $x\ge3$.`, R`Négyzetre emelve: $x+3=x^2-6x+9$, $x^2-7x+6=0$, $x=1$ vagy $x=6$.`, R`$x=1$ nem felel meg ($1<3$): $\sqrt4=2\ne-2$ – hamis gyök.`, R`$x=6$: $\sqrt9=3=6-3$. ✓`],
       ans: R`$x=6$` },
-    { lvl: "emelt", title: "Két négyzetre emelés",
+    { extra: true, lvl: "emelt", title: "Két négyzetre emelés",
       q: R`Oldd meg: $\sqrt{2x+3}-\sqrt{x+1}=1$.`,
       steps: [R`Kikötés: $x\ge-1$.`, R`Rendezés: $\sqrt{2x+3}=1+\sqrt{x+1}$ (a jobb oldal pozitív, rendben).`, R`Négyzetre: $2x+3=1+2\sqrt{x+1}+x+1$, azaz $x+1=2\sqrt{x+1}$.`, R`Legyen $t=\sqrt{x+1}\ge0$: $t^2=2t$, $t=0$ vagy $t=2$, tehát $x=-1$ vagy $x=3$.`, R`Ellenőrzés: $x=-1$: $1-0=1$ ✓; $x=3$: $3-2=1$ ✓.`],
       ans: R`$x=-1$ és $x=3$.` },
@@ -242,7 +220,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $|x-1|+|x+2|=5$.`,
       steps: [R`Töréspontok: $x=1$ és $x=-2$.`, R`$x\ge1$: $(x-1)+(x+2)=5$, $x=2$ (jó, $2\ge1$).`, R`$-2\le x<1$: $-(x-1)+(x+2)=3=5$ – ellentmondás, itt nincs megoldás.`, R`$x<-2$: $-(x-1)-(x+2)=5$, $-2x-1=5$, $x=-3$ (jó, $-3<-2$).`, R`Szemléletesen: a $1$-től és a $-2$-től mért távolságok összege 5; a két pont között ez mindig 3.`],
       ans: R`$x=-3$ és $x=2$.` },
-    { lvl: "emelt", title: "Visszavezethető egyenlet",
+    { extra: true, lvl: "emelt", title: "Visszavezethető egyenlet",
       q: R`Oldd meg: $(x^2+x)^2-8(x^2+x)+12=0$.`,
       steps: [R`$t=x^2+x$: $t^2-8t+12=0$, $t=2$ vagy $t=6$.`, R`$x^2+x-2=0$: $x=1$ vagy $x=-2$.`, R`$x^2+x-6=0$: $x=2$ vagy $x=-3$.`],
       ans: R`$x\in\{-3;-2;1;2\}$` }
@@ -254,7 +232,7 @@ window.LESSONS.push(
     R`$(1+\sqrt{x+1})^2$-et $1+(x+1)$-nek írod – a $2\sqrt{x+1}$ kétszeres szorzat kimarad.`,
     R`Abszolútértékes egyenletnél nem ellenőrzöd, hogy a megoldás az adott esethez tartozó tartományba esik-e.`
   ],
-  check: R`<p>Minden kapott megoldást az <strong>eredeti</strong> egyenletbe helyettesíts. Gyökös egyenletnél ez kötelező lépés, a javítókulcs pontot ad rá.</p>`,
+  check: R`<p>Minden kapott megoldást az <strong>eredeti</strong> egyenletbe helyettesíts.</p>`,
   practice: [
     { lvl: 1, q: R`Oldd meg: $x^4-13x^2+36=0$.`, hints: [R`$t=x^2$.`], sol: R`$t^2-13t+36=0$, $t=4$ vagy $t=9$; $x\in\{-3;-2;2;3\}$.` },
     { lvl: 1, q: R`Oldd meg: $|2x-3|=x+1$.`, hints: [R`Két eset: $x\ge1{,}5$ és $x<1{,}5$.`],
@@ -289,22 +267,17 @@ window.LESSONS.push(
     ["Logaritmusos egyenlet kikötései", R`Minden logaritmus argumentuma pozitív, az alap pozitív és nem 1. Ha $\log_af(x)=\log_ag(x)$, akkor $f(x)=g(x)$ – de a kikötéseket ellenőrizni kell.`],
     ["Exponenciális folyamat", R`$N(t)=N_0\cdot q^t$, ahol $N_0$ a kezdőérték, $q$ az egységnyi idő alatti szorzó (pl. $1{,}03$ évi 3%-os növekedésnél). Felezési idő $T$ esetén $N(t)=N_0\cdot\left(\frac12\right)^{t/T}$.`]
   ],
-  method: R`<p><strong>Exponenciális egyenlet – melyik módszer?</strong></p><ol>
-<li>Közös alapra hozható? ($8=2^3$, $\frac1{9}=3^{-2}$, $\sqrt2=2^{1/2}$) → egyenlővé teszed a kitevőket.</li>
-<li>Különböző kitevőjű, de azonos alapú tagok összege ($3^{x+1}+3^x$)? → emeld ki a legkisebb hatványt.</li>
-<li>$a^{2x}$ és $a^x$ is szerepel? → új ismeretlen $t=a^x>0$.</li>
-<li>Különböző alapok, nem hozhatók közös alapra? → vedd mindkét oldal logaritmusát.</li></ol>
-<p><strong>Logaritmusos egyenletnél:</strong> kikötések → azonosságokkal egyetlen logaritmusra hozás mindkét oldalon → a definíció vagy a kölcsönös egyértelműség alkalmazása → ellenőrzés a kikötésekkel.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kiemelés",
       q: R`Oldd meg: $3^{x+1}+3^x=108$.`,
       steps: [R`$3^{x+1}=3\cdot3^x$, tehát $3^x(3+1)=108$.`, R`$3^x=27=3^3$.`],
       ans: R`$x=3$` },
-    { lvl: "alap", title: "Exponenciális folyamat",
+    { extra: true, lvl: "alap", title: "Exponenciális folyamat",
       q: R`A szén-14 izotóp felezési ideje 5730 év. Mennyi idő alatt csökken a mennyisége az eredeti 30%-ára?`,
       steps: [R`Modell: $N(t)=N_0\cdot\left(\frac12\right)^{t/5730}$.`, R`Feltétel: $\left(\frac12\right)^{t/5730}=0{,}3$.`, R`Logaritmálva: $\frac t{5730}=\log_{0{,}5}0{,}3=\dfrac{\lg0{,}3}{\lg0{,}5}\approx1{,}737$.`, R`$t\approx5730\cdot1{,}737\approx9950$ év.`, R`Józan ész ellenőrzés: 1 felezési idő után 50%, 2 után 25% marad, a 30% a kettő között van, és $9950$ év tényleg $5730$ és $11\,460$ közé esik.`],
       ans: R`Kb. 9950 év alatt.` },
-    { lvl: "emelt", title: "Új ismeretlen",
+    { extra: true, lvl: "emelt", title: "Új ismeretlen",
       q: R`Oldd meg: $4^x-3\cdot2^x-4=0$.`,
       steps: [R`$4^x=(2^x)^2$. Legyen $t=2^x>0$: $t^2-3t-4=0$.`, R`$t=4$ vagy $t=-1$. A $-1$ nem lehet, mert $2^x>0$.`, R`$2^x=4$, $x=2$.`],
       ans: R`$x=2$` },
@@ -312,7 +285,7 @@ window.LESSONS.push(
       q: R`Oldd meg: $\log_2(x+1)+\log_2(x-1)=3$.`,
       steps: [R`Kikötés: $x+1>0$ és $x-1>0$, tehát $x>1$.`, R`Azonosság: $\log_2[(x+1)(x-1)]=3$, azaz $x^2-1=2^3=8$.`, R`$x=3$ vagy $x=-3$; a kikötés miatt csak $x=3$.`, R`Ellenőrzés: $\log_24+\log_22=2+1=3$. ✓`],
       ans: R`$x=3$` },
-    { lvl: "emelt", title: "Exponenciális egyenletrendszer",
+    { extra: true, lvl: "emelt", title: "Exponenciális egyenletrendszer",
       q: R`Oldd meg: $2^x\cdot4^y=32$, $\ \dfrac{3^x}{9^y}=\dfrac13$.`,
       steps: [R`$2^{x+2y}=2^5$, tehát $x+2y=5$.`, R`$3^{x-2y}=3^{-1}$, tehát $x-2y=-1$.`, R`Összeadva: $2x=4$, $x=2$; $y=1{,}5$.`],
       ans: R`$x=2$, $y=1{,}5$` }
@@ -332,7 +305,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Oldd meg: $\lg^2x-\lg x^2-3=0$.`, hints: [R`$\lg x^2=2\lg x$, mert a kikötés $x>0$ (az első tag miatt).`, R`$t=\lg x$.`],
       sol: R`Kikötés: $x>0$. $t=\lg x$: $t^2-2t-3=0$, $t=3$ vagy $t=-1$. $x=1000$ vagy $x=0{,}1$. Ellenőrzés: $9-6-3=0$ ✓; $1+2-3=0$ ✓.` }
   ],
-  summary: R`<ul><li>Közös alap → kitevők egyenlősége; kiemelés; új ismeretlen $t=a^x>0$; logaritmálás.</li><li>Logaritmusos egyenlet: kikötések először, ellenőrzés a végén.</li><li>Exponenciális folyamat: $N_0q^t$; felezési idő: $N_0\left(\frac12\right)^{t/T}$.</li></ul>`,
+  summary: R`<ul><li>Közös alap → kitevők egyenlősége; kiemelés; új ismeretlen $t=a^x>0$; logaritmálás.</li><li>Logaritmusos egyenlet: kikötések először, ellenőrzés a végén.</li><li>Exponenciális folyamatnál az ismeretlen időt logaritmálással kapod.</li></ul>`,
   cards: [
     [R`$a^{f(x)}=a^{g(x)}$`, R`$\iff f(x)=g(x)$ ($a>0$, $a\ne1$)`],
     [R`$a^x=b$ megoldása`, R`$x=\log_ab=\dfrac{\lg b}{\lg a}$ ($b>0$)`],
@@ -358,12 +331,7 @@ window.LESSONS.push(
     ["Hasznos azonosságok", R`$\sin^2x+\cos^2x=1$; $\sin2x=2\sin x\cos x$; $\cos2x=\cos^2x-\sin^2x=1-2\sin^2x=2\cos^2x-1$.`],
     ["Nevezetes értékek", R`$\sin\frac\pi6=\frac12$, $\sin\frac\pi4=\frac{\sqrt2}2$, $\sin\frac\pi3=\frac{\sqrt3}2$; $\mathrm{tg}\,\frac\pi4=1$, $\mathrm{tg}\,\frac\pi3=\sqrt3$.`]
   ],
-  method: R`<p><strong>Trigonometrikus egyenlet megoldása:</strong></p><ol>
-<li>Ha több szögfüggvény szerepel, azonossággal hozd egyetlen szögfüggvényre (pl. $\sin^2x=1-\cos^2x$).</li>
-<li>Ha egy szögfüggvény és a négyzete szerepel: új ismeretlen $t$, de $|t|\le1$ (szinusz, koszinusz esetén).</li>
-<li>Ha szorzattá alakítható (pl. $\cos x$ kiemelhető), alakítsd szorzattá – ne ossz $\cos x$-szel!</li>
-<li>Minden alapegyenletnél: egységkörön keresd meg az összes szöget egy perióduson belül, majd add hozzá a periódust.</li>
-<li>Ha intervallum adott, válaszd ki a megfelelő $k$ értékeket.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "Alapegyenlet",
       q: R`Oldd meg a valós számok halmazán: $2\sin x=1$. Add meg a $[0;2\pi]$ intervallumba eső megoldásokat is.`,
@@ -394,7 +362,7 @@ window.LESSONS.push(
       hints: [R`$\cos2x=1-2\sin^2x$.`, R`$2\sin^2x+\sin x-1=0$.`],
       sol: R`$1-2\sin^2x=\sin x$, $2\sin^2x+\sin x-1=0$, $\sin x=\frac12$ vagy $\sin x=-1$. $[0;2\pi]$-ben: $\frac\pi6$, $\frac{5\pi}6$, $\frac{3\pi}2$ – három megoldás.` }
   ],
-  summary: R`<ul><li>$\sin x=a$: $\alpha+2k\pi$ és $\pi-\alpha+2k\pi$; $\cos x=a$: $\pm\alpha+2k\pi$; $\mathrm{tg}\,x=a$: $\alpha+k\pi$.</li><li>Egy szögfüggvényre hozd, új ismeretlen $|t|\le1$ feltétellel.</li><li>Ne ossz szögfüggvénnyel, emeld ki.</li></ul>`,
+  summary: R`<ul><li>Szinusznál és koszinusznál egy perióduson belül általában két megoldás van, tangensnél egy.</li><li>Egy szögfüggvényre hozd, új ismeretlen $|t|\le1$ feltétellel.</li><li>Ne ossz szögfüggvénnyel, emeld ki.</li></ul>`,
   cards: [
     [R`$\sin x=a$ összes megoldása`, R`$x=\alpha+2k\pi$ vagy $x=\pi-\alpha+2k\pi$`],
     [R`$\cos x=a$ összes megoldása`, R`$x=\pm\alpha+2k\pi$`],
@@ -420,11 +388,7 @@ window.LESSONS.push(
     ["Exponenciális / logaritmusos", R`$a>1$ alap: a függvény növekvő, a reláció megmarad. $0<a<1$ alap: csökkenő, a reláció megfordul. Logaritmusnál kikötés: argumentum $>0$.`],
     ["Rendszer", R`Az egyes egyenlőtlenségek megoldáshalmazainak <strong>metszete</strong>.`]
   ],
-  method: R`<p><strong>Előjeltáblázatos módszer (törtes és szorzat alakú egyenlőtlenség):</strong></p><ol>
-<li>Rendezd 0-ra: egyik oldalon egy tört vagy szorzat, a másikon 0.</li>
-<li>Keresd meg minden tényező zérushelyét – ezek felosztják a számegyenest.</li>
-<li>Minden tartományban határozd meg a tényezők előjelét, abból a szorzat/hányados előjelét.</li>
-<li>Válaszd ki a kért előjelű tartományokat; a végpontoknál figyelj: a nevező zérushelye sosem lehet benne.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Másodfokú egyenlőtlenség",
       q: R`Oldd meg: $x^2-5x+6<0$.`,
@@ -434,15 +398,15 @@ window.LESSONS.push(
       q: R`Oldd meg: $\dfrac{x-1}{x+2}\ge0$.`,
       steps: [R`Zérushelyek: számláló $x=1$, nevező $x=-2$ (ez sosem lehet megoldás).`, R`$x<-2$: $\frac{-}{-}>0$ ✓; $-2<x<1$: $\frac{-}{+}<0$; $x>1$: $\frac+{+}>0$ ✓; $x=1$: a tört 0 ✓.`],
       ans: R`$x<-2$ vagy $x\ge1$.` },
-    { lvl: "emelt", title: "Négyzetgyökös egyenlőtlenség",
+    { extra: true, lvl: "emelt", title: "Négyzetgyökös egyenlőtlenség",
       q: R`Oldd meg: $\sqrt{x+2}>x$.`,
       steps: [R`ÉT: $x\ge-2$.`, R`Ha $x<0$: a bal oldal $\ge0>x$, tehát $[-2;0[$ minden eleme megoldás.`, R`Ha $x\ge0$: mindkét oldal nemnegatív, négyzetre emelhetünk (ekvivalens): $x+2>x^2$, $x^2-x-2<0$, $-1<x<2$; a feltétellel $[0;2[$.`, R`Összesítve: $[-2;2[$.`],
       ans: R`$-2\le x<2$` },
-    { lvl: "emelt", title: "Logaritmusos és exponenciális",
+    { extra: true, lvl: "emelt", title: "Logaritmusos és exponenciális",
       q: R`Oldd meg: (a) $\left(\frac12\right)^x>8$; (b) $\log_{\frac13}(x-1)\ge-2$.`,
       steps: [R`(a) $2^{-x}>2^3$; a $2^t$ növekvő, így $-x>3$, $x<-3$.`, R`(b) Kikötés: $x>1$. $-2=\log_{\frac13}9$. Az $\frac13$ alapú logaritmus csökkenő, ezért a reláció megfordul: $x-1\le9$, $x\le10$.`, R`(b) a kikötéssel: $1<x\le10$.`],
       ans: R`(a) $x<-3$; (b) $]1;10]$.` },
-    { lvl: "emelt", title: "Trigonometrikus egyenlőtlenség",
+    { extra: true, lvl: "emelt", title: "Trigonometrikus egyenlőtlenség",
       q: R`Oldd meg a $[0;2\pi]$ intervallumon: $\sin x>\frac12$.`,
       steps: [R`Egyenlőség: $x=\frac\pi6$ és $x=\frac{5\pi}6$.`, R`A szinuszgörbe a két pont között van az $y=\frac12$ egyenes felett.`],
       ans: R`$\frac\pi6<x<\frac{5\pi}6$.` }
@@ -462,7 +426,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Oldd meg: $\dfrac{x^2-4}{x-1}\le0$.`, hints: [R`Tényezők: $(x-2)(x+2)$ a számlálóban, $(x-1)$ a nevezőben.`, R`Zérushelyek: $-2$, $1$, $2$.`],
       sol: R`Előjelek: $x<-2$: $\frac{(-)(-)}{-}<0$ ✓; $-2<x<1$: $\frac{(-)(+)}{-}>0$; $1<x<2$: $\frac{(-)(+)}{+}<0$ ✓; $x>2$: $>0$. Végpontok: $\pm2$ jó (0), $1$ nem. Megoldás: $x\le-2$ vagy $1<x\le2$.` }
   ],
-  summary: R`<ul><li>Negatív számmal szorzás/osztás → reláció fordul.</li><li>Másodfokú: zérushelyek + parabola állása.</li><li>Törtes: előjeltáblázat, nevező zérushelye kizárva.</li><li>Exp./log.: $0<a<1$ alapnál fordul a reláció; log-nál kikötés.</li><li>Rendszer: metszet.</li></ul>`,
+  summary: R`<ul><li>Másodfokú: zérushelyek + parabola állása.</li><li>Törtes: előjeltáblázat, nevező zérushelye kizárva.</li><li>Exp./log.: $0<a<1$ alapnál fordul a reláció; log-nál kikötés.</li><li>Rendszer: metszet.</li></ul>`,
   cards: [
     [R`$ax^2+bx+c>0$, $a>0$, két gyök`, R`$x<x_1$ vagy $x>x_2$`],
     [R`$|x-a|<r$`, R`$a-r<x<a+r$`],
@@ -486,12 +450,7 @@ window.LESSONS.push(
     ["Nagyságrendi viszony", R`$\min(a,b)\le H\le G\le A\le Q\le\max(a,b)$, és bármelyik két közép pontosan akkor egyenlő, ha $a=b$.`],
     ["Alkalmazás szélsőértékre", R`Ha két pozitív szám <strong>összege állandó</strong>, a szorzatuk akkor a legnagyobb, ha egyenlők. Ha a <strong>szorzatuk állandó</strong>, az összegük akkor a legkisebb, ha egyenlők.`]
   ],
-  method: R`<p><strong>A számtani és mértani közép közötti egyenlőtlenség bizonyítása (szóbelin gyakori!):</strong></p><ol>
-<li>Legyen $a,b>0$. Kiindulunk egy biztosan igaz állításból: $(\sqrt a-\sqrt b)^2\ge0$.</li>
-<li>Kifejtve: $a-2\sqrt{ab}+b\ge0$, azaz $a+b\ge2\sqrt{ab}$.</li>
-<li>2-vel osztva: $\frac{a+b}2\ge\sqrt{ab}$.</li>
-<li>Egyenlőség pontosan akkor van, ha $\sqrt a=\sqrt b$, vagyis $a=b$.</li></ol>
-<p><strong>Szélsőérték-feladatnál:</strong> keresd a két pozitív mennyiséget, amelyek összege vagy szorzata állandó; írd fel az egyenlőtlenséget; és mutasd meg, hogy az egyenlőség (a szélsőérték) <em>meg is valósul</em> egy megengedett értéknél.</p>`,
+  method: "",
   examples: [
     { lvl: "emelt", title: "A négy közép",
       q: R`Számítsd ki a 2 és a 8 számtani, mértani, harmonikus és négyzetes közepét, és ellenőrizd a sorrendet.`,
@@ -511,7 +470,7 @@ window.LESSONS.push(
     R`Nem ellenőrzöd, hogy az egyenlőség megvalósul-e. Ha nem, a becslés nem adja meg a szélsőértéket.`,
     R`Olyan két tagra alkalmazod, amelyek szorzata nem állandó – így a jobb oldal is függ $x$-től, nem kapsz számot.`
   ],
-  check: R`<p>Próbálj ki néhány értéket a szélsőérték közelében (pl. $x=1{,}5$; $2$; $2{,}5$): a minimumnál kisebbet nem szabad kapnod. A középértékeknél a sorrend mindig $H\le G\le A\le Q$.</p>`,
+  check: R`<p>Próbálj ki néhány értéket a szélsőérték közelében (pl. $x=1{,}5$; $2$; $2{,}5$): a minimumnál kisebbet nem szabad kapnod.</p>`,
   practice: [
     { lvl: 1, q: R`Számítsd ki a 4 és a 9 számtani és mértani közepét.`, hints: [R`$G=\sqrt{36}$.`], sol: R`$A=6{,}5$, $G=6$.` },
     { lvl: 2, q: R`Bizonyítsd, hogy minden pozitív $x$-re $x+\dfrac1x\ge2$. Mikor van egyenlőség?`, hints: [R`$x\cdot\frac1x=1$ állandó.`],
@@ -520,7 +479,7 @@ window.LESSONS.push(
       hints: [R`Alapél $a$, magasság $m$: $a^2m=1$, felszín $F=a^2+4am=a^2+\frac4a$.`, R`Írd fel: $a^2+\frac2a+\frac2a$ – három tag, szorzatuk állandó.`],
       sol: R`$F=a^2+\frac4a=a^2+\frac2a+\frac2a\ge3\sqrt[3]{a^2\cdot\frac2a\cdot\frac2a}=3\sqrt[3]4\approx4{,}76\ \text{dm}^2$. Egyenlőség: $a^2=\frac2a$, $a=\sqrt[3]2\approx1{,}26$ dm, $m=\frac1{a^2}=\frac{\sqrt[3]2}2\approx0{,}63$ dm. (Ellenőrizheted deriválással is.)` }
   ],
-  summary: R`<ul><li>$H\le G\le A\le Q$, egyenlőség csak $a=b$ esetén.</li><li>$\frac{a+b}2\ge\sqrt{ab}$ bizonyítása: $(\sqrt a-\sqrt b)^2\ge0$.</li><li>Állandó összeg → maximális szorzat egyenlő tagoknál; állandó szorzat → minimális összeg egyenlő tagoknál.</li></ul>`,
+  summary: R`<ul><li>A számtani és mértani közép egyenlőtlenségét egy biztosan igaz négyzetből bizonyítod (szóbelin gyakori).</li><li>Állandó összeg → maximális szorzat egyenlő tagoknál; állandó szorzat → minimális összeg egyenlő tagoknál.</li><li>Szélsőértéknél mindig mutasd meg, hogy az egyenlőség elérhető.</li></ul>`,
   cards: [
     [R`Számtani és mértani közép`, R`$\frac{a+b}2\ge\sqrt{ab}$ ($a,b\ge0$)`],
     [R`Harmonikus közép`, R`$\frac{2ab}{a+b}$`],

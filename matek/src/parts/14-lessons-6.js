@@ -19,11 +19,7 @@ window.LESSONS.push(
     ["Koordinátákból (emelt)", R`$\vec a\cdot\vec b=a_1b_1+a_2b_2$. Szög: $\cos\gamma=\dfrac{a_1b_1+a_2b_2}{|\vec a||\vec b|}$.`],
     [R`$90^\circ$-os elforgatott (emelt)`, R`$\vec a(a_1;a_2)$ pozitív irányú $90^\circ$-os elforgatottja $\vec a'(-a_2;a_1)$, negatív irányúé $(a_2;-a_1)$.`]
   ],
-  method: R`<p><strong>A koordinátás skaláris szorzat bizonyítása:</strong></p><ol>
-<li>Ha a vektorok párhuzamosak vagy valamelyik nullvektor, külön ellenőrizhető. Egyébként vegyük fel őket közös kezdőpontból: a $\vec a$, $\vec b$ és $\vec a-\vec b$ háromszöget alkot.</li>
-<li>Koszinusztétel: $|\vec a-\vec b|^2=|\vec a|^2+|\vec b|^2-2|\vec a||\vec b|\cos\gamma$.</li>
-<li>Koordinátákkal: $(a_1-b_1)^2+(a_2-b_2)^2=a_1^2+a_2^2+b_1^2+b_2^2-2|\vec a||\vec b|\cos\gamma$.</li>
-<li>Kifejtve és egyszerűsítve: $-2a_1b_1-2a_2b_2=-2|\vec a||\vec b|\cos\gamma$, tehát $|\vec a||\vec b|\cos\gamma=a_1b_1+a_2b_2$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Műveletek koordinátákkal",
       q: R`$\vec a(3;4)$, $\vec b(-2;1)$. Számítsd ki: $\vec a+\vec b$, $2\vec a-3\vec b$, $|\vec a|$.`,
@@ -33,7 +29,7 @@ window.LESSONS.push(
       q: R`Mekkora szöget zár be $\vec a(3;4)$ és $\vec b(-2;1)$? Add meg $\vec a$ $+90^\circ$-os elforgatottját is!`,
       steps: [R`$\vec a\cdot\vec b=-6+4=-2$.`, R`$\cos\gamma=\frac{-2}{5\sqrt5}\approx-0{,}1789$, $\gamma\approx100{,}3^\circ$.`, R`Elforgatott: $(-4;3)$. Ellenőrzés: $(3;4)\cdot(-4;3)=0$ – merőleges ✓, hossza 5 ✓.`],
       ans: R`$\approx100{,}3^\circ$; $(-4;3)$.` },
-    { lvl: "emelt", title: "Vektorfelbontás",
+    { extra: true, lvl: "emelt", title: "Vektorfelbontás",
       q: R`Bontsd fel a $\vec c(4;7)$ vektort az $\vec a(1;2)$ és $\vec b(2;1)$ irányú összetevőkre!`,
       steps: [R`$\vec c=\alpha\vec a+\beta\vec b$: $\alpha+2\beta=4$, $2\alpha+\beta=7$.`, R`$\alpha=\frac{10}3$, $\beta=\frac13$.`, R`Ellenőrzés: $\frac{10}3(1;2)+\frac13(2;1)=(4;7)$ ✓.`],
       ans: R`$\vec c=\frac{10}3\vec a+\frac13\vec b$.` }
@@ -46,7 +42,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Igazold vektorokkal, hogy a rombusz átlói merőlegesek egymásra!`, hints: [R`Az átlók: $\vec a+\vec b$ és $\vec a-\vec b$, ahol $|\vec a|=|\vec b|$.`],
       sol: R`Az oldalvektorok $\vec a$, $\vec b$, $|\vec a|=|\vec b|$. Az átlók $\vec a+\vec b$ és $\vec a-\vec b$. Skaláris szorzatuk $|\vec a|^2-|\vec b|^2=0$, tehát merőlegesek.` }
   ],
-  summary: R`<ul><li>Műveletek koordinátánként.</li><li>$\vec a\cdot\vec b=|\vec a||\vec b|\cos\gamma=a_1b_1+a_2b_2$.</li><li>Merőleges ⇔ skaláris szorzat 0.</li><li>$90^\circ$-os elforgatott: $(-a_2;a_1)$.</li><li>Nem párhuzamos $\vec a,\vec b$ szerint minden vektor egyértelműen felbontható.</li></ul>`,
+  summary: R`<ul><li>Műveletek koordinátánként.</li><li>Két vektor szögét a skaláris szorzat két alakjából számolod.</li><li>Merőleges ⇔ skaláris szorzat 0.</li><li>Nem párhuzamos $\vec a,\vec b$ szerint minden vektor egyértelműen felbontható.</li><li>A koordinátás skaláris szorzat képletét a koszinusztételből bizonyítod.</li></ul>`,
   cards: [[R`Skaláris szorzat definíciója`, R`$\vec a\cdot\vec b=|\vec a||\vec b|\cos\gamma$`], [R`Skaláris szorzat koordinátákból`, R`$a_1b_1+a_2b_2$`], [R`Vektor hossza`, R`$\sqrt{a_1^2+a_2^2}$`], [R`$+90^\circ$-os elforgatott`, R`$(a_1;a_2)\mapsto(-a_2;a_1)$`], [R`Vektorfelbontás tétele`, R`Nem párhuzamos $\vec a,\vec b$ esetén $\vec c=\alpha\vec a+\beta\vec b$ egyértelműen.`]],
   selfcheck: [[R`Mikor negatív a skaláris szorzat?`, R`Ha a vektorok szöge tompaszög.`], [R`Mennyi $\vec a\cdot\vec a$?`, R`$|\vec a|^2$.`]],
   links: [["koord-pont-egyenes","Normálvektor és irányvektor."],["sin-cos-tetel","A koszinusztétel a bizonyításban."],["egybevagosag","Eltolás vektorral."],["hasonlosag","Középpontos hasonlóság vektorral."]]
@@ -65,11 +61,7 @@ window.LESSONS.push(
     ["Előjelek negyedenként", R`I.: minden pozitív. II.: csak $\sin$. III.: csak $\mathrm{tg}$. IV.: csak $\cos$.`],
     ["Addíciós tételek (emelt)", R`$\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$; $\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta$; $\mathrm{tg}(\alpha+\beta)=\frac{\mathrm{tg}\,\alpha+\mathrm{tg}\,\beta}{1-\mathrm{tg}\,\alpha\,\mathrm{tg}\,\beta}$. Kétszeres szögek: $\sin2\alpha=2\sin\alpha\cos\alpha$, $\cos2\alpha=\cos^2\alpha-\sin^2\alpha$, $\mathrm{tg}\,2\alpha=\frac{2\,\mathrm{tg}\,\alpha}{1-\mathrm{tg}^2\alpha}$.`]
   ],
-  method: R`<p><strong>Tetszőleges szög szögfüggvénye:</strong></p><ol>
-<li>Vonj le $360^\circ$ többszöröseit, hogy a szög $0^\circ$ és $360^\circ$ közé essen.</li>
-<li>Állapítsd meg a negyedet → előjel.</li>
-<li>Keresd meg a hegyesszögű „redukált” szöget (az $x$-tengellyel bezárt szög).</li>
-<li>A redukált szög szögfüggvénye a megfelelő előjellel.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Derékszögű háromszög",
       q: R`Egy 5 m hosszú létra a fal tövétől 1,5 m-re áll. Mekkora szöget zár be a talajjal, és milyen magasan éri a falat?`,
@@ -79,7 +71,7 @@ window.LESSONS.push(
       q: R`Számítsd ki: $\sin210^\circ$, $\cos300^\circ$, $\mathrm{tg}\,135^\circ$, $\sin(-60^\circ)$.`,
       steps: [R`$210^\circ$: III. negyed, redukált $30^\circ$, $\sin<0$: $-\frac12$.`, R`$300^\circ$: IV. negyed, redukált $60^\circ$, $\cos>0$: $\frac12$.`, R`$135^\circ$: II. negyed, redukált $45^\circ$, $\mathrm{tg}<0$: $-1$.`, R`$-60^\circ$: IV. negyed: $-\frac{\sqrt3}2$.`],
       ans: R`$-\frac12$, $\frac12$, $-1$, $-\frac{\sqrt3}2$.` },
-    { lvl: "emelt", title: "Addíciós tétel",
+    { extra: true, lvl: "emelt", title: "Addíciós tétel",
       q: R`Számítsd ki pontosan $\sin75^\circ$ értékét. Ha $\alpha$ hegyesszög és $\sin\alpha=\frac35$, mennyi $\sin2\alpha$ és $\cos2\alpha$?`,
       steps: [R`$\sin75^\circ=\sin(45^\circ+30^\circ)=\frac{\sqrt2}2\cdot\frac{\sqrt3}2+\frac{\sqrt2}2\cdot\frac12=\frac{\sqrt6+\sqrt2}4\approx0{,}9659$.`, R`$\cos\alpha=\sqrt{1-\frac9{25}}=\frac45$ (hegyesszög, pozitív).`, R`$\sin2\alpha=2\cdot\frac35\cdot\frac45=\frac{24}{25}$; $\cos2\alpha=\frac{16}{25}-\frac9{25}=\frac7{25}$.`],
       ans: R`$\frac{\sqrt6+\sqrt2}4$; $\frac{24}{25}$ és $\frac7{25}$.` }
@@ -91,7 +83,7 @@ window.LESSONS.push(
     { lvl: 2, q: R`Ha $\cos\alpha=-\frac5{13}$ és $\alpha$ tompaszög, mennyi $\sin\alpha$ és $\mathrm{tg}\,\alpha$?`, hints: [R`Tompaszögnél $\sin>0$.`], sol: R`$\sin\alpha=\frac{12}{13}$, $\mathrm{tg}\,\alpha=-\frac{12}5$.` },
     { lvl: 3, q: R`Igazold: $\dfrac{\sin2\alpha}{1+\cos2\alpha}=\mathrm{tg}\,\alpha$ (ahol mindkét oldal értelmezett).`, hints: [R`$1+\cos2\alpha=2\cos^2\alpha$.`], sol: R`$\frac{2\sin\alpha\cos\alpha}{2\cos^2\alpha}=\frac{\sin\alpha}{\cos\alpha}=\mathrm{tg}\,\alpha$.` }
   ],
-  summary: R`<ul><li>Hegyesszögre: arányok a derékszögű háromszögben.</li><li>Általános definíció: az elforgatott egységvektor koordinátái.</li><li>$\sin^2+\cos^2=1$; kiegészítő szög: $\sin$ marad, $\cos$ előjelet vált.</li><li>Addíciós tételek a függvénytáblázatban.</li></ul>`,
+  summary: R`<ul><li>Hegyesszögre: arányok a derékszögű háromszögben.</li><li>Általános definíció: az elforgatott egységvektor koordinátái.</li><li>Kiegészítő szögnél a szinusz marad, a koszinusz előjelet vált.</li><li>Addíciós tételek a függvénytáblázatban.</li></ul>`,
   cards: [[R`Trigonometrikus Pitagorasz`, R`$\sin^2\alpha+\cos^2\alpha=1$`], [R`$\sin(180^\circ-\alpha)$, $\cos(180^\circ-\alpha)$`, R`$\sin\alpha$; $-\cos\alpha$`], [R`$\sin(\alpha+\beta)$`, R`$\sin\alpha\cos\beta+\cos\alpha\sin\beta$`], [R`$\cos(\alpha+\beta)$`, R`$\cos\alpha\cos\beta-\sin\alpha\sin\beta$`], [R`Általános definíció`, R`Az $\alpha$-val elforgatott egységvektor: $(\cos\alpha;\sin\alpha)$.`]],
   selfcheck: [[R`Melyik negyedben negatív a szinusz és pozitív a koszinusz?`, R`IV.`], [R`Mennyi $\cos90^\circ$ és $\mathrm{tg}\,90^\circ$?`, R`$0$; a tangens nem értelmezett.`]],
   links: [["sin-cos-tetel","Általános háromszögek."],["trig-egyenletek","Trigonometrikus egyenletek."],["alapfuggvenyek","A trigonometrikus függvények."],["kor-geometria","Radián, egységkör."]]
@@ -107,11 +99,7 @@ window.LESSONS.push(
     ["Koszinusztétel", R`$c^2=a^2+b^2-2ab\cos\gamma$. Akkor használd, ha két oldal és a közbezárt szög, vagy mindhárom oldal ismert. $\gamma=90^\circ$ esetén a Pitagorasz-tétel.`],
     ["Kétértelmű eset", R`Ha két oldal és a kisebbikkel szemközti szög adott, a szinusztétel két szöget adhat ($\alpha$ és $180^\circ-\alpha$). Mindkettő jó, ha a szögösszeg $180^\circ$ alatt marad.`]
   ],
-  method: R`<p><strong>Bizonyítások:</strong></p><ol>
-<li><strong>Szinusztétel:</strong> húzd be a $C$-ből induló $m_c$ magasságot. Két derékszögű háromszögből $m_c=b\sin\alpha$ és $m_c=a\sin\beta$ (tompaszögnél a kiegészítő szög szinusza ugyanaz). Tehát $\frac a{\sin\alpha}=\frac b{\sin\beta}$; ugyanígy a harmadik párra.</li>
-<li><strong>Koszinusztétel (vektorokkal):</strong> legyen $\vec a=\overrightarrow{CB}$, $\vec b=\overrightarrow{CA}$. Ekkor $\overrightarrow{AB}=\vec a-\vec b$, és $c^2=(\vec a-\vec b)^2=a^2+b^2-2\vec a\cdot\vec b=a^2+b^2-2ab\cos\gamma$.</li>
-<li><strong>Koszinusztétel (koordinátákkal):</strong> $C=(0;0)$, $B=(a;0)$, $A=(b\cos\gamma;b\sin\gamma)$; $c^2=(a-b\cos\gamma)^2+b^2\sin^2\gamma=a^2+b^2-2ab\cos\gamma$.</li></ol>
-<p><strong>Melyik tétel kell?</strong> Oldal–szemközti szög pár ismert → szinusz. Két oldal + közbezárt szög, vagy három oldal → koszinusz. Szöget koszinusztétellel érdemes számolni, mert az egyértelmű.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Koszinusztétel",
       q: R`Egy háromszögben $a=8$, $b=5$, $\gamma=60^\circ$. Számítsd ki a többi adatot!`,
@@ -131,7 +119,7 @@ window.LESSONS.push(
       hints: [R`A távolabbi pontnál $32^\circ$; a két pont és a toronycsúcs háromszögében a csúcsnál lévő szög $45^\circ-32^\circ=13^\circ$.`, R`Szinusztétel a közelebbi pont és a csúcs távolságára.`],
       sol: R`Legyen $P$ (távolabbi), $Q$ (közelebbi), $T$ a csúcs. $PQT$-ben $P$-nél $32^\circ$, $Q$-nál $135^\circ$, $T$-nél $13^\circ$. $QT=\frac{50\sin32^\circ}{\sin13^\circ}\approx117{,}8$ m. Magasság: $QT\sin45^\circ\approx83{,}3$ m.` }
   ],
-  summary: R`<ul><li>Szinusztétel: oldal–szemközti szög párok aránya állandó ($2R$).</li><li>Koszinusztétel: $c^2=a^2+b^2-2ab\cos\gamma$.</li><li>Szinusztételnél figyelj a kétértelmű esetre.</li></ul>`,
+  summary: R`<ul><li>Szinusztétel: oldal–szemközti szög párok aránya állandó ($2R$).</li><li>Koszinusztétel: két oldalból és a közbezárt szögből a harmadik oldal, három oldalból bármelyik szög.</li><li>Szinusztételnél figyelj a kétértelmű esetre.</li></ul>`,
   cards: [[R`Szinusztétel`, R`$\frac a{\sin\alpha}=\frac b{\sin\beta}=\frac c{\sin\gamma}=2R$`], [R`Koszinusztétel`, R`$c^2=a^2+b^2-2ab\cos\gamma$`], [R`Szög koszinusztétellel`, R`$\cos\gamma=\frac{a^2+b^2-c^2}{2ab}$`]],
   selfcheck: [[R`Miért biztonságosabb szöget koszinusztétellel számolni?`, R`Mert $0^\circ$ és $180^\circ$ között a koszinusz egyértelműen meghatározza a szöget, a szinusz nem.`]],
   links: [["szogfuggvenyek","A szögfüggvények."],["haromszogek","Háromszög-összefüggések, Pitagorasz."],["vektorok","A koszinusztétel vektoros bizonyítása."],["terulet",R`$t=\frac{ab\sin\gamma}2$.`]]
@@ -167,7 +155,7 @@ window.LESSONS.push(
       q: R`$A(1;2)$, $B(7;-6)$, $C(4;7)$. Írd fel $AB$ felezőmerőlegesét, add meg az $A$-hoz közelebbi harmadolópontot és a háromszög súlypontját!`,
       steps: [R`Normálvektor $\overrightarrow{AB}=(6;-8)\parallel(3;-4)$, pont $F(4;-2)$: $3x-4y=12+8=20$.`, R`Harmadolópont: $\frac{2A+B}3=\left(\frac{9}3;\frac{-2}3\right)=\left(3;-\frac23\right)$.`, R`Súlypont: $\left(\frac{12}3;\frac33\right)=(4;1)$.`],
       ans: R`$3x-4y=20$; $\left(3;-\frac23\right)$; $S(4;1)$.` },
-    { lvl: "emelt", title: "Hajlásszög",
+    { extra: true, lvl: "emelt", title: "Hajlásszög",
       q: R`Mekkora szöget zár be az $y=2x+1$ és az $y=-x+3$ egyenes? Hol metszik egymást?`,
       steps: [R`$\mathrm{tg}\,\varphi=\left|\frac{-1-2}{1+2\cdot(-1)}\right|=3$, $\varphi\approx71{,}57^\circ$.`, R`Metszéspont: $2x+1=-x+3$, $x=\frac23$, $y=\frac73$.`],
       ans: R`$\approx71{,}57^\circ$; $\left(\frac23;\frac73\right)$.` }
@@ -183,7 +171,7 @@ window.LESSONS.push(
       hints: [R`Írd fel a $P$-n átmenő, az egyenesre merőleges egyenest (irányvektora a normálvektor).`, R`Keresd meg a talppontot, majd a távolságot.`],
       sol: R`Merőleges egyenes: irányvektor $(3;4)$, normálvektor $(4;-3)$: $4x-3y=5$. Metszéspont: $3x+4y=10$ és $4x-3y=5$: $x=2$, $y=1$. Távolság: $\sqrt{9+16}=5$. (Képlettel: $\frac{|15+20-10|}{5}=5$ ✓.)` }
   ],
-  summary: R`<ul><li>Távolság Pitagorasszal, felezőpont átlaggal, súlypont három pont átlagával.</li><li>$y=mx+b$; normálvektoros alak $Ax+By=C$.</li><li>Párhuzamos: $m_1=m_2$; merőleges: $m_1m_2=-1$.</li><li>Hajlásszög irány- vagy normálvektorok szögéből.</li></ul>`,
+  summary: R`<ul><li>Távolság Pitagorasszal, felezőpont átlaggal, súlypont három pont átlagával.</li><li>Egyenest egy pontból és egy irány- vagy normálvektorból írsz fel.</li><li>Párhuzamosságot és merőlegességet a meredekségekből vagy a normálvektorokból döntöd el.</li><li>Hajlásszög irány- vagy normálvektorok szögéből.</li></ul>`,
   cards: [[R`Két pont távolsága`, R`$\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$`], [R`Súlypont koordinátái`, R`$\left(\frac{x_1+x_2+x_3}3;\frac{y_1+y_2+y_3}3\right)$`], [R`Normálvektoros egyenlet`, R`$Ax+By=Ax_0+By_0$`], [R`Merőlegesség meredekséggel`, R`$m_1\cdot m_2=-1$`], [R`Harmadolópont ($A$-hoz közelebb)`, R`$\frac{2A+B}3$`]],
   selfcheck: [[R`Mi a meredeksége a $2x-5y=7$ egyenesnek?`, R`$y=\frac25x-\frac75$, tehát $\frac25$.`]],
   links: [["vektorok","Vektorok, skaláris szorzat."],["linearis","Metszéspont egyenletrendszerrel."],["koord-kor-parabola","Kör és egyenes."],["haromszogek","Nevezetes vonalak és pontok."]]
@@ -202,11 +190,7 @@ window.LESSONS.push(
     ["Két kör (emelt)", R`$d$ a középpontok távolsága: $d>r_1+r_2$: kívül, nincs közös pont; $d=r_1+r_2$: kívülről érintik; $|r_1-r_2|<d<r_1+r_2$: két metszéspont; $d=|r_1-r_2|$: belülről érintik; $d<|r_1-r_2|$: egyik a másikban. Metszéspontok: a két egyenletet kivonva elsőfokú egyenletet (a közös húr egyenesét) kapunk.`],
     ["Parabola (emelt)", R`Fókusz $F\left(0;\frac p2\right)$, vezéregyenes $y=-\frac p2$: $\sqrt{x^2+\left(y-\frac p2\right)^2}=y+\frac p2$, négyzetre emelve $x^2=2py$. Eltolt alak: $y=\frac1{2p}(x-u)^2+v$, tengely $x=u$, csúcs $(u;v)$, fókusz $\left(u;v+\frac p2\right)$.`]
   ],
-  method: R`<p><strong>Kör és egyenes metszéspontja:</strong></p><ol>
-<li>Fejezd ki az egyenes egyenletéből az egyik ismeretlent.</li>
-<li>Helyettesítsd be a kör egyenletébe → másodfokú egyenlet.</li>
-<li>Diszkrimináns → hány közös pont; megoldás → $x$ értékek → $y$ értékek.</li>
-<li>Ellenőrizd mindkét egyenletben.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kör egyenlete",
       q: R`Írd fel a $C(3;-2)$ középpontú, $A(6;2)$ ponton átmenő kör egyenletét!`,
@@ -216,11 +200,11 @@ window.LESSONS.push(
       q: R`Határozd meg az $x^2+y^2-6x+4y-12=0$ kör középpontját és sugarát, metszéspontjait az $y=x$ egyenessel, és a $P(6;2)$ pontbeli érintőjét!`,
       steps: [R`$(x-3)^2-9+(y+2)^2-4-12=0$: $(x-3)^2+(y+2)^2=25$. $C(3;-2)$, $r=5$.`, R`$y=x$: $(x-3)^2+(x+2)^2=25$, $2x^2-2x-12=0$, $x^2-x-6=0$, $x=3$ vagy $x=-2$. Pontok: $(3;3)$, $(-2;-2)$.`, R`$P(6;2)$ a körön van ($9+16=25$). Normálvektor $\overrightarrow{CP}=(3;4)$: $3x+4y=18+8=26$.`],
       ans: R`$C(3;-2)$, $r=5$; $(3;3)$ és $(-2;-2)$; érintő: $3x+4y=26$.` },
-    { lvl: "emelt", title: "Két kör",
+    { extra: true, lvl: "emelt", title: "Két kör",
       q: R`Hol metszi egymást az $x^2+y^2=25$ és az $(x-6)^2+y^2=25$ kör?`,
       steps: [R`$d=6<10=r_1+r_2$, és $d>0=|r_1-r_2|$: két metszéspont.`, R`Kivonva: $x^2-(x-6)^2=0$, $12x-36=0$, $x=3$.`, R`$9+y^2=25$, $y=\pm4$.`],
       ans: R`$(3;4)$ és $(3;-4)$.` },
-    { lvl: "emelt", title: "Parabola",
+    { extra: true, lvl: "emelt", title: "Parabola",
       q: R`Add meg az $x^2=8y$ parabola fókuszát és vezéregyenesét, majd a metszéspontjait az $y=x+6$ egyenessel!`,
       steps: [R`$2p=8$, $p=4$: $F(0;2)$, vezéregyenes $y=-2$.`, R`$x^2=8x+48$, $x^2-8x-48=0$, $x=12$ vagy $x=-4$.`, R`Pontok: $(12;18)$, $(-4;2)$. Ellenőrzés: $144=8\cdot18$ ✓, $16=8\cdot2$ ✓.`],
       ans: R`$F(0;2)$, $y=-2$; $(12;18)$ és $(-4;2)$.` }
@@ -233,7 +217,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Milyen $b$ esetén érinti az $y=x+b$ egyenes az $x^2+y^2=8$ kört? Add meg az érintési pontokat!`, hints: [R`Behelyettesítés után $D=0$.`],
       sol: R`$x^2+(x+b)^2=8$, $2x^2+2bx+b^2-8=0$. $D=4b^2-8(b^2-8)=64-4b^2=0$, $b=\pm4$. $b=4$: $x=-2$, $y=2$; $b=-4$: $x=2$, $y=-2$.` }
   ],
-  summary: R`<ul><li>Kör: $(x-u)^2+(y-v)^2=r^2$.</li><li>Másodfokú kétismeretlenes egyenletből teljes négyzettel.</li><li>Kör–egyenes: behelyettesítés, diszkrimináns.</li><li>Érintő: normálvektor a sugárvektor.</li><li>Parabola: $x^2=2py$, fókusz $(0;\frac p2)$, vezéregyenes $y=-\frac p2$.</li></ul>`,
+  summary: R`<ul><li>A kör egyenlete a középponttól mért távolság képletének négyzetre emelt alakja.</li><li>Másodfokú kétismeretlenes egyenletből teljes négyzettel.</li><li>Kör–egyenes: behelyettesítés, diszkrimináns.</li><li>Érintő: normálvektor a sugárvektor.</li><li>Parabolánál a fókuszt és a vezéregyenest a $p$ paraméterből olvasod le.</li></ul>`,
   cards: [[R`Kör egyenlete`, R`$(x-u)^2+(y-v)^2=r^2$`], [R`Érintő a kör $P_0$ pontjában`, R`$\overrightarrow{CP_0}$ normálvektorú egyenes $P_0$-on át.`], [R`Parabola $x^2=2py$ fókusza és vezéregyenese`, R`$F(0;\frac p2)$, $y=-\frac p2$`], [R`Két kör kívülről érinti egymást`, R`$d=r_1+r_2$`]],
   selfcheck: [[R`Hány közös pontja lehet egy körnek és egy egyenesnek?`, R`0, 1 vagy 2.`]],
   links: [["koord-pont-egyenes","Egyenesek egyenlete."],["ponthalmazok","Kör és parabola mint ponthalmaz."],["masodfoku","A metszéspontok másodfokú egyenletből."],["kor-geometria","A kör elemi geometriája."]]
@@ -250,17 +234,13 @@ window.LESSONS.push(
     ["Szabályos $n$-szög", R`$n$ egybevágó egyenlő szárú háromszögre bontható: $t=n\cdot\frac{a\cdot\varrho}2$ ($\varrho$ a beírt kör sugara), vagy $t=n\cdot\frac{R^2\sin\frac{360^\circ}n}2$.`],
     ["Kör és részei", R`Kerület $2r\pi$, terület $r^2\pi$. Körcikk: $\frac{r^2\pi\alpha}{360^\circ}$. Körszelet: körcikk − háromszög $=\frac{r^2\pi\alpha}{360^\circ}-\frac{r^2\sin\alpha}2$. Körgyűrű: $(R^2-r^2)\pi$.`]
   ],
-  method: R`<p><strong>Bizonyítások:</strong></p><ol>
-<li>$t=\frac{ab\sin\gamma}2$: $m_a=b\sin\gamma$ (derékszögű háromszögből), és $t=\frac{a\cdot m_a}2$.</li>
-<li>$t=sr$: a beírt kör középpontját a csúcsokkal összekötve három háromszöget kapunk, magasságuk $r$: $t=\frac{ar}2+\frac{br}2+\frac{cr}2=sr$.</li>
-<li>Trapéz: az egyik átló két háromszögre bontja: $\frac{am}2+\frac{cm}2$.</li>
-<li>Deltoid: a szimmetriaátló két egybevágó háromszögre bontja, mindkettő alapja $f$, magasságaik összege $e$: $\frac{ef}2$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Hérón-képlet",
       q: R`Egy háromszög oldalai 13, 14, 15 cm. Mekkora a területe és a beírt kör sugara?`,
       steps: [R`$s=21$.`, R`$t=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7056}=84$.`, R`$r=\frac ts=4$.`],
       ans: R`$84\ \text{cm}^2$, $r=4$ cm.` },
-    { lvl: "alap", title: "Szabályos hatszög",
+    { extra: true, lvl: "alap", title: "Szabályos hatszög",
       q: R`Mekkora a 4 cm oldalú szabályos hatszög területe?`,
       steps: [R`6 szabályos háromszögre bomlik: $6\cdot\frac{\sqrt3}4\cdot16=24\sqrt3\approx41{,}57$.`],
       ans: R`$24\sqrt3\approx41{,}57\ \text{cm}^2$.` },
@@ -277,7 +257,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy 10 cm sugarú körbe szabályos nyolcszöget írunk. Hány százaléka a nyolcszög területe a kör területének?`, hints: [R`8 háromszög, szárak $R=10$, szárszög $45^\circ$.`],
       sol: R`$t=8\cdot\frac{100\sin45^\circ}2=200\sqrt2\approx282{,}84$. Kör: $100\pi\approx314{,}16$. Arány: $\approx90{,}0\%$.` }
   ],
-  summary: R`<ul><li>Háromszög: $\frac{am_a}2=\frac{ab\sin\gamma}2=sr=\sqrt{s(s-a)(s-b)(s-c)}$.</li><li>Trapéz $\frac{a+c}2m$, deltoid $\frac{ef}2$.</li><li>Körcikk $\frac{r^2\pi\alpha}{360^\circ}$, körszelet = körcikk − háromszög.</li></ul>`,
+  summary: R`<ul><li>A háromszög területképletét az ismert adatok döntik el: alap és magasság, két oldal és a közbezárt szög, három oldal vagy a beírt kör sugara.</li><li>Bonyolult alakzatot háromszögekre, téglalapokra, körcikkekre bontasz, és a részeket összeadod vagy kivonod.</li><li>A négyszögek és a szabályos sokszögek képletei háromszögekre bontásból jönnek.</li></ul>`,
   cards: [[R`Hérón-képlet`, R`$t=\sqrt{s(s-a)(s-b)(s-c)}$`], [R`Beírt kör és terület`, R`$t=s\cdot r$`], [R`Háromszög két oldal és szög`, R`$t=\frac{ab\sin\gamma}2$`], [R`Trapéz területe`, R`$\frac{a+c}2\cdot m$`], [R`Körszelet`, R`$\frac{r^2\pi\alpha}{360^\circ}-\frac{r^2\sin\alpha}2$`]],
   selfcheck: [[R`Hányszorosára nő a kör területe, ha a sugara háromszorosára nő?`, R`Kilencszeresére.`]],
   links: [["integral","Görbe vonalú alakzatok területe integrállal."],["haromszogek","Magasságok, beírt kör."],["hasonlosag","Hasonló síkidomok területaránya."],["sin-cos-tetel","Háromszögek hiányzó adatai."]]
@@ -296,18 +276,13 @@ window.LESSONS.push(
     ["Csonkakúp", R`$V=\frac{m\pi}3(R^2+Rr+r^2)$, palást $(R+r)\pi a$, $A=R^2\pi+r^2\pi+(R+r)\pi a$.`],
     ["Testek részei", R`Alaplap, fedőlap, oldallap, palást, él, csúcs, magasság, alkotó (kúp, henger), testátló.`]
   ],
-  method: R`<p><strong>A csonkagúla térfogatképletének bizonyítása (emelt):</strong></p><ol>
-<li>Egészítsük ki a csonkagúlát teljes gúlává; a kiegészítő kis gúla magassága $x$, a nagyé $m+x$.</li>
-<li>A kis gúla hasonló a nagyhoz, a területek aránya a magasságok arányának négyzete: $\frac tT=\left(\frac x{m+x}\right)^2$, így $\frac{\sqrt t}{\sqrt T}=\frac x{m+x}$, ebből $x=\frac{m\sqrt t}{\sqrt T-\sqrt t}$.</li>
-<li>$V=\frac{T(m+x)}3-\frac{tx}3=\frac{Tm}3+\frac{(T-t)x}3$.</li>
-<li>$(T-t)x=(\sqrt T-\sqrt t)(\sqrt T+\sqrt t)\cdot\frac{m\sqrt t}{\sqrt T-\sqrt t}=m(\sqrt{Tt}+t)$.</li>
-<li>Tehát $V=\frac m3(T+\sqrt{Tt}+t)$. A csonkakúpnál $T=R^2\pi$, $t=r^2\pi$, $\sqrt{Tt}=Rr\pi$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Kúp",
       q: R`Egy kúp alapkörének sugara 3 cm, magassága 4 cm. Mekkora a térfogata és a felszíne?`,
       steps: [R`$V=\frac{9\pi\cdot4}3=12\pi\approx37{,}7\ \text{cm}^3$.`, R`Alkotó: $a=\sqrt{9+16}=5$.`, R`$A=9\pi+3\pi\cdot5=24\pi\approx75{,}4\ \text{cm}^2$.`],
       ans: R`$12\pi\ \text{cm}^3$, $24\pi\ \text{cm}^2$.` },
-    { lvl: "alap", title: "Gömb",
+    { extra: true, lvl: "alap", title: "Gömb",
       q: R`Mekkora a 6 cm sugarú gömb térfogata és felszíne?`,
       steps: [R`$V=\frac43\cdot216\pi=288\pi\approx904{,}8\ \text{cm}^3$.`, R`$A=4\cdot36\pi=144\pi\approx452{,}4\ \text{cm}^2$.`],
       ans: R`$288\pi\ \text{cm}^3$, $144\pi\ \text{cm}^2$.` },
@@ -315,7 +290,7 @@ window.LESSONS.push(
       q: R`Egy vödör csonkakúp alakú: alsó sugara 2 dm, felső 5 dm, magassága 4 dm. Hány liter fér bele, és mekkora a palástja?`,
       steps: [R`$V=\frac{4\pi}3(25+10+4)=52\pi\approx163{,}4\ \text{dm}^3$, azaz kb. 163 liter.`, R`Alkotó: $a=\sqrt{16+(5-2)^2}=5$ dm.`, R`Palást: $(5+2)\pi\cdot5=35\pi\approx110\ \text{dm}^2$.`],
       ans: R`$\approx163$ liter; palást $35\pi\approx110\ \text{dm}^2$.` },
-    { lvl: "emelt", title: "Csonkagúla",
+    { extra: true, lvl: "emelt", title: "Csonkagúla",
       q: R`Egy négyzet alapú csonkagúla alapélei 6 és 3 cm, magassága 4 cm. Mekkora a térfogata?`,
       steps: [R`$T=36$, $t=9$, $\sqrt{Tt}=18$.`, R`$V=\frac43(36+18+9)=84\ \text{cm}^3$.`],
       ans: R`$84\ \text{cm}^3$` }
@@ -328,7 +303,7 @@ window.LESSONS.push(
     { lvl: 3, q: R`Egy gömbbe írt kocka térfogata $64\ \text{cm}^3$. Mekkora a gömb térfogata? Hány százalékát tölti ki a kocka?`, hints: [R`A testátló a gömb átmérője.`],
       sol: R`$a=4$, testátló $4\sqrt3$, $R=2\sqrt3$. $V_g=\frac43(2\sqrt3)^3\pi=\frac43\cdot24\sqrt3\pi=32\sqrt3\pi\approx174{,}1\ \text{cm}^3$. Arány: $\frac{64}{174{,}1}\approx36{,}8\%$.` }
   ],
-  summary: R`<ul><li>Hasáb, henger: $Tm$; gúla, kúp: $\frac{Tm}3$; gömb: $\frac43r^3\pi$.</li><li>Csonkagúla: $\frac m3(T+\sqrt{Tt}+t)$; csonkakúp: $\frac{m\pi}3(R^2+Rr+r^2)$.</li><li>Bizonyítás: két hasonló gúla különbsége.</li></ul>`,
+  summary: R`<ul><li>Hasáb és henger egyforma rétegekből áll; a gúla és a kúp térfogata az ugyanakkora alapú és magasságú hasáb harmada.</li><li>Hiányzó magasságot, alkotót síkmetszetben, derékszögű háromszögből számolsz.</li><li>Bizonyítás: két hasonló gúla különbsége.</li><li>Literhez előbb $\text{dm}^3$-re váltasz.</li></ul>`,
   cards: [[R`Gúla térfogata`, R`$V=\frac{T\cdot m}3$`], [R`Gömb térfogata és felszíne`, R`$\frac43r^3\pi$; $4r^2\pi$`], [R`Kúp felszíne`, R`$r^2\pi+r\pi a$`], [R`Csonkagúla térfogata`, R`$\frac m3(T+\sqrt{Tt}+t)$`], [R`Csonkakúp térfogata`, R`$\frac{m\pi}3(R^2+Rr+r^2)$`]],
   selfcheck: [[R`Hányszorosa a henger térfogata a vele azonos alapú és magasságú kúpénak?`, R`Háromszorosa.`]],
   links: [["hasonlosag","Hasonló testek térfogataránya."],["terelemek","Térelemek szöge, távolsága."],["fuggvenyvizsgalat","Térgeometriai szélsőérték-feladatok."],["terulet","Alaplapok területe."]]

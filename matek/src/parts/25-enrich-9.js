@@ -9,7 +9,7 @@ Object.assign(window.ENRICH, {
     aims: [R`megérteni a végesben és végtelenben vett határérték, valamint a végtelen határérték szemléletes jelentését;`, R`$\frac00$ alakú határértéket szorzattá alakítással (vagy gyöktelenítéssel) kiszámolni;`, R`aszimptotákat határértékkel meghatározni;`, R`folytonosságot vizsgálni, akár paraméter meghatározásával.`],
     exam: R`Emelt szinten ritkán önálló feladat, de a deriválás és a függvényvizsgálat (aszimptoták, viselkedés a végtelenben) erre épül.`
   },
-  plain: R`<p>A határérték azt írja le, <strong>mihez közelít</strong> a függvény értéke, ha $x$ egy adott számhoz (vagy a végtelenhez) közelít. Az, hogy maga a pont értelmezett-e, nem számít – csak a környezete.</p><p>Például $\frac{x^2-4}{x-2}$ az $x=2$-ben nem értelmezett (0-val osztanánk), de minden más helyen ugyanaz, mint $x+2$. Ezért ha $x$ a 2-höz közelít, a függvényérték a 4-hez közelít: a grafikon egy egyenes, amelyből egyetlen pont hiányzik.</p><p>Egy függvény <strong>folytonos</strong> egy pontban, ha ott a grafikonja „nem szakad meg”: a határérték megegyezik a függvényértékkel.</p>`,
+  plain: R`<p>A határérték azt írja le, <strong>mihez közelít</strong> a függvény értéke, ha $x$ egy adott számhoz (vagy a végtelenhez) közelít. Az, hogy maga a pont értelmezett-e, nem számít – csak a környezete.</p><p>Egy függvény <strong>folytonos</strong> egy pontban, ha ott a grafikonja „nem szakad meg”: a határérték megegyezik a függvényértékkel.</p>`,
   notation: [[R`$\lim\limits_{x\to a}f(x)=A$`, R`ha $x$ közelít $a$-hoz, $f(x)$ közelít $A$-hoz`], [R`$x\to a^+$, $x\to a^-$`, R`jobbról, illetve balról közelítünk`], [R`$\lim\limits_{x\to\infty}f(x)$`, R`viselkedés a végtelenben`], [R`$\pm\infty$`, R`a függvényérték minden határon túl nő (csökken)`], [R`$\frac00$`, R`határozatlan alak: átalakítás kell`]],
   choose: [
     [R`behelyettesítve véges szám jön ki, a függvény ott folytonos`, R`a határérték a helyettesítési érték`, R`–`],
@@ -32,7 +32,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A szakaszos függvény folytonossága a 0-ban.`, data: R`Két képlet: $x+1$ ($x<0$), $x^2+1$ ($x\ge0$).`, why: R`A „törésponton” mindkét oldali határértéket és a függvényértéket össze kell vetni.`, check: R`Mindhárom érték 1 ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Határérték gyöktelenítéssel",
+    { extra: true, lvl: "kozep", title: "Határérték gyöktelenítéssel",
       q: R`Számítsd ki: $\lim\limits_{x\to0}\dfrac{\sqrt{x+4}-2}{x}$.`,
       goal: R`A határérték értéke.`,
       data: R`Behelyettesítve $\frac{2-2}0=\frac00$; konjugált: $\sqrt{x+4}+2$.`,
@@ -93,7 +93,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A gyökfüggvény és egy hatvány deriváltja.`, data: R`$\sqrt x=x^{\frac12}$; $(2x-1)^5$: külső $u^5$, belső $2x-1$.`, why: R`Hatvány alakra írva a hatványszabály, összetett függvénynél a láncszabály alkalmazható.`, check: R`$x=4$: $f'(4)=\frac14$; numerikusan $\frac{\sqrt{4{,}001}-2}{0{,}001}\approx0{,}25$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Átlagsebesség és pillanatnyi sebesség",
+    { extra: true, lvl: "kozep", title: "Átlagsebesség és pillanatnyi sebesség",
       q: R`Egy szabadon eső test $t$ másodperc alatt kb. $s(t)=5t^2$ métert tesz meg. Mekkora az átlagsebessége a $[3;4]$ időközben, és mekkora a pillanatnyi sebessége a 3. másodpercben?`,
       goal: R`Átlagsebesség (m/s) a $[3;4]$-en és pillanatnyi sebesség $t=3$-kor.`,
       data: R`Átlagsebesség: $\frac{s(4)-s(3)}{4-3}$ (differenciahányados). Pillanatnyi: $s'(3)$.`,
@@ -216,7 +216,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A parabola és az egyenes közti terület.`, data: R`Metszéspontok: $-1$ és $2$; az egyenes van felül.`, why: R`Két görbe közti területnél a felső mínusz alsó függvényt integráljuk a metszéspontok között.`, check: R`$x=0$-ban $0+2>0^2$, tehát valóban az egyenes van felül ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Integrál és terület különbsége",
+    { extra: true, lvl: "kozep", title: "Integrál és terület különbsége",
       q: R`Számítsd ki $\int_{-1}^2x^3\,dx$ értékét, és az $y=x^3$ grafikonja, az $x$-tengely és az $x=-1$, $x=2$ egyenesek által közrezárt terület nagyságát!`,
       goal: R`A határozott integrál értéke és a terület.`,
       data: R`$F(x)=\frac{x^4}4$; $x^3<0$, ha $x<0$, és $x^3>0$, ha $x>0$.`,

@@ -9,7 +9,7 @@ Object.assign(window.ENRICH, {
     aims: [R`exponenciális egyenletet közös alapra hozással, kiemeléssel, új ismeretlennel vagy logaritmálással megoldani;`, R`logaritmusos egyenletet kikötésekkel és ellenőrzéssel megoldani;`, R`exponenciális folyamatot (növekedés, bomlás, értékcsökkenés) $N_0q^t$ alakban felírni;`, R`„hány év alatt…” kérdésre logaritmussal válaszolni, a relációjel helyes kezelésével.`],
     exam: R`Az exponenciális folyamatok (kamat, népesség, bomlás) szinte minden évben előkerülnek közép- és emelt szinten is. Emelt szinten a logaritmusos egyenletnél a kikötés és az ellenőrzés külön pontot ér.`
   },
-  plain: R`<p>Az exponenciális egyenletben az ismeretlen a <strong>kitevőben</strong> van. A legegyszerűbb, ha mindkét oldalt ugyanazon alap hatványaként írjuk fel – ekkor a kitevők egyenlők. Ha ez nem megy, mindkét oldal logaritmusát vesszük, és a kitevő „lejön” szorzóként.</p><p>Az <strong>exponenciális folyamatokban</strong> egy mennyiség egyenlő időközönként ugyanannyi<em>szorosára</em> változik: évi 3%-os növekedésnél minden évben $1{,}03$-szorosára. $t$ év után tehát $N_0\cdot1{,}03^t$ lesz. Felezési időnél minden $T$ idő alatt a felére csökken.</p><p>Logaritmusos egyenletnél azért kell kikötés, mert negatív számnak és a nullának nincs logaritmusa – az átalakítások során viszont ilyen „megoldások” is bejöhetnek.</p>`,
+  plain: R`<p>Az exponenciális egyenletben az ismeretlen a <strong>kitevőben</strong> van. A legegyszerűbb, ha mindkét oldalt ugyanazon alap hatványaként írjuk fel – ekkor a kitevők egyenlők. Ha ez nem megy, mindkét oldal logaritmusát vesszük, és a kitevő „lejön” szorzóként.</p>`,
   notation: [[R`$N_0$`, R`kezdőérték (a folyamat elején, $t=0$-kor)`], [R`$q$`, R`időegységenkénti szorzó: $1+\frac p{100}$ vagy $1-\frac p{100}$`], [R`$t$`, R`eltelt idő (időegységben)`], [R`$T$`, R`felezési (vagy duplázódási) idő`], [R`$t=a^x$`, R`új ismeretlen; $t>0$`]],
   choose: [
     [R`a két oldal ugyanazon alap hatványa`, R`kitevők egyenlővé tétele`, R`$a>0$, $a\ne1$`],
@@ -73,7 +73,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a $\sin x=a$, $\cos x=a$, $\mathrm{tg}\,x=a$ alapegyenletek összes megoldását felírni;`, R`azonosságokkal egyetlen szögfüggvényre hozni az egyenletet;`, R`másodfokúra visszavezethető trigonometrikus egyenletet megoldani a $|t|\le1$ feltétellel;`, R`egy adott intervallumba eső megoldásokat kiválasztani.`],
     exam: R`Emelt szinten szinte minden évben van trigonometrikus egyenlet. A pontok egy részét az „összes megoldás” helyes felírása ($+2k\pi$, $k\in\mathbb Z$) és mindkét „ág” megtalálása adja.`
   },
-  plain: R`<p>A szögfüggvények <strong>periodikusak</strong>: a szinusz és a koszinusz $2\pi$ (360°) után, a tangens $\pi$ (180°) után ismétli magát. Ezért egy trigonometrikus egyenletnek általában végtelen sok megoldása van – elég egy perióduson belül megtalálni őket, és hozzáadni a periódus egész számú többszöröseit.</p><p>Egy perióduson belül a $\sin x=a$ egyenletnek (ha $|a|<1$) <strong>két</strong> megoldása van, mert az egységkörön két pontnak van ugyanakkora $y$ koordinátája: az egyik $\alpha$, a másik $\pi-\alpha$. Koszinusznál a két pont $x$ koordinátája egyezik: $\alpha$ és $-\alpha$.</p>`,
+  plain: R`<p>A szögfüggvények <strong>periodikusak</strong>: a szinusz és a koszinusz $2\pi$ (360°) után, a tangens $\pi$ (180°) után ismétli magát. Ezért egy trigonometrikus egyenletnek általában végtelen sok megoldása van – elég egy perióduson belül megtalálni őket, és hozzáadni a periódus egész számú többszöröseit.</p>`,
   notation: [[R`$k\in\mathbb Z$`, R`tetszőleges egész szám; minden $k$ egy-egy megoldást ad`], [R`$2k\pi$`, R`a szinusz és koszinusz periódusának többszörösei`], [R`$k\pi$`, R`a tangens periódusának többszörösei`], [R`$\alpha$`, R`egy (alap)megoldás, pl. a számológép által adott érték vagy nevezetes szög`], [R`$t=\sin x$`, R`új ismeretlen; $-1\le t\le1$`]],
   choose: [
     [R`$\sin x=a$`, R`$x=\alpha+2k\pi$ vagy $x=\pi-\alpha+2k\pi$`, R`$|a|\le1$, különben nincs megoldás`],
@@ -98,7 +98,7 @@ Object.assign(window.ENRICH, {
     { goal: R`$\sin2x=\cos x$ összes megoldása.`, data: R`$\sin2x=2\sin x\cos x$.`, why: R`Az azonosság után mindkét tagban szerepel $\cos x$, ezért kiemeléssel szorzattá alakítunk.`, check: R`$x=\frac\pi2$: $\sin\pi=0=\cos\frac\pi2$ ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Kétszeres szög az argumentumban",
+    { extra: true, lvl: "kozep", title: "Kétszeres szög az argumentumban",
       q: R`Oldd meg a valós számok halmazán: $\sin2x=\dfrac{\sqrt3}2$. Add meg a $[0;\pi]$ intervallumba eső megoldásokat is!`,
       goal: R`Az összes megoldás, és a $[0;\pi]$-be esők.`,
       data: R`$\sin u=\frac{\sqrt3}2$ megoldásai: $u=\frac\pi3+2k\pi$ vagy $u=\frac{2\pi}3+2k\pi$; itt $u=2x$.`,
@@ -204,7 +204,7 @@ Object.assign(window.ENRICH, {
     aims: [R`két pozitív szám számtani, mértani, harmonikus és négyzetes közepét kiszámolni;`, R`a közepek sorrendjét ismerni és alkalmazni;`, R`a számtani és mértani közép közötti egyenlőtlenséget bizonyítani;`, R`szélsőérték-feladatot megoldani a közepekkel, az egyenlőség esetének ellenőrzésével.`],
     exam: R`Emelt szinten a bizonyítás a szóbelin gyakori; az írásbelin szélsőérték-feladatokban használható gyors eszköz (állandó összeg vagy szorzat).`
   },
-  plain: R`<p>Két szám „közepe” sokféleképpen értelmezhető. A <strong>számtani közép</strong> az átlag, a <strong>mértani közép</strong> az a szám, amelyet kétszer összeszorozva ugyanazt kapjuk, mint a két szám szorzatát (pl. egy téglalappal azonos területű négyzet oldala). A <strong>harmonikus közép</strong> az átlagsebességnél jön elő, a <strong>négyzetes közép</strong> a szórásnál.</p><p>A legfontosabb tény: a mértani közép soha nem nagyobb a számtaninál. Ebből jön a gyakorlati szabály: ha két pozitív szám <strong>összege rögzített</strong>, a szorzatuk akkor a legnagyobb, ha egyenlők – ezért a legnagyobb területű téglalap adott kerület mellett a négyzet.</p>`,
+  plain: R`<p>Két szám „közepe” sokféleképpen értelmezhető. A <strong>számtani közép</strong> az átlag, a <strong>mértani közép</strong> az a szám, amelyet kétszer összeszorozva ugyanazt kapjuk, mint a két szám szorzatát (pl. egy téglalappal azonos területű négyzet oldala). A <strong>harmonikus közép</strong> az átlagsebességnél jön elő, a <strong>négyzetes közép</strong> a szórásnál.</p>`,
   notation: [[R`$A$`, R`számtani közép: $\frac{a+b}2$`], [R`$G$`, R`mértani közép: $\sqrt{ab}$`], [R`$H$`, R`harmonikus közép: $\frac{2ab}{a+b}$`], [R`$Q$`, R`négyzetes közép: $\sqrt{\frac{a^2+b^2}2}$`], [R`$a,b>0$`, R`a közepeket pozitív számokra értelmezzük`]],
   choose: [
     [R`két pozitív mennyiség, összegük állandó, szorzat maximuma kell`, R`$\sqrt{ab}\le\frac{a+b}2$`, R`az egyenlőség ($a=b$) legyen megengedett`],
@@ -227,7 +227,7 @@ Object.assign(window.ENRICH, {
     { goal: R`$2x+\frac8x$ legkisebb értéke $x>0$ esetén.`, data: R`A két tag szorzata $2x\cdot\frac8x=16$ (állandó).`, why: R`Állandó szorzatú pozitív tagok összegének minimumát keressük.`, check: R`$x=1$: $10$; $x=3$: $6+\frac83\approx8{,}67$; mindkettő nagyobb 8-nál ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Átlagsebesség – a harmonikus közép",
+    { extra: true, lvl: "kozep", title: "Átlagsebesség – a harmonikus közép",
       q: R`Egy autó A-ból B-be 60 km/h, visszafelé 40 km/h átlagsebességgel halad. Mekkora a teljes út átlagsebessége?`,
       goal: R`A teljes út átlagsebessége.`,
       data: R`Legyen az A–B távolság $s$ km. Átlagsebesség $=\frac{\text{teljes út}}{\text{teljes idő}}$.`,

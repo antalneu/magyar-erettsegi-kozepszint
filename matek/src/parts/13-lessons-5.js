@@ -17,18 +17,13 @@ window.LESSONS.push(
     ["Kitérő egyenesek (emelt)", R`Nem metszik egymást és nem párhuzamosak. Hajlásszögük: az egyik egyenessel párhuzamosan a másikat metsző egyenest húzunk, és ezek szöge. Távolságuk: a normáltranszverzális (mindkettőre merőleges, mindkettőt metsző egyenes) két egyenes közé eső szakaszának hossza.`],
     ["Merőleges vetítés (emelt)", R`Egy pont síkra eső merőleges vetülete a pontból a síkra bocsátott merőleges talppontja. Egy $d$ hosszú szakasz vetülete, ha a síkkal $\alpha$ szöget zár be: $d\cos\alpha$. Egy sokszög vetületének területe: $T\cdot\cos\varphi$, ahol $\varphi$ a két sík hajlásszöge.`]
   ],
-  method: R`<p><strong>Térgeometriai távolság és szög meghatározása:</strong></p><ol>
-<li>Rajzolj áttekinthető ábrát (kocka, hasáb), nevezd el a csúcsokat.</li>
-<li>Keress egy síkmetszetet vagy derékszögű háromszöget, amelyben a keresett szakasz vagy szög szerepel.</li>
-<li>Egyenes és sík szögénél először vetítsd az egyenest a síkra.</li>
-<li>Kitérő egyeneseknél told el az egyiket párhuzamosan, hogy metsszék egymást; a távolsághoz keress olyan síkot, amely az egyiket tartalmazza és a másikkal párhuzamos.</li>
-<li>Számolj Pitagorasz-tétellel, szögfüggvényekkel.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szögpárok",
       q: R`Két párhuzamos egyenest egy harmadik metsz; az egyik keletkező szög $65^\circ$. Mekkorák a többi szögek?`,
       steps: [R`A csúcsszöge $65^\circ$, mellékszögei $115^\circ$.`, R`A másik párhuzamosnál az egyállású és váltószögek miatt ugyanígy: négy $65^\circ$-os és négy $115^\circ$-os szög.`],
       ans: R`Négy $65^\circ$-os és négy $115^\circ$-os szög.` },
-    { lvl: "alap", title: "Testátló és alaplap szöge",
+    { extra: true, lvl: "alap", title: "Testátló és alaplap szöge",
       q: R`Mekkora szöget zár be egy kocka testátlója az alaplappal?`,
       steps: [R`Legyen az él $a$. A testátló alaplapra eső vetülete az alaplap átlója: $a\sqrt2$.`, R`A derékszögű háromszögben: $\mathrm{tg}\,\alpha=\frac a{a\sqrt2}=\frac1{\sqrt2}$.`, R`$\alpha\approx35{,}26^\circ$.`],
       ans: R`Kb. $35{,}26^\circ$.` },
@@ -36,7 +31,7 @@ window.LESSONS.push(
       q: R`Egy $ABCDEFGH$ kocka ($ABCD$ az alaplap, $E,F,G,H$ rendre $A,B,C,D$ fölött) éle 6 cm. Határozd meg az $AB$ és $CH$ egyenesek hajlásszögét és távolságát!`,
       steps: [R`$AB\parallel DC$, ezért $AB$ és $CH$ hajlásszöge egyenlő $DC$ és $CH$ szögével.`, R`$DCGH$ négyzet, $CH$ az átlója: a szög $45^\circ$.`, R`Távolság: $AB\parallel DC$, ezért $AB$ párhuzamos a $CH$-t tartalmazó $DCGH$ síkkal. A $BC$ él merőleges erre a síkra, tehát merőleges $CH$-ra és $AB$-re is, és mindkettőt metszi: $BC$ a normáltranszverzális. A távolság $BC=6$ cm.`],
       ans: R`$45^\circ$ és 6 cm.` },
-    { lvl: "emelt", title: "Merőleges vetítés",
+    { extra: true, lvl: "emelt", title: "Merőleges vetítés",
       q: R`Egy 10 cm hosszú szakasz $30^\circ$-os szöget zár be egy síkkal. Milyen hosszú a vetülete? Egy $20\ \text{cm}^2$ területű háromszög síkja $60^\circ$-ot zár be egy másik síkkal; mekkora a vetületének területe?`,
       steps: [R`Vetület: $10\cos30^\circ=5\sqrt3\approx8{,}66$ cm.`, R`Terület: $20\cdot\cos60^\circ=10\ \text{cm}^2$.`],
       ans: R`$\approx8{,}66$ cm; $10\ \text{cm}^2$.` }
@@ -51,7 +46,7 @@ window.LESSONS.push(
       hints: [R`Keress olyan síkot, amely tartalmazza $AF$-et és párhuzamos $BG$-vel. Figyeld meg: $AH\parallel BG$.`, R`A keresett távolság a $B$ pont és az $AFH$ sík távolsága.`, R`Az $AFH$ és a $BDG$ sík párhuzamos, mindkettő merőleges az $EC$ testátlóra, és harmadolják azt.`],
       sol: R`$AH\parallel BG$, ezért $BG$ párhuzamos az $AFH$ síkkal, így a két kitérő egyenes távolsága egyenlő $B$ és az $AFH$ sík távolságával. Az $AFH$ és a $BDG$ sík párhuzamos (pl. $AF\parallel DG$, $AH\parallel BG$), mindkettő merőleges az $EC$ testátlóra, és az $a\sqrt3$ hosszú testátlót három egyenlő részre osztják. Mivel $B$ a $BDG$ síkon van, a keresett távolság a két sík távolsága: $\frac{a\sqrt3}3=\frac a{\sqrt3}$. (Koordinátákkal is ellenőrizhető: $A$ az origó, az $AFH$ sík egyenlete $-x-y+z=0$, a $B(a;0;0)$ pont távolsága $\frac a{\sqrt3}$.)` }
   ],
-  summary: R`<ul><li>Távolság: a legrövidebb (merőleges) szakasz.</li><li>Egyenes–sík szöge: az egyenes és vetülete szöge.</li><li>Kitérő egyeneseknél párhuzamos eltolással mérjük a szöget; távolság a normáltranszverzálison.</li><li>Vetület hossza $d\cos\alpha$, területe $T\cos\varphi$.</li></ul>`,
+  summary: R`<ul><li>Távolság: a legrövidebb (merőleges) szakasz.</li><li>Egyenes–sík szöge: az egyenes és vetülete szöge.</li><li>Kitérő egyeneseknél párhuzamos eltolással mérjük a szöget; távolság a normáltranszverzálison.</li><li>Merőleges vetítésnél a hossz és a terület a hajlásszög koszinuszával szorzódik.</li></ul>`,
   cards: [[R`Kitérő egyenesek`, R`Nem metszők és nem párhuzamosak.`], [R`Egyenes és sík hajlásszöge`, R`Az egyenes és a síkra eső merőleges vetülete által bezárt szög.`], [R`Szakasz vetületének hossza`, R`$d\cdot\cos\alpha$`], [R`Axióma`, R`Bizonyítás nélkül elfogadott alapállítás.`]],
   selfcheck: [[R`Mekkora a csúcsszögek összege, ha az egyik $47^\circ$?`, R`$94^\circ$ (a csúcsszögek egyenlők).`], [R`Lehet-e két egyenes a térben se nem párhuzamos, se nem metsző?`, R`Igen, ezek a kitérő egyenesek.`]],
   links: [["terfogat","Térbeli alakzatok, felszín és térfogat."],["haromszogek","Pitagorasz-tétel a távolságszámításhoz."],["szogfuggvenyek","Szögszámítás derékszögű háromszögben."],["vektorok","Szögszámítás vektorokkal."]]
@@ -69,17 +64,13 @@ window.LESSONS.push(
     ["Parabola (emelt)", R`A sík azon pontjai, amelyek egy adott ponttól (fókusz) és egy rá nem illeszkedő egyenestől (vezéregyenes) egyenlő távolságra vannak. A fókusz és a vezéregyenes távolsága a paraméter ($p$).`],
     ["Ponthalmaz koordináta-rendszerben", R`Egyenlőtlenségekkel: pl. $y\ge x$ egy félsík; $x^2+y^2\le4$ egy körlap; $|x|\le1$ egy sáv. Metszet: mindkét feltétel; unió: legalább az egyik.`]
   ],
-  method: R`<p><strong>Szerkesztési / ponthalmaz-feladat:</strong></p><ol>
-<li>Fogalmazd át minden feltételt egy ismert ponthalmazzá („egyenlő távolságra két ponttól” → felezőmerőleges).</li>
-<li>Rajzold be mindegyiket.</li>
-<li>A keresett pontok a ponthalmazok <strong>metszetében</strong> vannak.</li>
-<li>Vizsgáld meg, hány megoldás van (diszkusszió).</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Két feltétel metszete",
       q: R`Hol vannak azok a pontok, amelyek az $A$ és $B$ ponttól egyenlő távolságra, és az $A$-tól 5 cm-re vannak, ha $AB=6$ cm?`,
       steps: [R`Első feltétel: $AB$ felezőmerőlegese. Második: $A$ körüli 5 cm sugarú kör.`, R`A felezőmerőleges $A$-tól 3 cm-re halad, a kör sugara 5 cm $>3$ cm, így két metszéspont van.`, R`Ezek $AB$ felezőpontjától $\sqrt{25-9}=4$ cm-re vannak.`],
       ans: R`Két pont, a felezőmerőlegesen, $AB$ felezőpontjától 4-4 cm-re.` },
-    { lvl: "alap", title: "Ponthalmaz a koordináta-rendszerben",
+    { extra: true, lvl: "alap", title: "Ponthalmaz a koordináta-rendszerben",
       q: R`Ábrázold: $\{(x;y)\mid x^2+y^2\le4\text{ és }y\ge x\}$.`,
       steps: [R`$x^2+y^2\le4$: origó középpontú, 2 sugarú körlap (határral).`, R`$y\ge x$: az $y=x$ egyenes és fölötte lévő félsík.`, R`A metszet: a körlap $y=x$ feletti fele (félkörlap).`],
       ans: R`Félkörlap az $y=x$ egyenes felett.` },
@@ -97,7 +88,7 @@ window.LESSONS.push(
       hints: [R`Két oldalegyenestől egyenlő távolságra: a két szögfelező egyenes.`, R`A belső és a külső szögfelezők metszéspontjai.`],
       sol: R`Négy ilyen pont van: a beírt kör középpontja (belső szögfelezők metszéspontja) és a három hozzáírt kör középpontja (egy belső és két külső szögfelező metszéspontja).` }
   ],
-  summary: R`<ul><li>Kör/gömb: adott ponttól adott távolság.</li><li>Felezőmerőleges: két ponttól egyenlő távolság.</li><li>Szögfelező: két szártól egyenlő távolság.</li><li>Parabola: fókusztól és vezéregyenestől egyenlő távolság.</li><li>Több feltétel → metszet.</li></ul>`,
+  summary: R`<ul><li>Minden feltételt fogalmazz át egy ismert ponthalmazzá; több feltételnél a metszetet keresd, és vizsgáld a megoldások számát.</li><li>Koordináta-rendszerben a távolságfeltételből egyenlet vagy egyenlőtlenség lesz.</li><li>Térben a kör helyett gömb, a felezőmerőleges helyett felezőmerőleges sík adódik.</li></ul>`,
   cards: [[R`Szakaszfelező merőleges mint ponthalmaz`, R`A szakasz két végpontjától egyenlő távolságra lévő pontok.`], [R`Parabola definíciója`, R`Egy ponttól (fókusz) és egy egyenestől (vezéregyenes) egyenlő távolságra lévő pontok a síkban.`], [R`Szögfelező mint ponthalmaz`, R`A szög száraitól egyenlő távolságra lévő pontok a szögtartományban.`]],
   selfcheck: [[R`Hol vannak a térben két ponttól egyenlő távolságra lévő pontok?`, R`A szakasz felezőmerőleges síkjában.`]],
   links: [["haromszogek","A körülírt és beírt kör középpontja ponthalmazokból."],["koord-kor-parabola","A kör és a parabola egyenlete."],["halmazok","Ponthalmazok metszete, uniója."]]
@@ -118,13 +109,9 @@ window.LESSONS.push(
     ["Szimmetria", R`Tengelyesen szimmetrikus: van olyan tengely, amelyre tükrözve önmagába megy (pl. deltoid, szabályos sokszög). Középpontosan szimmetrikus: van ilyen középpont (paralelogramma, kör). Forgásszimmetrikus: valamilyen $0^\circ<\alpha<360^\circ$ forgatásra önmagába megy.`],
     ["Térbeli transzformációk (emelt)", R`Síkra tükrözés, egyenesre (tengelyre) tükrözés, pontra tükrözés, egyenes körüli forgatás, eltolás. Pl. a kocka síkra, tengelyre és középpontjára is szimmetrikus.`]
   ],
-  method: R`<p><strong>Bizonyítás egybevágósággal:</strong></p><ol>
-<li>Keress két háromszöget, amelyekben a bizonyítandó oldalak vagy szögek megfelelő helyen vannak.</li>
-<li>Gyűjtsd össze a három egyenlő adatot, és nevezd meg az alapesetet.</li>
-<li>Következtess: egybevágó háromszögekben a megfelelő elemek egyenlők.</li></ol>
-<p><strong>Transzformáció koordinátákkal</strong>: tükrözés az $x$-tengelyre $(x;y)\mapsto(x;-y)$; $y$-tengelyre $(-x;y)$; origóra $(-x;-y)$; $y=x$-re $(y;x)$; $90^\circ$-os forgatás az origó körül (pozitív irányban) $(-y;x)$; eltolás $(v_1;v_2)$-vel $(x+v_1;y+v_2)$.</p>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Transzformációk koordinátákkal",
+    { extra: true, lvl: "alap", title: "Transzformációk koordinátákkal",
       q: R`A $P(3;-2)$ pontot tükrözd az $x$-tengelyre, az origóra, majd forgasd el az origó körül $+90^\circ$-kal!`,
       steps: [R`$x$-tengelyre: $(3;2)$.`, R`Origóra: $(-3;2)$.`, R`$+90^\circ$ forgatás: $(x;y)\mapsto(-y;x)$: $(2;3)$.`],
       ans: R`$(3;2)$, $(-3;2)$, $(2;3)$.` },
@@ -146,7 +133,7 @@ window.LESSONS.push(
       hints: [R`Használd a szárak közti szög szögfelezőjét, vagy tükrözést.`],
       sol: R`Legyen $AC=BC$, és $f$ a $C$-nél lévő szög szögfelezője, amely $AB$-t $D$-ben metszi. $ACD$ és $BCD$ háromszögben $AC=BC$, $CD$ közös, $ACD\angle=BCD\angle$ – két oldal és a közbezárt szög egyenlő, tehát egybevágók. Így $CAD\angle=CBD\angle$, vagyis az alapon fekvő szögek egyenlők.` }
   ],
-  summary: R`<ul><li>Egybevágóság = távolságtartó transzformáció.</li><li>Négy alapeset: SSS, SZS (közbezárt szög), SSZ (nagyobbik oldallal szemközti), OSzO (oldal és két rajta fekvő szög).</li><li>Tengelyes tükrözés irányításváltó, a többi irányítástartó.</li><li>A transzformáció a sík pontjain értelmezett függvény.</li></ul>`,
+  summary: R`<ul><li>Bizonyításnál két háromszöget keresel, összegyűjtöd a három egyenlő adatot, és megnevezed az alapesetet.</li><li>Tengelyes tükrözés irányításváltó, a többi irányítástartó.</li><li>Koordinátás tükrözésnél és forgatásnál a pont koordinátáit cseréled, illetve előjelüket váltod.</li></ul>`,
   cards: [[R`Egybevágósági alapesetek`, R`SSS; két oldal + közbezárt szög; oldal + két rajta fekvő szög; két oldal + a nagyobbal szemközti szög.`], [R`Tengelyes tükrözés definíciója`, R`$t$ pontjai fixek; más $P$-re $t$ a $PP'$ felezőmerőlegese.`], [R`Két metsző tengelyre tükrözés egymásutánja`, R`Forgatás a metszéspont körül a tengelyek szögének kétszeresével.`], [R`$90^\circ$-os forgatás az origó körül`, R`$(x;y)\mapsto(-y;x)$`]],
   selfcheck: [[R`Irányítástartó-e a középpontos tükrözés?`, R`Igen (a síkban ez $180^\circ$-os forgatás).`], [R`Középpontosan szimmetrikus-e a szabályos háromszög?`, R`Nem (de $120^\circ$-os forgásszimmetriája van).`]],
   links: [["hasonlosag","A hasonlóság az egybevágóság általánosítása."],["transzformaciok","Függvénytranszformációk mint geometriai transzformációk."],["vektorok","Eltolás vektorral."],["haromszogek","Egybevágóságon alapuló bizonyítások."]]
@@ -166,16 +153,13 @@ window.LESSONS.push(
     ["Párhuzamos szelők tétele (emelt)", R`Ha egy szög szárait párhuzamos egyenesekkel metsszük, akkor az egyik száron keletkező szakaszok aránya egyenlő a másik szár megfelelő szakaszainak arányával. Megfordítása: ha az arányok egyenlők, az egyenesek párhuzamosak. <strong>Párhuzamos szelőszakaszok tétele:</strong> a párhuzamosokból kimetszett szakaszok aránya egyenlő a csúcstól mért megfelelő szakaszok arányával.`],
     ["Belső szögfelező tétel (emelt)", R`A háromszög belső szögfelezője a szemközti oldalt a szomszédos oldalak arányában osztja: ha a $C$-nél lévő szögfelező $AB$-t $D$-ben metszi, akkor $\frac{AD}{DB}=\frac{AC}{BC}=\frac ba$.`]
   ],
-  method: R`<p><strong>A belső szögfelező tétel bizonyítása:</strong></p><ol>
-<li>Húzz $B$-n át párhuzamost a $CD$ szögfelezővel; ez az $AC$ egyenesét $E$-ben metszi.</li>
-<li>Szögek: $CEB\angle=ACD\angle$ (egyállású), $CBE\angle=DCB\angle$ (váltószög), és $ACD\angle=DCB\angle$ (szögfelező). Tehát $CEB\triangle$ egyenlő szárú: $CE=CB=a$.</li>
-<li>Párhuzamos szelők tétele az $A$ csúcsú szögre: $\frac{AD}{DB}=\frac{AC}{CE}=\frac ba$.</li></ol>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Árnyék",
       q: R`Egy 1,8 m magas ember árnyéka 2,4 m, ugyanekkor egy fa árnyéka 16 m. Milyen magas a fa?`,
       steps: [R`A napsugarak párhuzamosak, a két derékszögű háromszög hasonló (két szögük egyenlő).`, R`$\frac x{16}=\frac{1{,}8}{2{,}4}$, $x=12$.`],
       ans: R`12 m.` },
-    { lvl: "alap", title: "Térfogatarány",
+    { extra: true, lvl: "alap", title: "Térfogatarány",
       q: R`Egy kúp alakú pohár 12 cm magas, színültig 360 ml fér bele. Mennyi folyadék van benne, ha 6 cm magasan áll?`,
       steps: [R`A folyadék kúpja hasonló a pohárhoz, arány $\lambda=\frac6{12}=\frac12$.`, R`Térfogatarány: $\lambda^3=\frac18$.`, R`$360\cdot\frac18=45$ ml.`],
       ans: R`45 ml.` },
@@ -183,7 +167,7 @@ window.LESSONS.push(
       q: R`Egy háromszög oldalai $a=6$, $b=9$, $c=10$ cm. A $C$ csúcsnál lévő belső szögfelező mekkora részekre osztja a $c$ oldalt?`,
       steps: [R`$\frac{AD}{DB}=\frac ba=\frac96=\frac32$.`, R`$AD+DB=10$, így $AD=6$, $DB=4$.`],
       ans: R`6 cm ($A$ felől) és 4 cm ($B$ felől).` },
-    { lvl: "emelt", title: "Párhuzamos szelőszakaszok",
+    { extra: true, lvl: "emelt", title: "Párhuzamos szelőszakaszok",
       q: R`Egy trapéz párhuzamos oldalai 10 és 4 cm, szárai 6 és 5 cm. Mennyivel kell meghosszabbítani a szárakat (a rövidebb alap felől), hogy egyeneseik metsszék egymást?`,
       steps: [R`A szárak egyenesei $O$-ban metszik egymást. A rövidebb alap és a hosszabb alap a párhuzamos szelőszakaszok.`, R`Arány: $\frac4{10}=\frac25$. A 6 cm-es szár egyenesén: $\frac{x}{x+6}=\frac25$, $5x=2x+12$, $x=4$.`, R`Ellenőrzés: $\frac4{4+6}=0{,}4=\frac4{10}$ ✓. A másik száron: $\frac y{y+5}=\frac25$, $y=\frac{10}3$.`],
       ans: R`A 6 cm-es szárat 4 cm-rel, az 5 cm-est $\frac{10}3$ cm-rel kell meghosszabbítani.` }
@@ -198,7 +182,7 @@ window.LESSONS.push(
       hints: [R`Használd a párhuzamos szelők tételének megfordítását, vagy a középpontos hasonlóságot a csúcsból $\lambda=\frac12$-del.`],
       sol: R`Legyen $F$ az $AC$, $G$ a $BC$ felezőpontja. $\frac{CF}{CA}=\frac{CG}{CB}=\frac12$, ezért a $C$ középpontú, $\frac12$ arányú középpontos hasonlóság $A$-t $F$-be, $B$-t $G$-be viszi. Középpontos hasonlóságnál a kép egyenes párhuzamos az eredetivel, és a szakasz hossza a felére változik: $FG\parallel AB$ és $FG=\frac{AB}2$.` }
   ],
-  summary: R`<ul><li>Hasonlóság: szögtartó, aránytartó.</li><li>Alapesetek: oldalarányok; két oldal aránya + közbezárt szög; két szög; két oldal aránya + a nagyobbal szemközti szög.</li><li>Terület $\lambda^2$, térfogat $\lambda^3$.</li><li>Szögfelező tétel: $\frac{AD}{DB}=\frac ba$.</li></ul>`,
+  summary: R`<ul><li>Párhuzamos egyenesek egyenlő szögeket adnak: ilyenkor hasonló háromszögeket keress.</li><li>Arányt mindig megfelelő oldalak között írj fel.</li><li>A belső szögfelező tételt a párhuzamos szelők tételéből bizonyítod.</li></ul>`,
   cards: [[R`Hasonló síkidomok területaránya`, R`$\lambda^2$`], [R`Hasonló testek térfogataránya`, R`$\lambda^3$`], [R`Belső szögfelező tétel`, R`$\dfrac{AD}{DB}=\dfrac{AC}{BC}$`], [R`Párhuzamos szelők tétele`, R`A szög szárain a párhuzamosok által kimetszett szakaszok aránya a két száron egyenlő.`], [R`Középpontos hasonlóság`, R`$\overrightarrow{OP'}=\lambda\overrightarrow{OP}$`]],
   selfcheck: [[R`Hasonló-e bármely két négyzet? Bármely két téglalap?`, R`Bármely két négyzet igen; két téglalap csak akkor, ha oldalaik aránya egyenlő.`]],
   links: [["egybevagosag","Egybevágósági transzformációk."],["haromszogek","Magasságtétel, befogótétel hasonlósággal."],["terfogat","Csonkagúla és csonkakúp térfogata hasonlósággal."],["vektorok","A középpontos hasonlóság vektorral írható le."]]
@@ -220,14 +204,9 @@ window.LESSONS.push(
     ["Pitagorasz-tétel és megfordítása", R`Derékszögű háromszögben $a^2+b^2=c^2$ ($c$ az átfogó). Megfordítva: ha egy háromszögben $a^2+b^2=c^2$, akkor a $c$-vel szemközti szög derékszög.`],
     ["Magasságtétel, befogótétel (emelt)", R`Derékszögű háromszögben az átfogóhoz tartozó magasság az átfogót $p$ és $q$ részekre osztja: $m^2=pq$ (magasságtétel), $a^2=cp$ és $b^2=cq$ (befogótétel, $p$ az $a$ befogó vetülete).`]
   ],
-  method: R`<p><strong>Bizonyítások vázlata (szóbelire):</strong></p><ol>
-<li><strong>Körülírt kör:</strong> az $AB$ és $BC$ felezőmerőlegese metszi egymást $O$-ban (nem párhuzamosak). $O$ egyenlő távol van $A$-tól és $B$-től, illetve $B$-től és $C$-től, tehát $A$-tól és $C$-től is, így rajta van $AC$ felezőmerőlegesén is. $OA=OB=OC$: a kör középpontja.</li>
-<li><strong>Beírt kör:</strong> ugyanígy, a szögfelezőkkel és az oldalegyenesektől mért távolsággal.</li>
-<li><strong>Pitagorasz:</strong> egy $a+b$ oldalú négyzetet kétféleképpen bontunk fel: 4 egybevágó derékszögű háromszögre + egy $c$ oldalú négyzetre, illetve 4 háromszögre + egy $a$ és egy $b$ oldalú négyzetre. A 4 háromszöget elhagyva: $c^2=a^2+b^2$.</li>
-<li><strong>Megfordítás:</strong> szerkesszünk egy $a$, $b$ befogójú derékszögű háromszöget; átfogója Pitagorasz szerint $\sqrt{a^2+b^2}=c$. A két háromszög három oldala egyenlő, tehát egybevágók, így az eredeti háromszögben is derékszög van.</li>
-<li><strong>Magasság- és befogótétel:</strong> az átfogóhoz tartozó magasság a háromszöget két, az eredetihez hasonló háromszögre bontja; a megfelelő oldalak arányából: $\frac mp=\frac qm$, $\frac pa=\frac ac$.</li></ol>`,
+  method: "",
   examples: [
-    { lvl: "alap", title: "Szerkeszthetőség",
+    { extra: true, lvl: "alap", title: "Szerkeszthetőség",
       q: R`Létezik-e háromszög 3, 5 és 9 cm-es oldalakkal? És 5, 7, 11 cm-rel? Ha igen, milyen a legnagyobb szöge?`,
       steps: [R`$3+5=8<9$: nem létezik.`, R`$5+7=12>11$ (a többi is teljesül): létezik.`, R`$5^2+7^2=74<121=11^2$: a legnagyobb szög tompaszög (koszinusztétellel is ellenőrizhető).`],
       ans: R`Az első nem, a második tompaszögű.` },
@@ -250,7 +229,7 @@ window.LESSONS.push(
       hints: [R`Legyen $S$ két súlyvonal ($AF_a$ és $BF_b$) metszéspontja. Az $F_aF_b$ középvonal párhuzamos $AB$-vel és fele akkora.`, R`$ABS$ és $F_aF_bS$ háromszögek hasonlók.`],
       sol: R`Legyen $S$ az $AF_a$ és $BF_b$ súlyvonalak metszéspontja. $F_aF_b$ középvonal: $F_aF_b\parallel AB$, $F_aF_b=\frac{AB}2$. Az $ABS$ és $F_aF_bS$ háromszögek szögei egyenlők (csúcsszögek, váltószögek), tehát hasonlók, arányuk $2:1$. Így $AS:SF_a=2:1$ és $BS:SF_b=2:1$. Ugyanígy a $C$-ből induló súlyvonal is az $AF_a$-t $2:1$ arányban metszi – de ilyen pont az $AF_a$-n csak egy van, tehát mindhárom súlyvonal átmegy $S$-en.` }
   ],
-  summary: R`<ul><li>Háromszög-egyenlőtlenség, szögösszeg $180^\circ$, külső szög tétele.</li><li>Felezőmerőlegesek → körülírt kör; szögfelezők → beírt kör; súlyvonalak → súlypont ($2:1$); magasságok → magasságpont.</li><li>Pitagorasz és megfordítása; $m^2=pq$, $a^2=cp$.</li></ul>`,
+  summary: R`<ul><li>A szóbelin a körülírt és a beírt kör létezését, a Pitagorasz-tételt és megfordítását, valamint a magasság- és befogótételt bizonyítani is kell.</li><li>Hogy a háromszög hegyes-, derék- vagy tompaszögű-e, a Pitagorasz-tétel megfordításával döntöd el.</li><li>Derékszögű háromszögben a terület kétféle felírása adja az átfogóhoz tartozó magasságot.</li></ul>`,
   cards: [[R`Pitagorasz-tétel`, R`$a^2+b^2=c^2$`], [R`Magasságtétel`, R`$m^2=p\cdot q$`], [R`Befogótétel`, R`$a^2=c\cdot p$, $b^2=c\cdot q$`], [R`Súlypont`, R`A súlyvonalakat $2:1$ arányban osztja (csúcs felől nagyobb).`], [R`Derékszögű háromszög beírt körének sugara`, R`$r=\dfrac{a+b-c}2$`]],
   selfcheck: [[R`Hol van a körülírt kör középpontja tompaszögű háromszögnél?`, R`A háromszögön kívül.`], [R`Melyik nevezetes pont van mindig a háromszög belsejében?`, R`A súlypont és a beírt kör középpontja.`]],
   links: [["sin-cos-tetel","Általános háromszögek: szinusz- és koszinusztétel."],["hasonlosag","A magasság- és befogótétel hasonlóságon alapul."],["ponthalmazok","Felezőmerőleges és szögfelező mint ponthalmaz."],["terulet","Háromszög területképletei."]]
@@ -269,14 +248,13 @@ window.LESSONS.push(
     ["Húrnégyszög (emelt)", R`Négyszög, amelynek csúcsai egy körön vannak. Tétel: konvex húrnégyszögben a szemközti szögek összege $180^\circ$. Megfordítás: ha egy konvex négyszögben a szemközti szögek összege $180^\circ$, akkor húrnégyszög.`],
     ["Érintőnégyszög (emelt)", R`Négyszög, amelynek oldalai egy kör érintői. Tétel: a szemközti oldalak összege egyenlő: $a+c=b+d$. Megfordítás: ha egy konvex négyszögben $a+c=b+d$, akkor érintőnégyszög.`]
   ],
-  method: R`<p><strong>A húrnégyszög-tétel bizonyítása:</strong> a $B$ és $D$ csúcsnál lévő szögek ugyanazon húr ($AC$) két kerületi szöge a kör két különböző ívén. A hozzájuk tartozó középponti szögek összege $360^\circ$, és a kerületi szög a középponti fele, így $\beta+\delta=180^\circ$.</p>
-<p><strong>Az érintőnégyszög-tétel bizonyítása:</strong> külső pontból húzott érintőszakaszok egyenlők. Jelölje $x,y,z,w$ a csúcsokból húzott érintőszakaszokat. Ekkor $a=x+y$, $b=y+z$, $c=z+w$, $d=w+x$, így $a+c=x+y+z+w=b+d$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Szabályos sokszög",
       q: R`Hány oldalú az a szabályos sokszög, amelynek egy belső szöge $140^\circ$? Hány átlója van?`,
       steps: [R`Külső szög: $180^\circ-140^\circ=40^\circ$; a külső szögek összege $360^\circ$, így $n=\frac{360}{40}=9$.`, R`Átlók: $\frac{9\cdot6}2=27$.`],
       ans: R`Kilencszög, 27 átlóval.` },
-    { lvl: "alap", title: "Trapéz",
+    { extra: true, lvl: "alap", title: "Trapéz",
       q: R`Egy húrtrapéz alapjai 14 és 6 cm, szárai 5 cm. Mekkora a magassága és a területe?`,
       steps: [R`A szár vetülete az alapon: $\frac{14-6}2=4$.`, R`$m=\sqrt{25-16}=3$.`, R`$T=\frac{14+6}2\cdot3=30$.`],
       ans: R`$m=3$ cm, $T=30\ \text{cm}^2$.` },
@@ -294,7 +272,7 @@ window.LESSONS.push(
       hints: [R`A két adott szög lehet szemközti vagy szomszédos.`, R`Szemközti szögek összege $180^\circ$.`],
       sol: R`Ha szemköztiek lennének, összegük $180^\circ$ lenne, de $72+96=168$ – tehát szomszédosak. A $72^\circ$-kal szemközti szög $108^\circ$, a $96^\circ$-kal szemközti $84^\circ$. A szögek sorban: $72^\circ, 96^\circ, 108^\circ, 84^\circ$.` }
   ],
-  summary: R`<ul><li>Belső szögösszeg $(n-2)180^\circ$, külső $360^\circ$, átlók $\frac{n(n-3)}2$.</li><li>Húrnégyszög ⇔ szemközti szögek összege $180^\circ$.</li><li>Konvex négyszög érintőnégyszög ⇔ szemközti oldalainak összege egyenlő.</li></ul>`,
+  summary: R`<ul><li>Szabályos sokszögnél a külső szögből számolod ki az oldalszámot.</li><li>A húrnégyszög- és az érintőnégyszög-tételt bizonyítani is kell, és mindkettő megfordítva is igaz.</li><li>Trapéznál a szárból és az alapok különbségéből derékszögű háromszöget kapsz.</li></ul>`,
   cards: [[R`Konvex $n$-szög átlóinak száma`, R`$\dfrac{n(n-3)}2$`], [R`Belső szögösszeg`, R`$(n-2)\cdot180^\circ$`], [R`Húrnégyszög tétele`, R`Szemközti szögek összege $180^\circ$.`], [R`Érintőnégyszög tétele`, R`$a+c=b+d$`]],
   selfcheck: [[R`Húrnégyszög-e minden téglalap?`, R`Igen, szemközti szögeik összege $180^\circ$.`], [R`Érintőnégyszög-e minden rombusz?`, R`Igen, szemközti oldalaik összege egyenlő.`]],
   links: [["kor-geometria","A kerületi szögek tétele."],["grafok","Átlók száma és a teljes gráf élszáma."],["terulet","Négyszögek és szabályos sokszögek területe."]]
@@ -315,17 +293,13 @@ window.LESSONS.push(
     ["Látókör (emelt)", R`Azon pontok halmaza a síkban, amelyekből egy adott $AB$ szakasz adott $\alpha$ szögben látszik ($0^\circ<\alpha<180^\circ$): két, az $AB$-re szimmetrikus körív ($A$ és $B$ nélkül). $\alpha=90^\circ$ esetén a Thalész-kör.`],
     ["Thalész-tétel és megfordítása", R`Ha egy kör átmérőjének két végpontját a kör egy további pontjával összekötjük, derékszögű háromszöget kapunk. Megfordítva: a derékszögű háromszög köré írt kör középpontja az átfogó felezőpontja.`]
   ],
-  method: R`<p><strong>A kerületi és középponti szögek tételének bizonyítása – három eset:</strong></p><ol>
-<li><strong>A középpont a kerületi szög egyik szárán van:</strong> $OC=OB$ miatt az $OCB$ háromszög egyenlő szárú, a $C$-nél és $B$-nél lévő szögek $\gamma$-k. A középponti szög ennek külső szöge: $2\gamma$.</li>
-<li><strong>A középpont a kerületi szög belsejében van:</strong> húzd be a $C$-n és $O$-n átmenő átmérőt; két, az 1. esethez hasonló részre bomlik, az összegek: $2\gamma_1+2\gamma_2=2\gamma$.</li>
-<li><strong>A középpont a szögtartományon kívül van:</strong> ugyanígy az átmérővel, de különbséggel.</li></ol>
-<p><strong>Thalész-tétel bizonyítása:</strong> $OA=OB=OC$, így $AOC$ és $BOC$ egyenlő szárú; a szögek $\alpha,\alpha,\beta,\beta$, és $2\alpha+2\beta=180^\circ$, tehát $\alpha+\beta=90^\circ$.</p>`,
+  method: "",
   examples: [
     { lvl: "alap", title: "Érintőszakasz",
       q: R`Egy 5 cm sugarú kör középpontjától 13 cm-re lévő pontból érintőt húzunk. Milyen hosszú az érintőszakasz?`,
       steps: [R`Az érintő merőleges a sugárra, így derékszögű háromszög keletkezik: átfogó 13, egyik befogó 5.`, R`$e=\sqrt{169-25}=12$.`],
       ans: R`12 cm.` },
-    { lvl: "alap", title: "Körcikk",
+    { extra: true, lvl: "alap", title: "Körcikk",
       q: R`Mekkora a 6 cm sugarú kör $75^\circ$-os középponti szögéhez tartozó ívének hossza és a körcikk területe?`,
       steps: [R`$i=2\cdot6\pi\cdot\frac{75}{360}=2{,}5\pi\approx7{,}85$ cm.`, R`$t=36\pi\cdot\frac{75}{360}=7{,}5\pi\approx23{,}56\ \text{cm}^2$.`],
       ans: R`$\approx7{,}85$ cm és $\approx23{,}56\ \text{cm}^2$.` },
@@ -333,7 +307,7 @@ window.LESSONS.push(
       q: R`Egy körben az $AB$ húrhoz tartozó középponti szög $110^\circ$. Mekkora szögben látszik az $AB$ húr a kör egy $C$ pontjából?`,
       steps: [R`Ha $C$ a nagyobbik íven van: kerületi szög $=\frac{110^\circ}2=55^\circ$.`, R`Ha a kisebbik íven: a másik ívhez tartozó középponti szög $250^\circ$, a kerületi szög $125^\circ$ (és $55+125=180$, húrnégyszög!).`],
       ans: R`$55^\circ$ vagy $125^\circ$, attól függően, melyik íven van $C$.` },
-    { lvl: "emelt", title: "Radián",
+    { extra: true, lvl: "emelt", title: "Radián",
       q: R`Váltsd át: $135^\circ$ radiánba, $\frac{7\pi}6$ fokba. Mekkora az 1 rad középponti szöghöz tartozó ív egy 4 cm sugarú körben?`,
       steps: [R`$135\cdot\frac\pi{180}=\frac{3\pi}4$.`, R`$\frac{7\pi}6\cdot\frac{180}\pi=210^\circ$.`, R`$i=r\alpha=4$ cm.`],
       ans: R`$\frac{3\pi}4$; $210^\circ$; 4 cm.` }
@@ -347,7 +321,7 @@ window.LESSONS.push(
       hints: [R`A középponti szög $120^\circ$.`, R`Az $OAB$ egyenlő szárú háromszögben a szárszög $120^\circ$.`],
       sol: R`Két, az $AB$-re szimmetrikus körív (végpontok nélkül). A középponti szög $2\cdot60^\circ=120^\circ$; az $OAB$ háromszögben $\frac{AB}2=r\sin60^\circ$, $3=r\frac{\sqrt3}2$, $r=2\sqrt3\approx3{,}46$ cm.` }
   ],
-  summary: R`<ul><li>Érintő ⟂ sugár; érintőszakaszok egyenlők.</li><li>$180^\circ=\pi$ rad; $i=r\alpha$, $t=\frac{r^2\alpha}2$ (radiánban).</li><li>Kerületi szög = középponti szög fele; azonos ívhez tartozó kerületi szögek egyenlők.</li><li>Thalész: átmérő fölötti kerületi szög derékszög.</li></ul>`,
+  summary: R`<ul><li>A kerületi és középponti szögek tételét három esetre bontva, a Thalész-tételt egyenlő szárú háromszögekkel bizonyítod.</li><li>Húrnál a középpontból húzott merőleges felezi a húrt – derékszögű háromszöget kapsz.</li><li>Ívhossznál és körcikknél fokban arányossággal, radiánban képlettel számolj.</li></ul>`,
   cards: [[R`Kerületi és középponti szög tétele`, R`A kerületi szög fele az ugyanazon ívhez tartozó középponti szögnek.`], [R`Thalész-tétel`, R`A félkörívhez tartozó kerületi szög derékszög.`], [R`Fok → radián`, R`$\alpha_{rad}=\alpha^\circ\cdot\dfrac\pi{180}$`], [R`Ívhossz és körcikk radiánban`, R`$i=r\alpha$, $t=\dfrac{r^2\alpha}2$`], [R`Látókör`, R`Azon pontok, amelyekből egy szakasz adott szögben látszik: két szimmetrikus körív.`]],
   selfcheck: [[R`Mekkora szögben látszik az átmérő a kör egy pontjából?`, R`$90^\circ$.`], [R`Mi a látókör $90^\circ$ esetén?`, R`Az $AB$ fölé írt Thalész-kör ($A$ és $B$ nélkül).`]],
   links: [["negyszog-sokszog","Húrnégyszög tétele a kerületi szögekből."],["haromszogek","Körülírt kör."],["koord-kor-parabola","A kör egyenlete."],["szogfuggvenyek","Radián az egységkörön."]]

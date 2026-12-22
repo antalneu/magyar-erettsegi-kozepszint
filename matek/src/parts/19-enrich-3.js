@@ -9,7 +9,7 @@ Object.assign(window.ENRICH, {
     aims: [R`egymás utáni százalékos változásokat szorzóval kezelni;`, R`a végeredményből visszaszámolni az eredeti értéket;`, R`eldönteni, hogy két mennyiség egyenesen vagy fordítottan arányos, és ennek megfelelően számolni;`, R`megkülönböztetni a százalékot és a százalékpontot;`, R`keverési és munkavégzési feladatokat megoldani.`],
     exam: R`Az emelt szintű írásbeli szöveges feladatainak jó része árváltozással, kamattal, keveréssel vagy méretaránnyal indul. Ha a szorzós gondolkodás biztos, ezek a részpontok gyorsan és hibátlanul megszerezhetők.`
   },
-  plain: R`<p>A százalék a „századrész”: $1\%=\frac1{100}$. A legbiztosabb módszer, ha minden százalékos változást <strong>szorzóval</strong> írunk le: ami 12%-kal nő, az az eredeti 112%-a lesz, tehát $1{,}12$-dal szorzódik; ami 8%-kal csökken, az $0{,}92$-vel.</p><p>Így az egymás utáni változásokat egyszerűen összeszorozzuk, és visszafelé is könnyű számolni: osztunk a szorzóval. A gyakori hiba az, hogy a százalékokat összeadjuk – pedig minden változás a <em>pillanatnyi</em> értékre vonatkozik, nem az eredetire.</p><p>Két mennyiség <strong>egyenesen arányos</strong>, ha az egyik kétszeresére nőve a másik is kétszeresére nő (pl. ár és mennyiség). <strong>Fordítottan arányos</strong>, ha az egyik kétszeresére nőve a másik felére csökken (pl. munkások száma és a munka ideje).</p>`,
+  plain: R`<p>A százalék a „századrész”: $1\%=\frac1{100}$. A legbiztosabb módszer, ha minden százalékos változást <strong>szorzóval</strong> írunk le: ami 12%-kal nő, az az eredeti 112%-a lesz, tehát $1{,}12$-dal szorzódik; ami 8%-kal csökken, az $0{,}92$-vel.</p><p>Így az egymás utáni változásokat egyszerűen összeszorozzuk, és visszafelé is könnyű számolni: osztunk a szorzóval.</p>`,
   notation: [[R`$A$`, R`alap: amihez viszonyítunk (100%)`], [R`$p$`, R`százalékláb (a % jel előtti szám)`], [R`$É$`, R`százalékérték: $É=A\cdot\frac p{100}$`], [R`$q=1\pm\frac p{100}$`, R`szorzó (növekedési vagy csökkenési tényező)`], [R`$k$`, R`arányossági tényező: $y=kx$ vagy $xy=k$`], [R`százalékpont`, R`két százalékos érték különbsége`]],
   choose: [
     [R`„$p\%$-kal nő / csökken”`, R`szorzás $1+\frac p{100}$-zal, illetve $1-\frac p{100}$-zal`, R`mindig a pillanatnyi értékre vonatkozik`],
@@ -71,7 +71,7 @@ Object.assign(window.ENRICH, {
     aims: [R`prímtényezőkre bontani, és ebből lnko-t, lkkt-t és az osztók számát meghatározni;`, R`az oszthatósági szabályokat használni, és összetett osztót relatív prím tényezőkre bontani;`, R`lnko- és lkkt-feladatokat felismerni szöveges helyzetekben;`, R`emelt szinten: oszthatósági állításokat bizonyítani (szorzattá alakítás, maradékok szerinti esetek).`],
     exam: R`Számelméleti feladat az emelt írásbelin rendszeresen van: osztók száma, ismeretlen számjegy, oszthatóság bizonyítása. A szóbelin a 3. tétel (számelmélet alaptétele, végtelen sok prím) tartozik ide.`
   },
-  plain: R`<p>Minden 1-nél nagyobb egész szám prímszámok szorzatára bontható – ez a számok „építőkocka-készlete”, és egyértelmű. Ebből szinte minden kiolvasható:</p><ul><li>a <strong>legnagyobb közös osztó</strong>ba csak a <em>közös</em> kockák kerülnek, mindegyik annyiszor, ahányszor <em>mindkét</em> számban megvan (kisebb kitevő);</li><li>a <strong>legkisebb közös többszörös</strong>be minden kocka bekerül annyiszor, ahányszor a több helyen szerepel (nagyobb kitevő);</li><li>egy <strong>osztó</strong> minden prímből $0$-tól a teljes kitevőig bármennyit tartalmazhat – innen jön az osztók számának képlete.</li></ul>`,
+  plain: R`<p>Minden 1-nél nagyobb egész szám prímszámok szorzatára bontható – ez a számok „építőkocka-készlete”, és egyértelmű.</p>`,
   notation: [[R`$a\mid b$`, R`$a$ osztója $b$-nek (van $k\in\mathbb Z$, hogy $b=ka$)`], [R`$(a;b)$`, R`legnagyobb közös osztó (lnko)`], [R`$[a;b]$`, R`legkisebb közös többszörös (lkkt)`], [R`$p_1^{\alpha_1}\cdots p_r^{\alpha_r}$`, R`prímtényezős felbontás: $p_i$ prímek, $\alpha_i$ kitevők`], [R`$d(n)$`, R`$n$ pozitív osztóinak száma`], [R`$n=3k+r$`, R`maradékos alak: $k$ egész, $r\in\{0;1;2\}$`]],
   choose: [
     [R`„egyszerre”, „legközelebb újra együtt”`, R`legkisebb közös többszörös`, R`–`],
@@ -80,12 +80,12 @@ Object.assign(window.ENRICH, {
     [R`ismeretlen számjegy, „osztható 12-vel / 15-tel / 36-tal”`, R`bontás relatív prím tényezőkre + szabályok`, R`$4\cdot6$ nem jó a 24-hez, mert nem relatív prímek`],
     [R`„bizonyítsd, hogy minden $n$-re $m\mid f(n)$”`, R`szorzattá alakítás (szomszédos számok), maradékos esetek, vagy indukció`, R`minden maradékosztályt vizsgálj`]
   ],
-  notWhen: [R`„Osztható $a$-val és $b$-vel ⇒ osztható $ab$-vel” csak relatív prím $a$, $b$ esetén igaz.`],
+  notWhen: [],
   steps: [
     [R`Bonts prímtényezőkre`, R`<p>Kis prímekkel (2, 3, 5, 7, …) sorban osztva; a felbontást kitevős alakban írd fel.</p>`],
     [R`Olvasd ki a keresett mennyiséget`, R`<p>lnko: közös prímek, kisebb kitevő. lkkt: minden prím, nagyobb kitevő. Osztók száma: $(\alpha_i+1)$-ek szorzata.</p>`],
     [R`Összetett osztónál bonts relatív prím tényezőkre`, R`<p>$12=3\cdot4$, $36=4\cdot9$, $60=3\cdot4\cdot5$. Mindegyikre külön szabályt alkalmazz.</p>`],
-    [R`Bizonyításnál válassz eszközt`, R`<p>Szorzattá alakítás (pl. $n^3-n=(n-1)n(n+1)$), szomszédos számok tulajdonságai, vagy maradék szerinti esetek ($n=5k,5k+1,\dots$).</p>`],
+    [R`Bizonyításnál válassz eszközt`, R`<p>Szorzattá alakítás (pl. $n^3-n=(n-1)n(n+1)$), szomszédos számok tulajdonságai (két szomszédos között mindig van páros; háromból egyik osztható 3-mal), vagy maradék szerinti esetek ($n=5k,5k+1,\dots$).</p>`],
     [R`Ellenőrizz`, R`<p>$(a;b)\cdot[a;b]=ab$; számjegyfeladatnál ellenőrizd a kapott számot osztással.</p>`]
   ],
   exMeta: [
@@ -150,7 +150,6 @@ Object.assign(window.ENRICH, {
   ],
   exMeta: [
     { goal: R`2026 felírása 7-es számrendszerben.`, data: R`Helyiértékek: $1,7,49,343$; $2401>2026$, így négyjegyű lesz.`, why: R`Ismételt maradékos osztás minden lépésben egy jegyet ad, a legkisebb helyiértéktől kezdve.`, check: R`Visszaváltva $1715+294+14+3=2026$ ✓.` },
-    { goal: R`$101101_2$ értéke 10-esben.`, data: R`A 2-es helyiértékek: 1, 2, 4, 8, 16, 32.`, why: R`Minden jegyet a helyiértékével szorzunk, és összeadjuk.`, check: R`45 páratlan, és a bináris szám 1-re végződik ✓.` },
     { goal: R`Két 5-ös számrendszerbeli szám összege 5-ös alakban.`, data: R`Az átvitel 5-nél történik.`, why: R`Az írásbeli összeadás algoritmusa minden alapban ugyanaz, csak a köteg mérete más.`, check: R`10-esben $486+224=710$ ✓.` },
     { goal: R`Két 6-os számrendszerbeli szám különbsége.`, data: R`A kölcsön 6-ot ér.`, why: R`Az írásbeli kivonás algoritmusa itt is működik, a kölcsönzéskor 6 egységet kapunk.`, check: R`10-esben $1155-377=778$ ✓.` }
   ],
@@ -192,7 +191,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a számhalmazokat ($\mathbb N$, $\mathbb Z$, $\mathbb Q$, $\mathbb Q^*$, $\mathbb R$) és kapcsolatukat ismerni;`, R`eldönteni, racionális vagy irracionális egy szám, és szakaszos tizedestörtet törtté alakítani;`, R`intervallummal, abszolútértékkel, normálalakkal és kerekítéssel biztosan dolgozni;`, R`emelt szinten: bizonyítani, hogy $\sqrt2$ irracionális, és érteni a műveleti zártságot.`],
     exam: R`Az első részben gyakori rövid kérdés (melyik halmazba tartozik, normálalak, intervallum). Emelt szinten a $\sqrt2$ irracionalitásának bizonyítása és a szakaszos tizedestört átírása is szerepelhet; a szóbelin a 2. tétel része.`
   },
-  plain: R`<p>A számhalmazok egymásba épülnek: a természetes számokból a kivonás miatt jönnek a negatívak (egészek), az osztás miatt a törtek (racionálisak), végül a gyökvonás és a geometria (pl. a négyzet átlója) miatt az irracionálisak. Együtt adják a valós számokat – a számegyenes összes pontját.</p><p>Egy szám pontosan akkor racionális, ha tizedestört alakja <strong>véges vagy ismétlődő (szakaszos)</strong>. Az irracionálisak végtelen, nem ismétlődő tizedestörtek.</p><p>Az <strong>abszolútérték</strong> egy szám távolsága a 0-tól; $|a-b|$ pedig két szám távolsága a számegyenesen. Ez a szemlélet sok egyenlőtlenséget azonnal megold.</p>`,
+  plain: R`<p>A számhalmazok egymásba épülnek: a természetes számokból a kivonás miatt jönnek a negatívak (egészek), az osztás miatt a törtek (racionálisak), végül a gyökvonás és a geometria (pl. a négyzet átlója) miatt az irracionálisak. Együtt adják a valós számokat – a számegyenes összes pontját.</p>`,
   notation: [[R`$\mathbb N$, $\mathbb Z$, $\mathbb Q$, $\mathbb R$`, R`természetes, egész, racionális, valós számok`], [R`$\mathbb Q^*$`, R`irracionális számok ($\mathbb R\setminus\mathbb Q$)`], [R`$0{,}1\dot6$`, R`szakaszos tizedestört: a pont jelzi az ismétlődő jegyet (szakaszt)`], [R`$[a;b]$, $]a;b[$`, R`zárt, illetve nyílt intervallum`], [R`$|a|$`, R`abszolútérték: távolság a 0-tól`], [R`$a\cdot10^k$`, R`normálalak, $1\le|a|<10$, $k\in\mathbb Z$`]],
   choose: [
     [R`szakaszos tizedestört → tört`, R`$x$-et 10 hatványaival szorozd, és vonj ki, hogy a szakasz kiessen`, R`a két szorzó különbsége a szakasz hossza`],

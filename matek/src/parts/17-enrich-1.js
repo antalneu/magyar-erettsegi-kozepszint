@@ -9,7 +9,7 @@ Object.assign(window.ENRICH, {
     aims: [R`halmazt felsorolással, tulajdonsággal és ábrával megadni;`, R`unióval, metszettel, különbséggel, komplementerrel dolgozni számhalmazokon, intervallumokon és a síkon;`, R`két- és háromhalmazos szöveges feladatokat Venn-diagrammal és logikai szitával megoldani;`, R`emelt szinten: a de Morgan-azonosságokat használni és igazolni.`],
     exam: R`A „hányan…” típusú szöveges feladatok és az oszthatósági számlálások (pl. „hány szám nem osztható 2-vel, 3-mal…”) biztos pontok. Ugyanezek a műveletek jelennek meg a valószínűség-számításban (esemény = halmaz) és az egyenlőtlenségek megoldáshalmazában.`
   },
-  plain: R`<p>Egy halmaz egyszerűen „dolgok gyűjteménye”: számoké, pontoké, tanulóké. A műveletek a hétköznapi kötőszavaknak felelnek meg:</p><ul><li><strong>unió</strong> ($\cup$) = „vagy”: legalább az egyik halmazban benne van;</li><li><strong>metszet</strong> ($\cap$) = „és”: mindkettőben benne van;</li><li><strong>különbség</strong> ($\setminus$) = „de nem”: az elsőben benne van, a másodikban nincs;</li><li><strong>komplementer</strong> (felülvonás) = „nem”: az alaphalmaz többi eleme.</li></ul><p>Számolásnál a legfontosabb gondolat: ha két csoport létszámát összeadjuk, a közös részt kétszer számoltuk – ezért egyszer le kell vonni. Ez a <strong>logikai szita</strong>.</p>`,
+  plain: R`<p>Egy halmaz egyszerűen „dolgok gyűjteménye”: számoké, pontoké, tanulóké. A műveletek a hétköznapi kötőszavaknak felelnek meg:</p><ul><li><strong>unió</strong> ($\cup$) = „vagy”;</li><li><strong>metszet</strong> ($\cap$) = „és”;</li><li><strong>különbség</strong> ($\setminus$) = „de nem”;</li><li><strong>komplementer</strong> (felülvonás) = „nem”.</li></ul><p>Az elemek megszámlálására a <strong>logikai szita</strong> való.</p>`,
   notation: [[R`$a\in A$`, R`$a$ eleme az $A$ halmaznak; $a\notin A$: nem eleme`], [R`$A\subseteq B$`, R`$A$ részhalmaza $B$-nek (minden eleme $B$-ben is benne van)`], [R`$\emptyset$`, R`üres halmaz (egyetlen eleme sincs)`], [R`$|A|$`, R`az $A$ véges halmaz elemszáma`], [R`$H$`, R`alaphalmaz: ehhez képest képezzük a komplementert`], [R`$\overline A$`, R`$A$ komplementere: $H$ azon elemei, amelyek nincsenek $A$-ban`], [R`$[a;b]$, $]a;b[$`, R`zárt, illetve nyílt intervallum; a szögletes zárójel „befelé” nézése jelzi, hogy a végpont benne van`]],
   choose: [
     [R`két csoport, „mindkettő”, „egyik sem” – létszámok`, R`két halmaz szitája: $|A\cup B|=|A|+|B|-|A\cap B|$`, R`a „18-an úsznak” az összes úszót jelenti, nem csak azokat, akik csak úsznak`],
@@ -18,18 +18,17 @@ Object.assign(window.ENRICH, {
     [R`intervallumok műveletei`, R`számegyenes, a végpontokat külön vizsgálva`, R`különbségnél a végpont akkor marad, ha a kivont halmazból hiányzik`],
     [R`két halmazkifejezés egyenlőségének igazolása`, R`tartományokra bontott Venn-diagram, vagy de Morgan-azonosságok`, R`minden tartományt mindkét oldalon ellenőrizz`]
   ],
-  notWhen: [R`A kéthalmazos szita nem elég, ha három halmaz átfedései is szerepelnek.`, R`Komplementer csak megnevezett alaphalmazon belül képezhető.`],
+  notWhen: [R`A kéthalmazos szita nem elég, ha három halmaz átfedései is szerepelnek.`],
   steps: [
     [R`Nevezd meg a halmazokat és az alaphalmazt`, R`<p>Betűvel jelöld a csoportokat ($A$: angolosok, $N$: németesek), és írd le, mi az alaphalmaz. Ezzel a szöveg fordítása matematikára már félig kész.</p>`],
     [R`Fordítsd le a kérdést halmazműveletre`, R`<p>„Mindkettő” = metszet, „legalább az egyik” = unió, „egyik sem” = az unió komplementere, „csak az egyik” = különbség.</p>`],
-    [R`Rajzolj Venn-diagramot, és töltsd ki belülről kifelé`, R`<p>Először a legtöbb halmaz közös része, majd a páronkénti metszetek „csak két halmazos” része, végül a „csak egy halmazos” részek. Így egyetlen tartományt sem számolsz kétszer.</p>`],
+    [R`Rajzolj Venn-diagramot, és töltsd ki belülről kifelé`, R`<p>Először a legtöbb halmaz közös része, majd a páronkénti metszetek „csak két halmazos” része, végül a „csak egy halmazos” részek, legvégül a körökön kívüli rész. Így egyetlen tartományt sem számolsz kétszer.</p>`],
     [R`Ismeretlent vezess be, ha kell`, R`<p>Ha egy tartomány nem ismert, jelöld $x$-szel, és a megadott összegekből írj fel egyenletet. Szitával: írd be a képletbe az ismert értékeket.</p>`],
     [R`Ellenőrizd az összeget`, R`<p>Az összes tartomány összege az alaphalmaz elemszáma. Ha valamelyik tartomány negatív lett, hibás a kitöltés.</p>`]
   ],
   exMeta: [
     { goal: R`A mindkét sportot űzők száma, $|U\cap K|$.`, data: R`$|H|=32$, $|U|=18$, $|K|=14$, egyik sem: 5. Szita: $|U\cup K|=|U|+|K|-|U\cap K|$.`, why: R`Két halmaz uniójának elemszáma és a két elemszám ismert, a metszet az egyetlen ismeretlen – erre való a szita.`, check: R`A négy tartomány összege $13+9+5+5=32$, és egyik sem negatív ✓.` },
     { goal: R`Négy halmazművelet eredménye intervallumként.`, data: R`$A=[-2;3[$, $B=]1;5]$, alaphalmaz $\mathbb R$.`, why: R`Intervallumoknál a számegyenes megmutatja az átfedést; a végpontokat egyesével döntjük el.`, check: R`Próbaszámok: $2\in A\cap B$ ✓; $1\in A\setminus B$, mert $1\notin B$ ✓; $3\in\overline A$, mert $3\notin A$ ✓.` },
-    { goal: R`Két ponthalmaz és két művelet eredményének ábrázolása.`, data: R`$A$: $-1\le x\le2$ (függőleges sáv), $B$: $y>1$ (nyílt félsík).`, why: R`A síkbeli ponthalmazoknál is ugyanaz a logika: metszet = mindkét feltétel, különbség = az első igen, a második nem.`, check: R`Próbapontok: $(0;3)$ mindkét feltételnek eleget tesz, $(0;1)$ csak az elsőnek, $(3;3)$ az elsőnek sem ✓.` },
     { goal: R`Azoknak az 1 és 300 közötti egészeknek a száma, amelyek egyik prímmel sem oszthatók.`, data: R`$|A_2|=150$, $|A_3|=100$, $|A_5|=60$; a metszetek a szorzatokkal oszthatók halmazai.`, why: R`A „sem…, sem…” az unió komplementere; a komplementer elemszáma $300-|A_2\cup A_3\cup A_5|$, az unióét pedig háromhalmazos szitával kapjuk.`, check: R`Más úton, a 30-as periódus alapján is 80 jön ki ✓.` }
   ],
   exAdd: [
@@ -74,7 +73,7 @@ Object.assign(window.ENRICH, {
     aims: [R`példát mondani véges, megszámlálhatóan végtelen és nem megszámlálhatóan végtelen halmazra;`, R`pontosan kimondani a megszámlálhatóan végtelen halmaz definícióját;`, R`kölcsönösen egyértelmű megfeleltetést (sorba rendezést) adni, és indokolni, hogy nincs ismétlés és nincs kihagyás.`],
     exam: R`Emelt szintű, főleg szóbeli anyag (2. tétel). Az írásbelin ritkán önálló feladat, de a definíció pontos kimondása és egy egyszerű bizonyítás (pl. $\mathbb Z$ megszámlálható) biztos pontot ér.`
   },
-  plain: R`<p>Két véges halmazt úgy hasonlítunk össze, hogy megszámoljuk az elemeiket. Végtelen halmazoknál ez nem megy, ezért mást csinálunk: <strong>párokba állítjuk</strong> az elemeiket. Ha minden elemnek pontosan egy párja van a másik halmazban, akkor a két halmaz „ugyanakkora” – egyenlő számosságú.</p><p>Egy halmaz <strong>megszámlálhatóan végtelen</strong>, ha az elemei párba állíthatók az 1, 2, 3, … számokkal, azaz <em>sorba rendezhetők</em> úgy, hogy minden elem pontosan egyszer kerüljön sorra. Meglepő módon ilyen a páros számok, az egészek és a racionális számok halmaza is. A valós számok viszont nem rendezhetők így sorba.</p>`,
+  plain: R`<p>Két véges halmazt úgy hasonlítunk össze, hogy megszámoljuk az elemeiket. Végtelen halmazoknál ez nem megy, ezért mást csinálunk: <strong>párokba állítjuk</strong> az elemeiket. Ha minden elemnek pontosan egy párja van a másik halmazban, akkor a két halmaz „ugyanakkora” – egyenlő számosságú.</p><p>Egy halmaz <strong>megszámlálhatóan végtelen</strong>, ha az elemei párba állíthatók az 1, 2, 3, … számokkal, azaz <em>sorba rendezhetők</em> úgy, hogy minden elem pontosan egyszer kerüljön sorra.</p>`,
   notation: [[R`$\mathbb N^+$`, R`a pozitív egész számok: 1, 2, 3, …`], [R`$n\mapsto f(n)$`, R`hozzárendelés: az $n$ sorszámhoz az $f(n)$ elemet rendeljük`], [R`bijekció`, R`kölcsönösen egyértelmű megfeleltetés: nincs ismétlés (injektív) és nincs kihagyás (szürjektív)`], [R`$\mathbb Z$, $\mathbb Q$, $\mathbb R$`, R`egész, racionális, valós számok halmaza`]],
   choose: [
     [R`„bizonyítsd, hogy megszámlálhatóan végtelen”`, R`adj képletet vagy sorrendet $n\mapsto\dots$, és indokold: nincs ismétlés, nincs kihagyás`, R`azt is mondd ki, hogy a halmaz végtelen`],
@@ -96,7 +95,7 @@ Object.assign(window.ENRICH, {
     { goal: R`A pozitív racionális számok sorba rendezése.`, data: R`Minden pozitív racionális szám $\frac pq$ alakú egyszerűsíthetetlen tört, $p,q\in\mathbb N^+$.`, why: R`Egy sor vagy oszlop végtelen, ezért soronként haladva sosem érnénk a következő sorhoz; az átlókon viszont véges sok elem van.`, check: R`A $\frac37$ a $p+q=10$ összegű átlón van, és véges sok lépés után sorra kerül ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Két intervallum egyenlő számossága",
+    { extra: true, lvl: "kozep", title: "Két intervallum egyenlő számossága",
       q: R`Mutasd meg, hogy a $]0;1[$ és a $]0;2[$ intervallum egyenlő számosságú!`,
       goal: R`Kölcsönösen egyértelmű megfeleltetés a két intervallum között.`,
       data: R`A számosság-egyenlőséghez elég egy bijekció; a két intervallum hossza különbözik, de ez a számosságot nem befolyásolja.`,
@@ -133,7 +132,7 @@ Object.assign(window.ENRICH, {
     aims: [R`eldönteni, mi állítás, és megállapítani az igazságértékét;`, R`összetett állítások („és”, „vagy”, „ha…akkor”, „akkor és csak akkor”) igazságértékét igazságtáblával meghatározni;`, R`állításokat – kvantoros („minden”, „van olyan”) állításokat is – helyesen tagadni;`, R`a logikai műveleteket a halmazműveletekkel összekapcsolni.`],
     exam: R`Az írásbeli első részében gyakori az igaz–hamis döntés és a „Fogalmazza meg a tagadását” típusú kérdés. A pontos szövegértés minden más feladatban is számít: egy rosszul értett „vagy” vagy „legalább” az egész megoldást elviheti.`
   },
-  plain: R`<p>A matematikai logika a köznyelvi kötőszavakat pontosítja. Egy <strong>állítás</strong> vagy igaz, vagy hamis – nincs harmadik lehetőség.</p><p>A legtöbb hiba a <strong>tagadásnál</strong> történik. A „Minden diák szereti a matekot” tagadása nem az, hogy „Egy diák sem szereti”, hanem csak annyi: „Van olyan diák, aki nem szereti”. A tagadásnak ugyanis pontosan akkor kell igaznak lennie, amikor az eredeti hamis – és ehhez egyetlen kivétel is elég.</p><p>A „ha…akkor” (implikáció) csak egyetlen esetben hamis: ha a feltétel teljesül, de a következmény nem. Ha a feltétel nem teljesül, az ígéretet nem szegtük meg, ezért az állítás igaz.</p>`,
+  plain: R`<p>A matematikai logika a köznyelvi kötőszavakat pontosítja. Egy <strong>állítás</strong> vagy igaz, vagy hamis – nincs harmadik lehetőség.</p><p>A legtöbb hiba a <strong>tagadásnál</strong> történik. A „Minden diák szereti a matekot” tagadása nem az, hogy „Egy diák sem szereti”, hanem csak annyi: „Van olyan diák, aki nem szereti”. A tagadásnak ugyanis pontosan akkor kell igaznak lennie, amikor az eredeti hamis – és ehhez egyetlen kivétel is elég.</p>`,
   notation: [[R`$\neg A$`, R`„nem $A$” (tagadás)`], [R`$A\wedge B$`, R`„$A$ és $B$” (konjunkció)`], [R`$A\vee B$`, R`„$A$ vagy $B$”, megengedő vagy (diszjunkció)`], [R`$A\Rightarrow B$`, R`„ha $A$, akkor $B$” (implikáció); $A$ a feltétel, $B$ a következmény`], [R`$A\Leftrightarrow B$`, R`„$A$ akkor és csak akkor, ha $B$” (ekvivalencia)`], [R`$\forall x$`, R`„minden $x$-re” (univerzális kvantor)`], [R`$\exists x$`, R`„van olyan $x$” (egzisztenciális kvantor)`], [R`i, h`, R`igaz, hamis (igazságértékek)`]],
   choose: [
     [R`„Tagadd az állítást!”, kvantor van benne`, R`„minden” ↔ „van olyan…, amelyre nem”; „van olyan” ↔ „egyik sem”`, R`belülről is tagadni kell, ha több kvantor van`],
@@ -156,7 +155,7 @@ Object.assign(window.ENRICH, {
     { goal: R`Két kvantoros állítás tagadása és igazságértéke.`, data: R`$\forall x\ \exists y: (x+y=0\wedge y>0)$.`, why: R`Kívülről befelé haladva a kvantorok cserélődnek, a belső „és” de Morgan szerint „vagy”-gyá válik.`, check: R`Az $x=1$ példa a tagadást igazolja, tehát az eredeti hamis; a kettő közül pontosan egy igaz ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Kontrapozíció és megfordítás",
+    { extra: true, lvl: "kozep", title: "Kontrapozíció és megfordítás",
       q: R`Tekintsük az állítást: „Ha $n^2$ páros, akkor $n$ páros” ($n$ egész). Fogalmazd meg a megfordítását és a kontrapozícióját, és döntsd el mindhárom igazságértékét!`,
       goal: R`Három állítás megfogalmazása és igazságértéke.`,
       data: R`Megfordítás: $B\Rightarrow A$. Kontrapozíció: $\neg B\Rightarrow\neg A$, amely mindig ugyanazt jelenti, mint $A\Rightarrow B$.`,
@@ -196,7 +195,7 @@ Object.assign(window.ENRICH, {
     aims: [R`definíciót és tételt pontosan megfogalmazni, és a tétel megfordítását felírni;`, R`eldönteni, hogy egy feltétel szükséges, elégséges, vagy szükséges és elégséges;`, R`direkt és indirekt bizonyítást írni;`, R`a skatulyaelvet és a teljes indukciót alkalmazni, a bizonyítás minden kötelező részével.`],
     exam: R`Az emelt szintű szóbeli minden tételében kell bizonyítani, az írásbeliben pedig gyakori az „Igazolja, hogy…” feladatrész. Bizonyításnál a pontozás a gondolatmenet lépéseit nézi: a kezdőlépés, az indukciós feltevés, a „tegyük fel indirekt módon” mondat külön-külön pontot ér.`
   },
-  plain: R`<p>Bizonyítani azt jelenti, hogy egy állításról <strong>minden esetre</strong> megmutatjuk, hogy igaz – ismert tényekből, logikus lépésekkel. Néhány kipróbált példa ezért soha nem bizonyítás, de egyetlen ellenpélda elég a cáfolathoz.</p><p>A leggyakoribb módszerek:</p><ul><li><strong>direkt</strong>: a feltételből egyenesen eljutunk az állításhoz;</li><li><strong>indirekt</strong>: feltesszük, hogy az állítás hamis, és ellentmondásra jutunk;</li><li><strong>skatulyaelv</strong>: ha több tárgy van, mint doboz, valamelyik dobozba legalább kettő kerül;</li><li><strong>teljes indukció</strong>: mint a dominósor – ha az első eldől, és mindegyik eldönti a következőt, akkor mind eldől.</li></ul>`,
+  plain: R`<p>Bizonyítani azt jelenti, hogy egy állításról <strong>minden esetre</strong> megmutatjuk, hogy igaz – ismert tényekből, logikus lépésekkel. Néhány kipróbált példa ezért soha nem bizonyítás, de egyetlen ellenpélda elég a cáfolathoz.</p><p>A leggyakoribb módszerek a direkt és az indirekt bizonyítás, a skatulyaelv és a teljes indukció; lent mindegyiket pontosan is megfogalmazzuk.</p>`,
   notation: [[R`$A\Rightarrow B$`, R`$A$ a feltétel (elégséges $B$-hez), $B$ a következmény (szükséges $A$-hoz)`], [R`$A\Leftrightarrow B$`, R`$A$ szükséges és elégséges feltétele $B$-nek`], [R`$n=k$`, R`indukciós feltevés: feltesszük, hogy az állítás $k$-ra igaz`], [R`$n=k+1$`, R`indukciós lépés: ezt kell belátni a feltevés felhasználásával`], [R`$a\mid b$`, R`$a$ osztója $b$-nek`], [R`$\mathbb N^+$`, R`pozitív egészek; az indukció ezekre (vagy egy kezdőértéktől nagyobbakra) bizonyít`]],
   choose: [
     [R`képlet minden pozitív egész $n$-re (összeg, oszthatóság)`, R`teljes indukció`, R`kezdőlépés + feltevés + lépés + következtetés`],
@@ -206,11 +205,11 @@ Object.assign(window.ENRICH, {
     [R`„igaz-e…?” általános állítás`, R`bizonyítás, vagy egy ellenpélda`, R`ellenpélda csak cáfolni tud`],
     [R`„szükséges vagy elégséges?”`, R`vizsgáld külön $A\Rightarrow B$-t és $B\Rightarrow A$-t`, R`egy irányhoz egy ellenpélda elég a cáfolathoz`]
   ],
-  notWhen: [R`Teljes indukció csak egész számokon futó állításra használható (pl. valós $x$-re nem).`, R`Skatulyaelv csak létezést mutat meg, azt nem, hogy melyik két elem a jó.`],
+  notWhen: [R`Teljes indukció csak egész számokon futó állításra használható (pl. valós $x$-re nem).`],
   steps: [
     [R`Írd le pontosan a feltételt és az állítást`, R`<p>„Feltétel: … Állítás: …” – különösen „ha…akkor” tételeknél. Ebből derül ki, honnan indulsz és hova kell eljutnod.</p>`],
     [R`Válassz módszert`, R`<p>Használd a fenti táblát: $n$-től függő képlet → indukció; tagadó vagy végtelenséget állító tétel → indirekt; „van kettő” → skatulyaelv; egyébként direkt.</p>`],
-    [R`Írd fel az általános alakot`, R`<p>Páros szám: $2k$; páratlan: $2k+1$; 3-mal osztva 1 maradékot adó: $3k+1$. Indirektnél: „Tegyük fel, hogy …” (a tagadás).</p>`],
+    [R`Írd fel az általános alakot`, R`<p>Páros szám: $2k$; páratlan: $2k+1$; 3-mal osztva 1 maradékot adó: $3k+1$. Indirektnél: „Tegyük fel indirekt módon, hogy …” (a tagadás). Indukciónál: kezdőlépés a legkisebb szóba jövő $n$-re, majd az indukciós feltevés képlettel („Tegyük fel, hogy $n=k$-ra igaz: …”), és írd fel, mit kell belátnod $n=k+1$-re.</p>`],
     [R`Haladj lépésenként, minden lépést indokolva`, R`<p>Minden sorhoz tartozzon ok: definíció, azonosság, korábbi tétel vagy a feltevés.</p>`],
     [R`Zárd le a bizonyítást`, R`<p>Indukciónál: „a teljes indukció elve szerint minden $n$-re igaz”. Indirektnél: „ez ellentmondás, tehát az állítás igaz”. Skatulyánál: „valamelyik skatulyába legalább kettő kerül, ezért…”.</p>`]
   ],
@@ -221,7 +220,7 @@ Object.assign(window.ENRICH, {
     { goal: R`Annak eldöntése, hogy az „átlói felezik egymást” feltétel szükséges, elégséges vagy mindkettő a téglalapsághoz.`, data: R`$A$: a négyszög téglalap; $B$: átlói felezik egymást.`, why: R`A két irányt ($A\Rightarrow B$ és $B\Rightarrow A$) külön kell vizsgálni.`, check: R`A rombusz (nem négyzet) átlói is felezik egymást, de nem téglalap – a $B\Rightarrow A$ irány tényleg hamis ✓.` }
   ],
   exAdd: [
-    { lvl: "kozep", title: "Indirekt bizonyítás paritással",
+    { extra: true, lvl: "kozep", title: "Indirekt bizonyítás paritással",
       q: R`Bizonyítsd indirekt módon: ha $n$ egész szám és $n^2$ páros, akkor $n$ is páros.`,
       goal: R`Az implikáció igazolása ellentmondásra vezetéssel.`,
       data: R`Feltétel: $n^2$ páros. Állítás: $n$ páros. Páratlan szám alakja: $n=2k+1$.`,

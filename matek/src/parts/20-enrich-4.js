@@ -9,7 +9,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a hatványt egész és racionális kitevőre értelmezni, és tudni, miért éppen így (permanencia elv);`, R`a hatványozás és a gyökvonás azonosságaival kifejezéseket egyszerűsíteni;`, R`gyökjel alól kihozni, gyökjel alá bevinni és a nevezőt gyökteleníteni;`, R`emelt szinten: az azonosságokat egész kitevőre, illetve a négyzetgyökre bizonyítani.`],
     exam: R`Az azonosságokra minden exponenciális, logaritmusos és gyökös egyenlet épül. A szóbelin az 5. tétel a hatványozásról szól, bizonyítással.`
   },
-  plain: R`<p>A hatvány eredetileg ismételt szorzás: $2^3=2\cdot2\cdot2$. De mit jelentsen $2^0$, $2^{-3}$ vagy $2^{\frac12}$? Ezeket úgy definiáljuk, hogy a jól bevált szabályok (pl. $a^n\cdot a^m=a^{n+m}$) továbbra is igazak maradjanak – ez a <strong>permanencia elv</strong>.</p><p>Ebből jön, hogy $2^0=1$ (mert $\frac{2^3}{2^3}=1$), $2^{-3}=\frac1{2^3}$ (mert $2^{-3}\cdot2^3=2^0=1$), és $2^{\frac12}=\sqrt2$ (mert $\left(2^{\frac12}\right)^2=2^1$).</p><p>A gyökvonás a hatványozás „visszafelé” iránya: $\sqrt[n]a$ az a szám, amelynek $n$-edik hatványa $a$. Gyökös kifejezéseket általában úgy a legkönnyebb egyszerűsíteni, ha törtkitevős hatvánnyá írjuk őket.</p>`,
+  plain: R`<p>A hatvány eredetileg ismételt szorzás: $2^3=2\cdot2\cdot2$. De mit jelentsen $2^0$, $2^{-3}$ vagy $2^{\frac12}$? Ezeket úgy definiáljuk, hogy a jól bevált szabályok (pl. $a^n\cdot a^m=a^{n+m}$) továbbra is igazak maradjanak – ez a <strong>permanencia elv</strong>.</p><p>Ebből jön, hogy $2^0=1$ (mert $\frac{2^3}{2^3}=1$), $2^{-3}=\frac1{2^3}$ (mert $2^{-3}\cdot2^3=2^0=1$), és $2^{\frac12}=\sqrt2$ (mert $\left(2^{\frac12}\right)^2=2^1$).</p><p>A gyökvonás a hatványozás „visszafelé” iránya: $\sqrt[n]a$ az a szám, amelynek $n$-edik hatványa $a$.</p>`,
   notation: [[R`$a^n$`, R`hatvány: $a$ az alap, $n$ a kitevő`], [R`$a^{-n}$`, R`$\frac1{a^n}$ ($a\ne0$) – pozitív szám, ha $a>0$`], [R`$a^{\frac pq}$`, R`$\sqrt[q]{a^p}$ ($a>0$, $q\ge2$ egész)`], [R`$\sqrt[n]a$`, R`$n$-edik gyök; páros $n$-nél csak $a\ge0$-ra, és értéke $\ge0$`], [R`$|a|$`, R`abszolútérték; $\sqrt{a^2}=|a|$`]],
   choose: [
     [R`törtkitevő vagy negatív kitevő számértéke`, R`$a^{\frac pq}=\left(\sqrt[q]a\right)^p$, $a^{-n}=\frac1{a^n}$`, R`előbb a gyököt vond, aztán hatványozz – kisebb számokkal`],
@@ -19,7 +19,7 @@ Object.assign(window.ENRICH, {
     [R`gyök a nevezőben`, R`bővítés: $\sqrt a$-val vagy a konjugálttal ($\sqrt a\pm b$)`, R`$(x-y)(x+y)=x^2-y^2$`],
     [R`két gyökös szám összehasonlítása`, R`közös hatványra emelés (pozitív számoknál)`, R`a hatványozás pozitív számokon monoton`]
   ],
-  notWhen: [R`Az azonosságok összegre nem érvényesek: $(a+b)^n\ne a^n+b^n$, $\sqrt{a+b}\ne\sqrt a+\sqrt b$.`, R`Törtkitevőt negatív alapra nem értelmezünk.`],
+  notWhen: [],
   steps: [
     [R`Írd át a gyököket törtkitevőre`, R`<p>$\sqrt x=x^{\frac12}$, $\sqrt[3]{x^2}=x^{\frac23}$, $\frac1{\sqrt x}=x^{-\frac12}$.</p>`],
     [R`Bonts prímhatványokra`, R`<p>A számokat írd ugyanazon prím hatványaként, amennyire lehet: $8=2^3$, $\frac1{27}=3^{-3}$.</p>`],
@@ -74,7 +74,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a logaritmust definiálni, és a definícióból egyszerű értékeket kiszámolni;`, R`tetszőleges alapú logaritmust számológéppel kiszámolni ($\lg$ és áttérés);`, R`a logaritmus azonosságaival kifejezéseket átalakítani;`, R`emelt szinten: az azonosságokat és az áttérés szabályát bizonyítani.`],
     exam: R`A logaritmus az exponenciális egyenletek („hány év alatt…”) eszköze, és önálló azonosságos feladatok is vannak. A szóbelin a 6. tétel.`
   },
-  plain: R`<p>A logaritmus egy kérdésre adott válasz: <strong>„milyen kitevőre kell emelni az alapot, hogy a megadott számot kapjuk?”</strong> Például $\log_2 8=3$, mert $2^3=8$.</p><p>Mivel a logaritmus kitevő, a szabályai a hatványozás szabályaiból jönnek: szorzáskor a kitevők összeadódnak, ezért a szorzat logaritmusa a logaritmusok összege; hatványozáskor a kitevő szorzódik, ezért a hatvány logaritmusa szorzóként jön ki.</p><p>A számológépen általában csak $\lg$ (10-es alap) és $\ln$ van. Más alapú logaritmust áttéréssel számolunk: $\log_2 12=\frac{\lg12}{\lg2}$.</p>`,
+  plain: R`<p>A logaritmus egy kérdésre adott válasz: <strong>„milyen kitevőre kell emelni az alapot, hogy a megadott számot kapjuk?”</strong> Például $\log_2 8=3$, mert $2^3=8$.</p><p>Mivel a logaritmus kitevő, a szabályai a hatványozás szabályaiból jönnek: szorzáskor a kitevők összeadódnak, ezért a szorzat logaritmusa a logaritmusok összege; hatványozáskor a kitevő szorzódik, ezért a hatvány logaritmusa szorzóként jön ki.</p>`,
   notation: [[R`$\log_ab$`, R`$a$ alapú logaritmus $b$: az a kitevő, amelyre $a^x=b$`], [R`$a$`, R`alap: $a>0$, $a\ne1$`], [R`$b$`, R`argumentum (amiből logaritmust veszünk): $b>0$`], [R`$\lg b$`, R`10-es alapú logaritmus`], [R`$\ln b$`, R`$e\approx2{,}718$ alapú (természetes) logaritmus`]],
   choose: [
     [R`„mennyi $\log_ab$?” egyszerű számokkal`, R`definíció: írd fel $b$-t $a$ hatványaként`, R`tört és gyök is lehet: $\frac19=3^{-2}$, $2=4^{\frac12}$`],
@@ -83,7 +83,7 @@ Object.assign(window.ENRICH, {
     [R`különböző alapú logaritmusok szorzata, hányadosa`, R`áttérés közös (pl. 10-es) alapra`, R`–`],
     [R`„hány jegyű” egy nagy hatvány`, R`$\lg$ egészrésze $+1$`, R`pozitív számra`]
   ],
-  notWhen: [R`Az azonosságok összegre nem érvényesek: $\log(x+y)$ nem bontható.`, R`Negatív szám vagy 0 logaritmusa nem értelmezett.`],
+  notWhen: [],
   steps: [
     [R`Írd fel a feltételeket`, R`<p>Alap: $a>0$, $a\ne1$; argumentum: $b>0$. Ezek nélkül a kifejezés nem értelmes.</p>`],
     [R`Próbáld a definíciót`, R`<p>Ha $b$ az alap egy „szép” hatványa, közvetlenül leolvasható: $\log_{\frac12}8=-3$, mert $\left(\frac12\right)^{-3}=8$.</p>`],
@@ -135,7 +135,7 @@ Object.assign(window.ENRICH, {
     aims: [R`a nevezetes azonosságokat mindkét irányban (kifejtés és szorzattá alakítás) használni;`, R`algebrai kifejezéseket kiemeléssel, csoportosítással szorzattá alakítani;`, R`algebrai törtekkel számolni, kikötéssel együtt;`, R`emelt szinten: polinom fokát és rendezett alakját megadni, $a^n-b^n$ és $a^{2n+1}+b^{2n+1}$ szorzattá alakítását alkalmazni.`],
     exam: R`Ritkán önálló feladat, de szinte minden egyenletben, egyenlőtlenségben és függvényvizsgálatban szükség van rá. Egy elrontott előjel vagy egy kihagyott kikötés több pontba kerülhet.`
   },
-  plain: R`<p>Az algebrai átalakítások célja, hogy egy kifejezést <strong>kezelhetőbb alakra</strong> hozzunk. A két irány:</p><ul><li><strong>kifejtés</strong> (zárójelbontás): szorzatból összeg – pl. $(x+3)^2=x^2+6x+9$;</li><li><strong>szorzattá alakítás</strong>: összegből szorzat – pl. $x^2-9=(x-3)(x+3)$.</li></ul><p>A szorzattá alakítás azért fontos, mert egy szorzat akkor és csak akkor 0, ha valamelyik tényezője 0 – így oldunk meg egyenleteket, és szorzat alakban egyszerűsíthetünk törteket. Összegből egyszerűsíteni soha nem szabad!</p>`,
+  plain: R`<p>Az algebrai átalakítások célja, hogy egy kifejezést <strong>kezelhetőbb alakra</strong> hozzunk. A két irány:</p><ul><li><strong>kifejtés</strong> (zárójelbontás): szorzatból összeg – pl. $(x+3)^2=x^2+6x+9$;</li><li><strong>szorzattá alakítás</strong>: összegből szorzat – pl. $x^2-9=(x-3)(x+3)$.</li></ul><p>A szorzattá alakítás azért fontos, mert egy szorzat akkor és csak akkor 0, ha valamelyik tényezője 0 – így oldunk meg egyenleteket, és szorzat alakban egyszerűsíthetünk törteket.</p>`,
   notation: [[R`$p(x)$`, R`polinom, pl. $3x^4-x+2$`], [R`$\deg p$`, R`a polinom foka: a legmagasabb nem nulla együtthatós tag kitevője`], [R`$a_n$`, R`főegyüttható (a legmagasabb fokú tag együtthatója)`], [R`kikötés`, R`azok az értékek, amelyeket a változó nem vehet fel (pl. a nevező nem 0)`]],
   choose: [
     [R`minden tagban van közös tényező`, R`kiemelés`, R`mindig ezzel kezdj`],
@@ -145,11 +145,11 @@ Object.assign(window.ENRICH, {
     [R`négy tag`, R`csoportosítás párokba, majd közös tényező`, R`próbálj több párosítást`],
     [R`algebrai törtek összege`, R`közös nevező a nevezők szorzattá alakítása után`, R`kikötés: a nevezők nem 0`]
   ],
-  notWhen: [R`Összegből nem lehet egyszerűsíteni: $\frac{x+3}{x+5}$ nem egyszerűsíthető.`],
+  notWhen: [],
   steps: [
     [R`Rendezd a kifejezést`, R`<p>Csökkenő hatványok szerint rendezve könnyebb észrevenni a mintákat.</p>`],
     [R`Emelj ki`, R`<p>Számot és változót is: $6x^3-9x^2=3x^2(2x-3)$.</p>`],
-    [R`Keress nevezetes azonosságot`, R`<p>Két tag: különbség? köbök? Három tag: teljes négyzet? Ha nem, gyöktényezős alak a megoldóképletből.</p>`],
+    [R`Keress nevezetes azonosságot`, R`<p>Két tag: különbség? köbök? Három tag: teljes négyzet? Négy tag: csoportosíts, pl. $ax+ay+bx+by=(a+b)(x+y)$. Ha nem, gyöktényezős alak a megoldóképletből.</p>`],
     [R`Törteknél: kikötés és közös nevező`, R`<p>Írd fel, mely értékeknél 0 a nevező, bontsd szorzattá a nevezőket, és a legkisebb közös többszöröst vedd közös nevezőnek.</p>`],
     [R`Ellenőrizz visszaszorzással`, R`<p>Vagy helyettesíts egy megengedett számot az eredeti és a kapott alakba.</p>`]
   ],

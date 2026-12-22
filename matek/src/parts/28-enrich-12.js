@@ -78,7 +78,7 @@ Object.assign(window.ENRICH, {
     [R`azonosság igazolása`, R`az egyik oldal átalakítása a másikká`, R`kikötések`]
   ],
   steps: [
-    [R`Határozd meg a szög helyét`, R`<p>Hegyesszög? Melyik síknegyedben van?</p>`],
+    [R`Határozd meg a szög helyét`, R`<p>Hegyesszög? Melyik síknegyedben van? Előbb vonj le $360^\circ$ többszöröseit, hogy a szög $0^\circ$ és $360^\circ$ közé essen.</p>`],
     [R`Vezesd vissza nevezetes vagy hegyesszögre`, R`<p>$\sin(180^\circ-\alpha)=\sin\alpha$, $\cos(180^\circ-\alpha)=-\cos\alpha$, $\sin(-\alpha)=-\sin\alpha$ stb.</p>`],
     [R`Alkalmazd az összefüggéseket`, R`<p>Pitagoraszi azonosság, addíciós tételek.</p>`],
     [R`Döntsd el az előjelet`, R`<p>A negyed alapján (I.: mind pozitív; II.: csak $\sin$; III.: csak $\mathrm{tg}$; IV.: csak $\cos$).</p>`]
@@ -157,7 +157,7 @@ Object.assign(window.ENRICH, {
       steps: [R`$\alpha=60^\circ$.`, R`$b=\frac{a\sin\beta}{\sin\alpha}=\frac{7\sin50^\circ}{\sin60^\circ}\approx6{,}19$ cm.`, R`$c=\frac{7\sin70^\circ}{\sin60^\circ}\approx7{,}60$ cm.`, R`$2R=\frac a{\sin\alpha}=\frac7{\sin60^\circ}\approx8{,}08$, $R\approx4{,}04$ cm.`],
       check: R`Koszinusztétellel: $b^2+c^2-2bc\cos60^\circ\approx38{,}34+57{,}69-47{,}03=49{,}0=a^2$ ✓.`,
       ans: R`$b\approx6{,}19$ cm, $c\approx7{,}60$ cm, $R\approx4{,}04$ cm.` },
-    { lvl: "emelt", title: "Három oldalból minden adat",
+    { extra: true, lvl: "emelt", title: "Három oldalból minden adat",
       q: R`Egy háromszög oldalai 5, 6 és 7 cm. Számítsd ki a szögeit, a területét és a körülírt kör sugarát!`,
       goal: R`A három szög, a terület és $R$.`,
       data: R`Három oldal: koszinusztétel; terület: $\frac12ab\sin\gamma$; $2R=\frac c{\sin\gamma}$.`,

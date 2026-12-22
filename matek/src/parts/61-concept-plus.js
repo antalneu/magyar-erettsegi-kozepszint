@@ -59,21 +59,18 @@ window.CONCEPT_PLUS = {
 "Logikai szita": {
 "m": "Ha egyszerűen összeadod az elemszámokat, a metszetben lévő elemeket kétszer számolod – ezért egyszer le kell vonni őket. Három halmaznál a hármas metszet elemeit háromszor adtad hozzá és a páronkénti metszetekkel háromszor vontad le, így egyszer sem számoltad – ezért vissza kell adni.",
 "j": [
-"Ha az a kérdés, hány elem nincs egyik halmazban sem: $|H|-|A\\cup B|$.",
-"Feladatban a hármas metszetből indulj, és a Venn-diagramot belülről kifelé töltsd ki."
+"Ha az a kérdés, hány elem nincs egyik halmazban sem: $|H|-|A\\cup B|$."
 ]
 }
 },
 "szamossag": {
 "Kölcsönösen egyértelmű megfeleltetés (bijekció)": {
 "m": "Nem kell megszámolni, elég párba állítani: ha egy teremben minden széken pontosan egy ember ül, és senki sem áll, akkor ugyanannyi ember van, mint szék – számolás nélkül is tudjuk.",
-"p": "$\\mathbb{N}^+$ és a pozitív páros számok: az $n\\mapsto 2n$ párosításban ($1\\leftrightarrow2$, $2\\leftrightarrow4$, $3\\leftrightarrow6$, …) mindkét oldal minden eleme pontosan egyszer szerepel, tehát egyenlő számosságúak – pedig a páros számok csak egy részhalmazt alkotnak.",
 "j": [
 "Végtelen halmaz lehet egyenlő számosságú egy valódi részhalmazával – véges halmaznál ez lehetetlen."
 ]
 },
 "Megszámlálhatóan végtelen halmaz – definíció": {
-"m": "A bizonyítás mindig ugyanaz: adj meg egy sorrendet (listát), és mutasd meg, hogy minden elem előbb-utóbb sorra kerül, és egyik sem ismétlődik.",
 "j": [
 "Megszámlálhatóan végtelen halmaz minden végtelen részhalmaza is megszámlálhatóan végtelen.",
 "Két megszámlálható halmaz uniója is megszámlálható: felváltva veszed az elemeiket – így látszik, hogy $\\mathbb{Z}$ is az."
@@ -92,7 +89,6 @@ window.CONCEPT_PLUS = {
 "m": "Kérdés, felszólítás vagy véleményt kifejező mondat nem állítás. Nyitott mondatból kétféleképp lesz állítás: ha a változó helyére konkrét értéket írunk ($5>3$ igaz), vagy ha kvantort teszünk elé („minden $x$-re $x>3$” hamis)."
 },
 "Tagadás (negáció)": {
-"m": "A tagadás nem az „ellenkező véglet”: „minden hattyú fehér” tagadása nem „egy hattyú sem fehér”, hanem „van olyan hattyú, amelyik nem fehér”.",
 "p": "„$x>3$” tagadása „$x\\le3$” – a határ (a $3$) a tagadásba kerül át.",
 "j": [
 "Kétszeres tagadás: $\\neg\\neg A$ ugyanaz, mint $A$."
@@ -202,12 +198,10 @@ window.CONCEPT_PLUS = {
 "Ismétlés nélküli kombináció": {
 "m": "Válaszd ki a $k$ elemet sorrenddel ($V_n^k$-féleképpen), majd vedd figyelembe, hogy ugyanazt a $k$ elemet $k!$-féle sorrendben választhattad – így $\\binom nk=\\frac{V_n^k}{k!}$.",
 "j": [
-"Gyors számolás: $\\binom{10}3=\\frac{10\\cdot9\\cdot8}{3\\cdot2\\cdot1}=120$ – a számlálóban $k$ tényező lefelé, a nevezőben $k!$.",
-"Döntő kérdés: ha a kiválasztottak egyenrangúak (csapat, bizottság, lottószámok), kombináció; ha szerepük vagy sorrendjük van (elnök és titkár, helyezések), variáció."
+"Gyors számolás: $\\binom{10}3=\\frac{10\\cdot9\\cdot8}{3\\cdot2\\cdot1}=120$ – a számlálóban $k$ tényező lefelé, a nevezőben $k!$."
 ]
 },
 "Komplementer-módszer": {
-"p": "Hány 4 jegyű PIN-kódban van legalább egy 7-es? Összesen $10^4$ kód van, ebből $9^4$-ben nincs 7-es; tehát $10\\,000-6561=3439$.",
 "j": [
 "A „legalább egy”, „legalább kettő” típusú kérdéseknél gondolj először erre."
 ]
@@ -215,7 +209,6 @@ window.CONCEPT_PLUS = {
 },
 "binomialis-tetel": {
 "Binomiális tétel": {
-"m": "Ha $(a+b)^n$-t $n$ tényezős szorzatként bontod ki, minden tagot úgy kapsz, hogy mindegyik zárójelből vagy $a$-t, vagy $b$-t választasz. Az $a^{n-k}b^k$ tag annyiszor jön ki, ahányféleképpen kiválasztható az a $k$ zárójel, amelyből $b$-t veszel – ez $\\binom nk$.",
 "j": [
 "Minden tagban a kitevők összege $n$; $a$ kitevője lépésenként csökken, $b$-é nő. A kifejtésnek $n+1$ tagja van.",
 "$(a-b)^n$ esetén a tagok előjele váltakozik ($b$ helyére $-b$ kerül)."
@@ -260,8 +253,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Teljes gráf": {
-"m": "Minden pont mindegyik másikkal össze van kötve, tehát minden pont foka $n-1$. A fokszámok összege $n(n-1)$, és mivel így minden élt kétszer számoltunk, az élszám $\\frac{n(n-1)}2$.",
-"p": "Egy 10 fős társaságban mindenki mindenkivel kezet fog: $\\binom{10}2=45$ kézfogás."
+"m": "Minden pont mindegyik másikkal össze van kötve, tehát minden pont foka $n-1$. A fokszámok összege $n(n-1)$, és mivel így minden élt kétszer számoltunk, az élszám $\\frac{n(n-1)}2$."
 },
 "Fa": {
 "m": "A fa a „legtakarékosabb” összefüggő gráf: bármely élét elhagyva szétesik, bármely új élt hozzávéve kör keletkezik. Bármely két pontja között pontosan egy út vezet.",
@@ -313,7 +305,6 @@ window.CONCEPT_PLUS = {
 },
 "Változás szorzóval": {
 "m": "A szorzó azt mondja meg, hányszorosára változik a mennyiség: $20\\%$-os emelés után az eredeti $120\\%$-a lesz, ez $1{,}2$-szeres.",
-"p": "$20\\%$-os emelés, majd $20\\%$-os csökkentés: $1{,}2\\cdot0{,}8=0{,}96$, tehát összességében $4\\%$-os csökkenés – nem kapod vissza az eredeti árat!",
 "j": [
 "Visszafelé osztunk: ha az emelés utáni ár $6000$ Ft és az emelés $20\\%$ volt, az eredeti ár $\\frac{6000}{1{,}2}=5000$ Ft (és nem $6000\\cdot0{,}8$)."
 ]
@@ -394,7 +385,6 @@ window.CONCEPT_PLUS = {
 },
 "szamhalmazok": {
 "Számhalmazok": {
-"m": "Minden bővítés egy műveletet tesz korlátlanul elvégezhetővé: $\\mathbb{N}$-ben nem mindig lehet kivonni → $\\mathbb{Z}$; $\\mathbb{Z}$-ben nem mindig lehet osztani → $\\mathbb{Q}$; $\\mathbb{Q}$-ból hiányzik pl. $\\sqrt2$ és $\\pi$ → $\\mathbb{R}$.",
 "j": [
 "Egy szám több halmazba is beletartozik: a $-3$ egész, racionális és valós is."
 ]
@@ -407,9 +397,6 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Irracionális szám": {
-"j": [
-"Racionális és irracionális szám összege mindig irracionális: ha $r+i=s$ racionális lenne, akkor $i=s-r$ is az lenne."
-]
 },
 "Mikor irracionális $\\sqrt n$? (emelt)": {
 "p": "$\\sqrt{49}=7$ racionális; $\\sqrt{50}=5\\sqrt2$ irracionális, mert $50$ nem négyzetszám.",
@@ -450,15 +437,13 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Permanencia elv (emelt)": {
-"m": "Miért $a^0=1$? Az $\\frac{a^n}{a^m}=a^{n-m}$ azonosságnak $m=n$-re is érvényesnek kell maradnia: $\\frac{a^n}{a^n}=1$, tehát $a^0$ csak $1$ lehet. Ugyanígy $\\frac{a^0}{a^n}=a^{-n}$ adja, hogy $a^{-n}=\\frac1{a^n}$, és $\\left(a^{\\frac1q}\\right)^q=a$ adja, hogy $a^{\\frac1q}=\\sqrt[q]a$.",
 "j": [
 "Törtkitevőnél azért kell $a>0$, mert pl. $(-8)^{\\frac13}=-2$ lenne, de $(-8)^{\\frac26}=\\sqrt[6]{64}=2$ – pedig $\\frac13=\\frac26$."
 ]
 },
 "Hatványozás azonosságai": {
-"m": "Mindegyik a definícióból „kiszámolható”: $a^2\\cdot a^3=(a\\cdot a)\\cdot(a\\cdot a\\cdot a)=a^5$ – a tényezők száma összeadódik.",
+"m": "Mindegyik a definícióból „kiszámolható”: $a^2\\cdot a^3=(a\\cdot a)\\cdot(a\\cdot a\\cdot a)=a^5$ – a tényezők száma összeadódik; a szorzás asszociativitása miatt általában is $n$ darab $a$ szorozva $m$ darab $a$-val $n+m$ darab $a$ szorzata.",
 "j": [
-"Összegre nincs ilyen azonosság: $(a+b)^2\\ne a^2+b^2$ és $2^3+2^4\\ne2^7$.",
 "Közös alapra hozás: $4^x=2^{2x}$, $\\frac18=2^{-3}$, $\\sqrt2=2^{\\frac12}$."
 ]
 },
@@ -471,7 +456,6 @@ window.CONCEPT_PLUS = {
 },
 "Négyzetgyök azonosságai": {
 "j": [
-"Összegre nem igaz: $\\sqrt{9+16}=5\\ne3+4$.",
 "Gyöktelenítés: $\\frac1{\\sqrt3}=\\frac{\\sqrt3}3$; $\\frac1{\\sqrt5-\\sqrt2}=\\frac{\\sqrt5+\\sqrt2}3$ – bővítés úgy, hogy $(\\sqrt5-\\sqrt2)(\\sqrt5+\\sqrt2)=3$ legyen a nevező.",
 "Bevitel a gyökjel alá és kihozatal: $3\\sqrt2=\\sqrt{18}$, $\\sqrt{75}=5\\sqrt3$."
 ]
@@ -486,7 +470,6 @@ window.CONCEPT_PLUS = {
 },
 "logaritmus": {
 "Definíció": {
-"m": "A logaritmus egy kérdésre felel: „hányadik hatványra kell emelni $a$-t, hogy $b$-t kapjunk?” A logaritmus tehát mindig egy kitevő.",
 "p": "$\\log_3\\frac19=-2$, mert $3^{-2}=\\frac19$; $\\log_4 2=\\frac12$, mert $4^{\\frac12}=2$.",
 "j": [
 "Miért $a\\ne1$? Mert az $1$ minden hatványa $1$, így pl. $\\log_1 5$-höz nem lenne kitevő. Miért $b>0$? Mert $a^x$ mindig pozitív.",
@@ -499,13 +482,14 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Azonosságok (emelt)": {
-"m": "Mindegyik a hatványozás azonosságaiból jön, hiszen a logaritmus kitevő: szorzásnál a kitevők összeadódnak ($a^x\\cdot a^y=a^{x+y}$), ezért szorzat logaritmusa a logaritmusok összege.",
+"m": "Bizonyítás (szorzatra): a definíció szerint $x=a^{\\log_ax}$ és $y=a^{\\log_ay}$, így $xy=a^{\\log_ax}\\cdot a^{\\log_ay}=a^{\\log_ax+\\log_ay}$. Másrészt $xy=a^{\\log_a(xy)}$. Az $a^t$ függvény kölcsönösen egyértelmű (szigorúan monoton), ezért a kitevők egyenlők: $\\log_a(xy)=\\log_ax+\\log_ay$. Ugyanígy bizonyítod a hányadosra; a hatványnál $x^k=\\left(a^{\\log_ax}\\right)^k=a^{k\\log_ax}$.",
 "j": [
 "Összegre nincs azonosság: $\\log_a(x+y)\\ne\\log_ax+\\log_ay$.",
 "Páros kitevőnél vigyázz: ha $x$ negatív is lehet, akkor $\\log_a x^2=2\\log_a|x|$."
 ]
 },
 "Áttérés más alapra (emelt)": {
+"m": "Bizonyítás: $b=a^{\\log_ab}$; vedd mindkét oldal $c$ alapú logaritmusát: $\\log_cb=\\log_ab\\cdot\\log_ca$.",
 "j": [
 "Következmény: $\\log_ab=\\frac1{\\log_ba}$, pl. $\\log_8 2=\\frac1{\\log_2 8}=\\frac13$."
 ]
@@ -569,7 +553,6 @@ window.CONCEPT_PLUS = {
 "p": "$\\sqrt{x}=-2$-nek nincs megoldása, négyzetre emelve mégis $x=4$ jön ki – ez hamis gyök, mert $\\sqrt4=2\\ne-2$."
 },
 "Új ismeretlen": {
-"p": "A fenti egyenletben $t=2^x>0$ mellett $t^2-3t-4=0$, ebből $t=4$ vagy $t=-1$. A $t=-1$ nem lehet ($2^x>0$), így $2^x=4$, $x=2$.",
 "j": [
 "Mindig írd fel, milyen értéket vehet fel az új ismeretlen ($t=2^x>0$, $t=\\sin x\\in[-1;1]$, $t=x^2\\ge0$) – így azonnal kiszűröd a használhatatlan megoldásokat."
 ]
@@ -618,7 +601,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Megoldóképlet": {
-"m": "A képlet a teljes négyzetté alakítás általános eredménye: $ax^2+bx+c=0$-t $a$-val osztva és teljes négyzetté alakítva $\\left(x+\\frac b{2a}\\right)^2=\\frac{b^2-4ac}{4a^2}$ adódik, ebből gyököt vonva jön ki.",
+"m": "Levezetés (szóbeli): osszuk el $a$-val ($a\\ne0$): $x^2+\\frac bax+\\frac ca=0$. Teljes négyzetté alakítva $\\left(x+\\frac b{2a}\\right)^2-\\frac{b^2}{4a^2}+\\frac ca=0$, azaz $\\left(x+\\frac b{2a}\\right)^2=\\frac{b^2-4ac}{4a^2}$. Ha $b^2-4ac<0$, a jobb oldal negatív, a bal nemnegatív – nincs valós megoldás. Ha $b^2-4ac\\ge0$, gyököt vonva $x+\\frac b{2a}=\\pm\\frac{\\sqrt{b^2-4ac}}{2a}$ (az $|2a|$ helyett írhatunk $2a$-t, mert a $\\pm$ miatt mindegy), és ebből adódik a képlet.",
 "j": [
 "$-\\frac b{2a}$ a két gyök átlaga – ez a parabola tengelye (a csúcspont első koordinátája)."
 ]
@@ -631,14 +614,13 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Viète-formulák (emelt)": {
-"m": "A gyöktényezős alakot kibontva $a(x-x_1)(x-x_2)=ax^2-a(x_1+x_2)x+ax_1x_2$; ezt $ax^2+bx+c$-vel összevetve adódik mindkét képlet.",
+"m": "A gyöktényezős alakot kibontva $a(x-x_1)(x-x_2)=ax^2-a(x_1+x_2)x+ax_1x_2$; ezt $ax^2+bx+c$-vel összevetve adódik mindkét képlet. Másik út: a megoldóképlet két gyökét összeadva a gyökös tagok kiesnek: $\\frac{-2b}{2a}=-\\frac ba$; összeszorozva $\\frac{b^2-(b^2-4ac)}{4a^2}=\\frac ca$.",
 "j": [
 "A gyökök kiszámolása nélkül dönthetsz az előjelükről: ha $\\frac ca<0$, a gyökök ellentétes előjelűek."
 ]
 },
 "Teljes négyzetté alakítás": {
 "m": "A cél, hogy $x$ csak egy helyen szerepeljen. $x^2+px$ éppen $\\left(x+\\frac p2\\right)^2$ kifejtésének eleje, csak a $\\frac{p^2}4$ hiányzik – ezt hozzáadjuk és le is vonjuk.",
-"p": "$x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$: a csúcspont $(3;-4)$, a legkisebb érték $-4$.",
 "j": [
 "Ha $x^2$ együtthatója nem $1$, előbb emeld ki: $2x^2+8x+1=2(x^2+4x)+1=2(x+2)^2-7$."
 ]
@@ -732,7 +714,6 @@ window.CONCEPT_PLUS = {
 },
 "Törtes egyenlőtlenség": {
 "m": "Egy tört előjele csak a számláló és a nevező előjelétől függ: pozitív, ha egyeznek, negatív, ha eltérnek. Ezért nem kell beszorozni – elég a zérushelyeket megkeresni, és intervallumonként összevetni az előjeleket.",
-"p": "$\\frac{x-1}{x+2}\\le0$: a számláló zérushelye $1$, a nevezőé $-2$ (kizárt). Előjelek: $x<-2$: $+$; $-2<x<1$: $-$; $x>1$: $+$. Megoldás: $-2<x\\le1$.",
 "j": [
 "Előbb rendezz $0$-ra: $\\frac3x>1$ helyett $\\frac{3-x}x>0$."
 ]
@@ -756,7 +737,6 @@ window.CONCEPT_PLUS = {
 "m": "A legfontosabb láncszem bizonyítása: $\\frac{a+b}2-\\sqrt{ab}=\\frac{(\\sqrt a-\\sqrt b)^2}2\\ge0$, és egyenlőség csak $\\sqrt a=\\sqrt b$, azaz $a=b$ esetén van."
 },
 "Alkalmazás szélsőértékre": {
-"p": "$40$ m kerítéssel bekerített téglalap: $a+b=20$ állandó, így $ab\\le\\left(\\frac{a+b}2\\right)^2=100$ – a legnagyobb terület $100\\ \\text{m}^2$, amikor $a=b=10$ m (négyzet).",
 "j": [
 "Mindig mondd ki, hogy az egyenlőség valóban elérhető (itt $a=b=10$ megengedett) – különben csak felső becslésed van, nem maximumod."
 ]
@@ -1043,7 +1023,6 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Végtelen mértani sor összege": {
-"p": "Egy labdát $2$ m magasról ejtünk le, és mindig az előző magasság $\\frac34$-éig pattan vissza. A megtett út: $2+2\\cdot(1{,}5+1{,}125+\\dots)=2+2\\cdot\\frac{1{,}5}{1-0{,}75}=14$ m.",
 "j": [
 "Szakaszos tizedestört átírása: $0{,}\\overline{27}=0{,}27+0{,}0027+\\dots=\\frac{0{,}27}{1-0{,}01}=\\frac{27}{99}=\\frac3{11}$."
 ]
@@ -1076,7 +1055,6 @@ window.CONCEPT_PLUS = {
 "hatarertek": {
 "Végesben vett véges határérték": {
 "m": "A határérték azt írja le, hová „tart” a függvény a pont körül – hogy magában a pontban mi történik (vagy értelmezett-e ott egyáltalán), az nem számít.",
-"p": "$f(x)=\\frac{x^2-4}{x-2}$ a $2$-ben nem értelmezett, de $x\\ne2$-re $f(x)=x+2$, ezért $\\lim_{x\\to2}f(x)=4$. A grafikon egy egyenes, amelyből a $(2;4)$ pont „ki van lyukasztva”.",
 "j": [
 "$\\frac00$ alakú kifejezésnél alakíts szorzattá és egyszerűsíts – utána már behelyettesíthetsz."
 ]
@@ -1129,6 +1107,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Nevezetes deriváltak": {
+"m": "Bizonyítás ($(x^n)'=nx^{n-1}$, $n\\in\\mathbb{N}^+$): a differenciahányados $\\dfrac{x^n-a^n}{x-a}$; az $x^n-a^n=(x-a)(x^{n-1}+x^{n-2}a+\\dots+a^{n-1})$ azonossággal egyszerűsítve ($x\\ne a$) $x^{n-1}+x^{n-2}a+\\dots+a^{n-1}$ marad, és $x\\to a$ esetén mind az $n$ tag $a^{n-1}$-hez tart, tehát $f'(a)=na^{n-1}$.",
 "j": [
 "Az $(x^n)'=nx^{n-1}$ törtkitevőre és negatív kitevőre is igaz: $(\\sqrt x)'=\\left(x^{\\frac12}\\right)'=\\frac1{2\\sqrt x}$, $\\left(\\frac1x\\right)'=(x^{-1})'=-\\frac1{x^2}$."
 ]
@@ -1150,7 +1129,6 @@ window.CONCEPT_PLUS = {
 },
 "Szélsőérték": {
 "m": "Szélsőértéknél (belső pontban) az érintő vízszintes – ezért szükséges, hogy $f'(a)=0$. De nem elégséges: $x^3$-nál $f'(0)=0$, mégsincs szélsőérték, mert $f'$ nem vált előjelet (előtte is, utána is pozitív).",
-"p": "$f(x)=x^3-3x$: $f'(x)=3x^2-3=0\\Rightarrow x=\\pm1$. $f'$ előjele: $x<-1$: $+$; $-1<x<1$: $-$; $x>1$: $+$. Tehát $x=-1$-ben helyi maximum van ($f(-1)=2$), $x=1$-ben helyi minimum ($f(1)=-2$).",
 "j": [
 "Zárt intervallumon a végpontokat is meg kell vizsgálni."
 ]
@@ -1168,7 +1146,6 @@ window.CONCEPT_PLUS = {
 "p": "$f(x)=x^2$ a $[0;1]$-en, $n=2$: $s_2=\\frac12\\cdot0+\\frac12\\cdot\\frac14=\\frac18$, $S_2=\\frac12\\cdot\\frac14+\\frac12\\cdot1=\\frac58$. A pontos érték, $\\frac13$, valóban közéjük esik."
 },
 "Határozott integrál": {
-"p": "$\\int_0^{2\\pi}\\sin x\\,dx=0$, pedig a $\\sin x$ grafikonja és az $x$ tengely közötti terület a $[0;2\\pi]$-n $4$.",
 "j": [
 "Az integrál előjeles terület: ahol a grafikon az $x$ tengely alatt van, ott negatívan számít. Ha a valódi területet kérdezik, ezeket a részeket külön kell kiszámolni, abszolút értékben."
 ]
@@ -1220,7 +1197,6 @@ window.CONCEPT_PLUS = {
 },
 "Hajlásszög": {
 "m": "A hajlásszög mindig $0^\\circ$ és $90^\\circ$ közé esik (a kisebbik szög). Egyenes és sík szögénél azért kell a vetület, mert az egyenes a sík különböző egyeneseivel különböző szögeket zár be – ezek közül a vetülettel bezárt a legkisebb.",
-"p": "A kocka testátlója és az alaplap: a testátló vetülete az alaplap átlója, így $\\mathrm{tg}\\,\\alpha=\\frac a{a\\sqrt2}=\\frac1{\\sqrt2}$, $\\alpha\\approx35{,}3^\\circ$.",
 "j": [
 "Párhuzamos egyenesek hajlásszöge $0^\\circ$; a síkra merőleges egyenes hajlásszöge $90^\\circ$."
 ]
@@ -1358,7 +1334,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Belső szögfelező tétel (emelt)": {
-"m": "A szemközti oldal két darabja úgy aránylik egymáshoz, mint a két szomszédos oldal: a hosszabb oldal felőli darab a hosszabb.",
+"m": "A szemközti oldal két darabja úgy aránylik egymáshoz, mint a két szomszédos oldal: a hosszabb oldal felőli darab a hosszabb. Bizonyítás párhuzamossal: húzz $B$-n át párhuzamost a $CD$ szögfelezővel; ez az $AC$ egyenesét $E$-ben metszi. $CEB\\angle=ACD\\angle$ (egyállású), $CBE\\angle=DCB\\angle$ (váltószög) és $ACD\\angle=DCB\\angle$ (szögfelező), ezért $CEB\\triangle$ egyenlő szárú: $CE=CB=a$. A párhuzamos szelők tétele az $A$ csúcsú szögre: $\\frac{AD}{DB}=\\frac{AC}{CE}=\\frac ba$.",
 "j": [
 "Bizonyítás területtel: az $ADC$ és $DBC$ háromszögnek közös a $C$-ből induló magassága, így területük aránya $\\frac{AD}{DB}$; ugyanakkor $\\frac12b\\cdot CD\\sin\\frac\\gamma2$ és $\\frac12a\\cdot CD\\sin\\frac\\gamma2$ a területük, tehát az arány $\\frac ba$ is."
 ]
@@ -1379,7 +1355,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Oldalfelező merőlegesek – körülírt kör": {
-"m": "Az oldalfelező merőleges minden pontja a két végponttól egyenlő távolságra van; a metszéspont ezért mindhárom csúcstól egyenlő távolságra van – ez a körülírt kör középpontja, a távolság a sugár ($R$).",
+"m": "Az oldalfelező merőleges minden pontja a két végponttól egyenlő távolságra van; a metszéspont ezért mindhárom csúcstól egyenlő távolságra van – ez a körülírt kör középpontja, a távolság a sugár ($R$). (Két felezőmerőleges biztosan metszi egymást, mert nem párhuzamosak.)",
 "j": [
 "Hegyesszögű háromszögben a középpont belül, derékszögűben az átfogón, tompaszögűben kívül van."
 ]
@@ -1409,14 +1385,14 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Pitagorasz-tétel és megfordítása": {
-"m": "Szemléletesen: az átfogóra rajzolt négyzet területe egyenlő a két befogóra rajzolt négyzet területének összegével.",
+"m": "Szemléletesen: az átfogóra rajzolt négyzet területe egyenlő a két befogóra rajzolt négyzet területének összegével. Bizonyítás: egy $a+b$ oldalú négyzetet kétféleképpen bontunk fel: 4 egybevágó derékszögű háromszögre és egy $c$ oldalú négyzetre, illetve 4 háromszögre, egy $a$ és egy $b$ oldalú négyzetre. A 4 háromszöget elhagyva $c^2=a^2+b^2$. Megfordítás: szerkesszünk egy $a$, $b$ befogójú derékszögű háromszöget; átfogója a tétel szerint $\\sqrt{a^2+b^2}=c$. A két háromszög három oldala egyenlő, tehát egybevágók, így az eredetiben is derékszög van.",
 "p": "Érdemes felismerni a pitagoraszi számhármasokat: $3;4;5$, $5;12;13$, $8;15;17$ és ezek többszöröseit ($6;8;10$).",
 "j": [
 "A megfordítással dönthető el, hogy egy háromszög derékszögű-e: a $7;24;25$ oldalú derékszögű, mert $49+576=625$."
 ]
 },
 "Magasságtétel, befogótétel (emelt)": {
-"m": "Mindkettő abból következik, hogy az átfogóhoz tartozó magasság a háromszöget két, az eredetihez hasonló kisebb derékszögű háromszögre bontja – a megfelelő oldalak arányából adódnak a képletek.",
+"m": "Mindkettő abból következik, hogy az átfogóhoz tartozó magasság a háromszöget két, az eredetihez hasonló kisebb derékszögű háromszögre bontja – a megfelelő oldalak arányából adódnak a képletek: $\\frac mp=\\frac qm$, ebből $m^2=pq$; $\\frac pa=\\frac ac$, ebből $a^2=cp$.",
 "j": [
 "A befogótételből a Pitagorasz-tétel is kijön: $a^2+b^2=cp+cq=c(p+q)=c^2$."
 ]
@@ -1482,7 +1458,7 @@ window.CONCEPT_PLUS = {
 "p": "Egy $60^\\circ$-os, $6$ cm sugarú körcikk íve $12\\pi\\cdot\\frac16=2\\pi\\approx6{,}28$ cm, területe $36\\pi\\cdot\\frac16=6\\pi\\approx18{,}85\\ \\text{cm}^2$."
 },
 "Kerületi és középponti szög tétele (emelt)": {
-"m": "Ha a középpont a kerületi szög szárai között van, húzd be a csúcson átmenő átmérőt: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Mindegyik külső szöge – a középponti szög egy-egy része – a kerületi szög megfelelő részének kétszerese.",
+"m": "Ha a középpont a kerületi szög szárai között van, húzd be a csúcson átmenő átmérőt: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Mindegyik külső szöge – a középponti szög egy-egy része – a kerületi szög megfelelő részének kétszerese. A másik két eset: ha a középpont a kerületi szög egyik szárán van, az $OCB$ háromszög egyenlő szárú, és a középponti szög ennek külső szöge, $2\\gamma$; ha a középpont a szögtartományon kívül van, ugyanígy az átmérővel, de különbséggel.",
 "p": "Ha egy ívhez tartozó középponti szög $100^\\circ$, akkor minden hozzá tartozó kerületi szög $50^\\circ$."
 },
 "Kerületi szögek tétele (emelt)": {
@@ -1538,6 +1514,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Koordinátákból (emelt)": {
+"m": "Bizonyítás: ha a vektorok párhuzamosak vagy valamelyik nullvektor, külön ellenőrizhető. Egyébként vegyük fel őket közös kezdőpontból: $\\vec a$, $\\vec b$ és $\\vec a-\\vec b$ háromszöget alkot. Koszinusztétel: $|\\vec a-\\vec b|^2=|\\vec a|^2+|\\vec b|^2-2|\\vec a||\\vec b|\\cos\\gamma$. Koordinátákkal: $(a_1-b_1)^2+(a_2-b_2)^2=a_1^2+a_2^2+b_1^2+b_2^2-2|\\vec a||\\vec b|\\cos\\gamma$. Kifejtve és egyszerűsítve: $-2a_1b_1-2a_2b_2=-2|\\vec a||\\vec b|\\cos\\gamma$, tehát $|\\vec a||\\vec b|\\cos\\gamma=a_1b_1+a_2b_2$.",
 "p": "$\\vec a(1;2)$ és $\\vec b(4;-2)$: $\\vec a\\cdot\\vec b=4-4=0$, tehát merőlegesek.",
 "j": [
 "Szög: $\\vec a(1;0)$ és $\\vec b(1;1)$ esetén $\\cos\\gamma=\\frac1{1\\cdot\\sqrt2}$, tehát $\\gamma=45^\\circ$."
@@ -1569,8 +1546,7 @@ window.CONCEPT_PLUS = {
 "m": "Két háromszögből olvashatók le: a szabályos háromszög felezésével kapott $30^\\circ$–$60^\\circ$–$90^\\circ$-os háromszögből (oldalai $1$, $\\sqrt3$, $2$) és az egyenlő szárú derékszögű háromszögből (oldalai $1$, $1$, $\\sqrt2$)."
 },
 "Általános definíció (emelt)": {
-"m": "A derékszögű háromszöges definíció csak hegyesszögre működik; az egységvektoros bármilyen szögre (tompaszögre, negatív szögre, $360^\\circ$-nál nagyobbra) értelmes, és hegyesszögre ugyanazt adja.",
-"p": "$\\sin210^\\circ=-\\frac12$ és $\\cos210^\\circ=-\\frac{\\sqrt3}2$: a $210^\\circ$-kal elforgatott egységvektor a III. negyedben van, a $30^\\circ$-os vektor tükörképe az origóra."
+"m": "A derékszögű háromszöges definíció csak hegyesszögre működik; az egységvektoros bármilyen szögre (tompaszögre, negatív szögre, $360^\\circ$-nál nagyobbra) értelmes, és hegyesszögre ugyanazt adja."
 },
 "Előjelek negyedenként": {
 "m": "Az előjel a forgatott egységvektor koordinátáinak előjele: a $\\cos$ az első (vízszintes), a $\\sin$ a második (függőleges) koordináta, a tangens a kettő hányadosa."
@@ -1584,14 +1560,14 @@ window.CONCEPT_PLUS = {
 },
 "sin-cos-tetel": {
 "Szinusztétel": {
-"m": "Szavakkal: a háromszög oldalai úgy aránylanak egymáshoz, mint a velük szemközti szögek szinuszai – nagyobb szöggel szemben nagyobb oldal van. A közös arány a körülírt kör átmérője.",
+"m": "Szavakkal: a háromszög oldalai úgy aránylanak egymáshoz, mint a velük szemközti szögek szinuszai – nagyobb szöggel szemben nagyobb oldal van. A közös arány a körülírt kör átmérője. A magasságos bizonyításban tompaszögnél a kiegészítő szög szinuszát használod, ami ugyanannyi; a harmadik oldalpárra ugyanígy.",
 "p": "$a=8$, $\\alpha=35^\\circ$, $\\beta=65^\\circ$: $b=\\frac{8\\sin65^\\circ}{\\sin35^\\circ}\\approx12{,}64$.",
 "j": [
 "Bizonyítás vázlata: a $C$-ből induló magasság kétféleképpen felírva $m=b\\sin\\alpha=a\\sin\\beta$, ebből $\\frac a{\\sin\\alpha}=\\frac b{\\sin\\beta}$."
 ]
 },
 "Koszinusztétel": {
-"m": "Az általánosított Pitagorasz-tétel: a $-2ab\\cos\\gamma$ tag „javítja” a Pitagorasz-tételt, ha $\\gamma$ nem derékszög. Hegyesszögnél $c^2<a^2+b^2$, tompaszögnél $c^2>a^2+b^2$ (mert ott $\\cos\\gamma<0$).",
+"m": "Az általánosított Pitagorasz-tétel: a $-2ab\\cos\\gamma$ tag „javítja” a Pitagorasz-tételt, ha $\\gamma$ nem derékszög. Hegyesszögnél $c^2<a^2+b^2$, tompaszögnél $c^2>a^2+b^2$ (mert ott $\\cos\\gamma<0$). Bizonyítás vektorokkal: legyen $\\vec a=\\overrightarrow{CB}$, $\\vec b=\\overrightarrow{CA}$. Ekkor $\\overrightarrow{AB}=\\vec a-\\vec b$, és $c^2=(\\vec a-\\vec b)^2=a^2+b^2-2\\vec a\\cdot\\vec b=a^2+b^2-2ab\\cos\\gamma$. Koordinátákkal: $C=(0;0)$, $B=(a;0)$, $A=(b\\cos\\gamma;b\\sin\\gamma)$; $c^2=(a-b\\cos\\gamma)^2+b^2\\sin^2\\gamma=a^2+b^2-2ab\\cos\\gamma$.",
 "j": [
 "Döntési szabály: ha ismert egy oldal és a vele szemközti szög → szinusztétel; ha nincs ilyen pár (két oldal és a közbezárt szög, vagy három oldal) → koszinusztétel.",
 "Három oldalból a legnagyobb oldallal szemközti szöggel kezdd: a koszinusz előjele megmutatja, tompaszög-e – utána a többi szögnél már nincs kétértelműség."
@@ -1683,14 +1659,14 @@ window.CONCEPT_PLUS = {
 },
 "terulet": {
 "Háromszög": {
-"m": "Mindegyik ugyanazt a területet adja, csak más adatokból – a feladat adatai döntik el, melyiket használod. Oldal és magasság → $\\frac{am_a}2$; két oldal és a közbezárt szög → $\\frac{ab\\sin\\gamma}2$; három oldal → Hérón-képlet; beírt kör → $t=s\\cdot r$.",
+"m": "Mindegyik ugyanazt a területet adja, csak más adatokból – a feladat adatai döntik el, melyiket használod. Oldal és magasság → $\\frac{am_a}2$; két oldal és a közbezárt szög → $\\frac{ab\\sin\\gamma}2$; három oldal → Hérón-képlet; beírt kör → $t=s\\cdot r$. Bizonyítások: $t=\\frac{ab\\sin\\gamma}2$, mert $m_a=b\\sin\\gamma$ (derékszögű háromszögből) és $t=\\frac{a\\cdot m_a}2$. $t=sr$: a beírt kör középpontját a csúcsokkal összekötve három háromszöget kapunk, magasságuk $r$: $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$.",
 "j": [
 "Az $\\frac{ab\\sin\\gamma}2$ képletben $b\\sin\\gamma$ éppen az $a$ oldalhoz tartozó magasság.",
 "A $t=s\\cdot r$ oka: a beírt kör középpontját a csúcsokkal összekötve három háromszög keletkezik, mindegyik magassága $r$, így $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$."
 ]
 },
 "Négyszögek": {
-"m": "Minden képlet téglalapra vagy háromszögekre vezethető vissza: a paralelogrammáról egy háromszöget levágva és áttolva téglalap lesz ($a\\cdot m_a$); két egybevágó trapézból paralelogramma rakható ($\\frac{a+c}2m$).",
+"m": "Minden képlet téglalapra vagy háromszögekre vezethető vissza: a paralelogrammáról egy háromszöget levágva és áttolva téglalap lesz ($a\\cdot m_a$); két egybevágó trapézból paralelogramma rakható ($\\frac{a+c}2m$). A trapézt az egyik átló két háromszögre is bontja: $\\frac{am}2+\\frac{cm}2$. A deltoidot a szimmetriaátló két egybevágó háromszögre bontja, mindkettő alapja $f$, magasságaik összege $e$: $\\frac{ef}2$.",
 "j": [
 "Az $\\frac{ef}2$ képlet minden olyan négyszögre igaz, amelynek átlói merőlegesek (deltoid, rombusz, négyzet)."
 ]
@@ -1726,7 +1702,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Csonkagúla": {
-"m": "A csonkagúla egy nagy gúla, amelyből levágtak egy kisebb, hozzá hasonló gúlát – a térfogata a kettő különbsége, a képlet ennek rendezett alakja.",
+"m": "A csonkagúla egy nagy gúla, amelyből levágtak egy kisebb, hozzá hasonló gúlát – a térfogata a kettő különbsége, a képlet ennek rendezett alakja. Bizonyítás (emelt): egészítsük ki a csonkagúlát teljes gúlává; a kiegészítő kis gúla magassága $x$, a nagyé $m+x$. A kis gúla hasonló a nagyhoz, a területek aránya a magasságok arányának négyzete: $\\frac tT=\\left(\\frac x{m+x}\\right)^2$, így $\\frac{\\sqrt t}{\\sqrt T}=\\frac x{m+x}$, ebből $x=\\frac{m\\sqrt t}{\\sqrt T-\\sqrt t}$. $V=\\frac{T(m+x)}3-\\frac{tx}3=\\frac{Tm}3+\\frac{(T-t)x}3$, és $(T-t)x=(\\sqrt T-\\sqrt t)(\\sqrt T+\\sqrt t)\\cdot\\frac{m\\sqrt t}{\\sqrt T-\\sqrt t}=m(\\sqrt{Tt}+t)$. Tehát $V=\\frac m3(T+\\sqrt{Tt}+t)$. A csonkakúpnál $T=R^2\\pi$, $t=r^2\\pi$, $\\sqrt{Tt}=Rr\\pi$.",
 "j": [
 "$t=0$ esetén (ha a fedőlap egyetlen pont) visszakapod a gúla térfogatát: $\\frac{T\\cdot m}3$."
 ]
@@ -1851,7 +1827,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Geometriai valószínűség": {
-"p": "Egy $1$ m oldalú négyzetbe véletlenszerűen pontot választunk: annak esélye, hogy a beírt körbe esik, $P=\\frac{0{,}5^2\\pi}{1}=\\frac\\pi4\\approx0{,}785$."
+"p": "Egy $10$ cm-es szakaszon véletlenszerűen pontot választunk: annak esélye, hogy a felezőponttól legfeljebb $2$ cm-re esik, $P=\\frac4{10}=0{,}4$."
 },
 "Független események": {
 "m": "Független: az egyik bekövetkezése nem változtat a másik esélyén. Ilyen két külön kockadobás – de nem ilyen két visszatevés nélküli húzás.",

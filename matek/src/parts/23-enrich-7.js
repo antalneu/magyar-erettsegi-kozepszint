@@ -131,7 +131,7 @@ Object.assign(window.ENRICH, {
     aims: [R`egy függvény grafikonját az alapfüggvényből eltolással, nyújtással, tükrözéssel előállítani;`, R`a transzformációk sorrendjét helyesen követni (belülről kifelé);`, R`a transzformált függvény tulajdonságait (csúcs, aszimptota, értékkészlet, periódus) leolvasni;`, R`grafikonhoz képletet, képlethez grafikont rendelni.`],
     exam: R`Szinte minden függvényes feladat első része egy transzformált függvény ábrázolása vagy jellemzése. Emelt szinten a periódus ($\sin2x$) és az $f(ax)$ típus is előfordul.`
   },
-  plain: R`<p>A transzformációk az alapfüggvény grafikonját mozgatják. Két fajtájuk van:</p><ul><li><strong>Külső</strong> (a függvényértékre hat): $f(x)+d$ felfelé tol, $c\cdot f(x)$ függőlegesen nyújt. Ezek „úgy működnek, ahogy várnánk”.</li><li><strong>Belső</strong> (az $x$-re hat, a zárójelen belül): $f(x+b)$ vízszintesen tol, $f(ax)$ vízszintesen zsugorít. Ezek „fordítva” működnek: $f(x-2)$ <em>jobbra</em> tol, $f(2x)$ <em>összenyom</em>.</li></ul><p>Miért fordítva? Mert $f(x-2)$ az $x=2$-nél veszi fel azt az értéket, amit $f$ a 0-nál – tehát minden pont 2-vel jobbra kerül.</p>`,
+  plain: R`<p>A transzformációk az alapfüggvény grafikonját mozgatják. Két fajtájuk van:</p><ul><li><strong>Külső</strong> (a függvényértékre hat): $f(x)+d$ felfelé tol, $c\cdot f(x)$ függőlegesen nyújt. Ezek „úgy működnek, ahogy várnánk”.</li><li><strong>Belső</strong> (az $x$-re hat, a zárójelen belül): $f(x+b)$ vízszintesen tol, $f(ax)$ vízszintesen zsugorít. Ezek „fordítva” működnek: $f(x-2)$ <em>jobbra</em> tol, $f(2x)$ <em>összenyom</em>.</li></ul>`,
   notation: [[R`$f(x)+d$`, R`függőleges eltolás $d$-vel`], [R`$f(x+b)$`, R`vízszintes eltolás $-b$-vel`], [R`$c\cdot f(x)$`, R`függőleges nyújtás $c$-szeresére ($c<0$: tükrözés is)`], [R`$f(ax)$`, R`vízszintes zsugorítás $\frac1{|a|}$-szeresére`], [R`$|f(x)|$`, R`az $x$-tengely alatti rész tükrözése felfelé`], [R`$f(|x|)$`, R`a jobb oldali rész tükrözése az $y$-tengelyre`]],
   choose: [
     [R`$+d$ a függvényen kívül`, R`fel/le tolás`, R`$d>0$: fel`],
@@ -145,8 +145,8 @@ Object.assign(window.ENRICH, {
     [R`Keresd meg az alapfüggvényt`, R`<p>Pl. $-2\sqrt{x+1}+3$-ban a $\sqrt x$.</p>`],
     [R`Belső transzformációk`, R`<p>Ami a zárójelen belül van: eltolás (ellentétes irányba), zsugorítás.</p>`],
     [R`Külső transzformációk belülről kifelé`, R`<p>Előbb a szorzó (nyújtás, tükrözés), aztán az összeadás (eltolás).</p>`],
-    [R`Kövess végig jellemző pontokat`, R`<p>Csúcs, $(0;0)$, $(1;1)$, aszimptota – mindegyiket lépésről lépésre mozgasd.</p>`],
-    [R`Olvasd le az új tulajdonságokat`, R`<p>ÉT, ÉK, zérushely, monotonitás, szélsőérték; trigonometrikusnál periódus és amplitúdó.</p>`]
+    [R`Kövess végig jellemző pontokat`, R`<p>Csúcs, $(0;0)$, $(1;1)$, aszimptota – mindegyiket lépésről lépésre mozgasd. Pl. $-2\sqrt{x+1}+3$: $(0;0)\to(-1;0)\to(-1;0)\to(-1;3)$; $(1;1)\to(0;1)\to(0;-2)\to(0;1)$.</p>`],
+    [R`Olvasd le az új tulajdonságokat`, R`<p>ÉT, ÉK, zérushely, monotonitás, szélsőérték; trigonometrikusnál periódus és amplitúdó. Az előző példában $D=[-1;\infty[$, $R=]-\infty;3]$, szigorúan csökken.</p>`]
   ],
   exMeta: [
     { goal: R`$2(x-1)^2-3$ grafikonja és jellemzői.`, data: R`Alap: $x^2$; belső: $x-1$; külső: $\cdot2$, $-3$.`, why: R`A transzformációk sorrendjéből a csúcs közvetlenül adódik: $(0;0)\to(1;0)\to(1;0)\to(1;-3)$.`, check: R`$f(1)=-3$ ✓; $f(2)=2-3=-1$, és ez a csúcs mellett 1-gyel jobbra „kétszer olyan meredek” pont ✓.` },
