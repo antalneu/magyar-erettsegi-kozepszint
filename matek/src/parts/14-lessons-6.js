@@ -274,7 +274,8 @@ window.LESSONS.push(
     ["Gömb", R`$V=\frac43r^3\pi$, $A=4r^2\pi$.`],
     ["Csonkagúla", R`$V=\frac m3\left(T+\sqrt{Tt}+t\right)$, ahol $T$ és $t$ a két alaplap területe.`],
     ["Csonkakúp", R`$V=\frac{m\pi}3(R^2+Rr+r^2)$, palást $(R+r)\pi a$, $A=R^2\pi+r^2\pi+(R+r)\pi a$.`],
-    ["Testek részei", R`Alaplap, fedőlap, oldallap, palást, él, csúcs, magasság, alkotó (kúp, henger), testátló.`]
+    ["Testek részei", R`Alaplap, fedőlap, oldallap, palást, él, csúcs, magasság, alkotó (kúp, henger), testátló.`],
+    ["Testek csoportosítása", R`A poliédert sokszöglapok határolják: ilyen a hasáb, a gúla és a csonkagúla. A forgástest egy síkidom tengely körüli megforgatásával keletkezik: ilyen az egyenes körhenger, az egyenes körkúp, a csonkakúp és a gömb.`]
   ],
   method: "",
   examples: [

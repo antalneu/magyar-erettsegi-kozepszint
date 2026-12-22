@@ -224,21 +224,21 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `K-1-2` | Nyomtatott és elektronikus információforrások (egynyelvű szótár, lexikon, enciklopédia, sajtó, Magyar … | 1 | sz-szovegertes | sz-szovegertes › Módszer („A követelmény szerint ismerned kell az egynyelvű szótárt …, a lexikont, az enciklopédiát, a sajtót és a Magyar Elektronikus Könyvtárat (MEK)”) | Így csináld | covered once | ✓ | Only a list inside the method text; no section teaches how to use them. |
 | `K-1-3` | Nyelvi, kommunikációs és irodalmi ismeretek alkalmazása szövegek értelmezésében, létrehozásában, … | 1 | sz-szovegertes | sz-szovegertes › Módszer (task types: indoklás / összevetés / következtetés); personal opinion only in check.tasks[4] | Így csináld | covered once | ✓ | J: a skill row; „személyes állásfoglalás” is practised, not taught. |
 | `K-1-4` | Irodalmi és nem irodalmi szövegek értelmezése a műfajnak és a szempontnak megfelelő eljárással; a … | 1 | sz-szovegertes, sz-muertelmezo-lira | sz-szovegertes › Módszer (non-literary texts); also sz-muertelmezo-lira › Módszer (literary texts) | Így csináld | covered in several places | ✓ | Split by text type; both places are needed. J: keep both, link them. |
-| `K-1-5` | Annak bemutatása, hogyan fejezi ki az irodalom a különböző korok emberének tapasztalatait és erkölcsi … | 1 | sz-muertelmezo-epika, sz-temakifejto-eletmu | sz-muertelmezo-epika › Fogalmak („üzenet”: „amit a mű … az emberről, a társadalomról, az erkölcsről mond”) | Tananyag | partial | ✓ | J: „szövegen belüli és szövegek közötti jelentésbeli utalások” and „korok emberének tapasztalatai” are not taught as such; sz-temakifejto-eletmu has no matching text. |
-| `K-2-1` | Olvasottságon alapuló tájékozottság és személyes vélemény megfogalmazása különböző témákban és műfajokban; … | 1 | sz-szovegalkotas-alapjai | sz-szovegalkotas-alapjai › Fogalmak (dolgozat/esszé, „Érvelő bekezdés (ÁPM-szerkezet)”) | Így csináld | partial | ✓ | Only literary essays are taught; „tájékoztató … szövegek létrehozása” is taught nowhere as a writing task (ny-szoveg classifies text types only). |
+| `K-1-5` | Annak bemutatása, hogyan fejezi ki az irodalom a különböző korok emberének tapasztalatait és erkölcsi … | 1 | sz-muertelmezo-epika, sz-temakifejto-eletmu | sz-muertelmezo-epika › Fogalmak („üzenet” with its questions; „Utalás a szövegen belül és más szövegekre”) | Tananyag | covered in several places | ✓ | The work pages („Felvetett kérdések”) apply it. |
+| `K-2-1` | Olvasottságon alapuló tájékozottság és személyes vélemény megfogalmazása különböző témákban és műfajokban; … | 1 | sz-szovegalkotas-alapjai | sz-szovegalkotas-alapjai › Fogalmak („Tájékoztató, érvelő és esszétípusú szöveg”, „Érvelő bekezdés”) | Így csináld | covered once | ✓ |  |
 | `K-2-2` | Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, … | 2 | ny-helyesiras, sz-szovegalkotas-alapjai | ny-helyesiras › A tananyag (the four principles, j/ly, egybe/külön, tulajdonnevek, központozás) + Módszer („5 perces helyesírási átfésülés”); sz-szovegalkotas-alapjai › Módszer (structure, self-check) | Tananyag (ny-helyesiras) + Így csináld (sz-) | covered in several places | ✓ | Split by aspect (helyesírás vs. műfaji norma); íráskép only in the ny-helyesiras callout „Az egész dolgozat számít”. |
 | `K-2-3` | Kérdés, probléma írásbeli megvitatása érveléssel; több nézőpontot mérlegelő önálló vélemény, következtetés … | 2 | sz-szovegalkotas-alapjai, sz-temakifejto-motivum | ny-retorika › A tananyag › „Az érvelés felépítése” (tétel, érv, ellenérv, cáfolat); also sz-szovegalkotas-alapjai › Fogalmak (ÁPM bekezdés) | Tananyag (ny-retorika) + Így csináld (sz-) | covered in several places | ✓ | J: the curriculum maps the row to sz-szovegalkotas-alapjai and sz-temakifejto-motivum, but „ellenérv/cáfolat” occurs only in ny-retorika. |
-| `K-2-4` | Műalkotások (irodalom, színház, film, képzőművészet, zene, építészet) keltette élmény, vélemény és … | 2 | sz-muertelmezo-lira, sz-muertelmezo-epika | sz-muertelmezo-lira / sz-muertelmezo-epika › Módszer (literature only) | Így csináld | partial | ✓ | Színház, film, képzőművészet, zene, építészet: no writing task; film only as adaptation in ir-hatarterulet. |
-| `K-2-5` | Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi … | 2 | ny-szoveg | ny-szoveg › Fogalmak concepts[11] (önéletrajz, motivációs levél, hivatalos levél/kérvény) | Tananyag | partial | ✓ | „hozzászólás” and „pályázat” are in no lesson. |
+| `K-2-4` | Műalkotások (irodalom, színház, film, képzőművészet, zene, építészet) keltette élmény, vélemény és … | 2 | sz-muertelmezo-lira, sz-muertelmezo-epika, sz-szovegalkotas-alapjai | sz-szovegalkotas-alapjai › Fogalmak („Írás más műalkotásról (film, színház, kép, zene, épület)”) | Így csináld | covered once | ✓ | Writing about literature is in the two műértelmező lessons. |
+| `K-2-5` | Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi … | 2 | ny-szoveg | ny-szoveg › Fogalmak (önéletrajz, motivációs levél, kérvény, pályázat, hozzászólás) | Tananyag | covered once | ✓ |  |
 | `K-2-6` | Az információk célirányos, etikus és elemző felhasználása a saját szövegben (pl. pontos idézés, hivatkozás). | 2 | sz-szovegalkotas-alapjai | ny-digitalis › A tananyag › „Forráskritika …” + Fogalmak „pontos és etikus hivatkozás, plágium”; also sz-szovegalkotas-alapjai › Fogalmak „Pontos idézés”, sz-szovegertes › Fogalmak „Forrásmegjelölés, etikus információhasználat”, ny-szoveg › Fogalmak (plágium) | Tananyag (ny-digitalis) | covered in several places | ✓ | Heuristic said missing (mapped lesson has only „Pontos idézés”). Real teaching is in ny-digitalis, which the curriculum does not map to K-2-6. |
 | `K-3-1` | A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett … | 2 | ny-retorika, sz-szobeli | sz-szobeli › Módszer + Kidolgozott példák + Mintadolgozatok (felelet nyitása, összegzés); ny-retorika › A tananyag › „A beszéd megtervezése és előadása” | Így csináld (sz-szobeli) + Tananyag (ny-retorika) | covered in several places | ✓ | J: ny-retorika teaches the theory, sz-szobeli the exam answer; keep both, link. |
 | `K-3-2` | A nyilvános megszólalás nyelvi és viselkedésbeli szabályainak alkalmazása (élőbeszéd, felolvasás, … | 2 | ny-retorika, sz-szobeli | sz-szobeli › Fogalmak | Tananyag | covered in several places |  | kw 4/4; also strong in ny-digitalis |
-| `K-4-1` | Szövegértelmezés, olvasmányélmény, vélemény fogalmilag pontos előadása; erkölcsi, esztétikai, poétikai, … | 2 | ir-poetika, sz-szovegalkotas-alapjai | ir-poetika › Bevezetés (examUse: „a fogalmak pontos használata a nyelvi minőség … része”); sz-szovegalkotas-alapjai › Felidézés card | Így csináld | partial | ✓ | J: mentioned as an assessment criterion, never taught. |
-| `K-4-2` | Fogalmak összefüggéseinek és változó jelentésének megértése, példákkal való igazolása; a számon kérhető … | 2 | sz-szobeli | each lesson › Fogalmak (no common list) | Kézikönyv › Fogalomtár | partial | ✓ | The row fixes the scope as „a Kerettantervek 5–12. évfolyamra … fogalmak”; „kerettanterv” appears in 0 lessons and no page states the scope. sz-szobeli (the mapped lesson) has no matching text. |
+| `K-4-1` | Szövegértelmezés, olvasmányélmény, vélemény fogalmilag pontos előadása; erkölcsi, esztétikai, poétikai, … | 2 | ir-poetika, sz-szovegalkotas-alapjai, sz-szobeli | sz-szobeli › Fogalmak („Fogalomhasználat a feleletben”) | Így csináld | covered once | ✓ | ir-poetika teaches the terms themselves. |
+| `K-4-2` | Fogalmak összefüggéseinek és változó jelentésének megértése, példákkal való igazolása; a számon kérhető … | 2 | sz-szobeli | sz-szobeli › Fogalmak („Fogalomhasználat a feleletben”: changing meaning, the scope of the list) | Így csináld | covered once | ✓ | Points to Kézikönyv › Fogalmak. |
 | `NY-1-1` | A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, … | 3 | ny-kommunikacio | ny-kommunikacio › A tananyag › „A kommunikáció modellje: hat tényező, hat funkció” | Tananyag | covered once | ✓ | Repeated in Bevezetés, Fogalmak, callout „Tényező → funkció”, Felidézés. |
 | `NY-1-2` | A sikeres nyelvhasználat: a társalgás összetevői, beszédaktusok, az együttműködési elv, udvariassági formák. | 3 | ny-kommunikacio | ny-kommunikacio › A tananyag › „Amit nem mondunk ki: beszédaktus és társalgási szabályok” | Tananyag | covered once | ✓ |  |
 | `NY-1-3` | A nem nyelvi jelek és kifejezőeszközök (gesztus, mimika, térközszabályozás, tekintet, külső megjelenés, … | 3 | ny-kommunikacio | ny-kommunikacio › A tananyag › „Nem nyelvi jelek és térközszabályozás” | Tananyag | covered once | ✓ | Full list (incl. „külső megjelenés”, „csend”) only in Fogalmak concepts[4]; the A tananyag list says „öltözet, hallgatás”. |
-| `NY-1-4` | Szóbeliség és írásbeliség; a szövegfajták tartalmi-formai jegyeinek kapcsolata a kommunikációs … | 3 | ny-kommunikacio | ny-kommunikacio › Fogalmak concepts[8] (one sentence: „A szóbeli és írásbeli közlésmódok (párbeszéd, történetmondás, levél, üzenet, feljegyzés) …”) | Tananyag | partial | ✓ | „Szóbeliség és írásbeliség” is taught in ny-szoveg › Fogalmak concepts[9] and ny-digitalis (új szóbeliség), not here; köszönés/megszólítás only in concepts[8]. |
+| `NY-1-4` | Szóbeliség és írásbeliség; a szövegfajták tartalmi-formai jegyeinek kapcsolata a kommunikációs … | 3 | ny-kommunikacio | ny-kommunikacio › Fogalmak („a kommunikáció formája: szóbeliség, írásbeliség, közlésmódok”) | Tananyag | covered once | ✓ | ny-digitalis teaches the új szóbeliség. |
 | `NY-1-5` | Kommunikációs zavar, manipuláció, elvárás és megfelelés a személyközi kommunikációban. | 4 | ny-kommunikacio | ny-kommunikacio › Fogalmak concepts[9] („kommunikációs zavar és manipuláció”, „elvárás és megfelelés”) | Tananyag | covered once | ✓ | Only in the glossary; no A tananyag section. |
 | `NY-1-6` | Üzenetek céljának, szándékának felismerése; tény és vélemény, tájékoztatás és véleményközlés … | 4 | ny-kommunikacio | ny-kommunikacio › A tananyag › „Tömegkommunikáció: tény, vélemény, műfaj” | Tananyag | covered once | ✓ | Kommunikáció típusai, internetes felületek and reklám (AIDA) only in Fogalmak concepts[10], [12]. |
 | `NY-2-1` | Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében. | 4 | ny-nyelvtortenet | ny-nyelvtortenet › Fogalmak („nyelvi változás”) + Önellenőrzés task | Tananyag | covered once | ✓ | No A tananyag section on változás/állandóság. |
@@ -284,8 +284,8 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `IR-1-vorosmarty` | Kötelező szerző: Vörösmarty Mihály – életmű-szintű ismeret a témakör általános követelményei szerint. | 13 | ir-vorosmarty | ir-vorosmarty › A szerző › Vörösmarty Mihály + A művek (7) | Tananyag (A szerző + work pages) | covered in several places |  | works on ir-romantika (3), ir-vorosmarty (7) |
 | `IR-1-alt-1` | A főbb művek szövegismeretre épülő értelmezése; kapcsolatok a művek között (téma, műfaj, kifejezésmód, … | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila, sz-temakifejto-eletmu | each author lesson › work pages (data/works interp or data/analyses interpretation) + Kapcsolódások | Tananyag (work pages) | covered once | ✓ | All 10 author lessons have an interpretation for every listed work (lyric works via analyses.json). Also mapped to sz-temakifejto-eletmu (method only). J: per-author template row, counted once. |
 | `IR-1-alt-2` | Az életmű jellemzőinek bemutatása néhány lírai és/vagy egy–három epikai, drámai mű értelmezésével … | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila | each author lesson › work pages | Tananyag (work pages) | covered once | ✓ | Template row; checked counts per lesson in §4. |
-| `IR-1-alt-3` | Műrészletek értelmezése; memoriterek szöveghű és kifejező előadása. | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila, sz-szobeli | lyric lessons › memoriter callout + work pages (parts/scenes) | Tananyag (work pages) + Ellenőrizd magad (memoriter) | partial | ✓ | No memoriter callout in ir-jokai, ir-mikszath, ir-herczeg (prose authors). The memoriter list itself is not in the PDF (curriculum note). |
-| `IR-1-alt-4` | Művekről szóló olvasatok, vélemények megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései. | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila | work pages › „Felvetett kérdések” (aspect etikai / történeti / lélektani / társadalmi) | Tananyag (work pages) | partial | ✓ | „Művekről szóló olvasatok, vélemények megértése” is taught only in ir-kortars › Módszer step 8 („Olvass el egy-két kritikát …”); in none of the 10 author lessons. |
+| `IR-1-alt-3` | Műrészletek értelmezése; memoriterek szöveghű és kifejező előadása. | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila, sz-szobeli | lyric lessons › memoriter callout + work pages; prose authors: sz-szobeli › Fogalmak „Memoriter” | Tananyag | covered in several places | ✓ | The PDF gives no list of memoriters; the school names them. |
+| `IR-1-alt-4` | Művekről szóló olvasatok, vélemények megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései. | 13 | ir-vorosmarty, ir-petofi, ir-arany, ir-jokai, ir-mikszath, ir-ady, ir-babits, ir-kosztolanyi, ir-herczeg, ir-jozsef-attila, sz-szobeli | work pages › „Felvetett kérdések”; sz-szobeli › Fogalmak „Olvasat: más véleménye a műről” | Tananyag | covered in several places | ✓ |  |
 | `IR-2-janus` | Választható szerző: Janus Pannonius. | 14 | ir-regi-magyar | ir-regi-magyar › A szerző › Janus Pannonius + A művek (4) | Tananyag (A szerző + work pages) | covered once |  | works on ir-regi-magyar (4) |
 | `IR-2-balassi` | Választható szerző: Balassi Bálint. | 14 | ir-regi-magyar | ir-regi-magyar › A szerző › Balassi Bálint + A művek (4) | Tananyag (A szerző + work pages) | covered once |  | works on ir-regi-magyar (4); also listed as author in ir-poetika |
 | `IR-2-zrinyi` | Választható szerző: Zrínyi Miklós. | 14 | ir-regi-magyar | ir-regi-magyar › A szerző + A művek (Szigeti veszedelem, Az török áfium …) | Tananyag (A szerző + work pages) | covered in several places | ✓ | Also ir-poetika lists Zrínyi and Szigeti veszedelem (as the eposz example; curriculum note „POÉTIKA”). J: keep ir-regi-magyar. |
@@ -318,7 +318,7 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `IR-3-bovitheto` | A lista egy, a felsoroltakhoz hasonló jelentőségű szerzővel bővíthető. | 15 | ir-masodik-felszazad | ir-masodik-felszazad › Összefoglalás summary[0] („a választható szerzők listája egy hasonló jelentőségű szerzővel bővíthető”) | Lényeg | covered once | ✓ | A rule, not content; stated once. |
 | `IR-3-alt-1` | Az életmű (korszak) néhány jellemzőjének bemutatása néhány lírai és/vagy egy–három epikai, drámai mű … | 14 | ir-berzsenyi-kolcsey, ir-realizmus, ir-nyugat, ir-proza-20, ir-lira-20, ir-masodik-felszazad | (each lesson) › work pages: Értelmezés / Kulcsrészletek | Tananyag (work page) | covered (template section, per author) |  | all 6 lessons |
 | `IR-3-alt-2` | A világlátás és a kifejezésmód sajátosságainak bemutatása egy-két mű lényegre törő értelmezésével; … | 14 | ir-berzsenyi-kolcsey, ir-realizmus, ir-nyugat, ir-proza-20, ir-lira-20, ir-masodik-felszazad | (each lesson) › work pages: Értelmezés / Kulcsrészletek | Tananyag (work page) | covered (template section, per author) |  | all 6 lessons |
-| `IR-3-alt-3` | Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, … | 14 | ir-berzsenyi-kolcsey, ir-realizmus, ir-nyugat, ir-proza-20, ir-lira-20, ir-masodik-felszazad | work pages › „Felvetett kérdések”; memoriter callouts | Tananyag (work pages) | partial | ✓ | No memoriter callout in ir-realizmus, ir-proza-20, ir-masodik-felszazad; „olvasatok” nowhere. |
+| `IR-3-alt-3` | Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, … | 14 | ir-berzsenyi-kolcsey, ir-realizmus, ir-nyugat, ir-proza-20, ir-lira-20, ir-masodik-felszazad, sz-szobeli | work pages › „Felvetett kérdések”; memoriter callouts; sz-szobeli › „Olvasat”, „Memoriter” | Tananyag | covered in several places | ✓ |  |
 | `IR-4-aprily` | Választható szerző: Áprily Lajos. | 15 | ir-hataron-tul | ir-hataron-tul › A szerző › Áprily Lajos + A művek (3) | Tananyag (A szerző + work pages) | covered once |  | works on ir-hataron-tul (3) |
 | `IR-4-dsida` | Választható szerző: Dsida Jenő. | 15 | ir-hataron-tul | ir-hataron-tul › A szerző › Dsida Jenő + A művek (3) | Tananyag (A szerző + work pages) | covered once |  | works on ir-hataron-tul (3) |
 | `IR-4-gion` | Választható szerző: Gion Nándor. | 15 | ir-hataron-tul | ir-hataron-tul › A szerző › Gion Nándor + A művek (2) | Tananyag (A szerző + work pages) | covered once |  | works on ir-hataron-tul (2) |
@@ -331,7 +331,7 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `IR-4-bovitheto` | A lista egy, a felsoroltakhoz hasonló jelentőségű szerzővel bővíthető. | 16 | ir-hataron-tul | ir-hataron-tul › Kor és irányzat (literature.context: „A követelmény listája egy hasonló jelentőségű (pl. felvidéki) szerzővel bővíthető”) | Lényeg | covered once | ✓ | A rule, not content. |
 | `IR-4-alt-1` | Az életmű (korszak) néhány jellemzőjének bemutatása néhány lírai és/vagy egy–három epikai, drámai mű … | 15 | ir-hataron-tul | (each lesson) › work pages: Értelmezés / Kulcsrészletek | Tananyag (work page) | covered (template section, per author) |  | all 1 lessons |
 | `IR-4-alt-2` | A világlátás és a kifejezésmód sajátosságainak bemutatása egy-két mű lényegre törő értelmezésével; … | 15 | ir-hataron-tul | (each lesson) › work pages: Értelmezés / Kulcsrészletek | Tananyag (work page) | covered (template section, per author) |  | all 1 lessons |
-| `IR-4-alt-3` | Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, … | 15 | ir-hataron-tul | ir-hataron-tul › Módszer step 6 („Memoriter. Középszinten is követelmény …”) + work pages „Felvetett kérdések” (16 of 21 works) | Tananyag (work pages) | partial | ✓ | Heuristic said missing (no memoriter callout). Memoriter is named in the method, no text is given; „olvasatok” nowhere. |
+| `IR-4-alt-3` | Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, … | 15 | ir-hataron-tul, sz-szobeli | ir-hataron-tul › Módszer (memoriter) + work pages; sz-szobeli › „Olvasat” | Tananyag | covered in several places | ✓ |  |
 | `IR-5-1` | Kortárs mű: a vizsgát megelőző utolsó harminc évben írt, bemutatott vagy megjelent alkotás; legalább egy … | 16 | ir-kortars | ir-kortars › Kor és irányzat (definition of „kortárs”, 30-year limit) + A szerző(k) + A művek (Varró, Tóth Krisztina, Háy) | Tananyag | covered once | ✓ | Kidolgozott példák „Időhatár-ellenőrzés: kortárs-e?” applies it. |
 | `IR-5-2` | A kortárs mű(vek) világlátásának és kifejezésmódjának bemutatása lényegre törő értelmezéssel; műrészletek … | 16 | ir-kortars | ir-kortars › Módszer | Így csináld | covered once |  | kw 3/3 |
 | `IR-5-3` | A kortárs művekben felvetett etikai, történeti, lélektani vagy társadalmi kérdések. | 17 | ir-kortars | ir-kortars › Módszer | Így csináld | covered once |  | kw 4/4; also strong in ir-antik-biblia, ir-arany, ir-berzsenyi-kolcsey, ir-csokonai, ir-drama-magyar, ir-drama-vilag, ir-hataron-tul, ir-jokai, ir-jozsef-attila, ir-kosztolanyi, ir-lira-20, ir-masodik-felszazad, ir-petofi, ir-proza-20, ir-realizmus, ir-regi-magyar, ir-romantika, ir-vorosmarty |
@@ -351,7 +351,7 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `IR-7-20-magyar` | Egy 20. századi magyar dráma. | 18 | ir-drama-magyar | ir-drama-magyar › A művek › Egy lócsiszár virágvasárnapja, Tóték | Tananyag (work page) | covered once |  | orkeny-istvan--totek → ir-drama-magyar; suto-andras--egy-locsiszar-viragvasarnapja → ir-drama-magyar |
 | `IR-7-alt-1` | A dráma világlátásának és kifejezésmódjának bemutatása lényegre törő értelmezéssel; drámarészletek … | 17 | ir-drama-vilag, ir-drama-magyar | ir-drama-magyar › Módszer | Így csináld | covered in several places |  | kw 3/3; also strong in ir-hatarterulet, ir-proza-20, sz-muertelmezo-epika |
 | `IR-7-alt-2` | Színház és dráma az adott mű korában (színháztörténeti háttér). | 17 | ir-drama-vilag, ir-drama-magyar | ir-drama-vilag › Kor és irányzat + Kidolgozott példák „Színháztörténeti háttér – miért nincs díszlet Shakespeare-nél?”; ir-drama-magyar › Módszer step 1 „Kor és színház” | Tananyag | covered in several places | ✓ | By design: one place per drama lesson (világ / magyar). |
-| `IR-7-alt-3` | A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik. | 18 | ir-drama-vilag, ir-drama-magyar | ir-drama-vilag / ir-drama-magyar › work pages „Felvetett kérdések” | Tananyag (work pages) | partial | ✓ | Memoriter: one callout in ir-drama-magyar, none in ir-drama-vilag; „olvasatok” nowhere. |
+| `IR-7-alt-3` | A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik. | 18 | ir-drama-vilag, ir-drama-magyar, sz-szobeli | ir-drama-vilag / ir-drama-magyar › work pages „Felvetett kérdések”; sz-szobeli › „Olvasat” | Tananyag | covered in several places | ✓ |  |
 | `IR-8-nepkolteszet` | Határterület: a népköltészet. | 18 | ir-hatarterulet | ir-hatarterulet › A művek › Vadrózsák | Tananyag (work page) | covered once |  | kw 3/3 |
 | `IR-8-adaptacio` | Határterület: az irodalom filmen, televízióban, rádióban, dalszövegben, digitális közlésben – az adaptáció. | 18 | ir-hatarterulet | ir-hatarterulet › Fogalmak concepts[5] „adaptáció” + Kidolgozott példák (Vuk regény vs. rajzfilm) | Tananyag | covered once | ✓ |  |
 | `IR-8-gyermek-ifjusagi` | Határterület: a gyermek- és ifjúsági irodalom. | 18 | ir-hatarterulet | ir-hatarterulet › Kor és irányzat | Tananyag | covered once |  | kw 3/3; also strong in ir-hataron-tul |
@@ -359,7 +359,7 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `IR-8-mufajok` | Határterület: egy-két tipikus műfaj (útirajz, detektívregény, kalandregény, képregény, sci-fi, humoros … | 18 | ir-hatarterulet | ir-hatarterulet › Kor és irányzat (all genres named) + Fogalmak | Tananyag | covered once | ✓ | Only Piszkos Fred has a work page. |
 | `IR-8-mitosz-kultusz` | Határterület: mítosz, mese és kultusz; film- és könyvsikerek, divatjelenségek korunk kultúrájában. | 18 | ir-hatarterulet | ir-hatarterulet › Kor és irányzat | Tananyag | covered once |  | kw 4/4 |
 | `IR-8-regio-hagyomany` | Regionális irodalom: egy régió, tájegység, település irodalmi hagyományai (nemzetiségi, etnikai … | 18 | ir-hatarterulet | ir-hatarterulet › Kor és irányzat | Tananyag | covered once |  | kw 4/4 |
-| `IR-8-regio-szerzok` | Regionális irodalom: tájhoz, településhez kötődő szerzők; tájak, régiók, társadalmi problémák … | 19 | ir-hatarterulet | ir-hatarterulet › A művek › Ének a búzamezőkről | Tananyag (work page) | covered once |  | kw 3/3; also strong in ir-hataron-tul, ny-nyelv-tarsadalom |
+| `IR-8-regio-szerzok` | Regionális irodalom: tájhoz, településhez kötődő szerzők; tájak, régiók, társadalmi problémák … | 19 | ir-hatarterulet | ir-hatarterulet › A művek › Ének a búzamezőkről | Tananyag (work page) | covered once |  | kw 3/3; also strong in ir-hataron-tul, ny-nyelv-tarsadalom, sz-szobeli |
 | `IR-22-motivum-1` | Szépirodalmi művek gondolati, tematikus, motivikus egyezéseinek és különbségeinek összevetése. | 19 | sz-temakifejto-motivum | sz-temakifejto-motivum › Fogalmak | Tananyag | covered once |  | kw 3/3; also strong in ir-arany, ir-drama-vilag, ir-jokai, ir-nyugat |
 | `IR-22-motivum-2` | Témák, motívumok, toposzok változatainak felismerése, értelmezése (pl. hegy, kert, sziget, út, évszakok, … | 19 | ir-antik-biblia, sz-temakifejto-motivum | ir-antik-biblia › Fogalmak | Tananyag | covered in several places |  | kw 5/5; also strong in ir-kosztolanyi |
 | `IR-22-mufaj-1` | Műnemek és műfajok felismerése. | 19 | ir-poetika, sz-temakifejto-eletmu | ir-poetika › Fogalmak | Tananyag | covered in several places |  | kw 5/5; also strong in ir-antik-biblia, ir-hatarterulet, ir-masodik-felszazad, ir-romantika, sz-muertelmezo-epika, sz-temakifejto-motivum |
@@ -376,8 +376,8 @@ Columns: **Teaching place today** = lesson › section (› sub-section) that te
 | `VL-II-temakifejto` | Témakifejtő dolgozat vagy esszé írása irodalmi témakörben, irodalmi művekhez kötődően, 500–800 szóban. | 25 | sz-temakifejto-motivum, sz-temakifejto-eletmu | sz-temakifejto-motivum › Fogalmak | Tananyag | covered in several places |  | kw 4/4; also strong in ir-vorosmarty, sz-szovegalkotas-alapjai |
 | `VL-irasbeli-ertekeles` | Értékelés központi javítási-értékelési útmutató alapján: szövegértési-nyelvi 40, irodalmi 20, … | 25 | ny-helyesiras, sz-szovegalkotas-alapjai | sz-szovegalkotas-alapjai › Bevezetés | Lényeg | covered in several places |  | kw 5/5; also strong in sz-muertelmezo-lira, sz-temakifejto-motivum |
 | `VL-szobeli-altalanos` | A szóbeli egy nyelvi és egy irodalmi tétel feladatának megoldása és kifejtése; 20 nyelvi és 20 irodalmi … | 26 | sz-szobeli | sz-szobeli › Fogalmak concepts[0] „Tételsor, tételcím” + callout „Mi nyilvános előre?” (60 nap) | Kézikönyv › A vizsga (outside the lessons) | covered in several places | ✓ | Also #/vizsga (strategy.json › „A szóbeli vizsga”: „20 nyelvi és 20 irodalmi tétel”). |
-| `VL-szobeli-nyelv` | A nyelvi tételsorban az 1–7. témakörhöz legalább 2, a 8.-hoz 1 tétel tartozik, egy témakörben legfeljebb … | 26 | sz-szobeli | sz-szobeli › Fogalmak concepts[4] „Melléklet (felvezető dokumentum)” (the task starts from a document) | Kézikönyv › A vizsga (outside the lessons) | partial | ✓ | The tételsor distribution (1–7. témakör ≥ 2, 8. témakör 1, ≤ 4 per témakör) is in no lesson and not in strategy.json; only the Követelménytábla shows the row text. |
-| `VL-szobeli-irodalom` | Az irodalmi tételsor kötött eloszlású (10 kötelező szerző, 1 régi magyar, 2 választható 19–20. századi, 1 … | 27 | sz-szobeli | sz-szobeli › Fogalmak concepts[4] (felvezető dokumentum), concepts[9] (memoriter) | Kézikönyv › A vizsga (outside the lessons) | partial | ✓ | The fixed distribution (10 kötelező szerző, 1 régi magyar, 2 választható, 1 határon túli, 1 kortárs, 2 világirodalmi …) is in no lesson and not in strategy.json. |
+| `VL-szobeli-nyelv` | A nyelvi tételsorban az 1–7. témakörhöz legalább 2, a 8.-hoz 1 tétel tartozik, egy témakörben legfeljebb … | 26 | sz-szobeli | sz-szobeli › Fogalmak „A tételsor összetétele” | Tananyag | covered once | ✓ |  |
+| `VL-szobeli-irodalom` | Az irodalmi tételsor kötött eloszlású (10 kötelező szerző, 1 régi magyar, 2 választható 19–20. századi, 1 … | 27 | sz-szobeli | sz-szobeli › Fogalmak „A tételsor összetétele” | Tananyag | covered once | ✓ |  |
 | `VL-szobeli-ertekeles` | Szóbeli 50 pont: irodalom tartalmi minősége 25, nyelv tartalmi minősége 15, a két felelet nyelvi minősége … | 28 | sz-szobeli | sz-szobeli › Bevezetés | Lényeg | covered once |  | kw 4/4 |
 
 ## 4. Lesson section → rows
@@ -402,7 +402,6 @@ reqItems: `IR-1-ady`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -422,7 +421,6 @@ reqItems: `IR-6-antik-biblia`, `IR-6-alt`, `IR-22-motivum-2`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-6-antik-biblia` |
 | (not rendered today) | Tananyag (restore) or cut | `IR-6-antik-biblia`, `IR-22-motivum-2` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-6-antik-biblia` |
 | Önellenőrzés | Ellenőrizd magad | `IR-6-antik-biblia`, `IR-6-alt`, `IR-22-motivum-2` |
 
@@ -444,7 +442,6 @@ reqItems: `IR-1-arany`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -466,7 +463,6 @@ reqItems: `IR-1-babits`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -488,7 +484,6 @@ reqItems: `IR-3-berzsenyi`, `IR-3-kolcsey`, `IR-3-alt-1`, `IR-3-alt-2`, `IR-3-al
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -510,7 +505,6 @@ reqItems: `IR-2-csokonai`, `IR-2-alt-1`, `IR-2-alt-2`, `IR-2-alt-3`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-2-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -530,7 +524,6 @@ reqItems: `IR-7-katona`, `IR-7-madach`, `IR-7-orkeny`, `IR-7-20-magyar`, `IR-7-a
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | **no row** |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `IR-7-alt-1` |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | `IR-7-alt-1` |
 
@@ -550,7 +543,6 @@ reqItems: `IR-7-szophoklesz`, `IR-7-shakespeare`, `IR-7-moliere`, `IR-7-ibsen-cs
 | Gyakori hibák | Így csináld (woven into examples) | `IR-7-alt-1` |
 | Kapcsolódások és összevetés | Kapcsolódik | **no row** |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `IR-7-alt-1` |
 | Felidézés | Ellenőrizd magad | `IR-7-alt-1`, `IR-7-alt-2` |
 | Önellenőrzés | Ellenőrizd magad | `IR-7-alt-1`, `IR-7-alt-2` |
 
@@ -566,12 +558,11 @@ reqItems: `IR-4-aprily`, `IR-4-dsida`, `IR-4-gion`, `IR-4-kanyadi`, `IR-4-kovacs
 | A mű(vek) → work pages | Tananyag (work page) | `IR-4-aprily`, `IR-4-dsida`, `IR-4-gion`, `IR-4-kanyadi`, `IR-4-kovacs-vilmos`, `IR-4-remenyik`, `IR-4-suto`, `IR-4-tamasi`, `IR-4-wass`, `IR-4-alt-1`, `IR-4-alt-2`, `IR-4-alt-3` |
 | A versek szövege | Tananyag (work page) | `IR-4-alt-2`, `IR-4-alt-3` |
 | Fogalmak | Tananyag | **no row** |
-| Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `IR-4-alt-2`, `IR-4-alt-3` |
+| Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `IR-4-alt-2` |
 | Kidolgozott példák | Így csináld | `IR-4-alt-2` |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-4-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -588,7 +579,7 @@ reqItems: `IR-8-nepkolteszet`, `IR-8-adaptacio`, `IR-8-gyermek-ifjusagi`, `IR-8-
 | Fogalmak | Tananyag | `IR-8-nepkolteszet`, `IR-8-adaptacio`, `IR-8-gyermek-ifjusagi`, `IR-8-szorakoztato`, `IR-8-mufajok`, `IR-8-mitosz-kultusz`, `IR-8-regio-hagyomany` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `IR-8-nepkolteszet`, `IR-8-regio-hagyomany` |
 | Kidolgozott példák | Így csináld | `IR-8-adaptacio`, `IR-8-szorakoztato` |
-| Gyakori hibák | Így csináld (woven into examples) | `IR-8-nepkolteszet`, `IR-8-adaptacio`, `IR-8-szorakoztato`, `IR-8-regio-hagyomany` |
+| Gyakori hibák | Így csináld (woven into examples) | `IR-8-nepkolteszet`, `IR-8-szorakoztato`, `IR-8-regio-hagyomany` |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-8-nepkolteszet`, `IR-8-regio-szerzok` |
 | (not rendered today) | Tananyag (restore) or cut | `IR-8-nepkolteszet`, `IR-8-adaptacio`, `IR-8-gyermek-ifjusagi`, `IR-8-szorakoztato`, `IR-8-mufajok`, `IR-8-regio-hagyomany`, `IR-8-regio-szerzok` |
 | Felidézés | Ellenőrizd magad | `IR-8-nepkolteszet`, `IR-8-adaptacio`, `IR-8-gyermek-ifjusagi`, `IR-8-szorakoztato`, `IR-8-regio-hagyomany`, `IR-8-regio-szerzok` |
@@ -611,7 +602,6 @@ reqItems: `IR-1-herczeg`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -653,7 +643,6 @@ reqItems: `IR-1-jozsef-attila`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -663,7 +652,7 @@ reqItems: `IR-5-1`, `IR-5-2`, `IR-5-3`
 
 | Section today | §5.3 | Rows served |
 |---|---|---|
-| Bevezetés | Lényeg | `IR-5-1`, `IR-5-2`, `IR-5-3` |
+| Bevezetés | Lényeg | `IR-5-1`, `IR-5-2` |
 | Kor és irányzat | Tananyag | `IR-5-1` |
 | A szerző(k) | Tananyag | `IR-5-1` |
 | A mű(vek) → work pages | Tananyag (work page) | `IR-5-1`, `IR-5-3` |
@@ -673,7 +662,6 @@ reqItems: `IR-5-1`, `IR-5-2`, `IR-5-3`
 | Gyakori hibák | Így csináld (woven into examples) | `IR-5-1`, `IR-5-2` |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-5-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-5-1`, `IR-5-2`, `IR-5-3` |
 | Önellenőrzés | Ellenőrizd magad | `IR-5-1`, `IR-5-2`, `IR-5-3` |
 
@@ -695,7 +683,6 @@ reqItems: `IR-1-kosztolanyi`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-al
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -716,7 +703,6 @@ reqItems: `IR-3-szabo-lorinc`, `IR-3-illyes`, `IR-3-radnoti`, `IR-3-alt-1`, `IR-
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -736,7 +722,6 @@ reqItems: `IR-3-pilinszky`, `IR-3-weores`, `IR-3-nagy-laszlo`, `IR-3-orkeny`, `I
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `IR-3-bovitheto` |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -757,7 +742,6 @@ reqItems: `IR-1-mikszath`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -778,7 +762,6 @@ reqItems: `IR-3-juhasz`, `IR-3-toth-arpad`, `IR-3-karinthy`, `IR-22-irtort`, `IR
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -800,7 +783,6 @@ reqItems: `IR-1-petofi`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt-4`
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -810,7 +792,7 @@ reqItems: `IR-22-mufaj-1`, `IR-22-mufaj-2`, `IR-22-mufaj-3`, `VL-I-irodalmi`, `K
 
 | Section today | §5.3 | Rows served |
 |---|---|---|
-| Bevezetés | Lényeg | `K-4-1`, `IR-22-mufaj-1`, `IR-22-mufaj-2`, `IR-22-mufaj-3`, `VL-I-irodalmi` |
+| Bevezetés | Lényeg | `IR-22-mufaj-1`, `IR-22-mufaj-2`, `IR-22-mufaj-3`, `VL-I-irodalmi` |
 | Kor és irányzat | Tananyag | `IR-22-mufaj-1`, `IR-22-mufaj-2` |
 | A szerző(k) | Tananyag | `IR-2-zrinyi` |
 | A mű(vek) → work pages | Tananyag (work page) | `IR-2-zrinyi` |
@@ -820,7 +802,6 @@ reqItems: `IR-22-mufaj-1`, `IR-22-mufaj-2`, `IR-22-mufaj-3`, `VL-I-irodalmi`, `K
 | Gyakori hibák | Így csináld (woven into examples) | `IR-22-mufaj-2` |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-22-mufaj-1` |
 | (not rendered today) | Tananyag (restore) or cut | `K-4-1`, `IR-22-mufaj-3`, `VL-I-irodalmi` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-22-mufaj-1`, `IR-22-mufaj-2` |
 | Önellenőrzés | Ellenőrizd magad | `K-4-1`, `IR-22-mufaj-1`, `IR-22-mufaj-2`, `IR-22-mufaj-3` |
 
@@ -840,7 +821,6 @@ reqItems: `IR-3-moricz`, `IR-3-krudy`, `IR-3-marai`, `IR-3-alt-1`, `IR-3-alt-2`,
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -857,7 +837,7 @@ reqItems: `IR-6-realizmus`, `IR-6-alt`, `IR-3-gardonyi`, `IR-22-korszak`, `IR-3-
 | Fogalmak | Tananyag | `IR-6-realizmus` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `IR-3-alt-2`, `IR-6-realizmus` |
 | Kidolgozott példák | Így csináld | `IR-3-alt-2`, `IR-6-realizmus` |
-| Gyakori hibák | Így csináld (woven into examples) | `IR-6-realizmus` |
+| Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-3-alt-1`, `IR-6-realizmus` |
 | (not rendered today) | Tananyag (restore) or cut | `IR-6-realizmus` |
 | Felidézés | Ellenőrizd magad | `IR-6-realizmus` |
@@ -896,10 +876,9 @@ reqItems: `IR-6-romantika`, `IR-6-alt`, `IR-22-korszak`, `IR-22-irtort`
 | Fogalmak | Tananyag | `IR-6-romantika` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `IR-22-korszak`, `IR-22-irtort` |
 | Kidolgozott példák | Így csináld | `IR-6-romantika` |
-| Gyakori hibák | Így csináld (woven into examples) | `IR-6-romantika`, `IR-6-alt` |
+| Gyakori hibák | Így csináld (woven into examples) | `IR-6-alt` |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-6-romantika`, `IR-22-korszak` |
 | (not rendered today) | Tananyag (restore) or cut | `IR-6-romantika` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `IR-6-romantika` |
 | Felidézés | Ellenőrizd magad | `IR-6-romantika` |
 | Önellenőrzés | Ellenőrizd magad | `IR-6-romantika`, `IR-6-alt` |
 
@@ -938,7 +917,6 @@ reqItems: `IR-6-modernseg`, `IR-6-20-szazad`, `IR-6-alt`, `IR-22-korszak`
 | Gyakori hibák | Így csináld (woven into examples) | `IR-6-modernseg`, `IR-6-20-szazad` |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-6-20-szazad` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-6-modernseg`, `IR-6-20-szazad` |
 | Önellenőrzés | Ellenőrizd magad | `IR-6-modernseg`, `IR-6-20-szazad`, `IR-6-alt` |
 
@@ -960,7 +938,6 @@ reqItems: `IR-1-vorosmarty`, `IR-1-alt-1`, `IR-1-alt-2`, `IR-1-alt-3`, `IR-1-alt
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Kapcsolódások és összevetés | Kapcsolódik | `IR-1-alt-1` |
 | (not rendered today) | Tananyag (restore) or cut | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | **no row** |
 
@@ -976,7 +953,6 @@ reqItems: `NY-4-3`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-4-3` |
 | Kidolgozott példák | Így csináld | `NY-4-3` |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `NY-4-3` |
 | Önellenőrzés | Ellenőrizd magad | `NY-4-3` |
 
@@ -992,7 +968,6 @@ reqItems: `NY-8-1`, `NY-8-2`, `NY-8-3`, `NY-8-4`, `NY-8-5`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-8-1`, `NY-8-2`, `NY-8-5` |
 | Kidolgozott példák | Így csináld | `NY-8-1`, `NY-8-2`, `NY-8-5` |
 | Gyakori hibák | Így csináld (woven into examples) | `NY-8-1`, `NY-8-3`, `NY-8-4` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `NY-8-5` |
 | Felidézés | Ellenőrizd magad | `NY-8-1`, `NY-8-2`, `NY-8-3`, `NY-8-5` |
 | Önellenőrzés | Ellenőrizd magad | `NY-8-1`, `NY-8-2`, `NY-8-3`, `NY-8-4`, `NY-8-5` |
 
@@ -1038,7 +1013,6 @@ reqItems: `NY-1-1`, `NY-1-2`, `NY-1-3`, `NY-1-4`, `NY-1-5`, `NY-1-6`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-1-1`, `NY-1-3`, `NY-1-6` |
 | Kidolgozott példák | Így csináld | `NY-1-1`, `NY-1-2`, `NY-1-6` |
 | Gyakori hibák | Így csináld (woven into examples) | `NY-1-1`, `NY-1-4` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `NY-1-1` |
 | Felidézés | Ellenőrizd magad | `NY-1-1`, `NY-1-2`, `NY-1-3`, `NY-1-6` |
 | Önellenőrzés | Ellenőrizd magad | `NY-1-1`, `NY-1-2`, `NY-1-3`, `NY-1-4`, `NY-1-6` |
 
@@ -1054,7 +1028,6 @@ reqItems: `NY-4-4`, `NY-4-5`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-4-4`, `NY-4-5` |
 | Kidolgozott példák | Így csináld | `NY-4-4`, `NY-4-5` |
 | Gyakori hibák | Így csináld (woven into examples) | `NY-4-4` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `NY-4-4`, `NY-4-5` |
 | Önellenőrzés | Ellenőrizd magad | `NY-4-4`, `NY-4-5` |
 
@@ -1085,7 +1058,6 @@ reqItems: `NY-2-1`, `NY-2-2`, `NY-2-3`, `NY-2-4`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-2-1`, `NY-2-4` |
 | Kidolgozott példák | Így csináld | `NY-2-3`, `NY-2-4` |
 | Gyakori hibák | Így csináld (woven into examples) | `NY-2-2`, `NY-2-3` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `NY-2-2` |
 | Felidézés | Ellenőrizd magad | `NY-2-2`, `NY-2-3` |
 | Önellenőrzés | Ellenőrizd magad | `NY-2-1`, `NY-2-2`, `NY-2-3`, `NY-2-4` |
 
@@ -1100,7 +1072,7 @@ reqItems: `NY-6-1`, `NY-6-2`, `K-3-1`, `K-3-2`
 | Fogalmak | Tananyag | `K-3-1`, `K-3-2`, `NY-6-1`, `NY-6-2` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `K-3-1`, `NY-6-2` |
 | Kidolgozott példák | Így csináld | `K-3-2`, `NY-6-1`, `NY-6-2` |
-| Gyakori hibák | Így csináld (woven into examples) | `K-3-1`, `NY-6-2` |
+| Gyakori hibák | Így csináld (woven into examples) | **no row** |
 | Felidézés | Ellenőrizd magad | `NY-6-1`, `NY-6-2` |
 | Önellenőrzés | Ellenőrizd magad | `K-3-1`, `K-3-2`, `NY-6-1`, `NY-6-2` |
 
@@ -1131,7 +1103,6 @@ reqItems: `NY-7-3`
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-7-3` |
 | Kidolgozott példák | Így csináld | `NY-7-3` |
 | Gyakori hibák | Így csináld (woven into examples) | `NY-7-3` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `NY-7-3` |
 | Önellenőrzés | Ellenőrizd magad | `NY-7-3` |
 
@@ -1143,11 +1114,10 @@ reqItems: `NY-5-1`, `NY-5-2`, `NY-5-3`, `NY-5-4`, `NY-5-5`, `NY-5-6`, `K-2-5`
 |---|---|---|
 | Bevezetés | Lényeg | `K-2-5`, `NY-5-1`, `NY-5-2`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
 | A tananyag | Tananyag | `NY-5-1`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
-| Fogalmak | Tananyag | `K-2-5`, `NY-1-4`, `NY-5-1`, `NY-5-2`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
+| Fogalmak | Tananyag | `K-2-5`, `NY-5-1`, `NY-5-2`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `NY-5-1`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
 | Kidolgozott példák | Így csináld | `NY-5-1`, `NY-5-3`, `NY-5-5` |
 | Gyakori hibák | Így csináld (woven into examples) | `K-2-5`, `NY-5-1`, `NY-5-3` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | `NY-5-2`, `NY-5-5` |
 | Felidézés | Ellenőrizd magad | `NY-5-1`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
 | Önellenőrzés | Ellenőrizd magad | `K-2-5`, `NY-5-1`, `NY-5-2`, `NY-5-3`, `NY-5-5`, `NY-5-6` |
 
@@ -1163,7 +1133,6 @@ reqItems: `VL-II-muertelmezo`, `K-2-4`, `K-1-5`
 | Kidolgozott példák | Így csináld | `VL-II-muertelmezo` |
 | Mintadolgozatok | Így csináld | `VL-II-muertelmezo` |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | `VL-II-muertelmezo` |
 
@@ -1180,38 +1149,36 @@ reqItems: `VL-II-muertelmezo`, `K-2-4`, `K-1-4`, `IR-22-mufaj-3`
 | Kidolgozott példák | Így csináld | `IR-22-mufaj-3`, `VL-II-muertelmezo` |
 | Mintadolgozatok | Így csináld | `K-2-4`, `IR-22-mufaj-3`, `VL-II-muertelmezo` |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-22-mufaj-3` |
 | Önellenőrzés | Ellenőrizd magad | `IR-22-mufaj-3`, `VL-II-muertelmezo` |
 
 ### `sz-szobeli` — A szóbeli vizsga: tételkifejtés és felelettechnika
 
-reqItems: `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles`, `IR-1-alt-3`
+reqItems: `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles`, `IR-1-alt-3`, `K-4-1`, `IR-1-alt-4`, `IR-3-alt-3`, `IR-4-alt-3`, `IR-7-alt-3`
 
 | Section today | §5.3 | Rows served |
 |---|---|---|
 | Bevezetés | Lényeg | `K-3-1`, `VL-szobeli-altalanos`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
-| Fogalmak | Tananyag | `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
-| Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom` |
+| Fogalmak | Tananyag | `K-3-1`, `K-3-2`, `K-4-1`, `K-4-2`, `IR-7-alt-3`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
+| Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `K-3-1`, `K-3-2`, `K-4-1`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom` |
 | Kidolgozott példák | Így csináld | `K-3-1`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom` |
 | Mintadolgozatok | Így csináld | `K-3-1` |
-| Gyakori hibák | Így csináld (woven into examples) | `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv` |
+| Gyakori hibák | Így csináld (woven into examples) | `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos` |
 | Felidézés | Ellenőrizd magad | `K-3-1`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
-| Önellenőrzés | Ellenőrizd magad | `K-3-1`, `K-3-2`, `K-4-2`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
+| Önellenőrzés | Ellenőrizd magad | `K-3-1`, `K-3-2`, `K-4-2`, `IR-7-alt-3`, `VL-szobeli-altalanos`, `VL-szobeli-nyelv`, `VL-szobeli-irodalom`, `VL-szobeli-ertekeles` |
 
 ### `sz-szovegalkotas-alapjai` — A szövegalkotás alapjai és az értékelési szempontok
 
-reqItems: `K-2-1`, `K-2-2`, `K-2-3`, `K-2-6`, `K-4-1`, `VL-II-valasztas`, `VL-irasbeli-ertekeles`
+reqItems: `K-2-1`, `K-2-2`, `K-2-3`, `K-2-6`, `K-4-1`, `VL-II-valasztas`, `VL-irasbeli-ertekeles`, `K-2-4`
 
 | Section today | §5.3 | Rows served |
 |---|---|---|
 | Bevezetés | Lényeg | `K-2-2`, `VL-II-valasztas`, `VL-irasbeli-ertekeles` |
-| Fogalmak | Tananyag | `K-2-1`, `K-2-2`, `K-2-3`, `K-2-6`, `VL-II-valasztas`, `VL-irasbeli-ertekeles` |
+| Fogalmak | Tananyag | `K-2-1`, `K-2-2`, `K-2-3`, `K-2-4`, `K-2-6`, `VL-II-valasztas`, `VL-irasbeli-ertekeles` |
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `K-2-2`, `VL-II-valasztas` |
 | Kidolgozott példák | Így csináld | `VL-II-valasztas` |
 | Mintadolgozatok | Így csináld | `VL-II-valasztas` |
 | Gyakori hibák | Így csináld (woven into examples) | `K-2-6` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `K-2-2`, `VL-II-valasztas`, `VL-irasbeli-ertekeles` |
 | Önellenőrzés | Ellenőrizd magad | `K-2-1`, `K-2-2`, `K-2-3`, `K-2-6`, `VL-II-valasztas`, `VL-irasbeli-ertekeles` |
 
@@ -1226,7 +1193,6 @@ reqItems: `K-1-1`, `K-1-2`, `K-1-3`, `K-1-4`, `NY-5-4`, `VL-reszek`, `VL-segedes
 | Hogyan dolgozz vele / Elemzés lépésről lépésre | Így csináld | `K-1-1`, `K-1-2`, `K-1-3`, `K-1-4`, `NY-5-4` |
 | Kidolgozott példák | Így csináld | **no row** |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `K-1-1`, `VL-segedeszkoz`, `VL-I-szovegertes` |
 | Önellenőrzés | Ellenőrizd magad | `K-1-3`, `K-1-4`, `NY-5-4`, `VL-segedeszkoz`, `VL-I-szovegertes` |
 
@@ -1242,7 +1208,6 @@ reqItems: `VL-II-temakifejto`, `K-1-5`, `IR-1-alt-1`, `IR-22-mufaj-1`
 | Kidolgozott példák | Így csináld | **no row** |
 | Mintadolgozatok | Így csináld | `K-1-5` |
 | Gyakori hibák | Így csináld (woven into examples) | **no row** |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | **no row** |
 | Önellenőrzés | Ellenőrizd magad | `IR-22-mufaj-1`, `VL-II-temakifejto` |
 
@@ -1258,30 +1223,21 @@ reqItems: `VL-II-temakifejto`, `IR-22-motivum-1`, `IR-22-motivum-2`, `K-2-3`
 | Kidolgozott példák | Így csináld | `IR-22-motivum-1`, `IR-22-motivum-2` |
 | Mintadolgozatok | Így csináld | `K-2-3`, `IR-22-motivum-1`, `IR-22-motivum-2`, `VL-II-temakifejto` |
 | Gyakori hibák | Így csináld (woven into examples) | `IR-22-motivum-1` |
-| Összefoglalás | Ellenőrizd magad (merge) / cut | **no row** |
 | Felidézés | Ellenőrizd magad | `IR-22-motivum-1`, `IR-22-motivum-2`, `VL-II-temakifejto` |
 | Önellenőrzés | Ellenőrizd magad | `IR-22-motivum-1`, `IR-22-motivum-2`, `VL-II-temakifejto` |
 
 ## 5. Summary
 
-- **Coverage:** 145 of 159 rows covered (91.2 %): covered (template section, per author) 7, covered in several places 30, covered once 108, partial 14.
-- **Partial or missing (14):** `K-1-5` (partial), `K-2-1` (partial), `K-2-4` (partial), `K-2-5` (partial), `K-4-1` (partial), `K-4-2` (partial), `NY-1-4` (partial), `IR-1-alt-3` (partial), `IR-1-alt-4` (partial), `IR-3-alt-3` (partial), `IR-4-alt-3` (partial), `IR-7-alt-3` (partial), `VL-szobeli-nyelv` (partial), `VL-szobeli-irodalom` (partial)
-- **Taught in several places (30):** `K-1-4`, `K-2-2`, `K-2-3`, `K-2-6`, `K-3-1`, `K-3-2`, `NY-4-2`, `IR-1-arany`, `IR-1-jokai`, `IR-1-petofi`, `IR-1-vorosmarty`, `IR-2-zrinyi`, `IR-3-orkeny`, `IR-4-suto`, `IR-6-alt`, `IR-7-szophoklesz`, `IR-7-alt-1`, `IR-7-alt-2`, `IR-22-motivum-2`, `IR-22-mufaj-1`, `IR-22-mufaj-3`, `IR-22-korszak`, `IR-22-irtort`, `VL-reszek`, `VL-segedeszkoz`, `VL-II-valasztas`, `VL-II-muertelmezo`, `VL-II-temakifejto`, `VL-irasbeli-ertekeles`, `VL-szobeli-altalanos`
+- **Coverage:** 159 of 159 rows covered (100.0 %): covered (template section, per author) 7, covered in several places 36, covered once 116.
+- **Partial or missing (0):** —
+- **Taught in several places (36):** `K-1-4`, `K-1-5`, `K-2-2`, `K-2-3`, `K-2-6`, `K-3-1`, `K-3-2`, `NY-4-2`, `IR-1-arany`, `IR-1-jokai`, `IR-1-petofi`, `IR-1-vorosmarty`, `IR-1-alt-3`, `IR-1-alt-4`, `IR-2-zrinyi`, `IR-3-orkeny`, `IR-3-alt-3`, `IR-4-suto`, `IR-4-alt-3`, `IR-6-alt`, `IR-7-szophoklesz`, `IR-7-alt-1`, `IR-7-alt-2`, `IR-7-alt-3`, `IR-22-motivum-2`, `IR-22-mufaj-1`, `IR-22-mufaj-3`, `IR-22-korszak`, `IR-22-irtort`, `VL-reszek`, `VL-segedeszkoz`, `VL-II-valasztas`, `VL-II-muertelmezo`, `VL-II-temakifejto`, `VL-irasbeli-ertekeles`, `VL-szobeli-altalanos`
 - **Same work listed in more than one lesson (10):** `arany-janos--toldi` → ir-arany, ir-romantika; `jokai-mor--az-arany-ember` → ir-jokai, ir-romantika; `karoli-gaspar--vizsolyi-biblia` → ir-antik-biblia, ir-regi-magyar; `orkeny-istvan--egyperces-novellak` → ir-drama-magyar, ir-masodik-felszazad; `petofi-sandor--janos-vitez` → ir-petofi, ir-romantika; `szophoklesz--antigone` → ir-antik-biblia, ir-drama-vilag; `vorosmarty-mihaly--csongor-es-tunde` → ir-romantika, ir-vorosmarty; `vorosmarty-mihaly--szozat` → ir-romantika, ir-vorosmarty; `vorosmarty-mihaly--zalan-futasa` → ir-romantika, ir-vorosmarty; `zrinyi-miklos--szigeti-veszedelem` → ir-poetika, ir-regi-magyar
 - **Teaching sections that serve no row of their lesson (45):** ir-ady › Fogalmak, ir-ady › (not rendered today), ir-arany › Fogalmak, ir-arany › (not rendered today), ir-babits › Fogalmak, ir-babits › (not rendered today), ir-berzsenyi-kolcsey › Fogalmak, ir-berzsenyi-kolcsey › (not rendered today), ir-csokonai › Fogalmak, ir-csokonai › (not rendered today), ir-drama-magyar › Kapcsolódások és összevetés, ir-drama-magyar › (not rendered today), ir-drama-vilag › Kapcsolódások és összevetés, ir-drama-vilag › (not rendered today), ir-hataron-tul › Fogalmak, ir-hataron-tul › (not rendered today), ir-herczeg › Fogalmak, ir-herczeg › (not rendered today), ir-jokai › Fogalmak, ir-jokai › (not rendered today), ir-jozsef-attila › Fogalmak, ir-jozsef-attila › (not rendered today), ir-kortars › (not rendered today), ir-kosztolanyi › Fogalmak, ir-kosztolanyi › (not rendered today), ir-lira-20 › Fogalmak, ir-lira-20 › (not rendered today), ir-masodik-felszazad › Fogalmak, ir-masodik-felszazad › (not rendered today), ir-mikszath › Fogalmak, ir-mikszath › (not rendered today), ir-nyugat › Fogalmak, ir-nyugat › (not rendered today), ir-petofi › Fogalmak, ir-petofi › (not rendered today), ir-proza-20 › Fogalmak, ir-proza-20 › (not rendered today), ir-vilag-kozepkor-felvilagosodas › Kapcsolódások és összevetés, ir-vilag-modern › (not rendered today), ir-vorosmarty › Fogalmak, ir-vorosmarty › (not rendered today), sz-szovegertes › Kidolgozott példák, sz-temakifejto-eletmu › Bevezetés, sz-temakifejto-eletmu › Fogalmak, sz-temakifejto-eletmu › Kidolgozott példák
-- **Practice/repeat sections that match no row (91)** (cut or merge into „Ellenőrizd magad”): ir-ady › Gyakori hibák, ir-ady › Összefoglalás, ir-ady › Felidézés, ir-ady › Önellenőrzés, ir-antik-biblia › Gyakori hibák, ir-antik-biblia › Összefoglalás, ir-arany › Gyakori hibák, ir-arany › Összefoglalás, ir-arany › Felidézés, ir-arany › Önellenőrzés, ir-babits › Gyakori hibák, ir-babits › Összefoglalás, ir-babits › Felidézés, ir-babits › Önellenőrzés, ir-berzsenyi-kolcsey › Gyakori hibák, ir-berzsenyi-kolcsey › Összefoglalás, ir-berzsenyi-kolcsey › Felidézés, ir-berzsenyi-kolcsey › Önellenőrzés, ir-csokonai › Gyakori hibák, ir-csokonai › Összefoglalás, ir-csokonai › Felidézés, ir-csokonai › Önellenőrzés, ir-drama-magyar › Gyakori hibák, ir-drama-magyar › Felidézés, ir-hataron-tul › Gyakori hibák, ir-hataron-tul › Összefoglalás, ir-hataron-tul › Felidézés, ir-hataron-tul › Önellenőrzés, ir-herczeg › Gyakori hibák, ir-herczeg › Összefoglalás, ir-herczeg › Felidézés, ir-herczeg › Önellenőrzés, ir-jokai › Gyakori hibák, ir-jokai › Felidézés, ir-jokai › Önellenőrzés, ir-jozsef-attila › Gyakori hibák, ir-jozsef-attila › Összefoglalás, ir-jozsef-attila › Felidézés, ir-jozsef-attila › Önellenőrzés, ir-kortars › Összefoglalás, ir-kosztolanyi › Gyakori hibák, ir-kosztolanyi › Összefoglalás, ir-kosztolanyi › Felidézés, ir-kosztolanyi › Önellenőrzés, ir-lira-20 › Gyakori hibák, ir-lira-20 › Összefoglalás, ir-lira-20 › Felidézés, ir-lira-20 › Önellenőrzés, ir-masodik-felszazad › Gyakori hibák, ir-masodik-felszazad › Felidézés, ir-masodik-felszazad › Önellenőrzés, ir-mikszath › Gyakori hibák, ir-mikszath › Összefoglalás, ir-mikszath › Felidézés, ir-mikszath › Önellenőrzés, ir-nyugat › Gyakori hibák, ir-nyugat › Összefoglalás, ir-nyugat › Felidézés, ir-nyugat › Önellenőrzés, ir-petofi › Gyakori hibák, ir-petofi › Összefoglalás, ir-petofi › Felidézés, ir-petofi › Önellenőrzés, ir-poetika › Összefoglalás, ir-proza-20 › Gyakori hibák, ir-proza-20 › Összefoglalás, ir-proza-20 › Felidézés, ir-proza-20 › Önellenőrzés, ir-vilag-modern › Összefoglalás, ir-vorosmarty › Gyakori hibák, ir-vorosmarty › Összefoglalás, ir-vorosmarty › Felidézés, ir-vorosmarty › Önellenőrzés, ny-alaktan-szofajok › Gyakori hibák, ny-alaktan-szofajok › Összefoglalás, ny-helyesiras › Gyakori hibák, ny-mondattan › Összefoglalás, ny-stiluseszkozok › Összefoglalás, sz-muertelmezo-epika › Gyakori hibák, sz-muertelmezo-epika › Összefoglalás, sz-muertelmezo-epika › Felidézés, sz-muertelmezo-lira › A versek szövege, sz-muertelmezo-lira › Gyakori hibák, sz-muertelmezo-lira › Összefoglalás, sz-szovegalkotas-alapjai › Összefoglalás, sz-szovegertes › Gyakori hibák, sz-szovegertes › Összefoglalás, sz-temakifejto-eletmu › Gyakori hibák, sz-temakifejto-eletmu › Összefoglalás, sz-temakifejto-eletmu › Felidézés, sz-temakifejto-motivum › Összefoglalás
+- **Practice/repeat sections that match no row (65)** (cut or merge into „Ellenőrizd magad”): ir-ady › Gyakori hibák, ir-ady › Felidézés, ir-ady › Önellenőrzés, ir-antik-biblia › Gyakori hibák, ir-arany › Gyakori hibák, ir-arany › Felidézés, ir-arany › Önellenőrzés, ir-babits › Gyakori hibák, ir-babits › Felidézés, ir-babits › Önellenőrzés, ir-berzsenyi-kolcsey › Gyakori hibák, ir-berzsenyi-kolcsey › Felidézés, ir-berzsenyi-kolcsey › Önellenőrzés, ir-csokonai › Gyakori hibák, ir-csokonai › Felidézés, ir-csokonai › Önellenőrzés, ir-drama-magyar › Gyakori hibák, ir-drama-magyar › Felidézés, ir-hataron-tul › Gyakori hibák, ir-hataron-tul › Felidézés, ir-hataron-tul › Önellenőrzés, ir-herczeg › Gyakori hibák, ir-herczeg › Felidézés, ir-herczeg › Önellenőrzés, ir-jokai › Gyakori hibák, ir-jokai › Felidézés, ir-jokai › Önellenőrzés, ir-jozsef-attila › Gyakori hibák, ir-jozsef-attila › Felidézés, ir-jozsef-attila › Önellenőrzés, ir-kosztolanyi › Gyakori hibák, ir-kosztolanyi › Felidézés, ir-kosztolanyi › Önellenőrzés, ir-lira-20 › Gyakori hibák, ir-lira-20 › Felidézés, ir-lira-20 › Önellenőrzés, ir-masodik-felszazad › Gyakori hibák, ir-masodik-felszazad › Felidézés, ir-masodik-felszazad › Önellenőrzés, ir-mikszath › Gyakori hibák, ir-mikszath › Felidézés, ir-mikszath › Önellenőrzés, ir-nyugat › Gyakori hibák, ir-nyugat › Felidézés, ir-nyugat › Önellenőrzés, ir-petofi › Gyakori hibák, ir-petofi › Felidézés, ir-petofi › Önellenőrzés, ir-proza-20 › Gyakori hibák, ir-proza-20 › Felidézés, ir-proza-20 › Önellenőrzés, ir-realizmus › Gyakori hibák, ir-vorosmarty › Gyakori hibák, ir-vorosmarty › Felidézés, ir-vorosmarty › Önellenőrzés, ny-alaktan-szofajok › Gyakori hibák, ny-helyesiras › Gyakori hibák, ny-retorika › Gyakori hibák, sz-muertelmezo-epika › Gyakori hibák, sz-muertelmezo-epika › Felidézés, sz-muertelmezo-lira › A versek szövege, sz-muertelmezo-lira › Gyakori hibák, sz-szovegertes › Gyakori hibák, sz-temakifejto-eletmu › Gyakori hibák, sz-temakifejto-eletmu › Felidézés
 
 **What the numbers mean (hand-checked findings):**
 
-1. **Coverage is 91 %. No row is missing; 14 are partial.** The partial rows fall into four groups.
-   - **A) Kompetenciák as writing skills that nothing teaches:**
-     - *tájékoztató* texts (`K-2-1`);
-     - writing about film, music, art or architecture (`K-2-4`);
-     - *hozzászólás* and *pályázat* (`K-2-5`);
-     - the scope of the fogalom list, „Kerettantervek 5–12.”, which 0 lessons mention (`K-4-2`).
-   - **„Művekről szóló olvasatok, vélemények megértése”** (`IR-1-alt-4`, `IR-3-alt-3`, `IR-4-alt-3`, `IR-7-alt-3`). Only ir-kortars teaches it (Módszer step 8).
-   - **Memoriter rows:** prose, drama and határon túli lessons have no memoriter callout.
-   - **The szóbeli tételsor distribution rules** (`VL-szobeli-nyelv`, `VL-szobeli-irodalom`). Only the Követelménytábla shows them.
+1. **Coverage is 100 %.** The 14 rows that were partial before phase 5 are now taught: seven new or longer concepts in sz-szobeli, sz-szovegalkotas-alapjai, sz-muertelmezo-epika, ny-szoveg and ny-kommunikacio.
 2. **Duplication** comes in three kinds.
    - **(a) By design**, one place per sub-type: lírai/epikai műértelmezés, világ/magyar dráma, one period per lesson for `IR-22-korszak`. Keep these and link them.
    - **(b) Exam rules (`VL-…`)** taught both on `#/vizsga` (data/strategy.json) and in the sz- lessons' Bevezetés. The redesign should keep one Kézikönyv › A vizsga page and have lessons link to it.

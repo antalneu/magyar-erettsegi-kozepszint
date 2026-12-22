@@ -134,7 +134,8 @@ window.LESSONS.push(
     ["Megoldóképlet", R`$$x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$`],
     ["Gyöktényezős alak", R`Ha $x_1,x_2$ a gyökök: $ax^2+bx+c=a(x-x_1)(x-x_2)$.`],
     ["Viète-formulák (emelt)", R`$x_1+x_2=-\dfrac ba$, $\quad x_1x_2=\dfrac ca$.`],
-    ["Teljes négyzetté alakítás", R`$x^2+px+q=\left(x+\frac p2\right)^2-\frac{p^2}4+q$. Így a csúcspont is leolvasható.`]
+    ["Teljes négyzetté alakítás", R`$x^2+px+q=\left(x+\frac p2\right)^2-\frac{p^2}4+q$. Így a csúcspont is leolvasható.`],
+    ["Másodfokú egyenletrendszer (emelt)", R`Az egyik (általában az elsőfokú) egyenletből kifejezed az egyik ismeretlent, és behelyettesíted a másikba. Így egyismeretlenes másodfokú egyenletet kapsz.`]
   ],
   method: "",
   examples: [
@@ -200,7 +201,8 @@ window.LESSONS.push(
   concepts: [
     ["Új ismeretlen bevezetése", R`Ha az egyenletben egy kifejezés és a négyzete szerepel ($x^4$ és $x^2$; $(x^2+x)^2$ és $x^2+x$), legyen $t$ az a kifejezés – másodfokú egyenletet kapsz $t$-re. A végén vissza kell helyettesítened!`],
     ["Négyzetgyökös egyenlet", R`A gyököt elkülönítve négyzetre emelsz. Feltételek: a gyök alatt $\ge0$, és a gyökkel egyenlő oldal is $\ge0$ (mert a négyzetgyök nemnegatív). Négyzetre emelés következmény-átalakítás → ellenőrizni kell.`],
-    ["Abszolútértékes egyenlet", R`Az abszolútérték definíciója szerint esetekre bontasz aszerint, hogy a belső kifejezés nemnegatív vagy negatív. Minden esetben a kapott megoldásnak az adott esethez tartozó tartományba kell esnie.`]
+    ["Abszolútértékes egyenlet", R`Az abszolútérték definíciója szerint esetekre bontasz aszerint, hogy a belső kifejezés nemnegatív vagy negatív. Minden esetben a kapott megoldásnak az adott esethez tartozó tartományba kell esnie.`],
+    ["Másodfokúra visszavezethető egyenletrendszer (emelt)", R`Ha a két egyenletben $x$ és $y$ szerepe felcserélhető, legyen az új ismeretlen $s=x+y$ és $p=xy$ (ekkor $x^2+y^2=s^2-2p$). Ha $s$ és $p$ megvan, $x$ és $y$ a $t^2-st+p=0$ egyenlet két gyöke.`]
   ],
   method: "",
   examples: [

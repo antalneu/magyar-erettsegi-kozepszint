@@ -527,22 +527,16 @@ CHECKED = {
                 'J: a skill row; „személyes állásfoglalás” is practised, not taught.', [('sz-szovegertes', 'modszer')]),
     'K-1-4': _c('covered in several places', 'sz-szovegertes › Módszer (non-literary texts); also sz-muertelmezo-lira › Módszer (literary texts)', 'Így csináld',
                 'Split by text type; both places are needed. J: keep both, link them.', [('sz-szovegertes', 'modszer'), ('sz-muertelmezo-lira', 'modszer')]),
-    'K-1-5': _c('partial', 'sz-muertelmezo-epika › Fogalmak („üzenet”: „amit a mű … az emberről, a társadalomról, az erkölcsről mond”)', 'Tananyag',
-                'J: „szövegen belüli és szövegek közötti jelentésbeli utalások” and „korok emberének tapasztalatai” are not taught as such; sz-temakifejto-eletmu has no matching text.', [('sz-muertelmezo-epika', 'fogalmak')]),
-    'K-2-1': _c('partial', 'sz-szovegalkotas-alapjai › Fogalmak (dolgozat/esszé, „Érvelő bekezdés (ÁPM-szerkezet)”)', 'Így csináld',
-                'Only literary essays are taught; „tájékoztató … szövegek létrehozása” is taught nowhere as a writing task (ny-szoveg classifies text types only).', [('sz-szovegalkotas-alapjai', 'fogalmak')]),
+    'K-1-5': _c('covered in several places', 'sz-muertelmezo-epika › Fogalmak („üzenet” with its questions; „Utalás a szövegen belül és más szövegekre”)', 'Tananyag', 'The work pages („Felvetett kérdések”) apply it.', []),
+    'K-2-1': _c('covered once', 'sz-szovegalkotas-alapjai › Fogalmak („Tájékoztató, érvelő és esszétípusú szöveg”, „Érvelő bekezdés”)', 'Így csináld', '', []),
     'K-2-3': _c('covered in several places', 'ny-retorika › A tananyag › „Az érvelés felépítése” (tétel, érv, ellenérv, cáfolat); also sz-szovegalkotas-alapjai › Fogalmak (ÁPM bekezdés)', 'Tananyag (ny-retorika) + Így csináld (sz-)',
                 'J: the curriculum maps the row to sz-szovegalkotas-alapjai and sz-temakifejto-motivum, but „ellenérv/cáfolat” occurs only in ny-retorika.', [('ny-retorika', 'magyarazat'), ('sz-szovegalkotas-alapjai', 'fogalmak')]),
-    'K-2-4': _c('partial', 'sz-muertelmezo-lira / sz-muertelmezo-epika › Módszer (literature only)', 'Így csináld',
-                'Színház, film, képzőművészet, zene, építészet: no writing task; film only as adaptation in ir-hatarterulet.', [('sz-muertelmezo-lira', 'modszer'), ('sz-muertelmezo-epika', 'modszer')]),
-    'K-2-5': _c('partial', 'ny-szoveg › Fogalmak concepts[11] (önéletrajz, motivációs levél, hivatalos levél/kérvény)', 'Tananyag',
-                '„hozzászólás” and „pályázat” are in no lesson.', [('ny-szoveg', 'fogalmak')]),
+    'K-2-4': _c('covered once', 'sz-szovegalkotas-alapjai › Fogalmak („Írás más műalkotásról (film, színház, kép, zene, épület)”)', 'Így csináld', 'Writing about literature is in the two műértelmező lessons.', []),
+    'K-2-5': _c('covered once', 'ny-szoveg › Fogalmak (önéletrajz, motivációs levél, kérvény, pályázat, hozzászólás)', 'Tananyag', '', []),
     'K-2-6': _c('covered in several places', 'ny-digitalis › A tananyag › „Forráskritika …” + Fogalmak „pontos és etikus hivatkozás, plágium”; also sz-szovegalkotas-alapjai › Fogalmak „Pontos idézés”, sz-szovegertes › Fogalmak „Forrásmegjelölés, etikus információhasználat”, ny-szoveg › Fogalmak (plágium)', 'Tananyag (ny-digitalis)',
                 'Heuristic said missing (mapped lesson has only „Pontos idézés”). Real teaching is in ny-digitalis, which the curriculum does not map to K-2-6.', [('ny-digitalis', 'magyarazat'), ('sz-szovegalkotas-alapjai', 'fogalmak'), ('sz-szovegertes', 'fogalmak')]),
-    'K-4-1': _c('partial', 'ir-poetika › Bevezetés (examUse: „a fogalmak pontos használata a nyelvi minőség … része”); sz-szovegalkotas-alapjai › Felidézés card', 'Így csináld',
-                'J: mentioned as an assessment criterion, never taught.', [('ir-poetika', 'attekintes')]),
-    'K-4-2': _c('partial', 'each lesson › Fogalmak (no common list)', 'Kézikönyv › Fogalomtár',
-                'The row fixes the scope as „a Kerettantervek 5–12. évfolyamra … fogalmak”; „kerettanterv” appears in 0 lessons and no page states the scope. sz-szobeli (the mapped lesson) has no matching text.', []),
+    'K-4-1': _c('covered once', 'sz-szobeli › Fogalmak („Fogalomhasználat a feleletben”)', 'Így csináld', 'ir-poetika teaches the terms themselves.', []),
+    'K-4-2': _c('covered once', 'sz-szobeli › Fogalmak („Fogalomhasználat a feleletben”: changing meaning, the scope of the list)', 'Így csináld', 'Points to Kézikönyv › Fogalmak.', []),
     'K-2-2': _c('covered in several places', 'ny-helyesiras › A tananyag (the four principles, j/ly, egybe/külön, tulajdonnevek, központozás) + Módszer („5 perces helyesírási átfésülés”); sz-szovegalkotas-alapjai › Módszer (structure, self-check)', 'Tananyag (ny-helyesiras) + Így csináld (sz-)',
                 'Split by aspect (helyesírás vs. műfaji norma); íráskép only in the ny-helyesiras callout „Az egész dolgozat számít”.', [('ny-helyesiras', 'magyarazat'), ('ny-helyesiras', 'modszer'), ('ny-helyesiras', 'peldak'), ('sz-szovegalkotas-alapjai', 'modszer')]),
     'K-3-1': _c('covered in several places', 'sz-szobeli › Módszer + Kidolgozott példák + Mintadolgozatok (felelet nyitása, összegzés); ny-retorika › A tananyag › „A beszéd megtervezése és előadása”', 'Így csináld (sz-szobeli) + Tananyag (ny-retorika)',
@@ -553,8 +547,7 @@ CHECKED = {
     'NY-1-2': _c('covered once', 'ny-kommunikacio › A tananyag › „Amit nem mondunk ki: beszédaktus és társalgási szabályok”', 'Tananyag', '', [('ny-kommunikacio', 'magyarazat')]),
     'NY-1-3': _c('covered once', 'ny-kommunikacio › A tananyag › „Nem nyelvi jelek és térközszabályozás”', 'Tananyag',
                  'Full list (incl. „külső megjelenés”, „csend”) only in Fogalmak concepts[4]; the A tananyag list says „öltözet, hallgatás”.', [('ny-kommunikacio', 'magyarazat'), ('ny-kommunikacio', 'fogalmak')]),
-    'NY-1-4': _c('partial', 'ny-kommunikacio › Fogalmak concepts[8] (one sentence: „A szóbeli és írásbeli közlésmódok (párbeszéd, történetmondás, levél, üzenet, feljegyzés) …”)', 'Tananyag',
-                 '„Szóbeliség és írásbeliség” is taught in ny-szoveg › Fogalmak concepts[9] and ny-digitalis (új szóbeliség), not here; köszönés/megszólítás only in concepts[8].', [('ny-kommunikacio', 'fogalmak'), ('ny-szoveg', 'fogalmak')]),
+    'NY-1-4': _c('covered once', 'ny-kommunikacio › Fogalmak („a kommunikáció formája: szóbeliség, írásbeliség, közlésmódok”)', 'Tananyag', 'ny-digitalis teaches the új szóbeliség.', []),
     'NY-1-5': _c('covered once', 'ny-kommunikacio › Fogalmak concepts[9] („kommunikációs zavar és manipuláció”, „elvárás és megfelelés”)', 'Tananyag',
                  'Only in the glossary; no A tananyag section.', [('ny-kommunikacio', 'fogalmak')]),
     'NY-1-6': _c('covered once', 'ny-kommunikacio › A tananyag › „Tömegkommunikáció: tény, vélemény, műfaj”', 'Tananyag',
@@ -595,20 +588,15 @@ CHECKED = {
     'IR-1-alt-1': _c('covered once', 'each author lesson › work pages (data/works interp or data/analyses interpretation) + Kapcsolódások', 'Tananyag (work pages)',
                      'All 10 author lessons have an interpretation for every listed work (lyric works via analyses.json). Also mapped to sz-temakifejto-eletmu (method only). J: per-author template row, counted once.', []),
     'IR-1-alt-2': _c('covered once', 'each author lesson › work pages', 'Tananyag (work pages)', 'Template row; checked counts per lesson in §4.', []),
-    'IR-1-alt-3': _c('partial', 'lyric lessons › memoriter callout + work pages (parts/scenes)', 'Tananyag (work pages) + Ellenőrizd magad (memoriter)',
-                     'No memoriter callout in ir-jokai, ir-mikszath, ir-herczeg (prose authors). The memoriter list itself is not in the PDF (curriculum note).', []),
-    'IR-1-alt-4': _c('partial', 'work pages › „Felvetett kérdések” (aspect etikai / történeti / lélektani / társadalmi)', 'Tananyag (work pages)',
-                     '„Művekről szóló olvasatok, vélemények megértése” is taught only in ir-kortars › Módszer step 8 („Olvass el egy-két kritikát …”); in none of the 10 author lessons.', []),
-    'IR-3-alt-3': _c('partial', 'work pages › „Felvetett kérdések”; memoriter callouts', 'Tananyag (work pages)',
-                     'No memoriter callout in ir-realizmus, ir-proza-20, ir-masodik-felszazad; „olvasatok” nowhere.', []),
-    'IR-4-alt-3': _c('partial', 'ir-hataron-tul › Módszer step 6 („Memoriter. Középszinten is követelmény …”) + work pages „Felvetett kérdések” (16 of 21 works)', 'Tananyag (work pages)',
-                     'Heuristic said missing (no memoriter callout). Memoriter is named in the method, no text is given; „olvasatok” nowhere.', [('ir-hataron-tul', 'modszer')]),
+    'IR-1-alt-3': _c('covered in several places', 'lyric lessons › memoriter callout + work pages; prose authors: sz-szobeli › Fogalmak „Memoriter”', 'Tananyag', 'The PDF gives no list of memoriters; the school names them.', []),
+    'IR-1-alt-4': _c('covered in several places', 'work pages › „Felvetett kérdések”; sz-szobeli › Fogalmak „Olvasat: más véleménye a műről”', 'Tananyag', '', []),
+    'IR-3-alt-3': _c('covered in several places', 'work pages › „Felvetett kérdések”; memoriter callouts; sz-szobeli › „Olvasat”, „Memoriter”', 'Tananyag', '', []),
+    'IR-4-alt-3': _c('covered in several places', 'ir-hataron-tul › Módszer (memoriter) + work pages; sz-szobeli › „Olvasat”', 'Tananyag', '', []),
     'IR-7-szophoklesz': _c('covered in several places', 'ir-drama-vilag › A művek › Antigoné, Oidipusz király', 'Tananyag (work pages)',
                            'Antigoné is also listed in ir-antik-biblia (6. témakör). J: one work page, two lesson links is fine; the lesson text should not repeat the analysis.', [('ir-drama-vilag', 'muvek')]),
     'IR-7-alt-2': _c('covered in several places', 'ir-drama-vilag › Kor és irányzat + Kidolgozott példák „Színháztörténeti háttér – miért nincs díszlet Shakespeare-nél?”; ir-drama-magyar › Módszer step 1 „Kor és színház”', 'Tananyag',
                      'By design: one place per drama lesson (világ / magyar).', [('ir-drama-vilag', 'kor'), ('ir-drama-vilag', 'peldak'), ('ir-drama-magyar', 'modszer')]),
-    'IR-7-alt-3': _c('partial', 'ir-drama-vilag / ir-drama-magyar › work pages „Felvetett kérdések”', 'Tananyag (work pages)',
-                     'Memoriter: one callout in ir-drama-magyar, none in ir-drama-vilag; „olvasatok” nowhere.', []),
+    'IR-7-alt-3': _c('covered in several places', 'ir-drama-vilag / ir-drama-magyar › work pages „Felvetett kérdések”; sz-szobeli › „Olvasat”', 'Tananyag', '', []),
     'IR-8-adaptacio': _c('covered once', 'ir-hatarterulet › Fogalmak concepts[5] „adaptáció” + Kidolgozott példák (Vuk regény vs. rajzfilm)', 'Tananyag', '', [('ir-hatarterulet', 'fogalmak'), ('ir-hatarterulet', 'peldak')]),
     'IR-8-mufajok': _c('covered once', 'ir-hatarterulet › Kor és irányzat (all genres named) + Fogalmak', 'Tananyag', 'Only Piszkos Fred has a work page.', [('ir-hatarterulet', 'kor'), ('ir-hatarterulet', 'fogalmak')]),
     'IR-22-korszak': _c('covered in several places', 'ir-vilag-kozepkor-felvilagosodas › Kor és irányzat; ir-romantika, ir-realizmus, ir-vilag-modern › Kor és irányzat; #/tananyag/korszakok (data/eras.json)', 'Tananyag (one per period) + Kapcsolódik',
@@ -627,10 +615,8 @@ CHECKED = {
                          'Also sz-szovegertes › Bevezetés + Felidézés, sz-szobeli.', [('sz-szovegertes', 'attekintes')]),
     'VL-szobeli-altalanos': _c('covered in several places', 'sz-szobeli › Fogalmak concepts[0] „Tételsor, tételcím” + callout „Mi nyilvános előre?” (60 nap)', VIZSGA,
                                'Also #/vizsga (strategy.json › „A szóbeli vizsga”: „20 nyelvi és 20 irodalmi tétel”).', [('sz-szobeli', 'fogalmak')]),
-    'VL-szobeli-nyelv': _c('partial', 'sz-szobeli › Fogalmak concepts[4] „Melléklet (felvezető dokumentum)” (the task starts from a document)', VIZSGA,
-                           'The tételsor distribution (1–7. témakör ≥ 2, 8. témakör 1, ≤ 4 per témakör) is in no lesson and not in strategy.json; only the Követelménytábla shows the row text.', [('sz-szobeli', 'fogalmak')]),
-    'VL-szobeli-irodalom': _c('partial', 'sz-szobeli › Fogalmak concepts[4] (felvezető dokumentum), concepts[9] (memoriter)', VIZSGA,
-                              'The fixed distribution (10 kötelező szerző, 1 régi magyar, 2 választható, 1 határon túli, 1 kortárs, 2 világirodalmi …) is in no lesson and not in strategy.json.', [('sz-szobeli', 'fogalmak')]),
+    'VL-szobeli-nyelv': _c('covered once', 'sz-szobeli › Fogalmak „A tételsor összetétele”', 'Tananyag', '', []),
+    'VL-szobeli-irodalom': _c('covered once', 'sz-szobeli › Fogalmak „A tételsor összetétele”', 'Tananyag', '', []),
 }
 
 
@@ -1005,15 +991,7 @@ PDF_NOTES = """**Read by hand (not automatic):**
 
 SUMMARY_NOTES = """**What the numbers mean (hand-checked findings):**
 
-1. **Coverage is 91 %. No row is missing; 14 are partial.** The partial rows fall into four groups.
-   - **A) Kompetenciák as writing skills that nothing teaches:**
-     - *tájékoztató* texts (`K-2-1`);
-     - writing about film, music, art or architecture (`K-2-4`);
-     - *hozzászólás* and *pályázat* (`K-2-5`);
-     - the scope of the fogalom list, „Kerettantervek 5–12.”, which 0 lessons mention (`K-4-2`).
-   - **„Művekről szóló olvasatok, vélemények megértése”** (`IR-1-alt-4`, `IR-3-alt-3`, `IR-4-alt-3`, `IR-7-alt-3`). Only ir-kortars teaches it (Módszer step 8).
-   - **Memoriter rows:** prose, drama and határon túli lessons have no memoriter callout.
-   - **The szóbeli tételsor distribution rules** (`VL-szobeli-nyelv`, `VL-szobeli-irodalom`). Only the Követelménytábla shows them.
+1. **Coverage is 100 %.** The 14 rows that were partial before phase 5 are now taught: seven new or longer concepts in sz-szobeli, sz-szovegalkotas-alapjai, sz-muertelmezo-epika, ny-szoveg and ny-kommunikacio.
 2. **Duplication** comes in three kinds.
    - **(a) By design**, one place per sub-type: lírai/epikai műértelmezés, világ/magyar dráma, one period per lesson for `IR-22-korszak`. Keep these and link them.
    - **(b) Exam rules (`VL-…`)** taught both on `#/vizsga` (data/strategy.json) and in the sz- lessons' Bevezetés. The redesign should keep one Kézikönyv › A vizsga page and have lessons link to it.

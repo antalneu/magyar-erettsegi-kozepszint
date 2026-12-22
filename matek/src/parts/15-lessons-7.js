@@ -59,7 +59,8 @@ window.LESSONS.push(
     ["Szórás", R`$\sigma=\sqrt{\dfrac{(x_1-\bar x)^2+\dots+(x_n-\bar x)^2}n}$ – az átlagtól való eltérések négyzetes közepe.`],
     ["Súlyozott átlag (emelt)", R`$\bar x=\dfrac{w_1x_1+\dots+w_kx_k}{w_1+\dots+w_k}$, ahol $w_i$ a súlyok (pl. gyakoriságok, kreditek).`],
     ["Átlagos abszolút eltérés (emelt)", R`Az adatok egy középértéktől mért eltérései abszolútértékének átlaga: $\dfrac{|x_1-c|+\dots+|x_n-c|}n$, ahol $c$ általában az átlag (a mediántól mérve a lehető legkisebb értéket kapjuk). Mindig a feladat szövege szerint számolj.`],
-    ["Középérték választása (emelt)", R`Kiugró értékek (pl. fizetések) esetén a medián jobban jellemzi a „tipikus” adatot, mint az átlag. Kategóriaadatoknál (pl. kedvenc szín) csak a módusz értelmes.`]
+    ["Középérték választása (emelt)", R`Kiugró értékek (pl. fizetések) esetén a medián jobban jellemzi a „tipikus” adatot, mint az átlag. Kategóriaadatoknál (pl. kedvenc szín) csak a módusz értelmes.`],
+    ["Adathalmazok összehasonlítása, következtetés", R`Két adathalmazt egy középértékkel és egy szóródási mutatóval együtt hasonlíts össze: az egyik azt mutatja, hol van a közepük, a másik azt, mennyire egységesek.`]
   ],
   method: "",
   examples: [

@@ -76,7 +76,8 @@ window.LESSONS.push(
     ["Legnagyobb közös osztó, legkisebb közös többszörös", R`$(a;b)$: a közös prímtényezők a <em>kisebbik</em> kitevőn. $[a;b]$: az összes előforduló prímtényező a <em>nagyobbik</em> kitevőn. Mindig igaz: $(a;b)\cdot[a;b]=a\cdot b$.`],
     ["Relatív prímek", R`$a$ és $b$ relatív prímek, ha $(a;b)=1$. Pl. $8$ és $15$. Ha $a\mid n$ és $b\mid n$ és relatív prímek, akkor $ab\mid n$.`],
     ["Oszthatósági szabályok", R`2, 5, 10: az utolsó jegy alapján. 4: az utolsó két jegyből álló szám osztható 4-gyel. 8: az utolsó három jegyből álló szám osztható 8-cal. $10^k$: az utolsó $k$ jegy 0. 3, 9: a számjegyösszeg osztható 3-mal, 9-cel. 6: osztható 2-vel és 3-mal.`],
-    ["Pozitív osztók száma (emelt)", R`Ha $n=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r}$, akkor a pozitív osztók száma $d(n)=(\alpha_1+1)(\alpha_2+1)\cdots(\alpha_r+1)$, mert minden prím kitevője $0$-tól $\alpha_i$-ig választható.`]
+    ["Pozitív osztók száma (emelt)", R`Ha $n=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r}$, akkor a pozitív osztók száma $d(n)=(\alpha_1+1)(\alpha_2+1)\cdots(\alpha_r+1)$, mert minden prím kitevője $0$-tól $\alpha_i$-ig választható.`],
+    ["Végtelen sok prímszám van (emelt)", R`Nincs legnagyobb prímszám: akármilyen véges listát írsz fel a prímekből, van olyan prím, amelyik kimaradt belőle.`]
   ],
   method: "",
   examples: [

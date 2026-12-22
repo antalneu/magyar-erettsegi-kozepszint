@@ -569,7 +569,8 @@
     "K-2-6",
     "K-4-1",
     "VL-II-valasztas",
-    "VL-irasbeli-ertekeles"
+    "VL-irasbeli-ertekeles",
+    "K-2-4"
    ],
    "summary": "A II. feladatlap közös alapjai: feladatválasztás, anyaggyűjtés, vázlat, szerkezet, idézés, terjedelem (500–800 szó), valamint a 30+10 pontos értékelés és a helyesírási-íráskép levonások."
   },
@@ -1090,7 +1091,12 @@
     "VL-szobeli-nyelv",
     "VL-szobeli-irodalom",
     "VL-szobeli-ertekeles",
-    "IR-1-alt-3"
+    "IR-1-alt-3",
+    "K-4-1",
+    "IR-1-alt-4",
+    "IR-3-alt-3",
+    "IR-4-alt-3",
+    "IR-7-alt-3"
    ],
    "summary": "A 15 perces szóbeli felépítése: felkészülés a tétellappal, a nyelvi és az irodalmi felelet szerkezete, memoriterek, nyelvi minőség és a 25+15+10 pontos értékelés."
   }
@@ -1188,7 +1194,8 @@
    "pdfPage": 2,
    "lessons": [
     "sz-muertelmezo-lira",
-    "sz-muertelmezo-epika"
+    "sz-muertelmezo-epika",
+    "sz-szovegalkotas-alapjai"
    ]
   },
   {
@@ -1241,7 +1248,8 @@
    "pdfPage": 2,
    "lessons": [
     "ir-poetika",
-    "sz-szovegalkotas-alapjai"
+    "sz-szovegalkotas-alapjai",
+    "sz-szobeli"
    ]
   },
   {
@@ -1801,7 +1809,8 @@
     "ir-babits",
     "ir-kosztolanyi",
     "ir-herczeg",
-    "ir-jozsef-attila"
+    "ir-jozsef-attila",
+    "sz-szobeli"
    ]
   },
   {
@@ -2149,7 +2158,8 @@
     "ir-nyugat",
     "ir-proza-20",
     "ir-lira-20",
-    "ir-masodik-felszazad"
+    "ir-masodik-felszazad",
+    "sz-szobeli"
    ]
   },
   {
@@ -2279,7 +2289,8 @@
    "text": "Memoriterek szöveghű és kifejező előadása; művekről szóló olvasatok megértése; a művek etikai, történeti, lélektani vagy társadalmi kérdései.",
    "pdfPage": 15,
    "lessons": [
-    "ir-hataron-tul"
+    "ir-hataron-tul",
+    "sz-szobeli"
    ]
   },
   {
@@ -2485,7 +2496,8 @@
    "pdfPage": 18,
    "lessons": [
     "ir-drama-vilag",
-    "ir-drama-magyar"
+    "ir-drama-magyar",
+    "sz-szobeli"
    ]
   },
   {

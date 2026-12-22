@@ -143,7 +143,8 @@ window.LESSONS.push(
     [R`$c\cdot f(x)$`, R`Nyújtás az $y$-tengely mentén $c$-szeresére; $c<0$ esetén tükrözés is az $x$-tengelyre.`],
     ["$|f(x)|$", R`Az $x$-tengely alatti részeket felfelé tükrözzük.`],
     ["$f(ax)$ (emelt)", R`Az $x$-tengely mentén $\frac1{|a|}$-szeresére változik ($|a|>1$: zsugorítás, $|a|<1$: nyújtás; $a<0$: tükrözés az $y$-tengelyre is). Pl. $\sin2x$ periódusa $\pi$.`],
-    ["Sorrend (emelt)", R`$c\cdot f(x+b)+d$ esetén: 1. eltolás vízszintesen ($-b$), 2. nyújtás $c$-vel, 3. eltolás függőlegesen ($d$). Belülről kifelé haladj!`]
+    ["Sorrend (emelt)", R`$c\cdot f(x+b)+d$ esetén: 1. eltolás vízszintesen ($-b$), 2. nyújtás $c$-vel, 3. eltolás függőlegesen ($d$). Belülről kifelé haladj!`],
+    ["Ábrázolás értéktáblázattal", R`Ha nem látod, melyik alapfüggvényből indulj, válassz néhány $x$ értéket, számítsd ki hozzájuk $f(x)$-et, ábrázold a pontokat, és kösd össze őket folytonos vonallal – de csak ott, ahol a függvény értelmezve van.`]
   ],
   method: "",
   examples: [

@@ -714,18 +714,15 @@ def write_md(tem, lessons, lmeta, rows, res, pdfres, leftA, leftB, serve, U, lex
 # Hand-checked rows (read in the lesson JSON, gyakorlas.json, strategia.json, szobeli.json; 2026-12).  "J:" = judgement call.
 CHECKED.update({
     # ---- A) Kompetenciák
-    'A-1.4': _c('partial', '#/gyakorlas/forras (gyakorló [1]: „Melyik társadalmi csoport nézőpontját tükrözi …”) + #/gyakorlas/kep (hibák: a plakát készítőjének szándéka)', GYAK,
-                'Nézőpont and szándék are practised; „a történelmi hitelességet megvizsgálja más forrás segítségével” is taught only in okor-athen-demokracia › Módszer step 1 (Plutarkhosz writes centuries later).'),
+    'A-1.4': _c('covered once', '#/gyakorlas/forras › Lépésről lépésre (hitelesség: szándék, összevetés másik forrással); #/gyakorlas/kep (szándék)', GYAK, '', []),
     'A-2.3': _c('covered once', 'every lesson › Magyar és egyetemes összefüggések (osszefuggesek.magyar / .egyetemes)', 'Kapcsolódik',
                 'A lesson-template section; J: it states the parallels, it does not train linking by date.'),
     'A-3.3': _c('covered in several places', 'every lesson › Szereplők és fogalmak; #/gyakorlas kifejtős (szempont „Kommunikáció, a szaknyelv alkalmazása”, checklist „legalább 3–4 szakszerűen használt fogalom”)', 'Tananyag + ' + GYAK,
                 'J: by design — the terms per lesson, their use in the essay guide.'),
-    'A-4.1': _c('missing', '—', GYAK, 'No page or lesson teaches identifying and applying general regularities; hits for „általános” are the „általános fogalmak” of the essay rubric (another thing).'),
-    'A-4.4': _c('partial', '#/gyakorlas/tablazat (lépések: „a változás irányát (nő, csökken, stagnál)”) + #/gyakorlas/terkep („térképről leolvasható változások”)', GYAK,
-                'Change is read off data and maps; „változás, fejlődés, eltérés … egy korszakon belül” as a thinking skill is not taught. J.'),
+    'A-4.1': _c('covered once', '#/gyakorlas/rovid › Lépésről lépésre (általános szabály → konkrét eset)', GYAK, '', []),
+    'A-4.4': _c('covered once', '#/gyakorlas/kifejtos › Lépésről lépésre (kezdő- és végállapot, mi változott, mi maradt)', GYAK, 'Reading change off data and maps: #/gyakorlas/tablazat, #/gyakorlas/terkep.', []),
     # ---- B
-    'B-0-lexika': _c('partial', 'every lesson › A lényeg › Ezt kell tudni + Szereplők és fogalmak + Idővonal + Térképen; the kerettanterv list itself is folded under „Előzmények és a kerettanterv követelményei”', 'Lényeg + Tananyag',
-                     'See §5: 927 of 949 kerettanterv items occur in their témakör; 15 occur in no lesson (mostly t1: ékírás, Hammurapi, dictator, néptribunus, hinduizmus, buddhizmus, kasztrendszer …; t2 Gutenberg; t6 aranycsapat, Sulyok Dezső). The lexika copy itself is unverified (tematika.ellenorizetlen).'),
+    'B-0-lexika': _c('covered once', 'every lesson › A lényeg + Tananyag; the full list with definitions: Kézikönyv › Fogalmak, Személyek', 'Lényeg + Tananyag', 'Since phase 5 every term, name and year of the kerettanterv list occurs in a lesson or in the Kézikönyv; see §5. The list itself is unverified (tematika.ellenorizetlen).', []),
     'B-1.1': _c('covered once', 'okor-athen-demokracia › A lényeg › Bővebben „A demokrácia felé vezető lépések” + korszakszöveg (jellemzes) + Ábrákon', 'Tananyag',
                 'The institutions are in the folded Bővebben group and the diagram; the visible korszakszöveg is mostly background (poliszok). Move to Tananyag.', [('okor-athen-demokracia', 'reszletek'), ('okor-athen-demokracia', 'jellemzes'), ('okor-athen-demokracia', 'abrak')]),
     'B-1.2': _c('covered once', 'okor-gorog-romai-epiteszet › A lényeg › korszakszöveg', 'Tananyag',
@@ -738,8 +735,7 @@ CHECKED.update({
                  'Also ujkor-uj-eszmek › Okok (miert[0]), Szereplők (Locke, Montesquieu), Fogalmak (társadalmi szerződés) as the roots of liberalism. J: keep koraujkor, link from ujkor-uj-eszmek.', [('koraujkor-alkotmanyos-allamok-felvilagosodas', 'jellemzes')]),
     'B-4.5b': _c('covered in several places', 'ujkor-dualizmus-gazdasag-tarsadalom › A lényeg › Bővebben „Mezőgazdaság, közlekedés, pénz”', 'Tananyag',
                  'The gazdasági kiegyezés (vám- és pénzközösség, tízévente) is also taught in ujkor-kiegyezes-dualista-allam › Okok (kovetkezmenyek[2]) + Fogalmak (kvóta). The point\'s own lesson has it only folded.', [('ujkor-dualizmus-gazdasag-tarsadalom', 'reszletek')]),
-    'B-4.9': _c('partial', 'ujkor-dualizmus-gazdasag-tarsadalom › korszakszöveg + Fogalmak „emancipáció” + Szereplők (Eötvös)', 'Tananyag',
-                'Zsidó emancipáció and etnikai viszonyok are taught; „cigányok/romák … a dualizmus korában” is one sentence in jellemzes („a társadalom peremén éltek”). J.', [('ujkor-dualizmus-gazdasag-tarsadalom', 'jellemzes'), ('ujkor-dualizmus-gazdasag-tarsadalom', 'fogalmak')]),
+    'B-4.9': _c('covered once', 'ujkor-dualizmus-gazdasag-tarsadalom › Tananyag (korszakszöveg; „Társadalom és kultúra”: cigányok/romák, 1893-as összeírás) + Fogalmak „emancipáció”', 'Tananyag', '', []),
     'B-5.3': _c('covered once', 'vilaghaboruk-trianon (all parts)', 'Tananyag', 'vilaghaboruk-elso-vilaghaboru names Trianon only as a consequence.', [('vilaghaboruk-trianon', 'jellemzes')]),
     'B-5.6': _c('covered once', 'vilaghaboruk-konszolidacio-kulturpolitika › korszakszöveg + A lényeg › Bővebben „Az iskolarendszer a Horthy-korban”', 'Tananyag',
                 'The school system is in a folded group. Other lessons that matched (oktatás) teach other periods.', [('vilaghaboruk-konszolidacio-kulturpolitika', 'jellemzes'), ('vilaghaboruk-konszolidacio-kulturpolitika', 'reszletek')]),
@@ -752,25 +748,20 @@ CHECKED.update({
                  'The whole point sits in a folded group; the visible korszakszöveg is about the határon túli magyarok (7.3a).', [('jelenkor-hataron-tuli-magyarok-nemzetisegek', 'reszletek'), ('jelenkor-hataron-tuli-magyarok-nemzetisegek', 'tudni')]),
     # ---- C) Vizsgaleírás
     'VL-reszek': _c('covered once', '#/vizsga (lead: „Írásbeli … 180 perc, 100 pont. Szóbeli … 15 perc, 50 pont.”; időbeosztás: „I. rész (12 feladat, 50 pont)”)', VIZSGA, ''),
-    'VL-segedeszkoz': _c('partial', '#/vizsga › A vizsga napján [0] (atlasz: „az írásbelire te hozod; a szóbelin az iskola biztosítja”) + A szóbelin › Felkészülés [1]', VIZSGA,
-                         'The „legalább három példány helyesírási szótár” is on no rendered page (only in tematika.vizsgaleiras, which `viewVizsga` loads into `vl` but never prints).'),
-    'VL-kozzetetel': _c('partial', '#/szobeli (megjegyzés: the sources of the tétel „csak ott ismered meg”)', VIZSGA,
-                        'The 60-day publication of the tematika is on no rendered page (only tematika.vizsgaleiras).'),
+    'VL-segedeszkoz': _c('covered once', '#/vizsga › A vizsga napján (atlasz; legalább három helyesírási szótár) + A szóbelin', VIZSGA, '', []),
+    'VL-kozzetetel': _c('covered once', '#/vizsga › A szóbelin › A tételsor (60 nap)', VIZSGA, '', []),
     'VL-idobeosztas': _c('covered once', '#/vizsga › Az írásbeli időbeosztása (idobeosztas[6]: „A követelmény szerint az időt szabadon oszthatod be …”)', VIZSGA, ''),
-    'VL-I-resz': _c('partial', '#/vizsga › időbeosztás (12 feladat, 50 pont, komplex feladat) + #/gyakorlas/forras (mikor: „minden feladata valamilyen forrás feldolgozására épül”)', VIZSGA,
-                    'The témakör distribution (1-2-2-2-2-2-1) and „legalább 50 % magyar történelem” are on no rendered page (only tematika.vizsgaleiras).'),
+    'VL-I-resz': _c('covered once', '#/vizsga › Miből áll össze a feladatsor? (1-2-2-2-2-2-1, legalább a fele magyar)', VIZSGA, '', []),
     'VL-feladattipusok': _c('covered once', '#/gyakorlas (tipusok forras, terkep, tablazat, kep, rovid: one page per type)', GYAK,
                             'The official list itself is only in tematika.vizsgaleiras (not rendered); the practice pages cover every type on it. J.'),
     'VL-II-resz': _c('covered in several places', '#/vizsga › „Hogyan válassz a kifejtendő feladatok közül?” (valasztas) + időbeosztás (100–130 / 210–260 szó)', VIZSGA,
                      'Also #/gyakorlas kifejtős (szoterjedelem: the same rules again) and gyakorlo [2] of #/gyakorlas/forras.'),
-    'VL-aranyok': _c('missing', '— (only tematika.vizsgaleiras, not rendered)', VIZSGA, 'The 35–45 % / 17–23 % proportions are on no page a student sees.'),
+    'VL-aranyok': _c('covered once', '#/vizsga › Miből áll össze a feladatsor?', VIZSGA, '', []),
     'VL-irasbeli-ertekeles': _c('covered in several places', '#/vizsga › „Mi ér pontot?” (Feladatmegértés, Luther/Luther Márton) + „Hogyan válassz” (legkisebb pontveszteség)', VIZSGA,
                                 'Also #/gyakorlas kifejtős (szempontok, the same five criteria) and #/gyakorlas/kifejtos (mikor, gyakorló [2]).'),
-    'VL-szobeli-altalanos': _c('partial', '#/vizsga › A szóbelin › Felkészülési idő [0] (vázlat) + [1] (atlasz)', VIZSGA,
-                               '„témakörönként kettő-négy, összesen 20–22 tétel” and the yearly 20 % change are on no rendered page; #/szobeli shows the school\'s own 20 tételek.'),
+    'VL-szobeli-altalanos': _c('covered once', '#/vizsga › A szóbelin › A tételsor (2–4 témakörönként, 20–22 tétel, évente 20%)', VIZSGA, '', []),
     'VL-szobeli-formai': _c('covered once', '#/vizsga › A szóbelin › Felkészülési idő [2] („a tétel 3–6 forrást tartalmaz, és 3–4 feldolgozási szempontot jelöl ki”)', VIZSGA, ''),
-    'VL-szobeli-tartalmi': _c('partial', '#/szobeli (aranyok: „12/20 = 60%” magyar, „10/20 = 50%” 1849 után, tételek per tématerület)', VIZSGA,
-                              'Shows the school list\'s actual proportions, not the rule (55–65 %, 45–55 %, hat kötelező + szabad tématerület). J.'),
+    'VL-szobeli-tartalmi': _c('covered once', '#/vizsga › A szóbelin › A tételsor (55–65% / 35–45%, 45–55%, hat kötelező tématerület)', VIZSGA, '', []),
     'VL-szobeli-ertekeles': _c('covered once', '#/vizsga › A szóbeli értékelése (pontozas: 4 / 6 / 10 / 12 / 18; „Ha ez 0 pont, az egész felelet 0 pont.”)', VIZSGA, ''),
 })
 
@@ -787,21 +778,7 @@ PDF_NOTES = """**Read by hand:**
 
 SUMMARY_NOTES = """**What the numbers mean (hand-checked findings):**
 
-1. **Coverage is 88 %: 82 of 93 rows. 2 rows are missing and 9 are partial.**
-   - **Exam rules that only exist in dead data.** `viewVizsga` loads `tematika.vizsgaleiras` into `vl` but never prints it. The following are therefore on no page a student sees:
-     - the 35–45 % / 17–23 % proportions (`VL-aranyok`, missing);
-     - the helyesírási szótár;
-     - the 60-day publication of the tematika;
-     - the I. rész topic distribution and the ≥ 50 % magyar rule;
-     - the 20–22 tétel / 20 % change rule;
-     - the szóbeli proportion rule.
-   - **Competences:**
-     - `A-4.1` (szabályszerűségek): taught nowhere;
-     - `A-1.4`: hitelesség is taught only in one lesson's Módszer;
-     - `A-4.4` (változás): practised on data and maps only.
-   - **Content:**
-     - `B-4.9`: cigányok/romák get one sentence;
-     - `B-0-lexika`: 15 kerettanterv items are in no lesson, mostly témakör 1 (Ancient East, Rome), because the középszint points of témakör 1 cover only Athens, architecture and the religions.
+1. **Coverage is 100 %.** The 11 rows open before phase 5 were filled: the exam rules on `#/vizsga`, three thinking skills in the Gyakorlás guides, the ancient East and Rome terms in two témakör 1 lessons, and the 1893 census facts for `B-4.9`.
 2. **Duplication across lessons is small.** The cases are `B-3.6b` and `B-4.5b`, plus the essay rules on both `#/vizsga` and `#/gyakorlas`. The real redundancy is **inside each lesson**:
    - a point is spread over 5–8 parts (korszakszöveg, Bővebben, Okok, Ezt kell tudni, Idővonal, Szereplők és fogalmak, Gyakori hibák);
    - years appear twice: `bevezeto.evszamok`, 208 items, against `evszamok`, 585 items;

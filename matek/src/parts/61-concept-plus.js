@@ -284,7 +284,8 @@ window.CONCEPT_PLUS = {
 "Műveleti azonosságok": {
 "p": "$25\\cdot37\\cdot4=(25\\cdot4)\\cdot37=3700$; $98\\cdot7=(100-2)\\cdot7=686$.",
 "j": [
-"A kivonás és az osztás nem felcserélhető és nem csoportosítható: $8-(3-1)\\ne(8-3)-1$."
+"A kivonás és az osztás nem felcserélhető és nem csoportosítható: $8-(3-1)\\ne(8-3)-1$.",
+"Számológéppel: a gép tartja a műveleti sorrendet, ezért a tört számlálóját és nevezőjét tedd zárójelbe. $\\frac{12+18}{4+6}$ helyesen $(12+18):(4+6)=3$; zárójel nélkül a gép $12+\\frac{18}4+6=22{,}5$-öt számol. Előre becsüld meg, nagyjából mennyi jön ki."
 ]
 },
 "Egyenes arányosság": {
@@ -360,6 +361,10 @@ window.CONCEPT_PLUS = {
 "j": [
 "Egy szám osztóinak száma pontosan akkor páratlan, ha négyzetszám: az osztók párba állíthatók ($d\\leftrightarrow\\frac nd$), és csak $\\sqrt n$-nek nincs párja."
 ]
+},
+"Végtelen sok prímszám van (emelt)": {
+"m": "Bizonyítás (indirekt): tegyük fel, hogy csak véges sok prím van: $p_1,p_2,\\dots,p_n$. Legyen $N=p_1p_2\\cdots p_n+1$. Mivel $N>1$, van prímosztója. A felsorolt prímek mindegyikével osztva viszont $N$ maradéka $1$, tehát egyik sem osztója. Így $N$ prímosztója nincs a listán – ez ellentmondás.",
+"p": "Az $N$ maga nem feltétlenül prím: $2\\cdot3\\cdot5\\cdot7\\cdot11\\cdot13+1=30\\,031=59\\cdot509$, de az $59$ és az $509$ valóban új prím."
 }
 },
 "szamrendszerek": {
@@ -624,6 +629,12 @@ window.CONCEPT_PLUS = {
 "j": [
 "Ha $x^2$ együtthatója nem $1$, előbb emeld ki: $2x^2+8x+1=2(x^2+4x)+1=2(x+2)^2-7$."
 ]
+},
+"Másodfokú egyenletrendszer (emelt)": {
+"p": "$x^2+y=7$ és $y-x=1$: a másodikból $y=x+1$, ezt az elsőbe írva $x^2+x-6=0$, tehát $x=2$ vagy $x=-3$. A megoldások: $(2;3)$ és $(-3;-2)$.",
+"j": [
+"A megoldás számpár: minden kapott $x$-hez számold ki a hozzá tartozó $y$-t is, és mindkét egyenletben ellenőrizd."
+]
 }
 },
 "magasabb-gyokos": {
@@ -643,6 +654,12 @@ window.CONCEPT_PLUS = {
 "j": [
 "$|f(x)|=c$: ha $c<0$, nincs megoldás; ha $c\\ge0$, akkor $f(x)=c$ vagy $f(x)=-c$.",
 "$|f(x)|=|g(x)|\\iff f(x)=g(x)$ vagy $f(x)=-g(x)$."
+]
+},
+"Másodfokúra visszavezethető egyenletrendszer (emelt)": {
+"p": "$x+y+xy=11$ és $xy(x+y)=30$: $s+p=11$, $sp=30$, ezért $s=5$, $p=6$ vagy $s=6$, $p=5$. Az első eset: $t^2-5t+6=0$, ebből $(2;3)$ és $(3;2)$; a második: $t^2-6t+5=0$, ebből $(1;5)$ és $(5;1)$.",
+"j": [
+"Ha $s^2-4p<0$, az adott $s$, $p$ párhoz nincs valós megoldás."
 ]
 }
 },
@@ -878,6 +895,12 @@ window.CONCEPT_PLUS = {
 "p": "$2(x-1)^2+3$ az $x^2$-ből: $1$-gyel jobbra, $2$-szeres nyújtás az $y$ tengely mentén, $3$-mal fel. A csúcs: $(1;3)$.",
 "j": [
 "Ha a belső kifejezés $ax+b$ alakú, előbb emeld ki $a$-t: $\\sin(2x-\\pi)=\\sin\\left(2\\left(x-\\frac\\pi2\\right)\\right)$ – tehát $\\frac\\pi2$-vel kell jobbra tolni, nem $\\pi$-vel."
+]
+},
+"Ábrázolás értéktáblázattal": {
+"p": "$f(x)=x^2-2x$: az $x=-1;0;1;2;3$ helyeken az értékek $3;0;-1;0;3$. A táblázatból látszik a csúcs $(1;-1)$ és a két zérushely, a $0$ és a $2$.",
+"j": [
+"Az $x$ értékeket a fontos helyek (zérushely, csúcs, törés, szakadás) köré válaszd, ne csak pozitív számokat próbálj."
 ]
 }
 },
@@ -1367,12 +1390,13 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Magasságpont": {
+"m": "Bizonyítás (emelt): húzz mindhárom csúcson át párhuzamost a szemközti oldallal. A keletkező nagy háromszög oldalainak felezőpontja éppen $A$, $B$ és $C$ (a paralelogrammák szemközti oldalai egyenlők). Az eredeti háromszög magasságvonalai merőlegesek a nagy háromszög oldalaira, és átmennek a felezőpontjukon, tehát ezek a nagy háromszög oldalfelező merőlegesei – azokról pedig tudjuk, hogy egy pontban metszik egymást.",
 "j": [
 "Hegyesszögű háromszögben belül, derékszögűben a derékszögű csúcsban, tompaszögűben kívül van (ott a magasságvonalak meghosszabbításai metszik egymást)."
 ]
 },
 "Súlyvonalak – súlypont": {
-"m": "A súlypont a háromszög „egyensúlyi pontja”: ha kartonból kivágod, a súlypontban alátámasztva vízszintesen egyensúlyban marad. A $2:1$ arány azt jelenti, hogy a súlypont a súlyvonal oldal felőli harmadolópontja.",
+"m": "A súlypont a háromszög „egyensúlyi pontja”: ha kartonból kivágod, a súlypontban alátámasztva vízszintesen egyensúlyban marad. A $2:1$ arány azt jelenti, hogy a súlypont a súlyvonal oldal felőli harmadolópontja. A bizonyítás kulcsa (emelt): két súlyvonal talppontját összekötve középvonalat kapsz, amely párhuzamos a harmadik oldallal és fele akkora. Így a két súlyvonal metszéspontjánál két hasonló háromszög keletkezik, arányuk $2:1$. A részletes levezetés az Ellenőrizd magad gyakorlófeladatai között van.",
 "p": "Ha egy súlyvonal $12$ cm, a súlypont a csúcstól $8$ cm-re, az oldal felezőpontjától $4$ cm-re van.",
 "j": [
 "A három súlyvonal a háromszöget hat egyenlő területű részre bontja."
@@ -1442,9 +1466,10 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Érintő": {
-"m": "Az érintőnek egyetlen közös pontja van a körrel. Ha nem lenne merőleges a sugárra, a középpontból rá bocsátott merőleges rövidebb lenne a sugárnál, és az egyenes két pontban metszené a kört.",
+"m": "Az érintőnek egyetlen közös pontja van a körrel. Bizonyítás (emelt, indirekt): ha az $E$ pontbeli érintő nem lenne merőleges az $OE$ sugárra, akkor az $O$-ból rá bocsátott merőleges $T$ talppontja $E$-től különbözne, és $OT<OE=r$ lenne (a befogó rövidebb az átfogónál). Ekkor $T$ a kör belsejében lenne, és az egyenes két pontban metszené a kört – ez ellentmondás.",
 "j": [
-"Külső pontból húzott érintőszakasz hossza Pitagorasz-tétellel $\\sqrt{d^2-r^2}$, ahol $d$ a pont és a középpont távolsága."
+"Külső pontból húzott érintőszakasz hossza Pitagorasz-tétellel $\\sqrt{d^2-r^2}$, ahol $d$ a pont és a középpont távolsága.",
+"Az érintőszakaszok egyenlőségének bizonyítása (emelt): a $P$ pontból húzott érintők érintési pontja legyen $E_1$ és $E_2$. Az $OE_1P$ és az $OE_2P$ háromszög derékszögű, átfogójuk közös ($OP$), egyik befogójuk egyenlő ($r$), tehát egybevágók, így $PE_1=PE_2$."
 ]
 },
 "Radián (emelt)": {
@@ -1473,7 +1498,7 @@ window.CONCEPT_PLUS = {
 ]
 },
 "Thalész-tétel és megfordítása": {
-"m": "Kösd össze a $C$ pontot a középponttal: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Az alapon fekvő szögeik egyenlők, a nagy háromszög szögösszegéből $2\\alpha+2\\beta=180^\\circ$, tehát a $C$-nél lévő szög $\\alpha+\\beta=90^\\circ$.",
+"m": "Kösd össze a $C$ pontot a középponttal: két egyenlő szárú háromszög keletkezik (a szárak sugarak). Az alapon fekvő szögeik egyenlők, a nagy háromszög szögösszegéből $2\\alpha+2\\beta=180^\\circ$, tehát a $C$-nél lévő szög $\\alpha+\\beta=90^\\circ$. A megfordítás bizonyítása (emelt): legyen az $ABC$ háromszögben $C$-nél derékszög, és tükrözd $C$-t az $AB$ átfogó $F$ felezőpontjára. Az $ACBC^{\\prime}$ négyszög átlói felezik egymást, tehát paralelogramma, és mivel van derékszöge, téglalap. A téglalap átlói egyenlők, ezért $FA=FB=FC$: a $C$ pont rajta van az $AB$ átmérőjű körön.",
 "j": [
 "A Thalész-tétel a kerületi és középponti szög tételének speciális esete: az átmérőhöz tartozó középponti szög $180^\\circ$, a kerületi szög ennek a fele.",
 "Alkalmazás: derékszög szerkesztése, illetve külső pontból érintő szerkesztése – az érintési pont azon a Thalész-körön van, amelynek átmérője a pontot a középponttal összekötő szakasz."
@@ -1533,7 +1558,8 @@ window.CONCEPT_PLUS = {
 "m": "Hasonló derékszögű háromszögekben az oldalarányok azonosak, ezért ezek az arányok csak a szögtől függenek – így tekinthetők a szög függvényének.",
 "p": "Egy $5$ m hosszú létra a talajjal $70^\\circ$-os szöget zár be: a falon $5\\sin70^\\circ\\approx4{,}70$ m magasra ér.",
 "j": [
-"Mivel a befogó rövidebb az átfogónál, hegyesszögre $0<\\sin\\alpha<1$ és $0<\\cos\\alpha<1$; a tangens bármilyen pozitív szám lehet."
+"Mivel a befogó rövidebb az átfogónál, hegyesszögre $0<\\sin\\alpha<1$ és $0<\\cos\\alpha<1$; a tangens bármilyen pozitív szám lehet.",
+"Szög visszakeresése számológéppel: ha $\\cos\\alpha=0{,}3$, a $\\cos^{-1}$ gomb adja meg a szöget: $\\alpha\\approx72{,}54^\\circ$ (a gép fok, azaz DEG módban legyen). A $\\sin^{-1}$ gomb pozitív értékre mindig hegyesszöget ad; ha a szög tompaszög is lehet, a másik megoldás $180^\\circ-\\alpha$."
 ]
 },
 "Összefüggések": {
@@ -1659,11 +1685,7 @@ window.CONCEPT_PLUS = {
 },
 "terulet": {
 "Háromszög": {
-"m": "Mindegyik ugyanazt a területet adja, csak más adatokból – a feladat adatai döntik el, melyiket használod. Oldal és magasság → $\\frac{am_a}2$; két oldal és a közbezárt szög → $\\frac{ab\\sin\\gamma}2$; három oldal → Hérón-képlet; beírt kör → $t=s\\cdot r$. Bizonyítások: $t=\\frac{ab\\sin\\gamma}2$, mert $m_a=b\\sin\\gamma$ (derékszögű háromszögből) és $t=\\frac{a\\cdot m_a}2$. $t=sr$: a beírt kör középpontját a csúcsokkal összekötve három háromszöget kapunk, magasságuk $r$: $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$.",
-"j": [
-"Az $\\frac{ab\\sin\\gamma}2$ képletben $b\\sin\\gamma$ éppen az $a$ oldalhoz tartozó magasság.",
-"A $t=s\\cdot r$ oka: a beírt kör középpontját a csúcsokkal összekötve három háromszög keletkezik, mindegyik magassága $r$, így $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$."
-]
+"m": "Mindegyik ugyanazt a területet adja, csak más adatokból – a feladat adatai döntik el, melyiket használod. Oldal és magasság → $\\frac{am_a}2$; két oldal és a közbezárt szög → $\\frac{ab\\sin\\gamma}2$; három oldal → Hérón-képlet; beírt kör → $t=s\\cdot r$. Bizonyítások: $t=\\frac{ab\\sin\\gamma}2$, mert $m_a=b\\sin\\gamma$ (derékszögű háromszögből) és $t=\\frac{a\\cdot m_a}2$. $t=sr$: a beírt kör középpontját a csúcsokkal összekötve három háromszöget kapunk, magasságuk $r$: $t=\\frac{ar}2+\\frac{br}2+\\frac{cr}2=sr$."
 },
 "Négyszögek": {
 "m": "Minden képlet téglalapra vagy háromszögekre vezethető vissza: a paralelogrammáról egy háromszöget levágva és áttolva téglalap lesz ($a\\cdot m_a$); két egybevágó trapézból paralelogramma rakható ($\\frac{a+c}2m$). A trapézt az egyik átló két háromszögre is bontja: $\\frac{am}2+\\frac{cm}2$. A deltoidot a szimmetriaátló két egybevágó háromszögre bontja, mindkettő alapja $f$, magasságaik összege $e$: $\\frac{ef}2$.",
@@ -1716,6 +1738,12 @@ window.CONCEPT_PLUS = {
 "j": [
 "A kocka testátlója $a\\sqrt3$, a téglatesté $\\sqrt{a^2+b^2+c^2}$ (kétszer alkalmazott Pitagorasz-tétel)."
 ]
+},
+"Testek csoportosítása": {
+"m": "Más szempont az alak: a hasábnak és a hengernek két párhuzamos, egybevágó alaplapja van; a gúla és a kúp egy csúcsba fut össze; ha ezeket az alaplappal párhuzamosan elvágod, csonkagúlát, illetve csonkakúpot kapsz.",
+"j": [
+"Az egyenes hasáb oldalélei merőlegesek az alaplapra; a szabályos hasáb egyenes, és az alaplapja szabályos sokszög. A téglatest és a kocka is hasáb."
+]
 }
 },
 "stat-abrazolas": {
@@ -1762,7 +1790,8 @@ window.CONCEPT_PLUS = {
 "p": "$3;7;1;9;4$ rendezve $1;3;4;7;9$, a medián $4$. A $2;5;8;10$ mediánja $\\frac{5+8}2=6{,}5$.",
 "j": [
 "A medián nem érzékeny a kiugró értékekre: az $1;2;3;4;100$ mediánja $3$.",
-"Az adatok legalább fele nem nagyobb a mediánnál, és legalább fele nem kisebb nála."
+"Az adatok legalább fele nem nagyobb a mediánnál, és legalább fele nem kisebb nála.",
+"A medián a rendezett adatsort két félre osztja; a két fél mediánja az alsó és a felső kvartilis ($Q_1$ és $Q_3$). A három érték együtt négy, nagyjából egyenlő elemszámú részre bontja az adatokat."
 ]
 },
 "Módusz": {
@@ -1792,6 +1821,12 @@ window.CONCEPT_PLUS = {
 },
 "Középérték választása (emelt)": {
 "p": "Egy cég 9 dolgozója havi $400$ ezer, a vezetője $4$ millió forintot keres: az átlag $760$ ezer, a medián $400$ ezer forint – a medián írja le jobban a tipikus fizetést."
+},
+"Adathalmazok összehasonlítása, következtetés": {
+"p": "Két töltőgép mérései: $498;500;502$ g, illetve $490;500;510$ g. Mindkettő átlaga $500$ g, de a szórás $\\approx1{,}63$ g és $\\approx8{,}16$ g: az első gép egyenletesebben tölt.",
+"j": [
+"Következtetésnél (emelt) csak azt állítsd, amit az adatok megmutatnak: kis vagy egyoldalú mintából nem lehet az egész csoportra következtetni, és ha két mennyiség együtt változik, abból még nem következik, hogy az egyik okozza a másikat."
+]
 }
 },
 "valoszinuseg": {
