@@ -306,15 +306,15 @@
         "explain": "Írásban nem látjuk az arcot, nem halljuk a hangot; az emotikon, emoji ezt a hiányt pótolja."
       },
       {
-        "q": "Melyik nem folyamatos szöveg?",
+        "q": "Mitől hipertext egy digitális szöveg?",
         "options": [
-          "egy vonatmenetrend",
-          "egy blogbejegyzés",
-          "egy novella",
-          "egy olvasói levél"
+          "Linkek kötik össze más szövegekkel.",
+          "Kép és hang is van benne.",
+          "Bárki bármikor átírhatja.",
+          "Nagyon sok olvasóhoz eljut."
         ],
         "answer": 0,
-        "explain": "A menetrend táblázatos, szelektíven olvasott szöveg – nem folyamatos. A többi bekezdésekből álló, folyamatos szöveg."
+        "explain": "A hipertextet linkek kötik össze más szövegekkel, ezért az olvasó maga választja meg az útvonalát. A kép és a hang együttese a multimodalitás."
       },
       {
         "q": "Melyik a legkevésbé megbízható forrás?",

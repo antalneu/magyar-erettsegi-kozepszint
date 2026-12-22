@@ -194,8 +194,11 @@ h1,h2,h3,p,dl,dd{margin:0}
     if (focus) { var a = el.querySelector('.app-act a'); if (a) a.focus(); }
   }
   renderPlan(false);
-  var lb = Number(localStorage.getItem('erettsegi:lastbackup')) || 0;
-  $('sum-mentes').textContent = lb ? 'Legutóbb: ' + new Date(lb).toLocaleDateString('hu-HU', { month: 'short', day: 'numeric' }) : 'Még nem mentettél';
+  function sumMentes() {
+    var lb = Number(localStorage.getItem('erettsegi:lastbackup')) || 0;
+    $('sum-mentes').textContent = lb ? 'Legutóbb: ' + new Date(lb).toLocaleDateString('hu-HU', { month: 'short', day: 'numeric' }) : 'Még nem mentettél';
+  }
+  sumMentes(); document.addEventListener('ers:backup', sumMentes);
   var ex = D.exams.map(function (e) { return { e: e, l: left(e.date) }; }).filter(function (x) { return x.l != null && x.l >= 0; }).sort(function (a, b) { return a.l - b.l; })[0];
   $('sum-vizsga').textContent = ex ? ex.e.subject + ': ' + ex.l + ' nap' : '';
   $('sum-rolunk').textContent = 'Névjegy, kérdések';
@@ -266,7 +269,7 @@ h1,h2,h3,p,dl,dd{margin:0}
       else how = '<b>Számítógépen:</b> Chrome-ban vagy Edge-ben a címsor jobb szélén lévő telepítés ikonnal (képernyő lefelé nyíllal) önálló ablakként is megnyithatod.';
     }
     $('app-howto').innerHTML = how; $('app-howto').hidden = !how;
-    $('app-note').innerHTML = (msg ? '<b>' + msg + '</b> ' : '') + (ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb készíts mentést (lent, „Mentés és visszaállítás”), és azt töltsd vissza a telepített appban.'
+    $('app-note').innerHTML = (msg ? '<b>' + msg + '</b> ' : '') + (ios ? '<b>Fontos iPhone-on:</b> a telepített app a Safaritól külön tárolja a haladást. Ha már tanultál Safariban, előbb készíts mentést (lent, „Mentés és visszatöltés”), és azt töltsd vissza a telepített appban.'
       : 'A haladásod az eszközön marad, a telepített app és a böngésző ugyanazt látja. Csak a megnyitott tantárgyak töltődnek le; új kiadásnál csak a megváltozott fájlok érkeznek újra.');
     var bi = $('app-install'); if (bi) bi.onclick = function () { var pr = (window.__PWA || {}).prompt; if (!pr) return; pr.prompt(); pr.userChoice.then(function (c) { if (c && c.outcome === 'accepted') installed = true; window.__PWA.prompt = null; draw(); }).catch(function () {}); };
     Array.prototype.forEach.call(document.querySelectorAll('#app-act [data-dl]'), function (b) { b.onclick = function () { download(b.getAttribute('data-dl')); }; });

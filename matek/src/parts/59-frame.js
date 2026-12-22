@@ -15,8 +15,9 @@
     try { localStorage.setItem(KEY, t); localStorage.setItem("emm.theme", JSON.stringify(d ? "dark" : "light")); } catch (e) { /* a mentés nem érhető el */ }
   }
   if (mq) { try { mq.addEventListener("change", function () { if (getTheme() === "auto") applyTheme("auto"); }); } catch (e) { /* régi böngésző */ } }
-  /* melyik fő menüpont alá tartozik egy útvonal; a Kézikönyv oldalai (képlettár, követelmények, vizsga, források) egyik alá sem */
-  var PRIMARY_OF = { "": "", tananyag: "tananyag", gyakorlas: "gyakorlas", erettsegi: "gyakorlas", proba: "gyakorlas", szobeli: "gyakorlas", ismetles: "gyakorlas", haladas: "haladas", terv: "haladas" };
+  /* melyik fő menüpont alá tartozik egy útvonal; a Kézikönyv oldalai (képlettár, követelmények, vizsga, források) a Tananyag alá; a keresés egyik alá sem */
+  var PRIMARY_OF = { "": "", tananyag: "tananyag", gyakorlas: "gyakorlas", erettsegi: "gyakorlas", proba: "gyakorlas", szobeli: "gyakorlas", ismetles: "gyakorlas", haladas: "haladas", terv: "haladas",
+    kezikonyv: "tananyag", kepletek: "tananyag", kovetelmenyek: "tananyag", vizsga: "tananyag", forrasok: "tananyag" };
   function sync() {
     var sec = (location.hash || "").replace(/^#\/?/, "").split("?")[0].split("/")[0] || "";
     ERS.shell.update(Object.prototype.hasOwnProperty.call(PRIMARY_OF, sec) ? PRIMARY_OF[sec] : null);
@@ -24,7 +25,7 @@
   ERS.shell.mount({
     subj: "e", home: S && S.home ? S.home : PUB + "index.html",
     subjects: list.map(function (x) { return { k: x.k, href: x.href }; }),
-    onSearch: function () { location.hash = "#/kereses"; },
+    onSearch: function () { var i = document.getElementById("s-q"); if (i) { i.focus(); i.select(); } else location.hash = "#/kereses"; },
     getTheme: getTheme, setTheme: applyTheme,
     extraSettings: [{ label: "Kézikönyv", href: "#/kezikonyv" }, { label: "Mentés és visszatöltés", href: "#/haladas?r=mentes" }]
   });

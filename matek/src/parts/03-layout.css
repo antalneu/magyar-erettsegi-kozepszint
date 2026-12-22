@@ -138,9 +138,9 @@ details[open] > summary{ margin-bottom: .35rem; }
 .cards{ display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
 .cards > .kq{ display: flex; min-width: 0; }
 .cards > .kq > .card{ flex: 1; min-width: 0; }
-.card button{ all: unset; box-sizing: border-box; display: block; width: 100%; height: 100%; cursor: pointer; }
+.card button{ all: unset; box-sizing: border-box; display: flex; flex-direction: column; width: 100%; height: 100%; cursor: pointer; }
 .card button:focus-visible{ outline: 2px solid var(--focus); outline-offset: 2px; }
-.card .face{ display: grid; align-content: start; gap: .35rem; min-height: 7.5rem; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow-x: auto; }
+.card .face{ flex: 1 1 auto; min-width: 0; display: grid; align-content: start; gap: .35rem; min-height: 7.5rem; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow-x: auto; }
 .card .face.back{ border-color: var(--accent); }
 .card .k{ font-family: var(--font-ui); font-size: var(--step--2); color: var(--muted); }
 .card .t{ font-family: var(--font-ui); font-weight: 600; }

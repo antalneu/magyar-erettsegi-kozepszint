@@ -372,7 +372,7 @@
         "prompt": "Húzd alá a kapcsolóelemeket, és nevezd meg őket (grammatikai vagy jelentésbeli)!\n\n*„Bartók Béla a 20. század elején kezdett népdalokat gyűjteni. A zeneszerző fonográffal rögzítette a dallamokat. Ezeket később lejegyezte, és rendszerezte is őket.”*",
         "hints": [
           "Keress olyan szót, amely Bartók helyett áll, és olyat, amely a dallamokra utal vissza.",
-          "A *és* és a *is* is kapcsol; nézd meg a névelőket is (*a dallamokat* – miért határozott?)."
+          "Az *és* és az *is* is kapcsol; nézd meg a névelőket is (*a dallamokat* – miért határozott?)."
         ],
         "solution": "- **A zeneszerző:** körülírás/fölérendelt fogalom Bartók helyett – **jelentésbeli**.\n- **a dallamokat:** a *népdalok* rokon értelmű megnevezése (jelentésbeli), a határozott névelő az ismert dologra utal (grammatikai).\n- **Ezeket:** mutató névmás, visszautalás a dallamokra – **grammatikai**.\n- **és:** kapcsolatos kötőszó – **grammatikai**.\n- **őket:** személyes névmás, visszautalás – **grammatikai**.\n- Rejtett alany és egységes múlt idő (*rögzítette, lejegyezte, rendszerezte*) – grammatikai összetartás.\n- Témaháló: *népdal, gyűjteni, fonográf, dallam, lejegyez*."
       },

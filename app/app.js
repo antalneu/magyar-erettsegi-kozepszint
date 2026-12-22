@@ -713,8 +713,9 @@ var SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__S
 var SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/SXfVD1Dqa9eX6ZyD7LSEJ4', title: 'Történelem', short: 'Töri', attrs: SITE ? '' : ' target="_blank" rel="noopener"', arrow: SITE ? '' : ' ↗' };
 // a többi tantárgy (váltó, menü, lábléc): a közös oldalon mindhárom, önállóan csak a történelem
 var OTHERS = SITE && Array.isArray(SITE.subjects) && SITE.subjects.length ? SITE.subjects.filter(function (x) { return x && x.k !== 'm' && x.href; }) : [{ k: 't', short: 'Történelem', title: 'Történelem', href: SIBLING.url }];
-/* melyik fő menüpont alá tartozik egy útvonal (DESIGN.md v8, Keret); a Kézikönyv oldalai egyik alá sem */
-var PRIMARY_OF = { '': '', tananyag: 'tananyag', gyakorlas: 'gyakorlas', erettsegi: 'gyakorlas', proba: 'gyakorlas', szobeli: 'gyakorlas', ismetles: 'gyakorlas', haladas: 'haladas', terv: 'haladas' };
+/* melyik fő menüpont alá tartozik egy útvonal (DESIGN.md v8, Keret); a Kézikönyv oldalai a Tananyag alá, a keresés egyik alá sem */
+var PRIMARY_OF = { '': '', tananyag: 'tananyag', gyakorlas: 'gyakorlas', erettsegi: 'gyakorlas', proba: 'gyakorlas', szobeli: 'gyakorlas', ismetles: 'gyakorlas', haladas: 'haladas', terv: 'haladas',
+  kezikonyv: 'tananyag', szerzok: 'tananyag', fogalomtar: 'tananyag', kovetelmeny: 'tananyag', vizsga: 'tananyag' };
 function mountShell() {
   ERS.shell.mount({
     subj: 'm', home: SITE && SITE.home,

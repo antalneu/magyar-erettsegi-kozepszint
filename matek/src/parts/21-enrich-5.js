@@ -35,13 +35,13 @@ Object.assign(window.ENRICH, {
   ],
   exAdd: [
     { lvl: "kozep", title: "Új ismeretlen és értékkészlet",
-      q: R`Oldd meg a valós számok halmazán: $4^x-3\cdot2^x-4=0$.`,
+      q: R`Oldd meg a valós számok halmazán: $(x^2+1)^2-4(x^2+1)-5=0$.`,
       goal: R`Az összes valós $x$, amelyre az egyenlet teljesül.`,
-      data: R`$4^x=\left(2^x\right)^2$; $2^x>0$ minden valós $x$-re.`,
-      why: R`A $2^x$ kifejezés és a négyzete szerepel benne, ezért $t=2^x$ helyettesítéssel másodfokú egyenletet kapunk. Az exponenciális függvény értékkészlete kiszűri a negatív $t$-t.`,
-      steps: [R`Legyen $t=2^x$, ahol $t>0$. Ekkor $t^2-3t-4=0$.`, R`$(t-4)(t+1)=0$, így $t=4$ vagy $t=-1$.`, R`$t=-1$ nem lehet, mert $2^x>0$.`, R`$2^x=4=2^2$, tehát $x=2$.`],
-      check: R`$4^2-3\cdot2^2-4=16-12-4=0$ ✓.`,
-      ans: R`$x=2$` }
+      data: R`Az $x^2+1$ kifejezés kétszer szerepel; $x^2+1\ge1$ minden valós $x$-re.`,
+      why: R`Az $x^2+1$ kifejezés és a négyzete szerepel benne, ezért $t=x^2+1$ helyettesítéssel másodfokú egyenletet kapunk, és nem kell negyedfokúvá kifejteni. A kifejezés értékkészlete kiszűri az 1-nél kisebb $t$-t.`,
+      steps: [R`Legyen $t=x^2+1$, ahol $t\ge1$. Ekkor $t^2-4t-5=0$.`, R`$(t-5)(t+1)=0$, így $t=5$ vagy $t=-1$.`, R`$t=-1$ nem lehet, mert $x^2+1\ge1$.`, R`$x^2+1=5$, azaz $x^2=4$, tehát $x=2$ vagy $x=-2$.`],
+      check: R`$x=\pm2$: $x^2+1=5$, és $5^2-4\cdot5-5=25-20-5=0$ ✓.`,
+      ans: R`$x=2$ vagy $x=-2$` }
   ],
   mistakeWhy: [
     [R`Ha $x=0$, akkor $x$-szel osztani nem szabad, pedig a $0$ is megoldás lehet.`, R`Rendezz mindent egy oldalra, és emeld ki az ismeretlent.`],
