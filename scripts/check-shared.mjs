@@ -25,7 +25,7 @@ if (fs.existsSync(TORI)) {
 
 // betűméret-skála: px/rem értékek csak a DESIGN.md szerint; az SVG-feliratok (fill) és a nyomtatás (pt) kivétel
 {
-  const SCALE = new Set([0, 14, 17, 22, 28, 32]), TINY = /\.ers-bb|mk::before|\.fg-bar|\.fg-tk|week-dots/;
+  const SCALE = new Set([0, 15, 18, 24, 32]), TINY = /\.ers-bb|mk::before|\.fg-bar|\.fg-tk|week-dots/;
   const css = ['shared/ers-core.css', 'app/styles.css', 'matek/src/parts/03-layout.css', 'matek/src/parts/04-weights.css', 'matek/src/parts/05-lx.css', 'portal/index.html', 'portal/ismetles.html'].map(f => path.join(ROOT, f));
   const tc = path.resolve(TORI, '../styles.css'); if (fs.existsSync(tc)) css.push(tc);
   const off = [];

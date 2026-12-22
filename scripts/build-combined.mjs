@@ -35,11 +35,23 @@ for (const ext of ['js', 'css']) {
   if (fs.existsSync(tf) && fs.readFileSync(tf, 'utf8') !== ERS_SRC[ext]) throw new Error(`A közös modul két példánya eltér: ${tf} ≠ shared/ers-core.${ext} – másold át: cp shared/ers-core.* ../tori-erettsegi/src/shared/`);
 }
 const sha10 = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 10);
-const ERS_FILES = { js: `shared/ers-core.${sha10(ERS_SRC.js)}.js`, css: `shared/ers-core.${sha10(ERS_SRC.css)}.css` };
+// betűk (Barlow, Jost) és a felület képei: egyetlen közös példány; a tantárgyi lapokból a saját @font-face szabályok kikerülnek
+const RANGES = {
+  latin: 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD',
+  'latin-ext': 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'
+};
+const FONTS = [['Barlow', '400'], ['Barlow', '500'], ['Barlow', '600'], ['Jost', '400']].flatMap(([f, w]) => ['latin', 'latin-ext'].map(sub => ({ f, w, sub, file: `${f.toLowerCase()}-${sub}-${w}-normal.woff2` })));
+fs.mkdirSync(path.join(OUT, 'shared/fonts'), { recursive: true });
+for (const x of FONTS) fs.copyFileSync(P('assets/fonts', x.file), path.join(OUT, 'shared/fonts', x.file));
+fs.mkdirSync(path.join(OUT, 'shared/img'), { recursive: true });
+for (const f of fs.readdirSync(P('shared/img'))) if (/\.webp$/.test(f)) fs.copyFileSync(P('shared/img', f), path.join(OUT, 'shared/img', f));
+const fontCSS = FONTS.map(x => `@font-face{font-family:"${x.f}";font-style:normal;font-weight:${x.w};font-display:swap;src:url(fonts/${x.file}) format("woff2");unicode-range:${RANGES[x.sub]}}\n`).join('');
+const CSS_OUT = fontCSS + ERS_SRC.css;
+const ERS_FILES = { js: `shared/ers-core.${sha10(ERS_SRC.js)}.js`, css: `shared/ers-core.${sha10(CSS_OUT)}.css` };
 // a PDF-író csak a közös Ismétlés oldalon kell, és ott is csak a „PDF letöltése” gombra töltődik be
 const PDF_SRC = fs.readFileSync(P('shared/ers-pdf.js'), 'utf8'), PDF_FILE = `shared/ers-pdf.${sha10(PDF_SRC)}.js`;
 fs.mkdirSync(path.join(OUT, 'shared'), { recursive: true });
-fs.writeFileSync(path.join(OUT, ERS_FILES.js), ERS_SRC.js); fs.writeFileSync(path.join(OUT, ERS_FILES.css), ERS_SRC.css); fs.writeFileSync(path.join(OUT, PDF_FILE), PDF_SRC);
+fs.writeFileSync(path.join(OUT, ERS_FILES.js), ERS_SRC.js); fs.writeFileSync(path.join(OUT, ERS_FILES.css), CSS_OUT); fs.writeFileSync(path.join(OUT, PDF_FILE), PDF_SRC);
 // a tantárgyi lapokba ágyazott példány helyére hivatkozás (gyorsítótárazható; a sorrend és a szinkron futás megmarad)
 const externERS = (file) => {
   const f = path.join(OUT, file); let html = fs.readFileSync(f, 'utf8');
@@ -47,6 +59,10 @@ const externERS = (file) => {
   if (!mc || !mj) throw new Error('Nincs beágyazott közös modul: ' + file);
   if (mc[1] !== ERS_SRC.css || mj[1].replace(/<\\\/script/gi, '</script') !== ERS_SRC.js) throw new Error('A lapba ágyazott közös modul eltér a shared/ forrástól: ' + file + ' (futtasd újra a tantárgy buildjét)');
   html = html.replace(mc[0], () => `<link rel="stylesheet" href="../${ERS_FILES.css}">`).replace(mj[0], () => `<script src="../${ERS_FILES.js}"></script>`);
+  const faces = html.match(/@font-face\{font-family:["'](?:Barlow|Jost)["'][^}]*\}\n?/g) || [];
+  if (faces.length !== FONTS.length) throw new Error('Váratlan számú betűszabály: ' + file + ' (' + faces.length + ')');
+  for (const x of faces) html = html.replace(x, '');
+  fs.rmSync(path.join(OUT, path.dirname(file), 'fonts'), { recursive: true, force: true });
   fs.writeFileSync(f, html);
 };
 externERS('magyar/index.html');
@@ -63,7 +79,7 @@ const SUBJECTS = [
 // exams: a három írásbeli napja (az ismétlés ütemezője ehhez igazít; ERS.exams) – a tantárgyak adataiból, lent számolva
 let EXAMS = null, TOTALS = null;
 // totals: leckék száma tantárgyanként (a közös terv ebből osztja el a napi időt); review: a közös Ismétlés oldal
-const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
+const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
 if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
@@ -134,8 +150,8 @@ const data = {
   pub: PUBLIC_URL,
   year: (MD.meta.examDate || '2027').slice(0, 4),
   built: new Date().toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }).replace(/\.$/, ''),
-  m: { title: 'Magyar nyelv és irodalom', short: 'Irodalom', href: 'magyar/index.html', total: MD.lessons.length, meta: `${MD.lessons.length} lecke · ${MD.areas.length} terület · ${MD.topics.length} témakör · szóbeli tételek`, exam: MD.meta.examDate, examLabel: MD.meta.examDateShort || huDate(MD.meta.examDate), lessons: mLessons },
-  t: { title: 'Történelem', short: 'Történelem', href: 'tori/index.html', total: TD.leckek.length, meta: `${TD.leckek.length} lecke · ${TD.tematika.temakorok.length} korszak · térképek, idővonal, próbaérettségi`, exam: TD.vizsga.irasbeli.datum, examLabel: TD.vizsga.irasbeli.cimke, lessons: tLessons },
+  m: { title: 'Magyar nyelv és irodalom', short: 'Irodalom', href: 'magyar/index.html', total: MD.lessons.length, meta: `${MD.lessons.length} lecke, ${MD.areas.length} terület, ${MD.topics.length} témakör, szóbeli tételek`, exam: MD.meta.examDate, examLabel: MD.meta.examDateShort || huDate(MD.meta.examDate), lessons: mLessons },
+  t: { title: 'Történelem', short: 'Történelem', href: 'tori/index.html', total: TD.leckek.length, meta: `${TD.leckek.length} lecke, ${TD.tematika.temakorok.length} korszak, térképek, idővonal, próbaérettségi`, exam: TD.vizsga.irasbeli.datum, examLabel: TD.vizsga.irasbeli.cimke, lessons: tLessons },
   exams: [
     { subject: 'Magyar – írásbeli', label: MD.meta.examDateShort || huDate(MD.meta.examDate), date: MD.meta.examDate },
     { subject: 'Matematika – emelt írásbeli', label: huDay(ED.exam) + ', 9:00', date: ED.exam },
@@ -146,32 +162,23 @@ const data = {
   ].sort((a, b) => a.date.localeCompare(b.date))
 };
 const exSets = ED.exams.length, exYears = [...new Set(ED.exams.map(e => String(e.date || e.id).match(/20\d\d/)?.[0]).filter(Boolean))].sort();
-data.e = { title: 'Matematika', short: 'Matek · emelt szint', href: 'matek/index.html', total: ED.lessons.length, meta: `${ED.lessons.length} lecke · ${ED.topics.length} témakör · ${exSets} hivatalos emelt feladatsor${exYears.length ? ` (${exYears[0]}–${exYears[exYears.length - 1]})` : ''} megoldással · képlettár`, exam: ED.exam, examLabel: huDay(ED.exam), lessons: eLessons };
+data.e = { title: 'Matematika', short: 'Matek, emelt szint', href: 'matek/index.html', total: ED.lessons.length, meta: `${ED.lessons.length} lecke, ${ED.topics.length} témakör, ${exSets} hivatalos emelt feladatsor${exYears.length ? ` (${exYears[0]}–${exYears[exYears.length - 1]})` : ''} megoldással, képlettár`, exam: ED.exam, examLabel: huDay(ED.exam), lessons: eLessons };
 
-// betű: Geist (a kezdőoldal saját, kis stíluslapja)
-const RANGES = {
-  latin: 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD',
-  'latin-ext': 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'
-};
-let fonts = '';
-for (const sub of ['latin', 'latin-ext']) {
-  const f = P('assets/fonts', `geist-${sub}-wght-normal.woff2`);
-  fonts += `@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')}) format("woff2");unicode-range:${RANGES[sub]}}\n`;
-}
 const safeJSON = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const katexCssFile = fs.readdirSync(path.join(OUT, 'matek', 'js')).find(f => /^katex-css\.[0-9a-f]+\.css$/.test(f));
 const portalSrc = fs.readFileSync(P('portal/index.html'), 'utf8');
-const portalERS = `<script>window.__SITE__=${JSON.stringify({ exams: EXAMS, totals: TOTALS, review: 'ismetles.html', subjects: SUBJECTS.map(x => Object.assign({}, x, { href: x.href.replace('../', '') })) })};</script>\n<link rel="stylesheet" href="${ERS_FILES.css}">\n<script src="${ERS_FILES.js}"></script>`;
-if (!portalSrc.includes('<!--ERS-->')) throw new Error('portal/index.html: hiányzik az <!--ERS--> jelölő');
-const portal = portalSrc.replace('/*__FONTS__*/', () => fonts).replace('/*__DATA__*/', () => safeJSON(data))
-  .replace('<!--ERS-->', () => portalERS);
+const portalERS = `<script>window.__SITE__=${JSON.stringify({ exams: EXAMS, totals: TOTALS, img: 'shared/img/', review: 'ismetles.html', subjects: SUBJECTS.map(x => Object.assign({}, x, { href: x.href.replace('../', '') })) })};</script>\n<script src="${ERS_FILES.js}"></script>`;
+const portalCSSLink = `<link rel="preload" href="shared/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="${ERS_FILES.css}">`;
+if (!portalSrc.includes('<!--ERS-->') || !portalSrc.includes('<!--ERSCSS-->')) throw new Error('portal/index.html: hiányzik az <!--ERS--> jelölő');
+const portal = portalSrc.replace('/*__DATA__*/', () => safeJSON(data))
+  .replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS);
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
 // ---------- Közös Ismétlés: ismetles.html + review/*.json ----------
 const RV = writeReviewData({ OUT, MD, TD, ED, mOfficial: appChunk(MSITE, 'official'), tFeladatok: appChunk(TSITE, 'feladatok'), EA_DIR: P('matek/archiv') });
 const rvSrc = fs.readFileSync(P('portal/ismetles.html'), 'utf8');
 const portalCss = (portalSrc.match(/<style>([\s\S]*?)<\/style>/) || [])[1];
-if (!portalCss || !portalCss.includes('/*__FONTS__*/')) throw new Error('portal/index.html: nem található a stíluslap');
+if (!portalCss) throw new Error('portal/index.html: nem található a stíluslap');
 for (const k of ['/*__PORTAL_CSS__*/', '/*__DATA__*/', '<!--ERS-->']) if (!rvSrc.includes(k)) throw new Error('portal/ismetles.html: hiányzó helyőrző ' + k);
 const rvData = {
   built: data.built, pdf: PDF_FILE,
@@ -179,7 +186,7 @@ const rvData = {
               t: { name: 'Történelem', short: 'Töri', href: 'tori/index.html', tasks: RV.files['tasks-t'] },
               e: { name: 'Matematika (emelt szint)', short: 'Matek', href: 'matek/index.html', tasks: RV.files['tasks-e'] } }
 };
-const rvHtml = rvSrc.replace('/*__PORTAL_CSS__*/', () => portalCss.replace('/*__FONTS__*/', () => fonts)).replace('/*__DATA__*/', () => safeJSON(rvData)).replace('<!--ERS-->', () => portalERS);
+const rvHtml = rvSrc.replace('/*__PORTAL_CSS__*/', () => portalCss).replace('/*__DATA__*/', () => safeJSON(rvData)).replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS);
 fs.writeFileSync(path.join(OUT, 'ismetles.html'), rvHtml.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 console.log('Közös Ismétlés: ' + Object.entries(RV.stats).map(([k, v]) => `${k} ${v.n} (${(v.bytes / 1024).toFixed(0)} KB)`).join(', '));
 
@@ -193,7 +200,7 @@ const manifest = {
   id: './', name: 'Érettségi – magyar, történelem, matek', short_name: 'Érettségi', lang: 'hu', dir: 'ltr',
   description: 'Érettségi felkészítő: magyar nyelv és irodalom, történelem (középszint), matematika (emelt szint). Leckék, szóbeli tételek, gyakorlás – internet nélkül is.',
   start_url: './index.html', scope: './', display: 'standalone', orientation: 'any',
-  background_color: '#f8f4ee', theme_color: '#f8f4ee', categories: ['education'],
+  background_color: '#070b0d', theme_color: '#070b0d', categories: ['education'],
   icons: [
     { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
     { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -212,7 +219,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest
 // a képek és PDF-ek megnyitáskor vagy a kezdőoldal tantárgyankénti letöltés gombjával. Minden fájl tartalomhash-sel (a service worker ebből tudja, mi változott).
 const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
 const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
-const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, ...FONTS.map(x => 'shared/fonts/' + x.file), ...['heade', 'podvecer', 'parlament', 'hokusai'].map(k => `shared/img/${k}-800.webp`), 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
 const APP_FILE = /^(magyar|tori|matek)\/(index\.html|data\/[^/]+\.json|fonts\/[^/]+\.woff2|js\/[^/]+\.(js|css))$/;
 const APPS = { magyar: [], tori: [], matek: [], review: [] }, appBytes = { magyar: 0, tori: 0, matek: 0, review: 0 };
 // a közös Ismétlés (oldal, kártya- és feladatlisták, PDF-író) külön csoport: a service worker akkor teszi el, amikor megnyitják
@@ -223,6 +230,7 @@ for (const rel of walk(OUT).sort()) {
   if (PORTAL.includes(rel)) { FILES[rel] = sha(fs.readFileSync(path.join(OUT, rel))); continue; }
   if (REVIEW_FILE(rel)) { const b = fs.readFileSync(path.join(OUT, rel)); FILES[rel] = sha(b); APPS.review.push(rel); appBytes.review += b.length; continue; }
   if (/\.html?$/.test(rel) && !/^(magyar|tori|matek)\//.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
+  if (/^shared\/img\/[a-z]+-\d+\.webp$/.test(rel)) { const b = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(b); files.push([rel, b.length]); continue; }
   if (!/^(magyar|tori|matek)\//.test(rel)) continue;
   const buf = fs.readFileSync(path.join(OUT, rel)), subj = rel.split('/')[0];
   if (APP_FILE.test(rel)) { FILES[rel] = sha(buf); APPS[subj].push(rel); appBytes[subj] += buf.length; continue; }

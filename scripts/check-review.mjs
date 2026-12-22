@@ -121,18 +121,18 @@ try {
     for (const l of TL) await p.check(`${det} input[value="t:${TT}|${l}"]`);
     const tri = await p.$eval(`#rv-topics input[value="t:${TT}"]`, i => [i.checked, i.indeterminate]);
     ok(!tri[0] && tri[1], 'leckét választva a témakör négyzete félig jelölt (indeterminate), az egész témakör kijelölése megszűnt');
-    ok(/· 2 lecke/.test(await p.textContent('#rv-topics fieldset[data-s="t"] legend')), 'a számláló a leckéket is mutatja: ' + (await p.textContent('#rv-topics fieldset[data-s="t"] legend')).trim());
+    ok(/, 2 lecke/.test(await p.textContent('#rv-topics fieldset[data-s="t"] legend')), 'a számláló a leckéket is mutatja: ' + (await p.textContent('#rv-topics fieldset[data-s="t"] legend')).trim());
     await p.fill('#rv-n', '6'); await p.click('#rv-make'); await p.waitForSelector('.rv-g');
     const groups = await p.$$eval('.rv-g', gs => gs.map(g => ({ h: g.querySelector('h3').textContent, n: g.querySelectorAll('li').length, hrefs: [...g.querySelectorAll('li > a')].map(a => a.getAttribute('href')) })));
     const all = groups.flatMap(g => g.hrefs);
     ok(all.length === 6 && new Set(all).size === 6, 'összeállítás: 6 különböző feladat');
-    ok(groups.length === 2 && groups.every(g => g.n >= 1) && groups.every(g => /\d+ feladat · \d+ pont/.test(g.h)), 'csoportosítás témakörönként, fejlécben darab és pont ' + JSON.stringify(groups.map(g => g.h.replace(/\s+/g, ' '))));
+    ok(groups.length === 2 && groups.every(g => g.n >= 1) && groups.every(g => /\d+ feladat, \d+ pont/.test(g.h)), 'csoportosítás témakörönként, fejlécben darab és pont ' + JSON.stringify(groups.map(g => g.h.replace(/\s+/g, ' '))));
     ok(all.every(h => pool('m', TM).some(t => t.href === h) || inTL(h)), 'minden feladat a kiválasztott témakörből, illetve a töriben a kiválasztott két lecke egyikéből');
     const tg = groups.find(g => g.hrefs.some(h => h.startsWith('tori/')));
     ok(tg && tg.hrefs.every(inTL), `a töri csoport ${tg ? tg.n : 0} feladata mind a kiválasztott leckékhez tartozik`);
     const gl = await p.$$eval('.rv-g', gs => gs.map(g => (g.querySelector('.rv-gl') || {}).textContent || ''));
     ok(gl.filter(Boolean).length === 1 && /^Leckék: .+, .+/.test(gl.find(Boolean)), 'a szűkített csoport fejléce alatt „Leckék: …” sor (az egész témakörnél nincs) ' + JSON.stringify(gl));
-    ok(await p.$$eval('.rv-tm', ms => ms.every(m => / · lecke: /.test(m.textContent))), 'minden feladatnál látszik a lecke');
+    ok(await p.$$eval('.rv-tm', ms => ms.every(m => /, lecke: /.test(m.textContent))), 'minden feladatnál látszik a lecke');
     const gp = await p.$$eval('.rv-g', gs => gs.map(g => [+(/(\d+) pont/.exec(g.querySelector('h3 small').textContent) || [])[1], [...g.querySelectorAll('.rv-tm')].reduce((a, m) => a + (+(/(\d+) pont/.exec(m.textContent) || [0, 0])[1]), 0)]));
     ok(gp.every(([a, b]) => a === b), 'a csoportfejléc pontösszege egyezik a feladatok pontjaival ' + JSON.stringify(gp));
     const utRows = await p.$$eval('.rv-tl li', ls => ls.map(l => [l.querySelector('a').getAttribute('href'), /útmutató \d+(–\d+)?\. oldal/.test(l.querySelector('.rv-tm').textContent)]));
@@ -192,7 +192,7 @@ try {
     const zeroLbl = await p.$$eval('#rv-topics fieldset[data-s="m"] label.z', x => x.length);
     ok(zeroLbl > 0, 'a szűrő a témakörök feladatszámát is frissíti (üres témakör halványítva)');
     await p.uncheck('#rv-untried'); await p.waitForTimeout(150); await p.click('#rv-make'); await p.waitForFunction(() => document.querySelectorAll('.rv-tl li').length > 2);
-    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length) && await p.$$eval('.rv-tm', ms => ms.every(m => !/ · II\./.test(m.textContent.split(" · lecke:")[0]))), 'a szűrő kikapcsolva: csak I. részes magyar feladatok, a darabszámig');
+    ok((await p.$$('.rv-tl li')).length === Math.min(40, mI.length) && await p.$$eval('.rv-tm', ms => ms.every(m => !/, II\./.test(m.textContent.split(", lecke:")[0]))), 'a szűrő kikapcsolva: csak I. részes magyar feladatok, a darabszámig');
     // ?t= előválasztás
     await p.goto(base + `ismetles.html?s=t&t=${encodeURIComponent(TT)}`); await p.waitForSelector('#rv-topics fieldset.rv-tp');
     ok(JSON.stringify(await p.$$eval('#rv-topics input:checked', x => x.map(i => i.value))) === JSON.stringify([`t:${TT}`]), '?s=t&t=…: a témakör előre bejelölve');

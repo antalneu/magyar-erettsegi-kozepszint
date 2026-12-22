@@ -5,7 +5,7 @@
   "group": "boot"
  },
  {
-  "file": "01-fonts-geist.css",
+  "file": "01-fonts.css",
   "tag": "style",
   "group": "css"
  },

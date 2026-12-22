@@ -2,6 +2,21 @@
 
 Mérve: 2026. december 22., `node scripts/audit-clutter.mjs --lessons all`, ugyanazzal a módszerrel, mint a [baseline.md](baseline.md). A cellákban: előtte → **utána**. Ami még nyitott: [open-issues.md](open-issues.md).
 
+## Az „Együtt” stílus után
+
+2026. december 22-én a diák új stílust választott („Együtt”, [DESIGN.md](../../DESIGN.md) 9. változat). A tartalom, a hat rész, a címek és a mentett haladás nem változott; a lenti „Előtte” és „Utána” oszlopok a Margó-változat mérései maradtak, a képek viszont már az új stílust mutatják.
+
+| Mérés | Margó | Együtt |
+|---|---|---|
+| Tárgy kódja a közös modullal, átlagosan (KB) | 520,2 | **542,9** |
+| Ma oldal telefonon: magyar, töri, matek (képernyő) | | **2,5; 2,5; 2,2** |
+| Látható navigációs vezérlő telefonon | 8 | **8** |
+| Lecke átlagos hossza egy oldalon, 1280 px (képernyő) | | **22,4** |
+| Betűméret a lecke szövegében | 4 | **4** (15, 18, 24, 32 px) |
+| Axe-hiba (122 oldalállapot) | 0 | **0** |
+
+Az eredeti kiindulás 595,9 KB volt tárgyanként. A képek ezen felül töltődnek, csak igény szerint; telepítéskor a kezdőoldal 23 fájlja (0,8 MB) kerül az eszközre.
+
 ## Leckék („Teljes lecke egyben”, 1280 px)
 
 | Tárgy | Lecke | Képernyő | Rész | Összefoglaló és önellenőrző blokk | Betűméret a törzsben | Csupa nagybetűs elem | Ismétlődő szövegegység |

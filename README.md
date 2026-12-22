@@ -19,12 +19,12 @@
 - **Kereshető, szűrhető, összecsukható** fogalomtár és követelménylista.
 - Offline is működik, a haladás csak a böngészőben tárolódik (localStorage, `mner1:` előtag); mentőfájlba menthető és visszatölthető (lásd lent).
 
-## A felület felépítése (2026. dec., „Margó”)
+## A felület felépítése (2026. dec., „Együtt”)
 
-Mindhárom tárgy ugyanazt a keretet használja (`ERS.shell`), részletesen a `DESIGN.md`-ben.
+Mindhárom tárgy ugyanazt a keretet használja (`ERS.shell`), részletesen a `DESIGN.md`-ben. A sötét részen döntesz vagy feladatot kapsz, a világoson olvasol; a képek forrása: `shared/img/FORRASOK.md`.
 
 - **Négy fő menüpont:** Ma, Tananyag, Gyakorlás, Haladás; asztalon fent, telefonon az alsó sávban. Mellettük csak a tárgyváltó, a kereső és a beállítások. A keresőből nyílik a Kézikönyv (fogalmak, személyek, szerzők, követelmények). Fiókmenü nincs.
-- **Hat szakasz minden leckében:** Lényeg, Tananyag, Így csináld, Ellenőrizd magad, Érettségi feladatok, Kapcsolódik. Alapból egy rész látszik, a végén „Kész, következő” gomb visz tovább; a „Teljes lecke egyben” kapcsoló az egészet mutatja, és a választás megmarad. Melyik adatmező hova kerül: `docs/redesign/phase4/CONTRACT.md`.
+- **Hat szakasz minden leckében:** Lényeg, Tananyag, Így csináld, Ellenőrizd magad, Érettségi feladatok, Kapcsolódik. Alapból egy rész látszik, a végén „Kész, következő” gomb visz tovább; a „Egy oldalon” kapcsoló az egészet mutatja, és a választás megmarad. Melyik adatmező hova kerül: `docs/redesign/phase4/CONTRACT.md`.
 - **Semmi nem szerepel kétszer:** a leckében egy összefoglaló (Lényeg) és egy önellenőrzés van; a `check-template.mjs` ezt mind a 143 leckén ellenőrzi. A kivett ismétlések naplója: `docs/redesign/facts-*.md`.
 - **Régi címek:** minden korábbi útvonal és horgony a megfelelő új helyre visz (`check-old-urls.mjs`).
 
@@ -173,4 +173,4 @@ Az `a11y.mjs`-hez az axe-core kell: `npm i --no-save axe-core`, vagy `AXE_CORE=/
 
 - A hivatalos feladatlapok és javítási-értékelési útmutatók az **Oktatási Hivatal** kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.
 - A teljes szöveggel közölt versek közkincsek; a szövegek az ELTE Verskorpuszból (a Magyar Elektronikus Könyvtár szövegei alapján) származnak.
-- Betűtípusok: Geist (felület és olvasószöveg), Geist Mono, Literata (versek, idézetek) – SIL Open Font License 1.1 (`assets/fonts/`).
+- Betűtípusok: Jost (címek), Barlow (minden más szöveg) – SIL Open Font License 1.1 (`assets/fonts/`).
