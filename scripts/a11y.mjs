@@ -102,7 +102,7 @@ try {
     // kis haladás és régi kártyaadat (a felület már nem használja, de olvasnia kell), hogy a közös terv is megjelenjen
     await p.goto(base + 'index.html');
     await p.evaluate(() => {
-      localStorage.clear();
+      localStorage.clear(); localStorage.setItem('erettsegi:theme', 'system');   /* az alap a sötét; itt a colorScheme dönt, így a világos is ellenőrizve van */
       const d = new Date(); d.setDate(d.getDate() - 1); const y = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
       localStorage.setItem('erettsegi:lastbackup', String(Date.now()));
       localStorage.setItem('erettsegi:profile', JSON.stringify({ subjects: ['m', 't', 'e'], dailyMin: 60, days: 5, onboarded: Date.now(), split: { m: 20, t: 20, e: 20 } }));

@@ -35,12 +35,12 @@ for (const ext of ['js', 'css']) {
   if (fs.existsSync(tf) && fs.readFileSync(tf, 'utf8') !== ERS_SRC[ext]) throw new Error(`A közös modul két példánya eltér: ${tf} ≠ shared/ers-core.${ext} – másold át: cp shared/ers-core.* ../tori-erettsegi/src/shared/`);
 }
 const sha10 = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 10);
-// betűk (Barlow, Jost) és a felület képei: egyetlen közös példány; a tantárgyi lapokból a saját @font-face szabályok kikerülnek
+// betűk (Barlow) és a felület képei: egyetlen közös példány; a tantárgyi lapokból a saját @font-face szabályok kikerülnek
 const RANGES = {
   latin: 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD',
   'latin-ext': 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'
 };
-const FONTS = [['Barlow', '400'], ['Barlow', '500'], ['Barlow', '600'], ['Jost', '400']].flatMap(([f, w]) => ['latin', 'latin-ext'].map(sub => ({ f, w, sub, file: `${f.toLowerCase()}-${sub}-${w}-normal.woff2` })));
+const FONTS = [['Barlow', '400'], ['Barlow', '500'], ['Barlow', '600']].flatMap(([f, w]) => ['latin', 'latin-ext'].map(sub => ({ f, w, sub, file: `${f.toLowerCase()}-${sub}-${w}-normal.woff2` })));
 fs.mkdirSync(path.join(OUT, 'shared/fonts'), { recursive: true });
 for (const x of FONTS) fs.copyFileSync(P('assets/fonts', x.file), path.join(OUT, 'shared/fonts', x.file));
 fs.mkdirSync(path.join(OUT, 'shared/img'), { recursive: true });
@@ -59,7 +59,7 @@ const externERS = (file) => {
   if (!mc || !mj) throw new Error('Nincs beágyazott közös modul: ' + file);
   if (mc[1] !== ERS_SRC.css || mj[1].replace(/<\\\/script/gi, '</script') !== ERS_SRC.js) throw new Error('A lapba ágyazott közös modul eltér a shared/ forrástól: ' + file + ' (futtasd újra a tantárgy buildjét)');
   html = html.replace(mc[0], () => `<link rel="stylesheet" href="../${ERS_FILES.css}">`).replace(mj[0], () => `<script src="../${ERS_FILES.js}"></script>`);
-  const faces = html.match(/@font-face\{font-family:["'](?:Barlow|Jost)["'][^}]*\}\n?/g) || [];
+  const faces = html.match(/@font-face\{font-family:["']Barlow["'][^}]*\}\n?/g) || [];
   if (faces.length !== FONTS.length) throw new Error('Váratlan számú betűszabály: ' + file + ' (' + faces.length + ')');
   for (const x of faces) html = html.replace(x, '');
   fs.rmSync(path.join(OUT, path.dirname(file), 'fonts'), { recursive: true, force: true });

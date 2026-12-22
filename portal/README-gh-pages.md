@@ -39,4 +39,4 @@ A haladás csak a látogató böngészőjében tárolódik (localStorage), ment�
 - A teljes szöveggel közölt versek közkincsek.
 - Térképalap: Natural Earth (közkincs).
 - A képek forrása és joga a forrástárolóban: `shared/img/FORRASOK.md`.
-- Betűtípusok: Barlow és Jost – SIL Open Font License 1.1.
+- Betűtípus: Barlow – SIL Open Font License 1.1.

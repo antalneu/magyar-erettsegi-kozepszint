@@ -1,8 +1,10 @@
-# Tervezési rendszer – érettségi (9. változat, „Együtt”)
+# Tervezési rendszer – érettségi (10. változat, „Film”)
 
-A 8. változatot („Margó”) váltja. A diák 2026. december 22-én választotta: a „Film” (nagy képek, sötét) és a „Csend” (világos, nyugodt) irány közös változata. A Margót azért vetette el, mert sablonosnak és a régi oldalhoz túl hasonlónak látta; asztali gépen se legyen nagyítottnak érezhető, és könnyen lehessen belőle tanulni.
+A 9. változatot („Együtt”) váltja. A diák 2026. december 22-én azt kérte, hogy a töri, a magyar és a matek leckék is a „Film” terv szerint épüljenek fel, mert az előző leckék a legrégebbi oldalra emlékeztették. Asztali gépen se legyen nagyítottnak érezhető, és könnyen lehessen belőle tanulni.
 
-**Az egy szabály:** *a sötét részen döntesz vagy feladatot kapsz, a világos részen olvasol.* Ebből következik minden oldal felépítése. Sötét témában a világos rész is sötét (`#10171a`), a döntési sáv ennél is mélyebb (`#070b0d`), így a különbség megmarad.
+**Az egy szabály:** *egy lecke néhány témából áll, és minden téma egy jelenet: kép, egy kérdés, a legfontosabb mondat, aztán a részletek.* A felület fekete, a színt a képek és a sárga kiemelés adja.
+
+**Sötét az alap.** A világos nézet a beállításokban és a lecke eszközsorában kapcsolható; olyankor a képes fej és a döntési sáv fekete marad, az olvasószöveg fehér lapon van.
 
 **Világ:** festmények, metszetek és korabeli fotók a tananyagból: a segesvári csata, a Képes krónika, Dürer, Hokuszai, a Fortepan. A kép viszi a színt és a hangulatot, a felület csendes.
 
@@ -19,7 +21,8 @@ A 8. változatot („Margó”) váltja. A diák 2026. december 22-én választo
 | Tananyag | balra ragadós kép a nyitott témakörrel, jobbra lenyíló témakörök a leckékkel |
 | Gyakorlás | sötét: „Mennyi időd van gyakorolni?” → világos: három képes csempe és sorok |
 | Haladás | világos: „12 lecke kész a 47-ből”, leckénként egy szakaszból álló csíkok → sötét: „Ezt érdemes átnézni” → világos: a többi |
-| Lecke | képes fej → balra a hat rész listája, jobbra az olvasószöveg, széles képernyőn oldaljegyzettel |
+| Lecke | balra a részek számozott listája, jobbra a rész: képes nyitó a kérdéssel, kiemelt mondat, anyag; mellette keskeny oszlop azzal, amit fejből kell tudni |
+| Műelemzés | mint a lecke, kép nélküli fejjel |
 | Témakör | képes fej (`he`), alatta világos listák |
 | Érettségi feladatok, próbák, szóbeli tételek | kettéosztva (`ls`): keskeny sötét rész balra (cím, mi ez, fő gomb), világos lista jobbra |
 | Egy érettségi feladat | kettéosztva (`ts`): széles sötét rész a feladatlappal, világos rész a megoldással |
@@ -33,22 +36,22 @@ Egy helyen élnek: `shared/ers-core.css`. Az alkalmazások nem definiálnak saj�
 
 | Token | Szerep | Világos | Sötét |
 |---|---|---|---|
-| `--bg` | a lap | `#f4f7f7` | `#10171a`, döntési sávban és fejlécben `#070b0d` |
-| `--raised` | panel, oldaljegyzet, vers, ábra | `#ffffff` | `#1a2327` |
-| `--fill`, `--fill-2` | kitöltés, ráhúzás | `#e6edee`, `#d8e2e4` | `#222e33`, `#2f3d43` |
-| `--ink`, `--ink-2`, `--ink-3` | szöveg, másodlagos, halvány | `#12282c`, `#3c5358`, `#4a6064` | `#eef2f2`, `#c5cecf`, `#a9b5b6` |
-| `--line`, `--line-2` | elválasztó, gomb- és mezőkeret | 13 %, 45 % tinta | 15 %, 44 % |
-| `--acc` | link, évszám, kijelölés, fókusz | `#0f6470` | `#e9c84a` |
-| `--done`, `--now`, `--rest` | kész, itt tartasz, hátravan | `#0f6470`, `#e0a800`, halvány tinta | `#a9d6dc`, `#e0a800`, halvány |
-| `--hilite`, `--hilite-ink` | szövegkiemelő | `#ffe48f`, `#12282c` | `#5b4a10`, `#ffffff` |
+| `--bg` | a lap | `#ffffff` | `#000000` |
+| `--raised` | panel, vers, ábra | `#f3f3f1` | `#141414` |
+| `--fill`, `--fill-2` | kitöltés, ráhúzás | `#eaeae7`, `#dcdcd8` | `#1f1f1f`, `#303030` |
+| `--ink`, `--ink-2`, `--ink-3` | szöveg, másodlagos, halvány | `#101010`, `#3a3a38`, `#5a5a56` | `#f1f1ef`, `#dcdcd8`, `#b4b4af` |
+| `--line`, `--line-2` | elválasztó, gomb- és mezőkeret | 15 %, 48 % fekete | 20 %, 49 % fehér |
+| `--acc` | link, kijelölés, fókusz | `#101010` | `#ffffff` |
+| `--done`, `--now`, `--rest` | kész, itt tartasz, hátravan | `#101010`, `#e0a800`, halvány | `#ffffff`, `#e9c84a`, halvány |
+| `--hilite`, `--hilite-ink` | szövegkiemelő | `#ffe48f`, `#101010` | `#5b4a10`, `#ffffff` |
 | `--ok`, `--bad`, `--warn` (`-soft`) | visszajelzés, mindig szóval vagy ikonnal együtt | | |
 
 Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb világos részen tintaszínű, sötét részen fehér. Színátmenet csak képen van, a felirat olvashatóságáért.
 
 ### Betűk
 
-- **Jost** 400 a címeknek (`--disp`), **Barlow** 400, 500, 600 minden másnak (`--sans`), **KaTeX** a képleteknek. Mindkettő az oldallal együtt töltődik (`assets/fonts/`, SIL OFL 1.1).
-- **Méretek:** `--t-s` 15, `--t-b` 18, `--t-m` 24, `--t-l` 32, `--t-xl` 36–52 px. 12 px csak az alsó sáv felirata. Egy oldalon legfeljebb hat méret, a lecke szövegében négy. A `check-shared` teszt ellenőrzi.
+- **Barlow** 400, 500, 600 mindennek (cím 500), **KaTeX** a képleteknek. Az oldallal együtt töltődik (`assets/fonts/`, SIL OFL 1.1).
+- **Méretek:** `--t-s` 15, `--t-b` 18, `--t-m` 24, 28 (telefonos jelenetcím), `--t-l` 32, `--t-xl` 36–52 px. 12 px csak az alsó sáv felirata. A `check-shared` teszt ellenőrzi.
 - Nagybetűs, ritkított címke és szemöldökcím nincs. Mondatkezdő nagybetű a címekben is.
 - Szövegsor legfeljebb 44em. Címeken `text-wrap: balance`.
 - **Magyar tipográfia:** „…” és »…«, gondolatjel, tizedesvessző, nem törő szóköz a szám és a mértékegység között, tegezés.
@@ -56,27 +59,46 @@ Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb v
 
 ### Tér, sarok, mozgás
 
-- Legnagyobb szélesség 1240 px, balra zárva; oldalmargó `--g` (18 px telefonon). Sávok belső tere 68 px, telefonon 34 px.
-- A kép sarka szögletes, a gombé kerek (99 px), panelé, mezőé és ábráé 10 px. Árnyék csak a felugró elemeken.
+- Legnagyobb szélesség 1304 px; oldalmargó `--g` (18 px telefonon). Sávok belső tere 68 px, telefonon 34 px.
+- Minden sarok szögletes. Árnyék csak a felugró elemeken.
 - A listákat hajszálvonal (`--line`) tagolja; kártyarács nincs.
 - Mozgás: `cubic-bezier(.2,.7,.2,1)`, 150 ms; csempe ráhúzásakor a kép 2,5 %-ot nő. Görgetésre előtűnő elem és oldalváltó animáció nincs. `prefers-reduced-motion` alatt semmi nem mozog.
 
 ## Keret
 
-- **Fejléc:** mindig sötét, 64 px (telefonon 56); képes fej fölött átlátszó, görgetéskor kap hátteret. Szóvédjegy, tárgyváltó, a négy fő menüpont (Ma, Tananyag, Gyakorlás, Haladás), keresés, beállítások. Telefonon a négy menüpont az alsó sávban van; összesen legfeljebb 8 navigációs vezérlő.
+- **Fejléc:** mindig fekete, 64 px (telefonon 56); képes fej fölött átlátszó, görgetéskor kap hátteret. Szóvédjegy, tárgyváltó, a négy fő menüpont (Ma, Tananyag, Gyakorlás, Haladás), keresés, beállítások. Telefonon a négy menüpont az alsó sávban van; összesen legfeljebb 8 navigációs vezérlő.
 - A tárgyváltó ugyanarra az oldalra visz a másik tárgyban, ha van megfelelője.
 - **Lábléc:** a képek forrása, a feladatlapok forrása, hol van a haladás.
 
 ## Lecke
 
-Hat rész, mindig ebben a sorrendben, ami nincs, kimarad: Lényeg, Tananyag, Így csináld, Ellenőrizd magad, Érettségi feladatok, Kapcsolódik.
+**Részek, mindig ebben a sorrendben:** Áttekintés, 2–7 téma, (matekban) Így oldd meg, Gyakorlás, Érettségi. A témák a lecke saját anyagából jönnek, a követelmény pontjai szerint:
 
-- **Váltás a részek között:** asztalon bal oldali ragadós lista, telefonon görgethető fülsor a kép alatt; az aktuális rész mindig ki van jelölve és látszik. Mellette előző és következő nyíl, számláló („2 / 6”).
-- **Egy oldalon / Részenként:** kapcsoló az egész lecke egyben olvasásához. A választás megmarad.
-- **Világos / sötét** a lecke eszközsorában is váltható. Telefonon az eszközsor a fő menü helyén, alul van.
-- **Kiemelések:** kulcsmondat sárga alap, évszám `--acc` színű, név félkövér, fogalom aláhúzott. Külön ki-be kapcsolhatók; az „Átfutás” a többi szöveget elhalványítja.
-- **Oldaljegyzet** (`.mg`): amit fejből kell tudni, vagy ahogy az érettségin kérdezik. 1200 px fölött a szöveg jobb oldalán, alatta a rész végén. Soha nincs benne olyan, ami nélkül a szöveg nem érthető.
-- A lecke végén egy fő gomb: „Kész, tovább: …”. Az „Ellenőrizd magad” attól nem lesz kész, hogy átgörgeted.
+| Tárgy | A felosztás helye |
+|---|---|
+| Magyar | `data/fejezetek.json` |
+| Töri | `../tori-erettsegi/src/data/fejezetek.json` |
+| Matek | `matek/src/parts/62b-temak.js` |
+
+Ezek a fájlok csak sorszámokkal mutatnak a lecke meglévő adataira, így a tartalom egy helyen marad, és a mentett haladás kulcsai nem változnak. A `check-chapters` teszt ellenőrzi, hogy minden elem pontosan egy témában van, és minden követelmény szerepel.
+
+- **Áttekintés:** a lényeg egy mondatban, a követelmények listája a témákra mutató linkekkel, a korszak egy vonalon (töri), a lecke pontokban; mellette a kötelező nevek és adatok, és hogy hogyan kérdezik.
+- **Téma:** képes nyitó a témát összefogó kérdéssel → a legfontosabb mondat → az anyag: táblázat, felsorolás, ábra, okok és következmények → gyakori hiba → „Megy már?” Egy témában egy kérdéssor van.
+- **Mellette („fejből”):** évszámok, szereplők, fogalmak, képletek. A kulcselem mindig nyitva, a többi „Még 6 név és fogalom” alatt.
+- **Váltás:** asztalon bal oldali ragadós lista, telefonon görgethető fülsor; előző és következő, számláló („2 / 7”). **Egy oldalon:** az egész lecke egyben, a választás megmarad.
+- **Kiemelések:** kulcsmondat sárga alap, évszám, név félkövér, fogalom aláhúzott. Külön ki-be kapcsolhatók.
+- **Régi címek:** a korábbi fejezet- és szakasznevek (`lxAlias`, a töriben `LX_ALIAS`) a megfelelő új részre visznek. A régi Tananyag pipája minden témát késznek jelöl.
+- A lecke végén egy fő gomb: „Kész, tovább: …”.
+
+Az elemek az `ERS.film` függvényeiből épülnek, a stílusuk `.f-*` (`shared/ers-core.css`):
+
+| Függvény | Mit ad |
+|---|---|
+| `sec` | egy rész: képes nyitó, fő hasáb, keskeny oszlop |
+| `key`, `b`, `box` | a legfontosabb mondat, egy blokk címmel, doboz a keskeny oszlopban |
+| `map`, `flow` | követelménytérkép, korszak egy vonalon |
+| `table`, `dl`, `kv` | táblázat, név és magyarázat lista, „kulcs: szöveg” pontok táblázatba |
+| `more`, `two`, `rec` | „Még N” lenyíló, két hasáb, felidézés |
 
 ## Közös oldalelemek
 

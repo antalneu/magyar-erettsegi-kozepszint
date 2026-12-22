@@ -8,10 +8,10 @@
 
 ## Mi van benne?
 
-- **Tananyag**: 47 lecke hat szakaszban (lásd lent), részenként elmentett haladással. Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckék Tananyag szakasza rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
+- **Tananyag**: 47 lecke témákra bontva (lásd lent), részenként elmentett haladással. Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckék Tananyag szakasza rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
 - **Gyakorlás**: kvíz, memoriter, szövegalkotási műhely, önértékelő lapok.
 - **Mű-oldalak** (`#/szerzok/mu/<mű>`): letisztult, legfeljebb hat fejezet. **A lényeg**: egy mondat a műről, szerző, keletkezés, műfaj, korstílus, téma, szerkezet, drámánál a színház a mű korában. **A vers szövege** (ha közkincs). **Elemzés**: versnél keletkezés, beszédhelyzet, forma (adatsorokban), a vers menete, képek, az értelmezés folytatása. Az első mondat csak a lényegben szerepel, a lecke jegyzete „Bővebben” alatt. **Motívumok és kulcsrészletek**, **Szereplők** (szereplőháló) és **Az érettségin**: tipp, legfeljebb 3 felvetett kérdés és 4 kapcsolódás (a többi összecsukva), memoriter (ha a vers szövege fent van, összecsukva), fogalmazás. A követelmény-ellenőrzőlista megszűnt. A régi fejezetazonosítók (`wk-szinhaz`, `wk-reszletek`, `wk-kerdesek`, `wk-kapcsolatok`, `wk-memoriter`, `wk-fogalmazas`) a helyükre került alcímeken megmaradtak.
-- **Nyelvtan és szövegalkotás**: a nyelvi leckék Tananyag szakasza szakaszonként 2–4 kiemelt ponttal indul (`short`), utána a táblázat, a példák és az „Így döntesz” szabály; a teljes magyarázat „Bővebben” alatt nyílik. A fogalmaknál az első mondat látszik. A szövegalkotási leckék módszere rövid lépéslistával kezdődik (`methodShort`), a részletes leírás lenyitható. A fogalmazás-útmutatók (`#/gyakorlas/fogalmazas/<típus>`) elöl csak a lényeget mutatják: „Ezt kéri a feladat”, a dolgozat felépítése, legfeljebb négy pontvesztés, a pontozás röviden; a kérdések, a lépések, a vázlatminta, a fordulatok és az ellenőrzőlista a „Bővebben” részben nyílnak.
+- **Nyelvtan és szövegalkotás**: a nyelvi leckék minden témája 2–4 kiemelt ponttal indul (`short`), utána a táblázat, a példák és az „Így döntesz” szabály; a teljes magyarázat „Bővebben” alatt nyílik. A fogalmaknál az első mondat látszik. A szövegalkotási leckék módszere rövid lépéslistával kezdődik (`methodShort`), a részletes leírás lenyitható. A fogalmazás-útmutatók (`#/gyakorlas/fogalmazas/<típus>`) elöl csak a lényeget mutatják: „Ezt kéri a feladat”, a dolgozat felépítése, legfeljebb négy pontvesztés, a pontozás röviden; a kérdések, a lépések, a vázlatminta, a fordulatok és az ellenőrzőlista a „Bővebben” részben nyílnak.
 - **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
 - **Próbaérettségi** (`#/proba`): a hat teljes, 2024 óta érvényes szerkezetű hivatalos feladatsor egyikének megírása a vizsga rendje szerint (I. feladatlap 90 perc, II. feladatlap 150 perc, órával), utána önpontozás a hivatalos megoldások és az értékelési sávok alapján, eredmény vizsgarészenként és témakörönként (lásd lent).
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.
@@ -21,11 +21,11 @@
 
 ## A felület felépítése (2026. dec., „Együtt”)
 
-Mindhárom tárgy ugyanazt a keretet használja (`ERS.shell`), részletesen a `DESIGN.md`-ben. A sötét részen döntesz vagy feladatot kapsz, a világoson olvasol; a képek forrása: `shared/img/FORRASOK.md`.
+Mindhárom tárgy ugyanazt a keretet használja (`ERS.shell`), részletesen a `DESIGN.md`-ben. Az alap sötét, a világos nézet kapcsolható; a képek forrása: `shared/img/FORRASOK.md`.
 
 - **Négy fő menüpont:** Ma, Tananyag, Gyakorlás, Haladás; asztalon fent, telefonon az alsó sávban. Mellettük csak a tárgyváltó, a kereső és a beállítások. A keresőből nyílik a Kézikönyv (fogalmak, személyek, szerzők, követelmények). Fiókmenü nincs.
-- **Hat szakasz minden leckében:** Lényeg, Tananyag, Így csináld, Ellenőrizd magad, Érettségi feladatok, Kapcsolódik. Alapból egy rész látszik, a végén „Kész, következő” gomb visz tovább; a „Egy oldalon” kapcsoló az egészet mutatja, és a választás megmarad. Melyik adatmező hova kerül: `docs/redesign/phase4/CONTRACT.md`.
-- **Semmi nem szerepel kétszer:** a leckében egy összefoglaló (Lényeg) és egy önellenőrzés van; a `check-template.mjs` ezt mind a 143 leckén ellenőrzi. A kivett ismétlések naplója: `docs/redesign/facts-*.md`.
+- **Témákra bontott leckék:** Áttekintés, 2–7 téma, (matekban) Így oldd meg, Gyakorlás, Érettségi. Minden téma egy képpel és egy kérdéssel nyit. Alapból egy rész látszik, az „Egy oldalon” kapcsoló az egészet mutatja, és a választás megmarad. A felosztás: `data/fejezetek.json`, a töri tárolóban `src/data/fejezetek.json`, matekban `matek/src/parts/62b-temak.js`; ellenőrzi: `check-chapters.mjs`.
+- **Semmi nem szerepel kétszer:** a leckében egy összefoglaló (Áttekintés) van, témánként legfeljebb egy „Megy már?”; a `check-template.mjs` ezt mind a 143 leckén ellenőrzi. A kivett ismétlések naplója: `docs/redesign/facts-*.md`.
 - **Régi címek:** minden korábbi útvonal és horgony a megfelelő új helyre visz (`check-old-urls.mjs`).
 
 ## Felépítés
@@ -162,7 +162,8 @@ node scripts/check-pwa.mjs          # telepíthetőség, tantárgyankénti előt
 node scripts/check-proba.mjs        # próbaérettségi (magyar + matek): óra, választás, pontozás, eredmény, tisztítás – 1280 és 390 px (build/combined)
 node scripts/check-old-urls.mjs     # minden régi cím (PDF-linkek, PWA-parancsikonok, statikus leckék, régi útvonalak) értelmes helyre visz (build/combined)
 node scripts/check-migrate.mjs      # az újratervezés előtti tárolt haladás (scripts/fixtures/) betöltése: semmi sem vész el, a haladás látszik (build/combined)
-node scripts/check-template.mjs     # a lecke hat szakasza, egy önellenőrzés, nincs ismétlődés, azonos navigáció a három tárgyban (build/combined)
+node scripts/check-chapters.mjs     # a témákra bontás: semmi nem maradt ki, semmi nincs kétszer, minden követelmény megvan
+node scripts/check-template.mjs     # a lecke részei és témái, nincs ismétlődés, azonos navigáció a három tárgyban (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
 node scripts/audit-clutter.mjs --lessons all   # mérés: képernyőszám, szakaszok, betűméretek, ismétlődés (build/reports/clutter.json)
 ```
@@ -173,4 +174,4 @@ Az `a11y.mjs`-hez az axe-core kell: `npm i --no-save axe-core`, vagy `AXE_CORE=/
 
 - A hivatalos feladatlapok és javítási-értékelési útmutatók az **Oktatási Hivatal** kiadványai (oktatas.hu), eredeti formában, hivatkozással szerepelnek.
 - A teljes szöveggel közölt versek közkincsek; a szövegek az ELTE Verskorpuszból (a Magyar Elektronikus Könyvtár szövegei alapján) származnak.
-- Betűtípusok: Jost (címek), Barlow (minden más szöveg) – SIL Open Font License 1.1 (`assets/fonts/`).
+- Betűtípus: Barlow – SIL Open Font License 1.1 (`assets/fonts/`).

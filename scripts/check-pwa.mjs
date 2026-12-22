@@ -39,7 +39,7 @@ try {
   const cached = () => pg.evaluate(async () => { const k = (await caches.keys()).find(x => x.startsWith('erettsegi-files-')); if (!k) return null; const base = new URL('./', navigator.serviceWorker.controller.scriptURL).href; return { k, files: (await (await caches.open(k)).keys()).map(r => decodeURI(r.url.replace(base, ''))) }; });
   const SUBS = ['magyar', 'tori', 'matek'];
   let c0 = await cached();
-  ok(c0 && c0.files.filter(f => f !== '__files__.json').length === 23 && !c0.files.some(f => /^(magyar|tori|matek)\//.test(f)), `telepítéskor csak a kezdőoldal 23 fájlja (köztük a betűk és a képek) töltődik le, tantárgy nem (${c0 && c0.files.length})`);
+  ok(c0 && c0.files.filter(f => f !== '__files__.json').length === 21 && !c0.files.some(f => /^(magyar|tori|matek)\//.test(f)), `telepítéskor csak a kezdőoldal 21 fájlja (köztük a betűk és a képek) töltődik le, tantárgy nem (${c0 && c0.files.length})`);
   // internet nélkül egy még le nem töltött tantárgy: értesítő oldal, nem csendben a kezdőoldal
   await ctx.setOffline(true);
   for (const [u, what] of [['magyar/index.html#/proba', 'magyar'], ['ismetles.html', 'Ismétlés']]) {

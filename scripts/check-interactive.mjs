@@ -120,7 +120,7 @@ async function mondat(b, base, W) {
   const ctx = await b.newContext({ viewport: { width: W, height: 900 }, serviceWorkers: 'block' }); const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   const ok0 = ok; { const ok = (c, m) => ok0(c, `mondatelemző (${W} px): ${m}`);
-  await p.goto(base + 'magyar/index.html#/tananyag/ny-mondattan/igy'); await p.waitForSelector('#main .me .me-w', { state: 'visible' });
+  await p.goto(base + 'magyar/index.html#/tananyag/ny-mondattan/ellenorizd'); await p.waitForSelector('#main .me .me-w', { state: 'visible' });
   const press = async (txt) => { const h = p.locator('#main .me button.me-w', { hasText: new RegExp('^' + txt + '$') }).first(); await h.focus(); await p.keyboard.press('Space'); };
   const act = async (a) => { await p.locator(`#main .me [data-me="${a}"]`).first().focus(); await p.keyboard.press('Enter'); };
   ok(/1\. mondat/.test(await p.textContent('.me-count')), 'első mondat látszik');
@@ -190,15 +190,15 @@ async function okok(b, base, W) {
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(base + 'tori/index.html#/tananyag'); await p.waitForSelector('a[href^="#/tananyag/"]');
   const ids = [...new Set(await p.$$eval('a[href^="#/tananyag/"]', as => as.map(a => a.getAttribute('href').split('/')[2]).filter(x => /^[a-z0-9-]+$/.test(x) && x.includes('-'))))];
-  let n = 0;
-  for (const id of ids) {
-    await p.goto(base + 'tori/index.html#/tananyag/' + id + '/okok'); const has = await p.waitForSelector('#sec-tananyag .cx', { state: 'attached', timeout: 8000 }).then(() => true, () => false);
-    if (!has) continue;
-    /* egyetlen ok–okozat ábra: a lánc és a hosszú távú lista elemszáma egyezik a (felolvasott) ábrafelirattal, minden sorban ok és következmény */
-    const r = await p.evaluate(() => { const sec = document.getElementById('sec-tananyag'), fs = sec.querySelectorAll('.cx'), f = fs[0], cap = f.querySelector('figcaption'), m = cap ? cap.textContent.match(/(\d+) ok\D+(\d+) hosszabb/) : null, rows = [...f.querySelectorAll('.cx-chain > li')];
-      return { n: fs.length, vis: !!f.offsetParent, cap: !!cap, wantOk: m ? +m[1] : -1, wantKv: m ? +m[2] : -1, ok: rows.length, kv: f.querySelectorAll('.cx-long > li').length, full: rows.every(li => (li.querySelector('.cx-ok') || {}).textContent && (li.querySelector('.cx-ef') || {}).textContent), ov: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) > innerWidth }; });
-    ok(r.n === 1 && r.vis && r.cap, `ok-okozat (${W} px) ${id}: nem pontosan egy látható, feliratos ábra (${r.n})`);
-    ok(r.ok === r.wantOk && r.kv === r.wantKv, `ok-okozat (${W} px) ${id}: az elemek száma eltér a felirattól (${r.ok}/${r.wantOk}, ${r.kv}/${r.wantKv})`);
+  let n = 0; const DIR = path.join(ROOT, '../tori-erettsegi/src/data'), LD = Object.fromEntries(fs.readdirSync(DIR).filter(f => /^leckek-/.test(f)).flatMap(f => { const x = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')); return (Array.isArray(x) ? x : x.leckek).map(l => [l.id, l]); }));
+  for (const id of ids.filter(x => LD[x])) {
+    await p.goto(base + 'tori/index.html#/tananyag/' + id + '/okok'); const has = await p.waitForSelector('.lxc .f-cau', { state: 'attached', timeout: 8000 }).then(() => true, () => false);
+    if (!has) { ok(!(LD[id].miert || []).length, `ok-okozat (${W} px) ${id}: nincs ok–okozat a leckében`); continue; }
+    /* ok–okozat a témákban: a leckében minden ok pontosan egyszer, a következményével együtt; a hosszú távú következmények is mind megvannak */
+    const r = await p.evaluate(() => { const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], rows = T.flatMap(t => [...t.querySelectorAll('.f-cau > li')]), tx = (e, q) => ((e.querySelector(q) || {}).textContent || '').trim();
+      return { all: document.querySelectorAll('.f-cau > li').length, ok: rows.length, kv: T.flatMap(t => [...t.querySelectorAll('.f-kv > li')]).length, uniq: new Set(rows.map(li => tx(li, '.f-ok'))).size, full: rows.every(li => tx(li, '.f-ok') && /^Következmény: ./.test(tx(li, '.f-ef'))), vis: !!document.querySelector('#sec-tananyag:not([hidden])'), ov: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) > innerWidth }; });
+    ok(r.vis, `ok-okozat (${W} px) ${id}: a régi /okok cím nem az első témát nyitja`);
+    ok(r.ok === LD[id].miert.length && r.all === r.ok && r.uniq === r.ok && r.kv === (LD[id].kovetkezmenyek || []).length, `ok-okozat (${W} px) ${id}: az elemek száma eltér az adattól (${r.ok}/${LD[id].miert.length}, ${r.kv}/${(LD[id].kovetkezmenyek || []).length})`);
     ok(r.full, `ok-okozat (${W} px) ${id}: van sor ok vagy következmény nélkül`); ok(!r.ov, `ok-okozat (${W} px) ${id}: túlcsordulás`);
     n++;
   }
@@ -216,6 +216,6 @@ srv.listen(0, async () => {
     nOk = await okok(b, base, W);
   }
   await b.close(); srv.close();
-  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok-okozati ábra; 390 és 1280 px)`);
+  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok–okozati rész; 390 és 1280 px)`);
   process.exit(fails ? 1 : 0);
 });

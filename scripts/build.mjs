@@ -83,7 +83,6 @@ const fontsCSS = (dir) => {
   };
   for (const sub of ['latin', 'latin-ext']) {
     for (const w of ['400', '500', '600']) face('Barlow', `barlow-${sub}-${w}-normal.woff2`, 'normal', w, sub); // minden szöveg
-    face('Jost', `jost-${sub}-400-normal.woff2`, 'normal', '400', sub); // címek
   }
   return out;
 };

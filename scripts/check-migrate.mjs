@@ -30,10 +30,10 @@ const base = `http://localhost:${srv.address().port}/`;
 let fails = 0; const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
 
 // a régi érték benne van-e az újban (objektum: minden régi mező; tömb, szám, szöveg: egyezés)
-/* a leckék fejezetpipáinál (…ch.<lecke>) az „hat szakasz” átalakítás új szakaszazonosítót fűzhet a régiek mögé; a régiek sorrendben maradnak */
+/* a leckék fejezetpipáinál (…ch.<lecke>) az átalakítások új részazonosítót (hat szakasz, majd a témák: tananyag-2 …) fűzhetnek a régiek mögé; a régiek sorrendben maradnak */
 const SECS = ['lenyeg', 'tananyag', 'igy', 'ellenorizd', 'feladatok', 'kapcsolodik'];
 function within(oldV, newV, at, miss) {
-  if (/(^mner1:learn|^emm)\.ch\.[a-z0-9-]+$|^tortkozep\.v1\.lessons\.[a-z0-9-]+\.ch$/.test(at) && Array.isArray(oldV) && Array.isArray(newV) && JSON.stringify(newV.slice(0, oldV.length)) === JSON.stringify(oldV) && newV.slice(oldV.length).every(x => SECS.includes(x))) return;
+  if (/(^mner1:learn|^emm)\.ch\.[a-z0-9-]+$|^tortkozep\.v1\.lessons\.[a-z0-9-]+\.ch$/.test(at) && Array.isArray(oldV) && Array.isArray(newV) && JSON.stringify(newV.slice(0, oldV.length)) === JSON.stringify(oldV) && newV.slice(oldV.length).every(x => SECS.includes(x) || (/^tananyag-[2-7]$/.test(x) && newV.includes('tananyag')))) return;
   if (oldV && typeof oldV === 'object' && !Array.isArray(oldV)) {
     if (!newV || typeof newV !== 'object' || Array.isArray(newV)) { miss.push(at + ' (nem objektum)'); return; }
     for (const k of Object.keys(oldV)) { if (!(k in newV)) miss.push(at + '.' + k + ' (hiányzik)'); else within(oldV[k], newV[k], at + '.' + k, miss); }
@@ -81,7 +81,7 @@ ok(/Kész leckék\s+2\/\d+/.test(texts['t#/haladas']), 'Töri: a Haladás oldalo
 ok(/Kész leckék\s+2\/\d+/.test(texts['e#/haladas']), 'Matek: a Haladás oldalon látszik a 2 kész lecke');
 ok(/Érettségi feladatok\s+1\/\d+ sikerült/.test(texts['t#/haladas']), 'Töri: a Haladás oldalon látszik a sikerült hivatalos feladat');
 ok(/Érettségi részfeladatok\s+2\/\d+ sikerült/.test(texts['e#/haladas']), 'Matek: a Haladás oldalon látszik a 2 sikerült érettségi részfeladat');
-ok(/A lecke kész/.test(texts['t#/tananyag/' + APPS.t.lesson]) && /A lecke kész/.test(texts['e#/tananyag/' + APPS.e.lesson]), 'Töri, Matek: a kész lecke oldalán „A lecke kész”');
+ok(/a lecke kész/i.test(texts['t#/tananyag/' + APPS.t.lesson]) && /a lecke kész/i.test(texts['e#/tananyag/' + APPS.e.lesson]), 'Töri, Matek: a kész lecke oldalán ott van, hogy „a lecke kész”');
 
 // a tároló a bejárás után
 const after = await page.evaluate(() => { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); o[k] = localStorage.getItem(k); } return o; });
@@ -95,6 +95,7 @@ for (const [k, v] of Object.entries(FX.keys)) {
 }
 const mch = (parse(after['mner1:learn']).ch || {})['ir-arany'] || [];
 ok(mch.includes('lenyeg') && mch.includes('tananyag') && !mch.includes('igy'), 'Magyar: a régi fejezetpipák a Lényeg és a Tananyag szakaszon látszanak, az Így csináldon nem (' + mch.join(', ') + ')');
+ok(mch.includes('tananyag-2'), 'Magyar: aki a régi Tananyagot végigolvasta, annak minden témája kész');
 ok(!lost.length, 'minden régi érték megmaradt' + (lost.length ? ':\n   ' + lost.slice(0, 20).join('\n   ') : ` (${Object.keys(FX.keys).length} kulcs)`));
 const cardsOk = parse(after['mner1:state']).cards && parse(after['mner1:state']).cards['ir-ady:f0'] && after['tortkozep.v1.leitner'] && after['emm.cards'];
 ok(!!cardsOk, 'a régi kártyaadat megmaradt mindhárom tárgyban');

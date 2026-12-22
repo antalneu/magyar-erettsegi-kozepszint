@@ -2,7 +2,17 @@
  "_": "Szövegegységek (normalizált, kisbetűs, írásjel nélkül), amelyek egy leckén belül szándékosan ismétlődhetnek, és leckék, amelyekben az emoji maga a tananyag. Új elemet csak indoklással a commit üzenetében.",
  "units": [
   "a nagy világon e kivűlnincsen számodra helyáldjon vagy verjen sors kezeitt élned halnod kell",
-  "már vénülő kezemmelfogom meg a kezedetmár vénülő szememmelőrizem a szemedet"
+  "már vénülő kezemmelfogom meg a kezedetmár vénülő szememmelőrizem a szemedet",
+  "a csatolt terület népességének kb harmada",
+  "az 1956os forradalom és szabadságharc",
+  "pa+b=pa+pb−pabpa+b=pa+pbpabpa+b=pa+pb−pab",
+  "lírai költemény  ars poetica",
+  "lírai költemény  háborúellenes vers",
+  "filozófiai gondolati költemény",
+  "lírai költemény gondolati vers",
+  "2026 októberi esszéfeladat javasolt műve"
  ],
- "emojiLessons": ["ny-digitalis"]
+ "emojiLessons": [
+  "ny-digitalis"
+ ]
 }
