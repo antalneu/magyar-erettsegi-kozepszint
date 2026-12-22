@@ -122,7 +122,9 @@ self.addEventListener('fetch', function (e) {
     /* kép vagy PDF: tárból, ha megvan; különben letöltés és eltevés */
     e.respondWith(caches.open(ASSET_CACHE).then(function (c) {
       return c.match(abs(path)).then(function (hit) {
-        return hit || fetch(req).then(function (res) { if (res.status === 200) c.put(abs(path), res.clone()); return res; });
+        return hit || fetch(req).then(function (res) { if (res.status === 200) c.put(abs(path), res.clone()); return res; })
+          /* internet nélkül a nagy leckekép helyett a letöltött kisebb jelenik meg */
+          .catch(function (er) { return c.match(abs(path.replace(/-1600\.webp$/, '-800.webp'))).then(function (small) { if (small) return small; throw er; }); });
       });
     }));
     return;

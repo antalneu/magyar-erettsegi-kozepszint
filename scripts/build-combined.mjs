@@ -79,7 +79,14 @@ const SUBJECTS = [
 // exams: a három írásbeli napja (az ismétlés ütemezője ehhez igazít; ERS.exams) – a tantárgyak adataiból, lent számolva
 let EXAMS = null, TOTALS = null;
 // totals: leckék száma tantárgyanként (a közös terv ebből osztja el a napi időt); review: a közös Ismétlés oldal
-const site = (sibling) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
+// Képek: minden leckének saját képe van (shared/img/<lecke>-800|1600.webp); a forrásmegjelölést és a kivágást a kepek.json adja
+const PICS = JSON.parse(fs.readFileSync(P('shared/img/kepek.json'), 'utf8'));
+const picsFor = (ids) => Object.fromEntries(ids.map(k => {
+  if (!PICS[k]) throw new Error('shared/img/kepek.json: nincs kép ehhez: ' + k);
+  for (const s of [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
+  return [k, PICS[k]];
+}));
+const site = (sibling, pics) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', pics, sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
 if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
@@ -92,10 +99,10 @@ const pwaHead = (root) => [
   '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
   `<script>window.__PWA_ROOT__=${JSON.stringify(root)};\n${PWA_JS}</script>`
 ].join('\n');
-const inject = (file, sibling) => {
+const inject = (file, sibling, pics) => {
   const f = path.join(OUT, file); const html = fs.readFileSync(f, 'utf8');
   if (!html.includes('<head>')) throw new Error('Nincs <head>: ' + file);
-  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling) + '\n' + pwaHead('../')));
+  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling, pics) + '\n' + pwaHead('../')));
 };
 
 // a kezdőoldal adatai a két oldal beágyazott adataiból
@@ -139,9 +146,9 @@ const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
 EXAMS = { m: MD.meta.examDate, t: TD.vizsga.irasbeli.datum, e: ED.exam };
 for (const [k, v] of Object.entries(EXAMS)) if (!/^\d{4}-\d{2}-\d{2}$/.test(v || '')) throw new Error('Hibás vizsgadátum: ' + k + ' = ' + v);
 TOTALS = { m: MD.lessons.length, t: TD.leckek.length, e: ED.lessons.length };
-inject('magyar/index.html', '../tori/index.html');
-inject('tori/index.html', '../magyar/index.html');
-inject('matek/index.html', '../magyar/index.html');
+inject('magyar/index.html', '../tori/index.html', picsFor(Object.keys(mLessons)));
+inject('tori/index.html', '../magyar/index.html', picsFor(Object.keys(tLessons)));
+inject('matek/index.html', '../magyar/index.html', picsFor(Object.keys(eLessons)));
 const huDay = (s) => { const [y, m, d] = s.split('-').map(Number); const dt = new Date(y, m - 1, d); return `${y}. ${dt.toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })} (${dt.toLocaleDateString('hu-HU', { weekday: 'long' })})`; };
 const huDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }); };
 // a közös oldal nyilvános címe (GitHub Pages): beágyazott előnézetből ide mutat a telepítési útmutató
@@ -167,11 +174,11 @@ data.e = { title: 'Matematika', short: 'Matek, emelt szint', href: 'matek/index.
 const safeJSON = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const katexCssFile = fs.readdirSync(path.join(OUT, 'matek', 'js')).find(f => /^katex-css\.[0-9a-f]+\.css$/.test(f));
 const portalSrc = fs.readFileSync(P('portal/index.html'), 'utf8');
-const portalERS = `<script>window.__SITE__=${JSON.stringify({ exams: EXAMS, totals: TOTALS, img: 'shared/img/', review: 'ismetles.html', subjects: SUBJECTS.map(x => Object.assign({}, x, { href: x.href.replace('../', '') })) })};</script>\n<script src="${ERS_FILES.js}"></script>`;
+const portalERS = (pics) => `<script>window.__SITE__=${JSON.stringify({ exams: EXAMS, totals: TOTALS, img: 'shared/img/', pics, review: 'ismetles.html', subjects: SUBJECTS.map(x => Object.assign({}, x, { href: x.href.replace('../', '') })) })};</script>\n<script src="${ERS_FILES.js}"></script>`;
 const portalCSSLink = `<link rel="preload" href="shared/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="${ERS_FILES.css}">`;
 if (!portalSrc.includes('<!--ERS-->') || !portalSrc.includes('<!--ERSCSS-->')) throw new Error('portal/index.html: hiányzik az <!--ERS--> jelölő');
 const portal = portalSrc.replace('/*__DATA__*/', () => safeJSON(data))
-  .replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS);
+  .replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS(picsFor(['heade', ...[mLessons, tLessons, eLessons].flatMap(Object.keys)])));
 fs.writeFileSync(path.join(OUT, 'index.html'), portal.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 
 // ---------- Közös Ismétlés: ismetles.html + review/*.json ----------
@@ -186,7 +193,7 @@ const rvData = {
               t: { name: 'Történelem', short: 'Töri', href: 'tori/index.html', tasks: RV.files['tasks-t'] },
               e: { name: 'Matematika (emelt szint)', short: 'Matek', href: 'matek/index.html', tasks: RV.files['tasks-e'] } }
 };
-const rvHtml = rvSrc.replace('/*__PORTAL_CSS__*/', () => portalCss).replace('/*__DATA__*/', () => safeJSON(rvData)).replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS);
+const rvHtml = rvSrc.replace('/*__PORTAL_CSS__*/', () => portalCss).replace('/*__DATA__*/', () => safeJSON(rvData)).replace('<!--ERSCSS-->', () => portalCSSLink).replace('<!--ERS-->', () => portalERS({}));
 fs.writeFileSync(path.join(OUT, 'ismetles.html'), rvHtml.replace('<head>', () => '<head>\n<link rel="icon" href="icons/favicon-32.png" sizes="32x32">\n<link rel="icon" href="icons/icon.svg" type="image/svg+xml">\n' + pwaHead('./')));
 console.log('Közös Ismétlés: ' + Object.entries(RV.stats).map(([k, v]) => `${k} ${v.n} (${(v.bytes / 1024).toFixed(0)} KB)`).join(', '));
 
@@ -219,7 +226,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest
 // a képek és PDF-ek megnyitáskor vagy a kezdőoldal tantárgyankénti letöltés gombjával. Minden fájl tartalomhash-sel (a service worker ebből tudja, mi változott).
 const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
 const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
-const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, ...FONTS.map(x => 'shared/fonts/' + x.file), ...['heade', 'podvecer', 'parlament', 'hokusai'].map(k => `shared/img/${k}-800.webp`), 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, ...FONTS.map(x => 'shared/fonts/' + x.file), ...['heade', 'ir-petofi', 'kozepkor-honfoglalas-kalandozasok', 'szamtani-mertani'].map(k => `shared/img/${k}-800.webp`), 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
 const APP_FILE = /^(magyar|tori|matek)\/(index\.html|data\/[^/]+\.json|fonts\/[^/]+\.woff2|js\/[^/]+\.(js|css))$/;
 const APPS = { magyar: [], tori: [], matek: [], review: [] }, appBytes = { magyar: 0, tori: 0, matek: 0, review: 0 };
 // a közös Ismétlés (oldal, kártya- és feladatlisták, PDF-író) külön csoport: a service worker akkor teszi el, amikor megnyitják
@@ -230,7 +237,7 @@ for (const rel of walk(OUT).sort()) {
   if (PORTAL.includes(rel)) { FILES[rel] = sha(fs.readFileSync(path.join(OUT, rel))); continue; }
   if (REVIEW_FILE(rel)) { const b = fs.readFileSync(path.join(OUT, rel)); FILES[rel] = sha(b); APPS.review.push(rel); appBytes.review += b.length; continue; }
   if (/\.html?$/.test(rel) && !/^(magyar|tori|matek)\//.test(rel)) throw new Error('Váratlan HTML a csomagban: ' + rel);
-  if (/^shared\/img\/[a-z]+-\d+\.webp$/.test(rel)) { const b = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(b); files.push([rel, b.length]); continue; }
+  if (/^shared\/img\/[a-z0-9-]+-(800|1600)\.webp$/.test(rel)) { const b = fs.readFileSync(path.join(OUT, rel)); ASSETS[rel] = sha(b); files.push([rel, b.length]); continue; }
   if (!/^(magyar|tori|matek)\//.test(rel)) continue;
   const buf = fs.readFileSync(path.join(OUT, rel)), subj = rel.split('/')[0];
   if (APP_FILE.test(rel)) { FILES[rel] = sha(buf); APPS[subj].push(rel); appBytes[subj] += buf.length; continue; }
@@ -240,7 +247,9 @@ for (const rel of walk(OUT).sort()) {
 }
 for (const k of ['magyar', 'tori', 'matek']) if (!APPS[k].includes(k + '/index.html')) throw new Error('Hiányzó tantárgyi lap: ' + k);
 if (!APPS.review.includes('ismetles.html') || APPS.review.length !== 5) throw new Error('A közös Ismétlés fájljai hiányosak: ' + APPS.review.join(', '));
-fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files, apps: Object.fromEntries(Object.keys(APPS).map(k => [k, { files: APPS[k].length, bytes: appBytes[k] }])) }));
+// a tantárgy letöltésével a leckék kisebb képei is eltevődnek (a nagyot internet nélkül a sw.js ezzel pótolja)
+const LESSON_PICS = Object.fromEntries([['magyar', mLessons], ['tori', tLessons], ['matek', eLessons]].map(([k, x]) => [k, Object.keys(x).map(id => `shared/img/${id}-800.webp`)]));
+fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files, pics: LESSON_PICS, apps: Object.fromEntries(Object.keys(APPS).map(k => [k, { files: APPS[k].length, bytes: appBytes[k] }])) }));
 FILES['offline-assets.json'] = sha(fs.readFileSync(path.join(OUT, 'offline-assets.json')));
 const VERSION = sha(Buffer.from(JSON.stringify([FILES, ASSETS])));
 const sw = fs.readFileSync(P('portal/sw.js'), 'utf8');

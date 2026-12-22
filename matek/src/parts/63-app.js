@@ -197,7 +197,7 @@
   function bar(done, total) { return '<div class="bar" aria-hidden="true"><span style="width:' + (done / (total || 1) * 100) + '%"></span></div>'; }
 
   /* a témakörök képei (közös shared/img; forrás: FORRASOK.md) */
-  const V = ERS.view, TIMG = { t1: "durer", t2: "venice", t3: "hokusai", t4: "temple", t5: "seurat" };
+  const V = ERS.view, TIMG = { t1: "halmazok", t2: "hatvany-gyok", t3: "integral", t4: "egybevagosag", t5: "valoszinuseg" };
   const rowO = (href, t, s, m) => ({ href, t, s, m });
 
   function setTitle(t) { document.title = t ? t + " – Matematika (emelt szint) – érettségi" : "Matematika (emelt szint) – érettségi"; }
@@ -220,7 +220,7 @@
     const src = [...PATH].reverse().filter(l => getStatus(l.id) > 0).concat(nx ? [nx] : PATH), xp = src.reduce((a, l) => a || xLessonParts(l.id).find(x => xprob[x.key] !== "ok"), null);
     if (xp) add("#/erettsegi?x=" + xp.key, "Hivatalos feladat", esc(xp.ex.label + ", " + xp.t.n + ". feladat " + xp.p.k + ")"), esc(BY_ID[xp.tags[0]].title) + ", " + xp.p.pts + " pont", Math.max(3, Math.round(xp.p.pts * 1.5)));
     const st = plan ? planState() : null;
-    return V.hero({ img: "temple", h: "Matematika",
+    return V.hero({ img: nx ? V.key(nx.id, TIMG[nx.topic]) : TIMG.t3, h: "Matematika",
       p: nx ? "<b>" + esc(nx.title) + "</b> " + (started ? "következik. " + (seen.length ? "Innen folytatod: " + esc(SEC_T[sec]) + ". " : "") : anyProgress ? "a következő lecke. " : "az első lecke. ") + "Kb. " + Math.max(5, remainingMinutes(nx)) + " perc." : "Minden lecke kész. Most a hivatalos feladatsorok és az ismétlés jönnek.",
       acts: nx ? V.bt("#/tananyag/" + nx.id + (started ? "/" + sec : ""), started ? "Folytatom" : "Kezdem") + V.bt("#/tananyag", "Másik lecke", "o") : V.bt("#/erettsegi", "Érettségi feladatok") }) +
       V.band("lt", '<div class="eg-k3"><div>' + (items.length ? '<h2 id="ma-h">Ma ' + ["", "egy", "két", "három"][items.length] + " dolog vár</h2><p>Kb. " + tot + " perc." + (st && st.behind.length ? " A saját tervedből " + st.behind.length + " lecke van hátra a korábbi hetekből." : "") + '</p><ol class="rows">' + items.join("") + "</ol>" : '<h2 id="ma-h">Mára nincs több teendő</h2>') +
@@ -663,8 +663,8 @@
     lastLesson = l.id; store.set("lastlesson", l.id);
     setTitle(l.num + " " + l.title);
     const left = remainingMinutes(l);
-    let h = '<div class="lx" data-lid="' + id + '"><header class="lx-head eg-dk">' + V.pic(TIMG[l.topic], "100vw", 1) + crumbs([["Tananyag", "#/tananyag"], [t.num + ". " + t.short, "#/tananyag/tema/" + t.id], [l.num + " " + l.title]]) +
-      '<h1 class="lesson-h1">' + esc(l.title) + '</h1><p class="lx-meta' + (s === 3 ? " ok" : "") + '">' + l.num + ". lecke. " + (s === 3 ? "A lecke kész." : left ? "Kb. " + left + " perc van hátra." : "Minden részét elolvastad.") + "</p></header>";
+    let h = '<div class="lx" data-lid="' + id + '"><header class="lx-head eg-dk">' + V.pic(V.key(id, TIMG[l.topic]), "100vw", 1) + crumbs([["Tananyag", "#/tananyag"], [t.num + ". " + t.short, "#/tananyag/tema/" + t.id], [l.num + " " + l.title]]) +
+      '<h1 class="lesson-h1">' + esc(l.title).replace(/(Függvény|Differenciál)(?=[a-zé])/, "$1&shy;") + '</h1><p class="lx-meta' + (s === 3 ? " ok" : "") + '">' + l.num + ". lecke. " + (s === 3 ? "A lecke kész." : left ? "Kb. " + left + " perc van hátra." : "Minden részét elolvastad.") + "</p></header>";
     h += '<nav class="lx-map" aria-label="A lecke részei"><div class="lx-ml" id="lx-ml"><ol>' +
       S.map(x => '<li><a href="#/tananyag/' + id + "/" + x[0] + '" data-scroll="sec-' + x[0] + '" data-sec="' + x[0] + '"' + (seen.includes(x[0]) ? ' class="seen"' : "") + ">" + esc(x[1]) + LX_TICK + (seen.includes(x[0]) ? '<span class="sr-only"> (kész)</span>' : "") + "</a></li>").join("") +
       '</ol></div></nav><div class="lx-main">' + hlBarHTML();
@@ -897,7 +897,7 @@
       15: [rv ? rowO("#/gyakorlas?mod=ismetlendo", "Az ismétlendő feladatok", rv + " feladat vár újrapróbálásra") : rowO("#/gyakorlas?tema=" + (nx ? nx.topic : TOPICS[0].id), "Öt feladatos menet", "A mostani témakörödből"), rowO("#/szobeli", "Egy szóbeli tétel", "Mondd fel a vázlata alapján")],
       45: (nx ? [rowO("#/tananyag/" + nx.id, esc(nx.title), "A következő lecke végig")] : []).concat([rowO("#/erettsegi", "Néhány érettségi feladat", "Témakörönként vagy feladatsoronként, megoldással")]),
       180: [rowO("#/proba", "Próbaérettségi", "Egy teljes feladatsor időre, pontozással")] });
-    const pick = V.band("lt", "<h2>Vagy válassz magad</h2>" + V.tiles([{ img: "durer", href: "#/erettsegi", t: "Érettségi feladatok", s: "2024–2026, " + XPARTS.length + " részfeladat, hivatalos pontozással" }, { img: "venice", href: "#/proba", t: "Próbaérettségi", s: "Egy teljes feladatsor időre, pontozással" }, { img: "seurat", href: "#/szobeli", t: "Szóbeli tételek", s: "A szóbeli tételek vázlatai" }]) +
+    const pick = V.band("lt", "<h2>Vagy válassz magad</h2>" + V.tiles([{ img: "bizonyitas", href: "#/erettsegi", t: "Érettségi feladatok", s: "2024–2026, " + XPARTS.length + " részfeladat, hivatalos pontozással" }, { img: "derivalt", href: "#/proba", t: "Próbaérettségi", s: "Egy teljes feladatsor időre, pontozással" }, { img: "logika", href: "#/szobeli", t: "Szóbeli tételek", s: "A szóbeli tételek vázlatai" }]) +
       V.rows([rowO(esc(reviewHref()), "Ismétlés", "A kiválasztott témakörök hivatalos feladatai" + (SHARED_REVIEW ? ", PDF-ben" : ""))], 1));
     return { html: first ? form + time + pick : time + pick + form, topic: o.tema || null };
   }

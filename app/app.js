@@ -889,8 +889,11 @@ function examDate() { var p = (D.meta.examDate || '').split('-'); return p.lengt
 function daysLeft() { var e = examDate(); return e ? Math.round((e - today0()) / 864e5) : null; }
 
 /* a témakörök képei (shared/img, forrás: shared/img/FORRASOK.md) */
-var V = ERS.view, TIMG = { 'ir-t1': 'segesvar', 'ir-t2': 'kronika', 'ir-t3': 'taormina', 'ir-t4': 'swamp', 'ir-t5': 'jajce', 'ir-t6': 'temple', 'ir-t7': 'egmond', 'ir-t8': 'marsh', 'ir-t9': 'heade' };
-function topicImg(tid) { return TIMG[tid] || (/^sz-/.test(tid) ? 'lance' : 'podvecer'); }
+var V = ERS.view, /* a témakör képe egy jellemző leckéjéé (shared/img/kepek.json) */
+  TIMG = { 'ir-t1': 'ir-petofi', 'ir-t2': 'ir-regi-magyar', 'ir-t3': 'ir-nyugat', 'ir-t4': 'ir-hataron-tul', 'ir-t5': 'ir-kortars', 'ir-t6': 'ir-vilag-modern', 'ir-t7': 'ir-drama-vilag', 'ir-t8': 'ir-hatarterulet', 'ir-t9': 'ir-romantika',
+    'ny-t1': 'ny-kommunikacio', 'ny-t2': 'ny-nyelvtortenet', 'ny-t3': 'ny-nyelv-tarsadalom', 'ny-t4': 'ny-alaktan-szofajok', 'ny-t5': 'ny-szoveg', 'ny-t6': 'ny-retorika', 'ny-t7': 'ny-stilus', 'ny-t8': 'ny-digitalis',
+    'sz-t1': 'sz-szovegertes', 'sz-t2': 'sz-szovegalkotas-alapjai', 'sz-t3': 'sz-szobeli' };
+function topicImg(tid) { return TIMG[tid] || 'ir-petofi'; }
 /* ---------- Kezdőlap ---------- */
 function todayPick() {
   var cont = S.last && has(L, S.last) && !lessonProg(S.last).done ? L[S.last] : null;
@@ -945,7 +948,7 @@ function viewHome() {
   var resL = contL ? L[contL] : tp.next;
   /* Ma: képes nyitó a folytatással, a mai terv és hol tartasz, majd a témakörök, ahol még van hátra (DESIGN.md v9) */
   var exL = String(D.meta.examLabel || '').split(' – ')[0], started = resL && (lessonProg(resL.id).steps || lxNext(resL.id).n), x = resL && lxNext(resL.id);
-  var h = V.hero({ img: 'segesvar', h: 'Magyar nyelv és irodalom',
+  var h = V.hero({ img: resL ? V.key(resL.id, topicImg(resL.topic)) : 'ir-petofi', h: 'Magyar nyelv és irodalom',
     p: resL ? '<b>' + esc(resL.title) + '</b> ' + (started ? 'következik.' : 'az első.') + (x.n && !x.next ? ' Minden részét elolvastad; a végén jelöld késznek.' : (x.n ? ' Innen folytatod: ' + esc(nextLabel(resL.id)) + '.' : '') + (resL.minutes ? ' Kb. ' + Math.max(5, Math.round(resL.minutes * (1 - x.n / x.C.length))) + ' perc.' : '')) : 'Minden leckét késznek jelöltél. Most az érettségi feladatok és az ismétlés jönnek.',
     acts: resL ? V.bt(lessonHref(resL.id), started ? 'Folytatom' : 'Kezdem') + V.bt('#/tananyag', 'Másik lecke', 'o') : V.bt('#/erettsegi', 'Érettségi feladatok') });
   h += V.band('lt', (startupNotice ? '<div class="notice warn" role="status">' + esc(startupNotice) + '</div>' : '') + '<div class="eg-k3"><div class="today"><h2 id="todayh">' + (pdone === plan.length ? 'Mára kész' : 'Ma ' + ['', 'egy', 'két', 'három', 'négy'][plan.length] + ' dolog vár') + '</h2><p class="today-s">' + (pdone === plan.length ? 'Ha van még kedved, jöhet egy <a href="#/gyakorlas/kviz">vegyes kvíz</a>.' : 'Kb. ' + totMin + ' perc: ' + stepsJoin + '.' + overTxt) + '</p><ol class="rows todaylist">' + plan.map(function (x, n) {
@@ -1808,7 +1811,7 @@ function viewLesson(id, slug, q) {
   if (target && ids.indexOf(target) < 0) { if (has(SEC_T, target)) target = ''; else throw nf('Nincs ilyen rész ebben a leckében.'); }
   markStep(id, 0);
   var t = T[l.topic], seen = lxSeen(id), nSeen = C.filter(function (c) { return seen.indexOf(c.id) >= 0; }).length;
-  var h = '<div class="lx wide" data-lid="' + esc(id) + '"><header class="lx-head eg-dk">' + V.pic(topicImg(l.topic), '100vw', 1) + '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/tananyag">Tananyag</a>' + (t ? ' › <a href="#/tananyag/tema/' + esc(t.id) + '">' + esc(t.title) + '</a>' : '') + '</nav>' +
+  var h = '<div class="lx wide" data-lid="' + esc(id) + '"><header class="lx-head eg-dk">' + V.pic(V.key(id, topicImg(l.topic)), '100vw', 1) + '<nav class="crumbs" aria-label="Morzsamenü"><a href="#/tananyag">Tananyag</a>' + (t ? ' › <a href="#/tananyag/tema/' + esc(t.id) + '">' + esc(t.title) + '</a>' : '') + '</nav>' +
     '<h1>' + esc(l.title) + '</h1>' + (l.summaryLine ? '<p class="standfirst">' + inline(l.summaryLine) + '</p>' : '') +
     /* egy sor a leckéről (a részek számát és helyét az ERS.chapters számlálója mondja, a térkép pipái a készeket) */
     (l.minutes || has(MUST_LESSON, id) ? '<p class="lx-meta' + (lessonStatus(id) === 'kesz' ? ' ok">A lecke kész.' : '">' + (nSeen >= C.length ? 'Minden részét elolvastad.' : l.minutes ? 'Kb. ' + Math.max(5, Math.round(l.minutes * (1 - nSeen / C.length))) + ' perc' + (nSeen ? ' van hátra' : '') + '.' : '')) + (has(MUST_LESSON, id) ? ' Kötelező szerző.' : '') + '</p>' : '') + '</header>';
@@ -2643,7 +2646,7 @@ function viewGyakorlas(p, q) {
     15: [{ href: '#/gyakorlas/kviz', t: 'Vegyes kvíz', s: '10 kérdés több leckéből és területről' }, { href: '#/szobeli', t: 'Egy szóbeli tétel időre', s: 'Húzz egyet, és mondd fel a vázlata alapján' }, { href: '#/gyakorlas/diagnozis', t: 'Hol akadtál el?', s: 'Pár kérdés, és megmutatjuk, melyik leckét nézd át' }],
     45: (nl ? [{ href: lessonHref(nl.id), t: esc(nl.title), s: 'A következő lecke végig' }] : []).concat([{ href: '#/gyakorlas/feladatok', t: 'Gyakorlófeladatok', s: 'A leckék saját feladatai szint és állapot szerint' }, { href: '#/erettsegi', t: 'Néhány érettségi feladat', s: 'Témakörönként vagy leckénként, megoldással' }]),
     180: [{ href: '#/proba', t: 'Próbaérettségi', s: 'Egy teljes feladatsor időre, pontozással' }, { href: '#/gyakorlas/muhely', t: 'Egy fogalmazás elejétől a végéig', s: 'A Szövegalkotás-műhely lépésről lépésre végigvezet' }] });
-  h += V.band('lt', '<h2>Vagy válassz magad</h2>' + V.tiles([{ img: 'lance', href: '#/erettsegi', t: 'Érettségi feladatok', s: scoredG + ' hivatalos feladat témakörönként és leckénként, megoldással' }, { img: 'jajce', href: '#/proba', t: 'Próbaérettségi', s: 'Egy teljes feladatsor időre, pontozással' }, { img: 'church', href: '#/szobeli', t: 'Szóbeli tételek', s: ((O.irodalom || []).length + (O.nyelv || []).length) + ' tétel vázlattal, felmondás időre' }]) +
+  h += V.band('lt', '<h2>Vagy válassz magad</h2>' + V.tiles([{ img: 'sz-szovegalkotas-alapjai', href: '#/erettsegi', t: 'Érettségi feladatok', s: scoredG + ' hivatalos feladat témakörönként és leckénként, megoldással' }, { img: 'ny-helyesiras', href: '#/proba', t: 'Próbaérettségi', s: 'Egy teljes feladatsor időre, pontozással' }, { img: 'sz-szobeli', href: '#/szobeli', t: 'Szóbeli tételek', s: ((O.irodalom || []).length + (O.nyelv || []).length) + ' tétel vázlattal, felmondás időre' }]) +
     '<h2>Fogalmazás</h2><p>II. feladatlap, 40 pont. Hogyan építsd fel, mit pontoznak, és hol írhatod meg.</p>' + rows([['#/gyakorlas/fogalmazas', 'Fogalmazás-útmutatók és minták', FG_ORDER.length + ' típus lépésenként, ' + allEssays().length + ' jelölt mintadolgozat'], ['#/gyakorlas/muhely', 'Szövegalkotás-műhely', 'Lépésről lépésre; minden feladathoz és műhöz külön mentett szöveg'], ['#/gyakorlas/onertekeles', 'Önértékelés', 'A hivatalos értékelési szempontok szerint']]) +
     '<h2>Ismétlés</h2>' + rows([[reviewHref(), 'Ismétlés témakörönként', 'Hivatalos érettségi feladatok a kiválasztott témakörökből, PDF-ben'], ['#/gyakorlas/kviz', 'Vegyes kvíz', '10 kérdés több leckéből és területről'], ['#/gyakorlas/memoriter', 'Memoriter-gyakorló', 'Első betűs segítséggel, aztán fokozatosan eltűnő szöveggel']]) +
     '<h2>Feladatok a leckékből</h2>' + rows([['#/gyakorlas/feladatok', 'Gyakorlófeladatok', 'A leckék saját feladatai szint és állapot szerint'], ['#/erettsegi?status=fail', 'Elrontott érettségi feladatok', failN ? failN + ' feladatot jelöltél „Nem sikerült”-nek' : 'Amit „Nem sikerült”-nek jelölsz, itt gyűlik'], ['#/gyakorlas/diagnozis', 'Hol akadtál el?', 'Pár kérdés, és megmutatjuk, melyik leckét nézd át']]));

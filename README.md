@@ -74,7 +74,7 @@ A közös változatban a tantárgyváltó, a menü és a lábléc ugyanazon a c�
 A közös oldal telefonra telepíthető (ikon a kezdőképernyőn), és internet nélkül is működik. A `build-combined.mjs` ehhez a következőket állítja elő:
 
 - `manifest.webmanifest`: név, ikonok (`assets/icons/`), gyorsindítók a tantárgyakhoz (a matekhoz is) és a szóbeli tételekhez;
-- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval és útvonal→hash jegyzékkel. Telepítéskor csak a kezdőoldal és az ikonok töltődnek le (11 fájl, kb. 0,6 MB). Egy tantárgy (vagy a közös Ismétlés) fájljai akkor kerülnek a tárba, amikor először megnyitod (a lap `{warm: '<tantárgy>'}` üzenetet küld). A képek és a PDF-ek megnyitáskor, vagy tantárgyanként egyszerre, a kezdőoldal letöltés-gombjával. Új kiadásnál csak a megváltozott fájlok jönnek le újra, és csak a már használt tantárgyakból;
+- `sw.js`: a `portal/sw.js` sablonból, kiadásazonosítóval és útvonal→hash jegyzékkel. Telepítéskor csak a kezdőoldal és az ikonok töltődnek le (23 fájl, kb. 0,6 MB). Egy tantárgy (vagy a közös Ismétlés) fájljai akkor kerülnek a tárba, amikor először megnyitod (a lap `{warm: '<tantárgy>'}` üzenetet küld). A képek és a PDF-ek megnyitáskor, vagy tantárgyanként egyszerre, a kezdőoldal letöltés-gombjával. Új kiadásnál csak a megváltozott fájlok jönnek le újra, és csak a már használt tantárgyakból;
 - `offline-assets.json`: a képek és PDF-ek listája méretekkel;
 - `portal/pwa.js`: mind a négy oldalba beágyazva regisztrálja a service workert, és új kiadásnál „Új változat érhető el – Frissítés” értesítést mutat.
 

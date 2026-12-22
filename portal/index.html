@@ -131,13 +131,13 @@ h1,h2,h3,p,dl,dd{margin:0}
   ];
   var prof = window.ERS && ERS.profile ? ERS.profile.get() : null, chosen = prof && prof.onboarded ? prof.subjects : ['m', 't', 'e'];
   var shown = subj.filter(function (s) { return chosen.indexOf(s.k) >= 0; }).concat(subj.filter(function (s) { return chosen.indexOf(s.k) < 0; }));
-  var V = window.ERS && ERS.view, IMG = { m: 'podvecer', t: 'parlament', e: 'hokusai' }, IN = { m: 'Magyarból', t: 'Töriből', e: 'Matekból' };
+  var V = window.ERS && ERS.view, IMG = { m: 'ir-petofi', t: 'kozepkor-honfoglalas-kalandozasok', e: 'szamtani-mertani' }, IN = { m: 'Magyarból', t: 'Töriből', e: 'Matekból' };
   var url = function (s) { return s.d.href + (s.last ? '#/tananyag/' + encodeURIComponent(s.last) : ''); };
   /* a nyitó azt a leckét ajánlja, ahol legutóbb jártál */
   var cur = shown.filter(function (s) { return s.last; }).sort(function (a, b) { return ERS.lastMod(b.k) - ERS.lastMod(a.k); })[0], lf = cur && left(cur.d.exam);
   if (V) {
     $('hero').outerHTML = cur
-      ? V.hero({ img: 'heade', big: 1, h: esc(cur.d.lessons[cur.last]), p: IN[cur.k] + ' itt tartasz.' + (lf > 0 ? ' Még ' + lf + ' nap van az írásbeliig.' : ''), acts: V.bt(url(cur), 'Folytatom') + V.bt(cur.d.href, 'Mai terv', 'o') })
+      ? V.hero({ img: V.key(cur.last, 'heade'), big: 1, h: esc(cur.d.lessons[cur.last]), p: IN[cur.k] + ' itt tartasz.' + (lf > 0 ? ' Még ' + lf + ' nap van az írásbeliig.' : ''), acts: V.bt(url(cur), 'Folytatom') + V.bt(cur.d.href, 'Mai terv', 'o') })
       : V.hero({ img: 'heade', big: 1, h: 'Magyar, töri és emelt matek érettségi, leckéről leckére', p: 'A 2024 óta érvényes vizsgaleírás szerint. Internet nélkül is működik.', acts: V.bt(shown[0].d.href, { m: 'Magyarral', t: 'Törivel', e: 'Matekkal' }[shown[0].k] + ' kezdem') + V.bt('#terv', 'Beállítom az időmet', 'o') });
     $('subjects').innerHTML = V.tiles(shown.map(function (s) {
       var l = left(s.d.exam), gy = s.gy ? '</span><span class="s gyl">Szóbeli tételek: <span><b>' + s.gy.ok + '</b> megy</span><span><b>' + s.gy.mid + '</b> bizonytalan</span><span><b>' + s.gy.no + '</b> még nem</span>' : '';
@@ -228,7 +228,7 @@ h1,h2,h3,p,dl,dd{margin:0}
       });
     });
   }
-  var assetsOf = function (k) { return list ? list.files.filter(function (f) { return f[0].indexOf(k + '/') === 0; }) : []; };
+  var assetsOf = function (k) { return list ? list.files.filter(function (f) { return f[0].indexOf(k + '/') === 0 || ((list.pics || {})[k] || []).indexOf(f[0]) >= 0; }) : []; };
   var bytes = function (fs) { return fs.reduce(function (a, f) { return a + f[1]; }, 0); };
   function subjState(k) {
     var a = st && st.apps && st.apps[k], fs = assetsOf(k), h = have[k] || { n: 0, b: 0 };
