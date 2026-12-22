@@ -224,7 +224,7 @@
     },
     {
       "term": "hangszimbolika, hangutánzás, hangulatfestés",
-      "def": "**Hangszimbolika:** a beszédhangok hangulatkeltő ereje – a mély magánhangzók (*a, o, u*) inkább sötét, komor, nehéz, a magas magánhangzók (*e, i, ö, ü*) inkább világos, könnyed, apró dolgokat sugallnak; a zöngés, „lágy” mássalhangzók (*l, m, n, r*) dallamosságot, a zöngétlen zárhangok (*k, t, p*) keménységet, pattogást. **Hangutánzó szavak:** a természet hangjait idézik (*cincog, kukorékol, zörög, csobog, ketyeg*). **Hangulatfestő szavak:** nem hangot, hanem **mozgást, látványt, állapotot** festenek a hangalakjukkal (*ballag, cammog, totyog, lötyög, pöttöm, kóvályog*). A hatás mindig szövegfüggő: a hangok önmagukban nem „szomorúak”, a jelentés és a ritmus erősíti fel a hangulatukat."
+      "def": "**Hangszimbolika:** a beszédhangok hangulatkeltő ereje – a mély magánhangzók (*a, o, u*) inkább sötét, komor, nehéz, a magas magánhangzók (*e, i, ö, ü*) inkább világos, könnyed, apró dolgokat sugallnak; a zöngés, „lágy” mássalhangzók (*l, m, n*) dallamosságot, a zöngétlen zárhangok (*k, t, p*) keménységet, pattogást. **Hangutánzó szavak:** a természet hangjait idézik (*cincog, kukorékol, zörög, csobog, ketyeg*). **Hangulatfestő szavak:** nem hangot, hanem **mozgást, látványt, állapotot** festenek a hangalakjukkal (*ballag, cammog, totyog, lötyög, pöttöm, kóvályog*). A hatás mindig szövegfüggő: a hangok önmagukban nem „szomorúak”, a jelentés és a ritmus erősíti fel a hangulatukat."
     },
     {
       "term": "mondatstilisztika: verbális és nominális stílus, körmondat",
@@ -508,11 +508,17 @@
     {
       "title": "Petőfi Sándor összes költeményei – 1846 (MEK): Egy gondolat bánt engemet…",
       "url": "https://mek.oszk.hu/01000/01006/html/vs184607.htm"
+    },
+    {
+      "title": "Gyöngyösi Lívia: Színes magánhangzók (THL2, 2011) – a mély magánhangzók „sötét”, a magasak „világos” volta",
+      "url": "https://www.epa.hu/01400/01467/00008/pdf/EPA1467_thl2_2011_1-2_068-080.pdf"
+    },
+    {
+      "title": "Reuven Tsur a hangszimbolikáról – Fónagy Iván Petőfi-mérései: az indulatos versekben több a mély magánhangzó, a k és a t; a gyengédekben az l, az m és az n",
+      "url": "https://sites.ualberta.ca/~dmiall/LiteraryReading/Readings/Tsur%20Sound%20Patterns1.pdf"
     }
   ],
-  "unverified": [
-    "A hangszimbolikai általánosítások (mély–magas magánhangzók hangulata) a tankönyvi hagyományt követik; a forrás csak a hangutánzó/hangfestő szavakat tárgyalja."
-  ],
+  "unverified": [],
   "minutes": 42,
   "oneMinute": [
     "==A szókép jelentésátvitel, az alakzat a szavak elrendezésén alapul.==",

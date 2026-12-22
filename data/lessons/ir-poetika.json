@@ -50,7 +50,7 @@
   },
   {
    "term": "strófaszerkezetek",
-   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Szapphói strófa:** három szapphói tizenegyes és egy adoniszi sor, négysoros antik óda-strófa. **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
+   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú, 6 + 6 + 7 szótagos sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Szapphói strófa:** három szapphói tizenegyes és egy adoniszi sor, négysoros antik óda-strófa. **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
   },
   {
    "term": "poétikai alapfogalmak: lírai én, beszédhelyzet, motívum, toposz, kompozíció",
@@ -212,7 +212,7 @@
      "A *gy* és az *r* után magánhangzó jön – ezek a szótagok rövidek.",
      "A pentameter félsora: két versláb + egy hosszú szótag (– ∪ ∪ | – ∪ ∪ | –, az első láb helyén spondeus is állhat)."
     ],
-    "solution": "**Az első félsor skandálása:**\n\n- *Hass* – hosszú (*ss*), *al* – hosszú (*l + k*) → **spondeus** (– –)\n- *koss* – hosszú (*ss*), *gya* – rövid (*a* + egy *r*), *ra* – rövid (*a* + egy *p*) → **daktilus** (– ∪ ∪)\n- *píts* – hosszú (hosszú *í*) → a félsort záró **egy hosszú szótag**, utána **sormetszet**.\n\nKéplet: – – | – ∪ ∪ | – ‖ … Ez a **pentameter** első fele (két „láb” és fél). A második félsorban szabály szerint két daktilus és egy záró szótag áll.\n\n**Versforma:** hexameter + pentameter = **disztichon**. A *Huszt* egyetlen gondolati csattanóra fut ki („Hass, alkoss, gyarapíts”), ezért műfaja **epigramma**."
+    "solution": "**Az első félsor skandálása:**\n\n- *Hass* – hosszú (*ss*), *al* – hosszú (*l + k*) → **spondeus** (– –)\n- *koss* – hosszú (*ss*), *gya* – rövid (*a* + egy *r*), *ra* – rövid (*a* + egy *p*) → **daktilus** (– ∪ ∪)\n- *píts* – hosszú (hosszú *í*) → a félsort záró **egy hosszú szótag**, utána **sormetszet**.\n\nKéplet: – – | – ∪ ∪ | – ‖ … Ez a **pentameter** első fele (két „láb” és fél). A második félsorban szabály szerint két daktilus és egy záró szótag áll (– ∪ ∪ | – ∪ ∪ | –); itt az első szótag (*s a*) kiejtve rövid, ezért van, aki rövidnek, és van, aki a szabályos képlet szerint hosszúnak jelöli. Emiatt ezt a félsort nem kérjük.\n\n**Versforma:** hexameter + pentameter = **disztichon**. A *Huszt* egyetlen gondolati csattanóra fut ki („Hass, alkoss, gyarapíts”), ezért műfaja **epigramma**."
    },
    {
     "level": "kozepes",
@@ -353,14 +353,33 @@
   },
   {
    "title": "Oktatási Hivatal: középszintű magyar írásbeli feladatlapok 2024–2026 (versrészletek: Zrínyi, Kölcsey, Dante–Babits, Ady) – a projekt src/text mappája"
+  },
+  {
+   "title": "Vadai István: Fától az erdőt. Balassi Bálint költészetének kéziratos és nyomtatott hagyománya (2021) – a strófa 6-6-7-es sortagolása és rímképlete",
+   "url": "https://real-eod.mtak.hu/9991/1/Vadai_Fazekas_online_Pdf_A.pdf"
+  },
+  {
+   "title": "Magyar versek metrumának gépi elemzése (Digitális Bölcsészet, 2021) – a szimultán versek aránya szerzőnként",
+   "url": "https://epa.oszk.hu/03400/03490/00006/pdf/EPA03490_digitalis_2021_079-103.pdf"
+  },
+  {
+   "title": "Szuromi Lajos: A szimultán verselés (Akadémiai Kiadó, 1990) – MEK",
+   "url": "https://mek.oszk.hu/23900/23963/23963.pdf"
+  },
+  {
+   "title": "Fogarasi György a balladáról (Tiszatáj Diákmelléklet, 2019) – Greguss Ágost meghatározása és jeligéje",
+   "url": "https://tiszatajonline.hu/wp-content/uploads/2019/01/tiszataj-diakmelleklet-2019-04.pdf"
+  },
+  {
+   "title": "Kölcsey: Huszt – ritmusképlet és elemzés (Henineni)",
+   "url": "https://henineni.hu/wp-content/uploads/2018/09/huszt.pdf"
+  },
+  {
+   "title": "Kölcsey: Huszt – gépi verselemzés (Eternus), a félsor első szótagja rövidnek jelölve",
+   "url": "https://www.eternus.hu/vers/1937/elemzes"
   }
  ],
- "unverified": [
-  "A Balassi-strófa hosszú sorainak 6 + 6 + 7 szótagos tagolását (19 szótag) webes forrással nem erősítettem meg; a leckében csak a kilenc rövid sor és az aab ccb ddb rímképlet szerepel (ez két forrásból és a 2026. májusi feladatlapból ellenőrzött).",
-  "A szimultán verselés 19. századi elterjedtségéről szóló általános megállapítás saját ismereten alapul (Szuromi Lajos A szimultán verselés című, 1990-es könyvének létezése igazolja a fogalmat, tartalmát nem olvastam).",
-  "A Huszt pentameterének második félsorát (*s a haza fényre derűl*) nem skandáltam; a szótaghossz-szabályok alapján az első szótag rövidnek tűnik, ezért a feladat csak az első félsort kéri.",
-  "A „tragédia dalban elbeszélve” balladameghatározás Greguss Ágosté (az ellenőrzés során Gyulai Pálról javítva, összhangban az ir-arany leckével)."
- ],
+ "unverified": [],
  "minutes": 50,
  "oneMinute": [
   "==A három műnem a líra, az epika és a dráma; a ballada vegyes műnemű.==",

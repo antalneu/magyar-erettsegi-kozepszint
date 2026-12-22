@@ -229,7 +229,7 @@
     },
     {
       "term": "a reklám működése",
-      "def": "A reklám elsődleges funkciója **felhívó**: vásárlásra, cselekvésre késztet. Gyakran idézett lélektani modellje az **AIDA**, amelyet az amerikai reklámszakember, E. St. Elmo Lewis nevéhez kötnek: figyelemfelkeltés (*attention*), érdeklődés (*interest*), vágykeltés (*desire*), cselekvésre ösztönzés (*action*) – gyakran rejtett, manipulatív eszközökkel. Nyelvi eszközei: szlogen, rím, ritmus, szójáték, felszólító mód, közvetlen megszólítás (*Te is megérdemled!*), túlzás, a márkanév ismétlése; képi eszközei: szín, arc, híresség, tipográfia. Meg kell különböztetni a **hirdetéstől**, amely tárgyszerűen tájékoztat (pl. apróhirdetés)."
+      "def": "A reklám elsődleges funkciója **felhívó**: vásárlásra, cselekvésre késztet. Gyakran idézett lélektani modellje az **AIDA**, amelyet hagyományosan az amerikai reklámszakember, E. St. Elmo Lewis nevéhez kötnek (a szerzőségét az újabb kutatás vitatja): figyelemfelkeltés (*attention*), érdeklődés (*interest*), vágykeltés (*desire*), cselekvésre ösztönzés (*action*) – gyakran rejtett, manipulatív eszközökkel. Nyelvi eszközei: szlogen, rím, ritmus, szójáték, felszólító mód, közvetlen megszólítás (*Te is megérdemled!*), túlzás, a márkanév ismétlése; képi eszközei: szín, arc, híresség, tipográfia. Meg kell különböztetni a **hirdetéstől**, amely tárgyszerűen tájékoztat (pl. apróhirdetés)."
     },
     {
       "term": "a kommunikáció formája: szóbeliség, írásbeliség, közlésmódok",
@@ -521,11 +521,13 @@
     {
       "title": "Wikipedia: AIDA (marketing)",
       "url": "https://en.wikipedia.org/wiki/AIDA_(marketing)"
+    },
+    {
+      "title": "Iwamoto, Akinori: The origin of AIDA (Japan Marketing History Review, 2024) – nincs bizonyíték Lewis szerzőségére",
+      "url": "https://www.jstage.jst.go.jp/article/jmhr/3/2/3_150/_article/-char/en"
     }
   ],
-  "unverified": [
-    "Az AIDA-modell keletkezési idejét (19. század vége) nem sikerült megbízhatóan igazolni, ezért a lecke évszámot nem közöl (a betűszó első ismert előfordulása a forrás szerint 1921-es)."
-  ],
+  "unverified": [],
   "minutes": 40,
   "oneMinute": [
     "==A kommunikáció hat tényezője: adó, vevő, üzenet, kód, csatorna és valóság.==",

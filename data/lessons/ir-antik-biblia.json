@@ -28,7 +28,7 @@
     },
     {
       "term": "tragédia",
-      "def": "A görög drámai műfaj, amely Dionüszosz isten ünnepeihez kapcsolódó színjátékokból fejlődött ki: a hős értékes, de végzetes küzdelme, amely bukáshoz vezet. A legismertebb példa Szophoklész *Antigoné*ja – részletesen a [[ir-drama-vilag]] leckében."
+      "def": "Görög drámai műfaj, amelyet Athénban Dionüszosz isten ünnepén adtak elő; Arisztotelész szerint a Dionüszosz tiszteletére énekelt kardalból (*ditirambus*) fejlődött ki. A hős értékes, de végzetes küzdelme bukáshoz vezet. A legismertebb példa Szophoklész *Antigoné*ja – részletesen a [[ir-drama-vilag]] leckében."
     },
     {
       "term": "carpe diem, arany középút",
@@ -235,7 +235,7 @@
   },
   "literature": {
     "context": "**Az antik görög irodalom** (kb. Kr. e. 8–4. század) adta az európai irodalom műnemeit és alapműfajait: az **eposzt** (Homérosz), a **lírát** (Szapphó, Anakreón) és a **drámát** (Aiszkhülosz, Szophoklész, Euripidész; lásd [[ir-drama-vilag]]).\n\n**A római irodalom** a görög mintákat vette át és alakította tovább; virágkora Augustus császár uralkodása, az ún. **aranykor**: ekkor alkotott Vergilius (Kr. e. 70–19), Horatius (Kr. e. 65–8) és Ovidius (Kr. e. 43 – Kr. u. 17/18). A pártfogó **Maecenas** neve a művészetpártolás jelképévé vált.\n\n**A Biblia** évszázadok alatt keletkezett szövegek gyűjteménye: az **Ószövetség** a zsidó nép vallási hagyománya, az **Újszövetség** Jézus életéről, tanításáról és az első keresztény közösségekről szól. A középkortól a Biblia volt az európai kultúra legfontosabb könyve; a reformáció az anyanyelvű fordításokat tette központivá – nálunk Sylvester János *Új testamentum*a (1541) és Károli Gáspár teljes Bibliája (Vizsoly, 1590) nyomán ([[ir-regi-magyar]]).",
-    "interpretation": "**Értelmezési szempontok:**\n\n- **Isten(ek) és ember viszonya:** az antik istenek beavatkoznak a hősök sorsába (eposzi csodás elemek), a Biblia egyetlen Istene szövetséget köt az emberrel; a bűn, a büntetés, a kegyelem kérdése innen ered.\n- **Hősideál:** az antik hős (Akhilleusz, Odüsszeusz, Aeneas) dicsőségre, hazatérésre, küldetése teljesítésére törekszik; a bibliai alakok (Jób, Jónás, a tékozló fiú) próbatétele inkább belső, erkölcsi.\n- **Idő és mulandóság:** a Prédikátor hiábavalóság-gondolata és Horatius carpe diem-je két válasz ugyanarra a kérdésre.\n- **Szerelem:** Szapphó és Catullus személyes, ellentmondásos szerelmi lírája (*Odi et amo* – gyűlölök és szeretek) és az *Énekek éneke* érzéki képei a szerelmi költészet előképei.\n- **Továbbélés:** a későbbi korok a mintát nem egyszerűen másolják, hanem újraértelmezik (parafrázis, paródia, modern átirat) – ez a feladatlap és az esszé fő kérdése.\n\n**Catullus epigrammája (latin eredeti):**\n\n> Odi et amo. Quare id faciam fortasse requiris.\n> Nescio, sed fieri sentio et excrucior.\n— Catullus 85. vers (saját nyersfordítás: „Gyűlölök és szeretek. Kérdezed talán, hogyan lehet ez. Nem tudom, de érzem, hogy így van, és gyötrődöm.”)",
+    "interpretation": "**Értelmezési szempontok:**\n\n- **Isten(ek) és ember viszonya:** az antik istenek beavatkoznak a hősök sorsába (eposzi csodás elemek), a Biblia egyetlen Istene szövetséget köt az emberrel; a bűn, a büntetés, a kegyelem kérdése innen ered.\n- **Hősideál:** az antik hős (Akhilleusz, Odüsszeusz, Aeneas) dicsőségre, hazatérésre, küldetése teljesítésére törekszik; a bibliai alakok (Jób, Jónás, a tékozló fiú) próbatétele inkább belső, erkölcsi.\n- **Idő és mulandóság:** a Prédikátor hiábavalóság-gondolata és Horatius carpe diem-je két válasz ugyanarra a kérdésre.\n- **Szerelem:** Szapphó és Catullus személyes, ellentmondásos szerelmi lírája (*Odi et amo* – gyűlölök és szeretek) és az *Énekek éneke* érzéki képei a szerelmi költészet előképei.\n- **Továbbélés:** a későbbi korok a mintát nem egyszerűen másolják, hanem újraértelmezik (parafrázis, paródia, modern átirat) – ez a feladatlap és az esszé fő kérdése.\n\n**Catullus epigrammája (latin eredeti):**\n\n> Odi et amo. Quare id faciam fortasse requiris.\n> Nescio, sed fieri sentio et excrucior.\n— Catullus 85. vers (saját nyersfordítás: „Gyűlölök és szeretek. Talán azt kérdezed, miért teszem. Nem tudom, de érzem, hogy ez történik velem, és gyötrődöm.”)",
     "motifs": [
       "út, vándorlás, hazatérés",
       "alászállás az alvilágba",
@@ -393,14 +393,29 @@
     {
       "title": "Radnóti: about the poems (University at Buffalo, Litgloss)",
       "url": "https://litgloss.buffalo.edu/radnoti/about.php"
+    },
+    {
+      "title": "Biblical Languages – New Catholic Encyclopedia (az Ószövetség héber és arámi, az Újszövetség görög)",
+      "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/biblical-languages"
+    },
+    {
+      "title": "Mark Damen: The Origins of Greek Theatre (Utah State University) – Városi Dionüszia, Arisztotelész a ditirambusról",
+      "url": "https://www.usu.edu/markdamen/clasdram/chapters/041gkorig.htm"
+    },
+    {
+      "title": "Prometheus – Theoi (ókori források gyűjteménye)",
+      "url": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+      "title": "Ovidius: Átváltozások X. (Orpheusz és Eurüdiké, Sziszüphosz) – A. S. Kline angol fordítása",
+      "url": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph10.php"
+    },
+    {
+      "title": "Szilágyi Márton Kölcsey Vanitatum vanitas című verséről (Irodalomismeret, 2023/1) – a Prédikátor könyvének megidézése",
+      "url": "https://irodalomismeret.hu/images/2023_1/szilagyi_marton.pdf"
     }
   ],
-  "unverified": [
-    "Az Ószövetség eredeti nyelvét (héber, részben arámi) és az Újszövetségét (görög) csak az angol Wikipédia (Bible) alapján ellenőriztem; az Újszövetség 27 könyvét a Britannica, az Ószövetség 39 könyvét a MEK Károli-kiadásának tartalomjegyzéke igazolja.",
-    "A görög tragédia Dionüszosz-ünnepekhez kötődő eredete, Prométheusz, Orpheusz, Sziszüphosz mítoszainak összefoglalása saját ismereten alapul.",
-    "Kölcsey Vanitatum vanitas című versének a Prédikátor könyvére utaló címét nem ellenőriztem webes forrással.",
-    "A Catullus- és Horatius-idézetek magyar nyersfordítása saját munka."
-  ],
+  "unverified": [],
   "minutes": 45,
   "oneMinute": [
     "==Az európai irodalom két alapja az antik görög–római irodalom és a Biblia.==",
