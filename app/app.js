@@ -628,7 +628,7 @@ function sanitize(s) {
   Object.keys(s.rubric || {}).filter(okKey).forEach(function (k) { var v = s.rubric[k]; if (isObj(v)) { c.rubric[k] = {}; Object.keys(v).forEach(function (cid) { if (v[cid] === true) c.rubric[k][cid] = true; }); } });
   Object.keys(isObj(s.proba) ? s.proba : {}).filter(okKey).forEach(function (sid) { var pv = cleanProba(sid, s.proba[sid]); if (pv) c.proba[sid] = pv; });
   var st = isObj(s.settings) ? s.settings : {};
-  c.settings.theme = ['auto', 'light', 'dark'].indexOf(st.theme) >= 0 ? st.theme : 'auto';
+  c.settings.theme = ['auto', 'light', 'dark', 'system'].indexOf(st.theme) >= 0 ? st.theme : 'auto';
   c.settings.howtoHidden = st.howtoHidden === true;
   c.settings.daysPerWeek = (st.daysPerWeek >= 1 && st.daysPerWeek <= 7) ? Math.floor(st.daysPerWeek) : 5;
   if (typeof s.last === 'string' && has(L, s.last)) c.last = s.last;
@@ -701,7 +701,7 @@ function reviewHref(tema, lecke) { var site = window.__SITE__; return site && si
 var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 var THEME_KEY = 'erettsegi:theme';   // a két tantárgy és a közös kezdőoldal közös témabeállítása
 function applyTheme() {
-  var t = S.settings.theme; lsSet(THEME_KEY, t); var dark = t === 'dark' || (t === 'auto' && mq && mq.matches);
+  var t = S.settings.theme; lsSet(THEME_KEY, t); var dark = t !== 'light' && (t !== 'system' || !!(mq && mq.matches));   /* alapból sötét („Film”); a rendszert csak külön kérésre követi */
   document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
 }
 if (mq) { try { mq.addEventListener('change', applyTheme); } catch (e) { mq.addListener && mq.addListener(applyTheme); } }
@@ -3375,7 +3375,7 @@ document.addEventListener('click', function (e) {
   e.preventDefault();
   var box, key, fs;
   switch (act) {
-    case 'theme': S.settings.theme = { auto: 'light', light: 'dark', dark: 'auto' }[S.settings.theme]; save(); applyTheme(); if (parseHash().parts[0] === 'haladas') render(); toast({ auto: 'Téma: a rendszer beállítása szerint', light: 'Téma: világos', dark: 'Téma: sötét' }[S.settings.theme]); break;
+    case 'theme': S.settings.theme = { auto: 'light', dark: 'light', light: 'system', system: 'dark' }[S.settings.theme]; save(); applyTheme(); if (parseHash().parts[0] === 'haladas') render(); toast({ system: 'Téma: a rendszer beállítása szerint', light: 'Téma: világos', dark: 'Téma: sötét' }[S.settings.theme]); break;
     case 'print': try { window.print(); } catch (x) {} break;
     case 'chnet': var sc0 = el.closest('section') || document, i0 = el.getAttribute('data-i'); $$('.lx-pk', sc0).forEach(function (b) { b.setAttribute('aria-pressed', String(b === el)); }); $$('.lx-net', sc0).forEach(function (f) { f.hidden = f.getAttribute('data-wi') !== i0; }); break;
     case 'lstatus':
@@ -3511,7 +3511,7 @@ function openEmbeddedPdf(path, page) {
 // Egyszerű #nev formák (pl. artifact-linkből) átirányítása #/nev-re
 (function () { var h = location.hash; if (/^#[a-z][a-z0-9-]*$/.test(h) && ROUTES[h.slice(1)]) history.replaceState(null, '', '#/' + h.slice(1)); })();
 /* a másik tantárgyban választott téma itt is érvényes */
-(function () { var sh = lsGet(THEME_KEY); if ((sh === 'auto' || sh === 'light' || sh === 'dark') && sh !== S.settings.theme) { S.settings.theme = sh; save(); } })();
+(function () { var sh = lsGet(THEME_KEY); if (/^(auto|light|dark|system)$/.test(sh || '') && sh !== S.settings.theme) { S.settings.theme = sh; save(); } })();
 applyTheme();
 mountShell();
 if (!storageOK) showStorageWarning();

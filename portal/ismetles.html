@@ -6,8 +6,8 @@
 <title>Ismétlés – Érettségi</title>
 <meta name="description" content="Ismétlés témakörönként magyarból, történelemből és matekból: kiválasztod a témaköröket, az oldal összegyűjti hozzájuk a hivatalos érettségi feladatokat, és átlátható, kattintható PDF-et készít belőlük a megoldások helyével.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#070b0d">
-<script>/* téma: a tantárgyi oldalakon választott beállítást követi; mindig világos vagy sötét */(function(){var t='auto';try{t=localStorage.getItem('erettsegi:theme')||'auto';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+<meta name="theme-color" content="#000">
+<script>/* téma: a tantárgyi oldalakon választott beállítást követi; mindig világos vagy sötét */(function(){var t='auto';try{t=localStorage.getItem('erettsegi:theme')||'auto';}catch(e){}if(t!=='light')t=t==='system'&&window.matchMedia&&!matchMedia('(prefers-color-scheme: dark)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <!--ERSCSS-->
 <style>/*__PORTAL_CSS__*/
 /* ===== közös Ismétlés: a kezdőoldal rendszerére építve (DESIGN.md v9) ===== */
@@ -52,7 +52,7 @@ main fieldset{margin:0;padding:0;border:0;min-width:0}
 /* beállítások */
 .rv-fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
 .rv-f{display:grid;gap:6px;font-size:.9375rem;color:var(--ink-2)}
-.rv-f input,.rv-f select{width:100%;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:10px;background:var(--raised);color:var(--ink);font:inherit;font-size:1.125rem}
+.rv-f input,.rv-f select{width:100%;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:0;background:var(--raised);color:var(--ink);font:inherit;font-size:1.125rem}
 .rv-ck{display:flex;gap:12px;align-items:center;min-height:44px;margin-top:12px}
 .rv-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .rv-row .btn:not(.alt){font-size:1.125rem}

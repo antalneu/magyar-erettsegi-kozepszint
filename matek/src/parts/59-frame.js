@@ -8,13 +8,13 @@
     { k: "m", href: PUB + "magyar/index.html" }, { k: "t", href: PUB + "tori/index.html" }, { k: "e", href: "index.html" }
   ];
   var KEY = "erettsegi:theme", mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
-  function getTheme() { var t = null; try { t = localStorage.getItem(KEY); } catch (e) { /* nincs tároló */ } if (/^(auto|light|dark)$/.test(t || "")) return t; var e = null; try { e = JSON.parse(localStorage.getItem("emm.theme") || "null"); } catch (x) { /* */ } return e === "dark" || e === "light" ? e : "auto"; }
+  function getTheme() { var t = null; try { t = localStorage.getItem(KEY); } catch (e) { /* nincs tároló */ } if (/^(auto|light|dark|system)$/.test(t || "")) return t; var e = null; try { e = JSON.parse(localStorage.getItem("emm.theme") || "null"); } catch (x) { /* */ } return e === "dark" || e === "light" ? e : "auto"; }
   function applyTheme(t) {
-    var d = t === "dark" || (t === "auto" && mq && mq.matches);
+    var d = t !== "light" && (t !== "system" || !!(mq && mq.matches));
     document.documentElement.setAttribute("data-theme", d ? "dark" : "light");
     try { localStorage.setItem(KEY, t); localStorage.setItem("emm.theme", JSON.stringify(d ? "dark" : "light")); } catch (e) { /* a mentés nem érhető el */ }
   }
-  if (mq) { try { mq.addEventListener("change", function () { if (getTheme() === "auto") applyTheme("auto"); }); } catch (e) { /* régi böngésző */ } }
+  if (mq) { try { mq.addEventListener("change", function () { if (getTheme() === "system") applyTheme("system"); }); } catch (e) { /* régi böngésző */ } }
   /* melyik fő menüpont alá tartozik egy útvonal; a Kézikönyv oldalai (képlettár, követelmények, vizsga, források) a Tananyag alá; a keresés egyik alá sem */
   var PRIMARY_OF = { "": "", tananyag: "tananyag", gyakorlas: "gyakorlas", erettsegi: "gyakorlas", proba: "gyakorlas", szobeli: "gyakorlas", ismetles: "gyakorlas", haladas: "haladas", terv: "haladas",
     kezikonyv: "tananyag", kepletek: "tananyag", kovetelmenyek: "tananyag", vizsga: "tananyag", forrasok: "tananyag" };
