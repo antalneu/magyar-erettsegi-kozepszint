@@ -19,7 +19,7 @@ a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-9999px;top:8px;z-index:30;padding:10px 14px;background:var(--ink);color:var(--bg);border-radius:8px}
 .skip:focus{left:8px}
-.pt-hd .ers-hd-in{max-width:688px}
+.pt-hd .ers-hd-in{max-width:688px;padding-left:24px;padding-right:24px}
 main{display:block;max-width:688px;margin:0 auto;padding:40px 24px 24px}
 h1{margin:0;font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
 .lead{margin:12px 0 0;color:var(--ink-2)}
@@ -37,7 +37,7 @@ h1{margin:0;font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.01e
 .sj-p{grid-area:p;font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
 .subj .chev{grid-area:c;color:var(--ink-3)}
 .subj:hover .sj-n span:first-child{text-decoration:underline;text-decoration-color:var(--line-2)}
-.gyl{grid-area:g;display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0;padding-left:18px;font-size:12px;color:var(--ink-3)}
+.gyl{grid-area:g;display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink-3)}
 .gyl b{font-weight:500;color:var(--ink-2)}
 .pt-plan{margin:20px 0 0;color:var(--ink-2)}
 .pt-plan a{white-space:nowrap}
@@ -77,9 +77,10 @@ h1{margin:0;font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.01e
 .faq .sec-b summary::after{content:"+";margin-left:auto;padding-left:12px;color:var(--ink-3)}
 .faq .sec-b details[open]>summary::after{content:"–"}
 .faq .sec-b details p{margin:0 0 14px;font-size:14px;color:var(--ink-2);max-width:62ch}
-footer{max-width:688px;margin:0 auto;padding:24px 24px 40px;font-size:12px;color:var(--ink-3)}
+footer{max-width:688px;margin:0 auto;padding:24px 24px 40px;font-size:14px;color:var(--ink-3)}
 footer p{margin:0}
 @media (max-width:560px){
+  .pt-hd .ers-hd-in{padding-left:20px;padding-right:20px}
   main{padding:24px 20px 16px}
   h1{font-size:22px}
   .lead{font-size:14px;margin-top:8px}

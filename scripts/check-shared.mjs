@@ -6,6 +6,7 @@
 //   módosított fájl elutasítása, a meglévő adatok érintetlenek maradnak;
 // - ERS.onboard: a napi idő szétosztása és az egyszeri átvétel;
 // - ERS.migrate: sorrend, egyszeri futás, előtte másolat, hibánál visszagörgetés, idegen kulcs tiltása, a verzió a tárgy mentéscsoportjában.
+// - a betűméretek a DESIGN.md skáláján vannak (14, 17, 22, 28/32; 12 csak az alsó sávban és apró jelölőkben).
 // Használat: node scripts/check-shared.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,6 +22,25 @@ const SRC = fs.readFileSync(path.join(ROOT, 'shared/ers-core.js'), 'utf8');
 if (fs.existsSync(TORI)) {
   for (const f of ['ers-core.js', 'ers-core.css']) ok(fs.readFileSync(path.join(ROOT, 'shared', f)).equals(fs.readFileSync(path.join(TORI, f))), `a töri másolata azonos: ${f}`);
 } else console.log('– a töri tároló nincs mellette (../tori-erettsegi), a másolat-összevetés kimarad');
+
+// betűméret-skála: px/rem értékek csak a DESIGN.md szerint; az SVG-feliratok (fill) és a nyomtatás (pt) kivétel
+{
+  const SCALE = new Set([0, 14, 17, 22, 28, 32]), TINY = /\.ers-bb|mk::before|\.fg-bar|\.fg-tk|week-dots/;
+  const css = ['shared/ers-core.css', 'app/styles.css', 'matek/src/parts/03-layout.css', 'matek/src/parts/04-weights.css', 'matek/src/parts/05-lx.css', 'portal/index.html', 'portal/ismetles.html'].map(f => path.join(ROOT, f));
+  const tc = path.resolve(TORI, '../styles.css'); if (fs.existsSync(tc)) css.push(tc);
+  const off = [];
+  for (const f of css) {
+    const s = fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    for (const m of s.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      if (/fill:/.test(m[2]) || /\btext$/.test(m[1].trim())) continue;
+      for (const d of m[2].matchAll(/font-size:\s*([\d.]+)(px|rem)|font:\s*[^;}/]*?([\d.]+)(px|rem)/g)) {
+        const px = parseFloat(d[1] || d[3]) * ((d[2] || d[4]) === 'rem' ? 16 : 1);
+        if (!SCALE.has(px) && !(px === 12 && TINY.test(m[1]))) off.push(path.basename(f) + ' ' + px + 'px: ' + m[1].trim().slice(0, 60));
+      }
+    }
+  }
+  ok(!off.length, 'minden betűméret a skálán van' + (off.length ? ' – kivétel: ' + off.slice(0, 8).join(' | ') : ''));
+}
 
 // vm-környezet localStorage-dzsal
 function env(site) {

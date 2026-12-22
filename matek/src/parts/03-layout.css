@@ -304,7 +304,6 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); }
 @media (max-width: 640px) {
   .result-list li { grid-template-columns: 1fr; }
   .pstate { margin-left: 0; flex-basis: 100%; }
-  :root { --step-3: 1.6rem; --step-2: 1.35rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
@@ -446,7 +445,7 @@ code.tex-fallback { overflow-wrap: anywhere; white-space: normal; }
 @media (max-width: 640px) {
   .viz { padding: .7rem .7rem; }
   .v-plot svg .v-lbl { font-size: 17px; }
-  .v-plot svg .v-big { font-size: 20px; }
+  .v-plot svg .v-big { font-size: 22px; }
   .v-plot svg .v-sm { font-size: 14px; }
   .v-ctrl { min-width: 100%; }
 }
@@ -673,7 +672,7 @@ details.sec.oral .sec-sum { font-size: var(--step-0); line-height: 1.4; }
 .xf-sh { fill: var(--muted); fill-opacity: .3; stroke: none; }
 .xf-dot { fill: var(--text); }
 .xf-t { fill: var(--text); font-family: var(--font-ui); font-size: 14px; }
-.xf-tb { font-size: 16px; }
+.xf-tb { font-size: 14px; }
 .xf-ts { font-size: 12px; fill: var(--muted); }
 .xf-big { font-size: 28px; font-weight: 700; }
 .xf-grid { stroke: var(--line); stroke-width: 1; }

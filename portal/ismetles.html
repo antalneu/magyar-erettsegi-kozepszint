@@ -6,98 +6,94 @@
 <title>Ismétlés – Érettségi</title>
 <meta name="description" content="Ismétlés témakörönként magyarból, történelemből és matekból: kiválasztod a témaköröket, az oldal összegyűjti hozzájuk a hivatalos érettségi feladatokat, és átlátható, kattintható PDF-et készít belőlük a megoldások helyével.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f8f4ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#120f0c" media="(prefers-color-scheme: dark)">
-<script>/* téma: a tantárgyi oldalakon választott beállítást követi */(function(){try{var t=localStorage.getItem('erettsegi:theme');if(!/^(auto|light|dark)$/.test(t||'')){var m=JSON.parse(localStorage.getItem('mner1:state')||'{}');t=(m.settings||{}).theme;if(!t||t==='auto'){var s=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}');t=s.theme||'auto';}}if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<script>/* téma: a tantárgyi oldalakon választott beállítást követi; mindig világos vagy sötét */(function(){var t='auto';try{t=localStorage.getItem('erettsegi:theme')||'auto';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
 <style>/*__PORTAL_CSS__*/
-/* ===== közös Ismétlés (a kezdőoldal rendszerére építve) ===== */
-.intro .label a{color:inherit}
-.rv-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;border:0}
-.rv-chips legend{padding:0;margin:0 0 10px;font-size:.8125rem;color:var(--muted)}
-.rv-chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 12px;border:1px solid var(--line2);border-radius:999px;cursor:pointer;font-size:.9375rem;background:var(--bg);transition:border-color .2s var(--ease-in),background-color .2s var(--ease-in)}
-.rv-chip:hover{border-color:var(--ink)}
-.rv-chip input{width:20px;height:20px;margin:0;accent-color:var(--ink);cursor:pointer}
-.rv-chip i{width:8px;height:8px;border-radius:50%}
-.rv-chip:has(input:checked){border-color:var(--ink);background:var(--btn2)}
+/* ===== közös Ismétlés: a kezdőoldal rendszerére építve (DESIGN.md v8) ===== */
+:root{--s-m:#c2410c;--s-t:#3f6a84;--s-e:#1d6b57;--rv-bad:#b3261e}
+:root[data-theme="dark"]{--s-m:#f08a55;--s-t:#8fb4cc;--s-e:#6ccaa9;--rv-bad:#ffb4ab}
+.dot{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%}
+.rv-sec{margin:48px 0 0}
+.rv-sec>h2{margin:0;font-size:22px;line-height:1.3;font-weight:500;letter-spacing:-.01em}
+.rv-sec>p{margin:8px 0 0;font-size:14px;color:var(--ink-3);max-width:62ch}
+main input[type=checkbox]{flex:none;width:20px;height:20px;margin:0;accent-color:var(--ink);cursor:pointer}
+main label{cursor:pointer}
+main fieldset{margin:0;padding:0;border:0;min-width:0}
+/* tárgyak: hajszálvonalas lista */
+.rv-chips{margin-top:16px!important;border-top:1px solid var(--line)!important}
+.rv-chips legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rv-chip{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--line)}
 .rv-chip:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
-.rv-msg{font-size:.875rem;color:var(--muted);margin:12px 0 0;min-height:1.4em}
-.rv-msg b{color:var(--ink);font-weight:500}
-.rv-err{color:#b3261e}
-:root[data-theme="dark"] .rv-err{color:#ffb4ab}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rv-err{color:#ffb4ab}}
-/* feladatsor */
-.rv-form{display:grid;gap:16px}
-.rv-form fieldset{border:0;margin:0;padding:0;min-width:0}
-.rv-form legend{font-size:.8125rem;color:var(--muted);padding:0;margin:0 0 6px}
-.rv-tps{display:grid;padding:0 0 12px}
-.rv-tps label{display:flex;gap:10px;align-items:flex-start;min-height:40px;padding:8px 0;font-size:.875rem;cursor:pointer}
-.rv-tps input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--ink)}
-.rv-fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
-.rv-f{display:grid;gap:6px;font-size:.8125rem;color:var(--muted)}
-.rv-f input,.rv-f select{min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9375rem;width:100%}
-.rv-f input:focus-visible,.rv-f select:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
-.rv-ck{display:flex;gap:10px;align-items:center;min-height:44px;font-size:.9375rem;cursor:pointer}
-.rv-ck input{width:20px;height:20px;margin:0;accent-color:var(--ink)}
-.rv-tpb{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
-.rv-tpb .btn{min-height:36px;padding:0 12px;font-size:.6875rem}
-.rv-tps{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 18px}
-.rv-tps label small{color:var(--muted);font-size:.8125rem}
-.rv-tps label.z{color:var(--muted)}
-.rv-tp legend{float:left;width:100%;display:flex;align-items:center;gap:8px;font-size:.9375rem;color:var(--ink);margin:0;padding:14px 0 8px}
-.rv-tpb{clear:both}
-.rv-tp legend small{color:var(--muted);font-size:.8125rem}
-.rv-tp{border:0;border-top:1px solid var(--line2);margin:0;padding:0 0 6px;min-width:0}
-.rv-tps{align-items:start}
-.rv-ti{min-width:0}
-.rv-ls{margin:-6px 0 6px 30px}
-.rv-ls summary{cursor:pointer;display:flex;align-items:center;gap:6px;min-height:32px;font-size:.8125rem;color:var(--muted);border-radius:4px}
-.rv-ls summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.rv-ls summary b{font-weight:600;color:var(--ink)}
-.rv-tps .rv-ls label{min-height:36px;padding:6px 0;font-size:.8125rem}
-.rv-tps .rv-ls input{width:18px;height:18px}
-.rv-gl{font-size:.8125rem;color:var(--muted);margin:6px 0 0}
-.rv-g{margin:22px 0 0}
-.rv-g h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-weight:500;font-size:1.0625rem;margin:0;padding:0 0 8px;border-bottom:1px solid var(--ink)}
-.rv-g h3 small{font-weight:400;font-size:.8125rem;color:var(--muted);margin-left:auto}
+.rv-chip i{order:1;margin-left:auto}
+.rv-msg{margin:12px 0 0;font-size:14px;color:var(--ink-3)}
+.rv-msg:empty{display:none}
+.rv-msg b{font-weight:500;color:var(--ink)}
+.rv-err{color:var(--rv-bad)}
+/* témakörök */
+.rv-tp{margin-top:24px!important}
+.rv-tp legend{float:left;display:flex;align-items:center;gap:10px;width:100%;padding:0 0 4px;font-weight:500}
+.rv-tp legend small{margin-left:auto;font-size:14px;font-weight:400;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.rv-tpb{clear:both;display:flex;gap:20px;padding:0 0 4px 18px}
+.rv-tpb .btn{min-height:44px;padding:0;border:0;background:none;color:var(--ink-2);font-weight:400;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.rv-tpb .btn:hover{text-decoration-color:currentColor}
+.rv-tps{border-top:1px solid var(--line)}
+.rv-ti{border-bottom:1px solid var(--line)}
+.rv-ti label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;line-height:24px}
+.rv-ti label input{margin-top:2px}
+.rv-ti label small{font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.rv-ti label.z{color:var(--ink-3)}
+.rv-ls{margin:-8px 0 0 32px}
+.rv-ls summary{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;color:var(--ink-3);cursor:pointer;list-style:none}
+.rv-ls summary::-webkit-details-marker{display:none}
+.rv-ls summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.25px 1.25px 0;transform:translateY(-2px) rotate(45deg)}
+.rv-ls[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.rv-ls summary small{font-size:14px}
+.rv-ls label{font-size:14px}
+.rv-ls[open]{padding-bottom:8px}
+/* beállítások */
+.rv-fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
+.rv-f{display:grid;gap:6px;font-size:14px;color:var(--ink-2)}
+.rv-f input,.rv-f select{width:100%;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:17px}
+.rv-ck{display:flex;gap:12px;align-items:center;min-height:44px;margin-top:12px}
+.rv-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.rv-row .btn:not(.alt){font-size:17px}
+/* az összeállított feladatsor */
+.rv-g{margin:32px 0 0}
+.rv-g h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:0;padding:0 0 10px;font-size:17px;font-weight:500;border-bottom:1px solid var(--line-2)}
+.rv-g h3 small{margin-left:auto;font-size:14px;font-weight:400;color:var(--ink-3)}
+.rv-g h3 .dot{transform:translateY(-2px)}
+.rv-gl{margin:8px 0 0;font-size:14px;color:var(--ink-3)}
 .rv-tl{list-style:none;margin:0;padding:0}
-.rv-tl li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line2)}
-.rv-tl .rv-no{color:var(--muted);font-size:.875rem}
-.rv-tl a{font-size:.9375rem}
-.rv-tl .rv-tm{grid-column:2;font-size:.8125rem;color:var(--muted);margin:2px 0 0}
-.rv-tl .rv-pt{font-weight:600;color:var(--ink)}
-.rv-tl .rv-x{grid-column:3;grid-row:1/span 2;min-height:40px;min-width:44px;padding:0 10px;font-size:.6875rem}
-.rv-note{font-size:.8125rem;line-height:1.5;color:var(--muted);margin:12px 0 0;max-width:42rem}
-.rv-prog{height:3px;border-radius:999px;background:var(--line);overflow:hidden;margin:12px 0 0}
-.rv-prog span{display:block;height:100%;width:0;background:var(--orange);transition:width .2s linear}
+.rv-tl li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:2px 8px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.rv-no{font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.rv-tm{grid-column:2;margin:0;font-size:14px;color:var(--ink-3)}
+.rv-pt{font-weight:500;color:var(--ink-2)}
+.rv-x{grid-column:3;grid-row:1/span 2;align-self:start;padding:0 12px}
+.rv-note{margin:16px 0 0;font-size:14px;color:var(--ink-3);max-width:62ch}
+.rv-prog{height:2px;margin:16px 0 0;background:var(--line);overflow:hidden}
+.rv-prog span{display:block;height:100%;width:0;background:var(--ink);transition:width .2s linear}
+@media (max-width:560px){.rv-sec{margin-top:36px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Ugrás a tartalomra</a>
-<header class="topbar"><div class="dock">
-  <a class="brand" href="index.html" aria-label="érettségi – kezdőoldal"><i aria-hidden="true"></i><b>érettségi</b></a>
-  <span class="sp"></span>
-  <a class="nl" href="magyar/index.html"><i class="dot-m" aria-hidden="true"></i>Irodalom</a>
-  <a class="nl" href="tori/index.html"><i class="dot-t" aria-hidden="true"></i>Történelem</a>
-  <a class="nl" href="matek/index.html"><i class="dot-e" aria-hidden="true"></i>Matek</a>
-</div></header>
+<header class="ers-hd pt-hd"><div class="ers-hd-in"><a class="ers-brand" href="index.html">érettségi</a></div></header>
 <main id="main" tabindex="-1">
-  <header class="intro rv">
-    <span class="label"><a href="index.html">Kezdőoldal</a> · mindhárom tantárgy</span>
-    <h1>Ismétlés</h1>
-    <p id="lead">Válaszd ki a témaköröket: az oldal összegyűjti hozzájuk a hivatalos érettségi feladatokat, és átlátható PDF-et készít belőlük, tartalomjegyzékkel és a megoldások helyével.</p>
-  </header>
+  <h1>Ismétlés PDF-ben</h1>
+  <p class="lead" id="lead">Jelöld be a témaköröket, és hivatalos érettségi feladatokból nyomtatható feladatsort kapsz, a megoldások helyével.</p>
 
-  <section class="split" aria-labelledby="sbh" id="targyak"><div class="split-l"><h2 id="sbh">Tantárgyak</h2><p>Melyik tárgyakból ismételnél? A választás megmarad ebben a böngészőben.</p></div><div class="split-r">
+  <section class="rv-sec" aria-labelledby="sbh" id="targyak"><h2 id="sbh">Tantárgyak</h2>
     <fieldset class="rv-chips" id="rv-subj"><legend>Válassz legalább egy tantárgyat</legend></fieldset>
     <p class="rv-msg" id="rv-subj-msg" role="status"></p>
-  </div></section>
+  </section>
 
   <form id="rv-f" novalidate>
-  <section class="split" aria-labelledby="tph" id="temakorok"><div class="split-l"><h2 id="tph">Témakörök</h2><p>Jelöld be, miből kérsz feladatot. A zárójeles szám azt mutatja, hány hivatalos feladat felel meg a lenti beállításoknak. A „Leckék szerint” résszel egy témakörön belül csak a kiválasztott leckék feladatai jönnek.</p></div><div class="split-r">
+  <section class="rv-sec" aria-labelledby="tph" id="temakorok"><h2 id="tph">Témakörök</h2><p>Zárójelben a beállításoknak megfelelő feladatok száma. A „Leckék szerint” résszel egy témakörön belül szűkíthetsz.</p>
     <div id="rv-topics" aria-busy="true"><p class="rv-msg">Betöltés…</p></div>
-  </div></section>
+  </section>
 
-  <section class="split" aria-labelledby="fh" id="feladatsor"><div class="split-l"><h2 id="fh">Feladatsor</h2><p>Csak az Oktatási Hivatal eredeti érettségi feladatai, a kiválasztott témakörökből arányosan, véletlenszerűen válogatva. Mindegyiknél ott a feladatsor neve és a javítási-értékelési útmutató oldala. Matekból a 2015–2023-as emelt sorok is bekerülhetnek: ezeknek a megoldása az útmutatóban van.</p></div><div class="split-r"><div class="rv-form">
+  <section class="rv-sec" aria-labelledby="fh" id="feladatsor"><h2 id="fh">Feladatsor</h2><p>A feladatokat a kiválasztott témakörökből arányosan, véletlenszerűen válogatjuk. Matekból a 2015–2023-as emelt sorok is bekerülhetnek; ezek megoldása csak az útmutatóban van.</p>
       <div class="rv-fl">
         <label class="rv-f" for="rv-n">Feladatok száma<input type="number" id="rv-n" min="1" max="40" value="10" inputmode="numeric"></label>
         <label class="rv-f" for="rv-part">Rész<select id="rv-part"><option value="">Minden rész</option><option value="I">Csak az I. rész (rövidebb feladatok)</option><option value="II">Csak a II. rész (esszé, szövegalkotás, hosszabb feladatok)</option></select></label>
@@ -107,10 +103,10 @@
       <div class="rv-row"><button class="btn" type="submit" id="rv-make">Összegyűjtöm</button></div>
       <p class="rv-msg" id="rv-fmsg" role="status"></p>
       <div id="rv-tasks" aria-live="polite"></div>
-  </div></div></section>
+  </section>
   </form>
 </main>
-<footer><nav aria-label="Lábléc"><a href="index.html">Kezdőoldal</a><a href="magyar/index.html">Magyar nyelv és irodalom</a><a href="tori/index.html">Történelem</a><a href="matek/index.html">Matematika (emelt szint)</a></nav><p>A hivatalos feladatlapok és javítási-értékelési útmutatók az Oktatási Hivatal kiadványai (oktatas.hu); a feladatsorba csak ezek eredeti, kivágott képei kerülnek, forrásmegjelöléssel.</p><p id="built"></p></footer>
+<footer><p>A hivatalos feladatlapok és útmutatók az Oktatási Hivatal kiadványai (oktatas.hu). <span id="built"></span></p></footer>
 <!--ERS-->
 <script type="application/json" id="rv-data">/*__DATA__*/</script>
 <script>
@@ -125,8 +121,8 @@
     return;
   }
   var U = E.util, SUBJ = E.subjects, IDS = ['m', 't', 'e'], esc = U.esc;
-  var COLOR = { m: 'var(--orange)', t: 'var(--slate)', e: 'var(--violet)' };
-  var PCOLOR = { m: '#c43c02', t: '#3b6077', e: '#5a46a3' };   // a PDF-ben (fehér papíron) jól olvasható árnyalatok
+  var COLOR = { m: 'var(--s-m)', t: 'var(--s-t)', e: 'var(--s-e)' };
+  var PCOLOR = { m: '#c2410c', t: '#3f6a84', e: '#1d6b57' };   // a PDF-ben (fehér papíron) jól olvasható árnyalatok
   var FILE = { m: 'magyar', t: 'tori', e: 'matek' };
   var LEVEL = { m: 'középszintű magyar nyelv és irodalom írásbeli', t: 'középszintű történelem írásbeli', e: 'emelt szintű matematika írásbeli' };
   $('built').textContent = 'Összeállítva: ' + D.built + '.';
@@ -355,7 +351,7 @@
       }).join('') +
       '<div class="rv-row"><button type="button" class="btn" id="rv-pdf">PDF letöltése</button><button type="button" class="btn alt" id="rv-redo">Újrasorsolás</button></div>' +
       '<div class="rv-prog" id="rv-pbar" hidden><span></span></div><p class="rv-msg" id="rv-pmsg" role="status"></p>' +
-      '<p class="rv-note">A PDF-ben: címoldal a kiválasztott témakörökkel, kattintható tartalomjegyzék, témakörönként új oldal, feladatonként a hivatalos feladatlapról kivágott eredeti kép a forrással és a megoldás helyével (javítási-értékelési útmutató oldala, és ahol az oldalon ki van dolgozva, „Megoldás online” link), a végén megoldókulcs-táblázat és a felhasznált feladatsorok. Matekfeladatoknál a kép fölött az is ott van, melyik részfeladat (a, b, c, d) tartozik a választott témakörhöz. A könyvjelzők a PDF-olvasó oldalsávjában is megjelennek. A PDF képekből áll, a szövege nem jelölhető ki.</p>';
+      '<p class="rv-note">A PDF-ben kattintható tartalomjegyzék van, minden témakör új oldalon kezdődik, a végén pedig megoldókulcs-táblázat áll. Matekból az is ott van, melyik részfeladat tartozik a témakörhöz. A szövege nem jelölhető ki, mert képekből áll.</p>';
     $('rv-redo').onclick = assemble;
     $('rv-pdf').onclick = makePdf;
     $('rv-tsum').focus({ preventScroll: true });
