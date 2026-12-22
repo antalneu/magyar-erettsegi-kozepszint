@@ -8,16 +8,25 @@
 
 ## Mi van benne?
 
-- **Tananyag**: leckék fejezetenként (egyszerre egy fejezet, a végén „Kész, következő” gombbal; a „Teljes lecke egyben” kapcsoló az egész leckét mutatja, a választás megmarad; a kiegészítő részek összecsukott „Bővebben” blokkban), leckék egy oldalon (áttekintés, pályakép-idővonal, fogalmak, versek, mintadolgozatok, önellenőrzés), állapotjelölővel (Még nem kezdtem el / Tanulom / Kész). Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckéknek „A tananyag” fejezete rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
-- **Gyakorlás**: kvíz, kártyák, memoriter, szövegalkotási műhely, önértékelő lapok.
+- **Tananyag**: 47 lecke hat szakaszban (lásd lent), részenként elmentett haladással. Az irodalmi leckék a műveket csak felsorolják, egy kattintás a mű saját elemzés-oldalára visz (adatlap korstílussal, versszöveg, elemzés vagy értelmezés, motívumok és kulcsok, kulcsrészletek, memoriter, felvetett kérdések vonatkozás szerint, kapcsolódások, drámánál a korabeli színház, szereplők, a 2024-es követelmény szerinti „Mit kérhet az érettségi?” ellenőrzőlista, fogalmazás); a nyelvi leckék Tananyag szakasza rendszerező táblázatokkal, példákkal és döntési tippekkel magyarázza el az anyagot.
+- **Gyakorlás**: kvíz, memoriter, szövegalkotási műhely, önértékelő lapok.
 - **Mű-oldalak** (`#/szerzok/mu/<mű>`): letisztult, legfeljebb hat fejezet. **A lényeg**: egy mondat a műről, szerző, keletkezés, műfaj, korstílus, téma, szerkezet, drámánál a színház a mű korában. **A vers szövege** (ha közkincs). **Elemzés**: versnél keletkezés, beszédhelyzet, forma (adatsorokban), a vers menete, képek, az értelmezés folytatása. Az első mondat csak a lényegben szerepel, a lecke jegyzete „Bővebben” alatt. **Motívumok és kulcsrészletek**, **Szereplők** (szereplőháló) és **Az érettségin**: tipp, legfeljebb 3 felvetett kérdés és 4 kapcsolódás (a többi összecsukva), memoriter (ha a vers szövege fent van, összecsukva), fogalmazás. A követelmény-ellenőrzőlista megszűnt. A régi fejezetazonosítók (`wk-szinhaz`, `wk-reszletek`, `wk-kerdesek`, `wk-kapcsolatok`, `wk-memoriter`, `wk-fogalmazas`) a helyükre került alcímeken megmaradtak.
-- **Nyelvtan és szövegalkotás (letisztítva)**: a nyelvi leckék „A tananyag” fejezete szakaszonként 2–4 kiemelt ponttal indul (`short`), utána a táblázat, a példák és az „Így döntesz” szabály; a teljes magyarázat „Bővebben” alatt nyílik. A fogalmaknál az első mondat látszik. A szövegalkotási leckék módszere rövid lépéslistával kezdődik (`methodShort`), a részletes leírás lenyitható. A fogalmazás-útmutatók (`#/gyakorlas/fogalmazas/<típus>`) elöl csak a lényeget mutatják: „Ezt kéri a feladat”, a dolgozat felépítése, legfeljebb négy pontvesztés, a pontozás röviden; a kérdések, a lépések, a vázlatminta, a fordulatok és az ellenőrzőlista a „Bővebben” részben nyílnak.
+- **Nyelvtan és szövegalkotás**: a nyelvi leckék Tananyag szakasza szakaszonként 2–4 kiemelt ponttal indul (`short`), utána a táblázat, a példák és az „Így döntesz” szabály; a teljes magyarázat „Bővebben” alatt nyílik. A fogalmaknál az első mondat látszik. A szövegalkotási leckék módszere rövid lépéslistával kezdődik (`methodShort`), a részletes leírás lenyitható. A fogalmazás-útmutatók (`#/gyakorlas/fogalmazas/<típus>`) elöl csak a lényeget mutatják: „Ezt kéri a feladat”, a dolgozat felépítése, legfeljebb négy pontvesztés, a pontozás röviden; a kérdések, a lépések, a vázlatminta, a fordulatok és az ellenőrzőlista a „Bővebben” részben nyílnak.
 - **Érettségi feladatok**: az Oktatási Hivatal 2020–2026-os középszintű feladatlapjai és javítási útmutatói. A 2024 óta nem létező feladattípusokat (érvelés, gyakorlati szövegalkotás, összehasonlító elemzés) a régi sorokból nem vettük át.
 - **Próbaérettségi** (`#/proba`): a hat teljes, 2024 óta érvényes szerkezetű hivatalos feladatsor egyikének megírása a vizsga rendje szerint (I. feladatlap 90 perc, II. feladatlap 150 perc, órával), utána önpontozás a hivatalos megoldások és az értékelési sávok alapján, eredmény vizsgarészenként és témakörönként (lásd lent).
 - **Szóbeli tételek**: az iskola 2027-es tételsora (20 irodalmi + 20 nyelvi tétel) – lényeg, vázlat, ábrák, kidolgozott felelet, fogalmak, kérdések válaszokkal, időzítős felmondás.
 - **Lépcsőzetes segítség** a hivatalos feladatoknál: feladatértelmezés → első támpont → részlépések egyenként → teljes megoldás; interaktív mondatelemzés a mondattani leckében (12 saját gyakorlómondat, billentyűzettel is).
 - **Kereshető, szűrhető, összecsukható** fogalomtár és követelménylista.
 - Offline is működik, a haladás csak a böngészőben tárolódik (localStorage, `mner1:` előtag); mentőfájlba menthető és visszatölthető (lásd lent).
+
+## A felület felépítése (2026. dec., „Margó”)
+
+Mindhárom tárgy ugyanazt a keretet használja (`ERS.shell`), részletesen a `DESIGN.md`-ben.
+
+- **Négy fő menüpont:** Ma, Tananyag, Gyakorlás, Haladás; asztalon fent, telefonon az alsó sávban. Mellettük csak a tárgyváltó, a kereső és a beállítások. A keresőből nyílik a Kézikönyv (fogalmak, személyek, szerzők, követelmények). Fiókmenü nincs.
+- **Hat szakasz minden leckében:** Lényeg, Tananyag, Így csináld, Ellenőrizd magad, Érettségi feladatok, Kapcsolódik. Alapból egy rész látszik, a végén „Kész, következő” gomb visz tovább; a „Teljes lecke egyben” kapcsoló az egészet mutatja, és a választás megmarad. Melyik adatmező hova kerül: `docs/redesign/phase4/CONTRACT.md`.
+- **Semmi nem szerepel kétszer:** a leckében egy összefoglaló (Lényeg) és egy önellenőrzés van; a `check-template.mjs` ezt mind a 143 leckén ellenőrzi. A kivett ismétlések naplója: `docs/redesign/facts-*.md`.
+- **Régi címek:** minden korábbi útvonal és horgony a megfelelő új helyre visz (`check-old-urls.mjs`).
 
 ## Felépítés
 
@@ -69,7 +78,7 @@ A közös oldal telefonra telepíthető (ikon a kezdőképernyőn), és internet
 - `offline-assets.json`: a képek és PDF-ek listája méretekkel;
 - `portal/pwa.js`: mind a négy oldalba beágyazva regisztrálja a service workert, és új kiadásnál „Új változat érhető el – Frissítés” értesítést mutat.
 
-A kezdőoldal „Telepítsd a telefonodra” része mutatja az offline állapotot, Androidon telepítés gombot ad, iPhone-on lépésenkénti útmutatót. Beágyazott előnézetben (ahol a service worker nem fut) a nyilvános webcímre irányít.
+A kezdőoldal „Telepítés és offline” része mutatja az offline állapotot, Androidon telepítés gombot ad, iPhone-on lépésenkénti útmutatót. Beágyazott előnézetben (ahol a service worker nem fut) a nyilvános webcímre irányít.
 
 iPhone-on a telepített app a Safaritól külön tárolja a haladást: átvitelhez a Haladás oldal mentőkódját kell használni.
 
@@ -81,11 +90,11 @@ Próba: `node scripts/check-pwa.mjs [--shots]`. Alútvonalon szolgálja ki az ol
 
 Első alkalommal a kezdőoldal „Közös terv” része (vagy bármelyik tantárgy Mai terve mellett a „Beállítom” gomb) megkérdezi, mely tárgyakból készülsz, mennyi a napi időd és hány napot tanulsz egy héten. A napi idő a tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában oszlik meg (`ERS.onboard.split`). A tárgyak saját beállításai ezt mentésenként egyszer átveszik (töri: napi perc, heti cél; magyar: heti napok; matek: a tanulási terv heti óraszáma), utána a tantárgyban kézzel állított érték marad. Tárolás: `erettsegi:profile`, `erettsegi:adopt:<m|t|e>`. A magyar Mai terv a közös terv magyarra jutó percéhez igazodik. Ha a lépések összesen többet adnak ki, a lecke rövidebb részt kap, és a terv megmondja, mivel kezdd, ha csak annyi időd van. Aki még egy leckét sem nyitott meg, az „Így néz ki a vizsga” áttekintéssel kezd.
 
-A kezdőoldal címe alatt gyors linkek vannak: az Ismétlés és a magyar, illetve a matek próbaérettségi. A magyar Érettségi feladatok oldal tetején ugyanígy van „Próbaérettségi” és „Ismétlés PDF-ben” gomb.
+A kezdőoldalon az „Ismétlés PDF-ben” sor visz az Ismétlésre; a próbaérettségi és az Ismétlés a tárgyak Gyakorlás oldaláról is elérhető.
 
 ### Közös Ismétlés és PDF-feladatsor
 
-Az `ismetles.html` a hivatalos érettségi feladatokból állít össze ismétlő feladatsort: kiválasztod a témaköröket, és a feladatokat átlátható, letölthető PDF-ben kapod meg. A tantárgyak Ismétlés menüpontja és a témakör-oldalak „Ismétlés” gombja ide visz (`?s=m|t|e` előre kiválasztja a tárgyat, `&t=<témakör>` a témakört). Kártyás ismétlés nincs: a régi kártyaadat (`mner1:state.cards`, `tortkozep.v1.leitner`, `emm.cards`) a tárolóban és a mentőfájlban megmarad, de a felület már nem használja; a régi címek (`#/gyakorlas/kartyak`, matekban `#/ismetles`) rövid átirányító oldalt adnak.
+Az `ismetles.html` a hivatalos érettségi feladatokból állít össze ismétlő feladatsort: kiválasztod a témaköröket, és a feladatokat átlátható, letölthető PDF-ben kapod meg. A tantárgyak Gyakorlás oldala, a leckék és a témakör-oldalak innen linkelik (`?s=m|t|e` előre kiválasztja a tárgyat, `&t=<témakör>` a témakört). Kártyás ismétlés nincs: a régi kártyaadat (`mner1:state.cards`, `tortkozep.v1.leitner`, `emm.cards`) a tárolóban és a mentőfájlban megmarad, de a felület már nem használja; a régi címek (`#/gyakorlas/kartyak`, matekban `#/ismetles`) rövid átirányító oldalt adnak.
 
 - **Tantárgyak és témakörök:** tárgyanként a témakörök jelölőnégyzettel, a feladatszámmal, „Mind” és „Egyik sem” gombbal. A tárgyválasztás a közös profilban (`erettsegi:profile.review`) marad meg.
 - **Leckék szerint:** a témakör alatti lenyíló részben a témakör feladataiban előforduló leckék (a feladat `lessons` mezője alapján, feladatszámmal). Ha egy témakörben leckét jelölsz be, onnan csak a kiválasztott leckék feladatai jönnek; a témakör négyzete ekkor félig jelölt, és ha újra bepipálod, megint az egész témakör jön. A csoport fejlécében, a PDF címoldalán, tartalomjegyzékében és a témakör-oldalon „Leckék: …” sor jelzi a szűkítést. A tantárgyak leckeoldalainak „Ismétlés PDF-ben” linkje a leckét is átadja (`?s=…&t=<témakör>&l=<lecke>[,<lecke>]`).
@@ -123,7 +132,7 @@ Mindkét tantárgy Szóbeli oldalán színes rács mutatja a tételeket: zöld =
 
 ### Próbaérettségi (magyar és matek)
 
-Mindkét tárgyban a `#/proba` útvonalon, a menü „Tanulás” csoportjában, az „Érettségi feladatok” után. A töri saját próbaérettségijének menetét követi: feladatsor-választó → indítás → írás órával → önpontozás → eredmény.
+Mindkét tárgyban a `#/proba` útvonalon, a Gyakorlás oldalról. A töri saját próbaérettségijének menetét követi: feladatsor-választó → indítás → írás órával → önpontozás → eredmény.
 
 - **Közös szabályok:** az óra a kezdés időbélyegéből számol, ezért az oldal bezárása után is fut. 5 perccel a vége előtt és lejártkor a felolvasó (élő régió) szól, de az oldal semmit nem zár le. Írás közben a feladatok az eredeti feladatlap képeiként jelennek meg, a feladat címe, témaköre és megoldása nélkül. Beadni csak a kötelező választás után lehet. Fázisváltáskor (I. lap beadása, II. lap beadása, eredmény) az oldal a tetejére ugrik, a fókusz a címre kerül. Telefonon így nem a régi görgetési helyzetben, egy üres vagy félbevágott képernyőn marad. A pontozó mező csak 0 és a feladat pontszáma közötti egész számot ment, a hibás értéket jelöli (`aria-invalid`). A próba nem írja át a feladatonkénti „Sikerült / Nem sikerült” jelöléseket. Az újrakezdés (magyar: „Újrakezdés”, matek: „Elölről kezdem”, illetve „Újra megírom”) megerősítés után csak az adott feladatsor próbáját törli.
 - **Magyar:** csak a 2024–2026-os hat teljes sor írható meg. A 2020–2023-as sorok régi szerkezetűek, és a megszűnt feladattípusok kimaradtak belőlük; az oldal ezt meg is mondja. Menete:
@@ -144,7 +153,7 @@ Mindkét tárgyban a `#/proba` útvonalon, a menü „Tanulás” csoportjában,
 node scripts/validate.mjs           # adatellenőrzés
 node scripts/check_official.mjs     # hivatalos feladatok, besorolás, megoldások
 node scripts/check-learn.mjs        # leckekérdések
-node scripts/check-shared.mjs       # a közös modul egységtesztjei (formátumok, mentés, eligazítás, tárolt haladás átalakítása) – böngésző nélkül
+node scripts/check-shared.mjs       # a közös modul egységtesztjei (betűskála, formátumok, mentés, eligazítás, tárolt haladás átalakítása) – böngésző nélkül
 node scripts/smoke.mjs              # magyar oldal, minden útvonal (build/site)
 node scripts/check-srs.mjs          # közös mentés, visszatöltés, emlékeztető, fülek közti szinkron
 node scripts/check-interactive.mjs  # lépcsőzetes segítség, mondatelemző, „Próbáld ki”, ok–okozati ábrák
@@ -155,6 +164,7 @@ node scripts/check-old-urls.mjs     # minden régi cím (PDF-linkek, PWA-parancs
 node scripts/check-migrate.mjs      # az újratervezés előtti tárolt haladás (scripts/fixtures/) betöltése: semmi sem vész el, a haladás látszik (build/combined)
 node scripts/check-template.mjs     # a lecke hat szakasza, egy önellenőrzés, nincs ismétlődés, azonos navigáció a három tárgyban (build/combined)
 node scripts/a11y.mjs               # axe-core (wcag2a/aa/21aa/22aa, kikapcsolt szabály nélkül), 1280 px világos és 390 px sötét
+node scripts/audit-clutter.mjs --lessons all   # mérés: képernyőszám, szakaszok, betűméretek, ismétlődés (build/reports/clutter.json)
 ```
 
 Az `a11y.mjs`-hez az axe-core kell: `npm i --no-save axe-core`, vagy `AXE_CORE=/út/axe.min.js`.
