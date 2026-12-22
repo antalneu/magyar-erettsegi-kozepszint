@@ -1,5 +1,7 @@
 # Átadó prompt (ChatGPT / Codex)
 
+> Elavult: a 4–6. fázis azóta elkészült. Az aktuális állapot: `after.md` és `open-issues.md`.
+
 Az alábbi szöveget másold be egy új beszélgetés elejére. Ha a ChatGPT nem fér hozzá a GitHubhoz és nem tud parancsot futtatni (csak sima chat), akkor Codexet vagy ügynök módot használj: a feladat fájlokat szerkeszt és teszteket futtat.
 
 ---
