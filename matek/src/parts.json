@@ -315,6 +315,11 @@
   "group": "data"
  },
  {
+  "file": "62b-temak.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
   "file": "63-app.js",
   "tag": "script",
   "group": "app"

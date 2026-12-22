@@ -537,7 +537,7 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-rq b{margin-right:10px;color:var(--ink)}
 .f-co{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:0 48px;align-items:start;margin-top:26px}
 .f-co.one{display:block}
-.f-b+.f-b{margin-top:36px}
+:is(.f-key,.f-b)+.f-b{margin-top:36px}
 .f-key p{max-width:36em;font:500 1.5625rem/1.45 var(--sans);text-wrap:pretty}
 .f-key b{display:block;margin-bottom:5px;font:600 var(--t-s)/1.4 var(--sans);color:var(--ink-3)}
 .f-as{font-size:var(--t-s);line-height:1.5}
