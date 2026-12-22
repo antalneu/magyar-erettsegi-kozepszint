@@ -18,6 +18,7 @@ const lessonFiles = fs.existsSync(P('data/lessons')) ? fs.readdirSync(P('data/le
 const content = {};
 for (const f of lessonFiles) { const o = readJSON(P('data/lessons', f)); content[o.id] = o; }
 
+const TEM = readJSON(P('data/fejezetek.json'));   // a leckék témák szerinti részei (scripts/check-chapters.mjs ellenőrzi)
 const lessons = [];
 for (const cl of curr.lessons) {
   const c = content[cl.id];
@@ -31,6 +32,8 @@ for (const cl of curr.lessons) {
     merged.goals = lr.goals || [];
     merged.stepQuiz = (lr.stepQuiz || []).map(q => ({ step: q.step, id: q.id, q: q.q, options: q.options, answer: q.answer, explain: q.explain }));
   } else { merged.goals = []; merged.stepQuiz = []; warn.push('Nincs tanulási cél/lépéskérdés: ' + cl.id); }
+  if (!TEM[cl.id]) throw new Error('Nincs témákra bontva: ' + cl.id);
+  merged.tem = TEM[cl.id];
   lessons.push(merged);
 }
 const have = new Set(lessons.map(l => l.id));

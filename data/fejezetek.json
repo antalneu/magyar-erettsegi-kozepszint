@@ -1,0 +1,5284 @@
+{
+ "ir-vorosmarty": {
+  "q": "Hogyan lesz a reformkor lelkes költőjéből a bukás látnoka?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Vörösmarty pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1800–1855==: a magyar romantika és a reformkor vezető költője; pályája a ==reménytől a szabadságharc bukása utáni tragikus látomásig== ível.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Eposz és dráma",
+    "c": "Zalán futása, Csongor és Tünde",
+    "q": "Miért kell egy nemzetnek hősi múlt, és hol lakik a boldogság?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Zalán futása (1825) nemzeti eposz==, a ==Csongor és Tünde filozofikus mesedráma== a boldogság kereséséről.",
+    "mu": [
+     0,
+     1
+    ],
+    "fo": [
+     0,
+     1
+    ],
+    "kv": [
+     1,
+     2
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Reformkori versek",
+    "c": "Szózat, Gondolatok a könyvtárban, Az emberek",
+    "q": "Van-e értelme a haladásnak, ha annyian szenvednek?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Szózat (1836) hűségre szólít==; a gondolati versek ==kételkednek a haladásban, mégis a cselekvést vállalják==.",
+    "mu": [
+     2,
+     3,
+     4
+    ],
+    "fo": [
+     2,
+     3,
+     6
+    ],
+    "kv": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Kései versek",
+    "c": "Előszó, A vén cigány",
+    "q": "Hogyan szólal meg egy költő a bukás után?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A szabadságharc bukása utáni ==látomásos költészet== csúcsa az ==Előszó és A vén cigány==.",
+    "mu": [
+     5,
+     6
+    ],
+    "fo": [
+     4,
+     5,
+     7
+    ],
+    "kv": [
+     5,
+     6
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Szinte minden művében ==remény és kétely== vitatkozik: ==múlt és jelen, boldogság, a cselekvés értelme==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-petofi": {
+  "q": "Hogyan fér bele hét évbe egy teljes költői életmű?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Petőfi pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "Három szakaszt jegyezz meg: ==népies korszak (1842–1845)==, ==válság és gondolati líra (1845–1846)==, ==forradalmi korszak (1846–1849)==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     8,
+     9
+    ],
+    "kv": [
+     0,
+     5
+    ],
+    "hi": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Versek",
+    "c": "Hat vers, amit ismerned kell",
+    "q": "Mit mond a tájról, a szerelemről és a költő feladatáról?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Minden versről négy dolgot tudj: ==témáját, műfaját, felépítését és jelentését==.",
+    "mu": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "kv": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Elbeszélő művek",
+    "c": "János vitéz, Az apostol",
+    "q": "Mi lesz a nép fiából: mesehős vagy vértanú?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==János vitéz== népmesei derűje és ==Az apostol== tragikus világképe között ==a pálya íve== rajzolódik ki.",
+    "mu": [
+     1,
+     7
+    ],
+    "fo": [
+     6,
+     7
+    ],
+    "kv": [
+     1
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Legfőbb értéke ==a szabadság==; a táj, a szerelem és a költői szerep is ==ehhez kapcsolódik==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-arany": {
+  "q": "Hogyan lehet balladában kimondani azt, amit a hatalom tilt?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Arany János pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1817–1882==; pályája három nagy állomása: ==Toldi (1846), a nagykőrösi balladák (1851–1860), Őszikék (1877-től)==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     0
+    ]
+   },
+   {
+    "r": "Toldi",
+    "c": "A Toldi",
+    "q": "Hogyan lesz a félretett testvérből hős?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Toldi népies elbeszélő költemény==; 1847-ben elnyerte a ==Kisfaludy Társaság díját==.",
+    "mu": [
+     0
+    ],
+    "fo": [
+     4
+    ],
+    "kv": [
+     1,
+     6
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Balladák",
+    "c": "Ágnes asszony, Szondi két apródja, A walesi bárdok",
+    "q": "Mi történik azzal, aki bűnt követ el, és azzal, aki hű marad?",
+    "k": [
+     "Epikai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ballada ==sűrít és elhallgat (balladai homály)==; Arany fő témája ==a bűn és bűnhődés, a hűség és helytállás==.",
+    "mu": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     9
+    ],
+    "kv": [
+     2,
+     3,
+     4
+    ],
+    "hi": [
+     0,
+     2
+    ]
+   },
+   {
+    "r": "Líra",
+    "c": "Családi kör, Letészem a lantot, Epilogus",
+    "q": "Hogyan néz szembe önmagával egy költő?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A bukás után ==válság és önvizsgálat== jellemzi líráját, a kései ==Őszikékben az összegzés==.",
+    "mu": [
+     1,
+     2,
+     6
+    ],
+    "fo": [
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     5
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Az eposzban, a balladában és a lírában is ==erkölcsi kérdéseket== tesz fel: ==hűség, bűn, helytállás==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-jokai": {
+  "q": "Meg lehet-e gazdagodni úgy, hogy az ember tiszta marad?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Jókai Mór pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1825–1904==: a magyar romantikus regény legnagyobb alakja; Petőfi barátja, ==1848 márciusában a pesti ifjúság egyik vezetője==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     6,
+     8
+    ],
+    "kv": [
+     0,
+     4
+    ],
+    "hi": [
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Az arany ember",
+    "c": "Az arany ember",
+    "q": "Jó ember-e Timár Mihály?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Timár Mihály ==kettős életet él== a pénz világa és a ==Senki szigetének idillje== között.",
+    "mu": [
+     0
+    ],
+    "fo": [
+     4,
+     5
+    ],
+    "kv": [
+     1,
+     3,
+     6
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Más regények",
+    "c": "A kőszívű ember fiai és a többi regény",
+    "q": "Milyen hősöket állít elénk Jókai?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Regényeiben ==eszményített hősök, démoni gonoszok, fordulatos cselekmény== és jelképes tájak vannak.",
+    "mu": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     7
+    ],
+    "kv": [
+     2,
+     5
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "A regényekben ==a pénz és a lelkiismeret== kerül szembe, az ellenvilág pedig ==az idill==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-mikszath": {
+  "q": "Hogyan lehet egyszerre nevetni a hősökön és szeretni őket?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Mikszáth Kálmán pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1847–1910==; a palóc vidékről indult, és ==a romantika és a realizmus határán== áll.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Novellák",
+    "c": "A tót atyafiak, A jó palócok",
+    "q": "Miért olvasható egy novella úgy, mint egy ballada?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Novellái gyakran ==balladisztikusak: tragikus sors, sűrítés, népi hiedelemvilág==; az áttörést ==A tót atyafiak (1881) és A jó palócok (1882)== hozta.",
+    "mu": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "fo": [
+     4,
+     7
+    ],
+    "kv": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Regények",
+    "c": "Szent Péter esernyője, Beszterce ostroma, A Noszty fiú",
+    "q": "Mit ér a csoda, a különcség és a jó név?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Szent Péter esernyője (1895)== humorral oldja fel ==a csoda és a valóság== ellentétét; a kései regények ==a dzsentrit bírálják==.",
+    "mu": [
+     5,
+     6,
+     7
+    ],
+    "fo": [
+     6,
+     8
+    ],
+    "kv": [
+     1,
+     2,
+     5
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Elbeszélésmód",
+    "c": "Hogyan mesél Mikszáth?",
+    "q": "Miről ismered fel egyetlen oldalból?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Elbeszélője ==anekdotázik, elkalandozik, kiszól az olvasóhoz==; ==ironikus, de megértő==.",
+    "er": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "kv": [
+     4
+    ]
+   }
+  ]
+ },
+ "ir-ady": {
+  "q": "Hogyan lehet szeretni egy országot úgy, hogy közben ostorozod?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Ady Endre pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1877–1919==; az ==Új versek (1906)== a modern magyar líra kezdete, Ady ==a magyar szimbolizmus megteremtője==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     7,
+     8
+    ],
+    "kv": [
+     0,
+     5,
+     6
+    ]
+   },
+   {
+    "r": "Költő és magyarság",
+    "c": "Góg és Magóg fia…, A Hortobágy poétája, A magyar Ugaron",
+    "q": "Mit kezdhet a tehetség az ugaron?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Ars poeticáiban ==a lázadó, újító költő== szól; az elmaradott országot ostorozza, de ==a bírálat mögött hazaszeretet== van.",
+    "mu": [
+     0,
+     1,
+     2
+    ],
+    "fo": [
+     1,
+     3
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Szerelem",
+    "c": "Léda- és Csinszka-versek",
+    "q": "Harc vagy menedék a szerelem?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Léda-szerelem harc és pusztulás==, a ==Csinszka-versekben menedék==.",
+    "mu": [
+     3,
+     4,
+     6
+    ],
+    "fo": [
+     4,
+     5
+    ],
+    "kv": [
+     1,
+     2,
+     4
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Isten és háború",
+    "c": "A Sion-hegy alatt, Emlékezés egy nyár-éjszakára",
+    "q": "Hol keres kapaszkodót az ember, ha elveszett minden?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Istenes verseiben ==keres és kételkedik==, háborús verseiben ==az embertelenség ellen tiltakozik==.",
+    "mu": [
+     5,
+     7
+    ],
+    "fo": [
+     2,
+     6,
+     9
+    ],
+    "kv": [
+     3,
+     7
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Nyelvét ==szimbólum, látomás, archaizálás és erős zeneiség== jellemzi minden témában.",
+    "er": 1,
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ir-babits": {
+  "q": "Szabad-e a költőnek hallgatnia, ha baj van?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Babits Mihály pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1883–1941==: ==poeta doctus==, a Nyugat első nemzedékének vezető költője, ==1929-től a Nyugat főszerkesztője==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     9
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     2,
+     4
+    ]
+   },
+   {
+    "r": "Korai versek",
+    "c": "In Horatium, A lírikus epilógja, Esti kérdés",
+    "q": "Ki tud-e lépni a költő saját magából?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Az indulás kérdése ==az énbe zártság==; az ==Esti kérdés (1909)== a lét értelmére kérdez rá.",
+    "mu": [
+     0,
+     1,
+     2
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     0,
+     1,
+     6
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Háborús versek",
+    "c": "Húsvét előtt, Fortissimo, Cigány a siralomházban",
+    "q": "Mit tehet egy vers a háború ellen?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A háború alatt ==a formaművészből szószóló lesz==; a ==Fortissimo== miatt eljárás indult ellene (1917).",
+    "mu": [
+     3,
+     4,
+     5
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     3
+    ]
+   },
+   {
+    "r": "Jónás könyve",
+    "c": "Jónás könyve, Jónás imája",
+    "q": "Miért nem futhat el a próféta?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Jónás könyve (1937–38)== bibliai történetbe rejtett ==szellemi önéletrajz az értelmiség felelősségéről==.",
+    "mu": [
+     6,
+     7
+    ],
+    "fo": [
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     2,
+     7
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Hogyan változik az ars poetica?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Az ars poetica útja: ==énbe zárt művész, háború elleni szószóló, próféta==.",
+    "er": 1,
+    "hi": [
+     0
+    ]
+   }
+  ]
+ },
+ "ir-kosztolanyi": {
+  "q": "Hogyan lehet ünnep az élet, ha tudjuk, hogy vége lesz?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Kosztolányi Dezső pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1885–1936==: a Nyugat első nemzedékének ==költője, prózaírója, újságírója és műfordítója==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     2,
+     9
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Versek",
+    "c": "A szegény kisgyermek panaszaitól a Halotti beszédig",
+    "q": "Mit ér egyetlen, megismételhetetlen ember?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A korai versek ==egy szorongó gyermek szemével== láttatnak, a kései versek közepén ==az élet csodája és az elmúlás== áll.",
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "fo": [
+     1,
+     5,
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     0,
+     1,
+     4,
+     7
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Próza",
+    "c": "Pacsirta, Édes Anna, Esti Kornél",
+    "q": "Miért öl az, akit mindenki szelídnek ismer?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Az ==Édes Anna (1926) lélektani regény==: a tettet ==megalázottság, elszigeteltség és elfojtás== magyarázza.",
+    "mu": [
+     4,
+     5,
+     6
+    ],
+    "fo": [
+     3,
+     4
+    ],
+    "kv": [
+     2,
+     3,
+     5
+    ],
+    "hi": [
+     1,
+     4
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Két nagy gondolata: ==minden ember egyszeri==, és ==öröm és bánat együtt jár==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-herczeg": {
+  "q": "Mire jó a múlt egy írónak: menekülés vagy figyelmeztetés?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "Herczeg Ferenc pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1863–1954==: a századforduló legnépszerűbb prózaírója és drámaírója; ==1894-ben megalapította az Új Időket==.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     8,
+     9
+    ],
+    "kv": [
+     0,
+     6
+    ],
+    "hi": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Társadalmi művek",
+    "c": "A Gyurkovics-lányok, A kék róka",
+    "q": "Miért mosolyog az elbeszélő a dzsentrin?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Korai regényei ==derűsen, rokonszenvvel== ábrázolják a dzsentrit; ==A kék róka== társasági vígjáték.",
+    "mu": [
+     0,
+     4
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     6
+    ],
+    "kv": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Történelmi művek",
+    "c": "Pogányok, Bizánc, Az élet kapuja",
+    "q": "Mit üzen egy elbukott birodalom?",
+    "k": [
+     "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Történelmi műveiben ==a múlt a nemzeti sors példázata==: ==Bizánc (1904)== dráma, ==Az élet kapuja (1919)== regény.",
+    "mu": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "fo": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "kv": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Visszatérő kérdése: ==mi tartja meg, és mi rontja meg a közösséget==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-jozsef-attila": {
+  "q": "Hogyan lesz a legszemélyesebb fájdalomból mindenkié?",
+  "t": [
+   {
+    "r": "Pályakép",
+    "c": "József Attila pályája és kora",
+    "q": "Mikor mit írt, és mi történt körülötte?",
+    "k": [
+     "A művek elhelyezése az életműben és a korszakban"
+    ],
+    "l": "==1905–1937==; szegénységben nőtt fel, anyja 1919-ben meghalt: ==az anya és a szeretethiány== végigkíséri költészetét.",
+    "ko": 1,
+    "sz": [
+     0
+    ],
+    "fo": [
+     4,
+     8,
+     9
+    ],
+    "kv": [
+     3,
+     5,
+     6
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Lázadás és külváros",
+    "c": "Tiszta szívvel, Külvárosi éj",
+    "q": "Mit lát meg a költő a gyár falánál?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A lázadó indulás (==Tiszta szívvel, 1925==) után ==a tájlíra és a szociális líra összeforr==.",
+    "mu": [
+     0,
+     1
+    ],
+    "fo": [
+     0,
+     1
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Gondolati líra",
+    "c": "Óda, Eszmélet, A Dunánál",
+    "q": "Mi köt össze minket a múlttal és egymással?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "Nagy gondolati versei: ==Óda, Eszmélet, A Dunánál==; az utolsó feladata: ==rendezni végre közös dolgainkat==.",
+    "mu": [
+     2,
+     4,
+     6
+    ],
+    "fo": [
+     2,
+     3,
+     7
+    ],
+    "kv": [
+     1,
+     2,
+     7
+    ]
+   },
+   {
+    "r": "Anya és magány",
+    "c": "Mama, Reménytelenül, Születésnapomra",
+    "q": "Hogyan beszél valaki önmagához?",
+    "k": [
+     "Lírai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Mama== képei az anyát ==óriássá növelik==; a kései versek ==a magány és a halál közelségében== születnek.",
+    "mu": [
+     3,
+     5,
+     7
+    ],
+    "fo": [
+     5,
+     6
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Képei ==tárgyiasak és pontosak==, mégis ==elvont gondolatokat== hordoznak.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-regi-magyar": {
+  "q": "Hogyan született meg az irodalom magyar nyelven?",
+  "t": [
+   {
+    "r": "A korok",
+    "c": "Humanizmus, reformáció, barokk",
+    "q": "Mi változott a latintól a magyar nyelvű irodalomig?",
+    "k": [
+     "A magyar irodalom- és művelődéstörténet főbb korszakainak néhány jellemzője"
+    ],
+    "l": "A ==humanizmus== latinul szólt, ==a reformáció (16. század)== elhozta az anyanyelvű irodalmat, a ==barokk== hatni és meggyőzni akart.",
+    "ko": 1,
+    "el": 1,
+    "hi": [
+     4
+    ],
+    "fo": [
+     8,
+     0
+    ]
+   },
+   {
+    "r": "Janus Pannonius",
+    "c": "Janus Pannonius",
+    "q": "Mit jelent elsőnek lenni egy irodalomban?",
+    "k": [
+     "Választható szerző: Janus Pannonius"
+    ],
+    "l": "==1434–1472==: a magyarországi humanizmus legnagyobb költője; ==latinul írt epigrammákat és elégiákat==.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     1
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "A reformáció",
+    "c": "A reformáció irodalma",
+    "q": "Miért kellett magyarul szólni a hívőkhöz?",
+    "k": [
+     "Választható korszak: a reformáció vallásos irodalma, az anyanyelvű kultúra születése",
+     "a reformáció világi irodalma"
+    ],
+    "l": "Az első teljes magyar protestáns Biblia ==Károli Gáspár fordítása (Vizsoly, 1590)==; a világi irodalomban ==fabula, dráma és históriás ének== születik.",
+    "sz": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "fo": [
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     5
+    ],
+    "mu": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "r": "Balassi Bálint",
+    "c": "Balassi Bálint",
+    "q": "Hogyan fér meg egy költőben a katona, a szerelmes és a bűnbánó?",
+    "k": [
+     "Választható szerző: Balassi Bálint"
+    ],
+    "l": "Három nagy témája ==az istenes, a szerelmes és a vitézi költészet==; nevéhez fűződik ==a Balassi-strófa (aab ccb ddb)==.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     1,
+     2
+    ],
+    "hi": [
+     0,
+     2
+    ],
+    "mu": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "r": "Zrínyi és a barokk",
+    "c": "Zrínyi Miklós és Pázmány Péter",
+    "q": "Hogyan lesz egy vereségből győzelem?",
+    "k": [
+     "Választható szerző: Zrínyi Miklós",
+     "a barokk irodalma"
+    ],
+    "l": "A ==Szigeti veszedelem (1651)== barokk eposz ==15 énekben==: a védők elesnek, de erkölcsileg győznek.",
+    "sz": [
+     2,
+     9
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     3,
+     4
+    ],
+    "mu": [
+     8,
+     9,
+     16
+    ]
+   },
+   {
+    "r": "Mikes és a kurucok",
+    "c": "Mikes Kelemen és a kuruc kor",
+    "q": "Kinek ír az, aki soha nem mehet haza?",
+    "k": [
+     "Választható szerző: Mikes Kelemen",
+     "népszerű világi költészet a 17–18. században, a kuruc kor lírája"
+    ],
+    "l": "A ==Törökországi levelek== fiktív levelek: ==száműzetés, honvágy és humor== fonódik össze bennük.",
+    "sz": [
+     3
+    ],
+    "fo": [
+     10,
+     11
+    ],
+    "kv": [
+     6,
+     7
+    ],
+    "hi": [
+     3
+    ],
+    "mu": [
+     10
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a régi szerzőket?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Közös kérdéseik: ==ember és Isten, haza és közösség, a személyes hang==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-csokonai": {
+  "q": "Hogyan fér meg egy költőben a játék, a bölcselet és a bánat?",
+  "t": [
+   {
+    "r": "A felvilágosodás",
+    "c": "A magyar felvilágosodás",
+    "q": "Mi kezdődött 1772-ben?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "A magyar felvilágosodás kezdete ==1772, Bessenyei György fellépése==; a korszak ==kb. 1825-ig== tart.",
+    "ko": 1,
+    "fo": [
+     0,
+     1,
+     9
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     3
+    ],
+    "sz": [
+     1
+    ],
+    "mu": [
+     7
+    ]
+   },
+   {
+    "r": "Csokonai pályája",
+    "c": "Csokonai Vitéz Mihály",
+    "q": "Mikor mit írt, és mi történt vele?",
+    "k": [
+     "Választható szerző: Csokonai Vitéz Mihály"
+    ],
+    "l": "==1773–1805==: a ==stílusszintézis== költője, verseiben ==rokokó, szentimentalizmus, klasszicizmus és népiesség== keveredik.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     4
+    ],
+    "kv": [
+     5
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Szerelmi líra",
+    "c": "A Reményhez, Tartózkodó kérelem, A tihanyi Ekhóhoz",
+    "q": "Hogyan lesz az udvarlásból magány?",
+    "k": [
+     "Művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A ==Lilla-versek== a játékos udvarlástól ==a csalódásig (A Reményhez)== mutatják a szerelmet.",
+    "mu": [
+     0,
+     1,
+     3,
+     6
+    ],
+    "fo": [
+     2,
+     3,
+     5,
+     8
+    ],
+    "kv": [
+     1,
+     3,
+     6
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Gondolati és vidám művek",
+    "c": "Az estve, Konstancinápoly, Dorottya",
+    "q": "Kivel vitatkozik, és kin nevet?",
+    "k": [
+     "Művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
+    ],
+    "l": "A gondolati versekben ==a felvilágosodás eszméi== szólnak; a ==Dorottya komikus eposz==, egy farsangi bál paródiája.",
+    "mu": [
+     2,
+     4,
+     5
+    ],
+    "fo": [
+     6,
+     7
+    ],
+    "kv": [
+     2,
+     4
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Ugyanaz a költő ==játszik, gondolkodik és gyászol==: figyeld, ==melyik stílust melyik témához== választja.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-berzsenyi-kolcsey": {
+  "q": "Mit kezdjen egy nemzet a dicső múltjával: sirassa vagy cselekedjen?",
+  "t": [
+   {
+    "r": "A kor",
+    "c": "Klasszicizmus és romantika határán",
+    "q": "Mi változott a két költő között?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "==Berzsenyi a klasszicizmus== legnagyobb magyar költője, ==Kölcsey a klasszicizmusból a romantika felé== vezet.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     8
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Berzsenyi",
+    "c": "Berzsenyi Dániel",
+    "q": "Miért szól antik formában egy magyar költő?",
+    "k": [
+     "Választható szerző: Berzsenyi Dániel"
+    ],
+    "l": "==1776–1836==; ódái és elégiái ==időmértékes, antik formákban== szólnak: múlt és jelen, elmúlás, arany középszer.",
+    "sz": [
+     0,
+     2
+    ],
+    "fo": [
+     2,
+     3,
+     5,
+     9
+    ],
+    "kv": [
+     1,
+     2,
+     6
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Kölcsey",
+    "c": "Kölcsey Ferenc",
+    "q": "Ima, vád vagy parancs a hazáról szóló vers?",
+    "k": [
+     "Választható szerző: Kölcsey Ferenc"
+    ],
+    "l": "==1790–1838==; a ==Himnusz (1823) ima a nemzetért==, a ==Huszt (1831)== epigramma, amely ==cselekvésre szólít==.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     4,
+     6,
+     7,
+     10
+    ],
+    "kv": [
+     0,
+     4,
+     5
+    ],
+    "hi": [
+     0,
+     3
+    ],
+    "mu": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Miben hasonlít, és miben más a két költő?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Mindketten ==a nemzet sorsáról== beszélnek: Berzsenyi ==a romlást== siratja, Kölcsey ==a tettet== kéri.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-nyugat": {
+  "q": "Mitől lett egy folyóirat a modern magyar irodalom kezdete?",
+  "t": [
+   {
+    "r": "A Nyugat",
+    "c": "A Nyugat folyóirat (1908–1941)",
+    "q": "Ki és mi fért bele a lapba?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "A ==Nyugat (1908–1941)== egyetlen mércéje ==az irodalmi érték==; három nemzedéke volt, ==1929-től Babits és Móricz== szerkesztette.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     9
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Juhász Gyula",
+    "c": "Juhász Gyula",
+    "q": "Mit őriz meg a vers egy régi szerelemből?",
+    "k": [
+     "Választható szerző: Juhász Gyula"
+    ],
+    "l": "A ==magány, a táj és az Anna-versek== költője: Annát ==az emlékezés== teremti újra.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     7
+    ],
+    "kv": [
+     3,
+     6
+    ],
+    "hi": [
+     2,
+     3
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Tóth Árpád",
+    "c": "Tóth Árpád",
+    "q": "Hogyan lesz az esti fényből szerelmes vers?",
+    "k": [
+     "Választható szerző: Tóth Árpád"
+    ],
+    "l": "A ==rezignált, impresszionista líra== mestere; főműve az ==Esti sugárkoszorú==.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "kv": [
+     2,
+     5
+    ],
+    "mu": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "r": "Karinthy Frigyes",
+    "c": "Karinthy Frigyes",
+    "q": "Miért gondolkodik, aki nevettet?",
+    "k": [
+     "Választható szerző: Karinthy Frigyes"
+    ],
+    "l": "Humora ==gondolkodó humor==: ==Így írtok ti (1912)==, ==Tanár úr kérem (1916)==.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     4,
+     7
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a három szerzőt?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Három hang, egy lap: ==impresszionizmus, rezignáció és humor== ugyanabban a nemzedékben.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-proza-20": {
+  "q": "Hogyan lehet elmesélni a nyomort, az emléket és a kimondatlant?",
+  "t": [
+   {
+    "r": "A kor",
+    "c": "A 20. század első felének prózája",
+    "q": "Mi újult meg a Nyugat körül?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "A próza ==a Nyugat körül== újult meg; elemzéskor ==az elbeszélőt, az időkezelést és a központi motívumot== vizsgáld.",
+    "ko": 1,
+    "el": 1
+   },
+   {
+    "r": "Móricz Zsigmond",
+    "c": "Móricz Zsigmond",
+    "q": "Bűnös-e az, akit a nyomor tett kegyetlenné?",
+    "k": [
+     "Választható szerző: Móricz Zsigmond"
+    ],
+    "l": "==Lélektanilag hiteles realista==: parasztság (==Hét krajcár, Barbárok==), dzsentri (==Úri muri==), történelem.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     0,
+     1,
+     5
+    ],
+    "hi": [
+     0,
+     3,
+     4
+    ],
+    "mu": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Krúdy Gyula",
+    "c": "Krúdy Gyula",
+    "q": "Hová utazik az, aki az emlékeibe utazik?",
+    "k": [
+     "Választható szerző: Krúdy Gyula"
+    ],
+    "l": "Az ==emlékező, álomszerű, lírai próza== mestere; alteregója ==Szindbád==.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     4,
+     5,
+     6
+    ],
+    "kv": [
+     2,
+     7
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Márai Sándor",
+    "c": "Márai Sándor",
+    "q": "Mi történik, ha a lényeget senki sem mondja ki?",
+    "k": [
+     "Választható szerző: Márai Sándor"
+    ],
+    "l": "A ==polgári életforma és a kimondatlanság== írója; ==1948-ban emigrált==.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "kv": [
+     3,
+     4,
+     6
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Miben más a három elbeszélő?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Móricz ==ábrázol==, Krúdy ==emlékezik==, Márai ==elhallgat==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-lira-20": {
+  "q": "Mit ér a vers a zsarnokság és a háború idején?",
+  "t": [
+   {
+    "r": "A kor",
+    "c": "A Nyugat második nemzedéke",
+    "q": "Milyen világban írtak?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "Szabó Lőrinc, Illyés Gyula és Radnóti Miklós ==a Nyugat második nemzedékének== költői.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Szabó Lőrinc",
+    "c": "Szabó Lőrinc",
+    "q": "Meddig szabad az ember?",
+    "k": [
+     "Választható szerző: Szabó Lőrinc"
+    ],
+    "l": "==Tárgyias-gondolati== költő: ==a személyiség szabadságát== kutatja (==Te meg a világ, 1932; Tücsökzene, 1947==).",
+    "sz": [
+     0
+    ],
+    "fo": [
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     4,
+     6
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Illyés Gyula",
+    "c": "Illyés Gyula",
+    "q": "Miért van ott a zsarnokság mindenben?",
+    "k": [
+     "Választható szerző: Illyés Gyula"
+    ],
+    "l": "A ==népi írók== vezéralakja (==Puszták népe, 1936==); az ==Egy mondat a zsarnokságról== 1950-ben készült, 1956-ban jelent meg.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     4,
+     5
+    ],
+    "kv": [
+     2,
+     3
+    ],
+    "hi": [
+     1,
+     2
+    ],
+    "mu": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "r": "Radnóti Miklós",
+    "c": "Radnóti Miklós",
+    "q": "Miért ír hexametert valaki a lágerben?",
+    "k": [
+     "Választható szerző: Radnóti Miklós"
+    ],
+    "l": "==Antik formákba (ecloga, hexameter)== mentette az emberséget; utolsó versei ==a bori noteszben== maradtak fenn.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "kv": [
+     0,
+     1,
+     5,
+     7
+    ],
+    "hi": [
+     0
+    ],
+    "mu": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a három költőt?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Mindhárman azt kérdezik: ==mit őriz meg az egyén a történelem szorításában==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-masodik-felszazad": {
+  "q": "Hogyan lehet beszélni a háború és a diktatúra után?",
+  "t": [
+   {
+    "r": "A kor",
+    "c": "Irodalom 1945 után",
+    "q": "Mit lehetett kimondani, és mit nem?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "A háború és a holokauszt feldolgozása után ==a diktatúra kultúrpolitikája (tiltás, tűrés, támogatás)== határozta meg az irodalmat.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0
+    ],
+    "hi": [
+     4
+    ]
+   },
+   {
+    "r": "Pilinszky János",
+    "c": "Pilinszky János",
+    "q": "Mit mond az, aki látta a lágert?",
+    "k": [
+     "Választható szerző: Pilinszky János"
+    ],
+    "l": "==Tömör, szakrális-tragikus== lírájának alapélménye ==a láger== (==Harmadnapon, 1959==; benne az ==Apokrif==).",
+    "sz": [
+     0
+    ],
+    "fo": [
+     1,
+     2
+    ],
+    "kv": [
+     1,
+     5
+    ],
+    "hi": [
+     0
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Weöres Sándor",
+    "c": "Weöres Sándor",
+    "q": "Mire képes a nyelv, ha játszani engedik?",
+    "k": [
+     "Választható szerző: Weöres Sándor"
+    ],
+    "l": "A ==forma és a játék== mestere: ==Bóbita (1955), Psyché (1972)==.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     3,
+     4
+    ],
+    "kv": [
+     2
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "r": "Nagy László",
+    "c": "Nagy László",
+    "q": "Ki viszi át a szerelmet a túlsó partra?",
+    "k": [
+     "Választható szerző: Nagy László"
+    ],
+    "l": "Ars poeticája a ==Ki viszi át a Szerelmet (1957)==: a költő ==értékeket ment át==.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     3
+    ],
+    "mu": [
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "r": "Örkény István",
+    "c": "Örkény István",
+    "q": "Miért nevetünk azon, ami szörnyű?",
+    "k": [
+     "Választható szerző: Örkény István"
+    ],
+    "l": "A ==groteszk== mestere: ==tragikus és komikus együtt== (==Egyperces novellák, 1968; Tóték==).",
+    "sz": [
+     3
+    ],
+    "fo": [
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     4,
+     6,
+     7
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     10,
+     11
+    ]
+   },
+   {
+    "r": "Szabó Magda",
+    "c": "Szabó Magda",
+    "q": "Lehet-e jóvátenni egy árulást?",
+    "k": [
+     "Választható szerző: Szabó Magda"
+    ],
+    "l": "Lélektani regényeinek középpontja ==az emlékezés és a felelősség== (==Az ajtó, 1987==).",
+    "sz": [
+     4
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     3
+    ],
+    "mu": [
+     12,
+     13
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze az öt szerzőt?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Mindegyikük ==új nyelvet== keres ==a megrázkódtatás után==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-hataron-tul": {
+  "q": "Mi történik az irodalommal, ha elviszik alóla a hazát?",
+  "t": [
+   {
+    "r": "A kor",
+    "c": "Trianon és a kisebbségi irodalom",
+    "q": "Hogyan született új irodalom egy szerződésből?",
+    "k": [
+     "Az életmű (korszak) néhány jellemzőjének bemutatása"
+    ],
+    "l": "A határon túli magyar irodalom ==a trianoni békeszerződés (1920) után== született; Erdélyben eszméje ==a transzszilvanizmus==.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "kv": [
+     3,
+     6
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Áprily és Reményik",
+    "c": "Áprily Lajos, Reményik Sándor",
+    "q": "Menni vagy maradni?",
+    "k": [
+     "Választható szerző: Áprily Lajos",
+     "Választható szerző: Reményik Sándor"
+    ],
+    "l": "==Áprily== a természet és az elégikus hang költője; ==Reményik Végvári néven== írta a trianoni sokk verseit.",
+    "sz": [
+     0,
+     1
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     1
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "r": "Dsida Jenő",
+    "c": "Dsida Jenő",
+    "q": "Hogyan marad könnyű egy vers, ha nehéz a sors?",
+    "k": [
+     "Választható szerző: Dsida Jenő"
+    ],
+    "l": "==31 évesen== halt meg; fő művei a ==Nagycsütörtök== és a ==Psalmus Hungaricus==.",
+    "sz": [
+     2
+    ],
+    "kv": [
+     2
+    ],
+    "mu": [
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "r": "Tamási és Wass",
+    "c": "Tamási Áron, Wass Albert",
+    "q": "Mit tud a székely, amit a világ nem?",
+    "k": [
+     "Választható szerző: Tamási Áron",
+     "Választható szerző: Wass Albert"
+    ],
+    "l": "Tamási prózája ==székely humor és mesei realizmus== (==Ábel a rengetegben==); Wass Albert nagy témája ==a szülőföld elvesztése==.",
+    "sz": [
+     3,
+     4
+    ],
+    "fo": [
+     6
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     3
+    ],
+    "mu": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "r": "Kányádi és Sütő",
+    "c": "Kányádi Sándor, Sütő András",
+    "q": "Meddig marad meg egy nyelv?",
+    "k": [
+     "Választható szerző: Kányádi Sándor",
+     "Választható szerző: Sütő András"
+    ],
+    "l": "Fő kérdésük ==a megmaradás és az anyanyelv==: ==Halottak napja Bécsben==, ==Anyám könnyű álmot ígér (1970)==.",
+    "sz": [
+     5,
+     6
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     7
+    ],
+    "mu": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "r": "Délvidék, Kárpátalja",
+    "c": "Gion Nándor, Kovács Vilmos",
+    "q": "Hogyan élnek együtt népek egy faluban?",
+    "k": [
+     "Választható szerző: Gion Nándor",
+     "Választható szerző: Kovács Vilmos"
+    ],
+    "l": "==Gion Nándor a Délvidék==, ==Kovács Vilmos Kárpátalja== meghatározó szerzője.",
+    "sz": [
+     7,
+     8
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     0,
+     5
+    ],
+    "mu": [
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a szerzőket?",
+    "k": [
+     "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
+    ],
+    "l": "Fő témák: ==szülőföld, anyanyelv, megmaradás==, de mutasd be ==a művek esztétikai értékeit== is.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-kortars": {
+  "q": "Mitől kortárs egy mű, és hogyan beszélj róla?",
+  "t": [
+   {
+    "r": "Mi a kortárs?",
+    "c": "A kortárs irodalom",
+    "q": "Mi számít kortársnak a te vizsgádon?",
+    "k": [
+     "Kortárs mű: a vizsgát megelőző utolsó harminc évben írt, bemutatott vagy megjelent alkotás"
+    ],
+    "l": "Kortárs a ==vizsga előtti utolsó 30 évben== született mű; ==egy szerzőt legalább két művel== ismerj.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     0,
+     1,
+     6
+    ],
+    "hi": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Varró Dániel",
+    "c": "Varró Dániel",
+    "q": "Lehet-e komoly, ami rímel és nevettet?",
+    "k": [
+     "A kortárs mű(vek) világlátásának és kifejezésmódjának bemutatása"
+    ],
+    "l": "==Játékos formaművészet==: kötött formák ==mai szókinccsel==.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     5,
+     8,
+     10
+    ],
+    "kv": [
+     2,
+     5
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Tóth Krisztina",
+    "c": "Tóth Krisztina",
+    "q": "Mi köti össze egy élet emlékeit?",
+    "k": [
+     "A kortárs mű(vek) világlátásának és kifejezésmódjának bemutatása"
+    ],
+    "l": "A ==Vonalkód== tizenöt történetét ==a visszatekintő elbeszélő és a vonal motívuma== köti össze.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     6,
+     7
+    ],
+    "kv": [
+     3
+    ],
+    "mu": [
+     2
+    ]
+   },
+   {
+    "r": "Háy János",
+    "c": "Háy János",
+    "q": "Mire jó, ha valaki végre fontos lehet?",
+    "k": [
+     "A kortárs művekben felvetett etikai, történeti, lélektani vagy társadalmi kérdések"
+    ],
+    "l": "==A Gézagyerek== főhőse ==egy falun élő, autista fiatalember==; a dráma ==a közösség felelősségéről== kérdez.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     4
+    ],
+    "mu": [
+     3
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Kapcsolatok",
+    "q": "Mihez kötheted a kortárs műveket?",
+    "k": [
+     "A kortárs művekben felvetett etikai, történeti, lélektani vagy társadalmi kérdések"
+    ],
+    "l": "Kösd a kortárs művet ==egy régebbihez==: ettől lesz ==a felelet érvelés== és nem tartalommondás.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-antik-biblia": {
+  "q": "Miért írjuk újra ma is a háromezer éves történeteket?",
+  "t": [
+   {
+    "r": "A két alap",
+    "c": "Az antikvitás és a Biblia világa",
+    "q": "Honnan jönnek a történeteink?",
+    "k": [
+     "Az európai irodalom alapvető hagyományai: az antikvitás és a Biblia (műfajok, témák, motívumok, hőstípusok)"
+    ],
+    "l": "Az európai irodalom két alapja ==az antik görög–római irodalom és a Biblia==.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     8
+    ]
+   },
+   {
+    "r": "Görög irodalom",
+    "c": "Homérosz, Szapphó, Szophoklész",
+    "q": "Mitől hős egy hős?",
+    "k": [
+     "műfajok, témák, motívumok, hőstípusok"
+    ],
+    "l": "Az ==Iliász és az Odüsszeia 24-24 énekes, hexameteres eposz==; tőlük erednek ==az eposzi kellékek==.",
+    "sz": [
+     0,
+     1,
+     6
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     0,
+     3
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "r": "Római irodalom",
+    "c": "Vergilius, Horatius, Ovidius, Catullus",
+    "q": "Hogyan élj, ha tudod, hogy meghalsz?",
+    "k": [
+     "A választott korszak jellemzőinek és egy-két kiemelkedő alkotásának bemutatása"
+    ],
+    "l": "Vergilius: ==Aeneis==; Horatius: ==carpe diem, arany középút==; Ovidius: ==Átváltozások==.",
+    "sz": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "hi": [
+     1,
+     2
+    ],
+    "mu": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "r": "A Biblia",
+    "c": "A Biblia",
+    "q": "Miért irodalom is a szent könyv?",
+    "k": [
+     "Az európai irodalom alapvető hagyományai: az antikvitás és a Biblia"
+    ],
+    "l": "Két része ==az Ószövetség és az Újszövetség==; első teljes magyar protestáns fordítása ==a Vizsolyi Biblia (1590)==.",
+    "sz": [
+     7
+    ],
+    "fo": [
+     6,
+     7
+    ],
+    "kv": [
+     2
+    ],
+    "mu": [
+     8
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Toposzok és továbbélés",
+    "q": "Hol találkozol velük később?",
+    "k": [
+     "Témák, motívumok, toposzok változatainak felismerése, értelmezése"
+    ],
+    "l": "A nagy toposzok ==(út, hazatérés, alászállás, bűn és bűnhődés)== innen erednek.",
+    "er": 1,
+    "fo": [
+     9,
+     10
+    ],
+    "kv": [
+     6
+    ]
+   }
+  ]
+ },
+ "ir-realizmus": {
+  "q": "Hogyan lesz a hétköznapi emberből regényhős?",
+  "t": [
+   {
+    "r": "A realizmus",
+    "c": "A realizmus",
+    "q": "Miről ismered fel a realista regényt?",
+    "k": [
+     "Választható világirodalmi korszak: a realizmus"
+    ],
+    "l": "A realizmus ==a társadalmat és a hétköznapi embert hitelesen, tárgyilagosan== ábrázolja; szereplői ==társadalmi típusok==.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Francia realizmus",
+    "c": "Balzac, Stendhal, Flaubert",
+    "q": "Mit ér az ember pénz nélkül Párizsban?",
+    "k": [
+     "egy-két kiemelkedő alkotásának bemutatása"
+    ],
+    "l": "Mesterei ==Balzac, Stendhal és Flaubert (Bovaryné, 1857)==; nagy témájuk ==a pénz és az érvényesülés==.",
+    "sz": [
+     0,
+     1,
+     2
+    ],
+    "fo": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "kv": [
+     1,
+     2,
+     7
+    ],
+    "mu": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Orosz realizmus",
+    "c": "Gogol, Tolsztoj, Dosztojevszkij",
+    "q": "Mi történik a lélekben a bűn után?",
+    "k": [
+     "egy-két kiemelkedő alkotásának bemutatása"
+    ],
+    "l": "Az orosz realizmus ==a kisember és a lélek== irodalma.",
+    "sz": [
+     3,
+     4,
+     5
+    ],
+    "fo": [
+     5,
+     6
+    ],
+    "kv": [
+     3,
+     6
+    ],
+    "mu": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "r": "Gárdonyi Géza",
+    "c": "Gárdonyi Géza",
+    "q": "Mitől lesz egy ostromból mindenki regénye?",
+    "k": [
+     "Választható szerző: Gárdonyi Géza"
+    ],
+    "l": "Fő műve az ==Egri csillagok (1901)==, az ==1552-es egri ostrom== regénye.",
+    "sz": [
+     6
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     2,
+     3
+    ],
+    "mu": [
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "A kifejezésmód és a világlátás változása a különböző korszakokban"
+    ],
+    "l": "Kulcskérdések: ==pénz és érvényesülés, élet és halál értelme, bűn és lelkiismeret==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-vilag-modern": {
+  "q": "Mi marad az emberből, ha a világ érthetetlenné válik?",
+  "t": [
+   {
+    "r": "A modernség",
+    "c": "A modernség irányzatai",
+    "q": "Miért kellett új nyelv a költészetnek?",
+    "k": [
+     "a századfordulós modernség a szimbolizmustól az avantgárdig"
+    ],
+    "l": "A ==szimbolizmus== a megsejthetőt keresi, az ==avantgárd== tagadja a hagyományt: ==futurizmus (1909), dada (1916), szürrealizmus (1924)==.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     4,
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     3,
+     4,
+     5
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Szimbolizmus",
+    "c": "Baudelaire, Verlaine, Rimbaud, Rilke",
+    "q": "Hogyan szólalhat meg az, amit csak sejtünk?",
+    "k": [
+     "a szimbolizmustól az avantgárdig"
+    ],
+    "l": "Eszközei ==a szimbólum, a szinesztézia és a zeneiség==; alapműve ==A romlás virágai (1857)==.",
+    "sz": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "kv": [
+     0,
+     1,
+     2
+    ],
+    "hi": [
+     3
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "r": "Avantgárd",
+    "c": "Apollinaire",
+    "q": "Lehet-e rajz egy vers?",
+    "k": [
+     "egy-két kiemelkedő alkotásának bemutatása"
+    ],
+    "l": "Apollinaire ==képverseiben (Kalligrammák)== a szöveg ==képpé== rendeződik.",
+    "sz": [
+     4
+    ],
+    "mu": [
+     6,
+     7
+    ]
+   },
+   {
+    "r": "20. századi próza",
+    "c": "Kafka, Camus, Orwell",
+    "q": "Mit kezd az egyén a felfoghatatlan hatalommal?",
+    "k": [
+     "Választható világirodalmi korszak: a 20. század"
+    ],
+    "l": "Kafka: ==elidegenedés==; Camus: ==abszurd==; Orwell: ==totalitárius hatalom==.",
+    "sz": [
+     5,
+     6,
+     7
+    ],
+    "fo": [
+     9,
+     10,
+     11
+    ],
+    "kv": [
+     6,
+     7
+    ],
+    "hi": [
+     1,
+     2
+    ],
+    "mu": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Kapcsolatok",
+    "q": "Hol köszönnek vissza a magyar irodalomban?",
+    "k": [
+     "A kifejezésmód és a világlátás változása a különböző korszakokban"
+    ],
+    "l": "Fordítást olvasol: idézéskor ==nevezd meg a fordítót==, és ==kösd magyar műhöz== is.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-drama-vilag": {
+  "q": "Miért nézzük végig újra meg újra mások bukását?",
+  "t": [
+   {
+    "r": "Dráma és színház",
+    "c": "Dráma és színház a különböző korokban",
+    "q": "Hol, kinek és hogyan játszottak?",
+    "k": [
+     "Színház és dráma az adott mű korában (színháztörténeti háttér)"
+    ],
+    "l": "A dráma ==színpadra== készül: a görög, a Shakespeare-kori és a polgári színház ==más-más szöveget kíván==.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     8
+    ],
+    "hi": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Szophoklész",
+    "c": "Szophoklész",
+    "q": "Kinek van igaza, ha mindkét félnek igaza van?",
+    "k": [
+     "Szophoklész egy műve"
+    ],
+    "l": "Az ==Antigonéban== az ==isteni-családi törvény és az állami parancs== ütközik, és mindkét fél érthető.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     3,
+     4,
+     7
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     0
+    ],
+    "mu": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Shakespeare",
+    "c": "William Shakespeare",
+    "q": "Miért halogat Hamlet?",
+    "k": [
+     "Shakespeare egy műve"
+    ],
+    "l": "==Díszlet nélküli színpadra== írt: a szöveg teremti a helyszínt, ==a monológ== a hős belső világát mutatja.",
+    "sz": [
+     1
+    ],
+    "kv": [
+     2
+    ],
+    "mu": [
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Molière",
+    "c": "Molière",
+    "q": "Miért hisznek a szélhámosnak?",
+    "k": [
+     "Molière egy műve"
+    ],
+    "l": "==Jellemkomédiái== (==Tartuffe, A fösvény==) egy-egy eltúlzott tulajdonságot tesznek nevetségessé.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     3,
+     6
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     4,
+     5
+    ]
+   },
+   {
+    "r": "Ibsen és Csehov",
+    "c": "Henrik Ibsen, Anton Csehov",
+    "q": "Mit rejt a csend egy polgári szalonban?",
+    "k": [
+     "Egy 19. századi dráma (Ibsen vagy Csehov)"
+    ],
+    "l": "Ibsennél ==a múlt titkai== robbantják ki a válságot, Csehovnál a lényeg ==a kimondatlanban== rejlik.",
+    "sz": [
+     3,
+     4
+    ],
+    "fo": [
+     10,
+     11
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Kapcsolatok",
+    "q": "Mi köti össze a drámákat?",
+    "k": [
+     "A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik"
+    ],
+    "l": "Minden drámánál ezt mondd ki először: ==ki áll szemben kivel, és miért==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-drama-magyar": {
+  "q": "Mit tehet az egyén, ha a hatalom rossz úton jár?",
+  "t": [
+   {
+    "r": "Dráma és színház",
+    "c": "A magyar dráma és színház",
+    "q": "Mit engedett a cenzúra?",
+    "k": [
+     "Színház és dráma az adott mű korában (színháztörténeti háttér)"
+    ],
+    "l": "A magyar dráma ==a nemzeti színjátszásért és a cenzúrával== küzdve született.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     9
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Bánk bán",
+    "c": "Katona József: Bánk bán",
+    "q": "Hős-e Bánk, vagy bűnös?",
+    "k": [
+     "Katona József: Bánk bán"
+    ],
+    "l": "==A magánéleti és a közéleti szál== a királyné megölésében ér össze; Bánk tette ==sem a hazát, sem a családját== nem menti meg.",
+    "sz": [
+     0
+    ],
+    "fo": [
+     0,
+     3,
+     7
+    ],
+    "kv": [
+     0,
+     1,
+     2
+    ],
+    "hi": [
+     0,
+     4
+    ],
+    "mu": [
+     0
+    ]
+   },
+   {
+    "r": "Az ember tragédiája",
+    "c": "Madách Imre: Az ember tragédiája",
+    "q": "Van-e értelme a küzdésnek, ha minden eszme elbukik?",
+    "k": [
+     "Madách Imre: Az ember tragédiája"
+    ],
+    "l": "==15 színes drámai költemény==: Ádám álmában bejárja a történelmet, a végén mégis ==a küzdés parancsa== érvényes.",
+    "sz": [
+     1
+    ],
+    "fo": [
+     1,
+     2
+    ],
+    "kv": [
+     3,
+     4
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Örkény István",
+    "c": "Örkény István: Tóték",
+    "q": "Meddig lehet alkalmazkodni?",
+    "k": [
+     "Örkény István egy drámája"
+    ],
+    "l": "A ==Tóték groteszk dráma== a megalázó ==alkalmazkodásról és annak határairól==.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     4,
+     5,
+     6
+    ],
+    "kv": [
+     5,
+     6,
+     7
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Sütő András",
+    "c": "Sütő András: Egy lócsiszár virágvasárnapja",
+    "q": "Jár-e igazság annak, akit a hatalom megaláz?",
+    "k": [
+     "Egy 20. századi magyar dráma"
+    ],
+    "l": "Az ==Egy lócsiszár virágvasárnapja (1974)== ==történelmi parabola== az igazságról és a hatalomról.",
+    "sz": [
+     3
+    ],
+    "fo": [
+     8
+    ],
+    "mu": [
+     5
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Kapcsolatok",
+    "q": "Mi köti össze a drámákat?",
+    "k": [
+     "A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik"
+    ],
+    "l": "Mind a négy dráma ugyanazt kérdezi: ==hol a határ az engedelmesség és a tett között==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-hatarterulet": {
+  "q": "Irodalom-e a népballada, a film, az ifjúsági regény és a ponyva?",
+  "t": [
+   {
+    "r": "A témakör",
+    "c": "Az irodalom határterületei",
+    "q": "Mit választhatsz ebből a témakörből?",
+    "k": [
+     "Határterület: egy-két tipikus műfaj jellemzői"
+    ],
+    "l": "A 8. témakör ==választható==: ==az irodalom határterületei vagy egy régió irodalma==; a szóbelin 1 tétel tartozik ide.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     10,
+     9
+    ]
+   },
+   {
+    "r": "Népköltészet",
+    "c": "A népballada",
+    "q": "Miért hallgat el annyi mindent a ballada?",
+    "k": [
+     "Határterület: a népköltészet"
+    ],
+    "l": "A népballada ==szaggatottan, párbeszédekkel== mond el tragikus történetet; jellemzője ==a balladai homály és a hármasság==.",
+    "sz": [
+     3
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     0,
+     1,
+     2
+    ],
+    "hi": [
+     0,
+     1,
+     4
+    ],
+    "mu": [
+     5
+    ]
+   },
+   {
+    "r": "Ifjúsági irodalom",
+    "c": "Móra Ferenc, Fekete István és az adaptáció",
+    "q": "Mit ad hozzá a film a könyvhöz?",
+    "k": [
+     "Határterület: a gyermek- és ifjúsági irodalom",
+     "az irodalom filmen, televízióban, rádióban, dalszövegben, digitális közlésben – az adaptáció"
+    ],
+    "l": "==Móra Ferenc és Fekete István== művei ide tartoznak; ==az adaptáció mindig értelmezés is==.",
+    "sz": [
+     0,
+     1
+    ],
+    "fo": [
+     5,
+     6
+    ],
+    "kv": [
+     3,
+     5
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Szórakoztató irodalom",
+    "c": "Rejtő Jenő",
+    "q": "Mitől letehetetlen egy könyv?",
+    "k": [
+     "Határterület: a szórakoztató irodalom hatáskeltő eszközei (értékvilág, kalandosság, csattanó, szójáték)"
+    ],
+    "l": "==Rejtő Jenő (P. Howard)== kalandregényei ==paródiák== is; eszközeik: ==kalandosság, csattanó, szójáték==.",
+    "sz": [
+     2
+    ],
+    "fo": [
+     7,
+     8
+    ],
+    "kv": [
+     4,
+     7
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     4
+    ]
+   },
+   {
+    "r": "Áttekintés témánként",
+    "c": "A határterületek és a regionális irodalom",
+    "q": "Hogyan építesz belőlük tételt?",
+    "k": [
+     "Regionális irodalom: egy régió, tájegység, település irodalmi hagyományai"
+    ],
+    "l": "A regionális irodalom ==egy táj vagy település== szerzőit, folklórját és ==társadalmi problémáit== vizsgálja.",
+    "er": 1,
+    "fo": [
+     11
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ir-poetika": {
+  "q": "Honnan tudod, milyen műfajú és milyen formájú egy szöveg?",
+  "t": [
+   {
+    "r": "Műnemek és műfajok",
+    "c": "Műnemek és műfajok",
+    "q": "Ki beszél: egy érzés, egy elbeszélő vagy a szereplők?",
+    "k": [
+     "Műnemek és műfajok felismerése"
+    ],
+    "l": "Három műnem van: ==líra, epika, dráma==; ==a ballada vegyes műnemű==. A műfajt a terjedelem, a forma, a hangnem és a tárgy adja.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     0,
+     5,
+     7
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Verselés",
+    "c": "Időmértékes és ütemhangsúlyos verselés",
+    "q": "Mi adja a ritmust?",
+    "k": [
+     "Alapvető versformák felismerése"
+    ],
+    "l": "==Időmértékes==: hosszú és rövid szótagok. ==Ütemhangsúlyos==: szótagszám és ütemek.",
+    "fo": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     1,
+     2,
+     4,
+     6
+    ],
+    "hi": [
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Rím és strófa",
+    "c": "Rímképletek és strófák",
+    "q": "Hogyan írod fel betűkkel a rímeket?",
+    "k": [
+     "Alapvető versformák felismerése"
+    ],
+    "l": "==aabb páros, abab kereszt, abba ölelkező, aaaa bokorrím.==",
+    "fo": [
+     9,
+     10
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     1
+    ],
+    "sz": [
+     0,
+     1
+    ],
+    "mu": [
+     0
+    ]
+   },
+   {
+    "r": "Poétikai fogalmak",
+    "c": "Poétikai fogalmak az értelmezésben",
+    "q": "Mit ér a szakszó, ha nem mondasz vele semmit?",
+    "k": [
+     "Poétikai fogalmak alkalmazása művek bemutatásában, értelmezésében"
+    ],
+    "l": "A formát mindig ==a jelentéssel összekötve== mutasd be: ==mit erősít, mit hangsúlyoz==.",
+    "er": 1,
+    "fo": [
+     11
+    ]
+   }
+  ]
+ },
+ "ir-romantika": {
+  "q": "Miért lázad a romantikus hős, és mi köze ehhez a nemzetnek?",
+  "t": [
+   {
+    "r": "A romantika",
+    "c": "A romantika",
+    "q": "Miről ismered fel a korstílust?",
+    "k": [
+     "Választható világirodalmi korszak: a romantika"
+    ],
+    "l": "==Kb. 1800–1850==: ==érzelem, képzelet, egyéniség, eredetiség==; elveti a klasszicista szabályokat, keveri a műfajokat.",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Európai romantika",
+    "c": "Byron, Puskin, Victor Hugo",
+    "q": "Lázadó vagy fölösleges ember?",
+    "k": [
+     "egy-két kiemelkedő alkotásának bemutatása"
+    ],
+    "l": "Két hőstípusa ==a lázadó byroni hős== és az orosz ==fölösleges ember (Anyegin)==.",
+    "sz": [
+     0,
+     1,
+     2
+    ],
+    "fo": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "kv": [
+     1,
+     2,
+     4,
+     6
+    ],
+    "hi": [
+     3
+    ],
+    "mu": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Magyar romantika",
+    "c": "Vörösmarty, Petőfi, Arany, Jókai",
+    "q": "Miért éppen a reformkorban?",
+    "k": [
+     "A magyar irodalom- és művelődéstörténet főbb korszakainak néhány jellemzője"
+    ],
+    "l": "A magyar romantika ==a reformkorral== esik egybe: ==Aurora (1821/1822), Himnusz (1823), Zalán futása (1825)==.",
+    "sz": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     3,
+     5
+    ],
+    "hi": [
+     2
+    ],
+    "mu": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Témák és kapcsolatok",
+    "q": "Mi köti össze a műveket?",
+    "k": [
+     "A kifejezésmód és a világlátás változása a különböző korszakokban"
+    ],
+    "l": "Közös kérdések: ==egyén és világ, eszmény és valóság, történelem és nemzet==.",
+    "er": 1
+   }
+  ]
+ },
+ "ir-vilag-kozepkor-felvilagosodas": {
+  "q": "Hogyan lett az Isten-központú világból az értelem kora?",
+  "t": [
+   {
+    "r": "A korszakok",
+    "c": "Négy korszak egymás után",
+    "q": "Mi változik korszakról korszakra?",
+    "k": [
+     "A kifejezésmód és a világlátás változása a különböző korszakokban a középkortól"
+    ],
+    "l": "==Középkor: Isten. Reneszánsz: ember. Barokk: hatás és mulandóság. Felvilágosodás: értelem.==",
+    "ko": 1,
+    "el": 1,
+    "fo": [
+     8
+    ],
+    "kv": [
+     4
+    ]
+   },
+   {
+    "r": "Középkor",
+    "c": "Dante, Villon",
+    "q": "Mit lát az, aki végigjárja a túlvilágot?",
+    "k": [
+     "A kifejezésmód és a világlátás változása"
+    ],
+    "l": "Kedvelt kifejezésmódja ==az allegória==; nagy műve az ==Isteni színjáték (100 ének, tercina)==.",
+    "sz": [
+     0,
+     3
+    ],
+    "fo": [
+     0,
+     1,
+     2
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     1
+    ],
+    "mu": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Reneszánsz",
+    "c": "Petrarca, Boccaccio, Cervantes",
+    "q": "Mi történik, ha az ember kerül középre?",
+    "k": [
+     "A kifejezésmód és a világlátás változása"
+    ],
+    "l": "Szellemi mozgalma ==a humanizmus==; ==Petrarca a szonett, Boccaccio a novella== európai mintája.",
+    "sz": [
+     1,
+     2,
+     4
+    ],
+    "fo": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     2,
+     3
+    ],
+    "hi": [
+     0,
+     2,
+     3
+    ],
+    "mu": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "r": "Felvilágosodás",
+    "c": "Voltaire, Goethe",
+    "q": "Elég-e az ész a boldogsághoz?",
+    "k": [
+     "A kifejezésmód és a világlátás változása"
+    ],
+    "l": "==Voltaire Candide-ja== a vak optimizmust gúnyolja, ==Goethe Werthere== a szentimentalizmus kulcsműve.",
+    "sz": [
+     5,
+     6
+    ],
+    "fo": [
+     9,
+     10,
+     11
+    ],
+    "kv": [
+     5,
+     6
+    ],
+    "hi": [
+     4
+    ],
+    "mu": [
+     5,
+     6
+    ]
+   },
+   {
+    "r": "Összefüggések",
+    "c": "Változás és átmenet",
+    "q": "Hogyan ismered fel a korstílust egy részletből?",
+    "k": [
+     "A kifejezésmód és a világlátás változása a különböző korszakokban"
+    ],
+    "l": "A feladatlapon ==a korstílus jegyeit== kell felismerned ==egy szövegrészletben==.",
+    "er": 1
+   }
+  ]
+ },
+ "ny-alaktan-szofajok": {
+  "q": "Mit árul el egy szóról az, amiből felépül?",
+  "t": [
+   {
+    "r": "Szóelemek",
+    "c": "Hogyan épül fel egy szóalak?",
+    "q": "Milyen sorrendben kapcsolódnak a toldalékok?",
+    "k": [
+     "A morfémák, szóelemek szerepe és helyes használata a szóalakban"
+    ],
+    "l": "A szóalak sorrendje kötött: ==szótő + képző + jel + rag==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "kv": [
+     0,
+     3,
+     4,
+     5
+    ],
+    "hi": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Azonos toldalékok",
+    "c": "Az azonos hangalakú toldalékok szétválasztása",
+    "q": "Tárgyrag, múlt idő vagy igenévképző a -t?",
+    "k": [
+     "A morfémák, szóelemek szerepe és helyes használata a szóalakban"
+    ],
+    "l": "Kérdezd meg: ==igén vagy névszón áll==, és ==mi a szó szerepe a mondatban==?",
+    "x": [
+     1
+    ],
+    "fo": [
+     7,
+     10
+    ],
+    "kv": [
+     1,
+     7
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Szófajok",
+    "c": "A szófaji rendszer: hogyan rakod össze?",
+    "q": "Mi dönti el egy szó szófaját?",
+    "k": [
+     "a szófaji rendszer: alapszófajok, viszonyszók, mondatszók"
+    ],
+    "l": "Három nagy csoport: ==alapszófajok, viszonyszók, mondatszók==; a szófajt ==a mondatbeli szerep== dönti el.",
+    "x": [
+     2
+    ],
+    "fo": [
+     6,
+     9
+    ],
+    "kv": [
+     6
+    ]
+   },
+   {
+    "r": "Névmások",
+    "c": "A névmások rendszere",
+    "q": "Mit helyettesít, és melyik fajta?",
+    "k": [
+     "a szófaji rendszer: alapszófajok"
+    ],
+    "l": "A névmás ==helyettesít==; fajtái párhuzamos sorok: ==ki, az, aki, valaki, mindenki==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     2
+    ],
+    "hi": [
+     2
+    ]
+   }
+  ]
+ },
+ "ny-digitalis": {
+  "q": "Miért írunk másképp chaten, mint a vizsgán?",
+  "t": [
+   {
+    "r": "Új szóbeliség",
+    "c": "Írott szöveg, beszélt nyelvi jegyekkel",
+    "q": "Írás ez, vagy beszéd?",
+    "k": [
+     "A digitális kommunikáció jellemzői, szövegtípusai, az új digitális nyelv."
+    ],
+    "l": "Írásban, de ==a beszélt nyelv spontaneitásával== kommunikálunk: ez az ==írott beszéltnyelviség==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "kv": [
+     0,
+     1,
+     2,
+     7
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Digitális szöveg",
+    "c": "Hagyományos és digitális szöveg",
+    "q": "Miben más egy weboldal, mint egy könyvoldal?",
+    "k": [
+     "A digitális kommunikáció jellemzői, szövegtípusai, az új digitális nyelv."
+    ],
+    "l": "A digitális szöveg ==hipertextes, multimodális és változtatható==.",
+    "x": [
+     1
+    ],
+    "fo": [
+     1,
+     5,
+     6,
+     10
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     4
+    ]
+   },
+   {
+    "r": "Forráskritika",
+    "c": "Forráskritika: kinek higgyek az interneten?",
+    "q": "Honnan tudod, hogy igaz?",
+    "k": [
+     "A digitális kommunikáció jellemzői, szövegtípusai, az új digitális nyelv."
+    ],
+    "l": "Kérdezd meg: ==ki írta, milyen céllal, mikor==, és ==ellenőrizhető-e==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     8,
+     9
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "E-mail, prezentáció",
+    "c": "Hivatalos e-mail és prezentáció",
+    "q": "Hogyan írsz egy tanárnak, és mi kerül a diára?",
+    "k": [
+     "A digitális kommunikáció jellemzői, szövegtípusai, az új digitális nyelv."
+    ],
+    "l": "E-mail: ==előbb a cél, aztán a részletek, végül a kérés==. Prezentáció: ==diánként egy fő gondolat==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     7,
+     11
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ny-hangtan": {
+  "q": "Miért ejtjük másképp, mint ahogy leírjuk?",
+  "t": [
+   {
+    "r": "Hang és betű",
+    "c": "Hang és betű: a hangtan a kiejtésről szól",
+    "q": "Mi a legkisebb egység, ami számít?",
+    "k": [
+     "A nyelvi szintek (hang, morféma, szó, szószerkezet, mondat, szöveg)."
+    ],
+    "l": "A nyelv szintjei: ==hang, szóelem, szó, szószerkezet, mondat, szöveg==. Elemzéskor ==a kiejtésből== indulj ki.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Magánhangzók",
+    "c": "A magánhangzók rendszere és a hangrend",
+    "q": "Miért -hoz, -hez és -höz?",
+    "k": [
+     "A nyelvi szintek (hang, morféma, szó, szószerkezet, mondat, szöveg)."
+    ],
+    "l": "A toldalék magánhangzója ==igazodik a tőhöz==: ez ==az illeszkedés (házhoz, kézhez, körhöz)==.",
+    "x": [
+     1
+    ],
+    "fo": [
+     2,
+     3,
+     4,
+     11
+    ],
+    "kv": [
+     5
+    ]
+   },
+   {
+    "r": "Mássalhangzók",
+    "c": "A mássalhangzók: zöngés párok és zengőhangok",
+    "q": "Rezeg a hangszalag, vagy nem?",
+    "k": [
+     "A nyelvi szintek (hang, morféma, szó, szószerkezet, mondat, szöveg)."
+    ],
+    "l": "A kulcs: ==zöngés vagy zöngétlen==; a párok: ==b–p, d–t, g–k, z–sz==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Hangtörvények",
+    "c": "Hangtörvények: mi változik, és mit ír le a helyesírás?",
+    "q": "Mi változik, és mit ír le a helyesírás?",
+    "k": [
+     "A nyelvi szintek (hang, morféma, szó, szószerkezet, mondat, szöveg)."
+    ],
+    "l": "Öt fajta: ==részleges és teljes hasonulás, összeolvadás, rövidülés, kiesés==; a legtöbbet ==nem jelöljük írásban==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "kv": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "hi": [
+     1,
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ "ny-helyesiras": {
+  "q": "Hogyan döntöd el, ha nem vagy biztos benne?",
+  "t": [
+   {
+    "r": "A négy alapelv",
+    "c": "A négy elv együtt: melyik dönt?",
+    "q": "Kiejtés, szóelemzés, hagyomány vagy egyszerűsítés?",
+    "k": [
+     "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép."
+    ],
+    "l": "Négy alapelv: ==kiejtés szerinti, szóelemző, hagyomány szerinti, egyszerűsítő==. Ha bizonytalan vagy, ==bontsd szóelemekre==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "kv": [
+     0,
+     5
+    ]
+   },
+   {
+    "r": "J vagy ly",
+    "c": "A j-hang: j vagy ly?",
+    "q": "Van-e szabály, vagy meg kell tanulni?",
+    "k": [
+     "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép."
+    ],
+    "l": "==Toldalékban mindig j áll==; az ==ly== csak a tőben fordul elő.",
+    "x": [
+     1
+    ],
+    "fo": [
+     4
+    ]
+   },
+   {
+    "r": "Egybe vagy külön",
+    "c": "Egybe vagy külön?",
+    "q": "Egy fogalom, vagy két szó?",
+    "k": [
+     "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép."
+    ],
+    "l": "==Egy fogalom: egybe. Szabad kapcsolat: külön.== A ==tagadószó mindig külön==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     6
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Tulajdonnevek",
+    "c": "Tulajdonnevek és toldalékaik",
+    "q": "Kis- vagy nagybetű?",
+    "k": [
+     "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép."
+    ],
+    "l": "A tulajdonnévből képzett melléknév ==kisbetűs (balatoni)==; a családnév írása ==toldalékolva sem változik (Kossuthtal)==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     7
+    ],
+    "kv": [
+     1,
+     2,
+     4
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Írásjelek",
+    "c": "Központozás: írásjelek a mondatban",
+    "q": "Hová kell a vessző?",
+    "k": [
+     "Írásbeli és szóbeli műfajok felépítési és nyelvhasználati normáinak önálló alkalmazása önellenőrzéssel, javítással; a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép."
+    ],
+    "l": "A vessző fő helye ==a tagmondatok határa==: ==ahány állítmány, annyi tagmondat==.",
+    "x": [
+     4
+    ],
+    "fo": [
+     8,
+     9
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     1
+    ]
+   }
+  ]
+ },
+ "ny-kommunikacio": {
+  "q": "Mit mondunk akkor is, amikor nem mondjuk ki?",
+  "t": [
+   {
+    "r": "A modell",
+    "c": "A kommunikáció modellje: hat tényező, hat funkció",
+    "q": "Mire irányul a mondat?",
+    "k": [
+     "A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, szövegek elemzésével; a nyelv szerepe a kommunikációban."
+    ],
+    "l": "Hat tényező: ==adó, vevő, üzenet, kód, csatorna, valóság==; mindegyikhez ==egy funkció== tartozik.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     13
+    ],
+    "kv": [
+     0,
+     7
+    ],
+    "hi": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "r": "Rejtett szándék",
+    "c": "Amit nem mondunk ki: beszédaktus és társalgási szabályok",
+    "q": "Kérdés ez, vagy kérés?",
+    "k": [
+     "A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, szövegek elemzésével; a nyelv szerepe a kommunikációban."
+    ],
+    "l": "A beszédaktus ==közvetett, ha a forma és a szándék eltér==; a társalgás ==együttműködésre== épül.",
+    "x": [
+     1
+    ],
+    "fo": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "kv": [
+     1,
+     5
+    ]
+   },
+   {
+    "r": "Nem nyelvi jelek",
+    "c": "Nem nyelvi jelek és térközszabályozás",
+    "q": "Kinek hiszel: a szónak vagy az arcnak?",
+    "k": [
+     "A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, szövegek elemzésével; a nyelv szerepe a kommunikációban."
+    ],
+    "l": "Gesztus, mimika, tekintet, távolság: ==kiegészítik vagy módosítják a szavakat==; ellentmondáskor ==a testbeszédnek hiszünk==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     4,
+     5
+    ],
+    "kv": [
+     4
+    ]
+   },
+   {
+    "r": "Tömegkommunikáció",
+    "c": "Tömegkommunikáció: tény, vélemény, műfaj",
+    "q": "Tény ez, vagy vélemény?",
+    "k": [
+     "A kommunikációs folyamat tényezőinek, céljának és funkcióinak megértése és bemutatása beszédhelyzetek, szövegek elemzésével; a nyelv szerepe a kommunikációban."
+    ],
+    "l": "==A tény ellenőrizhető, a vélemény értékel==: ez választja el ==a hírt a kommentártól==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     10,
+     11,
+     12
+    ],
+    "kv": [
+     2,
+     3,
+     6
+    ],
+    "hi": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "ny-mondattan": {
+  "q": "Hogyan áll össze a szavakból mondat?",
+  "t": [
+   {
+    "r": "Szószerkezetek",
+    "c": "A mondat építőkövei: szószerkezetek",
+    "q": "Melyik szó melyikhez tartozik?",
+    "k": [
+     "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
+    ],
+    "l": "Alárendelő szerkezet: ==alaptag + bővítmény==; a nevét ==a bővítmény szerepe== adja.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "kv": [
+     0,
+     1,
+     4
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Határozók",
+    "c": "A határozók rendszere",
+    "q": "Hol, mikor, hogyan, miért?",
+    "k": [
+     "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
+    ],
+    "l": "Minden határozót ==a kérdése azonosít==.",
+    "x": [
+     1
+    ],
+    "fo": [
+     7
+    ],
+    "kv": [
+     6
+    ]
+   },
+   {
+    "r": "Egyszerű mondat",
+    "c": "Az egyszerű mondat fajtái",
+    "q": "Mit akar a beszélő?",
+    "k": [
+     "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
+    ],
+    "l": "A beszélő szándéka szerint ötféle: ==kijelentő, kérdő, felkiáltó, felszólító, óhajtó==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     9
+    ],
+    "kv": [
+     5
+    ],
+    "hi": [
+     4
+    ]
+   },
+   {
+    "r": "Alárendelés",
+    "c": "Az alárendelő összetett mondat: az utalószó-próba",
+    "q": "Melyik mondatrészt fejti ki a mellékmondat?",
+    "k": [
+     "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
+    ],
+    "l": "A mellékmondat fajtáját ==az utalószó== dönti el: ==tedd ki, és kérdezz rá==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     10
+    ],
+    "kv": [
+     2
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Mellérendelés",
+    "c": "A mellérendelő összetett mondat és a szerkezeti vázlat",
+    "q": "Mi a két állítás viszonya?",
+    "k": [
+     "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
+    ],
+    "l": "==Ahány állítmány, annyi tagmondat==; a mellérendelés fajtáját ==a logikai viszony== adja.",
+    "x": [
+     4
+    ],
+    "fo": [
+     11
+    ],
+    "kv": [
+     3,
+     7
+    ],
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ny-nyelv-tarsadalom": {
+  "q": "Miért beszélünk másképp otthon, az iskolában és az interneten?",
+  "t": [
+   {
+    "r": "A jel",
+    "c": "A jel és a jelrendszerek",
+    "q": "Miért hívjuk a lovat lónak?",
+    "k": [
+     "A nyelv és a gondolkodás, a nyelv és a megismerés kapcsolata."
+    ],
+    "l": "A nyelvi jel ==jelölőből és jelöltből== áll; három jeltípus: ==index, ikon, szimbólum==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Nyelvváltozatok",
+    "c": "Nyelvváltozatok: egy nyelv, sokféle használat",
+    "q": "Van-e helyes és helytelen nyelv?",
+    "k": [
+     "A nyelv és a gondolkodás, a nyelv és a megismerés kapcsolata."
+    ],
+    "l": "A ==köznyelv== a legszélesebb körben használt változat; ==minden változat a maga helyzetében működik==.",
+    "x": [
+     1
+    ],
+    "fo": [
+     4,
+     6,
+     7,
+     11
+    ],
+    "kv": [
+     3,
+     6,
+     7
+    ],
+    "hi": [
+     0,
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "r": "Nyelvjárások",
+    "c": "A nyelvjárások felismerése",
+    "q": "Miről ismered fel?",
+    "k": [
+     "A nyelv és a gondolkodás, a nyelv és a megismerés kapcsolata."
+    ],
+    "l": "Három helyen tér el a köznyelvtől: ==hangok, toldalékok, szókincs==. ==Nem hibás nyelv.==",
+    "x": [
+     2
+    ],
+    "fo": [
+     5
+    ],
+    "kv": [
+     2
+    ]
+   },
+   {
+    "r": "A Kárpát-medencében",
+    "c": "A magyar nyelv helyzete a Kárpát-medencében",
+    "q": "Mi történik, ha egy közösségnek két nyelve van?",
+    "k": [
+     "A nyelv és a gondolkodás, a nyelv és a megismerés kapcsolata."
+    ],
+    "l": "A határon túli magyarok többsége ==kétnyelvű==; Magyarország ==13 nemzetiséget== ismer el.",
+    "x": [
+     3
+    ],
+    "fo": [
+     8,
+     9,
+     10
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ny-nyelvtortenet": {
+  "q": "Honnan jött a magyar nyelv, és mi lett belőle?",
+  "t": [
+   {
+    "r": "Nyelvrokonság",
+    "c": "Hogyan bizonyítható a nyelvrokonság?",
+    "q": "Elég-e, ha két szó hasonlít?",
+    "k": [
+     "Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében."
+    ],
+    "l": "A magyar ==az uráli nyelvcsalád ugor ágába== tartozik; bizonyíték ==a szabályos hangmegfelelés== és a nyelvtani egyezés.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Nyelvemlékek",
+    "c": "Nyelvtörténeti korszakok és nyelvemlékek",
+    "q": "Mi a három legfontosabb emlék?",
+    "k": [
+     "Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében."
+    ],
+    "l": "==Tihanyi alapítólevél (1055), Halotti beszéd és könyörgés (1192–1195), Ómagyar Mária-siralom (kb. 1300).==",
+    "x": [
+     1
+    ],
+    "fo": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     1,
+     2,
+     6
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Szókészlet",
+    "c": "A szókészlet rétegei",
+    "q": "Honnan valók a szavaink?",
+    "k": [
+     "Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében."
+    ],
+    "l": "Rétegei: ==ősi örökség, belső keletkezésű szavak, jövevényszók==, nemzetközi műveltségszók, idegen szavak.",
+    "x": [
+     2
+    ],
+    "fo": [
+     8
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Nyelvújítás",
+    "c": "A nyelvújítás",
+    "q": "Ki csinálta a szavainkat?",
+    "k": [
+     "Változás és állandóság a nyelvben; a szókészlet változása a magyar nyelv történetében."
+    ],
+    "l": "Vezéralakja ==Kazinczy Ferenc==; vita: ==neológusok és ortológusok==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     9,
+     10
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     2
+    ]
+   }
+  ]
+ },
+ "ny-retorika": {
+  "q": "Mitől hiszünk el valamit?",
+  "t": [
+   {
+    "r": "Meggyőzés",
+    "c": "A meggyőzés három forrása és a beszéd fajtái",
+    "q": "Az észre, a szívre vagy a bizalomra hatsz?",
+    "k": [
+     "A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett szóbeli közlés."
+    ],
+    "l": "Három forrás: ==logosz (érv), ethosz (hitelesség), pathosz (érzelem)==; három beszédfajta: ==tanácsadó, törvényszéki, bemutató==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Érvelés",
+    "c": "Az érvelés felépítése",
+    "q": "Mitől lesz egy állításból érv?",
+    "k": [
+     "A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett szóbeli közlés."
+    ],
+    "l": "Az érvelés ==tételből és érvekből== áll; ==bizonyítás nélkül az érv csak állítás==.",
+    "x": [
+     1
+    ],
+    "fo": [
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     4,
+     5,
+     6
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Érvelési hibák",
+    "c": "Érvelési hibák: ami meggyőzőnek látszik, de nem az",
+    "q": "Hol csalnak veled szemben?",
+    "k": [
+     "A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett szóbeli közlés."
+    ],
+    "l": "Kerüld: ==személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     8,
+     9
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "A beszéd",
+    "c": "A beszéd megtervezése és előadása",
+    "q": "Hogyan készülsz fel egy beszédre?",
+    "k": [
+     "A beszédhelyzetnek, műfajnak és témának megfelelő, lényegre törő, világosan felépített, önállóan kifejtett szóbeli közlés."
+    ],
+    "l": "Öt lépés: ==anyaggyűjtés, elrendezés, kidolgozás, emlékezetbe vésés, előadás==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     3,
+     4,
+     10,
+     11
+    ],
+    "kv": [
+     2,
+     7
+    ]
+   }
+  ]
+ },
+ "ny-stilus": {
+  "q": "Miért nem mindegy, hogy mondod?",
+  "t": [
+   {
+    "r": "Mi a stílus?",
+    "c": "A stílus: választás a lehetőségek közül",
+    "q": "Jó vagy rossz, vagy csak nem ide illik?",
+    "k": [
+     "Stílus és jelentés a mindennapi, a szakmai és a szépirodalmi nyelvhasználatban; stílusárnyalatok (neutrális, gúnyos, patetikus, népies, familiáris, archaikus, bizalmas, választékos) felismerése, hatásuk; alkalmi és állandó stílusérték, stílushatás."
+    ],
+    "l": "A stílus ==választás==: ==helyzethez illő vagy nem illő==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     3
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Stílusérték",
+    "c": "Állandó és alkalmi stílusérték",
+    "q": "A szó gúnyos, vagy a mondat?",
+    "k": [
+     "Stílus és jelentés a mindennapi, a szakmai és a szépirodalmi nyelvhasználatban; stílusárnyalatok (neutrális, gúnyos, patetikus, népies, familiáris, archaikus, bizalmas, választékos) felismerése, hatásuk; alkalmi és állandó stílusérték, stílushatás."
+    ],
+    "l": "==Az állandó stílusérték a szóhoz tapad==, az alkalmit ==a szövegkörnyezet== adja.",
+    "x": [
+     1
+    ],
+    "fo": [
+     1,
+     2,
+     4
+    ],
+    "kv": [
+     3,
+     5
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Szójelentés",
+    "c": "Hangalak és jelentés viszonyai",
+    "q": "Egy szó két jelentéssel, vagy két szó?",
+    "k": [
+     "Stílus és jelentés a mindennapi, a szakmai és a szépirodalmi nyelvhasználatban; stílusárnyalatok (neutrális, gúnyos, patetikus, népies, familiáris, archaikus, bizalmas, választékos) felismerése, hatásuk; alkalmi és állandó stílusérték, stílushatás."
+    ],
+    "l": "A ==többjelentésű== szó jelentései összefüggnek, ==az azonos alakúé (homonima) nem==.",
+    "x": [
+     2
+    ],
+    "fo": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Stílusrétegek",
+    "c": "A stílusréteg felismerése a szövegben",
+    "q": "Honnan való ez a szöveg?",
+    "k": [
+     "Stílus és jelentés a mindennapi, a szakmai és a szépirodalmi nyelvhasználatban; stílusárnyalatok (neutrális, gúnyos, patetikus, népies, familiáris, archaikus, bizalmas, választékos) felismerése, hatásuk; alkalmi és állandó stílusérték, stílushatás."
+    ],
+    "l": "==Társalgási, tudományos, hivatalos, publicisztikai, szépirodalmi==; mindig ==idézettel igazold==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     11
+    ],
+    "kv": [
+     2,
+     4,
+     7
+    ],
+    "hi": [
+     1
+    ]
+   }
+  ]
+ },
+ "ny-stiluseszkozok": {
+  "q": "Hogyan mond többet egy kép, mint egy mondat?",
+  "t": [
+   {
+    "r": "Szókép vagy alakzat",
+    "c": "Szókép vagy alakzat? Az első döntés",
+    "q": "A jelentés változott, vagy a sorrend?",
+    "k": [
+     "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok."
+    ],
+    "l": "==A szókép jelentésátvitel==, ==az alakzat elrendezés==.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0
+    ],
+    "kv": [
+     0
+    ],
+    "hi": [
+     4
+    ]
+   },
+   {
+    "r": "Szóképek",
+    "c": "A szóképek két családja: hasonlóság és érintkezés",
+    "q": "Hasonlít, vagy összetartozik?",
+    "k": [
+     "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok."
+    ],
+    "l": "==Hasonlóság: metafora-család. Érintkezés: metonímia, szinekdoché.==",
+    "x": [
+     1
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "kv": [
+     1,
+     2
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Allegória, szimbólum",
+    "c": "Allegória vagy szimbólum?",
+    "q": "Megfejted, vagy értelmezed?",
+    "k": [
+     "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok."
+    ],
+    "l": "==Az allegóriát megfejted, a szimbólumot értelmezed.==",
+    "x": [
+     2
+    ],
+    "fo": [
+     7,
+     8
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     2
+    ]
+   },
+   {
+    "r": "Alakzatok",
+    "c": "Az alakzatok csoportjai",
+    "q": "Mit ér el az ismétlés?",
+    "k": [
+     "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok."
+    ],
+    "l": "Az eszköz neve nem elég: ==mondd meg a hatását== is.",
+    "x": [
+     3
+    ],
+    "fo": [
+     9,
+     10,
+     11
+    ],
+    "kv": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "hi": [
+     3
+    ]
+   }
+  ]
+ },
+ "ny-szoveg": {
+  "q": "Mitől lesz a mondatokból szöveg?",
+  "t": [
+   {
+    "r": "Kohézió",
+    "c": "Mitől lesz szöveg a mondatok sora?",
+    "q": "Mi tartja össze a mondatokat?",
+    "k": [
+     "Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi normáinak alkalmazása."
+    ],
+    "l": "A szöveg ==témájában egységes, lezárt, összefüggő==; a mondatokat ==nyelvtani és jelentésbeli kapcsolóelemek== fűzik össze.",
+    "x": [
+     0
+    ],
+    "fo": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kv": [
+     0,
+     1
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Téma és réma",
+    "c": "Téma és réma: hogyan halad előre a szöveg?",
+    "q": "Mi az ismert, és mi az új?",
+    "k": [
+     "Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi normáinak alkalmazása."
+    ],
+    "l": "A szöveg ==az ismertből (téma) indul==, és ==újat (réma)== tesz hozzá.",
+    "x": [
+     1
+    ],
+    "fo": [
+     4
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Szerkezet",
+    "c": "A szöveg szerkezete: bekezdés, tételmondat, cím",
+    "q": "Hol van a bekezdés lényege?",
+    "k": [
+     "Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi normáinak alkalmazása."
+    ],
+    "l": "==A bekezdés egy részgondolat==; ezt ==a tételmondat== mondja ki.",
+    "x": [
+     2
+    ],
+    "fo": [
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Szövegtípusok",
+    "c": "Szövegtípusok és szövegköziség",
+    "q": "Mire való ez a szöveg, és mit idéz?",
+    "k": [
+     "Gyakorlati írásművek (hozzászólás, pályázat, levél, önéletrajz, kérvény) szerkezeti, tartalmi és nyelvi normáinak alkalmazása."
+    ],
+    "l": "Két jegyet nevezz meg: ==közlésmód és színtér==. Szövegközi kapcsolat: ==idézet, utalás, parafrázis, paródia==.",
+    "x": [
+     3
+    ],
+    "fo": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "kv": [
+     2,
+     5,
+     6,
+     7
+    ],
+    "hi": [
+     4
+    ]
+   }
+  ]
+ },
+ "sz-muertelmezo-epika": {
+  "q": "Hogyan írj egy történetről úgy, hogy ne a történetet meséld el?",
+  "t": [
+   {
+    "r": "Lépések",
+    "c": "A dolgozat lépésről lépésre",
+    "q": "Mit csinálj az első perctől az utolsóig?",
+    "k": [
+     "Egy mű vagy műrészlet problémaközpontú, értelmező bemutatása adott szempontok szerint, 500–800 szóban"
+    ],
+    "l": "==Minden bekezdés értelmező állítással== induljon; ==a cselekmény csak bizonyíték==.",
+    "mo": 1,
+    "b": [
+     0,
+     1
+    ],
+    "fo": [
+     11
+    ],
+    "kv": [
+     3,
+     6
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Mit figyelj meg?",
+    "c": "Elbeszélő, idő, szerkezet, szereplők",
+    "q": "Ki beszél, és honnan látja?",
+    "k": [
+     "értelmező bemutatása adott szempontok szerint"
+    ],
+    "l": "==Az elbeszélő nem azonos a szerzővel==; a szereplőket ==tettek, beszéd, gesztus, hallgatás== jellemzi.",
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10
+    ],
+    "kv": [
+     0,
+     1,
+     2
+    ],
+    "hi": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Dráma és ballada",
+    "c": "Ha drámarészletet vagy balladát kapsz",
+    "q": "Mi változik a módszeren?",
+    "k": [
+     "bázisszöveg lehet lírai mű, szépprózai mű vagy részlet, drámarészlet"
+    ],
+    "l": "Drámánál ==a szerzői utasítás is szöveg==; balladánál ==a kihagyást== értelmezd.",
+    "b": [
+     2,
+     3
+    ],
+    "fo": [
+     8,
+     9
+    ],
+    "kv": [
+     4,
+     5
+    ]
+   },
+   {
+    "r": "Sablon és pontozás",
+    "c": "Szerkezeti sablon, vázlat, pontozás",
+    "q": "Mit keres benne a javító?",
+    "k": [
+     "értelmező bemutatása adott szempontok szerint, 500–800 szóban"
+    ],
+    "l": "A befejezésben ==a megfigyeléseidből levezetett, általános érvényű jelentésig== juss el.",
+    "b": [
+     4
+    ],
+    "sa": 1,
+    "va": 1,
+    "mi": 1
+   }
+  ]
+ },
+ "sz-muertelmezo-lira": {
+  "q": "Hogyan írj egy versről, amelyet most látsz először?",
+  "t": [
+   {
+    "r": "Lépések",
+    "c": "A versértelmezés lépésről lépésre",
+    "q": "Mivel kezdd, és mivel fejezd be?",
+    "k": [
+     "Egy mű vagy műrészlet problémaközpontú, értelmező bemutatása adott szempontok szerint, 500–800 szóban"
+    ],
+    "l": "Először ==a beszédhelyzetet== tisztázd: ==ki beszél, kihez, milyen helyzetben==.",
+    "mo": 1,
+    "b": [
+     0,
+     1
+    ],
+    "kv": [
+     2,
+     6
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Mit figyelj meg?",
+    "c": "Beszédhelyzet, szerkezet, eszközök",
+    "q": "Mi változik a vers elejétől a végéig?",
+    "k": [
+     "Poétikai fogalmak alkalmazása művek bemutatásában, értelmezésében"
+    ],
+    "l": "A szerkezetet ==a változás felől== nézd: ==fordulópont, idősíkok, zárlat==.",
+    "fo": [
+     0,
+     1,
+     2,
+     3,
+     7
+    ],
+    "kv": [
+     1,
+     4
+    ],
+    "hi": [
+     0
+    ]
+   },
+   {
+    "r": "Eszköz és hatás",
+    "c": "A poétikai eszközök szerepe",
+    "q": "Mit ér el a kép, az ismétlés, a hangzás?",
+    "k": [
+     "Poétikai fogalmak alkalmazása művek bemutatásában, értelmezésében"
+    ],
+    "l": "Az eszközt mindig ==funkcióval== nevezd meg: ==idézet, kapcsolat, jelentés vagy hatás==.",
+    "fo": [
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "kv": [
+     0,
+     3
+    ],
+    "hi": [
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Sablon és pontozás",
+    "c": "Szerkezeti sablon, vázlat, pontozás",
+    "q": "Mit keres benne a javító?",
+    "k": [
+     "értelmező bemutatása adott szempontok szerint, 500–800 szóban"
+    ],
+    "l": "==A szerző ismerete nem elvárás==; a pontot ==a szövegből igazolt értelmezés== hozza.",
+    "b": [
+     2
+    ],
+    "sa": 1,
+    "va": 1,
+    "mi": 1,
+    "kv": [
+     5
+    ]
+   }
+  ]
+ },
+ "sz-szobeli": {
+  "q": "Hogyan lesz 15 percből jó felelet?",
+  "t": [
+   {
+    "r": "A vizsga",
+    "c": "A szóbeli vizsga menete",
+    "q": "Mi vár rád a teremben?",
+    "k": [
+     "A szóbeli egy nyelvi és egy irodalmi tétel feladatának megoldása és kifejtése",
+     "50 pont: irodalom tartalmi minősége 25, nyelv tartalmi minősége 15, a két felelet nyelvi minősége együtt 10 pont"
+    ],
+    "l": "==Egy nyelvi és egy irodalmi tétel, kb. 15 perc, 50 pont==: 25 + 15 + 10.",
+    "fo": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     7,
+     11
+    ],
+    "kv": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "b": [
+     1,
+     2
+    ],
+    "hi": [
+     1
+    ]
+   },
+   {
+    "r": "Felkészülés",
+    "c": "Felkészülés hetekkel előtte",
+    "q": "Hogyan tanulj egy tételt?",
+    "k": [
+     "memoriterek szöveghű és kifejező előadása"
+    ],
+    "l": "A tételcímek nyilvánosak, ==a feladatok nem==: minden tételnél készülj ==több lehetséges szempontra==.",
+    "mo": 1,
+    "b": [
+     0
+    ],
+    "fo": [
+     9,
+     13
+    ]
+   },
+   {
+    "r": "Irodalmi felelet",
+    "c": "Az irodalmi felelet",
+    "q": "Mi legyen az első mondatod?",
+    "k": [
+     "Műrészletek értelmezése"
+    ],
+    "l": "Az irodalmi felelet ==a kiemelt szempontra== épül, ==nem az életrajzra==.",
+    "b": [
+     3
+    ],
+    "fo": [
+     3,
+     12
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     0,
+     3
+    ]
+   },
+   {
+    "r": "Nyelvi felelet",
+    "c": "A magyar nyelvi felelet",
+    "q": "Mire való a melléklet?",
+    "k": [
+     "a feladat egy szövegből/dokumentumból és utasításból áll"
+    ],
+    "l": "A nyelvi felelet súlypontja ==a melléklet elemzése==.",
+    "b": [
+     4
+    ],
+    "fo": [
+     4
+    ],
+    "kv": [
+     3
+    ]
+   },
+   {
+    "r": "Előadásmód",
+    "c": "Nyelvi minőség és elakadás",
+    "q": "Mit csinálj, ha elakadsz?",
+    "k": [
+     "a beszéd zenei eszközeinek (artikuláció, tempó, hangerő, hangsúly, hanglejtés, szünet) tudatos használata"
+    ],
+    "l": "==Kulcsszavas vázlatból== beszélj ==szabadon==.",
+    "b": [
+     5,
+     6,
+     7
+    ],
+    "fo": [
+     8,
+     10
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     2
+    ],
+    "sa": 1,
+    "va": 1,
+    "mi": 1
+   }
+  ]
+ },
+ "sz-szovegalkotas-alapjai": {
+  "q": "Mit kér a II. feladatlap, és mire adnak pontot?",
+  "t": [
+   {
+    "r": "Öt lépés",
+    "c": "A II. feladatlap öt lépése",
+    "q": "Hogyan oszd be a 150 percet?",
+    "k": [
+     "A II. feladatlapon két feladat közül kell választani (A: műértelmező szöveg, B: témakifejtő dolgozat/esszé)"
+    ],
+    "l": "==150 perc, 40 pont==: két feladatból ==egyet választasz, és jelölöd==.",
+    "mo": 1,
+    "b": [
+     0,
+     1
+    ],
+    "fo": [
+     0,
+     1
+    ],
+    "kv": [
+     2,
+     3
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Pontozás",
+    "c": "Az értékelés logikája",
+    "q": "Miért kaphatsz nulla pontot egy szép szövegre?",
+    "k": [
+     "szövegalkotás 40 pont (tartalmi minőség 30, nyelvi minőség 10 = szövegszerkezet 5 + nyelvi igényesség 5)"
+    ],
+    "l": "==Tartalom 30, szerkezet 5, nyelvi igényesség 5==; a legjobb sávhoz ==minden szempontra== válaszolni kell.",
+    "b": [
+     2,
+     3
+    ],
+    "fo": [
+     2,
+     5,
+     6,
+     7
+    ],
+    "kv": [
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "r": "Tézis és bekezdés",
+    "c": "Tézis, érvelő bekezdés",
+    "q": "Hogyan épül fel egy jó bekezdés?",
+    "k": [
+     "Kérdés, probléma írásbeli megvitatása érveléssel"
+    ],
+    "l": "A dolgozatnak ==tézise== van, a bekezdései ==állítás, példa, magyarázat== szerkezetűek.",
+    "fo": [
+     3,
+     4,
+     8,
+     10,
+     11
+    ],
+    "kv": [
+     4
+    ],
+    "hi": [
+     0,
+     1
+    ],
+    "sa": 1,
+    "va": 1
+   },
+   {
+    "r": "Ellenőrzés",
+    "c": "Nyelv, javítás, ellenőrzés",
+    "q": "Mire elég az utolsó 15 perc?",
+    "k": [
+     "a köznyelvi norma követése, biztos helyesírás, rendezett, olvasható íráskép"
+    ],
+    "l": "Az ==utolsó 15–20 perc az ellenőrzésé==.",
+    "fo": [
+     9
+    ],
+    "kv": [
+     6
+    ],
+    "hi": [
+     2,
+     4
+    ],
+    "mi": 1
+   }
+  ]
+ },
+ "sz-szovegertes": {
+  "q": "Hogyan szerezz pontot minden kérdésre, amelyre a szövegben ott a válasz?",
+  "t": [
+   {
+    "r": "A feladatlap",
+    "c": "Az I. feladatlap és az időterv",
+    "q": "Mennyi idő jut a szövegre?",
+    "k": [
+     "I. feladatlap 90 perc, 40+20 pont"
+    ],
+    "l": "==90 perc==: a szövegértés ==40, az irodalom 20 pont==.",
+    "b": [
+     0
+    ],
+    "fo": [
+     0,
+     4
+    ],
+    "kv": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "r": "Olvasás",
+    "c": "Olvasási stratégiák",
+    "q": "Hányszor kell elolvasnod a szöveget?",
+    "k": [
+     "A szövegértés és szövegfeldolgozás technikái, olvasási típusok és stratégiák"
+    ],
+    "l": "Váltogasd ==az átfutó, a keresgélő és a részletező== olvasást.",
+    "mo": 1,
+    "b": [
+     1
+    ],
+    "fo": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "kv": [
+     4
+    ]
+   },
+   {
+    "r": "Feladattípusok",
+    "c": "Visszatérő feladattípusok",
+    "q": "Mit kérdeznek szinte mindig?",
+    "k": [
+     "kérdések: azonosítás, értelmezés, összefüggések (grammatikai, stilisztikai, cím–szöveg)"
+    ],
+    "l": "==Pontosan annyi választ írj, amennyit kérnek==; az idézet ==szó szerinti, idézőjelben==.",
+    "b": [
+     2,
+     3
+    ],
+    "fo": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "kv": [
+     3,
+     5,
+     6
+    ],
+    "hi": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "r": "Információforrások",
+    "c": "Szótár, lexikon, internet",
+    "q": "Honnan tájékozódsz, és hogyan hivatkozol?",
+    "k": [
+     "Nyomtatott és elektronikus információforrások (egynyelvű szótár, lexikon, enciklopédia, sajtó, Magyar Elektronikus Könyvtár) ismerete, használata"
+    ],
+    "l": "Ismerd ==az egynyelvű szótárt, a lexikont, az enciklopédiát==; a forrást ==mindig jelöld==.",
+    "b": [
+     4
+    ],
+    "fo": [
+     10
+    ]
+   }
+  ]
+ },
+ "sz-temakifejto-eletmu": {
+  "q": "Hogyan mutasd meg egy költő változását 800 szóban?",
+  "t": [
+   {
+    "r": "Két feladattípus",
+    "c": "Életmű és verstípus",
+    "q": "Egy szerző útja, vagy sok szerző közös típusa?",
+    "k": [
+     "Műnemek és műfajok felismerése"
+    ],
+    "l": "==Életmű==: egy téma ==változása egy szerzőnél==. ==Verstípus==: közös és egyedi vonások ==több szerzőnél==.",
+    "b": [
+     0,
+     1
+    ],
+    "fo": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "kv": [
+     0,
+     1,
+     2,
+     6
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Lépések",
+    "c": "A dolgozat lépésről lépésre",
+    "q": "Mivel kezdd a 150 percet?",
+    "k": [
+     "Témakifejtő dolgozat vagy esszé írása irodalmi témakörben, irodalmi művekhez kötődően, 500–800 szóban"
+    ],
+    "l": "Életműnél ==idővonallal==, verstípusnál ==a típus meghatározásával== kezdj.",
+    "mo": 1,
+    "b": [
+     2,
+     3
+    ],
+    "fo": [
+     2,
+     3,
+     6,
+     7,
+     8
+    ],
+    "kv": [
+     4,
+     5
+    ],
+    "hi": [
+     2,
+     3
+    ]
+   },
+   {
+    "r": "Ív és tézis",
+    "c": "Az ív megfogalmazása",
+    "q": "Mi változott, és miért?",
+    "k": [
+     "kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok)"
+    ],
+    "l": "==Az életrajz csak a változás magyarázata==, ==nem a dolgozat tárgya==.",
+    "fo": [
+     9
+    ],
+    "kv": [
+     3
+    ],
+    "hi": [
+     4
+    ]
+   },
+   {
+    "r": "Sablon és pontozás",
+    "c": "Szerkezeti sablon, vázlat, pontozás",
+    "q": "Mit keres benne a javító?",
+    "k": [
+     "Témakifejtő dolgozat vagy esszé írása"
+    ],
+    "l": "A pontot ==a változás bizonyítása== adja, ==nem a művek száma==.",
+    "b": [
+     4
+    ],
+    "sa": 1,
+    "va": 1,
+    "mi": 1
+   }
+  ]
+ },
+ "sz-temakifejto-motivum": {
+  "q": "Hogyan lesz három versből egyetlen gondolatmenet?",
+  "t": [
+   {
+    "r": "Lépések",
+    "c": "A dolgozat lépésről lépésre",
+    "q": "Mivel kezdd a 150 percet?",
+    "k": [
+     "Témakifejtő dolgozat vagy esszé írása irodalmi témakörben, irodalmi művekhez kötődően, 500–800 szóban"
+    ],
+    "l": "Először válaszd szét ==a formai előírásokat== és ==a tartalmi kéréseket==.",
+    "mo": 1,
+    "b": [
+     0,
+     1
+    ],
+    "fo": [
+     0,
+     5
+    ],
+    "kv": [
+     1,
+     4
+    ],
+    "hi": [
+     3
+    ]
+   },
+   {
+    "r": "Motívum, toposz, téma",
+    "c": "Motívum, toposz, téma",
+    "q": "Mit jelent az út, az éjszaka, a sziget?",
+    "k": [
+     "Témák, motívumok, toposzok változatainak felismerése, értelmezése"
+    ],
+    "l": "Olyan műveket válassz, amelyekben ==a téma központi==, és ==eltérő jelentést== mutat.",
+    "fo": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     9
+    ],
+    "kv": [
+     0,
+     5
+    ],
+    "hi": [
+     2,
+     4
+    ]
+   },
+   {
+    "r": "Összevetés",
+    "c": "Összevetés és rendezőelv",
+    "q": "Mitől nem három külön elemzés?",
+    "k": [
+     "Szépirodalmi művek gondolati, tematikus, motivikus egyezéseinek és különbségeinek összevetése"
+    ],
+    "l": "Az esszé értéke ==az összevetés: hasonlóság, különbség, változás==.",
+    "fo": [
+     6,
+     7
+    ],
+    "kv": [
+     2,
+     3,
+     6
+    ],
+    "hi": [
+     0,
+     1
+    ]
+   },
+   {
+    "r": "Sablon és pontozás",
+    "c": "Szerkezeti sablon, vázlat, pontozás",
+    "q": "Mit keres benne a javító?",
+    "k": [
+     "Témakifejtő dolgozat vagy esszé írása"
+    ],
+    "l": "Ha a kiírás véleményt kér, annak ==külön, érvelő bekezdés== jár.",
+    "b": [
+     2
+    ],
+    "sa": 1,
+    "va": 1,
+    "mi": 1
+   }
+  ]
+ }
+}

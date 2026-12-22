@@ -334,11 +334,7 @@ html:has(.lsnav){scroll-padding-top:calc(var(--top) + 64px)}
 .goals>p.small{margin-top:12px}
 /* fogalmak */
 .concepts{display:grid;gap:0;grid-template-columns:1fr;margin:8px 0 18px;border-top:1px solid var(--line);max-width:var(--measure)}
-.concept{padding:16px 2px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:4px 24px}
-.concept dt{font-weight:600;font-size:1.125rem;}
-.concept dd{margin:0;line-height:1.6;color:var(--ink2);font-size:1.125rem}
 .concept.hit{background:var(--hl-soft);border-radius:var(--r-s);padding-left:12px;padding-right:12px}
-@media (max-width:640px){.concept{grid-template-columns:1fr}}
 /* hibák („Figyelj”),a lecke kulcspontjai,felidézés */
 .lx-watch,.lx-key,.lx-see{list-style:none;margin:8px 0 0;padding:0;max-width:var(--measure)}
 .lx-watch li{display:grid;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -723,9 +719,6 @@ li.done .row-k::before{content:"✓ ";color:var(--ok)}
 .goals ul li{font-family:var(--sans);font-size:1.125rem}
 .goals ul li::before{border:1px solid var(--line2)}
 .concepts{border-top:1px solid var(--line)}
-.concept{border-bottom:1px solid var(--line)}
-.concept dt{font:400 1.125rem/1.4 var(--sans)}
-.concept dd{font-family:var(--sans);font-size:1.125rem;color:var(--muted)}
 .callout{border:0;border-radius:var(--r-m);background:var(--sunk)}
 .callout.erettsegi{background:var(--tint)}
 .callout.erettsegi .ci,.callout.erettsegi .ct small{color:var(--mark)}
@@ -815,7 +808,7 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .lx-tl li{position:relative;display:grid;grid-template-columns:8.5rem 1fr;gap:4px 18px;padding:10px 0 10px 30px;line-height:1.5}
 .lx-tl li::before{content:"";position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--ink)}
 .lx-tl li.key::before{background:var(--mark);border-color:var(--mark)}
-.lx-tl-y{font-family:var(--lx-mono);font-size:.9375rem;line-height:1.45;color:var(--ink);padding-top:2px}
+.lx-tl-y{font-family:var(--sans);font-weight:500;font-variant-numeric:tabular-nums;font-size:.9375rem;line-height:1.45;color:var(--ink);padding-top:2px}
 .lx-tl-y:empty{display:none}
 .lx-tl-y:empty+.lx-tl-t{grid-column:1/-1;color:var(--lx-ink2)}
 .lx-tl-t{font-size:.9375rem;color:var(--ink)}
@@ -1181,9 +1174,9 @@ body{background-color:var(--bg);background-image:var(--u-page-glow);background-r
 .suggest li a[aria-selected="true"],.suggest li a:hover{background:var(--u-fill-2)}
 /* --- 5. kártyák és listák: fehér felület hajszálvonallal,emelkedés,kitöltés-áttűnés --- */
 .card,details.card{background:var(--card);border:1px solid var(--u-line);box-shadow:var(--u-shadow-1)}
-.rows .row,.rowlink,.topiccard,.lx-ml a{position:relative;isolation:isolate}
-.rows .row::before,.rowlink::before,.topiccard::before,.lx-ml a::before{content:"";position:absolute;inset:0 -10px;z-index:-1;border-radius:0;background:var(--u-fill-1);opacity:0;transition:opacity .3s var(--u-ease-out)}
-.rows .row:hover::before,.rowlink:hover::before,.topiccard:hover::before,.lx-ml a:hover::before,.lx-ml a[aria-current="true"]::before{opacity:1;transition-duration:.25s;transition-timing-function:var(--u-ease-in)}
+.rows .row,.rowlink,.topiccard{position:relative;isolation:isolate}
+.rows .row::before,.rowlink::before,.topiccard::before{content:"";position:absolute;inset:0 -10px;z-index:-1;border-radius:0;background:var(--u-fill-1);opacity:0;transition:opacity .3s var(--u-ease-out)}
+.rows .row:hover::before,.rowlink:hover::before,.topiccard:hover::before{opacity:1;transition-duration:.25s;transition-timing-function:var(--u-ease-in)}
 .lx-net,.lx-box.line{box-shadow:var(--u-shadow-1);border-color:var(--u-line)}
 .opt{background:var(--card);border-color:var(--u-line-2);transition:border-color .2s var(--u-ease-in),background-color .2s var(--u-ease-in),box-shadow .2s var(--u-ease-in),transform .16s var(--u-ease-out)}
 .opt:not(.right,.wrong,.correct):hover{border-color:var(--u-line-3);background:var(--card)}
@@ -1572,3 +1565,18 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .fg-mb>:first-child{margin-top:0}
 #fg-pont .fg-more{margin:6px 0 12px}
 .lx-net-b>*{min-width:0;overflow-wrap:anywhere}
+/* A lecke témái („Film”): művek és szerzők egy részen belül */
+.f-w{margin:0;padding:26px 0 0;border-top:1px solid var(--line)}
+.f-b+.f-w,.f-w+.f-w{margin-top:30px}
+.f-w>h3,.f-au>h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 6px}
+.f-w>h3 a,.f-au>h3 a{color:inherit}
+.f-w>h3 small,.f-au>h3 small{font-size:.9375rem;font-weight:400;color:var(--ink2)}
+.f-w>h4{margin:18px 0 6px;font-size:1rem}
+.f-w .f-wg{margin:0 0 8px;max-width:var(--measure)}
+.f-st{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px 22px;counter-reset:fst}
+.f-st li{counter-increment:fst;border-top:2px solid var(--line2,var(--line));padding-top:9px;line-height:1.45;font-size:.9375rem}
+.f-st li::before{content:counter(fst) ". ";font-weight:600}
+.f-w>.f-pts{columns:2 260px;column-gap:28px}
+.f-w>.f-pts li{break-inside:avoid}
+.f-w+.f-b,.f-w+.hlx{margin-top:36px}
+
