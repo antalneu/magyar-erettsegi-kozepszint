@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "explain": "A gyakori hiba épp a két nő felcserélése: Timéa Timár felesége, Noémi a Senki szigetén élő igazi szerelme.",
-   "basis": "mistakes[0]"
+   "basis": "callouts[1]"
   },
   {
    "step": 4,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "Jókai romantikus regényíró: eszményít, éles ellentétekkel és kalandos cselekménnyel dolgozik.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 5,

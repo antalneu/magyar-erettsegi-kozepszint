@@ -232,7 +232,7 @@
  },
  "literature": {
   "context": "**Középkor (kb. 5–15. század):** a Nyugatrómai Birodalom bukásától a 15. századig. A kultúra hordozója az egyház, a tudás nyelve a latin. Az irodalom fő műfajai a himnusz, a legenda, a prédikáció, a látomás; mellettük kialakul a lovagi irodalom (hősénekek, lovagregények, a trubadúrok udvari szerelmi lírája) és a vándordiákok világi költészete. A késő középkor nagy alakja **François Villon** (szül. kb. 1431, 1463 után nyoma vész): *Kis testamentum* (1456), *Nagy testamentum* (1461–1462) – balladáiban a halál, a szegénység és az élet élvezete feszül egymásnak.\n\n**Reneszánsz (14–16. század):** Itáliából indul. Az antik kultúra újrafelfedezése, a **humanizmus**, az ember-központú világkép. Nagy alakjai a 14. században **Dante** (aki még a középkor és a reneszánsz határán áll), **Petrarca** és **Boccaccio**; később **Shakespeare** ([[ir-drama-vilag]]) és **Cervantes** (*Don Quijote*, 1605, 1615). A magyar reneszánsz: Janus Pannonius, Balassi Bálint ([[ir-regi-magyar]]).\n\n**Barokk (16. sz. vége – 18. sz. eleje):** az ellenreformáció és az abszolutizmus kora. A reneszánsz harmóniája megbomlik: feszültség, mozgalmasság, pompa, túlzás, a mulandóság tudata. Magyar példák: Pázmány Péter prózája, Zrínyi Miklós *Szigeti veszedelem*e ([[ir-regi-magyar]]). A 17. századi francia **klasszicizmus** (Molière, [[ir-drama-vilag]]) a barokkal egy időben a szabályosságot és a mértéket hirdeti.\n\n**Felvilágosodás (18. század):** az értelem, a tudomány, a vallási türelem és a társadalombírálat kora. **Voltaire** (1694–1778) *Candide*ja (1759) a vak optimizmust gúnyolja; **Rousseau** a természeti állapot és az érzelmek felértékelésével hat. Irányzatai: **klasszicizmus**, **szentimentalizmus**, **rokokó**. **Goethe** (1749–1832) ifjúkori levélregénye, *Az ifjú Werther szenvedései* (1774) a szentimentalizmus és a német *Sturm und Drang* (vihar és vágyakozás) kulcsműve. A magyar felvilágosodás: [[ir-csokonai]]; a következő korszak: [[ir-romantika]].",
-  "interpretation": "**Hogyan változik a világlátás és a kifejezésmód?**\n\n- **Középkor:** Isten-központú, hierarchikus világrend; az ember bűnös, a cél az üdvösség. Kifejezésmód: allegória, jelképek, tanító szándék. Dante *Isteni színjáték*a a túlvilág pontos, számszimbolikára (3, 33, 100) épülő rendje.\n- **Reneszánsz:** az ember önmagát alakító egyéniség; az evilági élet, a szerelem, a természet szépsége érték. Kifejezésmód: harmónia, arány, antik minták. Petrarca *Daloskönyv*e a lírai én belső ellentmondásait elemzi (a szonett lett a lélekelemzés formája); Boccaccio *Dekameron*ja az emberi ész, a szerelem és a Szerencse (Fortuna) játékát mutatja.\n- **Barokk:** az ember kiszolgáltatott a mulandóságnak, a világ ellentétek színtere (ég–föld, lélek–test). Kifejezésmód: hatáskeltés, túlzás, ellentét, díszítettség, körmondatos retorika.\n- **Felvilágosodás:** az ember gondolkodó és érző lény; a világ megismerhető és megjavítható. Kifejezésmód: a klasszicizmus mértéke, a szatíra és az irónia (Voltaire), a szentimentalizmus vallomásossága (Goethe *Werther*e).\n- **A korszakok közti átmenetek:** Dante középkori világképpel, de népnyelven és egyéni hangon ír; Cervantes a lovagregény paródiájával a modern regényt alapozza meg; a szentimentalizmus érzelemkultusza a romantika előzménye.",
+  "interpretation": "**Hogyan változik a világlátás és a kifejezésmód?**\n\n- **Középkor:** hierarchikus világrend; az ember bűnös. Kifejezésmód: jelképek, tanító szándék. Dante *Isteni színjáték*a a túlvilág pontos, számszimbolikára (3, 33, 100) épülő rendje.\n- **Reneszánsz:** az ember önmagát alakító egyéniség; a szerelem, a természet szépsége érték. Kifejezésmód: antik minták. Petrarca *Daloskönyv*e a lírai én belső ellentmondásait elemzi (a szonett lett a lélekelemzés formája); Boccaccio *Dekameron*ja az emberi ész, a szerelem és a Szerencse (Fortuna) játékát mutatja.\n- **Barokk:** az ember kiszolgáltatott a mulandóságnak, a világ ellentétek színtere (ég–föld, lélek–test).\n- **Felvilágosodás:** az ember gondolkodó és érző lény; a világ megismerhető. Kifejezésmód: a klasszicizmus mértéke, a szatíra és az irónia (Voltaire), a szentimentalizmus vallomásossága (Goethe *Werther*e).\n- **A korszakok közti átmenetek:** Dante középkori világképpel, de népnyelven és egyéni hangon ír; Cervantes a lovagregény paródiájával a modern regényt alapozza meg; a szentimentalizmus érzelemkultusza a romantika előzménye.",
   "motifs": [
    "út, utazás, tévelygés (sötét erdő)",
    "túlvilág: pokol, purgatórium, paradicsom",
@@ -384,18 +384,6 @@
   "A feladatlapon a korstílus jegyeit kell felismerni egy szövegrészletben vagy állításokban."
  ],
  "callouts": [
-  {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Érettségin ez kell",
-   "text": "- **Korstílus-feladat:** „Melyik állítás *nem* igaz a barokkra?” – a jegyeket a világképhez mérd.\n- **Versforma:** a tercina felismerése és rímképlete (aba bcb cdc…).\n- **Táblázat:** vers – műfaj – verselés – korstílus."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Négy korszak egy-egy sorban",
-   "text": "- **Középkor:** Isten-központú, allegória – Dante\n- **Reneszánsz:** ember-központú, humanizmus – Petrarca, Boccaccio, Cervantes\n- **Barokk:** túlzás, ellentét, vanitas\n- **Felvilágosodás:** értelem és érzelem – Voltaire, Goethe"
-  },
   {
    "kind": "memoriter",
    "step": 2,

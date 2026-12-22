@@ -20,7 +20,7 @@
       ],
       "answer": 2,
       "explain": "A javító először azt nézi, a feladat témájáról szól-e a dolgozat. Csak ezután választ sávot a tartalomra, a szerkezetre és a nyelvre.",
-      "basis": "callouts[0]"
+      "basis": "method"
     },
     {
       "step": 0,
@@ -90,7 +90,7 @@
       ],
       "answer": 2,
       "explain": "Az útmutatók a terjedelem határán nem egyformán szigorúak. Ha 550 és 750 szó között maradsz, egyik szerint sem veszítesz pontot.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 3,
@@ -132,7 +132,7 @@
       ],
       "answer": 2,
       "explain": "A lecke szerint a 120. percben kezdd a befejezést, akkor is, ha egy tárgyalási pont rövidebb lesz. A befejezés nem maradhat el.",
-      "basis": "mistakes[3]"
+      "basis": "mistakes[2]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 0,
       "explain": "Nincs egyetlen helyes megoldás: minden helytálló, a szövegre épülő értelmezés elfogadható, és a véleményed eltérhet az általánostól.",
-      "basis": "summary[6]"
+      "basis": "method"
     }
   ]
 }

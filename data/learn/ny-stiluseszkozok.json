@@ -20,7 +20,7 @@
       ],
       "answer": 1,
       "explain": "A II. feladatlapon és a szóbelin nem a címke, hanem az eszköz funkciójának magyarázata ér pontot.",
-      "basis": "callouts[0]"
+      "basis": "mistakes[4]"
     },
     {
       "step": 0,
@@ -146,7 +146,7 @@
       ],
       "answer": 2,
       "explain": "A pohár a tartó, a benne lévő ital a tartalom. A ház térbeli, a vas anyagbeli, a század időbeli metonímia.",
-      "basis": "summary[3], concepts[5]"
+      "basis": "oneMinute[2], concepts[5]"
     }
   ]
 }

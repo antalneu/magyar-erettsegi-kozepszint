@@ -118,7 +118,7 @@
    ],
    "answer": 3,
    "explain": "A szentimentalizmus a 18. század második felének érzelmes irányzata, a romantika a 19. század első felének korstílusa.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 4,
@@ -132,7 +132,7 @@
    ],
    "answer": 1,
    "explain": "Csokonai a stílusszintézis költője: mindig a konkrét versszak, kép alapján kell eldönteni, melyik jegy érvényesül.",
-   "basis": "mistakes[0]"
+   "basis": "callouts[1]"
   },
   {
    "step": 5,

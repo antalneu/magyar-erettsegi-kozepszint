@@ -259,10 +259,6 @@
       "fix": "Kérdezd meg: **hasonlít** a két dolog, vagy **összetartozik**? A parlament épülete nem hasonlít a képviselőkre, hanem ott ülésezik a testület → érintkezés → metonímia."
     },
     {
-      "mistake": "Szinesztézia helyett megszemélyesítést jelöl (*„síró hegedűszó”* vs. *„meleg hang”*).",
-      "fix": "A *síró* emberi cselekvés → megszemélyesítés. A *meleg* tapintási minőség, a *hang* hallási → két érzékterület → szinesztézia."
-    },
-    {
       "mistake": "Az allegóriát és a szimbólumot összekeveri, vagy minden visszatérő képet szimbólumnak nevez.",
       "fix": "Allegória: végigvitt képsor, egyértelmű „megfejtéssel” (hajó = állam). Szimbólum: egyetlen, sokértelmű kép, amely önmagát is jelenti. Ha kétféle értelmezést is tudsz adni, valószínűleg szimbólum."
     },
@@ -275,10 +271,7 @@
       "fix": "A II. feladatlapon és a szóbelin a funkció ér pontot: mit fejez ki az eszköz, milyen hangulatot, gondolatot erősít, hogyan kapcsolódik a mű egészéhez? Használd a „eszköz + idézet + jelentés + hatás” sablont."
     }
   ],
-  "summary": [
-    "A hasonlat kitett viszonyítással (mint, akár, -ként) állít párhuzamot; a metafora hasonlóság alapján nevezi meg az egyik dolgot a másik nevével (teljes vagy egyszerű metafora).",
-    "A hangutánzó szó hangot idéz (csobog), a hangulatfestő szó mozgást, látványt fest (ballag); a magas és mély magánhangzók eltérő hangulatot keltenek."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -529,18 +522,6 @@
     "==Az érettségin az eszköz hatását is meg kell fogalmaznod, nem elég a neve.=="
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Válaszd ki az eszközt – és magyarázd",
-      "text": "Az I. feladatlap irodalmi részében rendszeres, hogy egy kiemelt versrészlethez a megadott listából kell szóképet vagy alakzatot választani. A II. feladatlapon és a szóbelin nem a címke, hanem az eszköz **funkciójának** magyarázata ér pontot."
-    },
-    {
-      "kind": "tipp",
-      "step": 2,
-      "title": "Hasonlít vagy összetartozik?",
-      "text": "- Van viszonyítószó (*mint, akár, mintha*) → **hasonlat**.\n- Hasonlóság alapján nevez meg → **metafora**.\n- Valóságos összetartozás (hely–lakók, szerző–mű) → **metonímia**."
-    },
     {
       "kind": "memoriter",
       "step": 3,

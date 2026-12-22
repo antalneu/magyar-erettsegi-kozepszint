@@ -20,7 +20,7 @@
       ],
       "answer": 1,
       "explain": "A lecke szerint a két érv legyen tartalmilag különböző, és mindkettő a szerző indoklása legyen, ne a saját véleményed.",
-      "basis": "callouts[0]"
+      "basis": "mistakes[0]"
     },
     {
       "step": 0,
@@ -132,7 +132,7 @@
       ],
       "answer": 1,
       "explain": "A mondat érv helyett a tételt ismétli. A lecke próbája: a mert utáni rész mond-e újat az állításhoz képest.",
-      "basis": "mistakes[0]"
+      "basis": "callouts[1]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 2,
       "explain": "A szemkontaktus nem nyelvi eszköz. A hangsúly, a hanglejtés és az artikuláció a hangzásbeli eszközök közé tartozik.",
-      "basis": "summary[7], concepts[10]"
+      "basis": "concepts[10]"
     }
   ]
 }

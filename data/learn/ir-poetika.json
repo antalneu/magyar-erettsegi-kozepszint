@@ -132,7 +132,7 @@
    ],
    "answer": 3,
    "explain": "A hexameter, a disztichon és a szapphói strófa is rímtelen, mégis kötött forma; szabadvers az, amelyben nincs kötött szótagszám és ritmusrend.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "A Toldi és a János vitéz eposzi kellékek és isteni gépezet nélküli elbeszélő költemény; a Szigeti veszedelem eposz.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 2,
    "explain": "A szapphói strófa három szapphói tizenegyes és egy rövid adoniszi sor. Az első a disztichon, a második a Zrínyi-strófa, a negyedik a szonett.",
-   "basis": "summary[5]"
+   "basis": "concepts[10]"
   }
  ]
 }

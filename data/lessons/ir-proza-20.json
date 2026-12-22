@@ -84,10 +84,6 @@
    "fix": "Krúdynál a **hangulat, az emlékezés és a nyelv** a lényeg; elemzésnél az időkezelést, a motívumokat (utazás, nő, evés-ivás, kisváros) és a mondatok lírai jellegét vizsgáld."
   },
   {
-   "mistake": "Márait a Nyugat első nemzedékéhez sorolni.",
-   "fix": "Márai (szül. 1900) a **második nemzedék** prózaírója; Móricz és Krúdy az első nemzedékhez tartoznak."
-  },
-  {
    "mistake": "Márai műveiből hosszan idézni.",
    "fix": "Márai 1989-ben halt meg, művei nem közkincsek – esszében legfeljebb egy-két rövid, pontosan megjelölt mondatot idézz, a többit saját szavaiddal foglald össze."
   },
@@ -100,9 +96,7 @@
    "fix": "A derű és a nevetés csak kontrasztként szolgál: a novella a nyomor tragédiája, a vége halálos vérköhögés."
   }
  ],
- "summary": [
-  "Márai 1948-ban emigrált, évtizedekig nem jelenhetett meg itthon; művei az 1990-es évektől világszerte újra felfedezett, sikeres könyvek lettek."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {
@@ -248,7 +242,7 @@
  "literature": {
   "context": "A 20. század első felében a magyar próza a *Nyugat* körül újult meg ([[ir-nyugat]]). Az **első nemzedék** prózaírói (Móricz, Krúdy, Kaffka Margit, Karinthy) a 19. századi anekdotikus-romantikus hagyományt (Jókai, Mikszáth) meghaladva új utakat kerestek: Móricz a kíméletlen, lélektanilag hiteles realizmus, Krúdy az emlékezésre és hangulatra épülő lírai próza felé. A **második nemzedékhez** tartozó Márai a polgári értékrendet és a modern lélektani-elemző prózát képviselte.\n\nA háttérben a nagy történelmi változások állnak: az első világháború, a Monarchia összeomlása, Trianon, a két világháború közötti társadalom ellentmondásai (paraszti nyomor, dzsentri válság), majd a második világháború és a kommunista hatalomátvétel, amely Márait emigrációba kényszerítette. Lásd még: [[ir-realizmus]], [[ir-vilag-modern]].",
   "career": "**Móricz Zsigmond (1879–1942)**\n- **1879:** születik Tiszacsécsén, szegény paraszti-iparos családban. Debreceni, sárospataki és kisújszállási diákévek.\n- **1903–1909:** az *Az Újság* munkatársa. **1905:** házasság Holics Eugéniával.\n- **1908:** *Hét krajcár* a *Nyugat*ban – áttörés (kötet: 1909). **1911:** *Sárarany*, *Az Isten háta mögött*.\n- **1916–17:** *Szegény emberek* (háborús novellák). **1920:** *Légy jó mindhalálig*. **1922:** *Tündérkert* (az *Erdély*-trilógia első része).\n- **1925:** felesége öngyilkos lesz; **1926:** házasság Simonyi Máriával. **1928:** *Úri muri*. **1929 végétől 1933 elejéig:** a *Nyugat* szerkesztője (Babitscsal). **1932:** *Rokonok*, *Barbárok* (kötet).\n- **1939:** a *Kelet Népe* szerkesztője (a népi írók fóruma); Leányfalun él. **1941:** *Árvácska*.\n- **1942:** meghal Budapesten.\n\n**Krúdy Gyula (1878–1933)**\n- **1878. október 21.:** születik Nyíregyházán. Már kamaszként publikál; Debrecenben és Nagyváradon újságíró, 1896-tól Budapesten él.\n- **1911:** *Szindbád ifjúsága*; **1912:** *Szindbád utazásai*; **1913:** *A vörös postakocsi* (Rezeda Kázmér); **1916:** *Szindbád: a feltámadás*; **1918:** *Napraforgó*; **1922:** *Hét bagoly*; **1930:** *Boldogult úrfikoromban*.\n- Az első világháború után népszerűsége csökken, anyagi gondok, betegség; **1930:** Baumgarten-díj; Óbudára költözik.\n- **1933. május 12.:** meghal Óbudán.\n\n**Márai Sándor (1900–1989)**\n- **1900. április 11.:** születik Kassán (eredeti családneve Grosschmid). Tanulmányok Kassán, Eperjesen, Budapesten.\n- **1919–1923:** Németországban (Lipcse, Frankfurt, Berlin) újságírást és filozófiát tanul; **1923–1928:** Párizsban él. Hazatérve újságíró Budapesten.\n- **1930:** *A zendülők*; **1934–1935:** *Egy polgár vallomásai*; **1939:** *Eszter hagyatéka*; **1940:** *Szindbád hazamegy* (Krúdyról); **1941:** *Kassai őrjárat*, *Az igazi*, *Mágia* (benne: *A válasz*); **1942:** *A gyertyák csonkig égnek*; **1943:** *Füves könyv*; **1945:** *Napló 1943–1944*.\n- **1948:** emigrál – Svájc, 1950-től Olaszország, 1952-től az Egyesült Államok (1957-től amerikai állampolgár). Naplóit és regényeit (pl. *San Gennaro vére*, 1965) az emigrációban írja.\n- **1989. február 21.:** San Diegóban önkezével vet véget életének. Művei az 1990-es évektől sorra jelennek meg itthon és külföldön (*A gyertyák csonkig égnek* angolul 2001-ben, nagy sikerrel).",
-  "interpretation": "**Fő értelmezési szempontok:**\n\n- **Móricz:** a paraszti világ ábrázolása idealizálás nélkül (nyomor, ösztönök, erőszak, de szeretet és méltóság is); a lélektani hitelesség; a dzsentri életforma kritikája; a tehetséges, de környezete által felőrölt hős (Szakhmáry, Kopjáss); a gyermeki igazságérzet (*Légy jó mindhalálig*); a történelmi példázat (*Erdély*: a széthúzás és a nemzeti egység kérdése Bethlen Gábor korában). Novelláiban a tömörség, a balladai kihagyás és a drámai párbeszéd uralkodik.\n- **Krúdy:** az idő és az emlékezés írója; a múlt (a „boldog békeidők” kisvárosa, fogadói, ételei, asszonyai) felidézése és elvesztésének melankóliája; álom és valóság összemosódása; lírai, zenei, hosszú mondatok; ironikus-melankolikus hang. Alteregói (Szindbád, Rezeda Kázmér) az író saját vágyait, emlékeit hordozzák.\n- **Márai:** a polgári értékrend (műveltség, munka, mérték, forma) és annak válsága; a vallomásos, önelemző beszédmód; a lélektani feszültség, a ki nem mondott konfliktusok (barátság, hűség, árulás – *A gyertyák csonkig égnek*; házasság és kommunikáció – *A válasz*); a naplóíró és az emigráns író erkölcsi tartása.",
+  "interpretation": "**Fő értelmezési szempontok:**\n\n- **Móricz:** a paraszti világban a nyomor mellett szeretet és méltóság is van; a tehetséges, de környezete által felőrölt hős (Szakhmáry, Kopjáss); a gyermeki igazságérzet (*Légy jó mindhalálig*); a történelmi példázat (*Erdély*: a széthúzás és a nemzeti egység kérdése Bethlen Gábor korában).\n- **Krúdy:** a múlt (a „boldog békeidők” kisvárosa, fogadói, ételei, asszonyai) felidézése és elvesztésének melankóliája; álom és valóság összemosódása; ironikus-melankolikus hang.\n- **Márai:** a polgári értékrend válsága; a vallomásos, önelemző beszédmód; a lélektani feszültség, a ki nem mondott konfliktusok (barátság, hűség, árulás – *A gyertyák csonkig égnek*; házasság és kommunikáció – *A válasz*); a naplóíró és az emigráns író erkölcsi tartása.",
   "motifs": [
    "nyomor, krajcár, kenyér",
    "puszta, nyáj, pásztor",
@@ -394,18 +388,6 @@
   "==Elemzéskor az elbeszélőt, az időkezelést és a központi motívumot vizsgáld.=="
  ],
  "callouts": [
-  {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Érettségin ez kell",
-   "text": "- **Írásbeli I.:** szerző–mű–műfaj párosítás, az *Úri muri* szereplői (Szakhmáry Zoltán, Rhédey Eszter, Rozika).\n- **Írásbeli II.:** novellaértelmezés (*A válasz*, *Barbárok*), motívumos esszé (utazás: Szindbád; magány: *Barbárok*)."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Három szerző, három látásmód",
-   "text": "- **Móricz** (1879–1942): kemény realizmus – *Hét krajcár* (Nyugat, 1908), *Úri muri* (1928), *Barbárok* (1932)\n- **Krúdy** (1878–1933): emlékezés, álom – *Szindbád ifjúsága* (1911), *A vörös postakocsi* (1913)\n- **Márai** (1900–1989): polgári tudat – *Egy polgár vallomásai*, *A gyertyák csonkig égnek* (1942)"
-  },
   {
    "kind": "tipp",
    "step": 2,

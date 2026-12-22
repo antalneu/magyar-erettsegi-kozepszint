@@ -80,10 +80,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "Az Antigonét úgy mutatod be, mintha Antigoné lenne a „jó”, Kreón a „gonosz”.",
-      "fix": "A tragédia lényege, hogy mindkét fél valódi értéket képvisel. Emeld ki Kreón szempontját is (a város rendje), és azt, hogy bukását a hajthatatlansága és a figyelmeztetések semmibevétele okozza."
-    },
-    {
       "mistake": "Összekevered az Oidipusz királyt és az Antigonét a cselekmény időrendjében és keletkezésében.",
       "fix": "A mitológiai történet sorrendje: Oidipusz király – Oidipusz Kolónoszban – Antigoné. Szophoklész azonban az Antigonét írta meg korábban (Kr. e. 442 körül)."
     },
@@ -104,9 +100,7 @@
       "fix": "Idegen nyelvű dráma magyar szövege mindig egy fordító munkája (pl. Hamlet: Arany János, 1867; Antigoné: Trencsényi-Waldapfel Imre). Szóban is említsd: „Arany János fordításában…”."
     }
   ],
-  "summary": [
-    "A drámaelemzés kulcsa: kor és színház → műfaj → szereplők viszonyrendszere → konfliktus → szerkezet → a mű mai kérdése."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -430,28 +424,16 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** drámarészlet azonosítása (pl. *Antigoné*-részlet), műnem–műfaj–mű besorolás, fogalom–szerző párosítás (pl. Ibsen – analitikus dráma).\n- **Írásbeli II.:** témakifejtő esszében drámai hősök döntései.\n- **Szóbeli:** a tételsorban 1 világirodalmi drámatétel van."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Jegyezd meg",
-      "text": "- **katarzis:** a tragédia megrendítő, megtisztító hatása (Arisztotelész: szánalom és félelem)\n- **analitikus szerkezet:** a múlt titkainak feltárása (*Oidipusz király*, *Babaház*)\n- Globe színház: 1599; a *Hamlet* klasszikus fordítása: Arany János, 1867"
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Tipp: a konfliktus egy mondatban",
-      "text": "Fogalmazd meg így: *X értéke ütközik Y értékével.* Pl. *Antigoné*: az isteni-családi törvény ütközik az állami paranccsal. Ne csak azt mondd, mi történik, hanem hogy milyen értékek ütköznek."
+      "text": "Fogalmazd meg így: *X értéke ütközik Y értékével.* Ne csak azt mondd, mi történik, hanem hogy milyen értékek ütköznek."
     },
     {
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: jó és gonosz",
-      "text": "Antigoné nem a „jó”, Kreón nem a „gonosz”: mindkettő valódi értéket képvisel. Kreón bukását a hajthatatlansága és a figyelmeztetések semmibevétele okozza."
+      "text": "Antigoné nem a „jó”, Kreón nem a „gonosz”: mindkettő valódi értéket képvisel (Kreón szempontja a város rendje). Kreón bukását a hajthatatlansága és a figyelmeztetések semmibevétele okozza."
     }
   ]
 }

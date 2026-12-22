@@ -50,7 +50,7 @@
   },
   {
    "term": "strófaszerkezetek",
-   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
+   "def": "**Szonett:** 14 sor; a petrarcai szonett két négysoros és két háromsoros szakasz, eredeti rímképlete abba abba cdc dcd (később sok változat), a shakespeare-i szonett 4+4+4+2 sor (abab cdcd efef gg). **Tercina:** háromsoros, egymásba fonódó rímű strófák (aba bcb cdc …) – Dante *Isteni színjáték*ának formája. **Balassi-strófa:** kilenc rövid sorra bontható versszak aab ccb ddb rímképlettel (három hosszú sor belső rímekkel). **Zrínyi-strófa:** négy felező tizenkettes sor bokorrímmel (aaaa). **Szapphói strófa:** három szapphói tizenegyes és egy adoniszi sor, négysoros antik óda-strófa. **Alkaioszi strófa:** szintén négysoros antik óda-strófa."
   },
   {
    "term": "poétikai alapfogalmak: lírai én, beszédhelyzet, motívum, toposz, kompozíció",
@@ -77,16 +77,8 @@
  ],
  "mistakes": [
   {
-   "mistake": "Az *ars poeticát* műfajként adja meg (pl. a táblázatban a „műfaj” oszlopba írja).",
-   "fix": "Az ars poetica **téma** (költői hitvallás). A műfaj lehet óda, elégia, dal, episztola stb. Ha műfajt kérdeznek, ezek közül válassz."
-  },
-  {
    "mistake": "A *Szigeti veszedelmet* elbeszélő költeménynek, a *Toldit* vagy a *János vitézt* eposznak nevezi.",
    "fix": "Eposz: közösségi sorsfordító hős, isteni beavatkozás, eposzi kellékek (Homérosz, Vergilius, Zrínyi). Elbeszélő költemény: verses epika eposzi kellékek és isteni gépezet nélkül (*Toldi*, *János vitéz*, *Jónás könyve*)."
-  },
-  {
-   "mistake": "A szótaghosszt a betűk számából állapítja meg: a *gy*-t vagy *sz*-t két mássalhangzónak veszi.",
-   "fix": "A kettős betű **egy** hangot jelöl, ezért *egy* mássalhangzó. Csak a duplázott betű (*ssz, ggy, tt*) vagy két különböző mássalhangzó teszi hosszúvá a rövid magánhangzós szótagot."
   },
   {
    "mistake": "A rímképletnél minden versszakot újra *a*-val kezd, vagy a sorvégi szó *betűit* hasonlítja, nem a hangzását.",
@@ -101,10 +93,7 @@
    "fix": "Disztichon = **két sor** (hexameter + pentameter). Szonett = **14 sor**, petrarcai változatban 4 + 4 + 3 + 3 tagolással. A sorszám a meghatározás lényege."
   }
  ],
- "summary": [
-  "Az ars poetica téma, nem műfaj; a lírai műfajok közül a leggyakoribb kérdés a dal, az óda, az elégia és az epigramma.",
-  "A disztichon hexameter + pentameter; a szapphói strófa három tizenegyes és egy adoniszi sor."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {
@@ -258,7 +247,7 @@
  },
  "literature": {
   "context": "A poétika (a költészet „mesterségtana”) az ókori görögöknél született: a műnemek hármassága, a versláb-alapú, időmértékes verselés, az eposz, a tragédia és a lírai műfajok mind antik eredetűek (lásd [[ir-antik-biblia]]). A magyar költészetben **két verselési hagyomány** él egymás mellett: az ősi, népköltészeti eredetű **ütemhangsúlyos** verselés (a régi magyar históriás énekek, Balassi, Zrínyi, a népies költészet) és a reneszánsztól, de igazán a 18. század végétől elterjedő **időmértékes** verselés (a klasszicizmus, Berzsenyi, Kölcsey, később Babits, Radnóti). A kettő találkozásából jött létre a **szimultán** verselés, a 20. század modern költészete pedig a **szabadverset** is meghonosította. Az érettségin ez a lecke „szerszámosláda”: a műfajok és formák felismerése minden irodalmi leckéhez kell.",
-  "interpretation": "**Hogyan használd a poétikai fogalmakat értelmezésben?**\n\n- **A műfaj elvárásokat kelt.** Ha egy vers óda, ünnepélyes hangot várunk; ha az óda mégis kételyekkel teli, ez a feszültség jelentést hordoz (pl. a műfaji hagyomány megbontása).\n- **A versforma korstílust és hagyományt idéz.** Az antik formák a klasszicizmushoz és a humanista műveltséghez kötnek; a felező tizenkettes a régi magyar epikához; a népdalszerű felező nyolcas a népiességhez; a szabadvers a modernséghez.\n- **A rím és a strófa rendez.** A bokorrím egységbe forraszt, a keresztrím váltakozást, az ölelkező rím keretet teremt; a refrén és a keretes szerkezet hangulati vagy gondolati „visszatérést” jelez.\n- **A beszédhelyzet a lírai mű kulcsa.** Ki beszél, kihez, milyen helyzetben? Önmegszólítás, közösséghez szólás, istenhez fordulás – mind más műfaji hagyományhoz (elégia, óda, himnusz) köt.\n- **Motívum és toposz.** Egy kép akkor válik motívummá, ha visszatér és jelentést kap; ha az egész hagyományban ismétlődik (pl. út, hajó, kert), toposz. Lásd: [[sz-temakifejto-motivum]].",
+  "interpretation": "**Hogyan használd a poétikai fogalmakat értelmezésben?**\n\n- **A műfaj elvárásokat kelt.** Ha egy vers óda, ünnepélyes hangot várunk; ha az óda mégis kételyekkel teli, ez a feszültség jelentést hordoz (pl. a műfaji hagyomány megbontása).\n- **A versforma korstílust és hagyományt idéz.** Az antik formák a klasszicizmushoz és a humanista műveltséghez kötnek; a felező tizenkettes a régi magyar epikához; a népdalszerű felező nyolcas a népiességhez; a szabadvers a modernséghez.\n- **A rím és a strófa rendez.** A bokorrím egységbe forraszt, a keresztrím váltakozást, az ölelkező rím keretet teremt; a refrén és a keretes szerkezet hangulati vagy gondolati „visszatérést” jelez.\n- **A beszédhelyzet a lírai mű kulcsa.** Önmegszólítás, közösséghez szólás, istenhez fordulás – mind más műfaji hagyományhoz (elégia, óda, himnusz) köt.\n- **Motívum és toposz.** Hogyan építs rájuk esszét: [[sz-temakifejto-motivum]].",
   "motifs": [
    "hajó, révbe érés (az élet útja)",
    "út, utazás (toposz)",
@@ -382,22 +371,10 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Érettségin ez kell",
-   "text": "- **Írásbeli I.:** felismerés szintjén – műfaj meghatározás alapján, verselési rendszer kiválasztása, tercina felismerése és rímképlete, strófa azonosítása rímképletből (aab ccb ddb → Balassi-strófa).\n- **Írásbeli II.:** a forma értelmező bemutatása tartalmi pontot ér – ne csak nevezd meg, mutasd meg, mit tesz hozzá a jelentéshez."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Jegyezd meg",
-   "text": "- **disztichon:** hexameter + pentameter (két sor)\n- **szonett:** 14 sor\n- **felező nyolcas:** 4 | 4; **felező tizenkettes:** 6 | 6\n- **tercina:** aba bcb cdc; **Balassi-strófa:** aab ccb ddb"
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Tipp: hosszú vagy rövid?",
-   "text": "Hosszú a szótag, ha hosszú a magánhangzója, vagy két mássalhangzó követi. A *gy*, *sz*, *ny* **egy** mássalhangzó; a *ssz*, *tt* kettő."
+   "text": "Hosszú a szótag, ha hosszú a magánhangzója, vagy két mássalhangzó követi. A *gy*, *sz*, *ny* **egy** mássalhangzó (egy hangot jelöl); a duplázott betű (*ssz*, *ggy*, *tt*) vagy két különböző mássalhangzó kettő."
   },
   {
    "kind": "hiba",

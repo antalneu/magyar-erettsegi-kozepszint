@@ -75,10 +75,6 @@
       "fix": "A kisebbségi sors fontos téma, de mutasd be a művek esztétikai sokszínűségét is: Áprily klasszikus tájlírája, Dsida formaművészete, Tamási humora, Gion történetmondása."
     },
     {
-      "mistake": "Minden határon túli szerzőt erdélyinek nevezel.",
-      "fix": "Gion Nándor délvidéki (vajdasági), Kovács Vilmos kárpátaljai szerző. Mindig nevezd meg a régiót."
-    },
-    {
       "mistake": "Áprily, Kányádi, Tamási, Wass vagy Sütő verseit, prózáját hosszan idézed írásban.",
       "fix": "Ők nem közkincsek (Áprily 1967-ben, Tamási 1966-ban, Wass 1998-ban, Sütő 2006-ban, Kányádi 2018-ban halt meg): írásban inkább saját szavaiddal foglald össze a műveket, legfeljebb egy-két pontos sort idézz. A szóbeli memoriter előadása természetesen rendben van."
     },
@@ -89,15 +85,9 @@
     {
       "mistake": "Wass Albertet egyoldalúan, értékítéletekkel mutatod be.",
       "fix": "Fogalmazz tárgyilagosan: művei (pl. Adjátok vissza a hegyeimet!, A funtineli boszorkány) az emigráció és a szülőföld elvesztésének élményéről szólnak; személyének megítélése a második világháborús események miatt ma is vitatott."
-    },
-    {
-      "mistake": "A memoritert csak felmondod, értelmezés nélkül.",
-      "fix": "A követelmény a szöveghű ÉS kifejező előadás. Utána mondd el, mi a részlet helye a műben, és mit fejez ki."
     }
   ],
-  "summary": [
-    "Reményik Sándor Végvári versei (1921) a lelki ellenállás jelképei lettek; Áprily Lajos (Falusi elégia, 1921) klasszikus formájú tájlírája, Dsida Jenő (Nagycsütörtök, 1933) vallásos, formaművész lírája az erdélyi költészet csúcsai."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -436,18 +426,6 @@
     "Fő témák: szülőföld, anyanyelv, megmaradás – de mutasd be a művek esztétikai értékeit is."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Szóbeli:** a 4. témakörből pontosan 1 tétel van: egy szerző néhány műve, egy részlet értelmezése és **memoriter**.\n- **Írásbeli II.:** határon túli szerző verse vagy prózarészlete is lehet bázisszöveg; esszében (szülőföld, otthon, történelem) jó érv."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Régiók és szerzők",
-      "text": "- **Erdély:** Áprily Lajos, Reményik Sándor, Dsida Jenő, Tamási Áron, Wass Albert, Kányádi Sándor, Sütő András\n- **Délvidék (Vajdaság):** Gion Nándor\n- **Kárpátalja:** Kovács Vilmos\n- Helikon: Marosvécs, 1926; *Erdélyi Helikon* folyóirat 1928–1944"
-    },
     {
       "kind": "tipp",
       "step": 2,

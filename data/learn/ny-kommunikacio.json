@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "A lecke párosítása szerint a vevő → felhívó, hiszen a vevőt akarja cselekvésre bírni.",
-   "basis": "callouts[1]"
+   "basis": "explanation[0]"
   },
   {
    "step": 0,
@@ -34,7 +34,7 @@
    ],
    "answer": 2,
    "explain": "Az érettségi tipp szerint műfaji jegy esetén a szövegből vett példa külön pontot ér.",
-   "basis": "callouts[0]"
+   "basis": "overview.examUse"
   },
   {
    "step": 1,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "A csatorna a fizikai közeg (pl. papír), a kód a jelrendszer (pl. magyar nyelv).",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "A lecke szerint a döntő kérdés az ellenőrizhetőség: a számadat lehet hamis, de elvileg ellenőrizhető.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 0,
    "explain": "Az összefoglalás szerint a maximák tudatos megszegése rejtett jelentést hoz létre.",
-   "basis": "summary[4]"
+   "basis": "concepts[7]"
   }
  ]
 }

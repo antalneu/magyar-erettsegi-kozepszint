@@ -20,7 +20,7 @@
       ],
       "answer": 3,
       "explain": "A javító teljes, szöveghellyel igazolt értelmezést keres. A lecke kimondja: a puszta tartalommondás egyik szempontot sem teljesíti.",
-      "basis": "callouts[0]"
+      "basis": "mistakes[0]"
     },
     {
       "step": 0,
@@ -90,7 +90,7 @@
       ],
       "answer": 3,
       "explain": "A szerzői utasítás a nem nyelvi kommunikáció forrása. Ha egy gesztus ellentmond a replikának, gyakran ott van a jelenet kulcsa.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 3,
@@ -132,7 +132,7 @@
       ],
       "answer": 1,
       "explain": "Az általános érvényű üzenetet a megfigyelésekből kell levezetni, árnyaltan. A befejezésben a saját vélemény is helyet kap.",
-      "basis": "mistakes[4]"
+      "basis": "mistakes[3]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 3,
       "explain": "Az összefoglalás szerint a fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér.",
-      "basis": "summary[4]"
+      "basis": "concepts[4]"
     }
   ]
 }

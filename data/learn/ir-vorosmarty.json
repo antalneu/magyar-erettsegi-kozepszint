@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "A lecke szerint a Himnusz Istenhez szóló imádság, a Szózat a nemzethez szóló felszólítás.",
-   "basis": "callouts[1]"
+   "basis": "callouts[0]"
   },
   {
    "step": 0,
@@ -76,7 +76,7 @@
    ],
    "answer": 2,
    "explain": "A tipp szerint mindkét versben fordulat van: az egyik a cselekvés vállalásával, a másik a reménnyel zárul.",
-   "basis": "callouts[3]"
+   "basis": "callouts[2]"
   },
   {
    "step": 2,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "A gyakori hibák javítása szerint Kalmár, Fejedelem és Tudós a pénz, a hatalom és a tudás útját képviseli.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 3,
    "explain": "A lecke szerint a vers egy elmaradt jövő, egy meg nem valósult mű előszava, valójában a bukás látomásos összegzése.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 0,
    "explain": "Az összefoglalás és a kapcsolatok szerint Vörösmarty Ady és Babits gondolati költészetének előzménye.",
-   "basis": "summary[7]"
+   "basis": "literature.connections"
   }
  ]
 }

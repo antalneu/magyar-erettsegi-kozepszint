@@ -55,7 +55,7 @@
       "def": "A beszélt nyelv (töredezett mondatok, ismétlések, tájnyelvi vagy szleng elemek, hibás nyelvhasználat) tudatos megidézése az irodalmi szövegben, a szereplők jellemzésére."
     }
   ],
-  "method": "**Így készülj fel egy kortárs szerzőből (szóbelire és írásbelire is)**\n\n1. **Ellenőrizd az időhatárt.** Nézd meg a mű keletkezésének, bemutatásának vagy megjelenésének évét. A 2027-es vizsgán kb. 1997 utáni mű számít kortársnak. Ha egy szerző pályája régebben kezdődött, a tételben a harminc éven belüli művét használd.\n2. **Válassz egy szerzőt, és tőle legalább két művet,** lehetőleg két műnemből vagy két kötetből (pl. Varró Dániel: Bögre azúr + Túl a Maszat-hegyen; Tóth Krisztina: Vonalkód + egy vers). A követelmény „néhány” mű értelmezését kéri.\n3. **Fogalmazd meg egy mondatban a szerző világlátását.** Mit gondol a világról, az emberről, a nyelvről? (pl. „Varró a hagyományos formák játékos újraélesztésével mutatja meg, hogy a szerelemről ma is lehet könnyedén és mégis komolyan beszélni.”)\n4. **Gyűjts 3–4 kifejezésmódbeli jellemzőt, mindegyikhez szöveges példát** (forma, hangnem, elbeszélő, nyelvhasználat, szerkezet). Kortárs szövegeknél tipikus: irónia, intertextualitás, élőbeszéd, töredékesség, nézőpontváltás.\n5. **Nevezz meg egy etikai, történeti, lélektani vagy társadalmi kérdést,** amelyet a mű felvet (pl. a Kádár-kori gyerekkor emlékei, a másság elfogadása, a vidéki kisemberek kilátástalansága). Ezt a követelmény külön kéri!\n6. **Kösd a hagyományhoz.** Melyik korábbi szerzőre, műre, műfajra rímel? (Varró – Arany, Petőfi, Puskin; Háy – Beckett, Örkény groteszkje; Tóth Krisztina – Kosztolányi novellisztikája, a gyermekkor-irodalom.)\n7. **Készíts egy rövid memoritert vagy idézetkészletet** a választott szerzőtől az iskolai lista alapján, és tudd pontosan. Szóbelin egy-két jól választott, szó szerinti sor többet ér, mint a hosszú tartalommondás.\n8. **Olvass el egy-két kritikát vagy interjút** (a követelmény az olvasatok, vélemények megértését is kéri), és tudd egy mondatban összefoglalni, mit emel ki a kritikus.\n\n**Szóbeli időbeosztás (az irodalmi felelet kb. 7–8 perc):** 1 perc: a szerző és a kortárs fogalma, 4–5 perc: két mű világlátása és kifejezésmódja példákkal, 1–2 perc: a felvetett kérdés és a saját véleményed.",
+  "method": "**Így készülj fel egy kortárs szerzőből (szóbelire és írásbelire is)**\n\n1. **Ellenőrizd az időhatárt.** Nézd meg a mű keletkezésének, bemutatásának vagy megjelenésének évét. Ha egy szerző pályája régebben kezdődött, a tételben a harminc éven belüli művét használd.\n2. **Válassz egy szerzőt, és tőle legalább két művet,** lehetőleg két műnemből vagy két kötetből (pl. Varró Dániel: Bögre azúr + Túl a Maszat-hegyen; Tóth Krisztina: Vonalkód + egy vers).\n3. **Fogalmazd meg egy mondatban a szerző világlátását.** Mit gondol a világról, az emberről, a nyelvről? (pl. „Varró a hagyományos formák játékos újraélesztésével mutatja meg, hogy a szerelemről ma is lehet könnyedén és mégis komolyan beszélni.”)\n4. **Gyűjts 3–4 kifejezésmódbeli jellemzőt, mindegyikhez szöveges példát** (forma, hangnem, elbeszélő, nyelvhasználat, szerkezet). Kortárs szövegeknél tipikus: irónia, intertextualitás, élőbeszéd, töredékesség, nézőpontváltás.\n5. **Nevezz meg egy etikai, történeti, lélektani vagy társadalmi kérdést,** amelyet a mű felvet (pl. a Kádár-kori gyerekkor emlékei, a másság elfogadása, a vidéki kisemberek kilátástalansága). Ezt a követelmény külön kéri!\n6. **Kösd a hagyományhoz.** Melyik korábbi szerzőre, műre, műfajra rímel? (Varró – Arany, Petőfi, Puskin; Háy – Beckett, Örkény groteszkje; Tóth Krisztina – Kosztolányi novellisztikája, a gyermekkor-irodalom.)\n7. **Készíts egy rövid memoritert vagy idézetkészletet** a választott szerzőtől az iskolai lista alapján, és tudd pontosan. Szóbelin egy-két jól választott, szó szerinti sor többet ér, mint a hosszú tartalommondás.\n8. **Olvass el egy-két kritikát vagy interjút** (a követelmény az olvasatok, vélemények megértését is kéri), és tudd egy mondatban összefoglalni, mit emel ki a kritikus.\n\n**Szóbeli időbeosztás (az irodalmi felelet kb. 7–8 perc):** 1 perc: a szerző és a kortárs fogalma, 4–5 perc: két mű világlátása és kifejezésmódja példákkal, 1–2 perc: a felvetett kérdés és a saját véleményed.",
   "examples": [
     {
       "title": "Időhatár-ellenőrzés: kortárs-e?",
@@ -75,10 +75,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "Kortársnak nevezel minden ma élő szerzőt vagy minden 1945 utáni művet.",
-      "fix": "A követelmény a mű keletkezéséhez (írás, bemutatás, megjelenés) köti a fogalmat: a vizsga előtti utolsó harminc év. 2027-ben ez kb. 1997 utáni művet jelent."
-    },
-    {
       "mistake": "Csak a cselekményt mondod el, a világlátásról és a kifejezésmódról nem beszélsz.",
       "fix": "A követelmény kifejezetten a világlátás és a kifejezésmód bemutatását kéri. Minden műnél nevezz meg legalább két formai-nyelvi sajátosságot szöveges példával."
     },
@@ -93,15 +89,9 @@
     {
       "mistake": "Egyetlen művet ismersz a szerzőtől.",
       "fix": "A követelmény „néhány” mű értelmezését kéri. Legalább két művet készíts elő, lehetőleg eltérő műfajból vagy kötetből, hogy a pálya egészéről is mondhass valamit."
-    },
-    {
-      "mistake": "A felvetett kérdés helyett általános erkölcsi tanulságot mondasz („a mű arra tanít, hogy legyünk jók”).",
-      "fix": "Konkrét kérdést fogalmazz meg (pl. „Hogyan rombolhatja a jó szándék is a másságot?” – A Gézagyerek), és kapcsold a műből vett jelenethez."
     }
   ],
-  "summary": [
-    "Varró Dániel (szül. 1977) lírája a hagyományos formák és a mai nyelv játékos ötvözete; fő művei: Bögre azúr (1999), Túl a Maszat-hegyen (2003), Szívdesszert (2007)."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -363,18 +353,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Szóbeli:** az 5. témakörből 1 tétel van, gyakran szerzőmegnevezés nélkül – egy szerzőt legalább két művel készíts elő.\n- A tételben kell: **világlátás és kifejezésmód**, műrészlet értelmezése, a mű által felvetett **etikai, történeti, lélektani vagy társadalmi kérdés**.\n- **Írásbeli II.:** kortárs szöveg is lehet bázisszöveg."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Jegyezd meg",
-      "text": "- Kortárs = a vizsga előtti 30 év (2027-ben kb. 1997 után)\n- Varró Dániel: *Bögre azúr* (1999), *Túl a Maszat-hegyen* (2003)\n- Tóth Krisztina: *Vonalkód* (2006)\n- Háy János: *A Gézagyerek* (2000)"
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Tipp: konkrét kérdés",
@@ -384,7 +362,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: „ma élő = kortárs”",
-      "text": "Nem a szerző élete dönt, hanem a mű keletkezése: egy ma élő író 30 évnél régebbi műve nem kortárs mű a követelmény értelmében."
+      "text": "Nem a szerző élete dönt (és nem is az, hogy 1945 utáni-e a mű), hanem a mű keletkezése (írás, bemutatás, megjelenés): egy ma élő író 30 évnél régebbi műve nem kortárs mű a követelmény értelmében."
     }
   ]
 }

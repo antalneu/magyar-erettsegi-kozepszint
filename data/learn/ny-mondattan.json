@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "A lecke szerint szószerkezetnél legalább két szót, a bővítményt és az alaptagot is le kell írni.",
-   "basis": "callouts[0]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 0,
@@ -62,7 +62,7 @@
    ],
    "answer": 3,
    "explain": "Magyarázó viszonyban a második tagmondat indokolja az elsőt (ugyanis, hiszen); az ezért, tehát következtető.",
-   "basis": "callouts[1]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 2,
@@ -76,7 +76,7 @@
    ],
    "answer": 1,
    "explain": "Az utalószóra kérdezve (mi a baj?) az alanyra kérdezünk, ezért alanyi mellékmondat.",
-   "basis": "callouts[2]"
+   "basis": "callouts[0]"
   },
   {
    "step": 2,
@@ -132,7 +132,7 @@
    ],
    "answer": 1,
    "explain": "Mennyiségjelzős alany mellett egyes szám áll (Sok ember jött); több alany esetén többes szám kellene.",
-   "basis": "mistakes[5]"
+   "basis": "mistakes[4]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "A lecke szerint a két tagmondatnak egy mondaton belül, kötőszóval kapcsolva kell állnia, különben elveszik a nyelvi pont.",
-   "basis": "mistakes[3]"
+   "basis": "callouts[1]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 3,
    "explain": "Az összefoglalás szerint az alárendelt tagmondat a főmondat alá, a mellérendelt mellé kerül, a viszony megnevezésével.",
-   "basis": "summary[6]"
+   "basis": "concepts[11]"
   }
  ]
 }

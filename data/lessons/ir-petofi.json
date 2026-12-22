@@ -25,7 +25,7 @@
     },
     {
       "term": "hitvesi líra",
-      "def": "A házastárshoz írt szerelmes vers."
+      "def": "A házastárshoz írt szerelmes vers. A magyar irodalomban Petőfi teremtette meg: a Szendrey Júliához írt versek a beteljesült szerelmet és a hűséget mutatják."
     },
     {
       "term": "ars poetica, programvers",
@@ -52,7 +52,7 @@
       "def": "Az 1846-ban Petőfi szervezte fiatal írócsoport (köztük Jókai Mór), amely az írói függetlenséget és a kiadókkal szembeni érdekvédelmet tűzte ki célul."
     }
   ],
-  "method": "**Így dolgozz egy Petőfi-verssel (írásban és szóban):**\n\n1. **Helyezd el a pályán.** Mikor írta? Durván három szakasz: *népies korszak* (1842–1845: dalok, életképek, *János vitéz*), *válság és gondolati líra* (1845–1846: *Felhők*), *forradalmi korszak* (1846–1849: világszabadság, *Nemzeti dal*, *Az apostol*). A hitvesi líra 1847–1849 között születik.\n2. **Nevezd meg a témakört:** táj, szerelem/hitves, ars poetica, forradalom, család, bordal, életkép. Sok vers kettőt is összekapcsol (pl. *Szeptember végén*: táj + szerelem + halál).\n3. **Figyeld a beszélőt.** Petőfi lírai énje erősen személyes, gyakran önéletrajzi – de mindig *szerep* is: a nép fia, a szerelmes férj, a forradalmár próféta.\n4. **Keresd az ellentéteket.** Petőfi kedvelt szerkezete a szembeállítás: hegyvidék – Alföld, jelen – jövő, ifjúság – öregség, rabság – szabadság, „ál-próféták” – igaz költők.\n5. **Nézd meg a formát.** Népies dalforma, felező nyolcas, ütemhangsúlyos verselés; a forradalmi versekben refrén, felszólítás, kérdés–felelet.\n6. **Kapcsold a korhoz.** Reformkor, népiesség, 1848. március 15., szabadságharc. Lásd: [[ir-romantika]].\n7. **Fogalmazz tézist** egy mondatban, és támaszd alá 2–3 szöveghellyel.\n\n**Szóbeli tételnél:** életrajzi keret (3–4 mondat) → a téma helye a pályán → 2 vers részletesen → memoriter → összegzés, kitekintés (pl. Arany, Ady). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Szeptember végén* – teljes vers (a leggyakoribb Petőfi-memoriter).\n- *Nemzeti dal* – legalább az első versszak a refrénnel.\n- *Az Alföld* – első két versszak.\n- *A XIX. század költői* – első versszak.\n- *János vitéz* – egy szabadon választott részlet (pl. az első fejezet kezdete).\n\n> Még nyílnak a völgyben a kerti virágok,\n> Még zöldel a nyárfa az ablak előtt,\n> De látod amottan a téli világot?\n> Már hó takará el a bérci tetőt.\n— Petőfi Sándor: Szeptember végén (1847)",
+  "method": "**Így dolgozz egy Petőfi-verssel (írásban és szóban):**\n\n1. **Helyezd el a pályán.** Mikor írta? Durván három szakasz: *népies korszak* (1842–1845: dalok, életképek, *János vitéz*), *válság és gondolati líra* (1845–1846: *Felhők*), *forradalmi korszak* (1846–1849: világszabadság, *Nemzeti dal*, *Az apostol*). A hitvesi líra 1847–1849 között születik.\n2. **Nevezd meg a témakört:** táj, szerelem/hitves, ars poetica, forradalom, család, bordal, életkép. Sok vers kettőt is összekapcsol (pl. *Szeptember végén*: táj + szerelem + halál).\n3. **Figyeld a beszélőt.** Petőfi lírai énje erősen személyes, gyakran önéletrajzi – de mindig *szerep* is: a nép fia, a szerelmes férj, a forradalmár próféta.\n4. **Keresd az ellentéteket.** Petőfi kedvelt szerkezete a szembeállítás: hegyvidék – Alföld, jelen – jövő, ifjúság – öregség, rabság – szabadság, „ál-próféták” – igaz költők.\n5. **Nézd meg a formát.** Népies dalforma, felező nyolcas, ütemhangsúlyos verselés; a forradalmi versekben refrén, felszólítás, kérdés–felelet.\n6. **Kapcsold a korhoz.** Reformkor, népiesség, 1848. március 15., szabadságharc. Lásd: [[ir-romantika]].\n7. **Fogalmazz tézist** egy mondatban, és támaszd alá 2–3 szöveghellyel.\n\n**Szóbeli tételnél:** életrajzi keret (3–4 mondat) → a téma helye a pályán → 2 vers részletesen → memoriter → összegzés, kitekintés (pl. Arany, Ady). Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Szeptember végén* – teljes vers (a leggyakoribb Petőfi-memoriter).\n- *Nemzeti dal* – legalább az első versszak a refrénnel.\n- *Az Alföld* – első két versszak.\n- *A XIX. század költői* – első versszak.\n- *János vitéz* – egy szabadon választott részlet (pl. az első fejezet kezdete).",
   "examples": [
     {
       "title": "1. Táblázat: szerző, cím, műfaj, keletkezés",
@@ -76,10 +76,6 @@
       "fix": "A népiesség csak egy korszak és stílusréteg. Van gondolati, világfájdalmas (*Felhők*), látomásos-prófétai (*Egy gondolat bánt engemet…*) és tragikus epikai (*Az apostol*) vonulata is."
     },
     {
-      "mistake": "A *János vitézt* eposznak nevezni.",
-      "fix": "Műfaja **elbeszélő költemény** (népies, meseszerű). Az eposz hosszabb, nemzeti-történelmi tárgyú, kötelező kellékekkel; Petőfi „komikus eposza” pedig *A helység kalapácsa*."
-    },
-    {
       "mistake": "Összekeverni a nőalakokat: Csapó Etelke, Mednyánszky Berta, Szendrey Júlia.",
       "fix": "**Etelke** halála ihlette a *Cipruslombok Etelke sírjáról* ciklust (1845); **Mednyánszky Berta** reménytelen szerelme a *Szerelem gyöngyei* (1845) időszaka; **Szendrey Júlia** a feleség (1847. szeptember 8.), hozzá szólnak a hitvesi versek."
     },
@@ -92,14 +88,7 @@
       "fix": "Pontosan: 1849. július 31-én a Segesvár melletti (fehéregyházi) csatában tűnt el, holttestét nem találták meg; a források a halál helyét Fehéregyházához kötik."
     }
   ],
-  "summary": [
-    "Tájköltészete az Alföldet a szabadság és a szülőföld szimbólumává emelte (*Az Alföld*, *A Tisza*).",
-    "A magyar hitvesi líra megteremtője: a Szendrey Júliához írt versek a szerelem beteljesülését és a hűséget mutatják (*Szeptember végén*, *Minek nevezzelek?*).",
-    "*A XIX. század költői* (1847) programverse a költőt a nép vezetőjeként, „lángoszlopként” határozza meg.",
-    "Forradalmi költészete a világszabadság eszméjét hirdeti; a *Nemzeti dal* (1848. március 13.) a március 15-i forradalom jelképe lett.",
-    "Elbeszélő költeményei közül a *János vitéz* népmesei, *Az apostol* tragikus-társadalmi szemléletű; *A helység kalapácsa* komikus eposz.",
-    "1849. július 31-én a fehéregyházi (segesvári) csatában tűnt el; életműve Arany János, Ady Endre és a 20. század költői számára is mérce lett."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -242,7 +231,7 @@
   "literature": {
     "context": "Petőfi a **reformkor** végének és az **1848–49-es forradalom és szabadságharc** költője. A reformkori közgondolkodás célja a polgári átalakulás, a jobbágyfelszabadítás és a nemzeti függetlenség volt. Az irodalomban ekkor erősödött meg a **népiesség**: a népdalok, népmesék gyűjtése és a népköltészet formáinak irodalmi felhasználása. Petőfi és barátja, **Arany János** e program csúcsát jelentik ([[ir-arany]]).\n\nEurópában a romantika uralkodott (Byron, Heine, Shelley), a költő szerepe a nemzet és az emberiség jövőjét látó próféta lett. Petőfi a romantikus szabadságeszményt demokratikus programmal kapcsolta össze. A pesti irodalmi életben a Vörösmarty-nemzedék után ő és a Tízek Társasága fiataljai (Jókai Mór, [[ir-jokai]]) képviselték az új nemzedéket. Korszakháttér: [[ir-romantika]].",
     "career": "- **1823. január 1.:** születik Kiskőrösön (Petrovics Sándor néven); a család 1824-ben Kiskunfélegyházára költözik.\n- Iskolák sűrű váltással: Kecskemét, Sárszentlőrinc, Pest, Aszód, Selmecbánya, később Pápa (1841–42).\n- **1839:** a pesti Nemzeti Színháznál statiszta, majd katonának áll Sopronban; 1841-ben leszerelik. Vándorszínész lesz.\n- **1842:** első megjelent verse (*A borozó*) az *Athenaeum*ban.\n- **1844:** gyalog Pestre megy, **Vörösmarty** közbenjárására a Nemzeti Kör kiadja verseit (*Versek 1842–1844*). A *Pesti Divatlap* segédszerkesztője (1845 márciusáig). Ebben az évben született *Az Alföld* és *A helység kalapácsa*.\n- **1845:** megjelenik a *János vitéz*; *Cipruslombok Etelke sírjáról*, *Szerelem gyöngyei*; felvidéki utazás.\n- **1845–1846:** válságos időszak, a *Felhők* versei; 1846-ban szervezi a **Tízek Társaságát**. Megismeri Szendrey Júliát.\n- **1847:** *Összes költeményei*; barátság **Arany Jánossal** (a *Toldi* olvasása után levelet és verset küld neki). **Szeptember 8.:** házasság Szendrey Júliával; mézeshetek Koltón, Teleki Sándor kastélyában (*Szeptember végén*).\n- **1848. március 15.:** a pesti forradalom egyik vezetője (*Nemzeti dal*); nyáron sikertelenül indul a képviselőválasztáson; *Az apostol*. **December 15.:** megszületik fia, Zoltán.\n- **1849:** januártól **Bem József** segédtisztje Erdélyben. **Július 31.:** a Segesvár melletti fehéregyházi csatában eltűnik; holttestét nem találták meg.",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Népiesség és dal:** a korai versekben a népdal közvetlensége, humor, életképek (pl. *Egy estém otthon* – 1844, bordalok). A népiesség nem egzotikum: a nép mint esztétikai és politikai érték.\n- **Táj:** az Alföld a szabadság és az otthon képe (*Az Alföld*); később jelképes erő (*A Tisza* áradása = a nép kitörő ereje).\n- **Szerelem:** a reménytelen és gyászoló szerelemtől (*Cipruslombok*, *Szerelem gyöngyei*) a hitvesi líráig. A *Szeptember végén* a szerelem és elmúlás nagy verse; a *Minek nevezzelek?* a kimondhatatlan boldogságé.\n- **Költői szerep:** a vátesz-költő, a nép vezetője (*A XIX. század költői*); a „Szabadság, szerelem!” értékrend (1847. január 1.): a szabadság a legfőbb érték.\n- **Forradalom, világszabadság:** látomásos versek (*Egy gondolat bánt engemet…*), a *Nemzeti dal* szónoki szerkezete (felszólítás, kérdés, eskü-refrén).\n- **Epika:** a *János vitéz* népmesei optimizmusa és *Az apostol* tragikus világképe között a pálya íve rajzolódik ki: a kitaszított, a népért élő Szilveszter sorsa a forradalmár magányát mutatja.\n- **Forma:** ütemhangsúlyos népies formák (felező nyolcas, felező tizenkettes), egyszerű, élőbeszédszerű nyelv; erős zeneiség.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Népiesség és dal:** a korai versekben humor, életképek (pl. *Egy estém otthon* – 1844).\n- **Táj:** az Alföld az otthon képe is; később jelképes erő (*A Tisza* áradása = a nép kitörő ereje).\n- **Szerelem:** a reménytelen és gyászoló szerelemtől (*Cipruslombok*, *Szerelem gyöngyei*) a hitvesi líráig. A *Szeptember végén* a szerelem és elmúlás nagy verse; a *Minek nevezzelek?* a kimondhatatlan boldogságé.\n- **Költői szerep:** a „Szabadság, szerelem!” értékrend (1847. január 1.): a szabadság a legfőbb érték.\n- **Forradalom, világszabadság:** látomásos versek (*Egy gondolat bánt engemet…*), a *Nemzeti dal* szónoki szerkezete (felszólítás, kérdés, eskü-refrén).\n- **Epika:** a *János vitéz* népmesei optimizmusa és *Az apostol* tragikus világképe között a pálya íve rajzolódik ki: a kitaszított, a népért élő Szilveszter sorsa a forradalmár magányát mutatja.\n- **Forma:** ütemhangsúlyos népies formák (felező nyolcas, felező tizenkettes), egyszerű, élőbeszédszerű nyelv; erős zeneiség.",
     "motifs": [
       "Alföld, puszta, róna",
       "szabadság",
@@ -386,18 +375,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–műfaj–év táblázat (pl. *Az apostol* – elbeszélő költemény – 1848), versek témakörök szerinti csoportosítása, idézetfelismerés.\n- **Szóbeli:** életmű-tétel (táj és szerelem, költői szerep, forradalom) memoriterrel."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Kulcsévszámok",
-      "text": "- 1823. január 1.: születés, Kiskőrös\n- 1844: *Az Alföld*, *A helység kalapácsa*; 1845: a *János vitéz* megjelenése\n- 1847: *A XIX. század költői*; szeptember 8.: házasság Szendrey Júliával; *Szeptember végén*\n- 1848. március 13.: *Nemzeti dal*; 1849. július 31.: eltűnés"
-    },
-    {
       "kind": "memoriter",
       "step": 2,
       "title": "Memoriter: Szeptember végén",
@@ -407,7 +384,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: műfajok",
-      "text": "A *János vitéz* nem eposz, hanem **népies elbeszélő költemény**. Petőfi komikus eposza *A helység kalapácsa* (1844)."
+      "text": "A *János vitéz* nem eposz, hanem **népies elbeszélő költemény**; az eposz hosszabb, nemzeti-történelmi tárgyú, kötelező kellékekkel. Petőfi komikus eposza *A helység kalapácsa* (1844)."
     }
   ],
   "fullTexts": [

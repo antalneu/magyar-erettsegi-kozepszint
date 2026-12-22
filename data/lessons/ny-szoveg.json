@@ -223,7 +223,7 @@
     },
     {
       "term": "szóbeliség és írásbeliség; szövegfonetikai eszközök",
-      "def": "A **szóbeli** szöveg spontánabb, kevésbé szerkesztett, ismétlésekkel, hiányos mondatokkal, és a beszédhelyzet (nem nyelvi jelek) segíti a megértést. Az **írott** szöveg tervezett, szerkesztett, javítható; ezeket az eszközöket az **írásjelek** pótolják. Pl. az **idézőjel** jelölhet szó szerinti idézetet, de azt is, hogy egy kifejezés **nem szó szerint, hanem átvitt vagy ironikus értelemben** értendő (*a pesti „száműzetés”*)."
+      "def": "A **szóbeli** szöveg spontánabb, kevésbé szerkesztett, ismétlésekkel, hiányos mondatokkal, és a beszédhelyzet (nem nyelvi jelek) segíti a megértést; kifejezőeszközei a **szövegfonetikai eszközök** (hangsúly, hanglejtés, hangerő, szünet, tempó). Az **írott** szöveg tervezett, szerkesztett, javítható; ezeket az eszközöket az **írásjelek** pótolják. Pl. az **idézőjel** jelölhet szó szerinti idézetet, de azt is, hogy egy kifejezés **nem szó szerint, hanem átvitt vagy ironikus értelemben** értendő (*a pesti „száműzetés”*)."
     },
     {
       "term": "szövegköziség (intertextualitás)",
@@ -270,18 +270,11 @@
       "fix": "Tedd be a kötőszót: *ezért/tehát* → következtetés (ok elöl), *mert/ugyanis* → magyarázat (ok hátul). Ellentét: *de, azonban, viszont*; választás: *vagy*."
     },
     {
-      "mistake": "Az idézőjelet csak az idézet jelölésének tartja.",
-      "fix": "Az idézőjel jelölhet **szó szerinti idézetet**, **címet**, de azt is, hogy egy szó **nem szó szerint, átvitt vagy ironikus értelemben** értendő (*„száműzetés”*). Az érettségin a különböző funkciók megkülönböztetése pontot ér."
-    },
-    {
       "mistake": "Motivációs levélben az önéletrajzot ismétli, vagy általános frázisokat ír („jó a kommunikációs készségem”).",
       "fix": "A motivációs levél **indokol**: miért éppen ez a hely, mit tudsz nyújtani – **konkrét példákkal** (pl. egy projekt, verseny, önkéntes munka). Legfeljebb egy oldal, tárgyszerű, pozitív hangnem, a címzetthez igazítva."
     }
   ],
-  "summary": [
-    "A szóbeli szöveg kifejezőeszközei a szövegfonetikai eszközök (hangsúly, hanglejtés, hangerő, szünet, tempó), az írottban ezeket az írásjelek pótolják.",
-    "Az intertextualitás formái: idézet, vendégszöveg, utalás, parafrázis, paródia, mottó, mém; a fogalom Julia Kristeva nevéhez kötődik (1960-as évek második fele)."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -532,18 +525,6 @@
     "Az önéletrajz, a motivációs levél és a kérvény kötött szerkezetű, tárgyszerű szöveg."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Téma és cím az I. feladatlapon",
-      "text": "Visszatérő feladat: a szöveg **témája egy összetett mondatban**, illetve **3–6 szavas cím** szövegegységekhez. A cím fedje le az összes megadott bekezdést, és tartsd be a szószámot és a tulajdonnév-tilalmat."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Vissza- és előreutalás",
-      "text": "- **Visszautalás (anafora):** korábbi elemre mutat (*Kölcsey… **Ő** akkor…*).\n- **Előreutalás (katafora):** később következőre mutat (***Ezt** jegyezd meg: …*)."
-    },
     {
       "kind": "tipp",
       "step": 2,

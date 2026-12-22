@@ -76,7 +76,7 @@
       ],
       "answer": 1,
       "explain": "A tipp szerint keresd meg, hol szól ki az elbeszélő az olvasóhoz, hol kalandozik el, hol ironikus vagy együttérző – ez a legbiztosabb jel.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 2,
@@ -132,7 +132,7 @@
       ],
       "answer": 3,
       "explain": "A tót atyafiak a felvidéki szlovák hegyvidék világa (Az a fekete folt), A jó palócok a palóc vidéké (A néhai bárány, Bede Anna tartozása).",
-      "basis": "mistakes[3]"
+      "basis": "callouts[1]"
     },
     {
       "step": 5,

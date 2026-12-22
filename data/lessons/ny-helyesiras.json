@@ -272,7 +272,7 @@
       "def": "A javító a teljes írásbeli dolgozat hibáit összesíti. **Súlyos hiba** (2 vagy 3 hibapont) pl. a mássalhangzó-kapcsolódás hibás jelölése (*dühvel* a *dühhel* helyett), az *ly – j* tévesztése, az igekötős ige hibás egybe-/különírása, a felszólító mód hibás alakja (*higyjen*), a tagadószó egybeírása, a mondatkezdő nagybetű tévesztése. **Enyhe hiba** (1 hibapont) pl. közszó egybe-/különírási hibája, betűkihagyás. A **központozási hibákból** legfeljebb 4 hibapont gyűlhet. Az összesítés táblázat szerint: 0–2 hibapont még 0, 3–4 hibapont −1 vizsgapont, …, 17 vagy több −8."
     }
   ],
-  "method": "**Önellenőrzés az írásbelin – 5 perces helyesírási „átfésülés” a dolgozat végén**\n\n1. **Előre:** a 240 percből hagyj a II. feladatlap végén legalább 5–10 percet visszaolvasásra. Kétes szónál nézd meg a teremben lévő helyesírási szótárt, vagy fogalmazd át a mondatot olyan szóval, amelyben biztos vagy.\n2. **Első kör – „toldalékvadászat”:** keresd meg a **-val/-vel, -vá/-vé** ragos szavakat (*kézzel, tettel, Kiss-sel*), és a **j-vel kezdődő toldalékokat** (*látja, adja, tanítják, hagyjuk*). Ezekben a szóelemzés elvét kell követned: a tő és a toldalék betűi maradnak, a kiejtett hasonulást nem jelölöd.\n3. **Második kör – felszólító mód:** az -s, -sz, -z, -dz, -t végű igéknél ellenőrizd az alakot (*olvass, hozz, higgy, lássa, fesse, nézze*). Itt a legtöbb a súlyos hiba!\n4. **Harmadik kör – egybe vagy külön?** Igekötők (*elmegy – nem megy el – el fog menni*), tagadószó (külön), összetett szavak (*szövegértés, verselemzés* – egybe), jelzős szerkezetek (*szép vers, lírai én* – külön). Ha a szókapcsolat új, egységes fogalmat jelöl (*vasút, mélyhegedű*) → egybe.\n5. **Negyedik kör – nagybetű:** mondatkezdés, személy- és földrajzi nevek, műcím első szava (*A walesi bárdok*), az irodalomtörténeti melléknevek kisbetűje (*petőfis, adys hang*).\n6. **Ötödik kör – írásjelek:** minden *hogy, mert, ami, amely, aki, amikor, ha* elé (tagmondathatáron) vessző; idézetnél nyitó és záró idézőjel; műcímet ne tedd idézőjelbe kötelezően, de ha teszed, következetesen.\n7. **Feladatlapon:** ha a kérdés nyelvtani jelenséget kér (pl. írásban jelölt teljes hasonulás), mindig **szót** írj (pl. *dátummal*), ne magyarázatot; ügyelj arra, hogy a kimásolt szó is helyesen legyen leírva – ott is számít a helyesírás.\n8. **Javítás:** a hibás szót egy vonallal húzd át, és írd mellé a helyeset – ez a szabályos javítás, és az íráskép-pontot is védi.",
+  "method": "**Visszaolvasás az írásbelin – 5 perces helyesírási „átfésülés” a dolgozat végén**\n\n1. **Előre:** a 240 percből hagyj a II. feladatlap végén legalább 5–10 percet visszaolvasásra. Kétes szónál nézd meg a teremben lévő helyesírási szótárt, vagy fogalmazd át a mondatot olyan szóval, amelyben biztos vagy.\n2. **Első kör – „toldalékvadászat”:** keresd meg a **-val/-vel, -vá/-vé** ragos szavakat (*kézzel, tettel, Kiss-sel*), és a **j-vel kezdődő toldalékokat** (*látja, adja, tanítják, hagyjuk*). Ezekben a szóelemzés elvét kell követned: a tő és a toldalék betűi maradnak, a kiejtett hasonulást nem jelölöd.\n3. **Második kör – felszólító mód:** az -s, -sz, -z, -dz, -t végű igéknél ellenőrizd az alakot (*olvass, hozz, higgy, lássa, fesse, nézze*). Itt a legtöbb a súlyos hiba!\n4. **Harmadik kör – egybe vagy külön?** Igekötők (*elmegy – nem megy el – el fog menni*), tagadószó (külön), összetett szavak (*szövegértés, verselemzés* – egybe), jelzős szerkezetek (*szép vers, lírai én* – külön). Ha a szókapcsolat új, egységes fogalmat jelöl (*vasút, mélyhegedű*) → egybe.\n5. **Negyedik kör – nagybetű:** mondatkezdés, személy- és földrajzi nevek, műcím első szava (*A walesi bárdok*), az irodalomtörténeti melléknevek kisbetűje (*petőfis, adys hang*).\n6. **Ötödik kör – írásjelek:** minden *hogy, mert, ami, amely, aki, amikor, ha* elé (tagmondathatáron) vessző; idézetnél nyitó és záró idézőjel; műcímet ne tedd idézőjelbe kötelezően, de ha teszed, következetesen.\n7. **Feladatlapon:** ha a kérdés nyelvtani jelenséget kér (pl. írásban jelölt teljes hasonulás), mindig **szót** írj (pl. *dátummal*), ne magyarázatot; ügyelj arra, hogy a kimásolt szó is helyesen legyen leírva – ott is számít a helyesírás.\n8. **Javítás:** a hibás szót egy vonallal húzd át, és írd mellé a helyeset – ez a szabályos javítás, és az íráskép-pontot is védi.",
   "examples": [
     {
       "title": "Melyik elv érvényesül?",
@@ -291,18 +291,6 @@
     }
   ],
   "mistakes": [
-    {
-      "mistake": "*dühvel* (*dühhel* helyett), *észvel* (*ésszel* helyett), *Kisssel* (*Kiss-sel* helyett) – a -val/-vel hasonulásának elmulasztása vagy hibás jelölése.",
-      "fix": "Mássalhangzó után a *v* mindig hasonul, és a hasonult mássalhangzót kettőzve írjuk: *dühhel, ésszel*. Kettős mássalhangzóra végződő tulajdonnév után kötőjel: *Kiss-sel*. Ezek súlyos (3 hibapontos) hibák."
-    },
-    {
-      "mistake": "*higyjen* (*higgyen* helyett), *láson* (*lásson* helyett), *olvason* (*olvasson* helyett) – felszólító mód tévesztése.",
-      "fix": "Tanuld meg a mintákat: *hisz → higgy, higgyen*; *lát → lásson, lássa*; *olvas → olvass, olvasson*; *néz → nézz, nézzen*; *tesz → tegyen*. A felszólító mód hibás írása súlyos hiba."
-    },
-    {
-      "mistake": "*nemtudom, nemigaz* – a tagadószó egybeírása.",
-      "fix": "A *nem* tagadószót külön írjuk az igétől és a tagadott szótól: *nem tudom, nem igaz*. (Csak néhány szótári egybeírt szó van, pl. *nemsokára* – kétség esetén szótár!)"
-    },
     {
       "mistake": "*a petőfi versek, Petőfis hangvétel* – a tulajdonnévből képzett melléknév rossz kezdőbetűje vagy a szerkezet hibás alakja.",
       "fix": "Egyelemű tulajdonnévből képzett melléknév kisbetűs: *petőfis, adys, balatoni*. Birtokos szerkezetként: *Petőfi versei* vagy *Petőfi-versek* (tulajdonnév + köznév összetétele kötőjellel)."
@@ -537,18 +525,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Az egész dolgozat számít",
-      "text": "A helyesírást a teljes írásbelin (I. feladatlap válaszai + II. szövegalkotás) együtt értékelik, a szabályzat 12. kiadása szerint: legfeljebb **8 pont** vonható le, az íráskép miatt további legfeljebb 2. A teremben helyesírási szótár van – használd!"
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Hibapont → vizsgapont",
-      "text": "- súlyos hiba (pl. *dühvel*, *higyjen*, *nemtudom*): 2 vagy 3 hibapont;\n- 0–2 hibapont: még nincs levonás; 3–4 hibapont: −1 vizsgapont."
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Ötkörös átfésülés a végén",
@@ -558,7 +534,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "A leggyakoribb súlyos hibák",
-      "text": "*dühvel* → **dühhel**, *Kisssel* → **Kiss-sel**, *higyjen* → **higgyen**, *nemtudom* → **nem tudom**."
+      "text": "- *dühvel* → **dühhel**, *észvel* → **ésszel**: mássalhangzó után a *v* mindig hasonul, és a hasonult mássalhangzót kettőzve írjuk; kettős mássalhangzóra végződő tulajdonnév után kötőjel: *Kisssel* → **Kiss-sel**. Ezek súlyos (3 hibapontos) hibák.\n- *higyjen* → **higgyen**, *láson* → **lásson**, *olvason* → **olvasson**: a felszólító mód hibás írása súlyos hiba. Minták: *hisz → higgy, higgyen*; *lát → lásson, lássa*; *olvas → olvass, olvasson*; *néz → nézz, nézzen*; *tesz → tegyen*.\n- *nemtudom* → **nem tudom**, *nemigaz* → **nem igaz**: a *nem* tagadószót külön írjuk az igétől és a tagadott szótól (csak néhány szótári egybeírt szó van, pl. *nemsokára* – kétség esetén szótár)."
     }
   ]
 }

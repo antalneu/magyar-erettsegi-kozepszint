@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "Pénelopé az Odüsszeia szereplője, amely Homérosz eposza; a lecke ezt hozza mintának.",
-   "basis": "callouts[0]"
+   "basis": "method"
   },
   {
    "step": 0,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "Horatiusnál a carpe diem azt jelenti: élvezd a jelent, mert az idő mulandó és a jövő bizonytalan.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "A refrén a dalra, balladára jellemző, nem eposzi kellék; a másik három szerepel a kellékek között.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 5,

@@ -76,7 +76,7 @@
    ],
    "answer": 3,
    "explain": "A tipp szerint a zeneiség Verlaine Őszi chansonjához, a szinesztézia Rimbaud Magánhangzókjához, a központozás nélküli vers Apollinaire Égövéhez köthető.",
-   "basis": "callouts[2]"
+   "basis": "callouts[0]"
   },
   {
    "step": 2,
@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "explain": "Az értelmezés szerint A romlás virágai fő ellentéte a spleen (lehangoltság) és az ideál (a szépség utáni vágy).",
-   "basis": "literature.interpretation"
+   "basis": "literature.workNotes.charles-baudelaire--a-romlas-viragai"
   },
   {
    "step": 2,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "Az allegória egyértelműen megfejthető, a szimbólum jelentése nyitott, nem fordítható le egyetlen fogalomra.",
-   "basis": "mistakes[0]"
+   "basis": "callouts[1]"
   },
   {
    "step": 4,
@@ -160,7 +160,7 @@
    ],
    "answer": 2,
    "explain": "A lecke szerint ezek fordítói nagyrészt nem közkincsek: inkább foglald össze, és ha idézel, egy-két sort a fordító nevével.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 5,

@@ -34,7 +34,7 @@
    ],
    "answer": 2,
    "explain": "A ballada három műnem határán áll: az epikus elem a történet, a lírai a forma és a refrén, a drámai a párbeszéd és a sűrített konfliktus.",
-   "basis": "callouts[1]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 1,

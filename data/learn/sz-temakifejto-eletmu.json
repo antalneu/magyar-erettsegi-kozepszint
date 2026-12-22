@@ -20,7 +20,7 @@
       ],
       "answer": 2,
       "explain": "Mindkét altípusnál sokat számít a tárgyi pontosság: a korszakok sorrendje és jellege legyen helyes.",
-      "basis": "callouts[0]"
+      "basis": "method"
     },
     {
       "step": 0,
@@ -90,7 +90,7 @@
       ],
       "answer": 2,
       "explain": "A jó átvezetés lezárja az előző szakasz jellemzőjét, és megnevezi, mi változik.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 3,
@@ -132,7 +132,7 @@
       ],
       "answer": 2,
       "explain": "A kiírás különböző korszakokat kér. Idővonalat rajzolj, minden szakaszhoz rendelj egy művet, és ellenőrizd, valóban eltérő-e a szerep vagy a beszédmód.",
-      "basis": "mistakes[1]"
+      "basis": "mistakes[0]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 0,
       "explain": "Az összefoglalás szerint a verstípus-feladatban több szerző művein mutatod meg a típus közös jegyeit és egyedi változatait.",
-      "basis": "summary[1]"
+      "basis": "oneMinute[1]"
     }
   ]
 }

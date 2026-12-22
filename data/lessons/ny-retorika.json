@@ -249,10 +249,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "Az érv helyett a tételt ismétli meg más szavakkal („A szünet legyen hosszabb, mert a rövid szünet nem elég hosszú.”).",
-      "fix": "Az érv **ok, tény vagy példa**, amely új információval támasztja alá az állítást. Próba: a *mert* utáni rész mond-e valami mást, mint az állítás?"
-    },
-    {
       "mistake": "Az I. feladatlapon „két érv” helyett kétszer ugyanazt írja le, vagy saját véleményt ír a szövegbeli érv helyett.",
       "fix": "A feladat a **szövegből** kér érvet: keresd meg a szerző indoklásait (*mert, hiszen, például*), és válassz két tartalmilag különbözőt; ha kérik, jelöld, melyik szövegegységből valók."
     },
@@ -263,10 +259,6 @@
     {
       "mistake": "A cáfolat helyett személyeskedik vagy egyszerűen tagad („Ez butaság.”).",
       "fix": "A cáfolat érvel: elismeri, ami igaz belőle, majd megmutatja a gyenge pontot (*Igaz ugyan…, de…*; *Ez csak akkor lenne így, ha…*)."
-    },
-    {
-      "mistake": "A szóbelin vázlat nélkül, felolvasva vagy szerkezet nélkül felel.",
-      "fix": "Készíts kulcsszavas vázlatot, jelezd a szerkezetet (*Először…, Másodszor…, Összegezve…*), nézz a vizsgabizottságra, tarts szünetet a fő gondolatok között."
     }
   ],
   "summary": [],
@@ -505,18 +497,6 @@
     "Kerüld az érvelési hibákat: személyeskedés, szalmabáb, hamis dilemma, elhamarkodott általánosítás."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érv kiemelése a szövegből",
-      "text": "Az I. feladatlapon visszatérő feladat: a szövegből kell érveket kiemelni, saját szavaiddal. Ha kettőt kérnek, legyenek **tartalmilag különbözők**, és mindkettő a szerző indoklása legyen, ne a saját véleményed."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Beszédfajták időirány szerint",
-      "text": "- **tanácsadó** → jövő (döntésre buzdít)\n- **törvényszéki** → múlt (vádol vagy véd)\n- **bemutató, alkalmi** → jelen (ünnepel, méltat, búcsúzik)"
-    },
     {
       "kind": "tipp",
       "step": 2,

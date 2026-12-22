@@ -12,18 +12,6 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Így pontoz a javító",
-   "text": "Először azt nézi, a feladat témájáról szól-e a dolgozat – ha nem, tartalomra, szerkezetre és nyelvre is 0 pont jár. Utána mindhárom szempontnál **sávot** választ (tartalom: 30–25, 24–19, 18–13, 12–7, 6–0; szerkezet és nyelv: 5–4, 3–2, 1–0). A legfelső tartalmi sáv feltétele, hogy **minden szempontra** érdemi, kifejtett választ adj."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "ÁPM-bekezdés",
-   "text": "**Á**llítás (mit gondolsz a műről) → **P**élda (szöveghely, rövid idézet) → **M**agyarázat (mit bizonyít a példa, hogyan kapcsolódik a tézishez). Ez a tárgyalási bekezdés alapegysége."
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Biztonságos szószám: 550–750",
@@ -107,10 +95,6 @@
  ],
  "mistakes": [
   {
-   "mistake": "Kimarad a feladat egyik szempontja (legtöbbször az utolsó „Térjen ki…” rész).",
-   "fix": "Számozd meg a szempontokat a margón, a vázlatban írd mindegyik bekezdés mellé a sorszámát, és az ellenőrzéskor pipáld ki őket. A legfelső tartalmi sáv feltétele, hogy minden szempontra kitérj."
-  },
-  {
    "mistake": "Tartalommondás értelmezés helyett.",
    "fix": "Minden bekezdés első mondata állítás legyen a műről (mit jelent, mit fejez ki), ne esemény. A cselekményt csak a bizonyításhoz idézd fel."
   },
@@ -131,9 +115,7 @@
    "fix": "Értekező regiszter: „Véleményem szerint a vers nyugtalanító hatását az okozza, hogy…”. Írás után olvasd vissza a szöveget, és cseréld le a töltelékszavakat."
   }
  ],
- "summary": [
-  "Az utolsó 15–20 perc az ellenőrzésé: szempontok, szerkezet, helyesírás – ebben a sorrendben."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {

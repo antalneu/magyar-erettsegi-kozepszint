@@ -76,10 +76,6 @@
       "fix": "A Nyugat a minőség lapja volt: szimbolizmus, impresszionizmus, szecesszió, klasszicizálás, realizmus egyaránt helyet kapott benne. A közös vonás a modernség és az esztétikai igényesség."
     },
     {
-      "mistake": "Azt írni, hogy a Nyugatot Babits alapította.",
-      "fix": "Alapítói: **Ignotus, Osvát Ernő, Fenyő Miksa** (Hatvany Lajos támogatásával), 1908-ban. Babits csak 1929-től volt szerkesztő (Móriczcal), 1939-től egyedüli szerkesztő."
-    },
-    {
       "mistake": "Karinthyt pusztán „viccesnek” beállítani.",
       "fix": "Karinthy humora gondolkodó humor: a paródia (*Így írtok ti*) stíluskritika, a *Tanár úr kérem* a gyermeki lélek ábrázolása, *Az olasz fagylaltos* a háború tragikuma, az *Utazás a koponyám körül* saját agyműtétjének regénye."
     },
@@ -88,18 +84,11 @@
       "fix": "Az Anna-versekben a szerelem viszonzatlan, és idővel **emlékké, eszménnyé** válik; a téma az idő, a múlandóság és az emlékezés is (*Milyen volt…*: már az arc színére sem emlékszik, de az érzés megmaradt; *Anna örök*: az emlék mindent túlél)."
     },
     {
-      "mistake": "Az *Esti sugárkoszorú*t szimbolista versnek nevezni.",
-      "fix": "A vers az **impresszionizmus** iskolapéldája: alkony, fény–árnyék, elmosódó kontúrok, szinesztézia, hangulat. Szimbolista (rejtett, többértelmű jelképekre épülő) inkább Ady lírája."
-    },
-    {
       "mistake": "A Baumgarten-díjat a Nobel-díjhoz hasonló állami kitüntetésnek gondolni.",
       "fix": "Magánalapítványból adott irodalmi díj volt (kurátor: Babits); először 1929-ben osztották ki, az első díjazottak egyike Juhász Gyula volt."
     }
   ],
-  "summary": [
-    "A *Nyugat* 1908. január 1-jén indult (alapítók: Ignotus, Osvát Ernő, Fenyő Miksa; támogató: Hatvany Lajos), és 1941-ig, Babits haláláig jelent meg; egyetlen mércéje az irodalmi érték volt.",
-    "Tóth Árpád jelentős műfordító volt (Shelley, Keats, Poe, Wilde; *Örök virágok*, 1923); tüdőbetegségben, 42 évesen halt meg."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -243,9 +232,9 @@
     ]
   },
   "literature": {
-    "context": "A 20. század elején a magyar irodalom látványosan megújult: a nyugat-európai irányzatok (szimbolizmus, impresszionizmus, szecesszió) és gondolkodók (a Nyugat volt az első magyar lap, amely Nietzschéről és Kierkegaard-ról is értekezett) hatására új nyelv és új témák jelentek meg. Ennek központja a **Nyugat** lett (1908–1941): a lap programadó cikke Ignotus *Kelet népe* című írása volt, és egyetlen szempontot ismert, az irodalmi értéket.\n\nUgyanebben az évben Nagyváradon *A Holnap* antológia is megjelent (Ady, Juhász Gyula és mások).\n\n### A nemzedékek\n\nA lap körül kialakult **első nemzedék** (Ady, Babits, Kosztolányi, Juhász, Tóth Árpád, Karinthy, Móricz, Krúdy, Kaffka Margit) a magyar modernség klasszikusa lett; a **második** (Szabó Lőrinc, Illyés, József Attila, Márai, Németh László) és a **harmadik** (Radnóti, Weöres, Szerb Antal, Vas István) nemzedék már a két világháború közötti korszakban indult.\n\n### Szerkesztők\n\n1929-ben Ignotus visszavonult, Osvát Ernő meghalt; a lapot Babits és Móricz vette át, Móricz 1933-ban kivált, Babits 1939-től egyedül szerkesztette. A Nyugattal szemben a nemzeti-konzervatív irány állt ([[ir-herczeg]]). Lásd még: [[ir-vilag-modern]], [[ir-ady]], [[ir-babits]], [[ir-kosztolanyi]].",
+    "context": "A 20. század elején a magyar irodalom látványosan megújult: a nyugat-európai irányzatok (szimbolizmus, impresszionizmus, szecesszió) és gondolkodók (a Nyugat volt az első magyar lap, amely Nietzschéről és Kierkegaard-ról is értekezett) hatására új nyelv és új témák jelentek meg. Ennek központja a **Nyugat** lett (1908. január 1. – 1941, Babits haláláig): a lap programadó cikke Ignotus *Kelet népe* című írása volt, és egyetlen szempontot ismert, az irodalmi értéket.\n\nUgyanebben az évben Nagyváradon *A Holnap* antológia is megjelent (Ady, Juhász Gyula és mások).\n\n### A nemzedékek\n\nA lap körül kialakult **első nemzedék** (Ady, Babits, Kosztolányi, Juhász, Tóth Árpád, Karinthy, Móricz, Krúdy, Kaffka Margit) a magyar modernség klasszikusa lett; a **második** (Szabó Lőrinc, Illyés, József Attila, Márai, Németh László) és a **harmadik** (Radnóti, Weöres, Szerb Antal, Vas István) nemzedék már a két világháború közötti korszakban indult.\n\n### Szerkesztők\n\n1929-ben Ignotus visszavonult, Osvát Ernő meghalt; a lapot Babits és Móricz vette át, Móricz 1933-ban kivált, Babits 1939-től egyedül szerkesztette. A Nyugattal szemben a nemzeti-konzervatív irány állt ([[ir-herczeg]]). Lásd még: [[ir-vilag-modern]], [[ir-ady]], [[ir-babits]], [[ir-kosztolanyi]].",
     "career": "**Juhász Gyula (1883–1937)**\n- **1883. április 4.:** születik Szegeden. Piarista gimnázium Szegeden, magyar–latin szak a pesti egyetemen (1903–1906), ahol Babitscsal és Kosztolányival barátkozik.\n- Vidéki tanár: Máramarossziget, Léva, **Nagyvárad** (1908–1911; *A Holnap* alapítója; itt ismeri meg Sárvári Anna színésznőt), Szakolca, Makó (1913–1917).\n- Kötetek: *Juhász Gyula versei* (1907), *Új versek* (1914), *Késő szüret* (1918), *Nefelejcs* (1921), *Testamentom* (1925), *Hárfa* (1929), *Fiatalok, még itt vagyok!* (1935).\n- Súlyos depresszióval küzdött, többször megkísérelte az öngyilkosságot; 1917-től Szegeden élt, újságíróként is dolgozott.\n- **1929:** elsőként kapja meg a Baumgarten-díjat. Írt ajánlást József Attila *Szépség koldusa* (1922) című első kötetéhez.\n- **1937. április 6.:** meghal Szegeden.\n\n**Tóth Árpád (1886–1928)**\n- **1886. április 15.:** születik Aradon; Debrecenben nő fel. Egyetemi tanulmányait nem fejezi be; Debrecenben, majd Budapesten újságíró.\n- Kötetek: *Hajnali szerenád* (1913), *Lomha gályán* (1917), *Az öröm illan* (1922), *Lélektől lélekig* (1928); *Örök virágok* (1923, műfordítások).\n- Fordításai: Shelley (*Óda a nyugati szélhez*), Keats (*Óda egy görög vázához*), Poe (*A holló*), Wilde (*A readingi fegyház balladája*).\n- Pacifista; 1919-ben lelkesen üdvözölte a forradalmat (*Új isten*), később visszatért a rezignáció.\n- Egész életében szegénység és tüdőbetegség gyötörte; **1928. november 7-én**, 42 évesen hal meg Budapesten.\n\n**Karinthy Frigyes (1887–1938)**\n- **1887:** születik Budapesten.\n- **1912:** *Így írtok ti* (irodalmi karikatúrák), *Görbe tükör* (humoreszkek). **1916:** *Tanár úr kérem*, *Utazás Faremidóba*. **1918:** *Krisztus és Barabbás*. **1921:** *Capillária*. **1929:** *Láncszemek* (ebben fogalmazza meg először azt a gondolatot, hogy bármely két ember néhány ismeretségi lépésen keresztül összeköttetésben áll – a „hat lépés” elmélet előzménye). **1930:** *Nem mondhatom el senkinek* (versek).\n- Fordító: az ő magyarítása A. A. Milne *Micimackó*ja.\n- **1936:** agydaganattal Stockholmban Herbert Olivecrona operálja; **1937:** *Utazás a koponyám körül*.\n- **1938. augusztus 29.:** meghal Siófokon.",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A Nyugat jelentősége:** a magyar irodalom európai szintre emelése; a modern stílusirányzatok meghonosítása; új témák (városi élet, lélektan, egzisztenciális kérdések); a forma igényessége; a független, minőségelvű irodalmi élet megteremtése.\n- **Juhász Gyula:** a vidéki elszigeteltség, a magány és a melankólia költője; tájlírája (Tisza, Tápé, az Alföld) impresszionista színekkel, gyakran szonettformában; Anna-versei az emlékké nemesedő szerelem és a múlandóság versei; vallásos-népi ihletésű művei (*A tápai Krisztus*).\n- **Tóth Árpád:** a „finom szomorúság”, a rezignáció költője; impresszionista képalkotás, szinesztézia, zenei hangzás, gondosan csiszolt forma (szonett, elégia, óda); a szépség pillanatai (*Esti sugárkoszorú*) és a magány, a kozmikus elszigeteltség élménye (*Lélektől lélekig*); kései létösszegzés (*Isten oltó-kése*).\n- **Karinthy Frigyes:** a humor nála komoly műfaj – a paródia stíluskritika, a szatíra (*Faremido*, *Capillária*) társadalom- és emberkritika; a *Tanár úr kérem* a kamaszlélek ábrázolása; a novellákban (pl. *Az olasz fagylaltos*) a tragikum és az abszurd is megjelenik; az *Utazás a koponyám körül* a betegség és a tudat önmegfigyelésének regénye.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A Nyugat jelentősége:** a magyar irodalom európai szintre emelése; a modern stílusirányzatok meghonosítása; új témák (városi élet, lélektan, egzisztenciális kérdések); a forma igényessége.\n- **Juhász Gyula:** a vidéki elszigeteltség és a melankólia költője; tájlírája (Tisza, Tápé, az Alföld) gyakran szonettformában; Anna-versei a múlandóság versei is; vallásos-népi ihletésű művei (*A tápai Krisztus*).\n- **Tóth Árpád:** a „finom szomorúság” költője; zenei hangzás, gondosan csiszolt forma (szonett, elégia, óda); a szépség pillanatai (*Esti sugárkoszorú*) és a magány, a kozmikus elszigeteltség élménye (*Lélektől lélekig*).\n- **Karinthy Frigyes:** a humor nála komoly műfaj – a szatíra (*Faremido*, *Capillária*) társadalom- és emberkritika; a *Tanár úr kérem* a kamaszlélek ábrázolása; a novellákban (pl. *Az olasz fagylaltos*) a tragikum és az abszurd is megjelenik; az *Utazás a koponyám körül* a betegség és a tudat önmegfigyelésének regénye.",
     "motifs": [
       "alkony, este, éjszaka",
       "fény, sugár, koszorú",
@@ -396,18 +385,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–mű–műfaj táblázat (pl. Karinthy – *Így írtok ti* – stílusparódia), stílusirányzat felismerése versrészletből (*Esti sugárkoszorú* – impresszionizmus).\n- **Írásbeli II.:** motívumos esszé (est: *Tiszai csönd*; létösszegzés: *Isten oltó-kése*), műértelmezés (*Az olasz fagylaltos*)."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "A Nyugat adatai",
-      "text": "- Indulás: **1908. január 1.**, megszűnés: 1941 (Babits halála)\n- Alapítók: Ignotus, Osvát Ernő, Fenyő Miksa; támogató: Hatvany Lajos\n- 1929-től Babits és Móricz, 1939-től Babits egyedül"
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Idézet: Esti sugárkoszorú",
@@ -417,7 +394,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: ki alapította?",
-      "text": "A Nyugatot **nem Babits** alapította: ő csak 1929-től szerkesztette. Az *Esti sugárkoszorú* pedig **impresszionista**, nem szimbolista vers."
+      "text": "A Nyugatot **nem Babits** alapította: ő csak 1929-től szerkesztette. Az *Esti sugárkoszorú* pedig **impresszionista** (alkony, fény–árnyék, elmosódó kontúrok, szinesztézia), nem szimbolista vers; szimbolista inkább Ady lírája."
     }
   ],
   "fullTexts": [

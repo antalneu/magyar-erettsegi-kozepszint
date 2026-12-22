@@ -269,9 +269,7 @@
       "fix": "Folyamatos/nem folyamatos: **szerkezet** szerinti felosztás (bekezdések vagy táblázat, grafikon). Hagyományos/digitális: **hordozó, megjelenés** szerinti felosztás. Egy digitális cikk is lehet folyamatos, egy nyomtatott menetrend is nem folyamatos."
     }
   ],
-  "summary": [
-    "A forráskritika szempontjai: szerző, kiadó, cél, dátum, bizonyítékok, összevetés más forrásokkal; a hivatkozásban az URL mellett a megtekintés dátuma is szerepel, a plágium etikai vétség."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -503,18 +501,6 @@
     "A hivatkozásban az URL mellett a megtekintés dátuma is kell; a jó dián egy gondolat és kulcsszavak állnak."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Olvasd el a forrásadatokat",
-      "text": "Az I. feladatlapon visszatérő kérdés a szöveg végi forrásmegjelölés: milyen kiadványban jelent meg (blog, könyv, folyóirat), és hogyan illik a folyóirat profilja a témához. **Egész mondatban** válaszolj. Szóbelin a 8. témakörből pontosan 1 tétel van."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Emotikon és emoji",
-      "text": "- **emotikon** (írásjelekből: *:-)*): Scott Fahlman, 1982;\n- **emoji** (kész képi jel): Kurita Sigetaka, 1999.\nMindkettő a mimikát, a hanglejtést pótolja írásban."
-    },
     {
       "kind": "tipp",
       "step": 2,

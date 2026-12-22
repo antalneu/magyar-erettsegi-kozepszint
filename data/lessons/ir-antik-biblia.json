@@ -55,7 +55,7 @@
       "def": "A **parafrázis** egy ismert mű újraírása, átdolgozása (pl. zsoltárparafrázis, bibliai történet modern feldolgozása). Az **utalás (allúzió)** egy szó, név, kép, amely felidézi a forrást (pl. egy versben a „Golgota” vagy „Odüsszeusz” név). A felismerés kulcs az értelmezéshez: Babits *Jónás könyve* a prófétai történet parafrázisa, s így saját költői felelősségéről beszél."
     }
   ],
-  "method": "**Így dolgozz antik vagy bibliai anyaggal:**\n\n1. **Azonosítsd a forrást.** Görög mitológia, homéroszi eposz, római költő, Ószövetség vagy Újszövetség? Írd fel a szereplőt és a művet (pl. Pénelopé → *Odüsszeia* → Homérosz → eposz).\n2. **Idézd fel a történet lényegét saját szavaiddal** – csak azt, ami az értelmezéshez kell (ki, mit tesz, mi a következmény).\n3. **Nevezd meg a műfajt és a formai jegyeket.** Eposz → eposzi kellékek, hexameter; óda → emelkedett hang; példázat → elvont erkölcsi tanulság. Verstan: [[ir-poetika]].\n4. **Határozd meg a hőstípust vagy a motívumot.** Melyik ősképet testesíti meg a szereplő (vándor, lázadó, szenvedő igaz, megtérő bűnös)? Milyen toposz jelenik meg (út, alászállás, kert, sziget)?\n5. **Keresd meg a továbbélést.** Melyik magyar mű dolgozza fel vagy idézi? (Zrínyi eposza Vergilius és Homérosz nyomán, Babits *Jónás könyve*, Madách *Az ember tragédiája* bibliai színei, Kölcsey *Vanitatum vanitas*a a Prédikátor könyve nyomán.)\n6. **Értelmezd a változást.** Ugyanaz a motívum mást jelent a forrásban és a későbbi műben: Odüsszeusz hazatérése diadal, a modern hős „hazatérése” sokszor kudarc vagy belső utazás. Ez a változás az esszé legértékesebb része.\n\n**Motívumos esszében** (pl. „az út / a hazatérés / az alászállás”) érdemes egy antik vagy bibliai előképpel kezdeni, majd két-három különböző korszakból választott művel bemutatni a motívum átalakulását. Lásd: [[sz-temakifejto-motivum]].\n\n**Feladatlapon:** a bibliai történeteknél mindig ellenőrizd, melyik szövetséghez tartoznak – ez a hibajavító feladatok kedvenc csapdája.",
+  "method": "**Így dolgozz antik vagy bibliai anyaggal:**\n\n1. **Azonosítsd a forrást.** Görög mitológia, homéroszi eposz, római költő, Ószövetség vagy Újszövetség? Írd fel a szereplőt és a művet (pl. Pénelopé → *Odüsszeia* → Homérosz → eposz).\n2. **Idézd fel a történet lényegét saját szavaiddal** – csak azt, ami az értelmezéshez kell (ki, mit tesz, mi a következmény).\n3. **Nevezd meg a műfajt és a formai jegyeket.** Eposz → eposzi kellékek, hexameter; óda → emelkedett hang; példázat → elvont erkölcsi tanulság. Verstan: [[ir-poetika]].\n4. **Határozd meg a hőstípust vagy a motívumot.** Melyik ősképet testesíti meg a szereplő (vándor, lázadó, szenvedő igaz, megtérő bűnös)? Milyen toposz jelenik meg (út, alászállás, kert, sziget)?\n5. **Keresd meg a továbbélést.** Melyik magyar mű dolgozza fel vagy idézi? (Zrínyi eposza Vergilius és Homérosz nyomán, Babits *Jónás könyve*, Madách *Az ember tragédiája* bibliai színei, Kölcsey *Vanitatum vanitas*a a Prédikátor könyve nyomán.)\n6. **Értelmezd a változást.** Ugyanaz a motívum mást jelent a forrásban és a későbbi műben: Odüsszeusz hazatérése diadal, a modern hős „hazatérése” sokszor kudarc vagy belső utazás. Ez a változás az esszé legértékesebb része.\n\n**Motívumos esszében** (pl. „az út / a hazatérés / az alászállás”) érdemes egy antik vagy bibliai előképpel kezdeni, majd két-három különböző korszakból választott művel bemutatni a motívum átalakulását. Lásd: [[sz-temakifejto-motivum]].",
   "examples": [
     {
       "title": "1. Az Odüsszeia szerkezete és hőse",
@@ -75,12 +75,8 @@
   ],
   "mistakes": [
     {
-      "mistake": "Jónás történetét újszövetséginek, a tékozló fiú példázatát ószövetséginek mondja.",
-      "fix": "**Jónás könyve** az Ószövetség prófétai könyvei közé tartozik; **a tékozló fiú** Jézus példázata Lukács evangéliumában (Újszövetség). Babits *Jónás könyve* tehát ószövetségi történet parafrázisa."
-    },
-    {
       "mistake": "Az *Odüsszeiát* és az *Iliászt* összekeveri (pl. Akhilleusz haragját az Odüsszeia témájának mondja).",
-      "fix": "**Iliász:** Trója ostroma, Akhilleusz haragja, Hektór halála. **Odüsszeia:** Odüsszeusz tízéves hazatérése Ithakára, Pénelopé hűsége. Mindkettő 24 ének, hexameter."
+      "fix": "**Iliász:** Trója ostroma, Akhilleusz haragja, Hektór halála. **Odüsszeia:** Odüsszeusz tízéves hazatérése Ithakára, Pénelopé hűsége."
     },
     {
       "mistake": "Vergiliust görög, Homéroszt római szerzőnek nevezi, vagy az *Aeneis*t Homérosznak tulajdonítja.",
@@ -95,10 +91,7 @@
       "fix": "Eposzi kellékek: invokáció, propozíció, in medias res, enumeráció, állandó jelző, eposzi hasonlat, csodás elemek. A csattanó az epigrammára, a refrén a dalra, balladára jellemző."
     }
   ],
-  "summary": [
-    "A bibliai műfajok közül az irodalomban különösen fontos a zsoltár, a bölcsességirodalom, a prófétai könyv, az evangélium, a példázat és az apokalipszis.",
-    "A magyar irodalom folyamatosan újraírja ezeket az előképeket – Zrínyitől és Janus Pannoniustól Babits *Jónás könyvé*ig."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -418,18 +411,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szereplő → mű → szerző → műfaj (pl. Pénelopé → *Odüsszeia* → Homérosz → eposz); eposzi kellékek; bibliai történet besorolása (Ó- vagy Újszövetség).\n- **Írásbeli II.:** motívumos esszében antik vagy bibliai előkép (út, hazatérés, alászállás).\n- **Szóbeli:** világirodalmi tétel egy-két mű alapján."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Az eposzi kellékek",
-      "text": "Invokáció, propozíció, in medias res, enumeráció, állandó jelző (epitheton ornans), eposzi hasonlat, csodás elemek. Minta: Homérosz, a rómaiaknál Vergilius *Aeneis*e."
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Idézet: a Prédikátor könyve",
@@ -439,7 +420,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: melyik szövetség?",
-      "text": "**Jónás könyve** ószövetségi prófétai könyv; **a tékozló fiú** Jézus példázata Lukács evangéliumában, tehát újszövetségi."
+      "text": "**Jónás könyve** ószövetségi prófétai könyv (Babits *Jónás könyve* tehát ószövetségi történet parafrázisa); **a tékozló fiú** Jézus példázata Lukács evangéliumában, tehát újszövetségi."
     }
   ]
 }

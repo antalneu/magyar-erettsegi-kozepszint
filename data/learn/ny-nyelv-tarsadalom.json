@@ -34,7 +34,7 @@
    ],
    "answer": 0,
    "explain": "Az érettségi tipp szerint a felelet akkor jó, ha a fogalmakat a melléklet példáin mutatod be.",
-   "basis": "callouts[0]"
+   "basis": "overview.examUse"
   },
   {
    "step": 1,
@@ -132,7 +132,7 @@
    ],
    "answer": 1,
    "explain": "Az argó eredetileg a peremcsoportok titkosító nyelve, a szleng tágabb, főként fiatalok expresszív nyelve; sok argószó átkerült a szlengbe.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "A lecke szerint a kétnyelvűség két nyelv mindennapi, váltakozó használatának képessége, a tudás szintjétől függetlenül.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 0,
    "explain": "Az összefoglalás szerint ezek a változatok főként szókincsükben térnek el; nyelvtanuk a köznyelvé.",
-   "basis": "summary[5]"
+   "basis": "mistakes[1]"
   }
  ]
 }

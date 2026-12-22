@@ -90,7 +90,7 @@
       ],
       "answer": 0,
       "explain": "A tipp szerint a tétel négy lépése: pálya (tanító, újságíró, Eger), Egri csillagok, egy második mű, végül összegzés.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 3,

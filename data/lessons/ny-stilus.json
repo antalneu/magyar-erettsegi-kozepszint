@@ -257,14 +257,6 @@
       "fix": "Próba: **van-e összefüggés** a jelentések között? A *fej* (testrész – a szög feje) összefügg → többjelentésű. A *vár* (ige – főnév) nem függ össze → homonima. Homonimánál gyakran más a szófaj is."
     },
     {
-      "mistake": "Szinonimakérésnél olyan szót ad, amely önmagában rokon értelmű, de az adott mondatba nem illik (pl. a hozzávetőlegességet kifejező *vagy* helyett *avagy, illetve*).",
-      "fix": "Mindig a **szövegkörnyezetben** élő jelentéshez keress szinonimát, és **próbáld ki a cserét** a mondatban. A *„vagy háromszáz”* = *körülbelül/mintegy háromszáz*."
-    },
-    {
-      "mistake": "Az interjút automatikusan a társalgási stílusrétegbe sorolja, mert párbeszéd.",
-      "fix": "A sajtóban megjelent interjú **publicisztikai** műfaj és stílusréteg; a társalgási stílus a spontán, magánéleti beszélgetés stílusa. Az ismeretterjesztő témájú interjú is publicisztikai."
-    },
-    {
       "mistake": "A stílusréteg jellemzőinél általános, a szövegre nem illeszkedő tulajdonságokat sorol, vagy csak egy szót ír („szakszavak”) példa nélkül.",
       "fix": "A feladat **„a szöveg alapján”** kéri a jellemzőket: írd mellé a szövegbeli példát (*szakszó: paradigmaváltás*; *ok–okozati viszony: …mert…*). Így biztosan megkapod a pontot."
     },
@@ -529,28 +521,16 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Stílusréteg + két jellemző",
-      "text": "Szinte minden évben kérdés a szövegértési részben: melyik stílusrétegbe tartozik a szöveg, és mi két jellemzője. A jellemző mellé mindig írj **szövegbeli példát** (pl. *szakszó: „paradigmaváltás”*) – így biztos a pont."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Többjelentésű vagy homonima?",
-      "text": "- Összefüggnek a jelentések (*fej*: testrész – a szög feje) → **többjelentésű**.\n- Nem függnek össze (*vár*: ige – főnév) → **homonima**, gyakran más szófajú."
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Próbáld ki a cserét",
-      "text": "Rokon értelmű szót mindig a szövegkörnyezetben élő jelentéshez keress, és olvasd fel a mondatot a cserével: *„vagy háromszáz”* = *mintegy háromszáz*, nem *avagy*."
+      "text": "Rokon értelmű szót mindig a szövegkörnyezetben élő jelentéshez keress, és olvasd fel a mondatot a cserével: *„vagy háromszáz”* = *mintegy háromszáz*, nem *avagy* vagy *illetve*."
     },
     {
       "kind": "hiba",
       "step": 4,
       "title": "Az interjú nem társalgási",
-      "text": "A sajtóban megjelent interjú **publicisztikai** stílusréteg, akkor is, ha párbeszéd, és akkor is, ha a témája tudományos."
+      "text": "A sajtóban megjelent interjú **publicisztikai** stílusréteg, akkor is, ha párbeszéd, és akkor is, ha a témája tudományos. A társalgási a spontán, magánéleti beszélgetés stílusa."
     }
   ]
 }

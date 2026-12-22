@@ -247,10 +247,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "A nyelvjárást „helytelen”, „parasztos” vagy „romlott” beszédnek nevezi.",
-      "fix": "A nyelvjárás szabályos, rendszerszerű nyelvváltozat, a köznyelvvel egyenrangú. A kérdés nem az, hogy „helyes-e”, hanem hogy **illik-e a helyzethez**."
-    },
-    {
       "mistake": "A szlenget és az argót azonosnak tekinti.",
       "fix": "Az argó eredetileg a társadalom peremén élő csoportok titkosító nyelve; a szleng tágabb, főként fiatalok laza, expresszív csoportnyelve. Sok argószó (*lóvé, zsaru*) átkerült a szlengbe – de a két fogalom nem ugyanaz."
     },
@@ -260,7 +256,7 @@
     },
     {
       "mistake": "A köznyelvet és az irodalmi nyelvet összemossa, vagy a köznyelvet csak írott formának tekinti.",
-      "fix": "A köznyelvnek van **beszélt** és **írott** formája; az írott, igényes változat az irodalmi nyelv. A regionális köznyelv a köznyelv tájanként színezett ejtésű változata."
+      "fix": "A köznyelvnek van **beszélt** és **írott** formája; az írott, igényes változat az irodalmi nyelv."
     },
     {
       "mistake": "A kétnyelvűséget csak a két nyelv anyanyelvi szintű, tökéletes tudásaként értelmezi.",
@@ -532,18 +528,6 @@
     "==A nyelvjárás nem hibás nyelv: mindig azt kérdezd, illik-e a változat a helyzethez.=="
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "A mellékletből dolgozz",
-      "text": "A szóbeli tétellap gyakran rövid szöveget, táblázatot vagy térképet ad: a felelet akkor jó, ha a fogalmakat **a melléklet példáin** mutatod be. Az I. feladatlapon a szleng, tájszó, szakszó felismerése és a köznyelvi átfogalmazás erre a tudásra épül."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Adatok, amiket kérdezhetnek",
-      "text": "- **13** elismert nemzetiség – 2011. évi CLXXIX. törvény;\n- **Magyar Nyelvőr**: Szarvas Gábor indította, **1872**;\n- a magyar nyelvterületen **tíz** nyelvjárási régió különíthető el."
-    },
     {
       "kind": "tipp",
       "step": 2,

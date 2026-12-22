@@ -79,10 +79,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "A szimbólumot a metaforával vagy az allegóriával azonosítod.",
-      "fix": "A metafora két dolog azonosítása, az allegória egyértelműen megfejthető, végigvitt kép. A szimbólum jelentése nyitott, többértelmű, nem fordítható le egyetlen fogalomra."
-    },
-    {
       "mistake": "A szimbolizmust és az impresszionizmust élesen szembeállítod, vagy összekevered az avantgárddal.",
       "fix": "A szimbolizmus és az impresszionizmus a 19. század második felében gyakran együtt jelenik meg (Verlaine). Az avantgárd későbbi (kb. 1905–1930), és épp a hagyományos költői eszközöket tagadja."
     },
@@ -97,17 +93,9 @@
     {
       "mistake": "Nem közkincs fordításból hosszan idézel, vagy az idézetet a szerzőnek tulajdonítod fordító nélkül.",
       "fix": "Kafka, Orwell, Camus magyar fordítói nagyrészt nem közkincsek: inkább saját szavaiddal foglald össze a cselekményt. Ha idézel, legfeljebb egy-két sort, a fordító nevével."
-    },
-    {
-      "mistake": "A korstílust a mű elemzése nélkül, puszta felsorolásként mutatod be.",
-      "fix": "Minden jegyet köss egy konkrét műhöz: pl. szinesztézia – Rimbaud: Magánhangzók; szabadvers és központozás hiánya – Apollinaire: Égöv (Zone)."
     }
   ],
-  "summary": [
-    "Verlaine impresszionista-szimbolista lírája (Őszi chanson, 1866) hangulatot és zenét teremt; Rimbaud (A részeg hajó, 1871) a lázadó, látnok költő típusa.",
-    "A kifejezésmód változása: a realista ábrázolástól az utalásos, jelképes, majd a formabontó, végül a példázatszerű, abszurd ábrázolás felé.",
-    "Világirodalmi műnél mindig fordítást olvasunk: a fordító neve és jogállása (közkincs-e) idézéskor számít."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -251,7 +239,7 @@
     ]
   },
   "literature": {
-    "context": "**A modernség kezdetei (19. század közepe).** A nagyvárosok, az iparosodás és a polgári életforma megerősödése mellett a művészek egy része elidegenedettnek érezte magát. Charles Baudelaire A romlás virágai (1857) című kötete a nagyvárosi lét szépségét és borzalmát, a bűnt, az unalmat (spleen) és az ideál utáni vágyat egyszerre mutatta meg; a kötet miatt a költőt és kiadóját közerkölcs megsértése miatt elítélték, hat verset ki kellett hagyni. Baudelaire alkotta meg a „modernité” fogalmát.\n\n**Szimbolizmus és impresszionizmus (1860–1890-es évek).** Paul Verlaine és Arthur Rimbaud – egy ideig barátok, kapcsolatuk 1873-ban Brüsszelben botrányba fulladt, Verlaine rálőtt Rimbaud-ra – a vers zeneiségét, a hangulatot és a látomást helyezték előtérbe. Verlaine Az elátkozott költők (1884) című könyve tette ismertté a lázadó, meg nem értett költő típusát. A századfordulón a német nyelvű lírában Rainer Maria Rilke tárgyversei (Új versek, 1907–1908) új utat nyitottak.\n\n**Avantgárd (kb. 1905–1930).** Az első világháború előtti és alatti évtizedek radikális irányzatai kiáltványokban léptek fel: Marinetti futurista kiáltványa 1909-ben (francia nyelven a Le Figaróban) jelent meg; a dada 1916-ban Zürichben, a Cabaret Voltaire-ben született (Hugo Ball, Tristan Tzara); André Breton 1924-ben írta meg a szürrealizmus kiáltványát. Az expresszionizmus főként német nyelvterületen bontakozott ki. Guillaume Apollinaire költészete hidat képez a szimbolizmus és az avantgárd között.\n\n**A 20. század.** A világháborúk, a diktatúrák és a tömegtársadalom tapasztalata a prózában az elidegenedés (Kafka), az abszurd (Camus) és a totalitárius hatalom (Orwell) ábrázolását hozta. A prózában a hagyományos, mindentudó elbeszélés mellett megjelennek a példázatszerű, képtelen helyzetekre épülő, belső nézőpontú történetek.",
+    "context": "**A modernség kezdetei (19. század közepe).** A nagyvárosok, az iparosodás és a polgári életforma megerősödése mellett a művészek egy része elidegenedettnek érezte magát. Charles Baudelaire A romlás virágai (1857) című kötete a nagyvárosi lét szépségét és borzalmát, a bűnt, az unalmat (spleen) és az ideál utáni vágyat egyszerre mutatta meg; a kötet miatt a költőt és kiadóját közerkölcs megsértése miatt elítélték, hat verset ki kellett hagyni. Baudelaire alkotta meg a „modernité” fogalmát.\n\n**Szimbolizmus és impresszionizmus (1860–1890-es évek).** Paul Verlaine és Arthur Rimbaud – egy ideig barátok, kapcsolatuk 1873-ban Brüsszelben botrányba fulladt, Verlaine rálőtt Rimbaud-ra – a vers zeneiségét, a hangulatot és a látomást helyezték előtérbe: Verlaine *Őszi chanson*ja (1866) hangulatot és zenét teremt, Rimbaud (*A részeg hajó*, 1871) a lázadó, látnok költő típusa. Verlaine Az elátkozott költők (1884) című könyve tette ismertté a lázadó, meg nem értett költő típusát. A századfordulón a német nyelvű lírában Rainer Maria Rilke tárgyversei (Új versek, 1907–1908) új utat nyitottak.\n\n**Avantgárd (kb. 1905–1930).** Az első világháború előtti és alatti évtizedek radikális irányzatai kiáltványokban léptek fel: Marinetti futurista kiáltványa 1909-ben (francia nyelven a Le Figaróban) jelent meg; a dada 1916-ban Zürichben, a Cabaret Voltaire-ben született (Hugo Ball, Tristan Tzara); André Breton 1924-ben írta meg a szürrealizmus kiáltványát. Az expresszionizmus főként német nyelvterületen bontakozott ki. Guillaume Apollinaire költészete hidat képez a szimbolizmus és az avantgárd között.\n\n**A 20. század.** A világháborúk, a diktatúrák és a tömegtársadalom tapasztalata a prózában az elidegenedés (Kafka), az abszurd (Camus) és a totalitárius hatalom (Orwell) ábrázolását hozta. A prózában a hagyományos, mindentudó elbeszélés mellett megjelennek a példázatszerű, képtelen helyzetekre épülő, belső nézőpontú történetek.",
     "workNotes": {
       "charles-baudelaire--a-romlas-viragai": "A kötet címe is ellentétre épül: a romlásból, a bűnből és a szenvedésből születő szépség. Fő ellentéte a *spleen* (lehangoltság, unalom, lelki bénultság) és az *ideál* (a szépség, a tisztaság utáni vágy). A Correspondances (Kapcsolatok) a szimbolizmus programverse: a természet jelek erdeje, az illatok, színek és hangok egymásnak felelnek (szinesztézia). Az albatrosz a költő-sors jelképe: az égben fenséges madár a földön, a hajósok között esetlen és nevetséges. Magyarul a Nyugat nemzedéke (köztük Babits Mihály, aki több tucat Baudelaire-verset fordított) tette ismertté.",
       "paul-verlaine--oszi-chanson": "Néhány szótagos sorok, gazdag hangzás, hangulatfestés: az ősz, a hegedűszó, a széltől sodort falevél a céltalanul sodródó, emlékező lélek jelképe. A vers a zenei hatásra épül – ezt Verlaine később programversben is megfogalmazta: az *Art poétique* (írta 1872–1874, kötetben a *Jadis et naguère*, 1884) első sora szerint „De la musique avant toute chose” – zene mindenekelőtt.",
@@ -425,28 +413,16 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** korstílusok jegyeinek felismerése (pl. a szimbolizmus jegyei közül a téves kiválasztása; romantika–szimbolizmus–impresszionizmus besorolás).\n- **Írásbeli II.:** esszében világirodalmi mű is lehet érv (elidegenedés, magány, döntés).\n- **Szóbeli:** a modernség és a 20. század választható korszak."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Jegyezd meg: évszámok",
-      "text": "- Baudelaire: *A romlás virágai* – 1857\n- futurista kiáltvány (Marinetti) – 1909\n- dada (Zürich, Cabaret Voltaire) – 1916\n- szürrealista kiáltvány (Breton) – 1924"
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Tipp: jegy + mű",
-      "text": "Minden korstílusjegyhez köss egy konkrét művet: szinesztézia – Rimbaud: *Magánhangzók*; zeneiség – Verlaine: *Őszi chanson*; központozás nélküli vers – Apollinaire: *Égöv*."
+      "text": "Minden korstílusjegyhez köss egy konkrét művet: szinesztézia – Rimbaud: *Magánhangzók*; zeneiség – Verlaine: *Őszi chanson*; központozás nélküli vers – Apollinaire: *Égöv* (*Zone*)."
     },
     {
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: szimbólum = metafora?",
-      "text": "A metafora két dolog azonosítása, az allegória egyértelműen megfejthető. A **szimbólum** jelentése nyitott, többértelmű, nem fordítható le egyetlen fogalomra."
+      "text": "A metafora két dolog azonosítása, az allegória egyértelműen megfejthető, végigvitt kép. A **szimbólum** jelentése nyitott, többértelmű, nem fordítható le egyetlen fogalomra."
     }
   ]
 }

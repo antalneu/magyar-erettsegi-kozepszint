@@ -84,10 +84,6 @@
       "fix": "A vers lényege a fordulat: a polgári jólét mögött ott a hiány, az égi „otthon” elvesztése."
     },
     {
-      "mistake": "A *Halotti beszéd* (Kosztolányi, 1933) és a *Halotti beszéd és könyörgés* (12. század vége) összekeverése.",
-      "fix": "Kosztolányi verse tudatosan idézi a középkori szövegemléket, de mondanivalója modern: az egyszeri, megismételhetetlen ember halálát siratja."
-    },
-    {
       "mistake": "Kosztolányit „könnyed, felszínes” költőnek beállítani a játékosság miatt.",
       "fix": "Játékosság és halálfélelem nála összetartozik: a nyelvi játék a mulandósággal szembeni szépség-teremtés."
     },
@@ -96,10 +92,7 @@
       "fix": "Esti Kornél Kosztolányi kitalált alteregója, hasonmása – az író szabadabb, kalandosabb énje."
     }
   ],
-  "summary": [
-    "Művészetfelfogását gyakran a *homo aestheticus* fogalmával jellemzik; Ady-ellenes cikke (*Az írástudatlanok árulása*, 1929) heves vitát váltott ki.",
-    "Utolsó éveit rák (szájüregi-gégedaganat) árnyékolta be; a szenvedés közepette írta legnagyobb verseit."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -243,9 +236,9 @@
     ]
   },
   "literature": {
-    "context": "Kosztolányi a **Nyugat első nemzedékének** tagja (Ady, Babits, Juhász Gyula, Tóth Árpád); a lap 1908-as indulásától publikált benne. A századelőn a **szecesszió**, az **impresszionizmus** és a **szimbolizmus** hatott rá; a l'art pour l'art (a művészet önmagáért) eszményéhez közel állt. Az **első világháború** és az 1918–19-es forradalmak, majd a Horthy-korszak kezdete adja az *Édes Anna* történelmi hátterét. A két világháború között Kosztolányi a Pesti Hírlap munkatársa (1929-től) és a Magyar PEN Club első elnöke volt. Prózájában a **lélektani realizmus** és Freud lélekelemzésének hatása is érződik. Lásd: [[ir-nyugat]], [[ir-proza-20]].",
+    "context": "Kosztolányi a **Nyugat első nemzedékének** tagja (Ady, Babits, Juhász Gyula, Tóth Árpád); a lap 1908-as indulásától publikált benne. A századelőn a **szecesszió**, az **impresszionizmus** és a **szimbolizmus** hatott rá; a l'art pour l'art (a művészet önmagáért) eszményéhez közel állt. Az **első világháború** és az 1918–19-es forradalmak, majd a Horthy-korszak kezdete adja az *Édes Anna* történelmi hátterét. Prózájában a **lélektani realizmus** és Freud lélekelemzésének hatása is érződik. Lásd: [[ir-nyugat]], [[ir-proza-20]].",
     "career": "- **1885. március 29.:** születik Szabadkán (ma Szerbia), gimnáziumi tanár apa fiaként.\n- Budapesten bölcsészhallgató; itt barátkozik össze Babits Mihállyal és Juhász Gyulával.\n- **1906-tól újságíró** (*Budapesti Napló*), haláláig dolgozik a sajtóban.\n- **1907:** első kötete, *Négy fal között*; **1910:** *A szegény kisgyermek panaszai* – az áttörés.\n- **1908-tól** a *Nyugat* munkatársa.\n- **1913:** házasság Harmos Ilona színésznővel.\n- **1916:** *Mák*; **1920:** *Kenyér és bor* (benne: *Boldog, szomorú dal*); **1924:** *A bús férfi panaszai*; **1928:** *Meztelenül* (szabadversek).\n- **Regények:** *Nero, a véres költő* (1922), *Pacsirta* (1924), *Aranysárkány* (1925), *Édes Anna* (1926). Novellák: *Esti Kornél* (1933/1934).\n- **1929:** *Az írástudatlanok árulása. Különvélemény Ady Endréről* (A Toll) – nagy vihart kavaró Ady-bírálat; a Pesti Hírlap munkatársa lesz.\n- A **Magyar PEN Club** első elnöke.\n- **1930-as évek:** rákbetegség (szájüregi daganat), sok műtét, stockholmi sugárkezelés; ekkor írja kései nagy verseit (*Hajnali részegség*, *Halotti beszéd*). **1935:** összegyűjtött versei, benne a *Számadás* ciklus.\n- **1936. november 3.:** meghal Budapesten.\n- **Műfordításai:** Shakespeare (*Romeo és Júlia*, *Téli rege*), Rilke, Oscar Wilde versei, *Modern költők* antológia (1914).",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Élet és halál:** Kosztolányi központi témája; a halál tudata teszi az életet értékessé és csodálatossá (*Hajnali részegség*, *Halotti beszéd*).\n- **Az ember egyszerisége:** minden ember megismételhetetlen „egyedüli példány”; a részvét és az együttérzés ebből fakad.\n- **Kettősség, ellentétek:** boldog–szomorú, játék–halál, felszín–mélység; a hangnem gyakran ironikus, de a mélyben tragikus.\n- **Nézőpont és szerep:** gyermeki maszk (*A szegény kisgyermek panaszai*), alteregó (Esti Kornél), polgári álarc – a személyiség sokrétűsége.\n- **Lélektan és társadalom:** az *Édes Anna* az úr–cseléd viszonyt és a lélek mélyén lappangó indulatokat egyszerre ábrázolja; a *Pacsirta* a családi élethazugságot, a csúnya, magányos lány tragédiáját.\n- **Nyelv és forma:** bravúros rímek, zeneiség, a hétköznapi beszéd és a költői nyelv keveredése; a kései versekben hosszú, beszélgető mondatok, a középső korszakban szabadvers.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Élet és halál:** Kosztolányi központi témája; a halál tudata teszi az életet értékessé.\n- **Az ember egyszerisége:** minden ember megismételhetetlen „egyedüli példány”; a részvét és az együttérzés ebből fakad.\n- **Kettősség, ellentétek:** boldog–szomorú, játék–halál, felszín–mélység; a hangnem gyakran ironikus, de a mélyben tragikus.\n- **Nézőpont és szerep:** a gyermeki maszk és az alteregó mellett a polgári álarc – a személyiség sokrétűsége.\n- **Lélektan és társadalom:** az *Édes Anna* a lélek mellett az úr–cseléd viszonyt is ábrázolja; a *Pacsirta* a családi élethazugságot, a csúnya, magányos lány tragédiáját.\n- **Nyelv és forma:** bravúros rímek, zeneiség, a hétköznapi beszéd és a költői nyelv keveredése; a kései versekben hosszú, beszélgető mondatok, a középső korszakban szabadvers.",
     "motifs": [
       "gyermekkor, emlékezés",
       "halál, temetés",
@@ -367,18 +360,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–műfaj párosítás (*Édes Anna* – regény), versrészlet stíluseszközei, igaz–hamis állítások (a *Hetedik ecloga* Radnótié!).\n- **Írásbeli II.:** vers- vagy *Édes Anna*-értelmezés, motívumos esszé (éjszaka, ősz, halál).\n- **Szóbeli:** életmű-tétel memoriterrel."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Kulcsadatok",
-      "text": "- 1885, Szabadka – 1936, Budapest\n- 1908-tól a *Nyugat* munkatársa\n- 1910: *A szegény kisgyermek panaszai*\n- 1926: *Édes Anna* (lélektani regény)"
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Memoriter: Boldog, szomorú dal",
@@ -388,7 +369,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: két Halotti beszéd",
-      "text": "Kosztolányi *Halotti beszéd* című verse tudatosan idézi a 12. század végi *Halotti beszéd és könyörgés*t, de modern mű: az egyszeri, megismételhetetlen ember halálát siratja."
+      "text": "Kosztolányi *Halotti beszéd* című verse (1933) tudatosan idézi a 12. század végi *Halotti beszéd és könyörgés*t, de modern mű: az egyszeri, megismételhetetlen ember halálát siratja."
     }
   ],
   "fullTexts": [

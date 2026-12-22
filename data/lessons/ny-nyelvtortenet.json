@@ -250,10 +250,6 @@
       "fix": "A rokonság bizonyítéka a **szabályos hangmegfelelés** az alapszókincsben és a **nyelvtani egyezések**. Ráadásul a finn távolabbi rokon; a legközelebbiek a manysi (vogul) és a hanti (osztják)."
     },
     {
-      "mistake": "A Tihanyi alapítólevelet „első magyar nyelvű szövegünknek” nevezni.",
-      "fix": "Latin nyelvű oklevél magyar **szórványokkal** (1055). Az első összefüggő magyar szöveg a **Halotti beszéd és könyörgés** (1192–1195), az első vers az **Ómagyar Mária-siralom**."
-    },
-    {
       "mistake": "A jövevényszót és az idegen szót összemosni.",
       "fix": "A **jövevényszó** régen jött, beilleszkedett a magyar hangrendszerbe, ma nem érezzük idegennek (*iskola, király*). Az **idegen szó** ma is idegenszerű, gyakran idegen írással (*show, identitás*)."
     },
@@ -266,9 +262,7 @@
       "fix": "Rögzítsd párban: **Tihanyi alapítólevél – 1055 – szórvány; Halotti beszéd – 1192–1195 – első szövegemlék; Ómagyar Mária-siralom – kb. 1300 (13. század vége) – első vers.**"
     }
   ],
-  "summary": [
-    "A rokonság bizonyítéka a szabályos hangmegfelelés és a nyelvtani egyezés; úttörő munkák: Sajnovics János (1770) és Gyarmathi Sámuel (1799)."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -539,18 +533,6 @@
     "A nyelvújítás új szavakkal a tudomány és az irodalom nyelvévé tette a magyart."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Szóbeli tétel és szómagyarázat",
-      "text": "A szóbelin 2–4 nyelvtörténeti tétel lehet (rokonság, korszakok és nyelvemlékek, szókészlet, nyelvújítás), mindig a kapott szövegből kiindulva. Az írásbelin idegen szavak jelentését kell a szövegkörnyezetből megadnod."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Három nyelvemlék, három évszám",
-      "text": "- **Tihanyi alapítólevél** – 1055 – szórványok\n- **Halotti beszéd és könyörgés** – 1192–1195 – első összefüggő szöveg\n- **Ómagyar Mária-siralom** – kb. 1300 – első vers"
-    },
     {
       "kind": "tipp",
       "step": 2,

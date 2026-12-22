@@ -20,7 +20,7 @@
       ],
       "answer": 2,
       "explain": "A lecke szerint a jellemző mellé mindig szövegbeli példát kell írni, így biztos a pont. Az általános vagy példa nélküli válasz kockázatos.",
-      "basis": "callouts[0]"
+      "basis": "mistakes[1]"
     },
     {
       "step": 0,
@@ -118,7 +118,7 @@
       ],
       "answer": 1,
       "explain": "A lecke szerint a bizalmas stílusárnyalat, vagyis hangulati minőség. A stílusrétegek: társalgási, tudományos, hivatalos, publicisztikai, szépirodalmi.",
-      "basis": "mistakes[4]"
+      "basis": "mistakes[2]"
     },
     {
       "step": 4,
@@ -132,7 +132,7 @@
       ],
       "answer": 2,
       "explain": "A helység települést jelent, ezért a falura helyes. A teremre helyiség, a most még jelentésre egyelőre, az erőfeszítésre fáradság kellene.",
-      "basis": "mistakes[5]"
+      "basis": "mistakes[3]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 0,
       "explain": "A homonimák külön címszót és indexszámot kapnak (vár¹, vár²). Egy címszó alatti számozott jelentés a többjelentésű szóra jellemző.",
-      "basis": "summary[5], concepts[7]"
+      "basis": "concepts[7]"
     }
   ]
 }

@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "Fél pont nincs, és az üresen hagyott kérdés biztosan 0 pont. A tartalmában egyező, saját megfogalmazású válasz is pontot ér.",
-   "basis": "callouts[0]"
+   "basis": "method"
   },
   {
    "step": 0,
@@ -132,7 +132,7 @@
    ],
    "answer": 3,
    "explain": "Ez az állítás megismétlése, nem indoklás. Nevezd meg a konkrét okot vagy adatot a szövegből, és kapcsold össze az állítással.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 5,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "A válaszok helyesírását is javítják, és a hibák beszámítanak az egész írásbelire vonatkozó −8 pontos levonásba.",
-   "basis": "summary[7]"
+   "basis": "overview.examUse"
   }
  ]
 }

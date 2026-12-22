@@ -76,10 +76,6 @@
       "fix": "Radnóti **1944 novemberében**, az erőltetett menet során, **Abda** határában lőtték agyon társaival együtt; a tömegsírt 1946-ban tárták fel, ekkor került elő a **bori notesz**."
     },
     {
-      "mistake": "Az eclogát szerelmes versnek vagy dalnak nevezni.",
-      "fix": "Az **ecloga** antik eredetű **pásztori költemény** (Vergilius), gyakran párbeszédes, hexameteres. Radnóti a műfaj idilli világát fordítja szembe a háborúval."
-    },
-    {
       "mistake": "Az *Egy mondat a zsarnokságról* keletkezését 1956-ra tenni.",
       "fix": "Illyés **1950-ben** írta, de csak **1956. november 2-án**, a forradalom napjaiban jelenhetett meg; utána évtizedekig nem közölhették újra."
     },
@@ -90,16 +86,9 @@
     {
       "mistake": "Szabó Lőrincet a Nyugat első nemzedékébe sorolni.",
       "fix": "Szabó Lőrinc (1900–1957) a **második nemzedék** tagja; Babits pártfogoltjaként indult, de hamar önálló, tárgyias-gondolati utat választott."
-    },
-    {
-      "mistake": "A razglednicát versformának tekinteni.",
-      "fix": "A **razglednica** szerb szó, jelentése „képeslap”: Radnóti négy rövid versének címe, nem kötött versforma. A műfajjelölés ironikus: a képeslap általában üdvözlet, itt a halál híradása."
     }
   ],
-  "summary": [
-    "A *Nem tudhatom…* (1944) a haza személyes, emlékekből épülő fogalmát állítja szembe a háború pusztító, felülnézeti szemléletével.",
-    "Közös bennük: a két világháború közötti és háborús magyar valóság erkölcsi kérdéseire (szabadság, közösség, emberi méltóság) keresnek választ."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -245,7 +234,7 @@
   "literature": {
     "context": "A három költő a **Nyugat második nemzedékéhez** tartozik: a két világháború között, Babits szerkesztői korszakában bontakozott ki pályájuk. A korszak hátterét a **Horthy-korszak** adja (Trianon utáni válság, a parasztság nyomora, a gazdasági világválság), majd a **zsidótörvények** (1938-tól), a **munkaszolgálat** és a **második világháború**. A korszak lírájában az első nemzedék díszítő, szecessziós nyelve helyett tárgyiasabb, gondolatibb beszédmód erősödik meg (**újklasszicizmus**, **tárgyias líra**). A népi írók mozgalma a társadalmi igazságtalanságokat tárta fel. 1945 után a kommunista diktatúra egyes szerzőket elhallgattatott (Szabó Lőrinc), másokat kényszerpályára állított. Lásd: [[ir-nyugat]], [[ir-jozsef-attila]], [[ir-masodik-felszazad]].",
     "career": "**Szabó Lőrinc (1900–1957)**\n- **1900. március 31.:** születik Miskolcon. Budapesten egyetemista, itt barátkozik meg Babitscsal, aki pártfogolja; első versei a *Nyugat*ban jelennek meg.\n- Kötetek: *Föld, Erdő, Isten* (1922), *Kalibán* (1923), *A Sátán műremekei* (1926), **Te meg a világ** (1932), *Különbéke* (1936), *Harc az ünnepért* (1938), **Tücsökzene** (1947), **A huszonhatodik év** (1957; 120 szonett Korzáti Erzsébet emlékére).\n- Kiváló műfordító (Shakespeare, Baudelaire – utóbbit Babitscsal és Tóth Árpáddal; *Örök barátaink*, 1941). Háromszor kapott Baumgarten-díjat (1932, 1937, 1943).\n- 1945 után kiszorult az irodalmi életből; sokáig csak fordításai jelenhettek meg. **1957. október 3.:** meghal Budapesten.\n\n**Illyés Gyula (1902–1983)**\n- **1902. november 2.:** születik Felsőrácegrespusztán (Tolna megye), uradalmi cselédek között.\n- A *Nyugat* munkatársa, Babits barátja; Babits halála után a lapot – a *Nyugat* név használatának tilalma miatt – *Magyar Csillag* címmel folytatta.\n- Főbb művei: *Nehéz föld* (1928), **Puszták népe** (1936), *Petőfi* (1936), *Fáklyaláng* (dráma, 1953), *Ebéd a kastélyban* (1962), *Kháron ladikján* (1969), *Hajszálgyökerek* (1971).\n- **Egy mondat a zsarnokságról:** írta 1950-ben, megjelent 1956. november 2-án. **1983. április 15.:** meghal Budapesten.\n\n**Radnóti Miklós (1909–1944)**\n- **1909. május 5.:** születik Budapesten, Glatter Miklós néven.\n- Kötetek: *Pogány köszöntő* (1930), *Újhold* (1935), *Járkálj csak, halálraítélt!* (1936), *Meredek út* (1938), *Tajtékos ég* (1946, posztumusz).\n- **1935:** házasság Gyarmati Fannival (a „hitves”-versek címzettje). **1943:** feleségével katolikus hitre tér.\n- Munkaszolgálat: 1940, 1942–43, majd **1944 májusától** – a szerbiai Borba viszik; itt születnek a *Hetedik* és *Nyolcadik ecloga*, a *Levél a hitveshez*, az *Erőltetett menet*.\n- **1944. szeptember 17.:** a tábort kiürítik, erőltetett menet Magyarország felé. **1944 novemberében** Abda határában társaival együtt agyonlövik. **1946:** a tömegsír exhumálása, előkerül a **bori notesz**.",
-    "interpretation": "**Szabó Lőrinc:**\n- **Én és világ:** a *Te meg a világ* korszakának versei az egyén szabadságát a társadalmi és a magánéleti kötöttségekkel szemben próbálják megvédeni; a válasz gyakran kiábrándult, ironikus. A szerelmi versek (pl. a sokat idézett *Semmiért egészen*) a társtól is teljes önfeladást követelnek – a vers ezt a zsarnoki igényt is leleplezi.\n- **Emlékezés és számvetés:** a *Tücsökzene* az életutat versek láncolatában idézi fel; a *Mozart hallgatása közben* létösszegző vers, a zene az időn felülemelkedés élménye.\n- **Gyermekversek:** a Lóci- és Klári-versek a gyermeki látásmódot emelik a költészetbe.\n\n**Illyés Gyula:**\n- **Népi elkötelezettség:** a *Puszták népe* belülről, tárgyilagosan, mégis megrendítően mutatja be a pusztai cselédség zárt világát.\n- **Zsarnokság:** az *Egy mondat a zsarnokságról* egyetlen hosszú, felsorolásokra épülő mondat, amely azt mutatja meg, hogy a zsarnokság mindenhol jelen van – a magánélet legbensőbb zugaiban is, végül a beszélőben magában. A forma (a mondat soha nem ér véget) maga is a kilátástalanság jelképe.\n- **Bartók** (1956): a disszonáns zene a szenvedés kimondásának joga – művészet és igazság kapcsolata.\n\n**Radnóti Miklós:**\n- **Klasszicizálás mint erkölcs:** az antik formák (ecloga, hexameter) a kultúra őrzését jelentik a barbársággal szemben.\n- **Tanúságtétel:** a dátumok, helyszínek a versek részei; a költő tudatosan dokumentálja a pusztulást.\n- **Szerelem és hűség:** a hitves alakja a túlélés értelme (*Levél a hitveshez*, *Hetedik ecloga*, *Tétova óda* – 1943).\n- **Haza:** a *Nem tudhatom…* a haza személyes, élményalapú fogalmát fogalmazza meg a kirekesztéssel szemben.",
+    "interpretation": "**Szabó Lőrinc:**\n- **Én és világ:** a *Te meg a világ* korszakában az én védelmére adott válasz gyakran kiábrándult, ironikus. A szerelmi versek (pl. a sokat idézett *Semmiért egészen*) a társtól is teljes önfeladást követelnek – a vers ezt a zsarnoki igényt is leleplezi.\n- **Emlékezés és számvetés:** a *Tücsökzene* az életutat versek láncolatában idézi fel; a *Mozart hallgatása közben* versben a zene az időn felülemelkedés élménye.\n- **Gyermekversek:** a Lóci- és Klári-versek a gyermeki látásmódot emelik a költészetbe.\n\n**Illyés Gyula:**\n- **Népi elkötelezettség:** a *Puszták népe* belülről, tárgyilagosan, mégis megrendítően mutatja be a pusztai cselédség zárt világát.\n- **Zsarnokság:** az *Egy mondat a zsarnokságról* egyetlen hosszú, felsorolásokra épülő mondat, amely azt mutatja meg, hogy a zsarnokság mindenhol jelen van – a magánélet legbensőbb zugaiban is, végül a beszélőben magában. A forma (a mondat soha nem ér véget) maga is a kilátástalanság jelképe.\n- **Bartók** (1956): a disszonáns zene a szenvedés kimondásának joga – művészet és igazság kapcsolata.\n\n**Radnóti Miklós:**\n- **Klasszicizálás mint erkölcs:** az antik formák a kultúra őrzését jelentik a barbársággal szemben.\n- **Tanúságtétel:** a dátumok, helyszínek a versek részei; a költő tudatosan dokumentálja a pusztulást.\n- **Szerelem és hűség:** a hitves alakja a túlélés értelme (*Levél a hitveshez*, *Hetedik ecloga*, *Tétova óda* – 1943).\n- **Haza:** a *Nem tudhatom…* a haza személyes, élményalapú fogalmát fogalmazza meg a kirekesztéssel szemben.",
     "motifs": [
       "haza, otthon",
       "hitves, szerelem",
@@ -387,18 +376,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–műfaj–keletkezés táblázat (pl. *Hetedik ecloga*), műfajfelismerés: ecloga, razglednica, óda.\n- **Írásbeli II.:** este/éjszaka-motívum (*Hetedik ecloga*), létösszegző vers (*Mozart hallgatása közben*).\n- **Szóbeli:** Radnóti-memoriter, pl. a *Nem tudhatom…* eleje."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Radnóti utolsó éve",
-      "text": "- 1944. május: munkaszolgálat, Bor (Lager Heidenau – *Hetedik ecloga*, július)\n- 1944. szeptember 17.: a tábor kiürítése, erőltetett menet\n- 1944. november: Abda – agyonlövik\n- 1946: exhumálás, előkerül a **bori notesz**"
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Memoriter: Nem tudhatom…",
@@ -408,7 +385,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: műfajnevek",
-      "text": "Az **ecloga** antik pásztori költemény (Vergilius nyomán, hexameterben), nem szerelmes dal. A **razglednica** szerb szó (képeslap): Radnóti négy versének címe, nem versforma."
+      "text": "Az **ecloga** antik pásztori költemény (Vergilius nyomán, gyakran párbeszédes, hexameterben), nem szerelmes dal; Radnóti a műfaj idilli világát fordítja szembe a háborúval. A **razglednica** szerb szó (képeslap): Radnóti négy versének címe, nem versforma. A cím ironikus: a képeslap általában üdvözlet, itt a halál híradása."
     }
   ],
   "fullTexts": [

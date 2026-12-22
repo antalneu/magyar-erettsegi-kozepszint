@@ -34,7 +34,7 @@
    ],
    "answer": 2,
    "explain": "Az érettségi tipp szerint egy rovatba egyetlen szót írj, csak a megadott szövegrészből, pontosan kimásolva.",
-   "basis": "callouts[0]"
+   "basis": "overview.examUse"
   },
   {
    "step": 1,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "A lecke szerint teljes hasonulásnál a hang a meglévő másikhoz igazodik (kézzel), összeolvadásnál új hang keletkezik (látja).",
-   "basis": "mistakes[3]"
+   "basis": "callouts[1]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 3,
    "explain": "Az összefoglalás szerint a szóelemző elv miatt a legtöbb hangtörvény jelöletlen, csak néhány eset látszik írásban.",
-   "basis": "summary[5]"
+   "basis": "oneMinute[4]"
   }
  ]
 }

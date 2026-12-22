@@ -53,7 +53,7 @@
       "def": "Visszatérő sor vagy sorpár; Arany balladáiban a lelki állapot vagy a sors változását jelzi (pl. az *Ágnes asszony* könyörgő refrénje)."
     }
   ],
-  "method": "**Így dolgozz egy Arany-művel:**\n\n1. **Helyezd el a pályán.** Négy nagy szakasz: *szalontai korszak* (1840-es évek: *Az elveszett alkotmány*, *Toldi*), *a bukás utáni válság és Nagykőrös* (1850–1860: lírai önvizsgálat, első balladák), *a pesti évek* (1860–1877: szerkesztő, akadémiai hivatal, fordítás, *Buda halála*), *Őszikék* (1877-től: kései líra és balladák).\n2. **Balladánál** írd fel a cselekményt időrendben, és jelöld, mit hagy ki az elbeszélő (balladai homály). Melyik szakasz a bűn, melyik a bűnhődés?\n3. **Keresd a szerkezeti elvet:** egyszólamú vagy többszólamú? Keretes? Körkörös (vissza a kezdő képhez)? Párhuzamok, fokozás?\n4. **Figyeld a refrént:** változik-e? Mit árul el a szereplő tudatáról?\n5. **Lírai verseknél** keresd az énképet: alázat, kétség, lemondás, a költői hivatás kérdése, a nemzet sorsa a bukás után.\n6. **Nyelv és forma:** Arany a magyar nyelv legnagyobb mestere; figyeld a tájnyelvi, archaikus szavakat, a felező tizenkettest (*Toldi*), a balladák skót eredetű versformáit.\n7. **Kapcsold a korhoz:** 1849 utáni önkényuralom, cenzúra – sok vers áttételesen beszél a jelenről.\n\n**Szóbeli tételnél:** pályakép röviden → a tétel témája → 2 mű részletesen (cselekmény, szerkezet, értelmezés) → memoriter → kitekintés. Lásd: [[sz-szobeli]].\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Toldi* – az Előhang és az első ének eleje.\n- *A walesi bárdok* – első 4–5 versszak.\n- *Családi kör* – első két versszak.\n- *Ágnes asszony* – első két versszak a refrénnel.\n\n> Edward király, angol király\n> Léptet fakó lován:\n> Hadd látom, úgymond, mennyit ér\n> A velszi tartomány.\n— Arany János: A walesi bárdok (1857)",
+  "method": "**Így dolgozz egy Arany-művel:**\n\n1. **Helyezd el a pályán.** Négy nagy szakasz: *szalontai korszak* (1840-es évek: *Az elveszett alkotmány*, *Toldi*), *a bukás utáni válság és Nagykőrös* (1850–1860: lírai önvizsgálat, első balladák), *a pesti évek* (1860–1877: szerkesztő, akadémiai hivatal, fordítás, *Buda halála*), *Őszikék* (1877-től: kései líra és balladák).\n2. **Balladánál** írd fel a cselekményt időrendben, és jelöld, mit hagy ki az elbeszélő (balladai homály). Melyik szakasz a bűn, melyik a bűnhődés?\n3. **Keresd a szerkezeti elvet:** egyszólamú vagy többszólamú? Keretes? Körkörös (vissza a kezdő képhez)? Párhuzamok, fokozás?\n4. **Figyeld a refrént:** változik-e? Mit árul el a szereplő tudatáról?\n5. **Lírai verseknél** keresd az énképet: alázat, kétség, lemondás, a költői hivatás kérdése, a nemzet sorsa a bukás után.\n6. **Nyelv és forma:** Arany a magyar nyelv legnagyobb mestere; figyeld a tájnyelvi, archaikus szavakat, a felező tizenkettest (*Toldi*), a balladák skót eredetű versformáit.\n7. **Kapcsold a korhoz:** 1849 utáni önkényuralom, cenzúra – sok vers áttételesen beszél a jelenről.\n\n**Szóbeli tételnél** a felelet felépítése: [[sz-szobeli]]; Arany-tételben 2 mű részletesen (cselekmény, szerkezet, értelmezés) és memoriter.\n\n**Memoriter-javaslat (közkincs szöveg; a teljes szöveget a szöveggyűjteményből tanuld):**\n\n- *Toldi* – az Előhang és az első ének eleje.\n- *A walesi bárdok* – első 4–5 versszak.\n- *Családi kör* – első két versszak.\n- *Ágnes asszony* – első két versszak a refrénnel.",
   "examples": [
     {
       "title": "1. Ballada-elemzés lépésről lépésre: Ágnes asszony",
@@ -81,10 +81,6 @@
       "fix": "Toldi Miklós Nagy Lajos király korában (14. század) élt nemesifjú; a forrás Ilosvai Selymes Péter 16. századi históriás éneke. Arany a népies hőst a nemesi származású, de paraszti munkát végző Toldiban teremti meg."
     },
     {
-      "mistake": "Az Őszikéket Arany fiatalkori ciklusának hinni, mert „ősz” = szeptember.",
-      "fix": "Az Őszikék a pálya **őszén**, 1877-től született kései versek. A cím az életkorra, a kései alkotókorszakra utal."
-    },
-    {
       "mistake": "A ballada műfaját csak epikai műfajként kezelni.",
       "fix": "A ballada **három műnem határán** áll: epikus (történet), lírai (versforma, refrén, hangulat), drámai (párbeszédek, sűrített konfliktus)."
     },
@@ -93,9 +89,7 @@
       "fix": "A meghitt esti életkép mögött ott van a szabadságharc emléke (a vándor alakja, a háború utáni idő); az idill a nehéz kor menedéke, ezért nem teljesen felhőtlen."
     }
   ],
-  "summary": [
-    "Arany epikájában és balladáiban a sűrítés, a kihagyás, a párbeszéd és a refrén drámai erejű; a magyar nyelv szókincsének kivételes gazdagsága jellemzi."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -238,7 +232,7 @@
   },
   "literature": {
     "context": "Arany pályája a **reformkor** népiességétől a **kiegyezés** utáni évtizedekig ível. Az 1840-es években a népiesség programja – a népköltészet és a nép mint irodalmi érték – Petőfivel közös ügye ([[ir-petofi]]). Az 1849-es bukás után az **önkényuralom** idején a cenzúra miatt sok költő áttételesen (történelmi témán, mondán keresztül) szólt a jelenről: ez magyarázza a nagykőrösi történelmi balladák jelentőségét.\n\nAz 1860-as évektől Pesten Arany az irodalmi élet középpontja: szerkesztő, a Kisfaludy Társaság igazgatója, az Akadémia tisztségviselője. A korszak európai irodalmában a romantika után a **realizmus** erősödött ([[ir-realizmus]]); Arany kései lírája a lélektani mélység és a személyes hang felé fordul. Korszakháttér: [[ir-romantika]].",
-    "career": "- **1817. március 2.:** születik Nagyszalontán, szegény református családban.\n- **1833:** a debreceni református kollégium diákja; 1834-ben Kisújszálláson segédtanító. **1836:** rövid ideig vándorszínész.\n- **1839:** Nagyszalontán aljegyző, később másodjegyző. **1840:** feleségül veszi Ercsey Juliannát (gyermekeik: Juliska és László).\n- **1846:** *Az elveszett alkotmány* elnyeri a Kisfaludy Társaság díját. **1847:** a *Toldi* is díjat nyer, és megjelenik; kezdődik barátsága **Petőfivel**.\n- **1848–49:** a szabadságharc idején nemzetőr, majd a debreceni kormány belügyminisztériumában fogalmazó.\n- **1850–1851:** lírai válság (*Letészem a lantot*, 1850); rövid ideig nevelő a Tisza családnál Geszten.\n- **1851 októberétől 1860-ig:** tanár a nagykőrösi református gimnáziumban; balladák, a nagyrészt még 1847–48-ban írt *Toldi estéje* befejezése és kiadása (1854), kisebb költemények kötete (1856). **1858:** az Akadémia tagja.\n- **1860:** Pestre költözik, a Kisfaludy Társaság igazgatója; *Szépirodalmi Figyelő* (1860–62), majd *Koszorú* (1863–65) szerkesztője. **1864:** *Buda halála*; Shakespeare-fordítások (*Szentivánéji álom*, *Hamlet*, *János király*).\n- **1865:** lánya, Juliska halála – hosszú hallgatás a lírában. Az Akadémia titkára, majd főtitkára (az 1870-es évek végéig).\n- **1877 nyarától:** az Őszikék versei, főként a Margitszigeten. **1879:** *Toldi szerelme*; **1880:** Arisztophanész-fordítások.\n- **1882. október 22.:** meghal Budapesten, egy héttel a Petőfi-szobor avatása után.",
+    "career": "- **1817. március 2.:** születik Nagyszalontán, szegény református családban.\n- **1833:** a debreceni református kollégium diákja; 1834-ben Kisújszálláson segédtanító. **1836:** rövid ideig vándorszínész.\n- **1839:** Nagyszalontán aljegyző, később másodjegyző. **1840:** feleségül veszi Ercsey Juliannát (gyermekeik: Juliska és László).\n- **1846:** *Az elveszett alkotmány* elnyeri a Kisfaludy Társaság díját. **1847:** a *Toldi* is díjat nyer, és megjelenik; kezdődik barátsága **Petőfivel**.\n- **1848–49:** a szabadságharc idején nemzetőr, majd a debreceni kormány belügyminisztériumában fogalmazó.\n- **1850–1851:** lírai válság (*Letészem a lantot*, 1850); rövid ideig nevelő a Tisza családnál Geszten.\n- **1851 októberétől 1860-ig:** tanár a nagykőrösi református gimnáziumban; balladák, a nagyrészt még 1847–48-ban írt *Toldi estéje* befejezése és kiadása (1854), kisebb költemények kötete (1856). **1858:** az Akadémia tagja.\n- **1860:** Pestre költözik, a Kisfaludy Társaság igazgatója; *Szépirodalmi Figyelő* (1860–62), majd *Koszorú* (1863–65) szerkesztője. **1864:** *Buda halála*; Shakespeare-fordítások (*Szentivánéji álom*, *Hamlet*, *János király*).\n- **1865:** lánya, Juliska halála – hosszú hallgatás a lírában. Az Akadémia titkára, majd főtitkára (az 1870-es évek végéig).\n- **1877 nyarától:** az Őszikék versei. **1879:** *Toldi szerelme*; **1880:** Arisztophanész-fordítások.\n- **1882. október 22.:** meghal Budapesten, egy héttel a Petőfi-szobor avatása után.",
     "interpretation": "**Fő értelmezési szempontok:**\n\n- **Népies epika – a *Toldi*:** a testi erő és a lelki nemesség egysége; a megalázott, jogtalanul hátrányba került hős igazságot nyer. A nemzeti hős népies alakban jelenik meg (paraszti munka, anyához való kötődés).\n- **Válság és önvizsgálat:** 1849 után a költő hivatásának értelme kérdőjeleződik meg (*Letészem a lantot*): Petőfi elvesztése, az ifjúság és a közösségi lelkesedés vége.\n- **Balladák – bűn és bűnhődés:** az erkölcsi világrend Aranynál a lélekben érvényesül; a bűnös nem kerülheti el a lelkiismeret ítéletét (*Ágnes asszony*, *A walesi bárdok* zsarnoka, *A hamis tanú*).\n- **Hűség és helytállás:** a legyőzöttek emlékének őrzése (*Szondi két apródja*, 1856), a zsarnok dicsőítésének megtagadása (*A walesi bárdok*).\n- **Idill és történelem:** a családi otthon a megmaradás helye (*Családi kör*), de az idillbe betör a történelem.\n- **Kései líra – Őszikék:** a független, magának író költő; számvetés (*Epilógus*), az öregség, a természet és az emlékezés témái (pl. *A tölgyek alatt*), második balladakorszak (*Tengeri-hántás*, *Vörös Rébék*, *Híd-avatás*, *A hamis tanú*).\n- **Nyelv és forma:** páratlan szókincs, tájnyelvi és archaikus elemek, felező tizenkettes, skót balladák formái, mesteri rímtechnika.",
     "motifs": [
       "bűn és lelkiismeret",
@@ -380,18 +374,6 @@
     "Az Őszikék (1877-től) a kései, összegző líra és a második balladakorszak."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–mű–műfaj párosítás, balladák felismerése, ballada-fogalmak (balladai homály, sűrítés, párbeszédesség).\n- **Írásbeli II.:** Arany-mű gyakran jön műértelmezésre (2025. október: *A hamis tanú*, 2026. május: *A tölgyek alatt*)."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Jegyezd meg: a ballada",
-      "text": "A ballada **három műnem határán** áll: epikus (történet), lírai (forma, refrén) és drámai (párbeszéd, sűrített konfliktus). Típusai Aranynál: **történelmi** (*A walesi bárdok*, *Szondi két apródja*) és **lélektani** (*Ágnes asszony*, *Tengeri-hántás*)."
-    },
     {
       "kind": "memoriter",
       "step": 2,

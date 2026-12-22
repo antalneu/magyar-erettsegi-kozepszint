@@ -72,10 +72,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "Romantikus drámáról azt írni, hogy betartja a hármas egységet.",
-      "fix": "A hármas egység (hely, idő, cselekmény egysége) **klasszicista** követelmény; a romantika (és már Shakespeare) felrúgja. Hugo *Hernani*jének 1830-as bemutatója körüli botrány éppen e szabályok megsértése miatt tört ki."
-    },
-    {
       "mistake": "A romantikát csak „érzelmes, szerelmes” irodalomnak tekinteni.",
       "fix": "A romantika egész világlátás: egyéniségkultusz, történelmi és nemzeti érdeklődés, szabadságeszme, népköltészet, természetfölötti, irónia és világfájdalom is."
     },
@@ -92,11 +88,7 @@
       "fix": "**Verses regény** (1825–1832 között folytatásokban, teljes kiadása 1833), 14 soros Anyegin-strófákban."
     }
   ],
-  "summary": [
-    "Felfedezi a középkort, a nemzeti múltat és a népköltészetet; szorosan összefonódik a nemzeti mozgalmakkal.",
-    "Kiemelkedő művek: Byron: *Childe Harold zarándokútja* (1812–1818), Puskin: *Anyegin* (1825–1833), Victor Hugo: *A párizsi Notre-Dame* (1831), *A nyomorultak* (1862).",
-    "Az 1840-es években a népies romantika (Petőfi, Arany) bontakozik ki; a romantika nyomai a szabadságharc után is élnek (Jókai)."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -237,8 +229,8 @@
     ]
   },
   "literature": {
-    "context": "**Történelmi háttér:** a francia forradalom (1789) és a napóleoni háborúk után a felvilágosodás észbe vetett hite megrendült; a forradalmi remények kiábrándulásba fordultak. Ugyanakkor felerősödtek a **nemzeti és szabadságmozgalmak** (pl. a görög szabadságharc, amelyben Byron is részt vett), és az ipari forradalom átalakította a társadalmat.\n\n**Az európai romantika kibontakozása:**\n\n- **Németország:** a *Sturm und Drang* (Goethe *Werther*e, 1774), majd a jénai romantikusok (Schlegel testvérek, Novalis, Tieck), később Heine; a Grimm testvérek mesegyűjteménye (1812).\n- **Anglia:** Wordsworth és Coleridge *Lírai balladák* (1798) kötete gyakran a romantika kezdőpontja; Byron, Shelley, Keats; Walter Scott történelmi regényei (*Waverley*, 1814).\n- **Franciaország:** Victor Hugo *Cromwell*-előszava (1827) és *Hernani*ja (1830) a romantika győzelmét hozta; *A párizsi Notre-Dame* (1831).\n- **Oroszország:** Puskin (*Anyegin*), Lermontov.\n- **Amerika:** Edgar Allan Poe rémtörténetei és balladisztikus költészete.\n\n**A magyar romantika (reformkor):** a nyelvújítás és a klasszicizmus (Kazinczy, Berzsenyi; [[ir-berzsenyi-kolcsey]]) után az 1820-as években indul. Kisfaludy Károly *Aurora* című almanachja (1821 ősze, 1822-es évszámmal) köré gyűlt a fiatal nemzedék (Vörösmarty, Bajza, Toldy).\n\n**Fontos dátumok:**\n\n- Katona József *Bánk bán*ja megjelenik (1821, sokáig visszhang nélkül; [[ir-drama-magyar]])\n- Kölcsey *Himnusz* (1823), Vörösmarty *Zalán futása* (1825), *Csongor és Tünde* (1831)\n- Jósika Miklós *Abafi* (1836) – a magyar történelmi regény fordulópontja\n- a **Kisfaludy Társaság** (1836), Vörösmarty *Szózat* (1836), az *Athenaeum* folyóirat (1837–1843)\n- az 1840-es években Eötvös József regényei (*A falu jegyzője*, 1845), a **népies romantika** (Petőfi, Arany *Toldi*ja, 1846, megjelent 1847) és az 1848-as forradalom zárják a korszakot.",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Egyén és világ:** a romantikus hős vagy lírai én konfliktusban áll a világgal – lázad (byroni hős), menekül (elvágyódás, egzotikum), vagy tehetetlenül vergődik (fölösleges ember).\n- **Eszmény és valóság:** a romantikus mű a tökéletesség (szerelem, szabadság, nemzet) után vágyik, és megmutatja a valóság elégtelenségét.\n- **Irónia:** a romantikus irónia az alkotó fölénye saját műve fölött – kiszólások, a fikció leleplezése (Puskin elbeszélője, Byron *Don Juan*ja).\n- **Történelem és nemzet:** a múlt felidézése a jelen nemzeti céljait szolgálja (Scott, Hugo, Vörösmarty, Jókai).\n- **Nép és népköltészet:** a népi kultúra mint a nemzet „eredeti” hangja; balladák, mesék (Grimm, Petőfi, Arany).",
+    "context": "**Történelmi háttér:** a francia forradalom (1789) és a napóleoni háborúk után a felvilágosodás észbe vetett hite megrendült; a forradalmi remények kiábrándulásba fordultak. Ugyanakkor felerősödtek a **nemzeti és szabadságmozgalmak** (pl. a görög szabadságharc, amelyben Byron is részt vett), és az ipari forradalom átalakította a társadalmat.\n\n**Az európai romantika kibontakozása:**\n\n- **Németország:** a *Sturm und Drang* (Goethe *Werther*e, 1774), majd a jénai romantikusok (Schlegel testvérek, Novalis, Tieck), később Heine; a Grimm testvérek mesegyűjteménye (1812).\n- **Anglia:** Wordsworth és Coleridge *Lírai balladák* (1798) kötete gyakran a romantika kezdőpontja; Byron (*Childe Harold zarándokútja*, 1812–1818), Shelley, Keats; Walter Scott történelmi regényei (*Waverley*, 1814).\n- **Franciaország:** Victor Hugo *Cromwell*-előszava (1827) és *Hernani*ja (1830) a romantika győzelmét hozta; *A párizsi Notre-Dame* (1831).\n- **Oroszország:** Puskin (*Anyegin*), Lermontov.\n- **Amerika:** Edgar Allan Poe rémtörténetei és balladisztikus költészete.\n\n**A magyar romantika (reformkor):** a nyelvújítás és a klasszicizmus (Kazinczy, Berzsenyi; [[ir-berzsenyi-kolcsey]]) után az 1820-as években indul. Kisfaludy Károly *Aurora* című almanachja (1821 ősze, 1822-es évszámmal) köré gyűlt a fiatal nemzedék (Vörösmarty, Bajza, Toldy).\n\n**Fontos dátumok:**\n\n- Katona József *Bánk bán*ja megjelenik (1821, sokáig visszhang nélkül; [[ir-drama-magyar]])\n- Kölcsey *Himnusz* (1823), Vörösmarty *Zalán futása* (1825), *Csongor és Tünde* (1831)\n- Jósika Miklós *Abafi* (1836) – a magyar történelmi regény fordulópontja\n- a **Kisfaludy Társaság** (1836), Vörösmarty *Szózat* (1836), az *Athenaeum* folyóirat (1837–1843)\n- az 1840-es években Eötvös József regényei (*A falu jegyzője*, 1845), a **népies romantika** (Petőfi, Arany *Toldi*ja, 1846, megjelent 1847) és az 1848-as forradalom zárják a korszakot.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Egyén és világ:** a romantikus hős vagy lírai én konfliktusban áll a világgal – lázad, menekül (egzotikum), vagy tehetetlenül vergődik.\n- **Eszmény és valóság:** a romantikus mű a tökéletesség (szerelem, szabadság, nemzet) után vágyik, és megmutatja a valóság elégtelenségét.\n- **Irónia:** a romantikus irónia az alkotó fölénye saját műve fölött – kiszólások, a fikció leleplezése (Byron *Don Juan*ja).\n- **Történelem és nemzet:** a múlt felidézése a jelen nemzeti céljait szolgálja (Scott, Hugo, Vörösmarty, Jókai).\n- **Nép és népköltészet:** a népi kultúra mint a nemzet „eredeti” hangja (Petőfi, Arany).",
     "workNotes": {
       "george-gordon-byron--childe-harold": "Versben írt lírai útirajz; a kiábrándult, világfájdalmas ifjú Európát járja – a byroni hős mintája. Byron 1824-ben a görög szabadságharc támogatójaként halt meg Missolonghiban.",
       "alekszandr-puskin--anyegin": "Verses regény; Anyegin, Tatjána, Lenszkij, Olga; a levél, a párbaj, a késői elutasítás; a fölösleges ember első nagy alakja.",
@@ -390,22 +382,10 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** jellemzők szétválogatása korstílusok szerint, a hibás állítás kiszűrése, korstílus–mű párosítás.\n- **Írásbeli II. és szóbeli:** a romantikus jegyek keretet adnak Vörösmarty, Petőfi, Arany és Jókai műveinek értelmezéséhez."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "A magyar romantika évszámai",
-      "text": "- 1821 ősze: *Aurora* (1822-es évszámmal)\n- 1823: *Himnusz*; 1825: *Zalán futása*\n- 1836: Kisfaludy Társaság, *Szózat*\n- 1848: forradalom"
-    },
-    {
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: hármas egység",
-      "text": "A hármas egység (hely, idő, cselekmény) **klasszicista** követelmény; a romantikus dráma éppen felrúgja."
+      "text": "A hármas egység (hely, idő, cselekmény) **klasszicista** követelmény; a romantikus dráma (és már Shakespeare) éppen felrúgja. Hugo *Hernani*jének 1830-as bemutatója körüli botrány e szabályok megsértése miatt tört ki."
     },
     {
       "kind": "tipp",

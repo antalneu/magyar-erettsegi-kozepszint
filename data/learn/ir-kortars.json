@@ -34,7 +34,7 @@
    ],
    "answer": 2,
    "explain": "A tételben a világlátást és kifejezésmódot, egy műrészlet értelmezését és a mű által felvetett kérdést kell bemutatni.",
-   "basis": "callouts[0]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 1,
@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "explain": "A tipp szerint általános tanulság helyett konkrét kérdést kell megfogalmazni, és jelenethez kötni – például a jó szándék romboló erejét.",
-   "basis": "callouts[2]"
+   "basis": "callouts[0]"
   },
   {
    "step": 3,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "Kortárs műből rövid, pontos idézet elég; a lényeget saját szavaiddal foglald össze, és csak a memoritert idézd szó szerint.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 3,
    "explain": "A javítás szerint emeld ki a humor mögötti formatudást és a hagyománnyal folytatott párbeszédet; a könnyed hang komoly érzelmeket is hordoz.",
-   "basis": "mistakes[2]"
+   "basis": "mistakes[1]"
   },
   {
    "step": 5,

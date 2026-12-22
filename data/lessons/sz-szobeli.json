@@ -12,18 +12,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Mire figyel a bizottság?",
-      "text": "**Tartalom:** tájékozottság, tárgyi tudás, szövegismeret, feladatmegoldás, gondolatgazdagság, önálló vélemény, kifejtettség.\n\n**Nyelvi minőség** (10 pont a két feleletre együtt): rendszerezés, logikus gondolatmenet, tagolt mondatok, pontos szókincs, érthető előadás – a gyengébbik felelet ezt is lehúzza."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Mi nyilvános előre?",
-      "text": "A témakörök és a tételcímek – legalább 60 nappal a vizsgaidőszak előtt. A tételekhez tartozó **feladatokat** csak a vizsgán kapod meg."
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Nyitómondat-sablon",
@@ -114,10 +102,6 @@
       "fix": "Az első mondatban mondd ki a feladatot és a szempontot, és minden vázlatpontnál kérdezd meg magadtól: ez a szemponthoz tartozik?"
     },
     {
-      "mistake": "A nyelvi tételnél a melléklet kimarad, csak fogalmak hangzanak el.",
-      "fix": "A nyelvi felelet súlypontja a melléklet elemzése: minden fogalomhoz mutass példát a mellékletből, és csak utána hozz saját példát."
-    },
-    {
       "mistake": "Az irodalmi felelet elviszi a 15 perc nagy részét, a nyelvire alig marad idő.",
       "fix": "Gyakorlásnál mérd az időt; a vizsgán a vázlatpontok mellé írd a tervezett perceket (kb. 8–9 + 6–7 perc)."
     },
@@ -128,10 +112,6 @@
     {
       "mistake": "Nincs szöveghely: a felelet csak általános állításokból áll, a szöveggyűjtemény nyitva sincs.",
       "fix": "Tervezz be 1–3 felolvasandó helyet vagy memoritert, és értelmezd őket; a szövegismeret külön értékelési szempont."
-    },
-    {
-      "mistake": "Elakadáskor elhallgatás vagy töltelékszavak sora.",
-      "fix": "Összegezd az utolsó gondolatot egy mondatban, és lépj a következő vázlatpontra; a bizottság segítő kérdést tehet fel."
     }
   ],
   "summary": [],

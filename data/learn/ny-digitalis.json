@@ -34,7 +34,7 @@
    ],
    "answer": 0,
    "explain": "Az érettségi tipp szerint visszatérő kérdés, milyen kiadványban (blog, könyv, folyóirat) jelent meg a szöveg.",
-   "basis": "callouts[0]"
+   "basis": "overview.examUse"
   },
   {
    "step": 1,
@@ -160,7 +160,7 @@
    ],
    "answer": 1,
    "explain": "Egy poszt egyszerre szólhat barátoknak és ismeretlenek tömegeinek, így elmosódik a személyes és a tömegkommunikáció határa.",
-   "basis": "summary[0]"
+   "basis": "oneMinute[0]"
   }
  ]
 }

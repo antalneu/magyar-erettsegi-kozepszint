@@ -79,14 +79,6 @@
    "fix": "Jókai regényei romantikusak ([[ir-jokai]]); Mikszáth a romantika és a realizmus határán áll ([[ir-mikszath]]). A korstílust a mű jegyei alapján döntsd el!"
   },
   {
-   "mistake": "Gogol *A köpönyeg* című művét regénynek nevezni.",
-   "fix": "*A köpönyeg* (1842) **elbeszélés** (novella); Gogol regénye a *Holt lelkek*."
-  },
-  {
-   "mistake": "Az *Ivan Iljics halálá*t Dosztojevszkijnek tulajdonítani.",
-   "fix": "Az *Ivan Iljics halála* (1886) **Tolsztoj** kisregénye; Dosztojevszkij fő műve a *Bűn és bűnhődés* (Raszkolnyikov)."
-  },
-  {
    "mistake": "Az *Egri csillagok* ostromát Mohácshoz vagy 1526-hoz kötni.",
    "fix": "Az egri ostrom éve **1552**; a várvédők kapitánya **Dobó István**."
   },
@@ -241,7 +233,7 @@
  "literature": {
   "context": "**Korszak:** a realizmus nagyjából a 19. század középső harmadától a század utolsó évtizedeiig volt meghatározó Európában. Háttere a **polgári társadalom** megszilárdulása, az **ipari forradalom**, a városiasodás, a pénz és a karrier új szerepe, valamint a **természettudományok** és a pozitivista gondolkodás tekintélye: az író a társadalmat úgy akarja „megfigyelni”, mint a tudós a természetet. A romantika csalódott, illúzióvesztett utóéletéből nő ki: Balzac és Stendhal még romantikus vonásokat is hordoz, Flaubert már tudatosan leszámol a romantikus ábrándokkal.\n\n**Oroszország:** a cári abszolutizmus, a bürokrácia és a jobbágyrendszer válsága adja a hátteret; Gogoltól Tolsztojig és Dosztojevszkijig az orosz realizmus különösen a lélek, a lelkiismeret és a hit kérdései felé fordul.\n\n**Magyarország:** a kiegyezés (1867) utáni polgárosodás korában Jókai romantikája mellett Mikszáth ironikus anekdotikus prózája, majd a századfordulón Gárdonyi Géza történelmi és lélektani regényei képviselik a realista hagyomány különböző változatait. Lásd: [[ir-jokai]], [[ir-mikszath]].",
   "career": "**Gárdonyi Géza (1863–1922)**\n- **1863. augusztus 3.:** születik Agárdpusztán, Ziegler Géza néven.\n- **1882:** tanítói oklevél az egri érseki tanítóképzőben; segédtanító, kántortanító több faluban (Karád, Devecser, Sárvár, Dabrony).\n- **Újságíró** számos lapnál (pl. *Magyar Hírlap*); a népies-humoros **Göre Gábor**-történetek hozzák meg első népszerűségét – később igyekezett elfelejteni őket.\n- **1897-től** Egerben él visszavonultan, csak az irodalomnak szentelve magát (háza ma múzeum).\n- **1901:** *Egri csillagok* (könyvként); *A bor* című színművét a Nemzeti Színház mutatja be.\n- **1902:** *A láthatatlan ember*; **1908:** *Isten rabjai*.\n- **1910:** az MTA levelező, **1920:** tiszteleti tagja.\n- **1922. október 30.:** meghal Egerben; sírfelirata: „Csak a teste.”\n\n**Az európai realisták (röviden):**\n- **Honoré de Balzac** (1799–1850): *Emberi színjáték*; *Goriot apó* (1835).\n- **Stendhal** (1783–1842): *Vörös és fekete* (1830).\n- **Gustave Flaubert** (1821–1880): *Bovaryné* (folytatásokban 1856, könyvként 1857).\n- **Nyikolaj Gogol** (1809–1852): *A köpönyeg* (1842), *Holt lelkek*.\n- **Lev Tolsztoj** (1828–1910): *Háború és béke*, *Anna Karenina*, *Ivan Iljics halála* (1886).\n- **Fjodor Dosztojevszkij** (1821–1881): *Bűn és bűnhődés* (1866).",
-  "interpretation": "**A realista világlátás kulcskérdései:**\n- **Pénz és érvényesülés:** Balzac regényeiben a pénz mozgatja a társadalmat; Rastignac a párizsi társaság meghódítására készül. Stendhal Julien Sorelje a származás korlátait becsvágyával akarja áttörni.\n- **Illúzió és valóság:** Flaubert Emmája a romantikus ábrándok és a szürke vidéki valóság közé szorul (bovaryzmus).\n- **A kisember kiszolgáltatottsága:** Gogol Akakij Akakijevicse a bürokrácia embertelenségének áldozata.\n- **Élet és halál értelme:** Tolsztoj Ivan Iljicse a halál közelében ismeri fel, hogy élete üres volt; a mű a mások elvárásai szerint élt élet kritikája.\n- **Bűn és lelkiismeret:** Dosztojevszkij Raszkolnyikova egy elmélet nevében gyilkol, majd a lelkiismeret gyötrelmei és Szonya szeretete vezetik a bűnbánat felé.\n\n**Gárdonyi értelmezési szempontjai:**\n- **Történelmi regény mint közösségi emlékezet:** az *Egri csillagok* a hősi múltat a jelen számára példaként mutatja fel.\n- **Erkölcsi példa és nevelő szándék:** a tanító Gárdonyi a becsület, a hűség, a hazaszeretet értékeit állítja középpontba.\n- **Romantika és realizmus ötvözése:** kalandos cselekmény és pontos korrajz, lélektani fejlődés.\n- **Lélektani érdeklődés:** *A láthatatlan ember* (a hun korban játszódó történet, Attila udvarában) és az *Isten rabjai* (a középkori kolostori élet) a belső világ, a lemondás és a hit kérdéseit is vizsgálják.",
+  "interpretation": "**A realista világlátás kulcskérdései:**\n- **Pénz és érvényesülés:** Balzac regényeiben a pénz mozgatja a társadalmat; Rastignac a párizsi társaság meghódítására készül. Stendhal Julien Sorelje a származás korlátait becsvágyával akarja áttörni.\n- **Élet és halál értelme:** Tolsztoj Ivan Iljicse a halál közelében ismeri fel, hogy élete üres volt; a mű a mások elvárásai szerint élt élet kritikája.\n- **Bűn és lelkiismeret:** Dosztojevszkij Raszkolnyikova egy elmélet nevében gyilkol, majd a lelkiismeret gyötrelmei és Szonya szeretete vezetik a bűnbánat felé.\n\n**Gárdonyi értelmezési szempontjai:**\n- **Történelmi regény mint közösségi emlékezet:** az *Egri csillagok* a hősi múltat a jelen számára példaként mutatja fel.\n- **Erkölcsi példa és nevelő szándék:** a tanító Gárdonyi a becsület, a hűség, a hazaszeretet értékeit állítja középpontba.\n- **Lélektani érdeklődés:** *A láthatatlan ember* (a hun korban játszódó történet, Attila udvarában) és az *Isten rabjai* (a középkori kolostori élet) a belső világ, a lemondás és a hit kérdéseit is vizsgálják.",
   "motifs": [
    "pénz, karrier",
    "illúzió és valóság",
@@ -392,28 +384,16 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Érettségin ez kell",
-   "text": "- **Írásbeli I.:** szerző–mű–szereplő párosítás, a romantika és a realizmus jegyeinek szétválogatása.\n- **Írásbeli II.:** motívumos esszé (pl. magány: Gogol, Tolsztoj; közösségi emlékezet: *Egri csillagok*).\n- **Szóbeli:** realizmus-tétel vagy Gárdonyi Géza."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Szerző – mű – hős",
-   "text": "- Stendhal: *Vörös és fekete* (1830) – Julien Sorel\n- Balzac: *Goriot apó* (1835) – Rastignac\n- Flaubert: *Bovaryné* (1857) – Emma\n- Gogol: *A köpönyeg* (1842) – Akakij Akakijevics\n- Dosztojevszkij: *Bűn és bűnhődés* (1866) – Raszkolnyikov"
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Gárdonyi-tétel négy lépésben",
-   "text": "Pálya (tanító, újságíró, Eger) → *Egri csillagok* (1552, közösségi emlékezet) → egy második mű (*A láthatatlan ember* vagy *Isten rabjai*) → összegzés."
+   "text": "Pálya (tanító, újságíró, Eger) → *Egri csillagok* (történelmi regény, 1552, közösségi emlékezet) → egy második mű (*A láthatatlan ember* vagy *Isten rabjai*) → összegzés: a nemzeti múlt és az erkölcsi példa írója."
   },
   {
    "kind": "hiba",
    "step": 4,
    "title": "Gyakori hiba: műfaj és szerző",
-   "text": "*A köpönyeg* **elbeszélés**, nem regény; az *Ivan Iljics halála* **Tolsztoj** műve, nem Dosztojevszkijé."
+   "text": "*A köpönyeg* (1842) **elbeszélés**, nem regény (Gogol regénye a *Holt lelkek*); az *Ivan Iljics halála* (1886) **Tolsztoj** kisregénye, nem Dosztojevszkijé (az ő fő műve a *Bűn és bűnhődés*)."
   }
  ]
 }

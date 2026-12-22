@@ -309,10 +309,6 @@
       "fix": "Az *m, n, ny, l, r, j* nem vesz részt a zöngésség szerinti hasonulásban. A részleges (zöngésségi) hasonuláshoz két zörejhang kell, amelyek közül az egyik zöngés, a másik zöngétlen (*kertben, rögtön*)."
     },
     {
-      "mistake": "Összekeveri az összeolvadást és a teljes hasonulást: a *látja* szót teljes hasonulásnak, a *kézzel* szót összeolvadásnak nevezi.",
-      "fix": "Teljes hasonulás: az egyik hang olyan lesz, mint a **meglévő** másik (*z + v* → *zz*). Összeolvadás: mindkét hang eltűnik, és egy **harmadik, új** hang keletkezik (*t + j* → *tty*)."
-    },
-    {
       "mistake": "Szószerkezetet vagy mondatrészletet ír a rovatba (*régi kézirattal*), vagy több példát sorol fel.",
       "fix": "Ha a feladat egy hangjelenségre kér példát, **egy szót** írj. Több szó vagy több példa esetén a válasz nem fogadható el, mert nem egyértelmű, melyiket szántad megoldásnak."
     },
@@ -551,18 +547,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Egy szó, a megadott szövegrészből",
-      "text": "Az I. feladatlapon gyakran kérnek példát *írásban jelölt teljes hasonulásra* vagy *részleges hasonulásra*. Egy rovatba **egyetlen szót** írj, csak a megadott szövegrészből, betűhíven kimásolva – egy jó példa általában 1 pont."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "Zengőhangok: m, n, ny, l, r, j",
-      "text": "Ezek nem vesznek részt a zöngésség szerinti hasonulásban, ezért a *kenyérben, szemben* nem jó példa. A *h* pár nélküli zöngétlen."
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Jelölt teljes hasonulás – gyorskeresés",
@@ -572,7 +556,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Összeolvadás ≠ teljes hasonulás",
-      "text": "- Teljes hasonulás: az egyik hang olyan lesz, mint a másik (*kézzel*).\n- Összeolvadás: két hangból egy **harmadik, új** hang lesz (*látja* [láttya])."
+      "text": "- Teljes hasonulás: az egyik hang olyan lesz, mint a **meglévő** másik (*z + v* → *zz*: *kézzel*).\n- Összeolvadás: mindkét hang eltűnik, és egy **harmadik, új** hang lesz (*t + j* → *tty*: *látja* [láttya])."
     }
   ]
 }

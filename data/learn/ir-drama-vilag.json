@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "explain": "Iszméné Antigoné húga, óvatos és engedelmes; a módszer a közvetítő alakok közé sorolja, az értelmezés Antigoné ellenpontjának nevezi.",
-   "basis": "literature.interpretation"
+   "basis": "literature.workNotes.szophoklesz--antigone"
   },
   {
    "step": 3,
@@ -132,7 +132,7 @@
    ],
    "answer": 3,
    "explain": "Molière a vallásosságot álarcként használó csalót és a vakon hívő Orgont teszi nevetségessé, nem a hitet magát.",
-   "basis": "mistakes[2]"
+   "basis": "mistakes[1]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "A kevés külső esemény tudatos dramaturgiai döntés: a feszültség a kimondatlanban, a hangulatban, a szubtextusban rejlik.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 5,

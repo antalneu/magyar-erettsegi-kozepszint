@@ -34,7 +34,7 @@
    ],
    "answer": 2,
    "explain": "A látnánk pontosan lát + ná + nk; a többiben igekötő, képző vagy további elem is van.",
-   "basis": "callouts[0]"
+   "basis": "mistakes[4]"
   },
   {
    "step": 1,
@@ -48,7 +48,7 @@
    ],
    "answer": 0,
    "explain": "Az írt itt állítmány, múlt idejű ige, ezért a -t az idő jele; az írt levél-ben igenévképző, a könyvet és az almát szóban tárgyrag.",
-   "basis": "callouts[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 1,
@@ -132,7 +132,7 @@
    ],
    "answer": 1,
    "explain": "Két feltétel kell: összetett szó és határozórag. A barátságban képzett szó, ezért nem felel meg.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "explain": "A lecke szerint a birtokos személyjel nem a mondatbeli viszonyt jelöli, ezért utána még rag is jöhet (kertemben).",
-   "basis": "mistakes[2]"
+   "basis": "mistakes[1]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 2,
    "explain": "Az összefoglalás a viszonyszók közé sorolja az igekötőt a névelővel, névutóval, kötőszóval együtt.",
-   "basis": "summary[3]"
+   "basis": "explanation[2]"
   },
   {
    "step": 5,
@@ -174,7 +174,7 @@
    ],
    "answer": 3,
    "explain": "Az összefoglalás szerint a beálló melléknévi igenév képzője -andó/-endő (pl. olvasandó).",
-   "basis": "summary[4]"
+   "basis": "concepts[7]"
   }
  ]
 }

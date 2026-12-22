@@ -12,28 +12,16 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "A javító ezt keresi",
-   "text": "- teljes, kifejtett válasz minden szempontra;\n- a szöveg pontos megértése, félreolvasás nélkül;\n- szöveghellyel igazolt állítások;\n- pontos fogalmak (elbeszélő, nézőpont, fordulópont);\n- a végén indokolt következtetés és vélemény.\n\nA puszta tartalommondás egyik szempontot sem teljesíti."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Direkt és indirekt jellemzés",
-   "text": "**Direkt:** az elbeszélő vagy egy szereplő kimondja a tulajdonságot. **Indirekt:** tettekből, beszédből, gesztusból, hallgatásból következtetsz. A dolgozatban az indirekt jellemzés kimutatása ér többet."
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Drámarészletnél az instrukció is szöveg",
-   "text": "A szerzői utasítás (mozgás, szünet, hangnem) a nem nyelvi kommunikáció forrása. Ha egy gesztus ellentmond a replikának, gyakran ott van a jelenet kulcsa."
+   "text": "A szerzői utasítás (mozgás, szünet, hangnem) a nem nyelvi kommunikáció forrása: idézd és értelmezd azt is. Ha egy gesztus ellentmond a replikának, gyakran ott van a jelenet kulcsa."
   },
   {
    "kind": "hiba",
    "step": 4,
    "title": "„Mikszáth elmondja, hogy…”",
-   "text": "Az elbeszélőt ne nevezd szerzőnek. Írd azt, hogy *az elbeszélő* vagy *a narrátor*, és jellemezd: hányadik személyű, honnan lát, kommentál-e."
+   "text": "Az elbeszélőt ne nevezd szerzőnek. Írd azt, hogy *az elbeszélő*, *a narrátor* vagy *a mesélő*, és jellemezd: hányadik személyű, honnan lát, milyen a hangja, kommentál-e."
   }
  ],
  "overview": {
@@ -115,10 +103,6 @@
    "fix": "A javító ismeri a szöveget. A cselekményt csak állítás bizonyítására idézd fel, egy-két mondatban; minden bekezdés értelmező állítással kezdődjön."
   },
   {
-   "mistake": "Az elbeszélő és a szerző összemosása („Mikszáth elmondja, hogy…”).",
-   "fix": "Írj „az elbeszélő”, „a narrátor”, „a mesélő” kifejezéssel, és jellemezd: hányadik személyű, honnan lát, milyen a hangja, kommentál-e."
-  },
-  {
    "mistake": "A szereplők jellemzése csak direkt tulajdonságokkal („Sós Pál rossz ember”).",
    "fix": "Indirekt jellemzést mutass ki: tettek, beszédmód, gesztus, hallgatás – és idézettel bizonyítsd."
   },
@@ -129,15 +113,9 @@
   {
    "mistake": "Kívülről hozott, általános „tanulság” a befejezésben („A mű azt tanítja, hogy hazudni rossz.”).",
    "fix": "Az általános érvényű üzenetet a megfigyelésekből vezesd le, és árnyaltan fogalmazd meg (pl. hogyan viszonyul egymáshoz a közösség ítélete és az igazság)."
-  },
-  {
-   "mistake": "Drámarészletnél a szerzői utasítások figyelmen kívül hagyása.",
-   "fix": "Az instrukciók (mozgás, szünet, hangnem) a nem nyelvi kommunikáció forrásai – idézd és értelmezd őket is."
   }
  ],
- "summary": [
-  "A fordulópont és a szerkezeti megoldás (pl. ellenpontozás, keret, csattanó) kimutatása sokat ér."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {

@@ -146,7 +146,7 @@
       ],
       "answer": 0,
       "explain": "A Törökországi levelek fiktív levelek: a megszólított „édes néném” kitalált személy, és a mű csak jóval Mikes halála után, 1794-ben jelent meg.",
-      "basis": "mistakes[4]"
+      "basis": "mistakes[3]"
     },
     {
       "step": 5,
@@ -160,7 +160,7 @@
       ],
       "answer": 2,
       "explain": "Bornemisza Magyar Elektrája helyes. A Cronica Tinódié, a Száz fabula Heltaié, a Kalauz Pázmányé; Sylvester az Új testamentumot fordította.",
-      "basis": "summary[1]"
+      "basis": "oneMinute[1]"
     }
   ]
 }

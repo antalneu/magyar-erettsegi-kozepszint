@@ -118,7 +118,7 @@
    ],
    "answer": 2,
    "explain": "A szimbólum lényege a többértelműség, ezért legalább két réteget (táj – ország – lélek) kell megnevezni.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 4,
@@ -132,7 +132,7 @@
    ],
    "answer": 3,
    "explain": "A lecke szerint Ady Isten-képe változó: hol gyermekkori emlék, hol a halál, hol a remény jelképe.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 5,

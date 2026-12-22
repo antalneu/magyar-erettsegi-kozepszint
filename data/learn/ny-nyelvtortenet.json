@@ -34,7 +34,7 @@
    ],
    "answer": 1,
    "explain": "A lecke szerint a Halotti beszéd és könyörgés az első összefüggő magyar szöveg; a Tihanyi szórványokat, a Mária-siralom az első verset adja.",
-   "basis": "callouts[1]"
+   "basis": "oneMinute[2]"
   },
   {
    "step": 1,
@@ -76,7 +76,7 @@
    ],
    "answer": 2,
    "explain": "A tipp szerint az 1772-es határpont jelzi a nyelvújítás korát, ettől számítjuk az újmagyar kort.",
-   "basis": "callouts[2]"
+   "basis": "callouts[0]"
   },
   {
    "step": 2,
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "explain": "A lecke szerint a show idegen szó: ma is idegenszerű, idegen írású, míg a jövevényszót már nem érezzük idegennek.",
-   "basis": "mistakes[2]"
+   "basis": "mistakes[1]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 1,
    "explain": "Sok sikertelen, torz szó is keletkezett (ezeket gúnyolta a Mondolat), és ezek nem maradtak meg.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 2,
    "explain": "Az összefoglalás szerint leggyorsabban a szókészlet, leglassabban a nyelvtani rendszer változik.",
-   "basis": "summary[0]"
+   "basis": "concepts[0]"
   },
   {
    "step": 5,
@@ -174,7 +174,7 @@
    ],
    "answer": 3,
    "explain": "Az összefoglalás szerint a vita a neológusok és az ortológusok között zajlott; utóbbiak a hagyományos nyelvhasználatot védték.",
-   "basis": "summary[6]"
+   "basis": "concepts[10]"
   }
  ]
 }

@@ -72,20 +72,12 @@
   ],
   "mistakes": [
     {
-      "mistake": "Léda és Csinszka összekeverése (pl. az *Őrizem a szemed*-et Lédához kötni).",
-      "fix": "Léda = Diósyné Brüll Adél, 1903–1912, korai kötetek; Csinszka = Boncza Berta, feleség 1915-től, kései versek (*A halottak élén*)."
-    },
-    {
       "mistake": "A szimbólumot egyetlen jelentésre szűkíteni („az ugar = Magyarország, és kész”).",
       "fix": "A szimbólum lényege a többértelműség: nevezz meg legalább két jelentésréteget (táj – ország – lélek)."
     },
     {
       "mistake": "Életrajzi pletykával helyettesíteni az elemzést (pl. a Léda-viszony részleteit mesélni).",
       "fix": "Az életrajz csak keret: a vers képeiből, szerkezetéből érvelj."
-    },
-    {
-      "mistake": "Az *Új versek* évszámát vagy jelentőségét elrontani.",
-      "fix": "*Új versek* – 1906: a modern magyar líra kezdete, a 20. századi magyar költészet nyitánya."
     },
     {
       "mistake": "Az istenes verseket hagyományos vallásos áhítatként tárgyalni.",
@@ -96,9 +88,7 @@
       "fix": "A memoritert szöveghűen tanuld; ellenőrizd a hiteles szöveget a szöveggyűjteményben vagy a MEK-en."
     }
   ],
-  "summary": [
-    "Magyarság-verseiben az elmaradott ország és a tehetség elfojtása a fő téma (*A magyar Ugaron*, *A Hortobágy poétája*); a kritika mögött mély hazaszeretet áll."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -253,7 +243,7 @@
   "literature": {
     "context": "Ady a **századforduló** Magyarországának költője: a gazdasági fejlődés mellett megmaradt a feudális-úri társadalom, a nagybirtok, a szegénység és a kivándorlás. Európában a **szimbolizmus** és a szecesszió hódított (Baudelaire, Verlaine; lásd [[ir-vilag-modern]]). Ady párizsi útjai (1904-től többször) közvetlen kapcsolatot teremtettek a francia modernséggel. 1908-ban indult a **Nyugat**, és ugyanebben az évben jelent meg Nagyváradon a *Holnap* antológia: a magyar irodalmi modernség kezdete. Ady körül éles viták folytak – a konzervatív kritika „érthetetlennek” és hazafiatlannak tartotta. Az első világháború (1914–1918) alatt háborúellenes költőként a humánum hangja lett. Lásd még: [[ir-nyugat]].",
     "career": "- **1877. november 22.:** születik Érmindszenten (ma Romániában), elszegényedett kisnemesi családban.\n- Iskolák: Nagykároly (piarista gimnázium), Zilah (református kollégium); jogi tanulmányok Debrecenben, majd újságírás.\n- **1899:** *Versek* (Debrecen); **1900-tól Nagyvárad**, újságíró (*Szabadság*, *Nagyváradi Napló*). **1903:** *Még egyszer*; megismeri **Lédát** (Diósyné Brüll Adél).\n- **1904-től** többször Párizsban; a *Budapesti Napló* munkatársa.\n- **1906: *Új versek*** – a modern magyar líra kezdete. Majd: *Vér és arany* (1907), *Az Illés szekerén* (1908), *Szeretném, ha szeretnének* (1909), *A Minden-Titkok versei* (1910), *A menekülő Élet* (1912), *A magunk szerelme* (1913), *Ki látott engem?* (1914).\n- **1908:** a *Nyugat* indulásától munkatárs, később a lap egyik szerkesztője.\n- **1912:** szakítás Lédával (*Elbocsátó, szép üzenet*).\n- **1915:** házasság **Boncza Bertával (Csinszka)**; Csucsán él.\n- **1918:** *A halottak élén* – a háborús versek kötete.\n- **1919. január 27.:** meghal Budapesten. Posztumusz kötet: *Az utolsó hajók* (1923).",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** Ady lírai énje nagyszabású, gyakran mitizált alak: lázadó, próféta, a „magyar Messiás”, aki a megváltás helyett szenvedést kap. Az *Új vizeken járok* bátor újítója vállalja a magányt.\n- **Magyarság-kép:** egyszerre ostorozó és szerető. Az *Ugar*, a *Hortobágy* a műveletlen, közönyös közeg; a kritika azonban a felemelkedés vágyából fakad. Gyakran ellentétekben gondolkodik: Kelet–Nyugat, régi–új, úr–paraszt.\n- **Szerelem:** a Léda-versekben harc, birtoklás, élet és halál határán álló szenvedély (*Héja-nász az avaron*); a szakítás versében fölényes leszámolás. A Csinszka-versekben a megtartó, csendes társ (*Őrizem a szemed*).\n- **Isten:** nem dogmatikus hit, hanem kereső viszony: gyermeki emlék, vigasz, a halál vagy a remény jelképe (*A Sion-hegy alatt* – a lírai én nem tud imádkozni, csak a gyermekkori imádság foszlányait találja).\n- **Élet-halál, pénz:** a halál vonzó és rettenetes (*A halál rokona*), a pénz („Disznófejű Nagyúr”) a lélek ellensége.\n- **Háború:** *A halottak élén* a humánum őrzése, a pusztulás látomása (*Emlékezés egy nyár-éjszakára*), a magyarság féltése.\n- **Nyelv:** szimbólumok, látomások, archaizálás, szóösszetételek, nagy kezdőbetűs fogalmak, erős ritmus (gyakran ütemhangsúlyos és időmértékes elemek keveredése – ún. szimultán verselés), zeneiség.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** Ady lírai énje nagyszabású, gyakran mitizált alak, a „magyar Messiás”, aki a megváltás helyett szenvedést kap. Az *Új vizeken járok* bátor újítója vállalja a magányt.\n- **Magyarság-kép:** az *Ugar*, a *Hortobágy* a műveletlen, közönyös közeg; a kritika azonban a felemelkedés vágyából fakad. Gyakran ellentétekben gondolkodik: Kelet–Nyugat, régi–új, úr–paraszt.\n- **Szerelem:** kulcsversek a *Héja-nász az avaron* (Léda) és az *Őrizem a szemed* (Csinszka); a Léda-szakítás versében fölényes leszámolás.\n- **Isten:** nem dogmatikus hit, hanem vigasz is; *A Sion-hegy alatt* lírai énje nem tud imádkozni, csak a gyermekkori imádság foszlányait találja.\n- **Élet-halál, pénz:** a halál vonzó és rettenetes (*A halál rokona*), a pénz („Disznófejű Nagyúr”) a lélek ellensége.\n- **Háború:** *A halottak élén* verseiben a magyarság féltése is megszólal.\n- **Nyelv:** a szimbólumok, látomások és archaizálás mellett szóösszetételek, nagy kezdőbetűs fogalmak, erős ritmus (gyakran ütemhangsúlyos és időmértékes elemek keveredése – ún. szimultán verselés).",
     "motifs": [
       "ugar",
       "éjszaka",
@@ -381,24 +371,12 @@
   "minutes": 45,
   "oneMinute": [
     "==Ady Endre (1877–1919) a magyar szimbolizmus megteremtője; az *Új versek* (1906) a modern magyar líra kezdete.==",
-    "Köteteit tudatosan szerkesztette; fő témái az ars poetica, a magyarság, a szerelem, az Isten, az élet-halál és a háború.",
+    "Köteteit tudatosan szerkesztette; fő témái az ars poetica, a magyarság (az elmaradott ország ostorozása, mögötte hazaszeretet), a szerelem, az Isten, az élet-halál és a háború.",
     "Ars poeticáiban a lázadó, újító, prófétai költő szerepét vállalja.",
     "A Léda-szerelem harc és pusztulás, a Csinszka-versekben a szerelem menedék.",
     "Nyelvét a szimbólum, a látomás, az archaizálás és az erős zeneiség jellemzi."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–kötet–téma párosítás, gondolattérkép (szerelmi versek: Léda / Csinszka), versrészlet felismerése.\n- **Szóbeli:** életmű-tétel (szerelmi líra, magyarság-versek, istenes versek) memoriterrel."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 2,
-      "title": "Jegyezd meg: a szimbólum",
-      "text": "Adynál szinte mindig van egy uralkodó kép (ugar, héja, éjszaka, kapu). A szimbólum **többértelmű**: elemzésben nevezz meg legalább két jelentésréteget (pl. táj – ország – lélek)."
-    },
     {
       "kind": "memoriter",
       "step": 2,

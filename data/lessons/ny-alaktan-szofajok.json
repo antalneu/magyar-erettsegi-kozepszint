@@ -284,7 +284,7 @@
     },
     {
       "term": "a szófaji rendszer",
-      "def": "**Alapszófajok** – önálló jelentésűek, mondatrészek lehetnek, általában toldalékolhatók: **ige, főnév, melléknév, számnév, határozószó**; ezek mellett az **igenevek** (átmeneti szófajok) és a **névmások** (helyettesítő szófajok). **Viszonyszók** – nem mondatrészek, nyelvtani viszonyt fejeznek ki: **névelő, névutó, kötőszó, segédige, igekötő, tagadószó** (és egyes rendszerekben a *módosítószó*). **Mondatszók** – önálló mondatértékűek, nem mondatrészek: **indulatszó** (*jaj, hű*), hangutánzó mondatszó (*bumm*), interakciós mondatszó (*szia, igen*); a Magyar grammatika ide sorolja a **módosítószót** is (*talán, valószínűleg*)."
+      "def": "Három csoport: **alapszófajok**, **viszonyszók**, **mondatszók**. Az alapszófajok általában toldalékolhatók; a mondatszók példái *jaj, hű* (indulatszó), *bumm* (hangutánzó), *szia, igen* (interakciós); a *módosítószót* (*talán, valószínűleg*) egyes rendszerek a viszonyszók, a Magyar grammatika a mondatszók közé sorolja."
     },
     {
       "term": "igenevek",
@@ -323,10 +323,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "Befejezett melléknévi igenévként múlt idejű igét ír be (*Ő **tisztelte** a tanárát* → *tisztelte*), vagy fordítva.",
-      "fix": "A befejezett melléknévi igenév jellemzően egy főnév előtt áll jelzőként (*a tisztelt tanár*); a múlt idejű ige állítmány, és van rajta igei személyrag. Az útmutatók kifejezetten kizárják a múlt idejű igét."
-    },
-    {
       "mistake": "A *-t* toldalékot mindig tárgyragnak nevezi.",
       "fix": "A *-t* lehet tárgyrag (*könyvet*), a múlt idő jele (*írt*), vagy a befejezett melléknévi igenév képzője (*írt levél*). Kérdezz rá: mit? → tárgyrag; mikor (múltban) történt? → idő jele; milyen? → igenévképző."
     },
@@ -347,9 +343,7 @@
       "fix": "Pontosan a kért elemekből álló szót keress: *látnánk* = lát + ná + nk. Ha a szóban igekötő vagy képző is van, a válasz vitatható, ezért inkább igekötő nélküli, képzetlen igét válassz."
     }
   ],
-  "summary": [
-    "Az érettségin a kért elemre egyetlen, a szövegből betűhíven kimásolt szót írj, amely pontosan a kért szóelemeket tartalmazza."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -593,18 +587,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Pontosan a kért elemek",
-      "text": "Az I. feladatlap szinte mindig kér alaktani vagy szófaji példát (pl. *befejezett melléknévi igenév*, *mutató névmás*, *szótő + feltételes mód jele + igei személyrag*). Egy szót írj, amely **pontosan** a kért elemekből áll (*látnánk* = lát + ná + nk) – egy jó példa jellemzően 1 pont."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 1,
-      "title": "A -t háromféle lehet",
-      "text": "- tárgyrag: *könyvet*\n- a múlt idő jele: *írt*\n- a befejezett melléknévi igenév képzője: *írt levél*"
-    },
-    {
       "kind": "tipp",
       "step": 2,
       "title": "Kérdezz rá a szóra",
@@ -614,7 +596,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Igenév helyett múlt idejű ige",
-      "text": "*a tisztelt tanár* → melléknévi igenév (jelző); *Ő tisztelte a tanárát* → múlt idejű ige (állítmány, személyraggal). Igenévként a múlt idejű igét nem fogadják el."
+      "text": "*a tisztelt tanár* → melléknévi igenév (jelző); *Ő tisztelte a tanárát* → múlt idejű ige (állítmány, személyraggal). Igenévként a múlt idejű igét az útmutatók kifejezetten kizárják."
     }
   ]
 }

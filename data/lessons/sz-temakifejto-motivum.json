@@ -12,18 +12,6 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "Mi kell a legfelső sávhoz?",
-   "text": "- a kért számú, a témához valóban illő mű, a megkötések szerint (pl. különböző szerzők);\n- a téma jelentése minden műben kifejtve, helyes értelmezéssel;\n- valódi összevetés a művek között;\n- ha a kiírás kéri: hangulat, poétikai eszközök, vélemény.\n\nAz útmutató műlistája csak példa – bármely illő mű teljes értékű."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Motívum vagy toposz?",
-   "text": "**Motívum:** visszatérő, jelentést hordozó elem (tárgy, kép, napszak, évszak). **Toposz:** a hagyományban évszázadok óta újrahasznált kép vagy gondolati sablon (pl. élet mint utazás)."
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Jelentéskártya",
@@ -33,7 +21,7 @@
    "kind": "hiba",
    "step": 4,
    "title": "Kevesebb mű vagy azonos szerző",
-   "text": "Ha három különböző szerzőt kértek, két Ady-vers csak egy szerzőnek számít. A formai előírásokat írd ki külön oszlopba, és tarts egy tartalék művet is."
+   "text": "Ha három különböző szerzőt kértek, két Ady-vers csak egy szerzőnek számít. A formai előírásokat írd ki külön oszlopba, ellenőrzéskor pipáld ki őket, és tarts egy tartalék művet arra az esetre, ha az egyikről kevés derül ki."
   }
  ],
  "overview": {
@@ -106,10 +94,6 @@
  ],
  "mistakes": [
   {
-   "mistake": "Kevesebb mű a kértnél, vagy két mű ugyanattól a szerzőtől, amikor különböző szerzőket kértek.",
-   "fix": "A formai előírásokat írd ki külön oszlopba, és ellenőrzéskor pipáld ki. Legyen egy tartalék műved is arra az esetre, ha az egyikről kevés derül ki."
-  },
-  {
    "mistake": "Három különálló miniatűr elemzés, átkötés és összevetés nélkül.",
    "fix": "Minden tárgyalási bekezdés végére tegyél összevető átvezetést (*míg…, addig…*, *ezzel szemben…*, *hasonlóan…*), és írj egy összegző-összevető bekezdést a befejezés előtt."
   },
@@ -130,9 +114,7 @@
    "fix": "A szöveggyűjteményben ellenőrizd a címet és az idézetet; amit nem tudsz pontosan, azt idézőjel nélkül, saját szavaiddal mondd el."
   }
  ],
- "summary": [
-  "A bevezetésben határozd meg a témát, a toposzt vagy a motívumot, és fogalmazz tézist."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {

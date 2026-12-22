@@ -76,10 +76,6 @@
       "fix": "Bánk tragikus hős: tétovázik, elhanyagolja családját, és indulatból öl. Gertrudis valóban felelős az udvar romlottságáért, de Ottó tettében közvetlenül nem vétkes. A mű ereje épp a felelősség összetettsége."
     },
     {
-      "mistake": "Az ember tragédiáját pesszimista műnek nevezed, mert a történeti színek csalódással végződnek.",
-      "fix": "A történeti színek álmok, a 15. szín zárlata (Éva anyasága, az Úr szava: „küzdj és bízva bízzál!”) a küzdés értelmét állítja. A mű kérdése nyitott: a remény nem a sikerben, hanem a küzdésben van."
-    },
-    {
       "mistake": "Lucifert egyszerűen „ördögnek”, gonosz kísértőnek tekinted.",
       "fix": "Madách Lucifere a tagadás, a kétely, a hideg értelem szelleme; ő a fejlődés ösztönzője is, Ádám vitapartnere. Szerepe összetettebb a népi ördögfiguránál."
     },
@@ -96,10 +92,7 @@
       "fix": "A cenzúra 1819-ben csak a kinyomtatást engedélyezte; az első előadás 1833-ban Kassán volt, Katona halála után. Pesten 1839-ben játszották először, a Nemzeti Színház 1848. március 15-én is előadta."
     }
   ],
-  "summary": [
-    "A Tragédia 15 színből áll: a bibliai keretben Ádám álmában járja be a történelmet, eszméi sorra kiürülnek, de az ébredés után a küzdés parancsa érvényes.",
-    "Drámaelemzéskor mindig: kor és színház → műfaj → szereplők viszonyrendszere → konfliktus → szerkezet → részlet → a mű mai kérdése."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -243,7 +236,7 @@
     ]
   },
   "literature": {
-    "context": "**A reformkor előtti magyar színház (1810-es évek).** A magyar nyelvű színjátszás ekkor még vándortársulatokra és ideiglenes helyszínekre szorult; az állandó pesti magyar kőszínház, a Pesti Magyar Színház (1840-től Nemzeti Színház) csak 1837-ben nyílt meg. Az Erdélyi Múzeum folyóirat 1814-ben eredeti magyar drámára írt ki pályázatot – erre készült a Bánk bán. A darabot a cenzúra színpadon nem engedte, csak könyvként: Katona saját költségén adatta ki, a könyv 1820 novemberében hagyta el a nyomdát (a címlapon 1821 áll). Első előadása 1833-ban Kassán volt; Pesten 1839-ben játszották, 1848. március 15-én pedig a Nemzeti Színház előadása a forradalom ünnepévé vált.\n\n**A 19. század második fele.** A szabadságharc bukása és az önkényuralom után a nemzet sorsa és az emberi küzdés értelme került a gondolkodás középpontjába. Madách Imre 1859–1860-ban írta Az ember tragédiáját, amely Arany János tanácsai után a Kisfaludy Társaság kiadásában jelent meg (a könyv 1862 januárjában hagyta el a nyomdát, címlapján 1861 áll). A színpadi bemutatóra Madách halála után, 1883. szeptember 21-én került sor a Nemzeti Színházban, Paulay Ede rendezésében (Ádám: Nagy Imre, Éva: Jászai Mari).\n\n**A 20. század második fele.** A szocialista kultúrpolitika engedélyezte, tűrte vagy tiltotta a műveket; a színház a burkolt, áttételes beszéd terepe lett. Örkény István 1956 után évekig nem publikálhatott; a groteszk és az abszurd eszközeivel írt a háborúról, a hatalomról és a kiszolgáltatottságról. Az erdélyi Sütő András történelmi parabolái a romániai magyarság helyzetére is utaltak.",
+    "context": "**A reformkor előtti magyar színház (1810-es évek).** A magyar nyelvű színjátszás ekkor még vándortársulatokra és ideiglenes helyszínekre szorult; az állandó pesti magyar kőszínház, a Pesti Magyar Színház (1840-től Nemzeti Színház) csak 1837-ben nyílt meg. Az Erdélyi Múzeum folyóirat 1814-ben eredeti magyar drámára írt ki pályázatot – erre készült a Bánk bán (1814–1815; átdolgozva 1819). A darabot a cenzúra színpadon nem engedte, csak könyvként: Katona saját költségén adatta ki, a könyv 1820 novemberében hagyta el a nyomdát (a címlapon 1821 áll). Első előadása 1833-ban Kassán volt; Pesten 1839-ben játszották, 1848. március 15-én pedig a Nemzeti Színház előadása a forradalom ünnepévé vált.\n\n**A 19. század második fele.** A szabadságharc bukása és az önkényuralom után a nemzet sorsa és az emberi küzdés értelme került a gondolkodás középpontjába. Madách Imre 1859–1860-ban írta Az ember tragédiáját, amely Arany János tanácsai után a Kisfaludy Társaság kiadásában jelent meg (a könyv 1862 januárjában hagyta el a nyomdát, címlapján 1861 áll). A színpadi bemutatóra Madách halála után, 1883. szeptember 21-én került sor a Nemzeti Színházban, Paulay Ede rendezésében (Ádám: Nagy Imre, Éva: Jászai Mari).\n\n**A 20. század második fele.** A szocialista kultúrpolitika engedélyezte, tűrte vagy tiltotta a műveket; a színház a burkolt, áttételes beszéd terepe lett. Örkény István 1956 után évekig nem publikálhatott; a groteszk és az abszurd eszközeivel írt a háborúról, a hatalomról és a kiszolgáltatottságról. Az erdélyi Sütő András történelmi parabolái a romániai magyarság helyzetére is utaltak.",
     "career": "**Katona József (1791–1830)** Kecskeméten született és ott is halt meg; jogot végzett, fiatalon a pesti magyar színjátszás körében fordított és írt darabokat, később szülővárosa főügyésze lett. Fő műve, a Bánk bán életében visszhangtalan maradt.\n\n**Madách Imre (1823–1864)** nógrádi (Alsósztregova) nemesi családból származott. A szabadságharc után menekülteket bújtatott, ezért 1852–1853-ban fogságba került. Házassága Fráter Erzsébettel felbomlott. 1861-ben országgyűlési képviselő lett. A Tragédia mellett drámákat (Mózes, A civilizátor) és verseket írt.\n\n**Örkény István (1912–1979)** gyógyszerész és vegyészmérnök végzettségű író; a második világháborúban munkaszolgálatosként a Donhoz vitték, szovjet hadifogságból 1946-ban tért haza. 1956 után hallgatásra ítélték, a hatvanas években tért vissza: Tóték (kisregény 1964, dráma 1967), Macskajáték, Egyperces novellák (1968). 1973-ban Kossuth-díjat kapott.\n\n**Sütő András (1927–2006)** az erdélyi Pusztakamaráson született, Budapesten halt meg. Prózaíróként (Anyám könnyű álmot ígér, 1970) és drámaíróként (Egy lócsiszár virágvasárnapja, 1974; Csillag a máglyán, 1975; Káin és Ábel, 1977) is a romániai magyar irodalom meghatározó alakja. Lásd még: [[ir-hataron-tul]].",
     "workNotes": {
       "katona-jozsef--bank-ban": "A 13. századi történet II. Endre korában játszódik: a király hadjáraton van, Gertrudis királyné idegen udvara uralkodik. Ottó, a királyné öccse Melindát, Bánk feleségét üldözi; a békétlenek Petur vezetésével lázadásra készülnek; Biberach, a kalandor lovag mindenkit kijátszik. Tiborc panasza és Melinda megbecstelenítése után Bánk szembeszáll a királynéval, aki tőrt ránt – Bánk megöli. A király visszatérésekor Bánk vállalja tettét; Melinda halála után már összetört ember.\n\n**Értelmezési kulcsok:**\n\n- hűség és lázadás\n- a hatalom erkölcsi felelőssége\n- a nemzet és az idegen udvar ellentéte\n- magánélet és közélet egybefonódása\n- a tragikus hős tévedése",
@@ -419,18 +412,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–műfaj–mű párosítás (pl. Örkény – egyperces novellák; Madách – drámai költemény), korszakhoz kötés.\n- **Írásbeli II.:** drámarészlet is lehet a műértelmezés bázisszövege; esszében drámai hősök döntései.\n- **Szóbeli:** a tételsorban 1 magyar drámatétel van."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Kulcsévszámok",
-      "text": "- *Bánk bán*: pályázatra 1814–1815, átdolgozás 1819, ősbemutató Kassán 1833\n- *Az ember tragédiája*: írás 1859–1860, ősbemutató a Nemzeti Színházban 1883 (Paulay Ede)\n- *Tóték*: kisregény 1964, dráma 1967"
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Memoriter: az Úr utolsó szava",
@@ -440,7 +421,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: „pesszimista mű”",
-      "text": "*Az ember tragédiája* nem pesszimista: a történeti színek csak álmok, a 15. szín zárlata (Éva anyasága, az Úr biztatása) a küzdés értelmét állítja."
+      "text": "*Az ember tragédiája* nem pesszimista: a történeti színek csak álmok, a 15. szín zárlata (Éva anyasága, az Úr biztatása) a küzdés értelmét állítja. A mű kérdése nyitott: a remény nem a sikerben, hanem a küzdésben van."
     }
   ]
 }

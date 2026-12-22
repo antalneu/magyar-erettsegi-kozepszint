@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "explain": "Reményik Kolozsvárott született és halt meg; Áprily Brassóban született, Nagyenyeden tanított, 1929-ben Magyarországra költözött.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[2]"
   },
   {
    "step": 4,
@@ -132,7 +132,7 @@
    ],
    "answer": 3,
    "explain": "A lecke szerint tárgyilagosan kell fogalmazni: művei az emigrációról és a szülőföld elvesztéséről szólnak, megítélése ma is vitatott.",
-   "basis": "mistakes[4]"
+   "basis": "mistakes[3]"
   },
   {
    "step": 5,
@@ -146,7 +146,7 @@
    ],
    "answer": 1,
    "explain": "Az összefoglalás szerint Kányádi lírája a népköltészettől a modern formákig ível.",
-   "basis": "summary[4]"
+   "basis": "literature.interpretation"
   }
  ]
 }

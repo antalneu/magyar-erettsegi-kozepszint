@@ -62,7 +62,7 @@
    ],
    "answer": 3,
    "explain": "A módszer szerint Bakócz Tamás és X. Leó valós alak, Vértesi Tamás és Fiametta kitalált szereplő.",
-   "basis": "callouts[2]"
+   "basis": "callouts[0]"
   },
   {
    "step": 2,
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "explain": "A Bizánc dráma (történelmi tragédia, bemutató: 1904); Herczeg történelmi regényei a Pogányok, A hét sváb, Az élet kapuja, Pro libertate!",
-   "basis": "mistakes[2]"
+   "basis": "oneMinute[3]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "A helyes írásmód Herczeg: a régi családnévírású neveket betűhíven kell írni, különben helyesírási hibának számít.",
-   "basis": "mistakes[0]"
+   "basis": "callouts[1]"
   },
   {
    "step": 5,

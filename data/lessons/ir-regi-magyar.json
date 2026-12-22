@@ -80,10 +80,6 @@
   ],
   "mistakes": [
     {
-      "mistake": "A *Szigeti veszedelmet* elbeszélő költeménynek, hősét a költő nagyapjának vagy apjának mondja.",
-      "fix": "**Eposz** (15 ének, eposzi kellékekkel, csodás elemekkel), hőse a költő **dédapja**, a szigetvári hős (1566). Ez a 2025. májusi hibajavító feladat csapdája is volt."
-    },
-    {
       "mistake": "Balassi három nagy témájához a „létharc-verseket” vagy a „hazafias ódákat” sorolja.",
       "fix": "Balassi három nagy témája: **istenes**, **szerelmes** (Júlia- és Célia-versek) és **vitézi** (végvári) költészet."
     },
@@ -258,7 +254,7 @@
   "literature": {
     "context": "**15. század – humanizmus.** Mátyás király (1458-tól uralkodott) udvara Itália után Európa egyik reneszánsz központja; a műveltség nyelve a latin. Janus Pannonius, Vitéz János nagybátyja támogatásával, Itáliában tanult.\n\n**16. század – reformáció és török hódoltság.** Mohács (1526) után az ország három részre szakad. A reformáció az anyanyelvű kultúrát teremti meg: bibliafordítások (Sylvester 1541, Károli 1590), magyar nyelvű prédikációk, énekek, a nyomdák elterjedése. A török elleni harcokról a históriás énekek (Tinódi) tudósítanak. A század végén Balassi Bálint a magyar nyelvű műlíra megteremtője.\n\n**17. század – barokk és ellenreformáció.** Pázmány Péter (1570–1637), 1616-tól esztergomi érsek, hitvitázó prózája (*Kalauz*, 1613) és a nagyszombati egyetem alapítása (1635) a katolikus megújulás eszközei. Zrínyi Miklós, akinek neveltetését Pázmány felügyelte, eposzában és politikai írásaiban a török kiűzéséért és az erkölcsi megújulásért száll síkra.\n\n**18. század eleje – kuruc kor és emigráció.** II. Rákóczi Ferenc szabadságharca (1703–1711) után a fejedelem és kísérete emigrációba kényszerül (Lengyelország, Franciaország, végül Törökország). Ekkor születnek a kuruc dalok és Mikes Kelemen levelei. A korszakot a felvilágosodás követi ([[ir-csokonai]]).",
     "career": "**Janus Pannonius (1434–1472):** 1434. augusztus 29-én született Szlavóniában, a Dráva mentén; anyja, Vitéz Borbála, Vitéz János (a későbbi esztergomi érsek) testvére volt. 1447-ben Itáliába küldték: Ferrarában Guarino da Verona iskolájában tanult, majd Padovában egyházjogot végzett. 1458-ban tért haza; a királyi kancellárián dolgozott, pécsi püspök és alkancellár lett. Nagybátyjával együtt csatlakozott a Mátyás elleni összeesküvéshez; menekülés közben halt meg Medvevárban (Zágráb mellett), 1472. március 27-én.\n\n**Balassi Bálint (1554–1594):** 1554. október 20-án született Zólyom várában, protestáns főúri családban; nevelője Bornemisza Péter volt. Megfordult Báthori István erdélyi fejedelem udvarában; 1584-ben feleségül vette unokatestvérét, Dobó Krisztinát (a házasság perekbe fulladt). Egerben, majd Érsekújvárott szolgált végvári tisztként. 1588–89: Júlia-ciklus, *Szép magyar komédia*. 1589-ben Lengyelországba ment. 1594. május 19-én Esztergom ostrománál halálosan megsebesült, május 30-án meghalt. Szerelmes versei életében nem jelentek meg; kéziratuk 1874-ben került elő, 1879-ben adták ki.\n\n**Zrínyi Miklós (1620–1664):** 1620. május 3-án született Csáktornyán; apja halála után Pázmány Péter felügyelte neveltetését. Hadvezér; 1663-ban I. Lipót a magyar haderő főparancsnokává nevezte ki. 1651: *Adriai tengernek Syrenaia* (Bécs) – benne a *Szigeti veszedelem*. Prózai művei: *Vitéz hadnagy* (1650–53), *Mátyás király életéről való elmélkedések* (1656–57), *Az török áfium ellen való orvosság* (1660–61; kéziratban terjedt, nyomtatásban 1705-ben jelent meg). 1664. november 18-án vadászaton egy sebzett vadkan ölte meg a Csáktornya melletti kursaneci erdőben.\n\n**Mikes Kelemen (1690–1761):** 1690 augusztusában született Zágonban (Erdély). 1707 körül került II. Rákóczi Ferenc udvarába belső inasként, később belső kamarás lett. 1711-ben a fejedelemmel Lengyelországba, 1713-ban Franciaországba, 1717-ben Törökországba ment; 1720-tól Rodostóban élt. 1717. október 10. és 1758. december 20. között írta a *Törökországi levelek* 207 levelét; francia vallásos és szórakoztató műveket is fordított. 1761. október 2-án pestisben halt meg Rodostóban. Levelei 1794-ben jelentek meg először.",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Nyelv és közönség:** Janus latin verseivel az európai humanista közönséghez szól, és büszkén hirdeti, hogy Pannónia is ad költőt; a 16. századtól a magyar nyelv válik az irodalom nyelvévé (reformáció, Balassi). Balassi versei még énekelt líra (nótajelzések), Zrínyi eposza már olvasásra szánt nagyepika.\n- **Ember és Isten:** Balassinál a földi élet szép és teljes, de istenes verseiben a bűnbánat és a lelki béke vágya is megszólal (*Adj már csendességet*). Zrínyinél minden történés az isteni terv része – barokk teocentrikus világkép.\n- **Haza és közösség:** a török elleni harc (Tinódi, Balassi, Zrínyi), a Habsburg-ellenes küzdelem (kuruc költészet) és a száműzetés (Mikes) a közösségi felelősség és a hazához való kötődés különböző formái.\n- **Személyes hang:** Janus elégiáinak magánya, Balassi szerelmi vallomásai, Mikes leveleinek csevegő, ironikus hangja – a személyes élmény megjelenése a régi irodalomban.\n- **Műfajteremtés:** a magyar irodalom ebben a korszakban veszi át és honosítja meg az európai műfajokat (epigramma, elégia, eposz, komédia, fabula, levél).",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Nyelv és közönség:** Janus latin verseivel az európai humanista közönséghez szól; Balassi versei még énekelt líra, Zrínyi eposza már olvasásra szánt nagyepika.\n- **Ember és Isten:** Balassinál a földi élet szép és teljes, de istenes verseiben a bűnbánat és a lelki béke vágya is megszólal (*Adj már csendességet*). Zrínyinél minden történés az isteni terv része – barokk teocentrikus világkép.\n- **Haza és közösség:** a török elleni harc (Tinódi, Balassi, Zrínyi), a Habsburg-ellenes küzdelem (kuruc költészet) és a száműzetés (Mikes) a közösségi felelősség és a hazához való kötődés különböző formái.\n- **Személyes hang:** Janus elégiáinak magánya, Balassi szerelmi vallomásai, Mikes leveleinek csevegő, ironikus hangja – a személyes élmény megjelenése a régi irodalomban.\n- **Műfajteremtés:** a magyar irodalom ebben a korszakban veszi át és honosítja meg az európai műfajokat (epigramma, elégia, eposz, komédia, fabula, levél).",
     "motifs": [
       "végvár, vitézség",
       "tavasz és természet (Balassi)",
@@ -450,18 +446,6 @@
   ],
   "callouts": [
     {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** a *Szigeti veszedelem* műfaja és tárgya, Balassi három témája, a Balassi-strófa rímképlete, részlet korstílushoz (reneszánsz, barokk) rendelése, Károli bibliafordítása, Mikes műve.\n- **Szóbeli:** választható szerző vagy korszak bemutatása egy-két mű alapján."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Kulcsadatok",
-      "text": "- **Balassi-strófa:** aab ccb ddb\n- **Zrínyi-strófa:** aaaa (négy felező tizenkettes)\n- *Szigeti veszedelem*: 1651, 15 ének, barokk eposz\n- Vizsolyi Biblia (Károli): 1590"
-    },
-    {
       "kind": "memoriter",
       "step": 3,
       "title": "Memoriter: Szigeti veszedelem",
@@ -471,7 +455,7 @@
       "kind": "hiba",
       "step": 4,
       "title": "Gyakori hiba: Szigeti veszedelem",
-      "text": "A *Szigeti veszedelem* **eposz**, nem elbeszélő költemény, és hőse a költő **dédapja**, a szigetvári hős (1566) – nem az apja vagy a nagyapja."
+      "text": "A *Szigeti veszedelem* **eposz** (15 ének, eposzi kellékekkel, csodás elemekkel), nem elbeszélő költemény, és hőse a költő **dédapja**, a szigetvári hős (1566) – nem az apja vagy a nagyapja. Ez a 2025. májusi hibajavító feladat csapdája is volt."
     }
   ],
   "fullTexts": [

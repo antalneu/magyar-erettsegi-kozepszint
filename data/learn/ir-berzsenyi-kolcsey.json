@@ -118,7 +118,7 @@
    ],
    "answer": 1,
    "explain": "A Himnusz Kölcsey imája, a Szózat Vörösmarty műve, amely a magyarokhoz beszél.",
-   "basis": "mistakes[1]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 4,
@@ -132,7 +132,7 @@
    ],
    "answer": 1,
    "explain": "Berzsenyi a klasszicizmus költője: antik műfajok, időmértékes verselés, Horatius-i eszmény; romantikus vonásai csak árnyalják ezt.",
-   "basis": "mistakes[2]"
+   "basis": "mistakes[1]"
   },
   {
    "step": 5,

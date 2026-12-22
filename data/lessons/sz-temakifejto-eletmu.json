@@ -12,18 +12,6 @@
  ],
  "callouts": [
   {
-   "kind": "erettsegi",
-   "step": 0,
-   "title": "A két altípus sávfeltételei",
-   "text": "- **Életmű:** a téma alakulását végig kell követned a kért számú, valóban eltérő korszakból vett művön, a további kért szempontokkal (pl. beszédmód).\n- **Verstípus:** a kért számú illő mű különböző szerzőktől; a típus sajátosságai, az élethelyzet és a képek helyes értelmezése.\n\nMindkettőnél sokat számít a tárgyi pontosság: a korszakok sorrendje és jellege legyen helyes."
-  },
-  {
-   "kind": "jegyezd",
-   "step": 1,
-   "title": "Létösszegző vers",
-   "text": "Visszatekintés az életútra, a múlt és a jelen szembesítése, mérlegvonás. Gyakori benne az önmegszólítás és az évszak-, napszak-, utazás- vagy hajózáskép."
-  },
-  {
    "kind": "tipp",
    "step": 2,
    "title": "Átvezetés = lezárás + változás",
@@ -33,7 +21,7 @@
    "kind": "hiba",
    "step": 4,
    "title": "Életrajzi tartalommondás",
-   "text": "Ha a dolgozat fele a költő életéről szól, a művekről alig, az értelmezésre kevés pont jut. Életrajzi tényt csak egy-egy mondatban, a változás magyarázataként írj."
+   "text": "Ha a dolgozat fele a költő életéről szól, a művekről alig, az értelmezésre kevés pont jut. Életrajzi tényt csak egy-egy mondatban, a változás magyarázataként írj; a bekezdések súlya a műveken legyen."
   }
  ],
  "overview": {
@@ -106,10 +94,6 @@
  ],
  "mistakes": [
   {
-   "mistake": "Életrajzi tartalommondás: a dolgozat fele a költő életének eseményeiről szól, a művekről alig.",
-   "fix": "Életrajzi tényt csak egy-egy mondatban, a változás magyarázataként írj; a bekezdések súlya a műveken legyen."
-  },
-  {
    "mistake": "Három mű ugyanabból a pályaszakaszból, holott a kiírás különböző korszakokat kért.",
    "fix": "Idővonalat rajzolj, és minden szakaszhoz egy művet rendelj; ellenőrizd, valóban eltérő-e a szerep, a téma vagy a beszédmód."
   },
@@ -130,9 +114,7 @@
    "fix": "Bekezdésenként változást jelző átvezetés, a befejezésben pedig az ív egy mondatos összegzése (*honnan hová jutott*)."
   }
  ],
- "summary": [
-  "A változást jelző átvezetések teszik láthatóvá a fejlődésvonalat."
- ],
+ "summary": [],
  "check": {
   "quick": [
    {

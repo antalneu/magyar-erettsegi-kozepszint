@@ -76,10 +76,6 @@
       "fix": "A vers miatt Horger Antal szegedi professzor kizárta a tanári pályáról – a költő ezért otthagyta az egyetemet (1925)."
     },
     {
-      "mistake": "*A Dunánál* műfaját dalnak vagy elégiának nevezni.",
-      "fix": "Ódáról van szó (a 2024. októberi feladatlap táblázatában is így szerepel: óda, 1936)."
-    },
-    {
       "mistake": "József Attilát csak „proletárköltőnek” beállítani.",
       "fix": "Pályája sokrétű: szerelmi líra (*Óda*), gondolati líra (*Eszmélet*), közösségi-történelmi óda (*A Dunánál*), önelemző kései versek."
     },
@@ -96,11 +92,7 @@
       "fix": "Az égre vetülő óriás anya **metaforikus, mitizáló** kép: a dolgozó anya felnagyítása, nem valós leírás."
     }
   ],
-  "summary": [
-    "Az 1930-as évek elején a tájlíra és a szociális líra egyesül verseiben (*Külvárosi éj*, 1932); közben a kommunista mozgalomhoz is csatlakozott, majd eltávolodott tőle.",
-    "Nagy gondolati versei: *Óda* (1933, kozmikus szerelmi vers), *Eszmélet* (1933–34), *A Dunánál* (1936, közösségi óda).",
-    "1936-ban a *Szép Szó* folyóirat szerkesztője lett; ekkor jelent meg utolsó kötete, a *Nagyon fáj*."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -246,7 +238,7 @@
   "literature": {
     "context": "József Attila a **két világháború közötti** Magyarország költője: a Horthy-korszak társadalmi feszültségei, a nagy gazdasági világválság (1929–33), a munkanélküliség és a szegénység, majd a fasizmus előretörése adják verseinek hátterét. A *Nyugat* második nemzedékének idején lépett fel, de egyik csoporthoz sem tartozott igazán: Juhász Gyula pártfogolta, Babitscsal viszonya feszült volt. A **kommunista mozgalomban** (az illegális KMP-ben 1930-tól) is részt vett, de önálló gondolkodása, Freud iránti érdeklődése miatt eltávolodott tőle. Költészetében a **népies hagyomány**, az **avantgárd** (expresszionizmus, szürrealizmus) és a **klasszikus formák** is jelen vannak. Lásd: [[ir-lira-20]], [[ir-nyugat]].",
     "career": "- **1905. április 11.:** születik Budapesten (Ferencváros); apja, József Áron szappangyári munkás, 1908 körül elhagyja a családot; anyja, Pőcze Borbála mosónő.\n- Gyermekként **Öcsödön** nevelőszülőknél él, majd vissza Budapestre; **1919:** anyja meghal. Gyámja sógora, Makai Ödön; középiskola **Makón**.\n- **1922:** első kötete, *Szépség koldusa* (Juhász Gyula előszavával).\n- **1924:** a szegedi egyetem bölcsészhallgatója; **1925:** *Tiszta szívvel* → Horger Antal kizárja a tanári pályáról; *Nem én kiáltok*.\n- **1925–1927:** Bécs, majd Párizs (Sorbonne); visszatérve rövid ideig a budapesti egyetemen tanul.\n- **1929:** *Nincsen apám, se anyám*; **1930:** belép az illegális kommunista pártba; **1931:** *Döntsd a tőkét, ne siránkozz* (a kötetet elkobozzák).\n- **1930–1936:** élettársa Szántó Judit.\n- **1932:** *Külvárosi éj*; **1933:** *Óda*, *Reménytelenül*; **1934:** *Medvetánc* (válogatás), *Mama*; **1935:** *Kései sirató*.\n- A 30-as évek közepén szakít a párttal; pszichoanalitikus kezelésre jár.\n- **1936:** a *Szép Szó* szerkesztője; *A Dunánál*; *Nagyon fáj* – utolsó kötete.\n- **1937:** szerelme Kozmutza Flóra; *Születésnapomra*, *Thomas Mann üdvözlése*, *Talán eltűnök hirtelen*; súlyosbodó lelki betegség.\n- **1937. december 3.:** meghal Balatonszárszón, egy tehervonat elé kerülve.\n- Posztumusz elismerés: Baumgarten-díj (1938), Kossuth-díj (1948).",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** lázadó (*Tiszta szívvel*) → a munkásosztály szószólója → a nép tanítója (*Születésnapomra*) → az igazság kimondója, humanista (*Thomas Mann üdvözlése*).\n- **Társadalom és táj:** a külváros, az éjszaka, a sík vidék a kiszolgáltatottság képei (*Külvárosi éj*, *Reménytelenül*).\n- **Gondolati líra:** rend és szabadság, törvény és egyén, történelem és emlékezés (*Eszmélet*, *A Dunánál*).\n- **Szerelem:** a kozmikus, testi-lelki egységet ünneplő *Óda*tól a kései, beteljesületlen, gyötrődő szerelmi versekig.\n- **Anya és szeretethiány:** személyes élmény, társadalmi helyzet és lélektani mélység egysége (*Mama*, *Kései sirató*).\n- **Kései önelemzés:** bűntudat, magány, halálközelség; önmegszólítás, a freudi szemlélet hatása.\n- **Forma:** a népdalszerű egyszerűségtől a bonyolult, klasszikus versformákig; pontos, tárgyias képek, gyakran meghökkentő metaforák.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep:** a lázadó kezdet és a humanista zárás között a munkásosztály szószólója, majd a nép tanítója (*Születésnapomra*).\n- **Társadalom és táj:** a sík vidék a *Reménytelenül*ben is a kiszolgáltatottság képe.\n- **Gondolati líra:** törvény és egyén, történelem és emlékezés.\n- **Szerelem:** a testi-lelki egységet ünneplő *Óda*tól a kései, beteljesületlen, gyötrődő szerelmi versekig.\n- **Anya és szeretethiány:** személyes élmény, társadalmi helyzet és lélektani mélység egysége (*Mama*, *Kései sirató*).\n- **Forma:** a népdalszerű egyszerűségtől a bonyolult, klasszikus versformákig; gyakran meghökkentő metaforák.",
     "motifs": [
       "anya, árvaság",
       "éjszaka",
@@ -370,18 +362,6 @@
     "Képei tárgyiasak és pontosak, mégis elvont gondolatokat hordoznak."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–műfaj–év táblázat (pl. *A Dunánál* – óda – 1936), versek tematikus csoportosítása, versrészlet felismerése.\n- **Írásbeli II.:** versértelmezés, motívumos esszé (éjszaka, külváros, anya).\n- **Szóbeli:** életmű-tétel memoriterrel (gyakori: *Tiszta szívvel*, *Mama*, *Születésnapomra*)."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 0,
-      "title": "Kulcsadatok",
-      "text": "- 1905. április 11., Budapest – 1937. december 3., Balatonszárszó\n- 1922: első kötet, *Szépség koldusa*\n- 1925: *Tiszta szívvel* → nem lehet tanár\n- 1936: *A Dunánál*; a *Szép Szó* szerkesztője"
-    },
     {
       "kind": "memoriter",
       "step": 3,

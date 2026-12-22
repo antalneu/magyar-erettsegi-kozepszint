@@ -20,7 +20,7 @@
       ],
       "answer": 1,
       "explain": "Az útmutató műlistája csak példa: bármely, a kiírásnak megfelelő műválasztás teljes értékű.",
-      "basis": "callouts[0]"
+      "basis": "method"
     },
     {
       "step": 0,
@@ -48,7 +48,7 @@
       ],
       "answer": 0,
       "explain": "A toposz a hagyományban évszázadok óta újrahasznált kép, pl. az élet mint utazás. A visszatérő tárgy, évszak, napszak motívum.",
-      "basis": "callouts[1], concepts[2]"
+      "basis": "concepts[2]"
     },
     {
       "step": 1,
@@ -76,7 +76,7 @@
       ],
       "answer": 3,
       "explain": "A lecke tanácsa: ha a „jelentés” rovat üres, vagy ugyanaz, mint a többinél, cserélj művet.",
-      "basis": "callouts[2], method 4."
+      "basis": "callouts[0], method 4."
     },
     {
       "step": 2,
@@ -132,7 +132,7 @@
       ],
       "answer": 1,
       "explain": "Ellenőrizd a szöveggyűjteményben; amit nem tudsz pontosan, azt idézőjel nélkül, saját szavaiddal mondd el.",
-      "basis": "mistakes[5]"
+      "basis": "mistakes[4]"
     },
     {
       "step": 5,
@@ -146,7 +146,7 @@
       ],
       "answer": 3,
       "explain": "A bevezetésben határozd meg a témát, a toposzt vagy a motívumot, és fogalmazz tézist.",
-      "basis": "summary[2]"
+      "basis": "method"
     }
   ]
 }

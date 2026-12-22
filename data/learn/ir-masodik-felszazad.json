@@ -90,7 +90,7 @@
       ],
       "answer": 2,
       "explain": "A tipp szerint nézd meg a szövegtípust (hirdetés, közlemény), a szerkezetet (ellenpont, csattanó), és fogalmazd meg, mit nem mond ki a szöveg.",
-      "basis": "callouts[2]"
+      "basis": "callouts[0]"
     },
     {
       "step": 3,
@@ -132,7 +132,7 @@
       ],
       "answer": 2,
       "explain": "A gyermekversek részben kényszerből születtek; Weöres filozofikus, mitológiai és formakísérletező nagy költő is (Psyché).",
-      "basis": "mistakes[2]"
+      "basis": "mistakes[1]"
     },
     {
       "step": 4,
@@ -146,7 +146,7 @@
       ],
       "answer": 0,
       "explain": "Pilinszky hite meghatározó, de költészete a 20. század botrányával szembesülő tragikus líra: kérdéseket tesz fel, nem nyugtató válaszokat ad.",
-      "basis": "mistakes[1]"
+      "basis": "mistakes[0]"
     },
     {
       "step": 5,

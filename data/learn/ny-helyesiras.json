@@ -20,7 +20,7 @@
    ],
    "answer": 1,
    "explain": "A lecke szerint a helyesírást a teljes írásbelin együtt értékelik: az I. feladatlap válaszait és a II. szövegalkotást is.",
-   "basis": "callouts[0]"
+   "basis": "overview.examUse"
   },
   {
    "step": 0,
@@ -132,7 +132,7 @@
    ],
    "answer": 2,
    "explain": "A lecke mintája szerint hisz → higgy, higgyen; a higyjen súlyos hiba.",
-   "basis": "mistakes[1]"
+   "basis": "callouts[1]"
   },
   {
    "step": 4,
@@ -146,7 +146,7 @@
    ],
    "answer": 2,
    "explain": "Egyelemű tulajdonnévből képzett melléknév kisbetűs (petőfis); a szerkezet helyesen Petőfi versei vagy Petőfi-versek.",
-   "basis": "mistakes[3]"
+   "basis": "mistakes[0]"
   },
   {
    "step": 5,
@@ -160,7 +160,7 @@
    ],
    "answer": 3,
    "explain": "Az összefoglalás szerint az igekötőt hátravetve vagy segédigével külön írjuk.",
-   "basis": "summary[4]"
+   "basis": "concepts[6]"
   }
  ]
 }

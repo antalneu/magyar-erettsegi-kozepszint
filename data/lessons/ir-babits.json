@@ -37,7 +37,7 @@
     },
     {
       "term": "prófétai költőszerep",
-      "def": "A költő mint egy magasabb erkölcsi rend (Isten) hírnöke, aki akkor is kötelességből szól, ha nem akar. Babits kései pályáján ez a szerep válik meghatározóvá: *Mint különös hírmondó…* (1930), *Jónás könyve* (1937–38), *Jónás imája* (1939)."
+      "def": "A költő mint egy magasabb erkölcsi rend (Isten) hírnöke, aki akkor is kötelességből szól, ha nem akar. Babits kései pályáján ez a szerep válik meghatározóvá: *Mint különös hírmondó…* (1930), *Csak posta voltál* (1932; értékőrzés, a költő mint közvetítő), *Jónás könyve* (1937–38), *Jónás imája* (1939)."
     },
     {
       "term": "elbeszélő költemény",
@@ -72,16 +72,12 @@
   ],
   "mistakes": [
     {
-      "mistake": "A Jónás-történetet az Újszövetséghez sorolni.",
-      "fix": "Jónás próféta könyve az **Ószövetség** része (a 2025. májusi feladatlap is erre a hibára épített egy igaz–hamis állítást)."
-    },
-    {
       "mistake": "Az ars poeticákat egymás után felsorolni, változás nélkül.",
       "fix": "A Babits-tétel lényege a **fejlődés**: elefántcsonttorony (*In Horatium*) → kudarc (*A lírikus epilógja*) → közösségi felelősség (háborús versek) → prófétai küldetés (*Jónás könyve*, *Jónás imája*)."
     },
     {
       "mistake": "Az *In Horatium* és *A lírikus epilógja* helyét felcserélni a kötetben.",
-      "fix": "*In Horatium* = nyitóvers (prológus), *A lírikus epilógja* = záróvers (epilógus) a *Levelek Iris koszorújából* (1909) kötetben – a cím is segít: „epilógus” = utószó."
+      "fix": "*In Horatium* = nyitóvers (prológus), *A lírikus epilógja* = záróvers (epilógus) – a cím is segít: „epilógus” = utószó."
     },
     {
       "mistake": "Babitsot csak „hideg, érthetetlen” formaművésznek beállítani.",
@@ -96,11 +92,7 @@
       "fix": "Legalább egy mondat: Dante *Isteni színjáték*át ő fordította le (*Pokol* 1913, *Purgatórium* 1920, *Paradicsom* 1923) – ez a feladatlapokon is előfordul."
     }
   ],
-  "summary": [
-    "Kései ars poeticáiban (*Cigány a siralomházban*, *Mint különös hírmondó…*, *Csak posta voltál*) az értékőrzés és a közvetítő, majd prófétai szerep kerül előtérbe.",
-    "Prózaíróként a *Halálfiai* (1927) és a *Timár Virgil fia* (1922) szerzője, fordítóként Dante *Isteni színjáték*ának magyar tolmácsolója.",
-    "Kései éveit a gégerák árnyékolta be: az 1938-as műtét után csak beszélgetőfüzeteken keresztül tudott érintkezni környezetével."
-  ],
+  "summary": [],
   "check": {
     "quick": [
       {
@@ -245,8 +237,8 @@
   },
   "literature": {
     "context": "Babits a **Nyugat első nemzedékének** (Ady, Kosztolányi, Juhász Gyula, Tóth Árpád) tagja; a lap 1908-as indulásától meghatározó szerzője, 1929-től főszerkesztője, 1939-től egyedüli szerkesztője volt. A századelő modern irányzatai közül a **szecesszió**, a **parnasszizmus** (tökéletes, szoborszerű forma) és a **szimbolizmus** hatott rá, de korai lírája elsősorban **intellektuális, klasszicizáló**. Az **első világháború** idején háborúellenes költő lett. A két világháború között – a Horthy-korszakban – a független, humanista értékek őrzőjének szerepét vállalta, Baumgarten-kurátorként (1927-től) a fiatal írók pályáját is befolyásolta. A 30-as évek végének fenyegető politikai légköre (diktatúrák, háborús készülődés) a *Jónás könyve* hátterét adja. Lásd: [[ir-nyugat]], [[ir-vilag-modern]].",
-    "career": "- **1883. november 26.:** születik Szekszárdon, értelmiségi családban.\n- Gimnázium Pécsen (ciszterci) és Szekszárdon (érettségi: 1901); bölcsészkar Budapesten, itt barátkozik Kosztolányival és Juhász Gyulával.\n- **Tanár** Baján, Szegeden, Fogarason, majd Újpesten (1911–1916) és Budapesten. *Játszottam a kezével* (1915) című verse miatt hazafiatlansággal vádolták, és elvesztette tanári állását.\n- **1909:** *Levelek Iris koszorújából* – első kötet (keretversei: *In Horatium*, *A lírikus epilógja*). **1911:** *Herceg, hátha megjön a tél is!* (benne: *Esti kérdés*). **1916:** *Recitativ*.\n- **1913–1923:** Dante *Isteni színjáték*ának fordítása (*Pokol* 1913, *Purgatórium* 1920, *Paradicsom* 1923).\n- **1916:** a *Húsvét előtt* felolvasása a Zeneakadémián; **1917:** *Fortissimo* – eljárás vallás elleni vétség miatt. **1920:** *Nyugtalanság völgye*.\n- **1921:** házasság Tanner Ilonával (írói nevén Török Sophie). **1924:** nyaralót vesz Esztergom-Előhegyen (ma emlékház).\n- **1925:** *Sziget és tenger*; **1927:** a *Halálfiai* regény; a Baumgarten-alapítvány kurátora. **1929:** *Az istenek halnak, az ember él*; a *Nyugat* főszerkesztője. **1933:** *Versenyt az esztendőkkel!*\n- **1934–1935:** *Az európai irodalom története*.\n- **1938:** gégeműtét gégerák miatt – ezután beszélgetőfüzetekben „beszél”. *Jónás könyve* (1938), könyvként a *Jónás imájá*val (1939).\n- **1941. augusztus 4.:** meghal Budapesten.",
-    "interpretation": "**Fő értelmezési szempontok:**\n\n- **A költői szerep alakulása** (az érettségi kedvenc kérdése): esztéta, a szépség magányos szolgája → a háborúban a béke szószólója → értékőrző, közvetítő → próféta.\n- **Gondolati líra:** a lét, a megismerés, az idő kérdései; az *Esti kérdés* megválaszolatlan kérdésekbe torkolló szerkezete; *A lírikus epilógja* ismeretelméleti kételye (megismerhető-e a világ az énen túl?).\n- **Klasszikus műveltség és forma:** antik versformák, mitológiai és bibliai utalások, szigorú, kötött formák; a forma tudatos jelentéshordozó.\n- **Erkölcs és felelősség:** a háborús versektől a *Jónás könyvé*ig a humanista értelmiségi kötelessége, hogy szóljon a barbársággal szemben.\n- **Vallásosság:** Babits katolikus neveltetésű; Istenhez való viszonya a lázadó perlekedéstől (*Fortissimo*) a kései alázatig és küldetésvállalásig (*Jónás imája*) változik.\n- **Betegség és halálközelség:** a kései versekben (*Balázsolás*, *Jónás könyve*) a fizikai szenvedés is jelen van, gyakran önironikus, szelíd hangon.",
+    "career": "- **1883. november 26.:** születik Szekszárdon, értelmiségi családban.\n- Gimnázium Pécsen (ciszterci) és Szekszárdon (érettségi: 1901); bölcsészkar Budapesten, itt barátkozik Kosztolányival és Juhász Gyulával.\n- **Tanár** Baján, Szegeden, Fogarason, majd Újpesten (1911–1916) és Budapesten. *Játszottam a kezével* (1915) című verse miatt hazafiatlansággal vádolták, és elvesztette tanári állását.\n- **1909:** *Levelek Iris koszorújából* – első kötet (keretversei: *In Horatium*, *A lírikus epilógja*). **1911:** *Herceg, hátha megjön a tél is!* (benne: *Esti kérdés*). **1916:** *Recitativ*.\n- **1913–1923:** Dante *Isteni színjáték*ának fordítása (*Pokol* 1913, *Purgatórium* 1920, *Paradicsom* 1923).\n- **1916:** a *Húsvét előtt* felolvasása a Zeneakadémián; **1917:** *Fortissimo* – eljárás vallás elleni vétség miatt. **1920:** *Nyugtalanság völgye*.\n- **1921:** házasság Tanner Ilonával (írói nevén Török Sophie). **1922:** *Timár Virgil fia* (regény). **1924:** nyaralót vesz Esztergom-Előhegyen (ma emlékház).\n- **1925:** *Sziget és tenger*; **1927:** a *Halálfiai* regény; a Baumgarten-alapítvány kurátora. **1929:** *Az istenek halnak, az ember él*; a *Nyugat* főszerkesztője. **1933:** *Versenyt az esztendőkkel!*\n- **1934–1935:** *Az európai irodalom története*.\n- **1938:** gégeműtét gégerák miatt – ezután beszélgetőfüzetekben „beszél”. *Jónás könyve* (1938), könyvként a *Jónás imájá*val (1939).\n- **1941. augusztus 4.:** meghal Budapesten.",
+    "interpretation": "**Fő értelmezési szempontok:**\n\n- **Gondolati líra:** az *Esti kérdés* szerkezete megválaszolatlan kérdésekbe torkollik.\n- **Klasszikus forma:** antik versformák, szigorú, kötött formák; a forma tudatos jelentéshordozó.\n- **Vallásosság:** Babits katolikus neveltetésű; Istenhez való viszonya a lázadó perlekedéstől (*Fortissimo*) a kései alázatig és küldetésvállalásig (*Jónás imája*) változik.\n- **Betegség és halálközelség:** a kései versekben (*Balázsolás*, *Jónás könyve*) a fizikai szenvedés is jelen van, gyakran önironikus, szelíd hangon.",
     "motifs": [
       "este, alkony",
       "koszorú",
@@ -364,18 +356,6 @@
     "Dante *Isteni színjáték*ának fordítója és a *Halálfiai* című regény szerzője."
   ],
   "callouts": [
-    {
-      "kind": "erettsegi",
-      "step": 0,
-      "title": "Érettségin ez kell",
-      "text": "- **Írásbeli I.:** szerző–cím–műfaj–téma párosítás, igaz–hamis állítások (Jónás története **ószövetségi**), Dante-fordítás.\n- **Írásbeli II.:** 2024 májusában a témakifejtő feladat Babits ars poeticáinak alakulása volt, 2026 októberében az *Alkonyi prológus* műértelmezése."
-    },
-    {
-      "kind": "jegyezd",
-      "step": 2,
-      "title": "Jegyezd meg: az ars poetica íve",
-      "text": "*In Horatium* (elefántcsonttorony) → *A lírikus epilógja* (énbe zártság, kudarc) → háborús versek (közösségi felelősség) → *Jónás könyve*, *Jónás imája* (prófétai küldetés). Esszében a **változást** mutasd meg."
-    },
     {
       "kind": "memoriter",
       "step": 2,
