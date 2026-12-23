@@ -2015,7 +2015,7 @@
         s += edge("R", "P") + edge("R", "K") + edge("P", "PP") + edge("P", "PK") + edge("K", "KP") + edge("K", "KK");
         s += circ(pos.R[0], pos.R[1], 6, "v-pt2") + svgText(pos.P[0], pos.P[1] + 6, "P", "v-lbl v-big", "middle") + svgText(pos.K[0], pos.K[1] + 6, "K", "v-lbl v-big", "middle");
         let num = 0; const den = n * d2;
-        ["PP", "PK", "KP", "KK"].forEach(l => { const a = br[l[0]][0] * br[l][0]; if (inEv.includes(l)) num += a; s += svgText(pos[l][0], pos[l][1] + 6, l, "v-lbl v-big") + svgText(pos[l][0] + 38, pos[l][1] + 6, "(" + br[l[0]][0] + "·" + br[l][0] + ")/" + den + " ≈ " + fmt(a / den, 3), "v-lbl"); });
+        ["PP", "PK", "KP", "KK"].forEach(l => { const a = br[l[0]][0] * br[l][0]; if (inEv.includes(l)) num += a; s += svgText(pos[l][0], pos[l][1] + 6, l, "v-lbl v-big") + svgText(pos[l][0] + 38, pos[l][1] + 6, "(" + br[l[0]][0] + "·" + br[l][0] + ")/" + den + " ≈ " + fmt(a / den, 3), inEv.includes(l) ? "v-lbl v-hit" : "v-lbl"); });
         s += svgText(24, 336, "1. húzás", "v-lbl v-axname") + svgText(180, 336, "2. húzás", "v-lbl v-axname", "middle");
         return [svgWrap(s, 560, 346, "Valószínűségi fa két húzásra"),
           p + " piros és " + k + " kék golyó, két húzás " + (rep ? "visszatevéssel" : "visszatevés nélkül") + ". A keresett esemény ágai: " + inEv.join(", ") + ". Valószínűsége: " + "(" + inEv.map(l => br[l[0]][0] + "·" + br[l][0]).join(" + ") + ") / " + den + " = <strong>" + frac(num, den) + " ≈ " + fmt(num / den, 4) + "</strong>. A négy levél összege 1."];
@@ -2234,13 +2234,13 @@
     { k: "m", href: PUB + "magyar/index.html" }, { k: "t", href: PUB + "tori/index.html" }, { k: "e", href: "index.html" }
   ];
   var KEY = "erettsegi:theme", mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
-  function getTheme() { var t = null; try { t = localStorage.getItem(KEY); } catch (e) { /* nincs tároló */ } if (/^(auto|light|dark)$/.test(t || "")) return t; var e = null; try { e = JSON.parse(localStorage.getItem("emm.theme") || "null"); } catch (x) { /* */ } return e === "dark" || e === "light" ? e : "auto"; }
+  function getTheme() { var t = null; try { t = localStorage.getItem(KEY); } catch (e) { /* nincs tároló */ } if (/^(auto|light|dark|system)$/.test(t || "")) return t; var e = null; try { e = JSON.parse(localStorage.getItem("emm.theme") || "null"); } catch (x) { /* */ } return e === "dark" || e === "light" ? e : "auto"; }
   function applyTheme(t) {
-    var d = t === "dark" || (t === "auto" && mq && mq.matches);
+    var d = t !== "light" && (t !== "system" || !!(mq && mq.matches));
     document.documentElement.setAttribute("data-theme", d ? "dark" : "light");
     try { localStorage.setItem(KEY, t); localStorage.setItem("emm.theme", JSON.stringify(d ? "dark" : "light")); } catch (e) { /* a mentés nem érhető el */ }
   }
-  if (mq) { try { mq.addEventListener("change", function () { if (getTheme() === "auto") applyTheme("auto"); }); } catch (e) { /* régi böngésző */ } }
+  if (mq) { try { mq.addEventListener("change", function () { if (getTheme() === "system") applyTheme("system"); }); } catch (e) { /* régi böngésző */ } }
   /* melyik fő menüpont alá tartozik egy útvonal; a Kézikönyv oldalai (képlettár, követelmények, vizsga, források) a Tananyag alá; a keresés egyik alá sem */
   var PRIMARY_OF = { "": "", tananyag: "tananyag", gyakorlas: "gyakorlas", erettsegi: "gyakorlas", proba: "gyakorlas", szobeli: "gyakorlas", ismetles: "gyakorlas", haladas: "haladas", terv: "haladas",
     kezikonyv: "tananyag", kepletek: "tananyag", kovetelmenyek: "tananyag", vizsga: "tananyag", forrasok: "tananyag" };

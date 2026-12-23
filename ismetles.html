@@ -53,10 +53,10 @@
 <title>Ismétlés – Érettségi</title>
 <meta name="description" content="Ismétlés témakörönként magyarból, történelemből és matekból: kiválasztod a témaköröket, az oldal összegyűjti hozzájuk a hivatalos érettségi feladatokat, és átlátható, kattintható PDF-et készít belőlük a megoldások helyével.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#070b0d">
-<script>/* téma: a tantárgyi oldalakon választott beállítást követi; mindig világos vagy sötét */(function(){var t='auto';try{t=localStorage.getItem('erettsegi:theme')||'auto';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+<meta name="theme-color" content="#000">
+<script>/* téma: a tantárgyi oldalakon választott beállítást követi; mindig világos vagy sötét */(function(){var t='auto';try{t=localStorage.getItem('erettsegi:theme')||'auto';}catch(e){}if(t!=='light')t=t==='system'&&window.matchMedia&&!matchMedia('(prefers-color-scheme: dark)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <link rel="preload" href="shared/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="shared/ers-core.bdb6d9eb89.css">
+<link rel="stylesheet" href="shared/ers-core.dfd147e7ae.css">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:72px}
@@ -64,7 +64,7 @@ body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:2px}
 main:focus{outline:none}
-.skip{position:absolute;left:-9999px;top:8px;z-index:200;padding:10px 14px;background:var(--ink);color:var(--bg);border-radius:8px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:200;padding:10px 14px;background:var(--ink);color:var(--bg);border-radius:0}
 .skip:focus{left:8px}
 h1,h2,h3,p,dl,dd{margin:0}
 .lead{margin:12px 0 0;color:var(--ink-2);max-width:36em}
@@ -91,12 +91,12 @@ h1,h2,h3,p,dl,dd{margin:0}
 .spec dt{color:var(--ink-3);font-weight:400}
 .spec dd.sp{color:var(--ink-3);text-align:right;font-variant-numeric:tabular-nums}
 .app-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 24px;border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--bg);font:500 var(--t-b)/1.2 var(--sans);text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 24px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:var(--bg);font:500 var(--t-b)/1.2 var(--sans);text-decoration:none;cursor:pointer}
 .btn:hover{opacity:.86}
 .btn.alt{background:none;color:var(--ink);border-color:var(--line-2)}
 .btn.alt:hover{opacity:1;border-color:var(--ink)}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
-.bar{height:6px;margin-top:16px;border-radius:9px;background:var(--rest);overflow:hidden}
+.bar{height:6px;margin-top:16px;border-radius:0;background:var(--rest);overflow:hidden}
 .bar span{display:block;height:100%;background:var(--acc)}
 .app-howto{margin-top:16px;color:var(--ink-2)}
 .app-howto ol{margin:6px 0 0;padding-left:22px}
@@ -158,7 +158,7 @@ main fieldset{margin:0;padding:0;border:0;min-width:0}
 /* beállítások */
 .rv-fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
 .rv-f{display:grid;gap:6px;font-size:.9375rem;color:var(--ink-2)}
-.rv-f input,.rv-f select{width:100%;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:10px;background:var(--raised);color:var(--ink);font:inherit;font-size:1.125rem}
+.rv-f input,.rv-f select{width:100%;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:0;background:var(--raised);color:var(--ink);font:inherit;font-size:1.125rem}
 .rv-ck{display:flex;gap:12px;align-items:center;min-height:44px;margin-top:12px}
 .rv-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .rv-row .btn:not(.alt){font-size:1.125rem}
@@ -211,8 +211,8 @@ main fieldset{margin:0;padding:0;border:0;min-width:0}
 </main>
 <footer class="site-foot"><p>A hivatalos feladatlapok és útmutatók az Oktatási Hivatal kiadványai (oktatas.hu). <span id="built"></span></p></footer>
 <script>window.__SITE__={"exams":{"m":"2027-05-03","t":"2027-05-05","e":"2027-05-04"},"totals":{"m":47,"t":44,"e":52},"img":"shared/img/","pics":{},"review":"ismetles.html","subjects":[{"k":"m","short":"Irodalom","title":"Magyar nyelv és irodalom","href":"magyar/index.html"},{"k":"t","short":"Történelem","title":"Történelem","href":"tori/index.html"},{"k":"e","short":"Matek","title":"Matematika (emelt szint)","href":"matek/index.html"}]};</script>
-<script src="shared/ers-core.67c257b6db.js"></script>
-<script type="application/json" id="rv-data">{"built":"2026. december 22","pdf":"shared/ers-pdf.8eeb5b9ac0.js","subjects":{"m":{"name":"Magyar nyelv és irodalom","short":"Magyar","href":"magyar/index.html","tasks":"review/tasks-m.34b3997725.json"},"t":{"name":"Történelem","short":"Töri","href":"tori/index.html","tasks":"review/tasks-t.a0dda10de9.json"},"e":{"name":"Matematika (emelt szint)","short":"Matek","href":"matek/index.html","tasks":"review/tasks-e.b4e027a76b.json"}}}</script>
+<script src="shared/ers-core.d3ab6296d2.js"></script>
+<script type="application/json" id="rv-data">{"built":"2026. december 23","pdf":"shared/ers-pdf.8eeb5b9ac0.js","subjects":{"m":{"name":"Magyar nyelv és irodalom","short":"Magyar","href":"magyar/index.html","tasks":"review/tasks-m.34b3997725.json"},"t":{"name":"Történelem","short":"Töri","href":"tori/index.html","tasks":"review/tasks-t.a0dda10de9.json"},"e":{"name":"Matematika (emelt szint)","short":"Matek","href":"matek/index.html","tasks":"review/tasks-e.b4e027a76b.json"}}}</script>
 <script>
 (function () {
   'use strict';
