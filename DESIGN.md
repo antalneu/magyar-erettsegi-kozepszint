@@ -82,11 +82,13 @@ Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb v
 
 Ezek a fájlok csak sorszámokkal mutatnak a lecke meglévő adataira, így a tartalom egy helyen marad, és a mentett haladás kulcsai nem változnak. A `check-chapters` teszt ellenőrzi, hogy minden elem pontosan egy témában van, és minden követelmény szerepel.
 
-- **Áttekintés:** a lényeg egy mondatban, a követelmények listája a témákra mutató linkekkel, a korszak egy vonalon (töri), a lecke pontokban; mellette a kötelező nevek és adatok, és hogy hogyan kérdezik.
-- **Téma:** képes nyitó a témát összefogó kérdéssel → a legfontosabb mondat → az anyag: táblázat, felsorolás, ábra, okok és következmények → gyakori hiba → „Megy már?” Egy témában egy kérdéssor van.
+- **Elrendezés:** minden részben ugyanaz a két oszlop: balra a blokk címe, jobbra a tartalma, a blokkok közt nagy térköz és egy hajszálvonal. Telefonon a cím a tartalom fölé kerül. Egy blokk egy dologról szól.
+- **Áttekintés:** a lényeg egy mondatban → „Ezt tanulod meg” csempék (kép csak akkor, ha minden témának saját képe van) → a korszak vagy a művek egy vonalon → a lecke pontokban → a kötelező nevek és adatok. A követelmények listája összecsukva áll, a végén dobozokban, hogy hogyan kérdezik.
+- **Téma:** képes nyitó a témát összefogó kérdéssel → a legfontosabb mondat → az anyag: rövid szöveg, táblázat, ábra, ok és következmény egymás mellett, művenként külön blokk → „Itt szoktak elcsúszni” (hiba és helyes párban) → „Ezt fejből tudd” sáv → „Megy már?” Egyszerre egy kérdés látszik, a többi az „Előző” és a „Következő kérdés” gombbal jön. Egy témában egy kérdéssor van.
+- **Hosszú bekezdés:** 46 szónál hosszabb szöveget az `ERS.film.air` mondatvégen rövidebb gondolatokra tör. A szöveg betűre ugyanaz marad. A mintadolgozatok bekezdéseihez nem nyúl, mert azok a felépítést is tanítják.
 - **Matek téma:** egy fogalom egy egység: cím, meghatározás, mellette (telefonon alatta) egy kis ábra, alatta külön panelben a példa. A bővebb magyarázat összecsukva nyitható. A mozgatható ábra, a kidolgozott példák, a gyakori hibák és a feladat külön, nagy címmel és nagy térközzel induló részek. Az Áttekintésben képes csempék mutatják, mit tanulsz meg.
 - **Kis ábrák** (`matek/src/parts/58b–58f-kisabrak*.js`, kulcs: `lecke:fogalom sorszáma`): csak ott van, ahol a rajz többet mond a szövegnél. Egy ábra egy gondolat. Alapvonal szövegszínnel, a lényeg sárgával, a második elem kékkel, segédvonal vékonyan vagy szaggatva. Vonal nem mehet át feliraton, és a felirat nem lóghat ki. Az aláírás egy-két rövid mondat, és mindegyiknek van szöveges leírása a képernyőolvasónak.
-- **Mellette („fejből”):** évszámok, szereplők, fogalmak, képletek. A kulcselem mindig nyitva, a többi „Még 6 név és fogalom” alatt.
+- **„Ezt fejből tudd” sáv:** évszámok (nagy számmal), személyek, fogalmak, külön csoportban. A kulcselem mindig nyitva, a többi „Még N évszám, név vagy fogalom” alatt. Matekban ez a keskeny oszlop: a képletek.
 - **Váltás:** asztalon bal oldali ragadós lista, telefonon görgethető fülsor; előző és következő, számláló („2 / 7”). **Egy oldalon:** az egész lecke egyben, a választás megmarad.
 - **Kiemelések:** kulcsmondat sárga alap, évszám, név félkövér, fogalom aláhúzott. Külön ki-be kapcsolhatók.
 - **Régi címek:** a korábbi fejezet- és szakasznevek (`lxAlias`, a töriben `LX_ALIAS`) a megfelelő új részre visznek. A régi Tananyag pipája minden témát késznek jelöl.
@@ -96,11 +98,14 @@ Az elemek az `ERS.film` függvényeiből épülnek, a stílusuk `.f-*` (`shared/
 
 | Függvény | Mit ad |
 |---|---|
-| `sec` | egy rész: képes nyitó, fő hasáb, keskeny oszlop |
+| `sec` | egy rész: képes nyitó, fő hasáb, keskeny oszlop; `wide: 1` esetén kétoszlopos blokkok a teljes szélességben |
 | `key`, `b`, `box` | a legfontosabb mondat, egy blokk címmel, doboz a keskeny oszlopban |
 | `map`, `flow` | követelménytérkép, korszak egy vonalon |
 | `table`, `dl`, `kv` | táblázat, név és magyarázat lista, „kulcs: szöveg” pontok táblázatba |
 | `more`, `two`, `rec` | „Még N” lenyíló, két hasáb, felidézés |
+| `tiles`, `memo` | „Ezt tanulod meg” csempék, „Ezt fejből tudd” sáv csoportokkal |
+| `wrong`, `quiz` | hiba és helyes párban, léptethető kérdéssor |
+| `air` | a hosszú bekezdések tördelése |
 
 ## Közös oldalelemek
 

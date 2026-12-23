@@ -861,9 +861,10 @@ a.badge,a.badge.exam,a.badge.oral{min-height:var(--tap)}
 .lx-era li a{color:inherit}
 .lx-era li.on{background:var(--ink);color:var(--bg)}
 .lx-era li.on a{color:var(--bg)}
+.f-wd .lx-era{grid-template-columns:repeat(3,minmax(0,1fr))}.f-wd .lx-era li.far{display:none}
 @media (max-width:639px){.lx-era{grid-template-columns:repeat(3,minmax(0,1fr))}.lx-era li.far{display:none}.lx-era li{min-height:0}}
 .lx-era-n{font-size:.9375rem;color:var(--muted);margin:-10px 0 18px}
-@media (min-width:640px){.lx-era-n{display:none}.lx-era.fit{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
+@media (min-width:640px){.lx-era-n:not(.f-wd *){display:none}.lx-era.fit{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
 /* --- személyek,szerzők --- */
 .lx-people{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
 .lx-people li{display:grid;grid-template-columns:minmax(0,13rem) 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -1609,19 +1610,34 @@ mark.mk mark.mk{border-bottom-style:dotted}
 #fg-pont .fg-more{margin:6px 0 12px}
 .lx-net-b>*{min-width:0;overflow-wrap:anywhere}
 /* A lecke témái („Film”): művek és szerzők egy részen belül */
-.f-w{margin:0;padding:26px 0 0;border-top:1px solid var(--line)}
-.f-b+.f-w,.f-w+.f-w{margin-top:30px}
-.f-w>h3,.f-au>h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 6px}
-.f-w>h3 a,.f-au>h3 a{color:inherit}
-.f-w>h3 small,.f-au>h3 small{font-size:.9375rem;font-weight:400;color:var(--ink2)}
-.f-w>h4{margin:18px 0 6px;font-size:var(--t-b)}
-.f-w .f-wg{margin:0 0 8px;max-width:var(--measure)}
-.f-st{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px 22px;counter-reset:fst}
-.f-st li{counter-increment:fst;border-top:2px solid var(--line2,var(--line));padding-top:9px;line-height:1.45;font-size:.9375rem}
-.f-st li::before{content:counter(fst) ". ";font-weight:600}
-.f-w>.f-pts{columns:2 260px;column-gap:28px}
-.f-w>.f-pts li{break-inside:avoid}
-.f-w+.f-b,.f-w+.hlx{margin-top:36px}
+.f-wh h3 a,.f-au>h3 a{color:inherit}
+.f-wh h3 small,.f-au>h3 small{display:block;margin-top:4px;font-size:var(--t-b);font-weight:400;color:var(--ink2)}
+.f-wh .f-wg{margin:6px 0 0;font-size:var(--t-s);line-height:1.45;color:var(--muted)}
+.f-wt{margin:0;max-width:40rem;font-size:var(--t-m);line-height:1.4}
+.f-w>h4{margin:26px 0 10px;font:600 var(--t-s)/1.4 var(--sans);color:var(--muted)}
+.f-st{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:18px 22px;counter-reset:fst}
+.f-st li{counter-increment:fst;border-top:2px solid var(--ink);padding-top:10px;line-height:1.45}
+.f-st li::before{content:counter(fst);display:block;margin-bottom:2px;font-weight:600;color:var(--muted)}
+.lxc .f-w>p{margin-block:0}
+.f-wd .f-cl .callout{margin:0;max-width:46rem;padding:0;border:0;background:none}
+.f-wd .f-cl .callout+.callout{margin-top:26px;padding-top:26px;border-top:1px solid var(--line)}
+.f-wd .f-mn .lx-steps-h{margin:32px 0 12px}
+.f-wd .f-mn :is(.hlx,.f-b)>.lx-steps-h:first-child{margin-top:0}
+.f-wd .f-qi .quick{margin:0}
+.f-wd .f-mn .f-b>.lx-leads.rows{margin:0;border-top:0}
+.f-wd .f-mn .f-b .lx-leads.rows>li{padding:14px 0}
+.f-wd .f-mn .f-b>.lx-leads.rows>li:first-child{padding-top:0}
+.f-wd .f-mn .prose>*+:is(h3,h4,h5),.f-wd .f-mn .f-b .lx-leads+*{margin-top:32px}
+.f-wd .solution:not(.given){padding:20px 24px;background:var(--raised)}
+@media (max-width:640px){.f-st{grid-template-columns:none;gap:0;margin-top:10px}.f-st li{display:grid;grid-template-columns:28px 1fr;padding:9px 0;border-top:1px solid var(--line)}.f-st li::before{margin:0}}
+.f-wk{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.f-wk li{padding:7px 14px;background:var(--raised);line-height:1.4}
+.f-w>.ers-more{margin:26px 0 0}
+.lxc .f-w>.lx-note{margin-top:14px}
+.f-wd .lx-tl li{padding-block:14px}
+.f-wd .lx-tl li::before{top:22px}
+.f-wd .lx-tl :is(.lx-tl-y,.lx-tl-t){font-size:var(--t-b);line-height:1.5;padding-top:0}
+.f-wd .lx-tl-y{font-weight:600}
 
 /* műelemzés: kép nélküli fejléc, ezért világosban sem sötét sáv */
 .wk.lx>.lx-head.lx-head{min-height:0;margin:0;padding:8px 0 20px;background:none;color:var(--ink);justify-content:flex-start}
