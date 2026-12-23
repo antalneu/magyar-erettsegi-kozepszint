@@ -1377,7 +1377,7 @@
       const v = ORAL[i]; if (!v) return "";
       const ls = o[1].filter(x => BY_ID[x]);
       const src = v.src && BY_ID[v.src[0]] ? '<a href="#/tananyag/' + v.src[0] + "/" + v.src[1] + '">' + esc(BY_ID[v.src[0]].num + " " + BY_ID[v.src[0]].title + ", " + lxSecT(BY_ID[v.src[0]], v.src[1])) + "</a>" : "";
-      return '<li id="tetel-' + (i + 1) + '"><details class="sec oral"' + (n === i + 1 ? " open" : "") + '><summary><h2 class="sec-sum"><span class="oral-n">' + (i + 1) + ".</span> " + esc(o[0]) + "</h2></summary>" +
+      return '<li id="tetel-' + (i + 1) + '"><details class="sec oral"' + (n === i + 1 ? " open" : "") + '><summary><h2 class="sec-sum"><span class="oral-n">' + (i + 1) + ".</span> <span>" + esc(o[0]) + "</span></h2></summary>" +
         '<dl class="oral-dl"><div><dt>Definíció</dt><dd>' + M(v.d, "inline") + "</dd></div>" +
         "<div><dt>Tétel</dt><dd>" + M(v.t, "inline") + "</dd></div>" +
         "<div><dt>A bizonyítás vázlata</dt><dd>" + M(v.b, "inline") + (src ? '<span class="oral-src">Részletesen: ' + src + "</span>" : "") + "</dd></div>" +
@@ -1570,7 +1570,7 @@
   function prStartHTML(ex) {
     const W = window.EXAM.written;
     let h = '<div class="page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
-    h += '<section class="prose"><h1>' + esc(ex.label) + ' – próbaérettségi</h1><p class="lead">Emelt szintű írásbeli: ' + W.minutes + " perc, " + W.points + " pont. Az óra az indítás pillanatától számol, akkor is, ha közben bezárod az oldalt.</p></section>";
+    h += '<section class="prose"><h1>' + esc(ex.label) + ': próbaérettségi</h1><p class="lead">Emelt szintű írásbeli: ' + W.minutes + " perc, " + W.points + " pont. Az óra az indítás pillanatától számol, akkor is, ha közben bezárod az oldalt.</p></section>";
     h += '<section class="block pr-rules" aria-labelledby="pr-rules-h"><h2 class="section-title" id="pr-rules-h">Így zajlik</h2><ul class="rule-list">' + W.parts.map(p => "<li><strong>" + esc(p.name) + " (" + p.points + " pont):</strong> " + esc(p.text) + "</li>").join("") +
       "<li><strong>Segédeszközök:</strong> " + esc(W.tools) + "</li>" +
       "<li><strong>Papíron dolgozz,</strong> mint a vizsgán. Az oldal szól, ha 5 perc maradt, és ha lejárt az idő, de semmit nem zár le helyetted.</li>" +
@@ -1581,7 +1581,7 @@
   function prWriteHTML(ex, e0) {
     const I = ex.tasks.filter(t => t.part === "I"), II = prII(ex);
     let h = '<div class="page pr-page">' + crumbs([["Próbaérettségi", "#/proba"], [ex.label]]);
-    h += '<section class="prose"><h1>' + esc(ex.label) + ' – próbaérettségi</h1><p class="lead">Dolgozz papíron. A feladatokat az eredeti feladatlapon látod; a képre koppintva teljes méretben nyílik meg.</p></section>';
+    h += '<section class="prose"><h1>' + esc(ex.label) + ': próbaérettségi</h1><p class="lead">Dolgozz papíron. A feladatokat az eredeti feladatlapon látod; a képre koppintva teljes méretben nyílik meg.</p></section>';
     h += '<div class="pr-clock" id="pr-clock" data-sor="' + ex.id + '"><span class="pr-ct" role="timer">Hátralévő idő: ' + prHMS((e0.start - Date.now()) / 1000 + PR_MIN * 60) + '</span><span class="pr-cbar" aria-hidden="true"><i></i></span><button type="button" class="btn ghost small" data-act="jump" data-target="pr-end-h">Beadás</button></div><p class="sr-only" role="status" id="pr-say"></p>';
     h += '<p class="ui"><a href="' + xPdf(ex, "fl") + '" target="_blank" rel="noopener">A teljes feladatlap (PDF)</a></p>';
     h += '<section class="block" aria-labelledby="pr-h1"><h2 class="section-title" id="pr-h1">I. rész <span class="count">' + I.reduce((a, t) => a + prPts(t), 0) + ' pont, mind a négy feladat kötelező</span></h2><div class="problems">' + I.map(t => '<article class="problem xtask pr-task">' + prHead(ex, t) + prImgs(ex, t) + "</article>").join("") + "</div></section>";

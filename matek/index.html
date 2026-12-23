@@ -472,6 +472,8 @@ code.tex-fallback{ overflow-wrap: anywhere; white-space: normal; }
 .v-table tr.v-row-sel td{ background: var(--accent-weak); }
 .v-ladder td:first-child{ text-align: right; border-right: 2px solid var(--text); }
 .v-ctrl select{ width: 100%; max-width: 100%; text-overflow: ellipsis; }
+.v-ctrl :is(input,select){ margin-top: .4rem; }
+@media (max-width:600px){ .filters select{ width: 100%; } }
 .v-ctrl input[type="number"]{ font-family: var(--font-ui); font-size: var(--step-0); padding: .3rem .4rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--text); width: 100%; max-width: 14rem; min-height: 40px; }
 .v-sin,.v-cos{ fill: none; }
 .v-dash-ok{ fill: none; stroke: var(--ok); stroke-width: 3; stroke-dasharray: 7 4; }
@@ -585,6 +587,7 @@ details.sec > :not(summary) + :not(summary){ margin-top: .6rem; }
 /* ---------- Szóbeli tételvázlatok ---------- */
 .oral-list{ list-style: none; padding: 0; gap: .6rem; max-width: 72ch; }
 .oral-list > li{ scroll-margin-top: 80px; }
+details.sec.oral h2.sec-sum{ display: grid; grid-template-columns: 2.4ch minmax(0,1fr); gap: 0 .6rem; }
 .oral-n{ color: var(--accent); font-variant-numeric: tabular-nums; }
 details.sec.oral .sec-sum{ font-size: var(--step-0); line-height: 1.4; }
 .oral-dl{ margin: 0; display: grid; gap: .75rem; grid-template-columns: minmax(0, 1fr); }
@@ -660,7 +663,8 @@ details.sec.oral .sec-sum{ font-size: var(--step-0); line-height: 1.4; }
 #xfilter label{ display: grid; grid-template-columns: minmax(0, 1fr); }
 #xfilter select{ width: 100%; }
 @media (max-width: 560px) { #xfilter label{ flex: 1 1 100%; } }
-.prose h1{ overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+.prose h1{ overflow-wrap: break-word; }
+@media (max-width:600px){ .prose h1{ hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 14 5 5; } }
 .xf-pair{ display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
 .xf-pair svg{ flex: 1 1 190px; max-width: 230px; }
 @media (max-width: 560px) { #xfilter label.x-half{ flex: 1 1 40%; } #xfilter{ gap: .5rem .8rem; } }
@@ -738,7 +742,7 @@ details.sec.oral .sec-sum{ color: var(--text); font-weight: 600; }
 /* Haladás: összesítő számok és az érettségi feladatok sávjai */
 /* Lecke: előismeretek */
 /* mondat közbeni magas képlet: a sorban marad, kis függőleges levegővel */
-.mf-tall{ display: inline-block; vertical-align: middle; padding-block: .15em; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.mf-tall{ display: inline-block; vertical-align: middle; margin-block: .2em; padding-block: .15em; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 .lesson > section > h2{ font-size: var(--step-2); }
 @media (min-width: 900px) { #xfilter{ grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .plain-list{ list-style: none; padding: 0; }
@@ -1192,8 +1196,12 @@ li.done .row-t{color:var(--muted)}
 .f-co.one .f-mn>.f-b:not(.mt){max-width:46rem}
 .lxc .f-cau p+p{margin-top:0}
 .lxc .problem-head>:first-child{padding-left:0}
+/* szint- és függvénytábla-jelek: színes szöveg, doboz nélkül (a háttér a kártyán nem látszott, csak a behúzás) */
+.lvl.lvl,.memo.memo{padding:0;border:0;background:none}
+.lvl.l4{color:var(--ink)}
+@media (max-width:600px){.filters label:has(select){width:100%}}
 </style>
-<link rel="stylesheet" href="../shared/ers-core.5c3b652fa3.css">
+<link rel="stylesheet" href="../shared/ers-core.3ef120d179.css">
 </head>
 <body>
 <a class="skip" href="#app">Ugrás a tartalomra</a>
@@ -1203,7 +1211,7 @@ li.done .row-t{color:var(--muted)}
 </div>
 <footer class="site"><p>A tananyag az Oktatási Hivatal 2024-től érvényes matematika vizsgakövetelményére épül. A haladásod csak ebben a böngészőben van; <a href="#/haladas?r=mentes">mentés</a>.</p></footer>
 <nav class="ers-bb" id="ers-bb" aria-label="Fő menü"></nav>
-<script src="../shared/ers-core.8803b3681a.js"></script>
+<script src="../shared/ers-core.6b26640299.js"></script>
 <script defer src="js/katex-js.05064bff89.js"></script>
 <script defer src="js/data.bd778f8d5a.js"></script>
 
@@ -1261,6 +1269,6 @@ li.done .row-t{color:var(--muted)}
 <script defer src="js/data.759cbd0ed9.js"></script>
 
 
-<script defer src="js/app.4584cc4f33.js"></script>
+<script defer src="js/app.12c92cead1.js"></script>
 </body>
 </html>
