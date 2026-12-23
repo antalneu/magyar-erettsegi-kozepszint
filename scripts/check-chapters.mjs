@@ -79,6 +79,10 @@ if (fs.existsSync(TD)) {
     const k = new Set(T.flatMap(t => t.k || [])); idx(l.reqs).forEach(i => { if (!k.has(i)) F(`${id}: követelmény kimaradt: ${l.reqs[i]}`); }); T.forEach(t => { if (!(t.k || []).length) F(`${id} [${t.r}]: nincs követelménye`); });
     want[l.id] = { fo: l.concepts.length, kf: H.filter(x => x !== -2).length, pe: l.examples.length, hi: l.mistakes.length, prob: l.practice.length, sec: T.length + 4 };
   });
+  // kis ábrák: mindegyik létező fogalomhoz (vagy témához) tartozik, van szöveges leírása, és hibátlan koordinátákkal kirajzolódik
+  const KA = Object.keys(w.KISABRA || {}); if (!KA.length) F('matek: nincsenek kis ábrák');
+  KA.forEach(k => { const [id, n] = k.split(':'), l = w.LESSONS.find(x => x.id === id), t = n[0] === 't'; if (!l || !(t ? (TEM[id] || [])[+n.slice(1)] : l.concepts[+n])) return F(`kis ábra ${k}: nincs ilyen fogalom vagy téma`); const h = w.kisabraHTML(k); if (/NaN|undefined|Infinity/.test(h)) F(`kis ábra ${k}: hibás rajz`); if (!/aria-label="[^"]{8,}"/.test(h)) F(`kis ábra ${k}: nincs szöveges leírása`); });
+  console.log(`matek: ${KA.length} kis ábra`);
   if (Object.keys(TEM).length !== w.LESSONS.length) F('matek: a felosztás és a leckék száma eltér');
   let chromium; try { ({ chromium } = require('/opt/node22/lib/node_modules/playwright')); } catch (e) { ({ chromium } = require('playwright')); }
   const SITE = path.join(ROOT, 'build/combined'), TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
