@@ -7,7 +7,7 @@
 //   - nincs ismétlődő szövegegység (p, li, dd, td, blockquote ≥ 25 karakter) a kivétellistán kívül; a hivatalos követelmény szövege
 //     az Áttekintés térképén és a hozzá tartozó témáknál is ott van, ezt külön számoljuk: az Áttekintésben minden követelmény egyszer;
 //     a közkincs szövegek forrásmegjelölése (.src) minden külön lenyíló szöveg alatt kötelező, ezért nem számít;
-//   - nincs csupa nagybetűsre alakított elem és nincs emoji.
+//   - nincs csupa nagybetűsre alakított elem és nincs emoji; az idővonal pontjai a vonalon vannak.
 // A tárgyak kezdőlapján: a navigáció (fejléc + alsó sáv) címkéi mindhárom tárgyban azonosak, telefonon legfeljebb 8 látható
 // navigációs vezérlő, és a kezdőlap telefonon legfeljebb 2,5 képernyő.
 // Használat: node scripts/check-template.mjs [--only magyar|tori|matek] [--limit N] [--site <a közös oldal mappája>]
@@ -57,8 +57,10 @@ function measure() {
   const norm = t => t.toLowerCase().replace(/[\s\u00a0]+/g, ' ').replace(/[„”"'«»().,:;!?–—-]/g, '').trim();
   // az Áttekintés oldalsó doboza („Ezt fejből tudd”) a témák képleteinek gyűjteménye: önmagán belül nem ismételhet, a témákkal egyezhet
   const units = [...main.querySelectorAll('p, li, dd, td, blockquote')].filter(e => !skip(e) && !e.closest('.f-map, .f-rq, .src') && !e.querySelector('p, li, dd, td')).map(e => [norm(e.textContent), e.closest('#sec-lenyeg .f-as') ? 'a' : 'b']).filter(x => x[0].length >= 25);
+  // „A korszak egy vonalon”: minden pont közepe a vonalon van (legfeljebb 1 px eltérés)
+  const offLine = [...main.querySelectorAll('.f-fl > li')].filter(li => { const u = li.parentElement, t = getComputedStyle(u), d = getComputedStyle(li, '::before'); if (parseFloat(t.borderTopWidth) === 0) return false; return Math.abs(li.getBoundingClientRect().top + parseFloat(d.top) + parseFloat(d.height) / 2 - (u.getBoundingClientRect().top + parseFloat(t.borderTopWidth) / 2)) > 1; }).length;
   const cnt = {}; units.forEach(x => { const k = x[1] + x[0]; cnt[k] = (cnt[k] || 0) + 1; });
-  return { h1: ((document.querySelector('h1') || {}).textContent || '').trim().slice(0, 50), secs, map, req, selfChecks, upper, pict, dups: Object.entries(cnt).filter(([, n]) => n > 1).map(([k, n]) => [k.slice(1), n]) };
+  return { h1: ((document.querySelector('h1') || {}).textContent || '').trim().slice(0, 50), secs, map, req, selfChecks, offLine, upper, pict, dups: Object.entries(cnt).filter(([, n]) => n > 1).map(([k, n]) => [k.slice(1), n]) };
 }
 function navInfo() {
   const vis = e => { const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false; const s = getComputedStyle(e); return s.visibility !== 'hidden' && s.display !== 'none'; };
@@ -123,6 +125,7 @@ try {
         if (!m.req.length) f('az Áttekintésben nincs „Ezt kéri a követelmény”'); else if (new Set(m.req).size !== m.req.length) f('az Áttekintésben ismétlődő követelmény');
         const d = m.dups.filter(([t]) => !WL.has(t)); if (d.length) f(`${d.length} ismétlődő egység, pl. ${d.slice(0, 4).map(x => x[1] + '× „' + x[0].slice(0, 90) + '”').join('; ')}`);
         if (m.upper.length) f('csupa nagybetűs elem: ' + m.upper.slice(0, 3).join(' | '));
+        if (m.offLine) f(`${m.offLine} pont nem az idővonal vonalán van`);
         if (m.pict.length && !WLE.has(hf.split('/')[2])) f('emoji: ' + m.pict.slice(0, 5).join(' '));
         if (errs.length) f('JS-hiba: ' + errs[0]);
       }
