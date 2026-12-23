@@ -686,3 +686,33 @@ A leckék `unverified` megjegyzéseinek ellenőrzésekor talált két biztos hib
 
 - **Örkény István: Tóték.** Volt: „kisregény 1964, dráma 1967”. Most: „kisregény 1966, dráma 1967” (`ir-masodik-felszazad`, `ir-drama-magyar`, `data/works/lit-hatar-a.json`, `data/authors/lit-20-c.json`). Forrás: [Tóték (kisregény)](https://hu.wikipedia.org/wiki/T%C3%B3t%C3%A9k_(kisreg%C3%A9ny)): a Kortárs 1966. augusztusi számában jelent meg, a darabot a Thália Színház 1967. február 24-én mutatta be.
 - **Szabó Magda: Az ajtó.** Volt: Emerenc senkit nem enged be a lakásába. Most: szinte senkit, végül az írónő beléphet (`ir-masodik-felszazad`, `data/works/lit-20-c.json`). Forrás: [Az ajtó](https://hu.wikipedia.org/wiki/Az_ajt%C3%B3).
+
+# Tényellenőrzés, második kör (2026. december)
+
+A leckék 111 ellenőrizetlen (`unverified`) megjegyzéséből 58 igazolt vagy kijavított, ezek kikerültek a listából; 53 maradt (egy átfogalmazva). A kérdések, feladatok, kártyák száma és sorrendje nem változott. „Spenót” = [A magyar irodalom története](https://mek.oszk.hu/02200/02228/html/index.html) (akadémiai kézikönyv).
+
+## Javított hibák
+
+- **Mikszáth: Beszterce ostroma.** Volt: 1896. Most: 1894 (`ir-mikszath`, `data/works/lit-19-b.json`). Forrás: [Spenót IV.](https://mek.oszk.hu/02200/02228/html/04/413.html), Britannica. A könyv címlapján 1895 áll.
+- **Jókai: Az új földesúr.** Volt: 1863. Most: 1862 (`ir-jokai`, `data/works/lit-19-b.json`). Forrás: [Spenót IV.](https://mek.oszk.hu/02200/02228/html/04/157.html) és az [1862-es kiadás](https://www.gutenberg.org/ebooks/43777) címlapja.
+- **Illyés: Bartók.** Volt a leckében: 1956, a műadatlapon 1955. Most mindenhol 1955 (`ir-lira-20`). Forrás: [Hungarian Review](https://hungarianreview.com/article/illyes_bartok_elvis/) (1955-ben írta) és egy [zenetörténeti tanulmány](https://epa.hu/01500/01536/00022/pdf/UJ_1995_1996_233-244.pdf) (Színház és Mozi, 1955. október).
+- **Kosztolányi és a PEN Club.** Volt: a Magyar PEN Club első elnöke. Most: az 1930-as évek elején az elnöke; az első elnök Rákosi Jenő volt (`ir-kosztolanyi`, `data/authors/lit-20-a.json`). Forrás: [Csapody Miklós tanulmánya](https://ojs.bibl.u-szeged.hu/index.php/iskolakultura/article/download/21910/21689/22344).
+- **Kosztolányi: Esti Kornél.** Volt: 1933/1934. Most: 1933 (`ir-kosztolanyi`, `data/works/lit-20-a.json`), ahogy a szóbeli tételekben eddig is. Forrás: [Spenót V.](https://mek.oszk.hu/02200/02228/html/05/163.html).
+- **Kölcsey követsége.** Volt: 1835-ben a megye visszahívja. Most: lemond, mert a megye új utasítása az örökváltság ellen szólt (`ir-berzsenyi-kolcsey`). Forrás: [Spenót III.](https://mek.oszk.hu/02200/02228/html/03/244.html).
+- **Janus Pannonius: Pannonia dicsérete.** Volt: itáliai epigramma. Most: itthon született; a szöveg szerint Itália Pannóniából kap verseket (`ir-regi-magyar`, `data/works/lit-regi-a.json`). Forrás: a latin szöveg és Barrett kiadásának bevezetője ([The Epigrams, 94. sz.](https://warwick.ac.uk/fac/arts/ren/events/conferences/ianlsvacationschool/readings/jpbarrett.pdf)).
+- **Janus Pannonius: Egy dunántúli mandulafáról.** Volt: a fa a tél végén virágzik. Most: télen (`ir-regi-magyar` 4. feladatának szövege, `data/works/lit-regi-a.json`). Forrás: [Spenót I.](https://mek.oszk.hu/02200/02228/html/01/151.html) („tél idején virágba borult mandulafa”).
+
+## Pontosítások
+
+- `ir-romantika`: Hugo a *Cromwell* előszavában a hely és az idő egységét veti el, a cselekményét megtartja ([szöveg](https://www.monadnock.net/hugo/preface-to-cromwell.html)).
+- `ir-berzsenyi-kolcsey`: Berzsenyi házassága 1799. `ir-lira-20`: Szabó Lőrinc 1957-ben Kossuth-díjat kapott. `ir-hataron-tul`: Tamási Áron Farkaslakán született. Forrás: a szerzők magyar Wikipédia-szócikkei.
+
+## Szöveggel igazolva, változatlan
+
+- Teljes szövegből: *Úri muri* zárlata ([MEK](https://www.mek.oszk.hu/01400/01431/01431.rtf)), *Rokonok* főhőse és zárlata ([MEK](https://mek.oszk.hu/01100/01150/01150.htm)), *Hogy Júliára talála* ([MEK](https://mek.oszk.hu/00600/00609/00609.htm)), a *Dorottya* négy könyve ([MEK](https://mek.oszk.hu/00600/00636/html/dorottya.htm)). Kosztolányi minden idézett verssora egyezik az [összes versek](https://mek.oszk.hu/00700/00753/html/index.htm) szövegével.
+- Spenótból: *Az estve* rousseau-i gondolata (III.), *Az írástudók árulása* 1928 és Benda (V.), a homo aestheticus (V.), a *Kései sirató* 1935 (VI.), a *Semmiért egészen* a *Te meg a világ* körében (VI.), az *Erdély* egyben 1935 (V.).
+- A többi levett tétel (cselekmények, bemutatók, évszámok) az első körben a magyar Wikipédiával, Wikisource- és Gutenberg-szövegekkel egyezett.
+
+## Nyitva maradt
+
+53 megjegyzés: egy részük szerkesztői döntés (eltérő tankönyvi felosztás, évszám elhagyása), más részükhöz nem találtunk megbízható forrást (például Reményik verseinek éve, a *Boldog, szomorú dal* 1917-es keltezése, a *Pro libertate!* cselekménye, *A Gézagyerek* bemutatója). A lista: `node scripts/report-unverified.mjs`.

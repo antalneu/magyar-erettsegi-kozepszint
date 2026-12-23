@@ -17,7 +17,7 @@
     },
     {
       "term": "epigramma és elégia Janus Pannoniusnál",
-      "def": "Janus fiatalon, Itáliában főként **epigrammákat** írt: rövid, csattanós, gyakran tréfás vagy gúnyos latin verseket (köztük a *Pannonia dicsérete*, amelyben büszkén hirdeti, hogy már Pannónia földje is terem költeményeket). Hazatérése után az **elégia** lett fő műfaja: betegség, háború, magány, a sors törékenysége (*Egy dunántúli mandulafáról*, 1466; *Midőn betegen táborozott*; *Saját lelkéhez*)."
+      "def": "Janus fiatalon, Itáliában főként **epigrammákat** írt: rövid, csattanós, gyakran tréfás vagy gúnyos latin verseket. A *Pannonia dicsérete* már itthon született epigramma: büszkén hirdeti, hogy Itália most Pannóniából kap verseket. Hazatérése után az **elégia** lett fő műfaja: betegség, háború, magány, a sors törékenysége (*Egy dunántúli mandulafáról*, 1466; *Midőn betegen táborozott*; *Saját lelkéhez*)."
     },
     {
       "term": "reformáció és anyanyelvűség",
@@ -222,7 +222,7 @@
       },
       {
         "level": "kozepes",
-        "prompt": "Értelmezd Janus Pannonius *Egy dunántúli mandulafáról* (1466) című elégiájának központi képét! A vers latin eredetijét és fordításait nem kell idézned – a következő összefoglalásból dolgozz:\n\n*A költő egy mandulafát lát Pannóniában, amely a tél végén, túl korán bontja ki virágait; a ritka, szép virágzást azonban elpusztítja a fagy.*\n\na) Milyen műfajba tartozik a vers, és miért?\nb) Mit jelképezhet a korán virágzó mandulafa?\nc) Hogyan kapcsolódik a kép Janus humanista költői helyzetéhez?",
+        "prompt": "Értelmezd Janus Pannonius *Egy dunántúli mandulafáról* (1466) című elégiájának központi képét! A vers latin eredetijét és fordításait nem kell idézned – a következő összefoglalásból dolgozz:\n\n*A költő egy mandulafát lát Pannóniában, amely télen, túl korán bontja ki virágait; a ritka, szép virágzást azonban elpusztítja a fagy.*\n\na) Milyen műfajba tartozik a vers, és miért?\nb) Mit jelképezhet a korán virágzó mandulafa?\nc) Hogyan kapcsolódik a kép Janus humanista költői helyzetéhez?",
         "hints": [
           "Az elégia fájdalmas, merengő hangú, veszteségről szól.",
           "A mandulafa mediterrán, déli növény – hogyan kerül Pannóniába, és mi történik vele?",
@@ -427,13 +427,14 @@
     },
     {
       "title": "Oktatási Hivatal: 2026. októberi középszintű feladatlap (a Szigeti veszedelem nyitóversszakai) – a projekt src/text mappája"
+    },
+    {
+      "title": "A magyar irodalom története (akadémiai kézikönyv, MEK) – Janus Pannonius epigrammái",
+      "url": "https://mek.oszk.hu/02200/02228/html/01/151.html"
     }
   ],
   "unverified": [
     "A Szigeti veszedelem keletkezési idejét a források eltérően adják meg (1645–46 tele: Klaniczay, Czigány; 1647–48: magyar Wikipédia), ezért a leckében csak a megjelenés éve (1651) szerepel.",
-    "A *Pannonia dicsérete* és a *Mars istenhez* tartalmi összefoglalása és az *Egy dunántúli mandulafáról* központi képének (korai virágzás, fagy) leírása saját ismereten alapul; a mandulafa-elégia évét (1466) és műfaját Czigány igazolja.",
-    "Az *Egy katonaének* szerkezetének leírása (megszólítás, retorikai kérdés, tavaszi képek) a MEK Dézsi-kiadásának tartalmi összefoglalásán alapul, a vers szövegét szó szerint nem tudtam ellenőrizni, ezért nem idéztem.",
-    "A *Hogy Júliára talála* halmozó, magasztaló megszólításainak leírása saját ismereten alapul.",
     "A virágének kifejezés és a kéziratos énekeskönyvek 17–18. századi szerepe nem szerepel a leckében, mert nem találtam rá megbízható forrást; a „népszerű világi költészet” követelménypontot a kuruc dalok képviselik."
   ],
   "minutes": 51,
