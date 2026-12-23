@@ -1107,14 +1107,75 @@ li.done .row-t{color:var(--muted)}
 .lxc .prose{max-width:none}
 .lxc-end{display:block;height:1px}
 .lx-pre{font-size:.9375rem}
-.cx{margin:10px 0 0;display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
-.cx-r{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:2px 12px;align-items:baseline;font-size:.9375rem;line-height:1.55}
-.cx-l{font-size:.9375rem;color:var(--lx-ink3)}
-.cx-t>p{margin:0}
-.cx-t>p+p{margin-top:.35rem}
-.cx-j{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-.cx-ref{margin:0;font-size:.9375rem}
-@media (max-width:600px){.cx-r{grid-template-columns:minmax(0,1fr)}}
+/* fogalom: bal oldalon a meghatározás és a példa, jobb oldalon a kis ábra; fölötte vonal, körülötte levegő */
+.lxc .f-mn .kc{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.lxc .f-mn .kc h3{margin:0 0 10px;font-size:1.5rem;line-height:1.25}
+.kc :is(h4,p){margin:0}
+.kc p+p{margin-top:.5em}
+.kc-e{margin-top:14px;color:var(--ink-2)}
+.lxc .f-mn .kc-p{margin-top:18px;padding:14px 18px;background:var(--raised)}
+.lxc .f-mn .kc h4{margin:0 0 4px;font:600 var(--t-s)/1.4 var(--sans);color:var(--ink-3)}
+.kc-m{margin-top:10px}
+.kc-m>summary,.lx-kov>summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;list-style:none;font-weight:500;color:var(--ink-2)}
+:is(.kc-m,.lx-kov)>summary::-webkit-details-marker{display:none}
+:is(.kc-m,.lx-kov)>summary::after{content:"";flex:none;width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+:is(.kc-m,.lx-kov)[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.kc-s{margin:6px 0 0;padding:0 0 6px}
+.kc-s+.kc-s,.kc-s+p{margin-top:14px}
+.lx-kov{margin:8px 0 0}
+.lx-kov>summary{font-size:var(--t-s);font-weight:400}
+.lx-kov p{margin:2px 0 0;max-width:46rem}
+@media (min-width:761px){.kc-f{display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto 1fr;gap:0 36px;align-items:start}.kc-f>.kf{grid-column:2;grid-row:1/3}.kc-f>.kc-x{grid-column:1}}
+/* a téma nagyobb egységei: mozgatható ábra, kidolgozott példa, hibák, feladat */
+.lxc .f-mn .f-g{margin-top:72px}
+.lxc .f-mn .f-g>h3{margin:0 0 18px;padding-top:16px;border-top:2px solid var(--ink);font-size:1.75rem;line-height:1.2}
+.lxc .f-mn .f-g+.f-g:not(:has(>h3)){margin-top:44px}
+.lxc .f-mn .lx-jel.lx-jel{margin-top:10px}
+.lxc .f-mn .ers-more-k{display:none}
+/* a lecke témái az áttekintésben */
+.lx-ti{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+@media (min-width:761px){.lx-ti:has(>:nth-child(4):last-child){grid-template-columns:1fr 1fr}}
+.lx-ti a{display:flex;flex-direction:column;height:100%;padding:0 0 16px;background:var(--raised);color:var(--ink);text-decoration:none}
+.lx-ti a:hover b{text-decoration:underline;text-underline-offset:4px}
+.lx-ti b{margin:14px 16px 0;font-size:1.125rem;font-weight:600;line-height:1.3}
+.lx-ti a>span:last-child{margin:4px 16px 0;font-size:var(--t-s);line-height:1.45;color:var(--ink-3)}
+@media (max-width:760px){.lxc .f-mn .kc{margin-top:36px;padding-top:26px}.kc .kf{margin-top:18px}.lxc .f-mn .f-g{margin-top:56px}.lx-ti{grid-template-columns:minmax(0,1fr)}.lx-ti a{display:grid;grid-template-columns:136px minmax(0,1fr);grid-template-rows:auto 1fr;padding:0;min-height:88px}.lx-ti .kf-mini{grid-row:1/3;height:112px;padding:10px}.lx-ti .kf-gr .kf-tx{display:none}.lx-ti .kf-mini :is(path,line,circle,rect,ellipse){vector-effect:non-scaling-stroke}.lx-ti b{margin:12px 14px 0}.lx-ti a>span:last-child{margin:2px 14px 12px}}
+/* kis magyarázó ábra (58b-kisabrak.js) */
+.kf{--kf-k:#8a6200;--kf-kl:#b98600;--kf-kf:#f2bd00;--kf-b:#0f6a80;--kf-bg:var(--raised);margin:0;padding:14px;background:var(--kf-bg)}
+[data-theme="dark"] .kf{--kf-k:#e9c84a;--kf-kl:#e9c84a;--kf-kf:#e9c84a;--kf-b:#8fd3e3}
+.f-key+.kf{max-width:420px;margin-top:28px}
+.kf svg{display:block;width:100%;height:auto;max-width:340px;margin:0 auto;overflow:visible}
+.kf figcaption{margin:10px 0 0;font-size:var(--t-s);line-height:1.45;color:var(--ink-2);text-wrap:pretty}
+.kf-mini{display:flex;justify-content:center;box-sizing:border-box;height:132px;padding:12px;overflow:hidden}
+.kf-mini svg{flex:0 1 auto;width:auto;height:100%;margin:0;max-width:100%;min-width:0}
+.kf svg :is(path,line,circle,rect,ellipse){fill:none;stroke-linecap:round;stroke-linejoin:round}
+.kf svg .kf-r{stroke:var(--line);stroke-width:1;opacity:.55}
+.kf svg .kf-x{stroke:var(--ink-3);stroke-width:1.2}
+.kf svg .kf-t{stroke:var(--ink-3);stroke-width:1.3}
+.kf svg .kf-w{stroke:var(--ink);stroke-width:2}
+.kf svg .kf-b{stroke:var(--kf-b);stroke-width:2.6}
+.kf svg .kf-k{stroke:var(--kf-kl);stroke-width:2.6}
+.kf svg .kf-d{stroke-dasharray:5 5}
+.kf svg .kf-d:not(.kf-k,.kf-b,.kf-w,.kf-t){stroke:var(--ink-3);stroke-width:1.3}
+.kf svg .kf-K{fill:var(--kf-kf);fill-opacity:.22}
+.kf svg .kf-B{fill:var(--kf-b);fill-opacity:.2}
+.kf svg .kf-I{fill:var(--ink)}
+.kf svg .kf-D{fill:var(--ink-3);fill-opacity:.16}
+.kf svg .kf-W{fill:var(--kf-bg)}
+.kf svg .kf-O{fill:color-mix(in srgb,var(--kf-kf) 22%,var(--kf-bg));fill-opacity:1}
+.kf svg .kf-p{fill:var(--ink);stroke:var(--kf-bg);stroke-width:1.5}
+.kf svg .kf-pk{fill:var(--kf-kl)}.kf svg .kf-pb{fill:var(--kf-b)}
+.kf svg .kf-po{fill:var(--kf-bg);stroke:var(--ink);stroke-width:2}
+.kf svg .kf-h{fill:var(--ink);stroke:none}
+.kf svg .kf-hk{fill:var(--kf-kl)}.kf svg .kf-hb{fill:var(--kf-b)}.kf svg .kf-ht{fill:var(--ink-3)}
+.kf-tx{font:500 15px var(--sans);fill:var(--ink)}
+.kf-tm{fill:var(--ink-3);font-weight:400}.kf-tk{fill:var(--kf-k)}.kf-tb{fill:var(--kf-b)}.kf-tl{fill:var(--ink);font-size:20px}.kf-th{font-weight:600}
+.kf-i{font-family:KaTeX_Math,serif;font-style:italic;font-weight:400;font-size:1.12em}
+.kf-m{font-family:KaTeX_Main,serif;font-weight:400;font-size:1.06em}
+.kf-s{font-size:.72em}
+.kf-tx.kf-q{fill:var(--kf-bg);stroke:var(--kf-bg);stroke-width:5px;stroke-linejoin:round}
+.kf-n,.mf-n{white-space:nowrap}
+@media (forced-colors:active){.kf svg :is(path,line,circle,rect,ellipse){stroke:CanvasText}.kf-tx{fill:CanvasText}}
 .mt-wrap{overflow-x:auto;margin:10px 0 0;border-top:1px solid var(--line)}
 .mt-wrap:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 .mt-t{width:100%;border-collapse:collapse;font-size:1.125rem;line-height:1.45}
@@ -1132,11 +1193,18 @@ li.done .row-t{color:var(--muted)}
 .viz figcaption{font-weight:500}
 .viz-note.viz-note{padding:0;background:none;font-size:.9375rem;color:var(--lx-ink2)}
 /* téma: a sorok olvasható szélesek maradnak oldalsó doboz nélkül is, a táblázat és az ábra a teljes hasábot kapja */
-.f-mn :is(.f-cd,.cx,.prose,.lx-steps,.f-pts,.example,.problem){max-width:46rem}
+.f-mn :is(.f-cd,.kc-x,.prose,.lx-steps,.f-pts,.example,.problem){max-width:46rem}
 .f-cd{line-height:1.55}.f-cd p{margin:0}
 .f-c:focus,.example:focus,.f-cau>li:focus{outline:none}
 .f-mn .viz{max-width:46rem;margin:0}
-.f-cau .fix{color:var(--lx-ink2)}
+/* tipikus hiba: × a rossz gondolat, ✓ a jó út */
+.lxc .f-cau{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.lxc .f-cau>li{display:block;padding:18px 20px;border:0;background:var(--raised)}
+.lxc .f-cau>li>p{position:relative;padding-left:28px}
+.lxc .f-cau>li>p::before{content:"×" / "";position:absolute;left:0;top:-.04em;font-size:1.125rem;line-height:1.2;color:var(--bad)}
+.lxc .f-cau>li>p+.fix{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);color:var(--ink)}
+.lxc .f-cau>li>.fix::before{content:"✓" / "";top:.62em;font-size:.9375rem;color:var(--ok)}
+.lxc .f-cau>li>p>b{display:block;margin-bottom:4px}
 /* a jobb oldali képletek: csendes jelzés, nem színes címke */
 .f-as .memo-row{margin:2px 0 0}
 .f-as :is(.memo,.memo-page,.memo-oh){padding:0;border:0;background:none;color:var(--lx-ink3);font-size:var(--t-s);font-weight:400}
@@ -1262,13 +1330,18 @@ li.done .row-t{color:var(--muted)}
 
 
 
-<script defer src="js/app.c380b3bec5.js"></script>
+<script defer src="js/app.2cb523a741.js"></script>
 
 
 
-<script defer src="js/data.759cbd0ed9.js"></script>
+<script defer src="js/data.f6177959ac.js"></script>
 
 
-<script defer src="js/app.12c92cead1.js"></script>
+
+
+
+
+
+<script defer src="js/app.750bed1239.js"></script>
 </body>
 </html>

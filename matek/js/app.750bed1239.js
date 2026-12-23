@@ -538,26 +538,31 @@
     const exam = (lr.exam ? linkOral(M(lr.exam, "inline")) + " " : "") + (sets ? "A 2024–2026-os " + EXAMS.length + " feladatsor közül " + sets + " tartalmazott olyan feladatot, amelynek ez a fő témája." : "");
     const mn = (LENYEG[id] ? F.key("A lényeg", '<span class="hlx">' + lxLede(LENYEG[id]) + "</span>") : "") +
       (e.plain ? F.b("Először egyszerűen", '<div class="prose hlx">' + linkOral(M(e.plain)) + "</div>") : "") +
-      (rq.length ? F.b("Ezt kéri a követelmény", F.map(rq) + '<p class="lx-note">Forrás: <a href="' + window.SOURCES[0].url + '" target="_blank" rel="noopener">Oktatási Hivatal, részletes vizsgakövetelmény</a> (2024-től). Az „OH” szám a hivatalos pont, a ' + l.num + '. az oldal saját leckeszáma. <a href="#/kovetelmenyek">Mind a követelmények</a></p>') : "") +
-      (exam ? F.b("Hol jön elő a vizsgán?", "<p>" + exam + "</p>") : "") + lxNotationHTML(l);
+      lxTiles(l) + (exam ? F.b("Hol jön elő a vizsgán?", "<p>" + exam + "</p>", "f-g") : "") + (rq.length ? F.b("", ERS.more("Ezt kéri a követelmény", F.map(rq) + '<p class="lx-note">Forrás: <a href="' + window.SOURCES[0].url + '" target="_blank" rel="noopener">Oktatási Hivatal, részletes vizsgakövetelmény</a> (2024-től). Az „OH” szám a hivatalos pont, a ' + l.num + '. az oldal saját leckeszáma. <a href="#/kovetelmenyek">Mind a követelmények</a></p>'), "f-g") : "") + lxNotationHTML(l);
     const as = F.box("Ezt fejből tudd", F.dl((l.cards || []).map((c, i) => home[i] === -2 ? null : lxFormula(l, i)).filter(Boolean))) + F.box("Mielőtt belekezdesz", prereqHTML(l)) +
       ((lr.aims || []).length ? F.box("A végére ezt tudod", "<ul>" + lr.aims.map(x => "<li>" + M(String(x).replace(/[;.]\s*$/, ""), "inline") + "</li>").join("") + "</ul>") : "");
     return F.sec({ id: "lenyeg", n: "Áttekintés", t: "Áttekintés", h: 1, mn, as });
   }
+  // a lecke témái képes csempéken: az első fogalom kis ábrája, cím, vezérkérdés
+  function lxTiles(l) {
+    return F.b("Ezt tanulod meg", '<ol class="lx-ti">' + lxTopics(l).map((t, i) => {
+      const n = [l.id + ":t" + i].concat((t.f || []).map(j => l.id + ":" + j)).find(k => window.KISABRA[k]);
+      return '<li><a href="#/tananyag/' + l.id + "/" + lxTid(i) + '" data-scroll="sec-' + lxTid(i) + '">' + (n ? window.kisabraHTML(n, true) : "") + "<b>" + M(t.r, "inline") + "</b><span>" + M(t.q, "inline") + "</span></a></li>"; }).join("") + "</ol>", "f-g");
+  }
   /* 2–6. Téma: kiemelt mondat, fogalmak magyarázattal, ábra, táblázat, példák, tipikus hibák, saját feladat; oldalt a téma képletei */
   function lxTopic(l, s, im, refs) {
     const i = s[3], t = lxTopics(l)[i], id = l.id, home = lxCardHome(l), vz = vizList(window.VISUALS && window.VISUALS[id]);
-    let mn = F.key("A legfontosabb", '<span class="hlx">' + M(String(t.l || "").replace(/==(.+?)==/g, '<mark class="hl hl-km">$1</mark>'), "inline") + "</span>") + (t.f || []).map(j => lxConcept(l, j, refs)).join("") +
-      (t.g || []).map(g => { const v = vz[g]; return v ? '<div class="f-b"><figure class="viz" data-viz="' + id + '" data-vi="' + g + '"><figcaption>' + esc(v.title.charAt(0).toUpperCase() + v.title.slice(1)) + '</figcaption><div class="viz-body"></div>' + (v.note ? '<p class="viz-note">' + M(v.note, "inline") + "</p>" : "") + "</figure></div>" : ""; }).join("") +
+    let mn = F.key("A legfontosabb", '<span class="hlx">' + M(String(t.l || "").replace(/==(.+?)==/g, '<mark class="hl hl-km">$1</mark>'), "inline") + "</span>") + window.kisabraHTML(id + ":t" + i).replace("<figure", '<figure id="kf-t-' + id + "-" + i + '"') + (t.f || []).map(j => lxConcept(l, j, refs)).join("") +
+      (t.g || []).map(g => { const v = vz[g]; return v ? '<div class="f-b f-g"><h3>Mozgatható ábra</h3><figure class="viz" data-viz="' + id + '" data-vi="' + g + '"><figcaption>' + esc(v.title.charAt(0).toUpperCase() + v.title.slice(1)) + '</figcaption><div class="viz-body"></div>' + (v.note ? '<p class="viz-note">' + M(v.note, "inline") + "</p>" : "") + "</figure></div>" : ""; }).join("") +
       (t.t || []).map(n => lxTableHTML(l, n)).join("");
     const ex = (t.p || []).slice().sort((a, b) => exRank(l.examples[a]) - exRank(l.examples[b]) || a - b), op = ex.filter(n => !l.examples[n].extra), first = op.length ? op : ex.slice(0, 1), more = ex.filter(n => !first.includes(n));
-    if (first.length) mn += F.b(first.length > 1 ? "Kidolgozott példák" : "Kidolgozott példa", first.map((n, k) => exampleHTML(l.examples[n], "pe-" + id + "-" + n, !k)).join("") +
-      (more.length ? ERS.more(more.length > 1 ? "Még " + more.length + " kidolgozott példa" : "Még egy kidolgozott példa", more.map(n => exampleHTML(l.examples[n], "pe-" + id + "-" + n)).join("")) : ""));
-    if ((t.h || []).length) mn += F.b("Itt szoktak elcsúszni", '<ul class="f-cau hlx">' + t.h.map(n => mistakeHTML(l.mistakes[n], "hi-" + id + "-" + n)).join("") + "</ul>");
+    if (first.length) mn += F.b(first.length > 1 ? "Kidolgozott példák" : "Kidolgozott példa", first.map(n => exampleHTML(l.examples[n], "pe-" + id + "-" + n)).join("") +
+      (more.length ? ERS.more(more.length > 1 ? "Még " + more.length + " kidolgozott példa" : "Még egy kidolgozott példa", more.map(n => exampleHTML(l.examples[n], "pe-" + id + "-" + n)).join("")) : ""), "f-g");
+    if ((t.h || []).length) mn += F.b("Itt szoktak elcsúszni", '<ul class="f-cau hlx">' + t.h.map(n => mistakeHTML(l.mistakes[n], "hi-" + id + "-" + n)).join("") + "</ul>", "f-g");
     const ns = (t.n || []).length ? lxTopicProbs(l, i) : [];
-    if (ns.length) mn += F.b("Próbáld ki", lxProblems(l, ns));
+    if (ns.length) mn += F.b("Próbáld ki", lxProblems(l, ns), "f-g");
     const cs = (l.cards || []).map((c, n) => home[n] >= 0 && (t.f || []).includes(home[n]) ? lxFormula(l, n, 1) : home[n] === -1 && (t.ka || []).includes(n) ? lxFormula(l, n, 1, 1) : null).filter(Boolean);
-    return F.sec({ id: s[0], i, n: strip(t.r), t: M(t.c || t.r, "inline"), k: M(t.q, "inline"), img: im, kov: (t.k || []).map(n => REQ[l.reqs[n]]).filter(Boolean).map(r => esc(String(r.text).replace(/\.\s*$/, "")) + (r.level === "E" ? " (emelt)" : "")), mn, as: F.box("Ezt fejből tudd", F.dl(cs)) });
+    return F.sec({ id: s[0], i, n: strip(t.r), t: M(t.c || t.r, "inline"), k: M(t.q, "inline"), img: im, kov: (t.k || []).map(n => REQ[l.reqs[n]]).filter(Boolean).map(r => esc(String(r.text).replace(/\.\s*$/, "")) + (r.level === "E" ? " (emelt)" : "")), mn, as: F.box("Ezt fejből tudd", F.dl(cs)) }).replace(/<p class="f-rq"><b>Követelmény:<\/b> ([\s\S]*?)<\/p>/, '<details class="f-rq lx-kov"><summary>Mit kér ebből a követelmény?</summary><p>$1</p></details>');
   }
   /* Így oldd meg: a megoldás lépései, melyik módszer mikor kell, hogyan ellenőrizd */
   function lxIgy(l, im) {
@@ -631,19 +636,17 @@
     });
     return (LX_HOME[l.id] = r);
   }
-  // a fogalom bővebb magyarázata: érthetőbben, példa, jó tudni
-  // a fogalom bővebb magyarázata: érthetőbben, példa, jó tudni; a „Részletesen” link leckénként egyszer (refs)
-  function lxPlusHTML(p, noteEx, refs) {
-    if (!p && !noteEx) return "";
+  // a fogalom bővebb magyarázata: érthetőbben, példa, jó tudni. A példa saját dobozban látszik; az „Érthetőbben” akkor, ha nincs kis ábra (különben az ábra magyaráz);
+  // a többi egy „Bővebben” sor mögött nyílik; a „Részletesen” link leckénként egyszer (refs)
+  function lxPlus(p, noteEx, refs, hasFig) {
     p = p || {};
-    const row = (lab, html) => '<div class="cx-r"><span class="cx-l">' + lab + "</span>" + html + "</div>";
-    let h = "";
-    if (p.m) h += row("Érthetőbben", '<div class="cx-t">' + M(p.m) + "</div>");
-    const ex = [p.p, noteEx].filter(Boolean);
-    if (ex.length) h += row("Példa", '<div class="cx-t">' + ex.map(x => "<p>" + M(x, "inline") + "</p>").join("") + "</div>");
-    if (p.j && p.j.length) h += row("Jó tudni", '<ul class="cx-j">' + p.j.map(x => "<li>" + M(x, "inline") + "</li>").join("") + "</ul>");
-    if (p.ref && BY_ID[p.ref] && !(refs && refs.has(p.ref))) { if (refs) refs.add(p.ref); h += '<p class="cx-ref">Részletesen: <a href="#/tananyag/' + p.ref + '">' + esc(BY_ID[p.ref].num + " " + BY_ID[p.ref].title) + "</a></p>"; }
-    return h ? '<div class="cx">' + h + "</div>" : "";
+    const ex = [p.p, noteEx].filter(Boolean), sec = (lab, html) => '<div class="kc-s"><h4>' + lab + "</h4>" + html + "</div>";
+    let top = "", more = "";
+    if (p.m) { if (hasFig) more += sec("Érthetőbben", M(p.m)); else top = '<div class="kc-e">' + M(p.m) + "</div>"; }
+    if (p.j && p.j.length) more += sec("Jó tudni", '<ul class="f-pts">' + p.j.map(x => "<li>" + M(x, "inline") + "</li>").join("") + "</ul>");
+    if (p.ref && BY_ID[p.ref] && !(refs && refs.has(p.ref))) { if (refs) refs.add(p.ref); more += '<p>Részletesen: <a href="#/tananyag/' + p.ref + '">' + esc(BY_ID[p.ref].num + " " + BY_ID[p.ref].title) + "</a></p>"; }
+    return top + (ex.length ? '<div class="kc-p"><h4>Példa</h4>' + ex.map(x => "<p>" + M(x, "inline") + "</p>").join("") + "</div>" : "") +
+      (more ? '<details class="kc-m"><summary>' + (p.m && hasFig ? "Bővebben, egyszerű szavakkal" : "Jó tudni még") + "</summary>" + more + "</details>" : "");
   }
   // áttekintő táblázatok (window.MTABLES): "+" igen, "-" nem, "+ szöveg" / "- szöveg" jelölés magyarázattal
   // egy hosszabb cella egyszer szerepel: az alatta levő azonos cellákkal összevonva (rowspan), távolabb visszautalással
@@ -672,11 +675,12 @@
       lxTBody(t, cell) + "</tbody></table></div>" +
       (t.tip ? '<p class="mt-tip"><span class="lx-lbl">Jó tudni</span>' + M(t.tip, "inline") + "</p>" : "") + "</div>";
   }
-  // egy fogalom: meghatározás, érthetőbben, példa, jó tudni; a képlete a jobb oldali dobozban van
+  // egy fogalom: meghatározás, mellette kis ábra (58b–58f), alatta példa és nyitható kiegészítés; a képlete a jobb oldali dobozban van
   function lxConcept(l, j, refs) {
     const c = l.concepts[j], id = l.id, plus = (window.CONCEPT_PLUS || {})[id] || {};
     const noteEx = lxCardHome(l).map((hm, i) => hm === j && NOTES[id + ":" + i] ? NOTES[id + ":" + i][1] : "").filter(Boolean)[0] || "";
-    return '<div class="f-b f-c hlx" id="fo-' + id + "-" + j + '" tabindex="-1"><h3>' + M(c[0], "inline") + '</h3><div class="f-cd">' + M(c[1]) + "</div>" + lxPlusHTML(plus[c[0]], noteEx, refs) + "</div>";
+const fig = window.kisabraHTML(id + ":" + j);
+    return '<div class="f-b f-c kc hlx' + (fig ? " kc-f" : "") + '" id="fo-' + id + "-" + j + '" tabindex="-1"><div class="kc-d"><h3>' + M(c[0], "inline") + '</h3><div class="f-cd">' + M(c[1]) + "</div></div>" + fig + '<div class="kc-x">' + lxPlus(plus[c[0]], noteEx, refs, !!fig) + "</div></div>";
   }
   // minden képlet, ami a Fogalmak és képletek fejezetben megjelenik (felolvasott alakban)
   function lxShownSpeech(l) {
@@ -698,7 +702,7 @@
     const n = X(l).notation; if (!n || !n.length) return "";
     const shown = (l.concepts || []).flatMap(c => lxMath(c[1])).concat((l.cards || []).flatMap(c => lxMath(c[1]))).map(lxSp).join(" | ");
     const rows = n.filter(r => !lxMath(r[0] + " " + r[1]).some(f => /=/.test(f) && lxSp(f).length >= 6 && shown.includes(lxSp(f))));
-    return rows.length ? F.b("Jelölések", F.table(["Jel", "Mit jelent?"], rows.map(r => [M(r[0], "inline"), M(r[1], "inline")]), { cap: "Jelölések" })) : "";
+    return rows.length ? F.b("", ERS.more("Jelölések, amelyekkel találkozol", F.table(["Jel", "Mit jelent?"], rows.map(r => [M(r[0], "inline"), M(r[1], "inline")]), { cap: "Jelölések" })), "lx-jel") : "";
   }
 
   const LX_TICK = '<span class="lx-ck" aria-hidden="true">✓</span>';
@@ -724,7 +728,7 @@
     return h + "</div></div>";
   }
   function lxGo(tg) {
-    const dd = tg.closest("details"); if (dd && !dd.open) dd.open = true;
+    const dd = tg.closest("details") || (tg.matches(".example") ? tg.querySelector("details") : null); if (dd && !dd.open) dd.open = true;
     tg.scrollIntoView({ block: "start" });
     const hh = /^H[2-4]$/.test(tg.tagName) ? tg : tg.querySelector("h2");
     if (hh) { hh.setAttribute("tabindex", "-1"); hh.focus({ preventScroll: true }); }
@@ -788,7 +792,7 @@
     "Pascal-háromszög", "logikai szita", "szitaformula", "komplementer-módszer", "komplementer módszer", "binomiális tétel", "számelmélet alaptétele", "teljes indukció", "indirekt bizonyítás", "kerületi szögek tétele",
     "középponti és kerületi szögek tétele", "szögfelezőtétel", "húrnégyszögek tétele", "érintőnégyszögek tétele", "érintőszakaszok tétele", "Bolzano-tétel", "összegképlet", "törlesztőképlet", "hatványazonosságok",
     "nevezetes azonosságok", "logaritmus azonosságai", "teljes valószínűség tétele", "Bayes-tétel", "Venn-diagram", "Euler-egyenes", "Feuerbach-kör", "Steiner-tétel"];
-  const HL_SKIP = "a,button,h1,h2,h3,h4,h5,summary,code,svg,label,input,textarea,select,.hl,.chip,.lx-lbl,.m-tag,.mf,.mathblock,.katex,dt,.bv-k,.sr-only,.lvl,.tag,.lx-steps>li>b,.f-cau li>p:first-child>b,.f-t th";
+  const HL_SKIP = "figcaption,a,button,h1,h2,h3,h4,h5,summary,code,svg,label,input,textarea,select,.hl,.chip,.lx-lbl,.m-tag,.mf,.mathblock,.katex,dt,.bv-k,.sr-only,.lvl,.tag,.lx-steps>li>b,.f-cau li>p:first-child>b,.f-t th";
   const hlEscR = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const hlPat = v => hlEscR(v).replace(/a$/, "[aá]").replace(/e$/, "[eé]").replace(/[-–]/g, "[-–]");
   function hlGroup(list, tail) {

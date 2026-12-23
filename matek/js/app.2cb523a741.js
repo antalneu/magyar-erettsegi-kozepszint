@@ -305,6 +305,8 @@
     }
     return render(src, false);
   }
+  // rövid képlet utáni írásjel nem kerülhet egyedül a következő sorba
+  const glue = (h, t, p) => p && vis(t) <= 14 ? '<span class="mf-n">' + h + p + "</span>" : h + p;
   // mode: "body" (alapértelmezett): tördelhet és kiemelhet; "inline": címekben, rövid címkékben soha nem emel ki
   // "card": mint a body, de ha a szöveg egyetlen képlet, az kiemelt blokk lesz
   function M(html, mode) {
@@ -337,14 +339,14 @@
       return render(rowsTeX(rows, ""), true, items.map((t, i) => t + (conds[i] ? ", ahol " + conds[i].replace("\\quad", "") : "")).join("; "));
     });
     s = s.replace(/\$([^$\n]+?)\$([.,;:]?)/g, (m0, t, p, off, all) => {
-      if (mode === "inline") return tex(t, false) + p;
+      if (mode === "inline") return glue(tex(t, false), t, p);
       // a „magas” képlet csak akkor kerül saját sorba, ha a mondat (bekezdés) végén áll; mondat közben a sorban marad,
       // különben a mondat maradéka és a pontszám-jelvény árván, külön sorba kerülne
       const atEnd = /^\s*(<\/(p|li|div|td|dd)>|<span class="pt"|<br|$)/.test(all.slice(off + m0.length));
       const chain = chainToAligned(t, p);
       if (chain || t.length > LONG_INLINE || (tall(t) && atEnd)) return tex(t, true, p);
-      if (tall(t)) return '<span class="mf-tall">' + tex(t, false) + "</span>" + p;
-      return tex(t, false) + p;
+      if (tall(t)) return glue('<span class="mf-tall">' + tex(t, false) + "</span>", t, p);
+      return glue(tex(t, false), t, p);
     });
     return s;
   }
