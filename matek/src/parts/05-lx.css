@@ -96,3 +96,7 @@
 .f-co.one .f-mn>.f-b:not(.mt){max-width:46rem}
 .lxc .f-cau p+p{margin-top:0}
 .lxc .problem-head>:first-child{padding-left:0}
+/* szint- és függvénytábla-jelek: színes szöveg, doboz nélkül (a háttér a kártyán nem látszott, csak a behúzás) */
+.lvl.lvl,.memo.memo{padding:0;border:0;background:none}
+.lvl.l4{color:var(--ink)}
+@media (max-width:600px){.filters label:has(select){width:100%}}

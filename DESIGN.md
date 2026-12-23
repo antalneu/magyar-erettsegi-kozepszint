@@ -114,6 +114,10 @@ Az oldalak az `ERS.view` függvényeiből épülnek (`shared/ers-core.js`), a st
 | `wrap` | egy kész oldal kettéosztása sötét és világos részre (`ls`, `ts`, `he`) |
 | `pic`, `credits` | kép két méretben, és a lap alján a képek forrása |
 
+- **Lenyíló sor:** mindegyik végén ugyanaz a kis nyíl áll, nyitva megfordul. A választómezők nyila is egységes.
+- **Szűrők, űrlapok:** doboz nélkül, közvetlenül a lap hátterén.
+- **Halvány kiemelés:** nagyobb sárgás felület (a „Jegyezd meg” doboz) a `--hilite-soft` színt kapja, nem a kiemelő teli sárgáját.
+
 ## Képek
 
 Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/img/<lecke>-800.webp` és `-1600.webp`). A témakörök és a csempék ezek közül választanak egyet.
@@ -126,6 +130,16 @@ Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/i
 - A nagyobb méret csak igény szerint töltődik; internet nélkül a kisebb jelenik meg.
 - A sötétítés a legvilágosabb képen is ≥ 4,5:1 kontrasztot ad a címnek, a leírásnak és a menünek. Az axe kép fölött nem mér, ezt külön kell ellenőrizni.
 - Új képnél nézd meg a feliratot és a kivágást 390 és 1280 px-en is.
+
+## Térképek
+
+A töri 17 saját térképe ugyanabban a fekete, letisztult világban van, mint az oldal. A rajz a töri repó `src/maps/` mappájában van, a színek a `src/styles.css` `--map-*` változóiban, külön a világos és a sötét témához.
+
+- Lapos, tompa kitöltések, köztük vékony rés; keret, árnyék és textúra nincs. A tenger a legmélyebb, a semleges szárazföld eggyel világosabb.
+- **Sárga csak a kulcselem:** az új határ, a frontvonal, a vasfüggöny. Minden más vonal fehér vagy tompa.
+- Feliratok Barlow betűvel, normál nagybetűzéssel, a térképpel azonos színű szegéllyel. Telefonon az apró feliratok helyett fehér számok, a nevük a térkép alatt.
+- A jelmagyarázat doboz nélkül, szögletes színmintákkal a térkép alatt áll. Telefonon a térkép a képernyő teljes szélességét kitölti.
+- A térképlistán a kis képeken csak a rajz és az útvonalak látszanak, felirat és apró jel nem.
 
 ## Ikon
 
