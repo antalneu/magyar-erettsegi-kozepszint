@@ -51,7 +51,7 @@ Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb v
 ### Betűk
 
 - **Barlow** 400, 500, 600 mindennek (cím 500), **KaTeX** a képleteknek. Az oldallal együtt töltődik (`assets/fonts/`, SIL OFL 1.1).
-- **Méretek:** `--t-s` 15, `--t-b` 18, `--t-m` 24, 28 (telefonos jelenetcím), `--t-l` 32, `--t-xl` 36–52 px, `--t-xxl` 46–108 px (csak a kezdőoldal tárgynevei; az ablak szélességét és magasságát is követi). 12 px csak az alsó sáv felirata. A `check-shared` teszt ellenőrzi.
+- **Méretek:** `--t-s` 15, `--t-b` 18, `--t-m` 24, 28 (telefonos jelenetcím), `--t-l` 32, `--t-xl` 36–52 px, `--t-xxl` 46–108 px (csak a kezdőoldal tárgynevei; az ablak szélességét és magasságát is követi). A `check-shared` teszt ellenőrzi.
 - Nagybetűs, ritkított címke és szemöldökcím nincs. Mondatkezdő nagybetű a címekben is.
 - Szövegsor legfeljebb 44em. Címeken `text-wrap: balance`.
 - **Magyar tipográfia:** „…” és »…«, gondolatjel, tizedesvessző, nem törő szóköz a szám és a mértékegység között, tegezés.
@@ -66,7 +66,7 @@ Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb v
 
 ## Keret
 
-- **Fejléc:** mindig fekete, 64 px (telefonon 56); képes fej fölött átlátszó, görgetéskor kap hátteret. Szóvédjegy, tárgyváltó, a négy fő menüpont (Ma, Tananyag, Gyakorlás, Haladás), keresés, beállítások. Telefonon a négy menüpont az alsó sávban van; összesen legfeljebb 8 navigációs vezérlő.
+- **Fejléc:** mindig fekete, 64 px (telefonon 56); képes fej fölött átlátszó, görgetéskor kap hátteret. Szóvédjegy, tárgyváltó, a négy fő menüpont (Ma, Tananyag, Gyakorlás, Haladás), keresés, beállítások. Telefonon a négy menüpont az alsó sávban van, ikon nélkül, félkövér (600) szöveggel, az aktuális fehér, fölötte sárga vonallal; összesen legfeljebb 8 navigációs vezérlő.
 - A tárgyváltó ugyanarra az oldalra visz a másik tárgyban, ha van megfelelője.
 - **Lábléc:** a képek forrása, a feladatlapok forrása, hol van a haladás.
 
