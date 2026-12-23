@@ -230,7 +230,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify(manifest
 // a képek és PDF-ek megnyitáskor vagy a kezdőoldal tantárgyankénti letöltés gombjával. Minden fájl tartalomhash-sel (a service worker ebből tudja, mi változott).
 const walk = (d, pre = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name), pre + e.name + '/') : [pre + e.name]);
 const sha = (b) => crypto.createHash('sha1').update(b).digest('hex').slice(0, 12);
-const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, ...FONTS.map(x => 'shared/fonts/' + x.file), ...['heade', 'ir-petofi', 'kozepkor-honfoglalas-kalandozasok', 'szamtani-mertani'].map(k => `shared/img/${k}-800.webp`), 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
+const PORTAL = ['index.html', 'manifest.webmanifest', 'offline-assets.json', ERS_FILES.js, ERS_FILES.css, ...FONTS.map(x => 'shared/fonts/' + x.file), ...['sz-temakifejto-eletmu', 'kozepkor-honfoglalas-kalandozasok', 'integral', 'ir-vilag-modern'].map(k => `shared/img/${k}-800.webp`), 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'];
 const APP_FILE = /^(magyar|tori|matek)\/(index\.html|data\/[^/]+\.json|fonts\/[^/]+\.woff2|js\/[^/]+\.(js|css))$/;
 const APPS = { magyar: [], tori: [], matek: [], review: [] }, appBytes = { magyar: 0, tori: 0, matek: 0, review: 0 };
 // a közös Ismétlés (oldal, kártya- és feladatlisták, PDF-író) külön csoport: a service worker akkor teszi el, amikor megnyitják

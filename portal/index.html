@@ -20,10 +20,50 @@ main:focus{outline:none}
 .skip:focus{left:8px}
 h1,h2,h3,p,dl,dd{margin:0}
 .lead{margin:12px 0 0;color:var(--ink-2);max-width:36em}
-/* a három tárgy */
-.subjects:empty{min-height:380px}
-.subj .gyl{display:flex;flex-wrap:wrap;gap:2px 14px}
-.pt-plan{margin:34px 0 0!important;color:var(--ink-2)}
+/* a nyitó: tárgyanként egy sor nagy betűkkel; a nyitott sor kinyílik a képével, a folytatással és a haladással.
+   A sorok magassága a tartalomból jön (nincs egymásra tolt szöveg), a betűk mérete az ablak szélességét és magasságát is követi. */
+:root:root main:has(>.nb){padding-top:0}
+:root:root main>.nb{max-width:none;margin:calc(-1*var(--top)) calc(-1*var(--g)) 0}
+.nb{list-style:none;padding:0;display:flex;flex-direction:column;min-height:max(600px,100svh);background:#000}
+.nb>li{position:relative;isolation:isolate;overflow:hidden;flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;padding:10px var(--g);transition:flex-grow .45s var(--ease)}
+.nb>li+li{border-top:1px solid var(--line)}
+.nb>li:first-child{padding-top:calc(var(--top) + 10px)}
+.nb>.n{flex-grow:40;justify-content:flex-end;padding-bottom:32px}
+.nb .eg-im{position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .45s}
+.nb .n>.eg-im{opacity:1}
+.nb .eg-im::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000000cc,#000000b0 130px,#00000094 230px,#0000000f 370px)}
+.nb h2{margin:0;font:inherit}
+.nb h2 button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 40px;align-items:center;width:100%;min-height:44px;cursor:pointer}
+.nb h2 button::after{content:"";position:absolute;inset:0}
+.nb h2 button:focus-visible{outline:0}
+.nb h2 button:focus-visible::after{outline:3px solid var(--ink);outline-offset:-5px}
+.nb .w{font:500 var(--t-xxl)/1.2 var(--disp);letter-spacing:.005em;color:var(--ink-3);transition:color .3s}
+.nb .n .w,.nb h2 button:hover .w{color:var(--ink)}
+.nb .mt{display:grid;gap:2px;justify-items:end;text-align:right;font:400 var(--t-b)/1.4 var(--sans);color:var(--ink-3)}
+.nb .n .mt{color:var(--ink)}
+.nb .gyl{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:flex-end}
+.nb .al{position:relative;display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s var(--ease)}
+.nb .n .al{grid-template-rows:1fr;visibility:visible}
+.nb .al>div{margin:0 -3px;min-height:0;overflow:hidden;display:flex;align-items:center;gap:12px}
+.nb .al .eg-bt{margin:18px 0 3px 3px}
+.nb .al .eg-bt+.eg-bt{margin-left:0}
+.nb .al .it{flex:1;min-width:0;margin:18px 3px 0 20px}
+.nb .eg-sv{height:16px;gap:2px;margin-top:4px}
+.nb .eg-sv i{height:6px;max-width:none;background:#ffffff59}
+.nb .eg-sv .d{background:#fff}
+.nb .eg-sv .c{height:14px;background:var(--now)}
+@media(max-width:760px){
+  .nb h2 button{grid-template-columns:minmax(0,1fr)}
+  .nb .eg-im::after{background:linear-gradient(0deg,#000000d1,#000000b8 190px,#0000009c 270px,#0000000f 380px)}
+  .nb .mt{justify-items:start;text-align:left}
+  .nb .gyl{justify-content:flex-start}
+  .nb>.n{padding-bottom:22px}
+  .nb .al>div{flex-wrap:wrap}
+  .nb .al .it{flex:1 0 100%;order:-1;margin:12px 0 0}
+  .nb .al .eg-bt{flex:1;padding-inline:12px}
+}
+.pt-in{margin:0;color:var(--ink-2)}
+.pt-plan{margin:8px 0 0!important;color:var(--ink-2)}
 .pt-plan:empty{min-height:1.6em}
 /* a hajtás alatt, csendben: lenyitható sorok egy-egy összefoglalóval */
 .more{max-width:900px}
@@ -73,11 +113,11 @@ h1,h2,h3,p,dl,dd{margin:0}
 <a class="skip" href="#main">Ugrás a tartalomra</a>
 <header class="ers-hd pt-hd"><div class="ers-hd-in"><a class="ers-brand" href="index.html">érettségi</a></div></header>
 <main id="main" tabindex="-1">
-  <header class="eg-he eg-dk eg-big" id="hero"><div class="eg-tx"><h1>Magyar, töri és emelt matek érettségi, leckéről leckére</h1><p>A 2024 óta érvényes vizsgaleírás szerint. Internet nélkül is működik.</p></div></header>
-  <section class="eg-rm eg-lt" aria-labelledby="sjh"><h2 class="ers-sr" id="sjh">Tantárgyak</h2><ul class="eg-tg subjects" id="subjects" style="margin-top:0"></ul>
-  <p class="pt-plan" id="pt-plan"></p></section>
+  <h1 class="ers-sr">Magyar, töri és emelt matek érettségi, leckéről leckére</h1>
+  <ul class="nb eg-dk" id="subjects" aria-label="Tantárgyak"></ul>
+  <section class="eg-rm eg-lt" aria-label="Mai idő"><p class="pt-in">A 2024 óta érvényes vizsgaleírás szerint. Internet nélkül is működik.</p><p class="pt-plan" id="pt-plan"></p></section>
   <div id="time"></div>
-  <section class="eg-rm eg-lt" aria-label="Továbbiak"><div class="more"><a class="sec sec-a" href="ismetles.html"><span class="h">Ismétlés PDF-ben</span><span class="sum">Hivatalos feladatok</span><svg class="sx" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg></a>
+  <section class="eg-rm eg-lt" aria-label="Továbbiak"><div class="more">
   <details class="sec" id="terv"><summary><h2 id="kth">Közös terv</h2><span class="sum" id="sum-terv"></span><svg class="sx" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg></summary><div class="sec-b"><p>A napi időd a kiválasztott tárgyak között oszlik meg, a hátralévő leckék és a vizsgáig hátralévő napok arányában. A tárgyak saját terve is ehhez igazodik.</p><div id="ers-plan"><p class="app-note">A közös terv nem töltődött be. Frissítsd az oldalt.</p></div></div></details>
   <details class="sec" id="app"><summary><h2 id="aph">Telepítés és offline</h2><span class="sum" id="sum-app"></span><svg class="sx" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg></summary><div class="sec-b"><p>Ikon a kezdőképernyőn, és internet nélkül is működik: a leckék, a szóbeli tételek, a gyakorlás és a haladásod.</p>
     <dl class="spec" id="app-status"></dl>
@@ -131,18 +171,34 @@ h1,h2,h3,p,dl,dd{margin:0}
   ];
   var prof = window.ERS && ERS.profile ? ERS.profile.get() : null, chosen = prof && prof.onboarded ? prof.subjects : ['m', 't', 'e'];
   var shown = subj.filter(function (s) { return chosen.indexOf(s.k) >= 0; }).concat(subj.filter(function (s) { return chosen.indexOf(s.k) < 0; }));
-  var V = window.ERS && ERS.view, IMG = { m: 'ir-petofi', t: 'kozepkor-honfoglalas-kalandozasok', e: 'szamtani-mertani' }, IN = { m: 'Magyarból', t: 'Töriből', e: 'Matekból' };
+  /* a nyitó képei: fekvő képek, hogy a sávot szélétől széléig kitöltsék */
+  var V = window.ERS && ERS.view, IMG = { m: 'sz-temakifejto-eletmu', t: 'kozepkor-honfoglalas-kalandozasok', e: 'integral', i: 'ir-vilag-modern' };
+  var WORD = { m: 'Magyar', t: 'Történelem', e: 'Matek' }, KEZD = { m: 'Magyarral', t: 'Törivel', e: 'Matekkal' };
+  var isDone = { m: function (id) { return !!(mls[id] && mls[id].done); }, t: function (id) { var p = tl[id]; return !!(p && Array.isArray(p.steps) && p.steps.length >= 7); }, e: eIsDone };
   var url = function (s) { return s.d.href + (s.last ? '#/tananyag/' + encodeURIComponent(s.last) : ''); };
-  /* a nyitó azt a leckét ajánlja, ahol legutóbb jártál */
-  var cur = shown.filter(function (s) { return s.last; }).sort(function (a, b) { return ERS.lastMod(b.k) - ERS.lastMod(a.k); })[0], lf = cur && left(cur.d.exam);
+  /* az a tárgy nyílik ki elsőnek, amelyikben legutóbb jártál */
+  var cur = shown.filter(function (s) { return s.last; }).sort(function (a, b) { return ERS.lastMod(b.k) - ERS.lastMod(a.k); })[0] || shown[0];
   if (V) {
-    $('hero').outerHTML = cur
-      ? V.hero({ img: V.key(cur.last, 'heade'), big: 1, h: esc(cur.d.lessons[cur.last]), p: IN[cur.k] + ' itt tartasz.' + (lf > 0 ? ' Még ' + lf + ' nap van az írásbeliig.' : ''), acts: V.bt(url(cur), 'Folytatom') + V.bt(cur.d.href, 'Mai terv', 'o') })
-      : V.hero({ img: 'heade', big: 1, h: 'Magyar, töri és emelt matek érettségi, leckéről leckére', p: 'A 2024 óta érvényes vizsgaleírás szerint. Internet nélkül is működik.', acts: V.bt(shown[0].d.href, { m: 'Magyarral', t: 'Törivel', e: 'Matekkal' }[shown[0].k] + ' kezdem') + V.bt('#terv', 'Beállítom az időmet', 'o') });
-    $('subjects').innerHTML = V.tiles(shown.map(function (s) {
-      var l = left(s.d.exam), gy = s.gy ? '</span><span class="s gyl">Szóbeli tételek: <span><b>' + s.gy.ok + '</b> megy</span><span><b>' + s.gy.mid + '</b> bizonytalan</span><span><b>' + s.gy.no + '</b> még nem</span>' : '';
-      return { img: IMG[s.k], href: url(s), attr: ' class="subj ' + s.k + '"', t: esc(s.name), p: s.done / s.d.total, s: s.done + ' / ' + s.d.total + ' lecke kész</span><span class="s">' + (l > 0 ? 'Írásbeli ' + parse(s.d.exam).toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' }) + ', még ' + l + ' nap' : esc(s.lvl)) + gy };
-    })).replace(/^<ul[^>]*>|<\/ul>$/g, '');
+    var nbRow = function (o) {
+      return '<li class="' + o.c + (o.open ? ' n' : '') + '">' + V.pic(o.img, '100vw', o.open, o.pos) + '<h2><button type="button" aria-expanded="' + !!o.open + '" aria-controls="nb-' + o.k + '"><span class="w">' + o.w + '</span> <span class="mt">' + o.m + '</span></button></h2><div class="al" id="nb-' + o.k + '"><div>' + o.b + '</div></div></li>';
+    };
+    $('subjects').innerHTML = shown.map(function (s) {
+      var l = left(s.d.exam), gy = s.gy ? '<span class="gyl">Szóbeli tételek: <span><b>' + s.gy.ok + '</b> megy</span><span><b>' + s.gy.mid + '</b> bizonytalan</span><span><b>' + s.gy.no + '</b> még nem</span></span>' : '';
+      return nbRow({ k: s.k, c: 'subj ' + s.k, open: s === cur, img: IMG[s.k], pos: s.k === 't' ? '50% 33%' : '', w: WORD[s.k],
+        m: '<span>' + s.done + ' / ' + s.d.total + ' lecke kész</span><span>' + s.lvl.charAt(0).toUpperCase() + s.lvl.slice(1) + (l > 0 ? ', írásbeli ' + parse(s.d.exam).toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' }) + ', még ' + l + ' nap' : '') + '</span>' + gy,
+        b: (s.last ? V.bt(url(s), 'Folytatom') + V.bt(s.d.href, 'Mai terv', 'o') : V.bt(s.d.href, s.done ? 'Mai terv' : KEZD[s.k] + ' kezdem') + V.bt('#terv', 'Napi idő', 'o')) +
+          '<div class="it">' + (s.last ? 'Itt tartasz: ' + esc(s.d.lessons[s.last]) : s.done ? 'A mai terv mutatja a következő leckét' : 'Még nem kezdted el') + V.segs(Object.keys(s.d.lessons).map(function (id) { return isDone[s.k](id) ? 'd' : id === s.last ? 'c' : ''; })) + '</div>' });
+    }).join('') + nbRow({ k: 'i', c: 'ism', img: IMG.i, w: 'Ismétlés', m: '<span>Mindhárom tárgyból</span><span>Hivatalos feladatok PDF-ben</span>', b: V.bt('ismetles.html', 'Összeállítom') + '<div class="it">Kiválasztod a témaköröket, és PDF-et kapsz a hozzájuk tartozó hivatalos feladatokból.</div>' });
+    /* egyszerre egy sor van nyitva; egérrel elég fölé állni, érintésre és billentyűzettel a sor gombja nyitja */
+    var nb = $('subjects'), nbT, nbOpen = function (li) {
+      if (li.classList.contains('n')) return;
+      [].forEach.call(nb.children, function (x) { var on = x === li; x.classList.toggle('n', on); x.querySelector('button').setAttribute('aria-expanded', String(on)); });
+    };
+    nb.addEventListener('click', function (e) { var b = e.target.closest('h2 button'); if (b) { clearTimeout(nbT); nbOpen(b.closest('li')); } });
+    if (window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+      nb.addEventListener('mousemove', function (e) { var li = e.target.closest('.nb>li'); if (li === nb._h) return; nb._h = li; clearTimeout(nbT); if (li) nbT = setTimeout(function () { nbOpen(li); }, 110); });
+      nb.addEventListener('mouseleave', function () { nb._h = null; clearTimeout(nbT); });
+    }
     /* mennyi időd van: a megjelölt tárgyakból, a legutóbbi elöl */
     var T = { 5: { m: ['Memoriter-gyakorló', '#/gyakorlas/memoriter'], t: ['Évszám-gyakorló', '#/gyakorlas/evszam'], e: ['Képletek leckénként', '#/kepletek'] },
       15: { m: ['Vegyes kvíz, 10 kérdés', '#/gyakorlas/kviz'], t: ['Témakör-felmérés, 10 kérdés', '#/felmeres'], e: ['Egy hivatalos részfeladat', '#/erettsegi'] },
