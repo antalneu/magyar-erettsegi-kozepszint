@@ -97,4 +97,16 @@ if (fs.existsSync(TD)) {
   await br.close(); srv.close();
   console.log(`matek: ${w.LESSONS.length} lecke, ${Object.values(TEM).reduce((a, x) => a + x.length, 0)} téma`);
 }
+// ---- témaképek (shared/img/temak.json): témánként egy kép, leckén belül nincs ismétlés (null: a lecke saját képe), minden kép megvan és szerepel a források közt
+{
+  const TP = J(path.join(ROOT, 'shared/img/temak.json')), PX = J(path.join(ROOT, 'shared/img/kepek.json')), SRC = fs.readFileSync(path.join(ROOT, 'shared/img/FORRASOK.md'), 'utf8'), w = {};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'matek/src/parts/62b-temak.js'), 'utf8'), { window: w });
+  const N = {}; for (const T of [J(path.join(ROOT, 'data/fejezetek.json')), J(path.join(ROOT, '../tori-erettsegi/src/data/fejezetek.json')), w.TEMAK]) for (const [id, x] of Object.entries(T)) N[id] = (Array.isArray(x) ? x : x.t).length;
+  for (const [id, a] of Object.entries(TP)) {
+    const k = a.filter(Boolean); if (a.length !== N[id]) F(`${id}: ${a.length} témakép, ${N[id]} téma`);
+    if (new Set(k).size !== k.length || k.includes(id)) F(`${id}: ismétlődő témakép`);
+    k.forEach(x => { if (!PX[x] || !SRC.includes('| ' + x)) F(`${id}: a(z) ${x} képnek nincs forrása`); });
+  }
+  console.log(`témaképek: ${Object.keys(TP).length} lecke`);
+}
 console.log(bad ? `TÉMÁK: ${bad} hiba` : 'TÉMÁK: minden rendben'); process.exit(bad ? 1 : 0);

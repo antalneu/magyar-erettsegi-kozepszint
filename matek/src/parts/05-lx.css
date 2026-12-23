@@ -46,7 +46,10 @@
 .lx-steps>li::before{content:counter(st);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:.9375rem;line-height:1}
 .lx-steps>li>b:first-child{display:block;font-weight:500}
 .lx-meth{margin:4px 0 0;font-size:1.125rem;color:var(--lx-ink2)}
-.lxc .example{margin:16px 0 0;padding:14px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+/* kidolgozott példa és „Próbáld ki”: egy panel, benne a képletek külön doboz nélkül; a lépések címkéje a szöveg mellett */
+.lxc .example,.lxc .f-mn .problem{margin:14px 0 0;padding:20px 24px;border:0;border-radius:0;background:var(--raised);box-shadow:none}
+.lxc .example .mathblock,.lxc .problem .mathblock{margin:6px 0;padding:0;background:none;border:0}
+@media (min-width:761px){.lxc .example .ex-sec{grid-template-columns:9.5rem minmax(0,1fr);gap:0 18px}.lxc .example .ex-sec .ex-label{margin:0;padding-top:.15em}}
 .lxc .example h4{margin:0}
 .ex-lv{font-size:.9375rem;color:var(--lx-ink3);margin:2px 0 8px}
 .example details{margin:10px 0 0}

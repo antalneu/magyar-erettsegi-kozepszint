@@ -679,3 +679,10 @@ A felület most egy összecsukott sorban mutatja az `interpretation`-t és a `mo
 - `literature.interpretation`: 21 lecke rövidült (lásd fent). `data/learn`: 133 `basis` javítva, gépi ellenőrzés: 504 hivatkozás, 0 hibás.
 - Végső futás a munkakönyvtárban (`/home/user/wt/m-content/magyar-erettsegi-kozepszint`). `validate.mjs`: „Hibák: 0, figyelmeztetések: 39”. `check-learn.mjs`: „Hibák: 0, figyelmeztetések: 0”. `build.mjs`, `build-matek.mjs` és `build-combined.mjs` hiba nélkül, tükör nélkül. `check-template.mjs --only magyar`: „SABLON: minden rendben (47 lecke, 1 tárgy)”. `audit-clutter`: a magyar leckékben 2 ismétlődő egység (a két szándékos refrén).
 - Az indexelt tömbök (`check.tasks`, `cards`, `check.quick`) sorrendje és elemszáma változatlan; kidolgozott példa nem törlődött (mind a 47 leckében pontosan 3 van).
+
+# Tényjavítások a témákra bontás után (2026. december)
+
+A leckék `unverified` megjegyzéseinek ellenőrzésekor talált két biztos hiba. A kvízek kérdései, válaszai és sorrendje nem változott.
+
+- **Örkény István: Tóték.** Volt: „kisregény 1964, dráma 1967”. Most: „kisregény 1966, dráma 1967” (`ir-masodik-felszazad`, `ir-drama-magyar`, `data/works/lit-hatar-a.json`, `data/authors/lit-20-c.json`). Forrás: [Tóték (kisregény)](https://hu.wikipedia.org/wiki/T%C3%B3t%C3%A9k_(kisreg%C3%A9ny)): a Kortárs 1966. augusztusi számában jelent meg, a darabot a Thália Színház 1967. február 24-én mutatta be.
+- **Szabó Magda: Az ajtó.** Volt: Emerenc senkit nem enged be a lakásába. Most: szinte senkit, végül az írónő beléphet (`ir-masodik-felszazad`, `data/works/lit-20-c.json`). Forrás: [Az ajtó](https://hu.wikipedia.org/wiki/Az_ajt%C3%B3).

@@ -1659,7 +1659,7 @@ function lxCalls(l, st, noEx) {
 /* ---------- A lecke részei (ERS.film; a sorrendjüket az lxSecs adja) ---------- */
 var F = ERS.film;
 /* rész: a belső azonosítók (űrlapmezők, súgók) résszel kiegészítve, hogy az egész leckében egyediek legyenek */
-function lxSec(o, n) { o.pos = '50% 30%'; o.mn = suffixIds(o.mn, 's' + n); if (o.as) o.as = suffixIds(o.as, 's' + n); return F.sec(o); }
+function lxSec(o, n) { o.mn = suffixIds(o.mn, 's' + n); if (o.as) o.as = suffixIds(o.as, 's' + n); return F.sec(o); }
 /* felsorolás: „**kulcs:** szöveg” pontokból táblázat, különben rövid lista; más szerkezet a szokásos módon */
 function lxPts(src) {
   var ls = String(src || '').split('\n').filter(function (x) { return x.trim(); }), LI = /^\s*[-•]\s+/;
@@ -1692,13 +1692,15 @@ function lxSplit(l, src, withWork) {
   Object.keys(own).forEach(function (k) { t[k] = j(own[k]); });
   return { t: t, rest: j(rest) };
 }
-/* 1. Áttekintés: a lényeg öt mondatban, mit kér a követelmény és hol van, a művek egy vonalon; oldalt a vizsga */
+/* 1. Áttekintés: a lényeg egy mondatban, a lecke pontokban, mit kér a követelmény és hol van, a művek egy vonalon; oldalt a vizsga */
 function lxOver(l, C, left) {
   var ov = l.overview || {}, T = lxTopics(l), lit = l.literature, au = lxAuthors(l), rq = [], id = l.id;
   T.forEach(function (x, i) { (x.k || []).forEach(function (t) { var r = rq.filter(function (q) { return q.t === esc(t); })[0], to = [lxTid(i), (i + 2) + '. ' + x.r, '#/tananyag/' + id + '/' + lxTid(i)]; if (r) r.to.push(to); else rq.push({ t: esc(t), to: [to] }); }); });
   var ex = ov.examUse ? md(ov.examUse) : '', pre = (ov.prereq && ov.prereq.length ? ov.prereq : l.prereq || []).filter(function (x) { return has(L, x); });
   var line = lxWorks(l).map(function (w) { var y = lxYear(w.published); return y && [y.y, esc(yearLabel(w.published)), '<i>' + esc(w.title) + '</i>']; }).filter(Boolean).sort(function (a, b) { return a[0] - b[0]; });
-  var mn = F.b('A lényeg öt mondatban', '<ul class="f-pts ln-pts hlx">' + (l.oneMinute || []).map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ul>') +
+  var one = l.oneMinute || [], key = String(one[0] || '').replace(/==/g, ''), n1 = one.length - 1;
+  ((l.tem || {}).ki || []).forEach(function (x) { key = key.replace(x, function () { return '==' + x + '=='; }); });
+  var mn = F.key('A lényeg', inline(key)) + F.b('A lecke ' + ({ 2: 'két', 3: 'három', 4: 'négy', 5: 'öt', 6: 'hat' }[n1] || n1) + ' mondatban', '<ul class="f-pts ln-pts hlx">' + one.slice(1).map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ul>') +
     (rq.length ? F.b('Ezt kéri a követelmény', F.map(rq)) : '') +
     (line.length > 2 && line.length < 9 ? F.b('A művek egy vonalon', F.flow(line.map(function (x) { return [x[1], x[2]]; }))) : '') +
     (au.length > 1 ? F.b('', lxLife(au)) : '') + lxCalls(l, [0], true) +
@@ -1922,7 +1924,7 @@ function viewLesson(id, slug, q) {
     C.map(function (c) { var s = seen.indexOf(c.id) >= 0; return '<li><a href="#/tananyag/' + esc(id) + '/' + c.id + '" data-scroll="sec-' + c.id + '" data-sec="' + c.id + '"' + (s ? ' class="seen"' : '') + '><span class="lx-t">' + esc(c.t) + '</span><span class="lx-ck" aria-hidden="true">' + SV('tick') + '</span>' + (s ? '<span class="sr-only"> (kész)</span>' : '') + '</a></li>'; }).join('') +
     '</ol><button type="button" class="btn ghost small lx-print" data-act="print">' + SV('printer') + 'Nyomtatás</button></div></nav><div class="lx-main">' + hlBarHTML(HL_LAB);
   var im = V.key(id, topicImg(l.topic)), left = lessonStatus(id) === 'kesz' ? 'Ez a lecke kész.' : nSeen >= C.length ? 'Minden részét elolvastad.' : l.minutes ? 'Kb. ' + Math.max(5, Math.round(l.minutes * (1 - nSeen / C.length))) + ' perc' + (nSeen ? ' van hátra' : '') + '.' : '';
-  C.forEach(function (c, n) { h += c.id === 'lenyeg' ? lxOver(l, C, left) : c.topic ? lxTopic(l, c, im) : c.id === 'ellenorizd' ? lxPract(l, im) : lxExam(l, im); });
+  C.forEach(function (c, n) { h += c.id === 'lenyeg' ? lxOver(l, C, left) : c.topic ? lxTopic(l, c, V.tp(l.id, c.i, im)) : c.id === 'ellenorizd' ? lxPract(l, im) : lxExam(l, im); });
   h += endNav(l) + '</div></div>';
   rememberRecent('#/tananyag/' + id + (target ? '/' + target : ''), l.title, 'Lecke');
   HL_CTX = hlCtxM(lxWorks(l).map(function (w) { return w.id; }), (l.concepts || []).map(function (x) { return x.term; }), 'fo');

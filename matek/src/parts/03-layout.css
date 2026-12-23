@@ -256,7 +256,8 @@ details.reveal > summary{ margin-top: .2rem; }
 .v-fill{ fill: var(--accent); fill-opacity: .22; }
 .v-bd{ fill: none; stroke: var(--accent); stroke-width: 2.4; }
 .v-bd-open{ fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 7 5; }
-.v-cell-sel{ fill: var(--accent); fill-opacity: .2; stroke: var(--accent); stroke-width: 1.5; }
+.v-lbl.v-hit{ fill: var(--text); stroke: none; }
+.v-cell-sel{ fill: var(--accent); fill-opacity: .14; stroke: var(--accent); stroke-width: 1.5; }
 .v-cell-par{ fill: var(--hilite); stroke: var(--line-strong); stroke-width: 1; }
 .v-dim{ opacity: .45; }
 .v-grid-strong{ stroke: var(--line-strong); stroke-width: 1.2; stroke-dasharray: 3 4; }

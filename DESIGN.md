@@ -119,6 +119,7 @@ Az oldalak az `ERS.view` függvényeiből épülnek (`shared/ers-core.js`), a st
 Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/img/<lecke>-800.webp` és `-1600.webp`). A témakörök és a csempék ezek közül választanak egyet.
 
 - Tartalom: a lecke szerzője, korszaka, helyszíne vagy tárgya. Elvontabb témánál (nyelvtan, matek) hangulatban illő festmény vagy épület. A kép legyen önmagában is szép: szobor hátulról, poros műszer, gyenge fotó nem kerül be. Generált kép és 3D-tárgy nincs.
+- **Témaképek:** ha a lecke képe álló, vagy a témák nagyon eltérnek, a `shared/img/temak.json` témánként ad képet (`t-…`: csak témákhoz készült képek). Fekvő képnél a témák ugyanannak a képnek más-más sávját mutatják.
 - Jog: csak közkincs vagy szabad licenc, a forrás a `shared/img/FORRASOK.md` táblában. Minden használt kép forrása kiíródik a lap alján, a licenc linkkel.
 - Adat: `shared/img/kepek.json`, soronként forrásszöveg, a kivágás helye (`object-position`), és álló képnél `1`. A build megáll, ha egy leckének nincs képe.
 - Fekvő kép kitölti a fejlécet. Álló kép (portré, torony, magas festmény) a jobb szélen ül, a szélesség 40%-án, hogy az arc ne vágódjon le; telefonon a szélesség 78%-án.

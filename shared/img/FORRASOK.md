@@ -152,3 +152,31 @@ A képeket méretre vágtuk és tömörítettük; a fehér hátterű metszetek p
 | stat-mutatok | Georges Seurat: Vasárnap délután Grande Jatte szigetén | CC0 | Art Institute of Chicago, 27992 |
 
 A CC BY-SA licencű képek átméretezett változata ugyanezen licenc szerint használható tovább.
+
+## Témaképek
+
+A `temak.json` mondja meg, hogy egy lecke témáinak melyik kép jut (`null`: a lecke saját képe). Itt azok a képek vannak, amelyek nem egy leckéhez, hanem csak témákhoz tartoznak.
+
+| Fájl | Kép | Jog | Forrás (Wikimedia Commons, ha más nincs jelölve) |
+|---|---|---|---|
+| t-alkonyat | Mednyánszky László: Tavaszi alkonyat, fotó: Derbrauni | CC BY 4.0 | [László MEDNYÁNSZKY - Tavaszi alkonyat.jpg](https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_MEDNY%C3%81NSZKY_-_Tavaszi_alkonyat.jpg) |
+| t-erdo | Mednyánszky László: Alkony a mocsár fölött | közkincs | [Twilight over the Marsh.jpg](https://commons.wikimedia.org/wiki/File:Twilight_over_the_Marsh.jpg) |
+| t-est | Mednyánszky László: Este, 1880 | közkincs | [Ladislav Mednyánszky - Podvečer - M 140 - Ernest Zmeták Art Gallery.jpg](https://commons.wikimedia.org/wiki/File:Ladislav_Medny%C3%A1nszky_-_Podve%C4%8Der_-_M_140_-_Ernest_Zmet%C3%A1k_Art_Gallery.jpg) |
+| t-mocsar | Mednyánszky László: Mocsaras táj, fotó: Dguendel | CC BY 4.0 | [Budapest, Hungarian National Gallery, László Mednyánszky, landscape with swamp.jpg](https://commons.wikimedia.org/wiki/File:Budapest%2C_Hungarian_National_Gallery%2C_L%C3%A1szl%C3%B3_Medny%C3%A1nszky%2C_landscape_with_swamp.jpg) |
+| t-tuz | Mednyánszky László: Tűz mellett | közkincs | [Lurking by the Fire.jpg](https://commons.wikimedia.org/wiki/File:Lurking_by_the_Fire.jpg) |
+| t-jajce | Csontváry Kosztka Tivadar: A jajcei villanymű éjjel, 1903 | közkincs | [Electricity Works of Jajce at Night.jpg](https://commons.wikimedia.org/wiki/File:Electricity_Works_of_Jajce_at_Night.jpg) |
+| t-taormina | Csontváry Kosztka Tivadar: Holdtölte Taorminában, 1901 | közkincs | [Full Moon over Taormina.jpg](https://commons.wikimedia.org/wiki/File:Full_Moon_over_Taormina.jpg) |
+| t-hajotores | Csontváry Kosztka Tivadar: Hajótörés, 1903 | közkincs | [Shipwreck 1903.jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_1903.jpg) |
+| t-segesvar | Bogdan Willewalde: A segesvári csata | közkincs | [Battle of Segesvár (B. Willewalde).jpg](https://commons.wikimedia.org/wiki/File:Battle_of_Segesv%C3%A1r_%28B._Willewalde%29.jpg) |
+| t-falfirka | Falfirka Kádár Jánosról, 1958, Fortepan / Budapest Főváros Levéltára | CC BY-SA 3.0 | [Kádár János falfirka, 1958 Fortepan 103992.jpg](https://commons.wikimedia.org/wiki/File:K%C3%A1d%C3%A1r_J%C3%A1nos_falfirka%2C_1958_Fortepan_103992.jpg) |
+| t-aczel | Kádár János és Aczél György, 1967, Fortepan / Angyalföldi Helytörténeti Gyűjtemény | CC BY-SA 3.0 | [Kádár János, bal szélen Aczél György. Fortepan 25454.jpg](https://commons.wikimedia.org/wiki/File:K%C3%A1d%C3%A1r_J%C3%A1nos%2C_bal_sz%C3%A9len_Acz%C3%A9l_Gy%C3%B6rgy._Fortepan_25454.jpg) |
+| t-trabant | Trabant-szerviz, 1974, Fortepan / Ferencvárosi Helytörténeti Gyűjtemény | CC BY-SA 3.0 | [Budapest 1974, Táblás köz, Trabant szervíz. Fortepan 25746.jpg](https://commons.wikimedia.org/wiki/File:Budapest_1974%2C_T%C3%A1bl%C3%A1s_k%C3%B6z%2C_Trabant_szerv%C3%ADz._Fortepan_25746.jpg) |
+| t-eromu | Kádár János egy hőerőmű avatásán, 1973, Fortepan / Urbán Tamás | CC BY-SA 3.0 | [A Gagarin Hőerőmű avatási ünnepsége. Középen Kádár János, balra dr. Szekér Gyula nehézipari miniszter. Fortepan 88093.jpg](https://commons.wikimedia.org/wiki/File:A_Gagarin_H%C5%91er%C5%91m%C5%B1_avat%C3%A1si_%C3%BCnneps%C3%A9ge._K%C3%B6z%C3%A9pen_K%C3%A1d%C3%A1r_J%C3%A1nos%2C_balra_dr._Szek%C3%A9r_Gyula_neh%C3%A9zipari_miniszter._Fortepan_88093.jpg) |
+| t-naplemente | Frederic Edwin Church: Twilight in the Wilderness, 1860 | CC0 | Cleveland Museum of Art, 1965.233 |
+| t-durer | Albrecht Dürer: Melencolia I, 1514 | CC0 | Cleveland Museum of Art, 1926.211 |
+| t-rom | Hubert Robert: Roman Ruins, Villa Pamfili, 1774 | CC0 | Cleveland Museum of Art, 1951.485 |
+| t-velence | Jacopo de’ Barbari: View of Venice, 1500 | CC0 | Cleveland Museum of Art, 1949.565.1 |
+| t-lovas | Adolf Schreyer: Man with Lance Riding through the Snow, 1880 körül | CC0 | Art Institute of Chicago, 1894.1067 |
+| t-jeg | John Henry Twachtman: Icebound, 1889 körül | CC0 | Art Institute of Chicago, 1917.200 |
+| t-egmond | Jacob van Ruisdael: Landscape with the Ruins of the Castle of Egmond, 1650–55 | CC0 | Art Institute of Chicago, 1947.475 |
+| t-templom | Hubert Robert: The Old Temple, 1787–88 | CC0 | Art Institute of Chicago, 1900.382 |

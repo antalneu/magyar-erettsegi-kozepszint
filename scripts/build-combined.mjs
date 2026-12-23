@@ -86,7 +86,11 @@ const picsFor = (ids) => Object.fromEntries(ids.map(k => {
   for (const s of [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
   return [k, PICS[k]];
 }));
-const site = (sibling, pics) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', pics, sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
+// Témaképek: shared/img/temak.json – a lecke témáinak képe sorrendben (null: a lecke saját képe)
+const TPICS = JSON.parse(fs.readFileSync(P('shared/img/temak.json'), 'utf8'));
+const tpFor = (ids) => Object.fromEntries(ids.filter(id => TPICS[id]).map(id => [id, TPICS[id]]));
+const withTopics = (ids) => picsFor([...new Set([...ids, ...Object.values(tpFor(ids)).flat().filter(Boolean)])]);
+const site = (sibling, pics, tp) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', pics, tp, sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');
 if (/<\/script/i.test(PWA_JS)) throw new Error('portal/pwa.js nem tartalmazhat </script>-et');
@@ -99,10 +103,10 @@ const pwaHead = (root) => [
   '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
   `<script>window.__PWA_ROOT__=${JSON.stringify(root)};\n${PWA_JS}</script>`
 ].join('\n');
-const inject = (file, sibling, pics) => {
+const inject = (file, sibling, ids) => {
   const f = path.join(OUT, file); const html = fs.readFileSync(f, 'utf8');
   if (!html.includes('<head>')) throw new Error('Nincs <head>: ' + file);
-  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling, pics) + '\n' + pwaHead('../')));
+  fs.writeFileSync(f, html.replace('<head>', () => '<head>\n' + site(sibling, withTopics(ids), tpFor(ids)) + '\n' + pwaHead('../')));
 };
 
 // a kezdőoldal adatai a két oldal beágyazott adataiból
@@ -146,9 +150,9 @@ const eLessons = Object.fromEntries(ED.lessons.map(l => [l.id, l.title]));
 EXAMS = { m: MD.meta.examDate, t: TD.vizsga.irasbeli.datum, e: ED.exam };
 for (const [k, v] of Object.entries(EXAMS)) if (!/^\d{4}-\d{2}-\d{2}$/.test(v || '')) throw new Error('Hibás vizsgadátum: ' + k + ' = ' + v);
 TOTALS = { m: MD.lessons.length, t: TD.leckek.length, e: ED.lessons.length };
-inject('magyar/index.html', '../tori/index.html', picsFor(Object.keys(mLessons)));
-inject('tori/index.html', '../magyar/index.html', picsFor(Object.keys(tLessons)));
-inject('matek/index.html', '../magyar/index.html', picsFor(Object.keys(eLessons)));
+inject('magyar/index.html', '../tori/index.html', Object.keys(mLessons));
+inject('tori/index.html', '../magyar/index.html', Object.keys(tLessons));
+inject('matek/index.html', '../magyar/index.html', Object.keys(eLessons));
 const huDay = (s) => { const [y, m, d] = s.split('-').map(Number); const dt = new Date(y, m - 1, d); return `${y}. ${dt.toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })} (${dt.toLocaleDateString('hu-HU', { weekday: 'long' })})`; };
 const huDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }); };
 // a közös oldal nyilvános címe (GitHub Pages): beágyazott előnézetből ide mutat a telepítési útmutató
@@ -248,7 +252,7 @@ for (const rel of walk(OUT).sort()) {
 for (const k of ['magyar', 'tori', 'matek']) if (!APPS[k].includes(k + '/index.html')) throw new Error('Hiányzó tantárgyi lap: ' + k);
 if (!APPS.review.includes('ismetles.html') || APPS.review.length !== 5) throw new Error('A közös Ismétlés fájljai hiányosak: ' + APPS.review.join(', '));
 // a tantárgy letöltésével a leckék kisebb képei is eltevődnek (a nagyot internet nélkül a sw.js ezzel pótolja)
-const LESSON_PICS = Object.fromEntries([['magyar', mLessons], ['tori', tLessons], ['matek', eLessons]].map(([k, x]) => [k, Object.keys(x).map(id => `shared/img/${id}-800.webp`)]));
+const LESSON_PICS = Object.fromEntries([['magyar', mLessons], ['tori', tLessons], ['matek', eLessons]].map(([k, x]) => [k, Object.keys(withTopics(Object.keys(x))).map(id => `shared/img/${id}-800.webp`)]));
 fs.writeFileSync(path.join(OUT, 'offline-assets.json'), JSON.stringify({ total: files.reduce((a, f) => a + f[1], 0), files, pics: LESSON_PICS, apps: Object.fromEntries(Object.keys(APPS).map(k => [k, { files: APPS[k].length, bytes: appBytes[k] }])) }));
 FILES['offline-assets.json'] = sha(fs.readFileSync(path.join(OUT, 'offline-assets.json')));
 const VERSION = sha(Buffer.from(JSON.stringify([FILES, ASSETS])));

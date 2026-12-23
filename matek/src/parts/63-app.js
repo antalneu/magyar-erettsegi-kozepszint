@@ -547,7 +547,7 @@
   /* 2–6. Téma: kiemelt mondat, fogalmak magyarázattal, ábra, táblázat, példák, tipikus hibák, saját feladat; oldalt a téma képletei */
   function lxTopic(l, s, im, refs) {
     const i = s[3], t = lxTopics(l)[i], id = l.id, home = lxCardHome(l), vz = vizList(window.VISUALS && window.VISUALS[id]);
-    let mn = F.key("A legfontosabb", '<span class="hlx">' + M(t.l || "", "inline") + "</span>") + (t.f || []).map(j => lxConcept(l, j, refs)).join("") +
+    let mn = F.key("A legfontosabb", '<span class="hlx">' + M(String(t.l || "").replace(/==(.+?)==/g, '<mark class="hl hl-km">$1</mark>'), "inline") + "</span>") + (t.f || []).map(j => lxConcept(l, j, refs)).join("") +
       (t.g || []).map(g => { const v = vz[g]; return v ? '<div class="f-b"><figure class="viz" data-viz="' + id + '" data-vi="' + g + '"><figcaption>' + esc(v.title.charAt(0).toUpperCase() + v.title.slice(1)) + '</figcaption><div class="viz-body"></div>' + (v.note ? '<p class="viz-note">' + M(v.note, "inline") + "</p>" : "") + "</figure></div>" : ""; }).join("") +
       (t.t || []).map(n => lxTableHTML(l, n)).join("");
     const ex = (t.p || []).slice().sort((a, b) => exRank(l.examples[a]) - exRank(l.examples[b]) || a - b), op = ex.filter(n => !l.examples[n].extra), first = op.length ? op : ex.slice(0, 1), more = ex.filter(n => !first.includes(n));
@@ -716,7 +716,7 @@
       S.map(x => '<li><a href="#/tananyag/' + id + "/" + x[0] + '" data-scroll="sec-' + x[0] + '" data-sec="' + x[0] + '"' + (seen.includes(x[0]) ? ' class="seen"' : "") + ">" + M(x[1], "inline") + LX_TICK + (seen.includes(x[0]) ? '<span class="sr-only"> (kész)</span>' : "") + "</a></li>").join("") +
       '</ol></div></nav><div class="lx-main">' + hlBarHTML();
     const refs = new Set(); // a „Részletesen” link leckénként egyszer
-    S.forEach(x => { h += x[3] != null ? lxTopic(l, x, im, refs) : LX_BODY[x[0]](l, im); });
+    S.forEach(x => { h += x[3] != null ? lxTopic(l, x, V.tp(l.id, x[3], im), refs) : LX_BODY[x[0]](l, im); });
     const isDone = s === 3;
     h += '<section class="lx-end" aria-labelledby="end-h"><h2 id="end-h">' + (isDone ? "Ez a lecke kész" : "Végeztél a leckével?") + '</h2><div class="btnrow">' +
       (!isDone ? '<button type="button" class="btn" data-act="lx-done" data-lesson="' + id + '">' + (nextL ? "Kész, tovább: " + esc(nextL.title) : "Kész") + "</button>" : nextL ? '<a class="btn" href="#/tananyag/' + nextL.id + '">Tovább: ' + esc(nextL.title) + "</a>" : "") +
