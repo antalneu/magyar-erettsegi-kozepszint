@@ -1614,6 +1614,7 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .f-wh h3 small,.f-au>h3 small{display:block;margin-top:4px;font-size:var(--t-b);font-weight:400;color:var(--ink2)}
 .f-wh .f-wg{margin:6px 0 0;font-size:var(--t-s);line-height:1.45;color:var(--muted)}
 .f-wt{margin:0;max-width:40rem;font-size:var(--t-m);line-height:1.4}
+.f-wi{margin:12px 0 0;max-width:42rem;line-height:1.6;color:var(--ink2)}
 .f-w h4{margin:0 0 10px;font:600 var(--t-s)/1.4 var(--sans);color:var(--muted)}
 .f-st{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:18px 22px;counter-reset:fst}
 .f-st li{counter-increment:fst;border-top:2px solid var(--ink);padding-top:10px;line-height:1.45}

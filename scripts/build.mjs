@@ -102,7 +102,9 @@ const core = omit(data, ['lessons', 'cards', 'glossary', 'analyses', 'oral', 'of
 core.official = { ...official, tasks: official.tasks.map(t => omit(t, OFF_HEAVY)) };
 core.oral = Object.fromEntries(['nyelv', 'irodalom'].map(k => [k, (data.oral[k] || []).map(o => pick(o, ORAL_LITE))]));
 const chunks = {
-  tanulas: { lessons: data.lessons, cards: data.cards, glossary: data.glossary, mondatelemzes: data.mondatelemzes },
+  /* interp: a versek értelmezése a leckékhez; a teljes elemzésük külön darab (elemzes), azt csak a mű oldala tölti be */
+  tanulas: { lessons: data.lessons, cards: data.cards, glossary: data.glossary, mondatelemzes: data.mondatelemzes,
+    interp: Object.fromEntries(Object.values(data.works).filter(w => !w.interp && (data.analyses[w.id] || {}).interpretation).map(w => [w.id, data.analyses[w.id].interpretation])) },
   official: Object.fromEntries(official.tasks.map(t => [t.id, pick(t, OFF_HEAVY)])),
   elemzes: data.analyses,
   oral: Object.fromEntries(['nyelv', 'irodalom'].flatMap(k => (data.oral[k] || []).map(o => [k + ':' + o.n, omit(o, ORAL_LITE)])))

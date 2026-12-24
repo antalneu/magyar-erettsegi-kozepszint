@@ -25,6 +25,12 @@ function outline(id, v) {
   if (k[0] === 'r' && (v.o || []).length !== 2) bad('nem két oldalt vet össze');
   const cells = k[0] === 'e' ? v.e.flatMap(x => x[0].flat().concat(x[1])) : v[k[0]].flatMap(x => x.slice(0, 3)); if (v[k[0]].some(x => k[0] === 'e' ? !x[0].length || x[0].some(g => !g[0]) || !x[1] : !x[k[0] === 's' ? 2 : 1] || (k[0] === 'r' && !x[2]))) bad('egyik eleme üres');
   cells.forEach(c => { if (w(c) > 24) bad(`mondata hosszú: „${c}”`); if ((String(c).match(/==/g) || []).length % 2) bad(`kiemelése páratlan: „${c}”`); });
+  if (k[0] !== 'e') detail(id, v.d, k[0] === 'r' ? 0 : n);
+}
+/* a vázlat kifejtése (d): a pontokhoz egyenként, összevetésnél és ábránál 1–4 bekezdésben; teljes mondatok, nem hosszú szöveg */
+function detail(id, d, n) {
+  const bad = m => F(`${id}: a vázlat kifejtése ${m}`); if (!Array.isArray(d) || !d.length) return bad('hiányzik'); if (n ? d.length !== n : d.length > 4) bad(`nem illik a pontokhoz (${d.length}${n ? '/' + n : ''})`);
+  d.forEach(c => { const t = String(c).replace(/==/g, ''), w = t.split(/\s+/).filter(Boolean).length; if (w < 6 || w > (n ? 48 : 60)) bad(`túl rövid vagy túl hosszú (${w} szó): „${c}”`); if ((String(c).match(/==/g) || []).length % 2) bad(`kiemelése páratlan: „${c}”`); if (!/[.!?…][”)]*$/.test(t)) bad(`nem mondattal zárul: „${c}”`); });
 }
 
 // ---- magyar
@@ -60,7 +66,7 @@ if (fs.existsSync(TD)) {
     const T = (TEM[l.id] || {}).t, id = 'töri ' + l.id, m = tem.leckek.find(x => x.id === l.id); if (!T) return F(id + ': nincs témákra bontva');
     head(id, T, 'n', 'c', 'k', 'l');
     /* { a: 1 }: a téma vázlata maga az első ábra */
-    T.forEach(t => { if (t.va && t.va.a) { if (Object.keys(t.va).length > 1 || !(t.ab || []).length) F(`${id} [${t.n}]: a vázlata ábra lenne, de nincs ábrája, vagy mást is tartalmaz`); } else outline(`${id} [${t.n}]`, t.va); });
+    T.forEach(t => { if (t.va && t.va.a) { if (Object.keys(t.va).some(k => k !== 'a' && k !== 'd') || !(t.ab || []).length) F(`${id} [${t.n}]: a vázlata ábra lenne, de nincs ábrája, vagy mást is tartalmaz`); detail(`${id} [${t.n}]`, t.va.d, 0); } else outline(`${id} [${t.n}]`, t.va); });
     once(id, T, 'ev', idx(l.evszamok), 'évszám'); once(id, T, 'sz', idx(l.szemelyek), 'szereplő'); once(id, T, 'fo', idx(l.fogalmak), 'fogalom'); once(id, T, 'ok', idx(l.miert), 'ok'); once(id, T, 'kv', idx(l.kovetkezmenyek), 'következmény');
     once(id, T, 'j', idx(l.jellemzes.split(/\n\s*\n/)), 'bekezdés'); once(id, T, 'ab', opt('abrak', l.id, 'abrak').map(a => a.id), 'ábra'); once(id, T, 'q', opt('miniquiz', l.id, 'kerdesek').map(q => q.id), 'kérdés');
     /* részletek: egy pont vagy szó szerint ott van, vagy a témák egyik táblázata, listája váltja ki (a kiváltott pont minden száma szerepel benne) */

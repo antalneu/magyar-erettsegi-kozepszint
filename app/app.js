@@ -16,7 +16,7 @@ catch (e) { fatal('Az oldal adatai sérültek, nem tölthetők be.'); return; }
 if (!window.ERS || !ERS.data) { fatal('Az oldal közös modulja (ERS) hiányzik. Frissítsd az oldalt.'); return; }
 /* Darab beolvasztása: a feladat- és tételobjektumok ugyanazok maradnak (OT, OFF.tasks ezekre mutat), csak kiegészülnek. */
 function mergeChunk(name, obj) {
-  if (name === 'tanulas') { D0.lessons = obj.lessons; D0.cards = obj.cards; D0.glossary = obj.glossary; D0.mondatelemzes = obj.mondatelemzes || null; }
+  if (name === 'tanulas') { D0.lessons = obj.lessons; D0.cards = obj.cards; D0.glossary = obj.glossary; D0.mondatelemzes = obj.mondatelemzes || null; D0.interp = obj.interp || {}; }
   else if (name === 'official') (D0.official.tasks || []).forEach(function (t) { if (obj[t.id]) Object.assign(t, obj[t.id]); });
   else if (name === 'elemzes') D0.analyses = obj;
   else if (name === 'oral') ['nyelv', 'irodalom'].forEach(function (k) { (D0.oral[k] || []).forEach(function (o) { var x = obj[k + ':' + o.n]; if (x) Object.assign(o, x); }); });
@@ -1727,15 +1727,17 @@ function lxOver(l, C, left, im) {
   var as = F.box('Így kérdezik az érettségin', ex);
   return lxSec({ id: 'lenyeg', n: 'Áttekintés', t: 'Áttekintés', h: 1, mn: mn, as: as, wide: 1 }, 0);
 }
-/* egy mű a témában: balra a címe, jobbra, hogy miről szól és mire építsd az értelmezést; a felépítése a kiemelt műnél elöl, a többinél a részletek közt */
+/* egy mű a témában: balra a címe, jobbra, hogy miről szól, mit jelent és mire építsd az értelmezést; a felépítése a kiemelt műnél elöl, a többinél a részletek közt.
+   A versek értelmezése az elemzésükből jön (D.interp), a többi műé a saját adataiból. */
 function lxWork(l, w, big) {
   var sp = noteSplit(workNote(w.id), w.keys), st = String(w.structure || ''), m = st.match(/^([^:→]{2,60}):\s*(.+)$/), body = m && st.indexOf('→') > 0 ? m[2] : st, steps = body.replace(/\.\s*$/, '').split(/\s*→\s*/).filter(Boolean);
   var poem = (l.fullTexts || []).filter(function (p) { var x = poemWork(p); return x && x.id === w.id; });
   var fel = !st ? '' : steps.length > 1 ? (m && body !== st ? '<p>' + inline(m[1]) + ':</p>' : '') + '<ol class="f-st">' + steps.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ol>' : '<p>' + inline(st) + '</p>', up = big && steps.length > 1;
   /* hat kulcsszónál többől az első öt marad elöl, a többi a részletek közt */
   var kn = sp.keys.length > 6 ? 5 : 6, more = sp.keys.slice(kn), ks = function (a, at) { return a.length ? '<ul class="f-wk"' + at + '>' + a.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : ''; };
+  var itp = w.interp || (D.interp || {})[w.id] || '';
   return '<article class="f-w"><div class="f-wh"><h3><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a>' + (yearLabel(w.published) ? '<small>' + esc(yearLabel(w.published)) + '</small>' : '') + '</h3>' + (w.genre ? '<p class="f-wg">' + esc(w.genre) + '</p>' : '') + '</div>' +
-    '<div class="f-wb">' + (w.theme ? '<p class="f-wt">' + inline(w.theme) + '</p>' : '') +
+    '<div class="f-wb">' + (w.theme ? '<p class="f-wt">' + inline(w.theme) + '</p>' : '') + (itp ? '<p class="f-wi">' + inline(itp) + '</p>' : '') +
     ks(sp.keys.slice(0, kn), ' aria-label="Ezekre építsd az értelmezést"') + '</div>' +
     (up ? '<div class="f-wf"><h4>Hogyan épül fel?</h4>' + fel + '</div>' : '') +
     (sp.nt || more.length || (fel && !up) ? ERS.more('Bővebben a műről', (up || !fel ? '' : '<h4>Hogyan épül fel?</h4>' + fel) + (more.length ? '<h4>Erre is építhetsz</h4>' + ks(more, '') : '') + (sp.nt ? lxStruct(sp.nt, 'leads') : '')) : '') +
@@ -1765,7 +1767,7 @@ function lxTopic(l, c, im) {
     var firstSz = lxTopics(l).map(function (t) { return !!(t.sz || []).length; }).indexOf(true), cs = [one ? '' : car.t[c.i], c.i === firstSz ? (one ? lit.career : car.rest) : ''].filter(Boolean).join('\n\n');
     if (cs) de += F.b(one || solo ? 'Életút' : 'Életutak', '<div class="hlx">' + lxCareerBlock(Object.assign({}, l, { literature: Object.assign({}, lit, { career: cs }) }), one) + '</div>');
   }
-  (x.x || []).forEach(function (i) { var e = lxExp(l.explanation[i], vz.tb); mn += e[0]; de += e[1]; });
+  (x.x || []).forEach(function (i) { var e = lxExp(l.explanation[i], vz.tb, !!vz.e); mn += e[0]; de += e[1]; });
   if (x.mo) de += F.b('A módszer', '<div class="hlx">' + lxStruct(l.methodShort, 'steps') + '</div>');
   if ((x.b || []).length) de += F.b(x.mo ? 'Minden lépés részletesen' : 'Így csináld', '<div class="hlx">' + lxStruct(x.b.map(function (i) { return lxBlocks(l)[i]; }).join('\n\n'), 'steps') + '</div>');
   if (x.sa && (wr.template || []).length) mn += F.b('Szerkezeti sablon', '<ol class="lx-steps">' + wr.template.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ol>');
@@ -1793,11 +1795,13 @@ function lxTopic(l, c, im) {
   if (de) mn += F.deep('Részletesen', de);
   return lxSec({ id: c.id, i: c.i, n: x.r, t: inline(x.c), k: esc(x.q || ''), img: im, kov: (x.k || []).map(esc), mn: mn, wide: 1 }, n);
 }
-/* nyelvi lecke egy magyarázata: [ami elöl áll: táblázat és döntési tipp, ami a részletek közt: szabályok, példák, magyarázat]; tb: a táblázatot a vázlat már elmondja */
-function lxExp(x, tb) {
+/* nyelvi lecke egy magyarázata: [ami elöl áll: szabályok, táblázat és döntési tipp, ami a részletek közt: példák, magyarázat]; tb: a táblázatot a vázlat már elmondja;
+   sz: a vázlat csak egy kidolgozott példa, ezért a szabályok is elöl kellenek (különben a vázlat pontjai kifejtve elmondják őket) */
+function lxExp(x, tb, sz) {
   var t = x.table, tab = t && (t.rows || []).length ? F.b(t.caption ? inline(t.caption) : '', F.table((t.head || []).length ? t.head.map(inline) : null, t.rows.map(function (r) { return r.map(inline); }), { cap: t.caption || x.title }), 'hlx') : '';
-  return [(tb ? '' : tab) + (x.tip ? F.b('Így döntesz', '<p>' + inline(x.tip.charAt(0).toUpperCase() + x.tip.slice(1)) + '</p>', 'hlx f-tip') : ''),
-    (x.short ? F.b('A szabályok', md(x.short), 'prose hlx') : '') + (tb ? tab : '') +
+  var sza = x.short ? F.b('A szabályok', md(x.short), 'prose hlx') : '';
+  return [(sz ? sza : '') + (tb ? '' : tab) + (x.tip ? F.b('Így döntesz', '<p>' + inline(x.tip.charAt(0).toUpperCase() + x.tip.slice(1)) + '</p>', 'hlx f-tip') : ''),
+    (sz ? '' : sza) + (tb ? tab : '') +
     ((x.examples || []).length ? F.b('Példák', '<ul class="f-pts">' + x.examples.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul>', 'hlx') : '') +
     F.b('A teljes magyarázat', md(x.text), 'prose hlx')];
 }
