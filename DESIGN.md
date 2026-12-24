@@ -80,14 +80,23 @@ Tárgyankénti szín nincs: a tárgyat a képe különbözteti meg. A fő gomb v
 | Töri | `../tori-erettsegi/src/data/fejezetek.json` |
 | Matek | `matek/src/parts/62b-temak.js` |
 
-Ezek a fájlok csak sorszámokkal mutatnak a lecke meglévő adataira, így a tartalom egy helyen marad, és a mentett haladás kulcsai nem változnak. A `check-chapters` teszt ellenőrzi, hogy minden elem pontosan egy témában van, és minden követelmény szerepel.
+Ezek a fájlok csak sorszámokkal mutatnak a lecke meglévő adataira, így a tartalom egy helyen marad, és a mentett haladás kulcsai nem változnak. A `check-chapters` teszt ellenőrzi, hogy minden elem pontosan egy témában van, minden követelmény szerepel, és minden témának van szabályos vázlata.
 
 - **Elrendezés:** minden részben ugyanaz a két oszlop: balra a blokk címe, jobbra a tartalma, a blokkok közt nagy térköz és egy hajszálvonal. Telefonon a cím a tartalom fölé kerül. Egy blokk egy dologról szól.
-- **Áttekintés:** a lényeg egy mondatban → „Ezt tanulod meg” csempék (kép csak akkor, ha minden témának saját képe van) → a korszak vagy a művek egy vonalon → a lecke pontokban → a kötelező nevek és adatok. A követelmények listája összecsukva áll, a végén dobozokban, hogy hogyan kérdezik.
-- **Téma:** képes nyitó a témát összefogó kérdéssel → a legfontosabb mondat → az anyag: rövid szöveg, táblázat, ábra, ok és következmény egymás mellett, művenként külön blokk → „Itt szoktak elcsúszni” (hiba és helyes párban) → „Ezt fejből tudd” sáv → „Megy már?” Egyszerre egy kérdés látszik, a többi az „Előző” és a „Következő kérdés” gombbal jön. Egy témában egy kérdéssor van.
+- **Áttekintés:** a lényeg egy mondatban, címke nélkül → „Ezt tanulod meg” csempék (kép csak akkor, ha minden témának saját képe van) → a korszak vagy a művek egy vonalon. Összecsukva: a lecke néhány mondatban, a kötelező nevek és adatok vagy a szerzők, a követelmények listája. A végén, hogy hogyan kérdezik.
+- **Töri és magyar téma:** képes nyitó a témát összefogó kérdéssel → a legfontosabb mondat, címke nélkül → **a téma vázlata** → ami mást mond, mint a vázlat: ábra, térkép, táblázat, „Így döntesz”, művek → „Itt szoktak elcsúszni” (hiba és helyes párban) → „Ezt fejből tudd” sáv → „Megy már?” → a legvégén egyetlen összecsukott **„Részletesen”** sor, benne a teljes magyarázat. Nincs „Röviden” blokk, és folyó szöveg nem áll elöl. Egyszerre egy kérdés látszik, a többi az „Előző” és a „Következő kérdés” gombbal jön.
+- **Vázlat** (`va` a töri, `vz` a magyar `fejezetek.json`-jában): a téma formája az anyagtól függ, ezért nem egyforma minden oldal. Egy mondat legfeljebb 24 szó, a kiemelés `==…==`.
+  - `s`, történet: állomások egy vonalon, köztük a kötőszó („de”, „ezért”, „végül”). Az ok és a következmény így a történet része, nem külön „Ok” és „Következmény” címke.
+  - `o` + `r`, két oldal szempontonként egymás mellett.
+  - `p`, két–négy rész egymás mellett.
+  - `e`, kidolgozott példa: a szó vagy mondat részei nagy betűvel, alattuk a szerepük, majd egy mondat tanulság (nyelvtan).
+  - `a: 1`, maga az ábra a vázlat (töri).
+- **Mű:** balra a cím, az év és a műfaj, jobbra egy mondat arról, hogy miről szól, és a kulcsszavak. A felépítés a téma első művénél (vagy ha legfeljebb két mű van, mindkettőnél) nyitva, a többinél és a hosszabb elemzés a „Bővebben a műről” alatt.
+- **Matek:** a matek leckék felépítése más (lásd lent), azt a töri és a magyar nem másolja.
 - **Hosszú bekezdés:** 46 szónál hosszabb szöveget az `ERS.film.air` mondatvégen rövidebb gondolatokra tör. A szöveg betűre ugyanaz marad. A mintadolgozatok bekezdéseihez nem nyúl, mert azok a felépítést is tanítják.
 - **Matek téma:** egy fogalom egy egység: cím, meghatározás, mellette (telefonon alatta) egy kis ábra, alatta külön panelben a példa. A bővebb magyarázat összecsukva nyitható. A mozgatható ábra, a kidolgozott példák, a gyakori hibák és a feladat külön, nagy címmel és nagy térközzel induló részek. Az Áttekintésben képes csempék mutatják, mit tanulsz meg.
 - **Kis ábrák** (`matek/src/parts/58b–58f-kisabrak*.js`, kulcs: `lecke:fogalom sorszáma`): csak ott van, ahol a rajz többet mond a szövegnél. Egy ábra egy gondolat. Alapvonal szövegszínnel, a lényeg sárgával, a második elem kékkel, segédvonal vékonyan vagy szaggatva. Vonal nem mehet át feliraton, és a felirat nem lóghat ki. Az aláírás egy-két rövid mondat, és mindegyiknek van szöveges leírása a képernyőolvasónak.
+- **„Takard le, felmondom”:** az „Ezt fejből tudd” sáv gombja letakarja a válaszokat, és egyenként fedi fel őket.
 - **„Ezt fejből tudd” sáv:** évszámok (nagy számmal), személyek, fogalmak, külön csoportban. A kulcselem mindig nyitva, a többi „Még N évszám, név vagy fogalom” alatt. Matekban ez a keskeny oszlop: a képletek.
 - **Váltás:** asztalon bal oldali ragadós lista, telefonon görgethető fülsor; előző és következő, számláló („2 / 7”). **Egy oldalon:** az egész lecke egyben, a választás megmarad.
 - **Kiemelések:** kulcsmondat sárga alap, évszám, név félkövér, fogalom aláhúzott. Külön ki-be kapcsolhatók.
@@ -105,6 +114,7 @@ Az elemek az `ERS.film` függvényeiből épülnek, a stílusuk `.f-*` (`shared/
 | `more`, `two`, `rec` | „Még N” lenyíló, két hasáb, felidézés |
 | `tiles`, `memo` | „Ezt tanulod meg” csempék, „Ezt fejből tudd” sáv csoportokkal |
 | `wrong`, `quiz` | hiba és helyes párban, léptethető kérdéssor |
+| `plan`, `why`, `deep` | a téma vázlata, ok és következmény sorok a részletek között, az összecsukott „Részletesen” sor |
 | `air` | a hosszú bekezdések tördelése |
 
 ## Közös oldalelemek

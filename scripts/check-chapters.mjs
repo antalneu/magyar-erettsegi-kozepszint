@@ -17,6 +17,16 @@ const idx = a => (a || []).map((_, i) => i);
 const flag = (id, T, k, has, name) => { const n = T.filter(t => t[k]).length; if (n !== (has ? 1 : 0)) F(`${id}: ${name} ${n} témában van (${has ? 1 : 0} kell)`); };
 const head = (id, T, name, title, q, sum) => { if (!Array.isArray(T) || T.length < 2 || T.length > 7) return F(`${id}: nem 2–7 téma`); T.forEach((t, i) => { if (!t[name]) F(`${id}/${i + 1}: nincs neve`); if (title && !t[title]) F(`${id}/${i + 1}: nincs címe`); if (!/\?$/.test(t[q] || '')) F(`${id}/${i + 1}: a vezérkérdés nem kérdés`); if (!t[sum]) F(`${id}/${i + 1}: nincs kiemelt mondata`); }); const n = T.map(t => t[name]); if (new Set(n).size !== n.length) F(`${id}: két téma neve azonos`); };
 
+/* a téma vázlata: történet (s), két oldal (o + r), részek (p) vagy feliratos példa (e); pontosan egy fajta, rövid mondatokkal, páros kiemelésekkel */
+function outline(id, v) {
+  const bad = m => F(`${id}: a vázlat ${m}`), w = s => String(s).replace(/==/g, '').split(/\s+/).filter(Boolean).length;
+  const k = v ? ['s', 'r', 'p', 'e'].filter(x => (v[x] || []).length) : []; if (k.length !== 1) return bad(v ? 'nem pontosan egyfajta' : 'hiányzik');
+  const n = v[k[0]].length; if (n > 7 || (k[0] !== 'e' && n < 2)) bad(`nem 2–7 elemű (${n})`);
+  if (k[0] === 'r' && (v.o || []).length !== 2) bad('nem két oldalt vet össze');
+  const cells = k[0] === 'e' ? v.e.flatMap(x => x[0].flat().concat(x[1])) : v[k[0]].flatMap(x => x.slice(0, 3)); if (v[k[0]].some(x => k[0] === 'e' ? !x[0].length || x[0].some(g => !g[0]) || !x[1] : !x[k[0] === 's' ? 2 : 1] || (k[0] === 'r' && !x[2]))) bad('egyik eleme üres');
+  cells.forEach(c => { if (w(c) > 24) bad(`mondata hosszú: „${c}”`); if ((String(c).match(/==/g) || []).length % 2) bad(`kiemelése páratlan: „${c}”`); });
+}
+
 // ---- magyar
 {
   const TEM = J(path.join(ROOT, 'data/fejezetek.json')), L = ls(path.join(ROOT, 'data/lessons')).map(J), RQ = {};
@@ -31,6 +41,7 @@ const head = (id, T, name, title, q, sum) => { if (!Array.isArray(T) || T.length
     once(id, T, 'b', /^sz-/.test(l.id) ? idx(l.method.split(/\n{2,}/)) : [], 'módszer-lépés');
     flag(id, T, 'ko', lit.context, 'a kor'); flag(id, T, 'er', lit.interpretation || lit.connections, 'az értelmezés'); flag(id, T, 'sa', (wr.template || []).length && T.some(t => t.b), 'a szerkezeti sablon');
     flag(id, T, 'va', wr.outline && T.some(t => t.b), 'a vázlatpélda'); flag(id, T, 'mo', l.methodShort && T.some(t => t.b), 'a rövid módszer');
+    T.forEach(t => { if (t.vz || !(t.mu || []).length) outline(`${id} [${t.r}]`, t.vz); });
     const ws = new Set(nz((RQ[l.id] || []).join(' ')).split(' ')); if (!(RQ[l.id] || []).length) F(id + ': nincs követelménye'); T.forEach(t => { if (!(t.k || []).length) F(`${id} [${t.r}]: nincs követelménye`); });
     const kt = new Set(nz(T.flatMap(t => t.k || []).join(' ')).split(' ')); if (![...kt].some(w => ws.has(w))) F(id + ': a témák követelményei nem a lecke követelményei');
   });
@@ -48,6 +59,8 @@ if (fs.existsSync(TD)) {
   L.forEach(l => {
     const T = (TEM[l.id] || {}).t, id = 'töri ' + l.id, m = tem.leckek.find(x => x.id === l.id); if (!T) return F(id + ': nincs témákra bontva');
     head(id, T, 'n', 'c', 'k', 'l');
+    /* { a: 1 }: a téma vázlata maga az első ábra */
+    T.forEach(t => { if (t.va && t.va.a) { if (Object.keys(t.va).length > 1 || !(t.ab || []).length) F(`${id} [${t.n}]: a vázlata ábra lenne, de nincs ábrája, vagy mást is tartalmaz`); } else outline(`${id} [${t.n}]`, t.va); });
     once(id, T, 'ev', idx(l.evszamok), 'évszám'); once(id, T, 'sz', idx(l.szemelyek), 'szereplő'); once(id, T, 'fo', idx(l.fogalmak), 'fogalom'); once(id, T, 'ok', idx(l.miert), 'ok'); once(id, T, 'kv', idx(l.kovetkezmenyek), 'következmény');
     once(id, T, 'j', idx(l.jellemzes.split(/\n\s*\n/)), 'bekezdés'); once(id, T, 'ab', opt('abrak', l.id, 'abrak').map(a => a.id), 'ábra'); once(id, T, 'q', opt('miniquiz', l.id, 'kerdesek').map(q => q.id), 'kérdés');
     /* részletek: egy pont vagy szó szerint ott van, vagy a témák egyik táblázata, listája váltja ki (a kiváltott pont minden száma szerepel benne) */

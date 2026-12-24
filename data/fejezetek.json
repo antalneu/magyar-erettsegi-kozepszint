@@ -22,7 +22,40 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1825",
+       "Zalán futása",
+       "A nemzeti eposz ==egy csapásra híressé teszi==."
+      ],
+      [
+       "1830–1836",
+       "A reformkor hangja",
+       "Akadémiai tag, megírja a ==Csongor és Tündét== és a ==Szózatot==.",
+       "majd"
+      ],
+      [
+       "1844–1846",
+       "Jön a kétely",
+       "A Gondolatok a könyvtárban és Az emberek már ==kételkedik a haladásban==.",
+       "de"
+      ],
+      [
+       "1849 után",
+       "Bujdosás, elhallgatás",
+       "A bukás összetöri, betegen, visszavonultan él.",
+       "ezért"
+      ],
+      [
+       "1850-es évek",
+       "Látomások",
+       "Az ==Előszó== és ==A vén cigány== a tragédia nagy versei.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Eposz és dráma",
@@ -31,7 +64,7 @@
     "k": [
      "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
     ],
-    "l": "A ==Zalán futása (1825) nemzeti eposz==, a ==Csongor és Tünde filozofikus mesedráma== a boldogság kereséséről.",
+    "l": "Előbb ==a nemzet hősi múltja== (Zalán futása, 1825), aztán ==a boldogság keresése== (Csongor és Tünde).",
     "mu": [
      0,
      1
@@ -105,7 +138,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Szinte minden művében ==remény és kétely== vitatkozik: ==múlt és jelen, boldogság, a cselekvés értelme==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Múlt és jelen",
+       "A dicső múlt ==tükröt tart a tétlen jelennek== (Zalán futása)."
+      ],
+      [
+       "Boldogság",
+       "Pénz, hatalom és tudás helyett ==a szerelem== (Csongor és Tünde)."
+      ],
+      [
+       "Hűség és tett",
+       "Hazádhoz hűnek lenni, és ==kételkedve is dolgozni== (Szózat, Gondolatok a könyvtárban)."
+      ],
+      [
+       "Látomás",
+       "A bukás után ==vihar, tél, pusztulás== (Előszó, A vén cigány)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -139,7 +192,34 @@
     "hi": [
      0,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1842–1845",
+       "Népies korszak",
+       "Első verse, majd ==Az Alföld és a János vitéz==: a nép nyelvén szól."
+      ],
+      [
+       "1845–1846",
+       "Válság",
+       "A ==Felhők== sötét, tömör versei születnek.",
+       "de"
+      ],
+      [
+       "1846–1847",
+       "Új irány",
+       "Szervezi a Tízek Társaságát, megismeri Júliát, ==barátja lesz Arany==.",
+       "majd"
+      ],
+      [
+       "1848–1849",
+       "Forradalmár",
+       "A ==Nemzeti dal== költője, Bem segédtisztje, ==Segesvárnál eltűnik==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Versek",
@@ -203,7 +283,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Legfőbb értéke ==a szabadság==; a táj, a szerelem és a költői szerep is ==ehhez kapcsolódik==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Táj",
+       "Az Alföld az otthon, a Tisza áradása ==a nép kitörő ereje==."
+      ],
+      [
+       "Szerelem",
+       "A gyászolótól ==a hitvesi líráig== (Szeptember végén)."
+      ],
+      [
+       "Költői szerep",
+       "A költő ==próféta, aki a népet vezeti== (A XIX. század költői)."
+      ],
+      [
+       "Szabadság",
+       "Minden más értéknél ==fontosabb== (Nemzeti dal, Az apostol)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -230,7 +330,40 @@
     ],
     "kv": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1846–1847",
+       "Toldi",
+       "Díjat nyer, és ==elhozza Petőfi barátságát==."
+      ],
+      [
+       "1850",
+       "Lírai válság",
+       "A bukás után ==Letészem a lantot==.",
+       "de"
+      ],
+      [
+       "1851–1860",
+       "Nagykőrös",
+       "Tanár, és ==balladákban, régi történetekkel== szól a jelenről.",
+       "ezért"
+      ],
+      [
+       "1860-tól",
+       "Pest",
+       "Szerkesztő, akadémiai titkár. 1865-ben meghal a lánya, a lírában elhallgat.",
+       "majd"
+      ],
+      [
+       "1877-től",
+       "Őszikék",
+       "Idősen, magának ír: ==számvetés és újabb balladák==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Toldi",
@@ -318,7 +451,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Az eposzban, a balladában és a lírában is ==erkölcsi kérdéseket== tesz fel: ==hűség, bűn, helytállás==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Hűség",
+       "Kitartani ==a legyőzöttek mellett== (Szondi két apródja, A walesi bárdok)."
+      ],
+      [
+       "Bűn és bűnhődés",
+       "A büntetés ==a lélekben== történik meg (Ágnes asszony)."
+      ],
+      [
+       "Erő és lélek",
+       "A nagy erő ==nemes szívvel== ér valamit (Toldi)."
+      ],
+      [
+       "A költő dolga",
+       "Van-e értelme énekelni ==a bukás után==? (Letészem a lantot)"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -351,7 +504,40 @@
     "hi": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1846–1848",
+       "A márciusi ifjú",
+       "Petőfi barátja, szerkesztő, ==a pesti forradalom egyik vezetője==."
+      ],
+      [
+       "1849",
+       "Bujkálás",
+       "A bukás után a felesége, Laborfalvi Róza szerez neki hamis iratokat.",
+       "de"
+      ],
+      [
+       "1850-es évek",
+       "Vigasztaló múlt",
+       "Történelmi regényeivel ==ébren tartja a nemzeti öntudatot==.",
+       "ezért"
+      ],
+      [
+       "1867 után",
+       "A nagy regények",
+       "A kőszívű ember fiai, Fekete gyémántok, ==Az arany ember (1872)==.",
+       "majd"
+      ],
+      [
+       "1894",
+       "Ünnepelt író",
+       "Száz kötetben adják ki a műveit.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Az arany ember",
@@ -384,7 +570,7 @@
     "k": [
      "Epikai, drámai művek értelmezése: korstílus, téma, műfaj, kompozíció, motívumok, világlátás"
     ],
-    "l": "Regényeiben ==eszményített hősök, démoni gonoszok, fordulatos cselekmény== és jelképes tájak vannak.",
+    "l": "Hősei ==eszményiek vagy démoniak==, a cselekmény ==fordulatos==, a tájak jelképesek.",
     "mu": [
      1,
      2,
@@ -415,7 +601,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "A regényekben ==a pénz és a lelkiismeret== kerül szembe, az ellenvilág pedig ==az idill==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Eszmény és gonosz",
+       "==Angyali és démoni alakok==: Noémi és Krisztyán Tódor."
+      ],
+      [
+       "Pénz és lelkiismeret",
+       "A meggazdagodás ==ára a nyugalom== (Az arany ember)."
+      ],
+      [
+       "Idill",
+       "Van egy hely ==pénz és társadalom nélkül==: a Senki szigete."
+      ],
+      [
+       "Nemzeti emlékezet",
+       "A múlt hősei ==erőt adnak a bukás után== (A kőszívű ember fiai)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -446,7 +652,40 @@
     "hi": [
      0,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1847",
+       "Palóc vidék",
+       "Szklabonyán születik: ==innen hozza a történeteit==."
+      ],
+      [
+       "1870-es évek",
+       "Nélkülözés",
+       "Pesten nem figyelnek rá, a szegénység miatt a feleségétől is elválik.",
+       "de"
+      ],
+      [
+       "1878",
+       "Szeged",
+       "A nagy árvízről írt karcolatai hozzák az első sikert.",
+       "majd"
+      ],
+      [
+       "1881–1882",
+       "Országos hírnév",
+       "==A tót atyafiak és A jó palócok==. Újra elveszi Mauks Ilonát.",
+       "végül"
+      ],
+      [
+       "1890-es évektől",
+       "Képviselő és regényíró",
+       "Belülről látja a politikát, ==ironikus regényekben== írja meg.",
+       "később"
+      ]
+     ]
+    }
    },
    {
     "r": "Novellák",
@@ -517,7 +756,27 @@
     ],
     "kv": [
      4
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Mesélő hang",
+       "==Anekdotázik, elkalandozik==, kiszól az olvasóhoz."
+      ],
+      [
+       "Csoda és valóság",
+       "A csodára ==hétköznapi magyarázat== is van, dönts te (Szent Péter esernyője)."
+      ],
+      [
+       "Különc hősök",
+       "==Nevetsz rajtuk, és sajnálod is őket== (Beszterce ostroma)."
+      ],
+      [
+       "Dzsentri",
+       "==A látszat, a pénz és a jó név== csődje (A Noszty fiú esete)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -548,7 +807,40 @@
      0,
      5,
      6
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1900",
+       "Nagyvárad",
+       "Újságíró. ==1903-ban megismeri Lédát==."
+      ],
+      [
+       "1904-től",
+       "Párizs",
+       "Kinyílik a világ: ==közvetlenül látja a modern költészetet==.",
+       "ezért"
+      ],
+      [
+       "1906",
+       "Új versek",
+       "Ezzel a kötettel ==kezdődik a modern magyar líra==.",
+       "majd"
+      ],
+      [
+       "1908",
+       "Nyugat",
+       "Induló munkatárs, a viták középpontja.",
+       "majd"
+      ],
+      [
+       "1914–1919",
+       "Háború",
+       "Szakított Lédával, felesége Csinszka. ==A halottak élén== a háború ellen szól.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Költő és magyarság",
@@ -633,7 +925,27 @@
     "er": 1,
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Költői szerep",
+       "==Új hangú, magányos, küldetéses== alak."
+      ],
+      [
+       "Magyarság",
+       "==Ostorozza, mert szereti==: az Ugar képe."
+      ],
+      [
+       "Szerelem",
+       "Lédával ==harc==, Csinszkával ==menedék==."
+      ],
+      [
+       "Isten és halál",
+       "==Keres és kételkedik==, dogma nélkül."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -666,7 +978,34 @@
     "hi": [
      2,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1909",
+       "A tudós költő",
+       "Első kötete, a Levelek Iris koszorújából: ==tökéletes forma, zárt világ==."
+      ],
+      [
+       "1915–1917",
+       "A háború ellen",
+       "Elveszti a tanári állását, a ==Fortissimo== miatt eljárás indul.",
+       "de"
+      ],
+      [
+       "1929",
+       "Az irodalom őre",
+       "A ==Nyugat főszerkesztője==, Baumgarten-kurátor.",
+       "majd"
+      ],
+      [
+       "1938",
+       "Némán is szól",
+       "Gégeműtét után, beszélni nem tudva írja meg a ==Jónás könyvét==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Korai versek",
@@ -752,7 +1091,28 @@
     "er": 1,
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1903–1909",
+       "Bezárva",
+       "A művész ==csak önmagáig lát== (A lírikus epilógja)."
+      ],
+      [
+       "1916–1917",
+       "Kilép",
+       "A háború ellen ==nyilvánosan megszólal== (Húsvét előtt, Fortissimo).",
+       "de"
+      ],
+      [
+       "1938–1939",
+       "Vállalja",
+       "A próféta ==nem hallgathat== (Jónás könyve, Jónás imája).",
+       "végül"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -785,7 +1145,34 @@
     "hi": [
      0,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1910",
+       "Áttörés",
+       "==A szegény kisgyermek panaszai== ismertté teszi. A Nyugat munkatársa."
+      ],
+      [
+       "1922–1926",
+       "Regények",
+       "Nero, Pacsirta, Aranysárkány, ==Édes Anna==.",
+       "majd"
+      ],
+      [
+       "1929",
+       "Vihar",
+       "Ady-bírálata nagy felháborodást kelt.",
+       "de"
+      ],
+      [
+       "1930-as évek",
+       "Számadás",
+       "Súlyos betegen írja a legnagyobb verseit: ==Hajnali részegség, Halotti beszéd==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Versek",
@@ -853,7 +1240,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Két nagy gondolata: ==minden ember egyszeri==, és ==öröm és bánat együtt jár==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Egyszeri ember",
+       "Mindenki ==megismételhetetlen példány== (Halotti beszéd)."
+      ],
+      [
+       "Élet és halál",
+       "A halál tudata ==teszi értékessé== az életet (Hajnali részegség)."
+      ],
+      [
+       "Ellentétek",
+       "Öröm és bánat ==egyszerre== (Boldog, szomorú dal)."
+      ],
+      [
+       "Szerepek",
+       "==Gyermek, alteregó, polgár==: egy ember több arca (Esti Kornél)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -887,7 +1294,40 @@
      0,
      1,
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1863",
+       "Német polgárcsalád",
+       "Versecen születik, ==Herzog Ferenc== néven."
+      ],
+      [
+       "1890–1894",
+       "Gyors siker",
+       "Első regénye szenzáció, ==1894-ben megalapítja az Új Időket==.",
+       "majd"
+      ],
+      [
+       "1896-tól",
+       "Közéleti író",
+       "Képviselő, Tisza István híve. Megírja a ==Bizáncot (1904)==.",
+       "majd"
+      ],
+      [
+       "1919 után",
+       "A nemzet sorsa",
+       "==Az élet kapuját== háromszor jelölik Nobel-díjra. A Revíziós Liga elnöke.",
+       "majd"
+      ],
+      [
+       "1945 után",
+       "Kiszorítva",
+       "Politikai múltja miatt ==az 1980-as évekig nem adják ki==.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Társadalmi művek",
@@ -947,7 +1387,27 @@
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Visszatérő kérdése: ==mi tartja meg, és mi rontja meg a közösséget==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Példázat",
+       "A múlt eseménye ==a jelennek szól== (Bizánc, Az élet kapuja)."
+      ],
+      [
+       "Magára hagyva",
+       "A magyarságon ==a Nyugat nem segít== (Az élet kapuja)."
+      ],
+      [
+       "Tartás és romlás",
+       "Hősies uralkodó, ==önző udvar== (Bizánc)."
+      ],
+      [
+       "Dzsentri",
+       "Hibái ==mulatságosak, nem végzetesek== (A Gyurkovics-lányok)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -982,7 +1442,40 @@
     "hi": [
      1,
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1905–1919",
+       "Szegény gyerekkor",
+       "Apja elhagyja őket, mosónő anyja 1919-ben meghal: ==örök szeretethiány==."
+      ],
+      [
+       "1925",
+       "Tiszta szívvel",
+       "A vers miatt ==kizárják a tanári pályáról==.",
+       "de"
+      ],
+      [
+       "1930–1933",
+       "Mozgalom",
+       "Belép az illegális kommunista pártba. ==Külvárosi éj, Óda==.",
+       "majd"
+      ],
+      [
+       "1934–1936",
+       "A nagy gondolatok",
+       "Szakít a párttal, a Szép Szó szerkesztője. ==Mama, A Dunánál==.",
+       "majd"
+      ],
+      [
+       "1937",
+       "Magány",
+       "Egyre betegebb. Megírja a ==Születésnapomra== című verset, Balatonszárszón meghal.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Lázadás és külváros",
@@ -1063,8 +1556,28 @@
     "k": [
      "Kapcsolatok a művek között (téma, műfaj, kifejezésmód, motívumok); a művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
-    "l": "Képei ==tárgyiasak és pontosak==, mégis ==elvont gondolatokat== hordoznak.",
-    "er": 1
+    "l": "Kézzelfogható tárgyakkal ==elvont gondolatokat== mond ki: ==ez köti össze a verseit==.",
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Anya",
+       "==Szeretet és hiány== egyszerre (Mama)."
+      ],
+      [
+       "Táj és társadalom",
+       "A táj ==a kiszolgáltatott ember képe== (Külvárosi éj, Reménytelenül)."
+      ],
+      [
+       "Én és közösség",
+       "A múltunk ==közös dolgunk== (A Dunánál)."
+      ],
+      [
+       "Szerep",
+       "A lázadóból ==a nép tanítója== lesz (Tiszta szívvel, Születésnapomra)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1090,7 +1603,34 @@
     "fo": [
      8,
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "15. század",
+       "Humanizmus",
+       "Mátyás udvarában a műveltség nyelve ==a latin==."
+      ],
+      [
+       "16. század",
+       "Reformáció",
+       "A hívőkhöz ==magyarul kell szólni==: Bibliák, énekek, nyomdák.",
+       "de"
+      ],
+      [
+       "17. század",
+       "Barokk",
+       "Pázmány és Zrínyi ==hatni és meggyőzni== akar.",
+       "majd"
+      ],
+      [
+       "18. század eleje",
+       "Száműzetés",
+       "Rákóczi bukása után születnek a kuruc dalok és ==Mikes levelei==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Janus Pannonius",
@@ -1117,7 +1657,34 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1434",
+       "Dráva menti fiú",
+       "Nagybátyja, ==Vitéz János== támogatja."
+      ],
+      [
+       "1447–1458",
+       "Itália",
+       "Ferrarában és Padovában tanul: ==ott lesz költő==.",
+       "majd"
+      ],
+      [
+       "1458 után",
+       "Hazatér",
+       "Pécsi püspök. A művelt Itália után ==magányos itthon==.",
+       "de"
+      ],
+      [
+       "1472",
+       "Bukás",
+       "Részt vesz a Mátyás elleni összeesküvésben, menekülés közben meghal.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "A reformáció",
@@ -1149,7 +1716,23 @@
      13,
      14,
      15
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Bibliafordítás",
+       "==Vizsolyi Biblia (1590)==, Károli Gáspár: az első teljes magyar protestáns Biblia."
+      ],
+      [
+       "Mese",
+       "Heltai ==Száz fabulája (1566)== állatmesékkel bírálja a kor társadalmát."
+      ],
+      [
+       "Történetmondás",
+       "Tinódi Lantos Sebestyén ==históriás énekekben== tudósít a török elleni harcokról."
+      ]
+     ]
+    }
    },
    {
     "r": "Balassi Bálint",
@@ -1180,7 +1763,34 @@
      5,
      6,
      7
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1554",
+       "Főúri család",
+       "Zólyom várában születik, nevelője Bornemisza Péter."
+      ],
+      [
+       "1584",
+       "Rossz házasság",
+       "Unokatestvérét, Dobó Krisztinát veszi el, ==perek== lesznek belőle.",
+       "majd"
+      ],
+      [
+       "1588–1589",
+       "Júlia",
+       "A ==Júlia-ciklus==, a szerelmi líra csúcsa.",
+       "de"
+      ],
+      [
+       "1594",
+       "Vitéz halál",
+       "==Esztergom ostrománál== halálosan megsebesül. Szerelmes verseit csak 1879-ben adják ki.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Zrínyi és a barokk",
@@ -1206,7 +1816,34 @@
      8,
      9,
      16
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1620",
+       "Főúr és hadvezér",
+       "Neveltetését Pázmány Péter felügyeli."
+      ],
+      [
+       "1651",
+       "Szigeti veszedelem",
+       "Dédapja hőstette ==példa a jelennek==.",
+       "majd"
+      ],
+      [
+       "1660–1661",
+       "Török áfium",
+       "Kimondja: ==magyar hadsereg kell== a török ellen.",
+       "majd"
+      ],
+      [
+       "1664",
+       "Halála",
+       "Vadászaton egy sebzett vadkan öli meg.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Mikes és a kurucok",
@@ -1233,7 +1870,34 @@
     ],
     "mu": [
      10
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1707 körül",
+       "Az inas",
+       "Bekerül ==II. Rákóczi Ferenc== udvarába."
+      ],
+      [
+       "1711",
+       "Száműzetés",
+       "A bukott szabadságharc után követi a fejedelmet.",
+       "de"
+      ],
+      [
+       "1720-tól",
+       "Rodostó",
+       "Törökországban él, soha nem térhet haza.",
+       "majd"
+      ],
+      [
+       "1717–1758",
+       "207 levél",
+       "Egy ==kitalált nagynénihez== írja a honvágyát és a humorát.",
+       "ezért"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -1243,7 +1907,27 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Közös kérdéseik: ==ember és Isten, haza és közösség, a személyes hang==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Nyelv",
+       "Janus ==latinul==, Balassi már ==magyarul== ír."
+      ],
+      [
+       "Ember és Isten",
+       "Balassi ==békéért könyörög==, Zrínyinél ==minden Isten terve==."
+      ],
+      [
+       "Haza",
+       "==Végvár, eposz, száműzetés==: Balassi, Zrínyi, Mikes."
+      ],
+      [
+       "Személyes hang",
+       "==Magány, szerelem, honvágy==, több száz évvel ezelőttről is."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1278,7 +1962,34 @@
     ],
     "mu": [
      7
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1772",
+       "Bessenyei fellép",
+       "Megjelenik az Ágis tragédiája: ==itt kezdődik a magyar felvilágosodás==."
+      ],
+      [
+       "1788-tól",
+       "Folyóiratok",
+       "Kazinczyék megszervezik az irodalmi életet.",
+       "majd"
+      ],
+      [
+       "1794",
+       "Letartóztatás",
+       "A Martinovics-mozgalom miatt ==Kazinczy 1801-ig raboskodik==.",
+       "de"
+      ],
+      [
+       "1811",
+       "Nyelvújítás",
+       "A ==Tövisek és virágok== epigrammái csatába hívnak a modern nyelvért.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Csokonai pályája",
@@ -1299,7 +2010,40 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1795",
+       "Kizárják",
+       "Az ünnepelt diákot ==eltávolítják a debreceni kollégiumból==."
+      ],
+      [
+       "1796",
+       "Lapot indít",
+       "Pozsonyban kiadja a Diétai Magyar Múzsát.",
+       "majd"
+      ],
+      [
+       "1797",
+       "Lilla",
+       "Megszereti Vajda Juliánnát, de ==a lányt máshoz adják==.",
+       "majd"
+      ],
+      [
+       "1802",
+       "Tűzvész",
+       "Leég a háza.",
+       "de"
+      ],
+      [
+       "1805",
+       "Korai halál",
+       "31 évesen, tüdőgyulladásban hal meg.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Szerelmi líra",
@@ -1361,7 +2105,23 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Ugyanaz a költő ==játszik, gondolkodik és gyászol==: figyeld, ==melyik stílust melyik témához== választja.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Játék",
+       "==Rokokó, humor, népi hang== (Tartózkodó kérelem, Dorottya)."
+      ],
+      [
+       "Gondolat",
+       "==Rousseau eszméi== egyenlőségről, bíráló ész (Az estve, Konstancinápoly)."
+      ],
+      [
+       "Bánat",
+       "A magányos ember ==a természethez menekül== (A tihanyi Ekhóhoz, A Reményhez)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1391,7 +2151,28 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1800 körül",
+       "Klasszicizmus",
+       "Antik minták, Kazinczy ízlése: ==Berzsenyi ódái==."
+      ],
+      [
+       "1820-as évek",
+       "Romantika",
+       "Erősödik a nemzeti gondolat és az eredetiség: ==Kölcsey Himnusza (1823)==.",
+       "de"
+      ],
+      [
+       "1832–1836",
+       "Reformországgyűlés",
+       "Az irodalom kérdéséből politika lesz, ==Kölcsey a reformellenzék szónoka==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Berzsenyi",
@@ -1425,7 +2206,34 @@
      2,
      3,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1799-től",
+       "Gazdálkodó",
+       "Vidéken, 1804-től Niklán él, a gazdaság mellett ír."
+      ],
+      [
+       "1803",
+       "Felfedezik",
+       "Barátja, Kis János elküldi a verseit Kazinczynak.",
+       "majd"
+      ],
+      [
+       "1813",
+       "Egyetlen kötet",
+       "Megjelennek a ==Versei==.",
+       "majd"
+      ],
+      [
+       "1817",
+       "Kölcsey kritikája",
+       "A szigorú bírálat megsérti, ==alig ír többet==.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Kölcsey",
@@ -1459,7 +2267,34 @@
      7,
      8,
      9
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1790",
+       "Árva gyerek",
+       "Korán elveszíti a szüleit, himlő miatt a fél szemére megvakul."
+      ],
+      [
+       "1823",
+       "Himnusz",
+       "Csekén, magányosan írja meg ==a nemzet imáját==.",
+       "majd"
+      ],
+      [
+       "1832–1835",
+       "Politikus",
+       "Szatmár követeként ==a jobbágyok ügyét képviseli==.",
+       "majd"
+      ],
+      [
+       "1835",
+       "Lemond",
+       "A megyéje az örökváltság ellen szavaztatná, ezért ==inkább távozik==.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -1469,7 +2304,35 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Mindketten ==a nemzet sorsáról== beszélnek: Berzsenyi ==a romlást== siratja, Kölcsey ==a tettet== kéri.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "o": [
+      "Berzsenyi Dániel",
+      "Kölcsey Ferenc"
+     ],
+     "r": [
+      [
+       "Stílusa",
+       "==klasszicizmus==, romantikus indulattal",
+       "klasszicizmusból ==a romantika felé=="
+      ],
+      [
+       "A haza",
+       "==siratja a romlást== (A magyarokhoz)",
+       "==imádkozik érte, és tettet kér== (Himnusz, Huszt)"
+      ],
+      [
+       "A múlt",
+       "erős ősök, gyenge jelen",
+       "dicsőség, majd ==bűn és bűnhődés=="
+      ],
+      [
+       "A lélek",
+       "elmúlás, megelégedés (A közelítő tél, Osztályrészem)",
+       "hiábavalóság (Vanitatum vanitas)"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1501,7 +2364,34 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1908",
+       "Elindul a Nyugat",
+       "Egyetlen mércéje ==az irodalmi érték==."
+      ],
+      [
+       "",
+       "Három nemzedék",
+       "==Ady, Babits, Kosztolányi==, aztán József Attila, végül Radnóti és Weöres.",
+       "majd"
+      ],
+      [
+       "1929",
+       "Új szerkesztők",
+       "Osvát meghal, ==Babits és Móricz== veszi át a lapot.",
+       "majd"
+      ],
+      [
+       "1941",
+       "Vége",
+       "Babits halálával megszűnik.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Juhász Gyula",
@@ -1530,7 +2420,34 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1903–1906",
+       "Pesti egyetem",
+       "==Babits és Kosztolányi== barátja."
+      ],
+      [
+       "1908",
+       "Nagyvárad",
+       "A Holnap alapítója, itt ismeri meg ==Sárvári Annát==.",
+       "majd"
+      ],
+      [
+       "",
+       "Betegség, magány",
+       "Depresszióval küzd, vidéken tanít. ==Annát versről versre újraírja==.",
+       "de"
+      ],
+      [
+       "1929",
+       "Elismerés",
+       "Elsőként kapja meg a Baumgarten-díjat.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Tóth Árpád",
@@ -1559,7 +2476,34 @@
      6,
      7,
      8
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1886",
+       "Szegény költő",
+       "Aradon születik, Debrecenben nő fel, újságíró lesz."
+      ],
+      [
+       "1913–1922",
+       "Halk hang",
+       "Kötetei: Hajnali szerenád, Lomha gályán, ==rezignáció, lemondás==.",
+       "majd"
+      ],
+      [
+       "",
+       "Műfordító",
+       "==Shelley, Keats, Poe== magyar hangja.",
+       "közben"
+      ],
+      [
+       "1928",
+       "Korai halál",
+       "42 évesen, tüdőbetegen hal meg, megjelenik a Lélektől lélekig.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Karinthy Frigyes",
@@ -1586,7 +2530,34 @@
      9,
      10,
      11
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1912",
+       "Így írtok ti",
+       "Írótársait ==paródiában== mutatja meg. Hirtelen híres lesz."
+      ],
+      [
+       "1916",
+       "Tanár úr kérem",
+       "Az iskola ==egy diák szemével==.",
+       "majd"
+      ],
+      [
+       "1929",
+       "Láncszemek",
+       "Azt állítja, bármely két embert ==néhány ismerős összeköt==.",
+       "majd"
+      ],
+      [
+       "1936–1938",
+       "A saját fejében",
+       "Agyműtétéről könyvet ír: ==Utazás a koponyám körül==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -1596,7 +2567,23 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Három hang, egy lap: ==impresszionizmus, rezignáció és humor== ugyanabban a nemzedékben.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Juhász Gyula",
+       "==Emlék és táj==: Anna, a Tisza, a vidéki magány."
+      ],
+      [
+       "Tóth Árpád",
+       "==Finom szomorúság==: fények, zenei sorok, távoli lelkek."
+      ],
+      [
+       "Karinthy Frigyes",
+       "==Nevetés és gondolat==: paródia, szatíra."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1615,7 +2602,34 @@
     ],
     "l": "A próza ==a Nyugat körül== újult meg; elemzéskor ==az elbeszélőt, az időkezelést és a központi motívumot== vizsgáld.",
     "ko": 1,
-    "el": 1
+    "el": 1,
+    "vz": {
+     "s": [
+      [
+       "19. század",
+       "Jókai és Mikszáth",
+       "==Anekdota, romantika==: mesélő hang."
+      ],
+      [
+       "1908-tól",
+       "A Nyugat megújít",
+       "==Móricz kíméletlen realizmus==, ==Krúdy emlékezés és hangulat==.",
+       "de"
+      ],
+      [
+       "",
+       "A második nemzedék",
+       "==Márai== a polgári világot elemzi.",
+       "majd"
+      ],
+      [
+       "1948",
+       "Emigráció",
+       "A kommunista hatalomátvétel miatt Márai elhagyja az országot.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Móricz Zsigmond",
@@ -1648,7 +2662,34 @@
      0,
      1,
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1879",
+       "Szegény falu",
+       "Tiszacsécsén születik, ==belülről ismeri a nyomort==."
+      ],
+      [
+       "1908",
+       "Hét krajcár",
+       "A Nyugatban jelenik meg, ==ez az áttörés==.",
+       "majd"
+      ],
+      [
+       "1920-as évek",
+       "Regények",
+       "Légy jó mindhalálig, Tündérkert, ==Úri muri (1928)==.",
+       "majd"
+      ],
+      [
+       "1929–1941",
+       "Szerkesztő",
+       "A Nyugat, majd a Kelet Népe élén. ==Barbárok (1932)==, Árvácska.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Krúdy Gyula",
@@ -1676,7 +2717,34 @@
     "mu": [
      3,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1878",
+       "Nyíregyháza",
+       "Már kamaszként publikál, 1896-tól Budapesten él."
+      ],
+      [
+       "1911",
+       "Szindbád",
+       "Megszületik az alteregója: ==az emlékezés hajósa==.",
+       "majd"
+      ],
+      [
+       "1913",
+       "A vörös postakocsi",
+       "Másik énje, ==Rezeda Kázmér== is színre lép.",
+       "majd"
+      ],
+      [
+       "az első világháború után",
+       "Elfelejtik",
+       "Gondok, betegség. 1933-ban Óbudán hal meg.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Márai Sándor",
@@ -1707,7 +2775,34 @@
      5,
      6,
      7
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1900",
+       "Kassai polgár",
+       "Németországban tanul, Párizsban él, újságíró."
+      ],
+      [
+       "1934–1942",
+       "A nagy művek",
+       "==Egy polgár vallomásai==, ==A gyertyák csonkig égnek==.",
+       "majd"
+      ],
+      [
+       "1948",
+       "Emigráció",
+       "==Elhagyja az országot==, naplót és regényt ír tovább magyarul.",
+       "de"
+      ],
+      [
+       "1989",
+       "San Diego",
+       "Önkezével vet véget az életének. Művei ==az 1990-es évektől térnek haza==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -1717,7 +2812,23 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Móricz ==ábrázol==, Krúdy ==emlékezik==, Márai ==elhallgat==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Móricz ábrázol",
+       "==Kíméletlen valóság==: nyomor, erőszak, szétmulatott élet."
+      ],
+      [
+       "Krúdy emlékezik",
+       "==Álom és valóság összefolyik==, az idő nem halad."
+      ],
+      [
+       "Márai elhallgat",
+       "A feszültség ==abban van, amit nem mondanak ki==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1734,7 +2845,7 @@
     "k": [
      "Az életmű (korszak) néhány jellemzőjének bemutatása"
     ],
-    "l": "Szabó Lőrinc, Illyés Gyula és Radnóti Miklós ==a Nyugat második nemzedékének== költői.",
+    "l": "==A Nyugat második nemzedéke==: Szabó Lőrinc, Illyés Gyula, Radnóti Miklós.",
     "ko": 1,
     "el": 1,
     "fo": [
@@ -1742,7 +2853,34 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "két háború között",
+       "Gondokkal teli ország",
+       "Trianon, paraszti nyomor, ==gazdasági világválság==."
+      ],
+      [
+       "",
+       "Tárgyiasabb versek",
+       "A díszes szecessziós nyelv helyett ==pontos, gondolati líra==.",
+       "ezért"
+      ],
+      [
+       "1938-tól",
+       "Üldözés",
+       "Zsidótörvények, munkaszolgálat, háború: ==Radnóti sorsa==.",
+       "de"
+      ],
+      [
+       "1945 után",
+       "Új diktatúra",
+       "Szabó Lőrinc kiszorul, ==Illyés verse a zsarnokságról csak 1956-ban== jelenik meg.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Szabó Lőrinc",
@@ -1770,7 +2908,34 @@
      2,
      3,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1900",
+       "Babits pártfogoltja",
+       "Első versei a Nyugatban jelennek meg."
+      ],
+      [
+       "1932",
+       "Te meg a világ",
+       "Kegyetlen őszinteség: ==meddig lehet szabad az én?==",
+       "majd"
+      ],
+      [
+       "1945 után",
+       "Kiszorítva",
+       "Sokáig ==csak a fordításai== jelenhetnek meg.",
+       "de"
+      ],
+      [
+       "1947–1957",
+       "Számvetés",
+       "==Tücsökzene==, majd A huszonhatodik év szonettjei.",
+       "közben"
+      ]
+     ]
+    }
    },
    {
     "r": "Illyés Gyula",
@@ -1799,7 +2964,34 @@
      5,
      6,
      7
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1902",
+       "Rácegrespuszta",
+       "==Uradalmi cselédek közt== születik."
+      ],
+      [
+       "1936",
+       "Puszták népe",
+       "Megírja azokat, ==akikről senki sem beszél==.",
+       "ezért"
+      ],
+      [
+       "1941 után",
+       "Magyar Csillag",
+       "Babits halála után ő viszi tovább a Nyugatot.",
+       "majd"
+      ],
+      [
+       "1950 / 1956",
+       "Egy mondat",
+       "A zsarnokságról írt verse ==csak a forradalom napjaiban== jelenhet meg.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Radnóti Miklós",
@@ -1833,7 +3025,34 @@
      10,
      11,
      12
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1935",
+       "Fanni",
+       "Feleségül veszi Gyarmati Fannit, ==a hitvesi versek címzettjét==."
+      ],
+      [
+       "1940-től",
+       "Munkaszolgálat",
+       "Háromszor hívják be.",
+       "de"
+      ],
+      [
+       "1944",
+       "Bor",
+       "A szerbiai lágerben ==hexameterben ír==: Hetedik ecloga, Levél a hitveshez.",
+       "majd"
+      ],
+      [
+       "1944. november",
+       "Abda",
+       "Erőltetett menet után agyonlövik. 1946-ban ==előkerül a bori notesz==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -1843,7 +3062,23 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Mindhárman azt kérdezik: ==mit őriz meg az egyén a történelem szorításában==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Szabó Lőrinc",
+       "==Az én szabadsága== a világgal szemben."
+      ],
+      [
+       "Illyés Gyula",
+       "==A közösség hangja==: cselédek, zsarnokság."
+      ],
+      [
+       "Radnóti Miklós",
+       "==A forma megőrzi az embert== a lágerben is."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -1868,7 +3103,34 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1945–1948",
+       "Rövid szabadság",
+       "Indul az ==Újhold==: Pilinszky, Szabó Magda."
+      ],
+      [
+       "1949-től",
+       "Diktatúra",
+       "Csak a szocialista realizmus kell. ==Weöres, Szabó Magda nem publikálhat.==",
+       "de"
+      ],
+      [
+       "1956 után",
+       "Megtorlás",
+       "Örkényt is elhallgattatják.",
+       "majd"
+      ],
+      [
+       "1960-as évektől",
+       "Tiltott, tűrt, támogatott",
+       "A lazább rendszerben ==végre megjelennek a nagy művek==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Pilinszky János",
@@ -1897,7 +3159,34 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1944",
+       "Harbach",
+       "Katonaként ==meglátja a táborok foglyait==."
+      ],
+      [
+       "1946",
+       "Trapéz és korlát",
+       "Első kötete: szűkszavú, tragikus hang.",
+       "ezért"
+      ],
+      [
+       "1950-es évek",
+       "Hallgatás",
+       "Tizenhárom évig ==nem jelenik meg új kötete==.",
+       "de"
+      ],
+      [
+       "1959",
+       "Harmadnapon",
+       "A nagy kötet, benne az ==Apokrif==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Weöres Sándor",
@@ -1924,7 +3213,34 @@
      4,
      5,
      6
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1932",
+       "Csodagyerek",
+       "Kamaszként a Nyugatban publikál, ==Babits figyel fel rá==."
+      ],
+      [
+       "1950–1956",
+       "Tiltás",
+       "Verseit nem közlik, ==műfordításból él==.",
+       "de"
+      ],
+      [
+       "1955",
+       "Bóbita",
+       "Játékos, zenélő gyermekversek: ==a ritmus a lényeg==.",
+       "közben"
+      ],
+      [
+       "1972",
+       "Psyché",
+       "Egy kitalált költőnő bőrébe bújik: ==teljes szerepjáték==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Nagy László",
@@ -1947,7 +3263,34 @@
      7,
      8,
      9
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1925",
+       "Felsőiszkáz",
+       "Falun születik, eredetileg grafikusnak készül."
+      ],
+      [
+       "1949–1951",
+       "Bulgária",
+       "==Bolgár népköltészetet== fordít.",
+       "majd"
+      ],
+      [
+       "1957",
+       "Ki viszi át a Szerelmet",
+       "Kimondja ==a költő feladatát==.",
+       "majd"
+      ],
+      [
+       "1964",
+       "Menyegző",
+       "Hosszú látomás egy értékeit vesztő világról.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Örkény István",
@@ -1976,7 +3319,34 @@
     "mu": [
      10,
      11
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1942",
+       "A front",
+       "Munkaszolgálatos, majd hadifogoly: ==élesben látja az abszurdot==."
+      ],
+      [
+       "1947",
+       "Lágerek népe",
+       "Hazatérve megírja a hadifogságot.",
+       "majd"
+      ],
+      [
+       "1956 után",
+       "Tilalom",
+       "1963-ig ==vegyészmérnökként dolgozik==.",
+       "de"
+      ],
+      [
+       "1967–1968",
+       "Groteszk",
+       "==Tóték== és ==Egyperces novellák==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Szabó Magda",
@@ -2001,7 +3371,34 @@
     "mu": [
      12,
      13
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1947",
+       "Költőként indul",
+       "Debreceni, magyar–latin szakos tanár."
+      ],
+      [
+       "1949",
+       "Visszavont díj",
+       "A Baumgarten-díját ==még aznap elveszik==, évekig nem publikálhat.",
+       "de"
+      ],
+      [
+       "1958-tól",
+       "Regények",
+       "Freskó, Az őz, ==Abigél (1970)==.",
+       "majd"
+      ],
+      [
+       "1987",
+       "Az ajtó",
+       "A világ is felfedezi: Femina-díj franciául.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2011,7 +3408,31 @@
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
     "l": "Mindegyikük ==új nyelvet== keres ==a megrázkódtatás után==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Tanúskodás",
+       "==A láger emléke== kevés szóban: Pilinszky."
+      ],
+      [
+       "Játék",
+       "==A nyelv szabadsága==: Weöres."
+      ],
+      [
+       "Értékmentés",
+       "==Ki viszi át a szerelmet?== Nagy László."
+      ],
+      [
+       "Groteszk",
+       "==Nevetés a szörnyűségen==: Örkény."
+      ],
+      [
+       "Emlékezés",
+       "==Bűntudat és felelősség==: Szabó Magda."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2046,7 +3467,34 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1920",
+       "Trianon",
+       "Csak Erdélyben ==kétmillió magyar== kerül kisebbségbe."
+      ],
+      [
+       "1924–1928",
+       "Saját irodalmi élet",
+       "Erdélyi Szépmíves Céh, ==Erdélyi Helikon==.",
+       "ezért"
+      ],
+      [
+       "1929",
+       "Transzszilvanizmus",
+       "Kós Károly eszméje: ==Erdély sajátos, közös kultúrája==.",
+       "közben"
+      ],
+      [
+       "1945 után",
+       "Diktatúrák",
+       "A cenzúra miatt ==burkoltan, példázatokban== kell beszélni.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Áprily és Reményik",
@@ -2077,7 +3525,30 @@
      3,
      4,
      5
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Áprily Lajos",
+      "Reményik Sándor"
+     ],
+     "r": [
+      [
+       "Döntése",
+       "1929-ben ==Magyarországra települ==",
+       "==Kolozsváron marad=="
+      ],
+      [
+       "Hangja",
+       "természet, emlékezés, klasszikus forma",
+       "a trianoni sokk, ==Végvári néven=="
+      ],
+      [
+       "Vers",
+       "Tavasz a házsongárdi temetőben",
+       "Eredj, ha tudsz!, Templom és iskola"
+      ]
+     ]
+    }
    },
    {
     "r": "Dsida Jenő",
@@ -2097,7 +3568,34 @@
      6,
      7,
      8
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1907",
+       "Szatmárnémeti",
+       "Szívbeteg fiú, Kolozsvárott él."
+      ],
+      [
+       "1933",
+       "Nagycsütörtök",
+       "Egy éjszaka a váróteremben: ==magány, Krisztus-párhuzam==.",
+       "majd"
+      ],
+      [
+       "",
+       "Psalmus Hungaricus",
+       "A játékos költő ==vállalja a népe sorsát==.",
+       "majd"
+      ],
+      [
+       "1938",
+       "31 évesen meghal",
+       "Utolsó kötete, az ==Angyalok citeráján== már csak utána jelenik meg.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Tamási és Wass",
@@ -2126,7 +3624,35 @@
      10,
      11,
      12
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Tamási Áron",
+      "Wass Albert"
+     ],
+     "r": [
+      [
+       "Honnan jött?",
+       "Farkaslaka, ==Székelyföld==",
+       "Válaszút, ==Mezőség=="
+      ],
+      [
+       "Sorsa",
+       "1944-től Budapesten él",
+       "1944-ben elhagyja az országot, Amerikában él"
+      ],
+      [
+       "Témája",
+       "==székely humor, mese és valóság==",
+       "==a szülőföld elvesztése=="
+      ],
+      [
+       "Fő műve",
+       "Ábel a rengetegben",
+       "Adjátok vissza a hegyeimet!"
+      ]
+     ]
+    }
    },
    {
     "r": "Kányádi és Sütő",
@@ -2153,7 +3679,35 @@
      15,
      16,
      17
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Kányádi Sándor",
+      "Sütő András"
+     ],
+     "r": [
+      [
+       "Műfaja",
+       "vers",
+       "próza és dráma"
+      ],
+      [
+       "Fő műve",
+       "==Halottak napja Bécsben==",
+       "==Anyám könnyű álmot ígér (1970)=="
+      ],
+      [
+       "Kérdése",
+       "hogyan marad meg egy nép?",
+       "mit bír el az anyanyelv és a lelkiismeret?"
+      ],
+      [
+       "Tiltakozása",
+       "1987-ben kilép a Román Írószövetségből",
+       "drámáiban, történelmi példákkal"
+      ]
+     ]
+    }
    },
    {
     "r": "Délvidék, Kárpátalja",
@@ -2163,7 +3717,7 @@
      "Választható szerző: Gion Nándor",
      "Választható szerző: Kovács Vilmos"
     ],
-    "l": "==Gion Nándor a Délvidék==, ==Kovács Vilmos Kárpátalja== meghatározó szerzője.",
+    "l": "Két táj, két szerző: ==Délvidék, Gion Nándor== és ==Kárpátalja, Kovács Vilmos==.",
     "sz": [
      7,
      8
@@ -2179,7 +3733,30 @@
      18,
      19,
      20
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Gion Nándor",
+      "Kovács Vilmos"
+     ],
+     "r": [
+      [
+       "Honnan jött?",
+       "Szenttamás, ==Délvidék==",
+       "Gát, ==Kárpátalja=="
+      ],
+      [
+       "Fő műve",
+       "==Virágos Katona (1973)==",
+       "==Holnap is élünk (1965)=="
+      ],
+      [
+       "Miről szól?",
+       "népek együttélése egy faluban",
+       "egy festő sorsa az 1950-es évek végén"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2188,8 +3765,28 @@
     "k": [
      "A művek etikai, történeti, lélektani vagy társadalmi kérdései"
     ],
-    "l": "Fő témák: ==szülőföld, anyanyelv, megmaradás==, de mutasd be ==a művek esztétikai értékeit== is.",
-    "er": 1
+    "l": "Közös témájuk ==a szülőföld, az anyanyelv és a megmaradás==; mindig szólj ==a művek esztétikai értékéről== is.",
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Szülőföld",
+       "==Maradni vagy elmenni== (Reményik, Áprily, Wass)."
+      ],
+      [
+       "Anyanyelv",
+       "==Templom, iskola, nyelv==: ezek tartják meg a közösséget (Reményik, Sütő)."
+      ],
+      [
+       "Magány",
+       "==Virrasztás, Getsemáné== (Dsida: Nagycsütörtök)."
+      ],
+      [
+       "Túlélés",
+       "==Humorral, meséléssel, példázattal== (Tamási, Gion, Sütő)."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2225,7 +3822,27 @@
      0,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Mi számít ide?",
+       "Ami ==a vizsga előtti 30 évben== született. 2027-ben ez az 1997 utáni irodalom."
+      ],
+      [
+       "Szabadság",
+       "==Nincs állami cenzúra==, és nincs egyetlen uralkodó irányzat."
+      ],
+      [
+       "Posztmodern játék",
+       "==Paródia, irónia, idézetek==: a hagyománnyal játszanak."
+      ],
+      [
+       "Új témák",
+       "Gyerekkor, ==Kádár-kor, vidék, kisemberek==."
+      ]
+     ]
+    }
    },
    {
     "r": "Varró Dániel",
@@ -2253,7 +3870,23 @@
     "mu": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Régi forma",
+       "==Kötött strófák, bravúros rímek==."
+      ],
+      [
+       "Mai nyelv",
+       "Benne ==hétköznapi, mai szavak==."
+      ],
+      [
+       "Humor és komolyság",
+       "Nevetsz, ==közben szerelemről és felnövésről van szó==."
+      ]
+     ]
+    }
    },
    {
     "r": "Tóth Krisztina",
@@ -2275,7 +3908,23 @@
     ],
     "mu": [
      2
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Tizenöt történet",
+       "Mind ==külön novella==, mégis összetartoznak."
+      ],
+      [
+       "Visszatekintő elbeszélő",
+       "Felnőttként idézi fel ==a gyerekkorát a Kádár-korban==."
+      ],
+      [
+       "A vonal",
+       "Minden történetben ott van: ==határ, jel, vonalkód==."
+      ]
+     ]
+    }
    },
    {
     "r": "Háy János",
@@ -2296,7 +3945,34 @@
     ],
     "mu": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Egyhangú falu",
+       "Szürke, reménytelen élet, ==minden nap ugyanolyan==."
+      ],
+      [
+       "",
+       "Géza munkája",
+       "Az autista fiatalember ==a kőfejtő szalagját figyeli==.",
+       "majd"
+      ],
+      [
+       "",
+       "Nem történik semmi",
+       "A szalagon sosem lát hibát, ==csak a köveket nézi==.",
+       "de"
+      ],
+      [
+       "",
+       "Jó szándék",
+       "A barátai „normális” életet akarnak neki, de ==nem értik, mi van benne==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2306,7 +3982,23 @@
      "A kortárs művekben felvetett etikai, történeti, lélektani vagy társadalmi kérdések"
     ],
     "l": "Kösd a kortárs művet ==egy régebbihez==: ettől lesz ==a felelet érvelés== és nem tartalommondás.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Rímjáték",
+       "Varró Dániel ==Arany, Weöres== mellé."
+      ],
+      [
+       "Emlékezés",
+       "Tóth Krisztina ==Kosztolányi, Szabó Magda== mellé."
+      ],
+      [
+       "Groteszk vidék",
+       "Háy János ==Örkény, Móricz== mellé."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2323,13 +4015,36 @@
     "k": [
      "Az európai irodalom alapvető hagyományai: az antikvitás és a Biblia (műfajok, témák, motívumok, hőstípusok)"
     ],
-    "l": "Az európai irodalom két alapja ==az antik görög–római irodalom és a Biblia==.",
+    "l": "Történeteink két forrása ==a görög–római ókor== és ==a Biblia==.",
     "ko": 1,
     "el": 1,
     "fo": [
      0,
      8
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Antik irodalom",
+      "Biblia"
+     ],
+     "r": [
+      [
+       "Istenek",
+       "==sok isten==, beleszólnak a hősök sorsába",
+       "==egyetlen Isten==, szövetséget köt az emberrel"
+      ],
+      [
+       "A hős",
+       "==dicsőségre== vagy hazatérésre tör",
+       "==belső, erkölcsi== próbát áll ki"
+      ],
+      [
+       "Mit adott?",
+       "műnemek: ==eposz, líra, dráma==",
+       "történetek, képek: ==bűn, megtérés, kegyelem=="
+      ]
+     ]
+    }
    },
    {
     "r": "Görög irodalom",
@@ -2363,7 +4078,35 @@
      1,
      2,
      9
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Iliász",
+      "Odüsszeia"
+     ],
+     "r": [
+      [
+       "Hős",
+       "==Akhilleusz==",
+       "==Odüsszeusz=="
+      ],
+      [
+       "Miről szól?",
+       "egy harcos ==haragjáról== a trójai háborúban",
+       "==hazatérésről==, kalandokon át"
+      ],
+      [
+       "Mi viszi előre?",
+       "erő, dicsőség",
+       "==ész, lelemény==, hűség"
+      ],
+      [
+       "Közös",
+       "24 ének, hexameter",
+       "==eposzi kellékek=="
+      ]
+     ]
+    }
    },
    {
     "r": "Római irodalom",
@@ -2398,7 +4141,27 @@
      5,
      6,
      7
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Vergilius",
+       "==Aeneis==: Aeneas a küldetést választja, nem Didót."
+      ],
+      [
+       "Horatius",
+       "==Carpe diem, arany középút==: élj a mával, mértékkel."
+      ],
+      [
+       "Ovidius",
+       "==Átváltozások==: kb. 250 mítosz egy láncban."
+      ],
+      [
+       "Catullus",
+       "==Gyűlölök és szeretek==: egyetlen, ellentmondásos érzés."
+      ]
+     ]
+    }
    },
    {
     "r": "A Biblia",
@@ -2420,7 +4183,30 @@
     ],
     "mu": [
      8
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Ószövetség",
+      "Újszövetség"
+     ],
+     "r": [
+      [
+       "Miről szól?",
+       "==a zsidó nép== és Isten szövetsége",
+       "==Jézus élete==, tanítása, az első keresztények"
+      ],
+      [
+       "Történetei",
+       "teremtés, bűnbeesés, vízözön, Jób, Jónás",
+       "==példázatok==, például a tékozló fiú"
+      ],
+      [
+       "Magyarul",
+       "==Károli: Vizsolyi Biblia (1590)==",
+       "Sylvester János (1541)"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2437,7 +4223,27 @@
     ],
     "kv": [
      6
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Út és hazatérés",
+       "Odüsszeusz ==útja== mindenki életútja."
+      ],
+      [
+       "Alászállás",
+       "Le az alvilágba, ==mint később Dante==."
+      ],
+      [
+       "Bűn és bűnhődés",
+       "==Jónás és a tékozló fiú==: Babitsnál, Pilinszkynél visszatér."
+      ],
+      [
+       "Mulandóság",
+       "A Prédikátor és Horatius ==kétféle válasza==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2468,7 +4274,34 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "19. század",
+       "Új világ",
+       "==Pénz, karrier, nagyváros==: a polgári társadalom megszilárdul."
+      ],
+      [
+       "",
+       "Csalódás",
+       "A romantikus ábrándok ==nem működnek többé==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Megfigyelő író",
+       "Úgy nézi a társadalmat, ==mint tudós a természetet==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Típusok",
+       "A hős ==hétköznapi ember, társadalmi típus==: karrierista, kisember.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Francia realizmus",
@@ -2498,7 +4331,23 @@
      0,
      1,
      2
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Goriot apó",
+       "Balzac: egy apa mindent odaad, ==a pénz mégis erősebb==."
+      ],
+      [
+       "Vörös és fekete",
+       "Stendhal: Julien Sorel ==a származása ellen== küzd becsvággyal."
+      ],
+      [
+       "Bovaryné",
+       "Flaubert: Emma ==a regények álmát== keresi az életben."
+      ]
+     ]
+    }
    },
    {
     "r": "Orosz realizmus",
@@ -2525,7 +4374,23 @@
      3,
      4,
      5
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "A köpönyeg",
+       "Gogol: a kishivatalnoknak ==egy kabát a boldogság==."
+      ],
+      [
+       "Ivan Iljics halála",
+       "Tolsztoj: haldokolva látja meg, hogy ==üresen élt==."
+      ],
+      [
+       "Bűn és bűnhődés",
+       "Dosztojevszkij: Raszkolnyikov eszméért öl, ==a lelkiismerete bünteti meg==."
+      ]
+     ]
+    }
    },
    {
     "r": "Gárdonyi Géza",
@@ -2553,7 +4418,34 @@
      6,
      7,
      8
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1882",
+       "Falusi tanító",
+       "==Innen a nevelő szándék==: példát akar adni."
+      ],
+      [
+       "",
+       "Göre Gábor",
+       "Népies humora ismertté teszi, ==később szégyelli==.",
+       "majd"
+      ],
+      [
+       "1897",
+       "Egerbe költözik",
+       "Visszavonul, ==csak az irodalomnak él==.",
+       "majd"
+      ],
+      [
+       "1901",
+       "Egri csillagok",
+       "Megírja ==az 1552-es ostrom== regényét.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2563,7 +4455,23 @@
      "A kifejezésmód és a világlátás változása a különböző korszakokban"
     ],
     "l": "Kulcskérdések: ==pénz és érvényesülés, élet és halál értelme, bűn és lelkiismeret==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Pénz",
+       "Balzac ==mozgatóereje==. Kösd: Jókai, Az arany ember."
+      ],
+      [
+       "Bűn és lelkiismeret",
+       "Dosztojevszkij kérdése. Kösd: ==Arany balladái==."
+      ],
+      [
+       "A kisember",
+       "Gogol hőse. Kösd: ==Móricz, Örkény==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2597,7 +4505,34 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1857",
+       "A romlás virágai",
+       "Baudelaire a nagyváros ==szépségét és bűnét egyszerre== mutatja."
+      ],
+      [
+       "1866–1871",
+       "Zene és látomás",
+       "==Verlaine hangulatot teremt==, Rimbaud látnok akar lenni.",
+       "majd"
+      ],
+      [
+       "1909-től",
+       "Avantgárd",
+       "Elvetik a hagyományt: ==futurizmus, dada (1916), szürrealizmus (1924)==.",
+       "de"
+      ],
+      [
+       "20. század",
+       "Elidegenedett ember",
+       "Háborúk és diktatúrák: ==Kafka, Camus, Orwell==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Szimbolizmus",
@@ -2634,7 +4569,27 @@
      3,
      4,
      5
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Baudelaire",
+       "A csúnyából is ==szépséget teremt==. Spleen és ideál."
+      ],
+      [
+       "Verlaine",
+       "A vers ==zene és hangulat== (Őszi chanson)."
+      ],
+      [
+       "Rimbaud",
+       "==A lázadó látnok== (A részeg hajó)."
+      ],
+      [
+       "Rilke",
+       "==Tárgyversek==: egy dolgot figyel meg nagyon pontosan."
+      ]
+     ]
+    }
    },
    {
     "r": "Avantgárd",
@@ -2650,7 +4605,19 @@
     "mu": [
      6,
      7
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Alkoholok (1913)",
+       "==Központozás nélküli== versek: a sor maga tagol."
+      ],
+      [
+       "Kalligrammák (1918)",
+       "==Képvers==: a betűk rajzot formáznak, és a rajz is jelent."
+      ]
+     ]
+    }
    },
    {
     "r": "20. századi próza",
@@ -2685,7 +4652,23 @@
      11,
      12,
      13
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Kafka",
+       "==Elidegenedés==: Gregor féregként ébred, a család megszabadulna tőle."
+      ],
+      [
+       "Camus",
+       "==Abszurd==: a világ nem válaszol. A pestisben a válasz a szolidaritás."
+      ],
+      [
+       "Orwell",
+       "==Totális hatalom==: a nyelvet és a gondolatot is ellenőrzik."
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2695,7 +4678,23 @@
      "A kifejezésmód és a világlátás változása a különböző korszakokban"
     ],
     "l": "Fordítást olvasol: idézéskor ==nevezd meg a fordítót==, és ==kösd magyar műhöz== is.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Szimbolizmus",
+       "Kösd ==Adyhoz==."
+      ],
+      [
+       "Impresszionizmus",
+       "Kösd ==Tóth Árpádhoz és Juhász Gyulához==."
+      ],
+      [
+       "Abszurd, groteszk",
+       "Kösd ==Örkényhez==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2726,7 +4725,34 @@
     "hi": [
      3,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "Kr. e. 5. század",
+       "Görög színház",
+       "Ünnep a Dionüszián: ==maszk, kar, három színész==."
+      ],
+      [
+       "1599",
+       "A Globe",
+       "Alig van díszlet: ==a szöveg mondja meg, hol vagyunk==.",
+       "majd"
+      ],
+      [
+       "17. század",
+       "Francia klasszicizmus",
+       "==Szabályok, öt felvonás==: a nevetés javítson.",
+       "majd"
+      ],
+      [
+       "19. század vége",
+       "Polgári dráma",
+       "Szalon, próza, ==kimondatlan feszültség==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Szophoklész",
@@ -2754,7 +4780,30 @@
     "mu": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Antigoné",
+      "Kreón"
+     ],
+     "r": [
+      [
+       "Mit tesz?",
+       "==eltemeti== a bátyját",
+       "==megtiltja== a temetést"
+      ],
+      [
+       "Mire hivatkozik?",
+       "==isteni, családi törvény==",
+       "==az állam rendje=="
+      ],
+      [
+       "Mi lesz a vége?",
+       "meghal az igazáért",
+       "mindenkit elveszít"
+      ]
+     ]
+    }
    },
    {
     "r": "Shakespeare",
@@ -2773,7 +4822,30 @@
     "mu": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Hamlet",
+      "Romeo és Júlia"
+     ],
+     "r": [
+      [
+       "Mi a baj?",
+       "az apja gyilkosa ==a király==",
+       "két család ==gyűlölete=="
+      ],
+      [
+       "A hős",
+       "==kételkedik, halogat==, monológokban gondolkodik",
+       "==azonnal cselekszik==, szerelemből"
+      ],
+      [
+       "A vége",
+       "==szinte mindenki meghal==",
+       "a haláluk ==békíti ki== a családokat"
+      ]
+     ]
+    }
    },
    {
     "r": "Molière",
@@ -2799,7 +4871,34 @@
     "mu": [
      4,
      5
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Beférkőzik",
+       "Tartuffe ==jámbornak mutatja magát==, Orgon hisz neki."
+      ],
+      [
+       "",
+       "Hatalmat kap",
+       "Orgon ==a lányát és a vagyonát== is neki adná.",
+       "ezért"
+      ],
+      [
+       "",
+       "Lelepleződik",
+       "Orgon ==az asztal alól== hallja az igazat.",
+       "de"
+      ],
+      [
+       "",
+       "A király segít",
+       "Csak ==a hatalom közbelépése== menti meg a családot.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Ibsen és Csehov",
@@ -2829,7 +4928,30 @@
      7,
      8,
      9
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Ibsen",
+      "Csehov"
+     ],
+     "r": [
+      [
+       "Mi robban?",
+       "==egy régi titok== kiderül",
+       "==látszólag semmi== nem történik"
+      ],
+      [
+       "Hol a lényeg?",
+       "==a leleplezésben== (Babaház, A vadkacsa)",
+       "==a csendben, a kimondatlanban== (Cseresznyéskert)"
+      ],
+      [
+       "A vége",
+       "Nóra ==becsapja az ajtót==",
+       "==kivágják a kertet=="
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2839,7 +4961,23 @@
      "A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik"
     ],
     "l": "Minden drámánál ezt mondd ki először: ==ki áll szemben kivel, és miért==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Törvény és lelkiismeret",
+       "==Antigoné==. Kösd: Bánk bán."
+      ],
+      [
+       "Tisztánlátás és tett",
+       "==Hamlet==: mit ér, ha tudod, de nem lépsz?"
+      ],
+      [
+       "Hazugság",
+       "==Tartuffe, Ibsen==: mindenki tudja, senki nem mondja ki."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2864,7 +5002,40 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1814",
+       "Pályázat",
+       "Eredeti magyar drámát várnak. ==Katona megírja a Bánk bánt==."
+      ],
+      [
+       "1820",
+       "Cenzúra",
+       "Könyvként kiadhatja, ==színpadra nem viheti==.",
+       "de"
+      ],
+      [
+       "1837",
+       "Állandó színház",
+       "Megnyílik a Pesti Magyar Színház.",
+       "majd"
+      ],
+      [
+       "1848. március 15.",
+       "Ünnep",
+       "A Bánk bán ==a forradalom előadása==.",
+       "majd"
+      ],
+      [
+       "1960-as évektől",
+       "Burkolt beszéd",
+       "Örkény ==groteszkkel==, Sütő ==történelmi példával== szól a hatalomról.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Bánk bán",
@@ -2893,7 +5064,34 @@
     ],
     "mu": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Idegen udvar",
+       "Gertrudis királyné ==a saját embereit== segíti, a nép nyomorog."
+      ],
+      [
+       "",
+       "Melinda",
+       "Ottó, a királyné öccse ==meggyalázza Bánk feleségét==.",
+       "közben"
+      ],
+      [
+       "",
+       "A tett",
+       "Bánk ==megöli a királynét==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Összeomlás",
+       "Melinda is meghal: ==a győzelemből bűntudat lesz==.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Az ember tragédiája",
@@ -2920,7 +5118,34 @@
     "mu": [
      1,
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "A paradicsom után",
+       "Ádám tudni akarja, ==érdemes-e küzdeni==. Lucifer álmot bocsát rá."
+      ],
+      [
+       "",
+       "Történelem",
+       "==Egyiptomtól a jövőig==: minden eszme eltorzul.",
+       "majd"
+      ],
+      [
+       "",
+       "Kétségbeesés",
+       "Felébredve ==meg akar halni==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Éva gyermeket vár",
+       "Az élet megy tovább, ==küzdeni kell és bízni==.",
+       "de"
+      ]
+     ]
+    }
    },
    {
     "r": "Örkény István",
@@ -2949,7 +5174,34 @@
     "mu": [
      3,
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Megjön az őrnagy",
+       "A Tót család a fronton lévő fia miatt ==mindent megtesz érte==."
+      ],
+      [
+       "",
+       "Dobozolnak",
+       "Éjjel-nappal, értelmetlenül. ==Megaláztatás megaláztatás után==.",
+       "ezért"
+      ],
+      [
+       "",
+       "A néző tudja",
+       "==A fiuk már meghalt==, hiába az egész.",
+       "de"
+      ],
+      [
+       "",
+       "Tót lázad",
+       "A megalázott ember ==robban, és végez az őrnaggyal==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Sütő András",
@@ -2967,7 +5219,34 @@
     ],
     "mu": [
      5
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Kolhaas Mihály",
+       "Lócsiszár, aki ==hisz a törvényben==."
+      ],
+      [
+       "",
+       "Sérelem",
+       "Egy hatalmaskodó földesúr ==kárt okoz neki==.",
+       "de"
+      ],
+      [
+       "",
+       "Jogot keres",
+       "Törvényes úton próbálja, de ==minden út bezárul==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Önbíráskodás",
+       "==Maga szerez igazságot==. Van-e joga hozzá?",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -2977,7 +5256,27 @@
      "A drámákról szóló olvasatok megértése; etikai, történeti, lélektani vagy társadalmi kérdéseik"
     ],
     "l": "Mind a négy dráma ugyanazt kérdezi: ==hol a határ az engedelmesség és a tett között==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Bánk",
+       "A tette ==összetöri őt magát==."
+      ],
+      [
+       "Ádám",
+       "Minden eszme elbukik, ==mégis küzd==."
+      ],
+      [
+       "Tót Lajos",
+       "==Túl sokáig alkalmazkodik==, aztán robban."
+      ],
+      [
+       "Kolhaas",
+       "A törvénynél keres igazságot, ==amíg van rá út==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -2994,13 +5293,36 @@
     "k": [
      "Határterület: egy-két tipikus műfaj jellemzői"
     ],
-    "l": "A 8. témakör ==választható==: ==az irodalom határterületei vagy egy régió irodalma==; a szóbelin 1 tétel tartozik ide.",
+    "l": "Kettőből ==egyet== tanulsz: ==az irodalom határterületeit== vagy ==egy régió irodalmát==.",
     "ko": 1,
     "el": 1,
     "fo": [
      10,
      9
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Az irodalom határterületei",
+      "Egy régió irodalma"
+     ],
+     "r": [
+      [
+       "Mi tartozik ide?",
+       "==népköltészet, ifjúsági és szórakoztató irodalom, adaptáció==",
+       "egy ==táj vagy település== szerzői, folklórja"
+      ],
+      [
+       "Példa",
+       "népballada, Tüskevár, Rejtő",
+       "a lakóhelyed írói"
+      ],
+      [
+       "Döntés",
+       "==az iskolád választ==",
+       "a szóbelin ==1 tétel== jön belőle"
+      ]
+     ]
+    }
    },
    {
     "r": "Népköltészet",
@@ -3032,7 +5354,34 @@
     ],
     "mu": [
      5
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Leomlik a fal",
+       "Déva vára ==éjszakánként összedől==."
+      ],
+      [
+       "",
+       "Egyezség",
+       "A kőművesek azt áldozzák fel, ==akinek a felesége először érkezik==.",
+       "ezért"
+      ],
+      [
+       "",
+       "Kőmíves Kelemenné",
+       "Megjön az ebéddel, ==őt falazzák be==.",
+       "majd"
+      ],
+      [
+       "",
+       "Áll a vár",
+       "==Az ár: egy élet==. A fia hiába hívja az anyját.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Ifjúsági irodalom",
@@ -3060,7 +5409,30 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Könyv",
+      "Film"
+     ],
+     "r": [
+      [
+       "Belső világ",
+       "==az elbeszélő elmondja==",
+       "==arc, zene, kép== mutatja"
+      ],
+      [
+       "Hossz",
+       "annyi, amennyi kell",
+       "==sűrít, kihagy=="
+      ],
+      [
+       "Példa",
+       "Tüskevár (1957), Vuk (1965)",
+       "tévésorozat (1967), rajzfilm (1981)"
+      ]
+     ]
+    }
    },
    {
     "r": "Szórakoztató irodalom",
@@ -3086,7 +5458,27 @@
     ],
     "mu": [
      4
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Kaland",
+       "==Gyors fordulatok==, idegenlégió, rejtély."
+      ],
+      [
+       "Paródia",
+       "Rejtő ==a ponyván is nevet==, miközben azt írja."
+      ],
+      [
+       "Szójáték, csattanó",
+       "==Abszurd párbeszédek==, váratlan válaszok."
+      ],
+      [
+       "Hősök",
+       "Lecsúszottak, de ==becsületesek==."
+      ]
+     ]
+    }
    },
    {
     "r": "Áttekintés témánként",
@@ -3095,7 +5487,7 @@
     "k": [
      "Regionális irodalom: egy régió, tájegység, település irodalmi hagyományai"
     ],
-    "l": "A regionális irodalom ==egy táj vagy település== szerzőit, folklórját és ==társadalmi problémáit== vizsgálja.",
+    "l": "Három dolgot nézz: ==a szerzőket==, ==a folklórt== és ==a táj társadalmi gondjait==.",
     "er": 1,
     "fo": [
      11
@@ -3105,7 +5497,27 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Mi szórakoztat?",
+       "==Fordulat, humor, izgalom==: Rejtő, kalandregény."
+      ],
+      [
+       "Mi közös a népével?",
+       "==Kihagyás, ismétlés, hármasság==: a ballada eszközei ma is élnek."
+      ],
+      [
+       "Mi változik?",
+       "Könyvből film: ==más eszköz, más hangsúly==."
+      ],
+      [
+       "Mi köti a tájhoz?",
+       "==Szerzők, folklór, helyi gondok==: a régió irodalma."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3138,7 +5550,23 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Líra",
+       "==Egy érzés szólal meg==: dal, óda, elégia, himnusz, epigramma."
+      ],
+      [
+       "Epika",
+       "==Elbeszélő mesél==: eposz, regény, novella."
+      ],
+      [
+       "Dráma",
+       "==A szereplők beszélnek==: tragédia, komédia, színmű."
+      ]
+     ]
+    }
    },
    {
     "r": "Verselés",
@@ -3164,7 +5592,30 @@
     "hi": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Időmértékes",
+      "Ütemhangsúlyos"
+     ],
+     "r": [
+      [
+       "Mit figyelj?",
+       "==hosszú és rövid== szótagok",
+       "==szótagszám és ütemek=="
+      ],
+      [
+       "Honnan jött?",
+       "görög–római",
+       "==magyar népköltészet=="
+      ],
+      [
+       "Példa",
+       "hexameter, disztichon (Berzsenyi, Radnóti)",
+       "felező tizenkettes, felező nyolcas (Arany, Petőfi)"
+      ]
+     ]
+    }
    },
    {
     "r": "Rím és strófa",
@@ -3190,7 +5641,35 @@
     ],
     "mu": [
      0
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Rímképlet",
+      "Neve"
+     ],
+     "r": [
+      [
+       "Kettesével csengenek",
+       "aabb",
+       "==páros rím=="
+      ],
+      [
+       "Váltakoznak",
+       "abab",
+       "==keresztrím=="
+      ],
+      [
+       "Keretet adnak",
+       "abba",
+       "==ölelkező rím=="
+      ],
+      [
+       "Mind egyforma",
+       "aaaa",
+       "==bokorrím=="
+      ]
+     ]
+    }
    },
    {
     "r": "Poétikai fogalmak",
@@ -3199,11 +5678,32 @@
     "k": [
      "Poétikai fogalmak alkalmazása művek bemutatásában, értelmezésében"
     ],
-    "l": "A formát mindig ==a jelentéssel összekötve== mutasd be: ==mit erősít, mit hangsúlyoz==.",
+    "l": "A szakszó magában kevés: mondd meg, ==mit erősít, mit hangsúlyoz==.",
     "er": 1,
     "fo": [
      11
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Nevezd meg",
+       "Például: ==keretes szerkezet==."
+      ],
+      [
+       "",
+       "Mutasd meg",
+       "Idézd, ==hol látod a szövegben==.",
+       "majd"
+      ],
+      [
+       "",
+       "Mondd ki, mire jó",
+       "==Mit erősít?== Visszatérést, reménytelenséget, nyomatékot?",
+       "végül"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3235,7 +5735,35 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Klasszicizmus",
+      "Romantika"
+     ],
+     "r": [
+      [
+       "Mi a fontos?",
+       "==értelem, szabály, mérték==",
+       "==érzelem, képzelet, egyéniség=="
+      ],
+      [
+       "Műfajok",
+       "tiszta műfajok",
+       "==kevert műfajok=="
+      ],
+      [
+       "Minta",
+       "antik szerzők",
+       "==nemzeti múlt, népköltészet, középkor=="
+      ],
+      [
+       "A költő",
+       "mesterember, tanító",
+       "==zseni, próféta=="
+      ]
+     ]
+    }
    },
    {
     "r": "Európai romantika",
@@ -3271,7 +5799,30 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Byroni hős",
+      "Fölösleges ember"
+     ],
+     "r": [
+      [
+       "Alakja",
+       "==Childe Harold==",
+       "==Anyegin=="
+      ],
+      [
+       "Mit csinál?",
+       "==lázad==, elvágyódik, utazik",
+       "==unatkozik==, nem találja a helyét"
+      ],
+      [
+       "Mi a baja?",
+       "a világ kicsi neki",
+       "tehetséges, de ==nem tud mit kezdeni magával=="
+      ]
+     ]
+    }
    },
    {
     "r": "Magyar romantika",
@@ -3304,7 +5855,34 @@
      7,
      8,
      9
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1821–1823",
+       "Indulás",
+       "==Aurora== almanach, Kölcsey Himnusza."
+      ],
+      [
+       "1825–1836",
+       "Vörösmarty",
+       "==Zalán futása==, Csongor és Tünde, Szózat.",
+       "majd"
+      ],
+      [
+       "1840-es évek",
+       "A nép hangja",
+       "==János vitéz és Toldi==: népies romantika.",
+       "majd"
+      ],
+      [
+       "1848 után",
+       "Prózában él tovább",
+       "==Jókai== regényei.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -3314,7 +5892,23 @@
      "A kifejezésmód és a világlátás változása a különböző korszakokban"
     ],
     "l": "Közös kérdések: ==egyén és világ, eszmény és valóság, történelem és nemzet==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Egyén és világ",
+       "A hős ==lázad, menekül vagy vergődik==."
+      ],
+      [
+       "Eszmény és valóság",
+       "==Tökéletesre vágyik==, és csalódik."
+      ],
+      [
+       "Történelem és nemzet",
+       "A múlt ==a jelen céljait== szolgálja."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3339,7 +5933,34 @@
     ],
     "kv": [
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "5–15. század",
+       "Középkor",
+       "Középen ==Isten==. Jelképek, tanító szándék, latin nyelv."
+      ],
+      [
+       "14–16. század",
+       "Reneszánsz",
+       "Középen ==az ember==. Antik minták, szerelem, természet.",
+       "de"
+      ],
+      [
+       "16–18. század",
+       "Barokk",
+       "==Feszültség, pompa==, a mulandóság tudata.",
+       "de"
+      ],
+      [
+       "18. század",
+       "Felvilágosodás",
+       "Középen ==az értelem==. Tudomány, türelem, társadalombírálat.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Középkor",
@@ -3368,7 +5989,34 @@
     "mu": [
      0,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Eltéved",
+       "Dante ==egy sötét erdőben== találja magát."
+      ],
+      [
+       "",
+       "Pokol",
+       "Vergilius vezeti le ==a bűnösök közé==.",
+       "majd"
+      ],
+      [
+       "",
+       "Purgatórium",
+       "A lelkek ==megtisztulnak==.",
+       "majd"
+      ],
+      [
+       "",
+       "Paradicsom",
+       "Beatrice vezeti ==Isten fényéhez==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Reneszánsz",
@@ -3403,7 +6051,23 @@
      1,
      2,
      4
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Petrarca",
+       "==Daloskönyv==: a szonett a szerelem ellentmondásairól."
+      ],
+      [
+       "Boccaccio",
+       "==Dekameron==: tíz fiatal, tíz nap, száz novella a pestis idején."
+      ],
+      [
+       "Cervantes",
+       "==Don Quijote==: a lovagregények bolondja szélmalmokkal harcol."
+      ]
+     ]
+    }
    },
    {
     "r": "Felvilágosodás",
@@ -3432,7 +6096,30 @@
     "mu": [
      5,
      6
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Voltaire: Candide",
+      "Goethe: Werther"
+     ],
+     "r": [
+      [
+       "Mi hajtja a hőst?",
+       "az ==optimizmus== tana",
+       "a ==viszonzatlan szerelem=="
+      ],
+      [
+       "Hangja",
+       "==gúny, szatíra==",
+       "==érzelmes levelek=="
+      ],
+      [
+       "Mire jut?",
+       "szép szavak helyett ==dolgozni kell==",
+       "öngyilkos lesz: ==az érzelem elpusztítja=="
+      ]
+     ]
+    }
    },
    {
     "r": "Összefüggések",
@@ -3442,7 +6129,27 @@
      "A kifejezésmód és a világlátás változása a különböző korszakokban"
     ],
     "l": "A feladatlapon ==a korstílus jegyeit== kell felismerned ==egy szövegrészletben==.",
-    "er": 1
+    "er": 1,
+    "vz": {
+     "p": [
+      [
+       "Középkor",
+       "Keresd: ==allegória, Isten, túlvilág==."
+      ],
+      [
+       "Reneszánsz",
+       "Keresd: ==ember, szerelem, harmónia, szonett==."
+      ],
+      [
+       "Barokk",
+       "Keresd: ==ellentét, túlzás, mulandóság==."
+      ],
+      [
+       "Felvilágosodás",
+       "Keresd: ==érvelés, gúny, értelem vagy érzelmes levél==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3481,7 +6188,37 @@
      1,
      3,
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "barát",
+         "szótő"
+        ],
+        [
+         "ság",
+         "képző"
+        ],
+        [
+         "os",
+         "képző"
+        ],
+        [
+         "abb",
+         "jel"
+        ],
+        [
+         "an",
+         "rag"
+        ]
+       ],
+       "Előbb új szó lesz belőle, aztán fokozod, végül beilleszted a mondatba.",
+       1
+      ]
+     ]
+    }
    },
    {
     "r": "Azonos toldalékok",
@@ -3504,7 +6241,57 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "almá",
+         "névszó"
+        ],
+        [
+         "t",
+         "tárgyrag"
+        ]
+       ],
+       "Mit eszem?",
+       1
+      ],
+      [
+       [
+        [
+         "lát",
+         "ige"
+        ],
+        [
+         "t",
+         "múlt idő jele"
+        ],
+        [
+         "am",
+         "személyrag"
+        ]
+       ],
+       "Mit csináltam?",
+       1
+      ],
+      [
+       [
+        [
+         "megír",
+         "ige"
+        ],
+        [
+         "t",
+         "igenévképző"
+        ]
+       ],
+       "Milyen levél? A megírt.",
+       1
+      ]
+     ]
+    }
    },
    {
     "r": "Szófajok",
@@ -3523,7 +6310,23 @@
     ],
     "kv": [
      6
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Alapszófaj",
+       "==Önállóan is jelent valamit==: fut, asztal, kék, három, itt."
+      ],
+      [
+       "Viszonyszó",
+       "==Csak másik szóval együtt== él: a, alatt, és, nem."
+      ],
+      [
+       "Mondatszó",
+       "==Egymaga egy mondat==: jaj, csitt, szia."
+      ]
+     ]
+    }
    },
    {
     "r": "Névmások",
@@ -3544,7 +6347,36 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "ki",
+         "kérdő"
+        ],
+        [
+         "az",
+         "mutató"
+        ],
+        [
+         "aki",
+         "vonatkozó"
+        ],
+        [
+         "valaki",
+         "határozatlan"
+        ],
+        [
+         "mindenki",
+         "általános"
+        ]
+       ],
+       "Tanuld meg ezt az egy sort, a többi ugyanígy épül: mi, az, ami, valami, minden."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3579,7 +6411,36 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "szijjasztok",
+         "ahogy kimondod"
+        ],
+        [
+         "nagyooon",
+         "nyomaték"
+        ],
+        [
+         "7re",
+         "gyors gépelés"
+        ],
+        [
+         "NEM MEGYEK",
+         "kiabálás"
+        ],
+        [
+         ":-)",
+         "arcjáték"
+        ]
+       ],
+       "Írás, de mindegyik az élőszót pótolja."
+      ]
+     ]
+    }
    },
    {
     "r": "Digitális szöveg",
@@ -3603,7 +6464,23 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Hipertextes",
+       "Linkről linkre haladsz, ==a sorrendet te választod==."
+      ],
+      [
+       "Multimodális",
+       "==Kép, hang, videó== is mond valamit, nem csak a szöveg."
+      ],
+      [
+       "Változtatható",
+       "==Holnap mást láthatsz== ugyanazon az oldalon."
+      ]
+     ]
+    }
    },
    {
     "r": "Forráskritika",
@@ -3627,7 +6504,28 @@
     "hi": [
      1,
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "„Kutatók bebizonyították,",
+         "kik, hol?"
+        ],
+        [
+         "hogy ez a kapszula",
+         "el akar adni valamit?"
+        ],
+        [
+         "minden betegséget gyógyít!”",
+         "más forrás is írja?"
+        ]
+       ],
+       "Három kérdés, és látszik: ezt nem érdemes továbbküldeni."
+      ]
+     ]
+    }
    },
    {
     "r": "E-mail, prezentáció",
@@ -3649,7 +6547,28 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Cél",
+       "Az első mondatból kiderül, ==miért írsz==."
+      ],
+      [
+       "",
+       "Részletek",
+       "Csak az, ==ami a döntéshez kell==.",
+       "majd"
+      ],
+      [
+       "",
+       "Kérés",
+       "Világosan kimondod, ==mit vársz a címzettől==.",
+       "végül"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3679,7 +6598,41 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "kar",
+         "testrész"
+        ],
+        [
+         "kor",
+         "idő"
+        ],
+        [
+         "kör",
+         "forma"
+        ]
+       ],
+       "Egyetlen hang változik, és máris más szó."
+      ],
+      [
+       [
+        [
+         "népdal",
+         "így írod"
+        ],
+        [
+         "[nébdal]",
+         "így mondod"
+        ]
+       ],
+       "Elemezni a kiejtést kell."
+      ]
+     ]
+    }
    },
    {
     "r": "Magánhangzók",
@@ -3700,7 +6653,28 @@
     ],
     "kv": [
      5
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "házhoz",
+         "mély"
+        ],
+        [
+         "kézhez",
+         "magas, ajakréses"
+        ],
+        [
+         "körhöz",
+         "magas, ajakkerekítéses"
+        ]
+       ],
+       "Ugyanaz a rag, három alakban: a tő hangja dönt."
+      ]
+     ]
+    }
    },
    {
     "r": "Mássalhangzók",
@@ -3721,7 +6695,24 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "zzz",
+         "zöngés: rezeg"
+        ],
+        [
+         "ssz",
+         "zöngétlen: nem rezeg"
+        ]
+       ],
+       "Tedd az ujjad a torkodra, és mondd ki mindkettőt."
+      ]
+     ]
+    }
    },
    {
     "r": "Hangtörvények",
@@ -3751,7 +6742,37 @@
      1,
      3,
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "kéz + vel",
+         "két szóelem"
+        ],
+        [
+         "kézzel",
+         "leírod a változást"
+        ]
+       ],
+       "A rag v hangjából z lesz."
+      ],
+      [
+       [
+        [
+         "lát + ja",
+         "két szóelem"
+        ],
+        [
+         "[láttya]",
+         "csak kimondod"
+        ]
+       ],
+       "A két hangból egy új lesz, de írva marad: látja."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3782,7 +6803,25 @@
     "kv": [
      0,
      5
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "barát",
+         "szótő"
+        ],
+        [
+         "ság",
+         "képző"
+        ]
+       ],
+       "Kimondva [baráccság], de mindkét szóelemet eredeti alakjában írod.",
+       1
+      ]
+     ]
+    }
    },
    {
     "r": "J vagy ly",
@@ -3797,7 +6836,24 @@
     ],
     "fo": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "kertje, rajzolj",
+         "toldalékban: mindig j"
+        ],
+        [
+         "gólya, hely",
+         "a tőben: meg kell tanulni"
+        ]
+       ],
+       "Előbb azt nézd meg, hol van a [j] hang."
+      ]
+     ]
+    }
    },
    {
     "r": "Egybe vagy külön",
@@ -3818,7 +6874,28 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "nagyapa",
+         "egy fogalom: egybe"
+        ],
+        [
+         "nagy ház",
+         "két szó: külön"
+        ],
+        [
+         "nem tudom",
+         "tagadószó: külön"
+        ]
+       ],
+       "A nagyapa lehet alacsony is, a nagy ház nem lehet kicsi."
+      ]
+     ]
+    }
    },
    {
     "r": "Tulajdonnevek",
@@ -3841,7 +6918,38 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Balaton",
+         "név: nagybetű"
+        ],
+        [
+         "balatoni",
+         "melléknév: kisbetű"
+        ]
+       ],
+       "Az -i képzőtől melléknév lesz."
+      ],
+      [
+       [
+        [
+         "Kossuth",
+         "a név nem változik"
+        ],
+        [
+         "tal",
+         "a rag igazodik"
+        ]
+       ],
+       "A családnévhez sosem nyúlsz.",
+       1
+      ]
+     ]
+    }
    },
    {
     "r": "Írásjelek",
@@ -3863,7 +6971,24 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Tudom,",
+         "1. tagmondat"
+        ],
+        [
+         "hogy igazad van.",
+         "2. tagmondat"
+        ]
+       ],
+       "Két állítmány, két tagmondat, a határukon vessző."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -3899,7 +7024,32 @@
      0,
      1,
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Halló, hallasz?",
+         "kapcsolat"
+        ],
+        [
+         "De jó, hogy hívsz!",
+         "érzés"
+        ],
+        [
+         "A busz ötkor indul.",
+         "tény"
+        ],
+        [
+         "Gyere elém!",
+         "felszólítás"
+        ]
+       ],
+       "Egy telefonhívás, négy funkció: mindig azt nézd, mire irányul a mondat."
+      ]
+     ]
+    }
    },
    {
     "r": "Rejtett szándék",
@@ -3921,7 +7071,24 @@
     "kv": [
      1,
      5
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Be tudnád csukni az ablakot?",
+         "forma: kérdés"
+        ],
+        [
+         "Csukd be!",
+         "szándék: kérés"
+        ]
+       ],
+       "A kettő eltér, ezért közvetett. Így udvariasabb."
+      ]
+     ]
+    }
    },
    {
     "r": "Nem nyelvi jelek",
@@ -3940,7 +7107,24 @@
     ],
     "kv": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "„Nem haragszom.”",
+         "a szavak"
+        ],
+        [
+         "karba tett kéz, elfordított fej",
+         "a test"
+        ]
+       ],
+       "Ellentmondanak egymásnak. Te melyiknek hiszel?"
+      ]
+     ]
+    }
    },
    {
     "r": "Tömegkommunikáció",
@@ -3966,7 +7150,24 @@
     "hi": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "A koncert két óráig tartott.",
+         "tény: ellenőrizhető"
+        ],
+        [
+         "A koncert felejthetetlen volt.",
+         "vélemény: értékel"
+        ]
+       ],
+       "Az értékelő szó árulja el a véleményt."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4005,7 +7206,32 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "A diák",
+         "ki? alany"
+        ],
+        [
+         "régi",
+         "milyen? jelző"
+        ],
+        [
+         "verset",
+         "mit? tárgy"
+        ],
+        [
+         "olvas.",
+         "állítmány"
+        ]
+       ],
+       "Az állítmánytól indulj, és kérdezz: régi verset, verset olvas, a diák olvas."
+      ]
+     ]
+    }
    },
    {
     "r": "Határozók",
@@ -4023,7 +7249,32 @@
     ],
     "kv": [
      6
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Tegnap",
+         "mikor?"
+        ],
+        [
+         "a kertben",
+         "hol?"
+        ],
+        [
+         "örömében",
+         "miért?"
+        ],
+        [
+         "sírt.",
+         "állítmány"
+        ]
+       ],
+       "Három határozó, három kérdés."
+      ]
+     ]
+    }
    },
    {
     "r": "Egyszerű mondat",
@@ -4032,7 +7283,7 @@
     "k": [
      "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
     ],
-    "l": "A beszélő szándéka szerint ötféle: ==kijelentő, kérdő, felkiáltó, felszólító, óhajtó==.",
+    "l": "Öt szándék, öt mondatfajta: ==kijelentő, kérdő, felkiáltó, felszólító, óhajtó==.",
     "x": [
      2
     ],
@@ -4044,7 +7295,24 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Mikor jössz?",
+         "van kérdőszó: kiegészítendő"
+        ],
+        [
+         "Jössz holnap?",
+         "nincs kérdőszó: eldöntendő"
+        ]
+       ],
+       "Az elsőre időpontot vársz, a másodikra igent vagy nemet."
+      ]
+     ]
+    }
    },
    {
     "r": "Alárendelés",
@@ -4053,7 +7321,7 @@
     "k": [
      "A szószerkezet fogalma, a szintagmák típusai és mondatbeli viszonyaik; a mondatrészek (állítmány, alany, tárgy, határozó, jelző) felismerése és helyes használata."
     ],
-    "l": "A mellékmondat fajtáját ==az utalószó== dönti el: ==tedd ki, és kérdezz rá==.",
+    "l": "Tedd ki ==az utalószót==, és ==kérdezz rá==: megkapod a mellékmondat fajtáját.",
     "x": [
      3
     ],
@@ -4065,7 +7333,24 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Azt kérdezte,",
+         "utalószó: azt"
+        ],
+        [
+         "hol laksz.",
+         "mit kérdezett? tárgyi"
+        ]
+       ],
+       "Az utalószó megmutatja, mire kérdezz."
+      ]
+     ]
+    }
    },
    {
     "r": "Mellérendelés",
@@ -4087,7 +7372,37 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Esett,",
+         "1. állítás"
+        ],
+        [
+         "de elmentünk.",
+         "szembeállít: ellentétes"
+        ]
+       ],
+       "A kötőszó megmutatja a viszonyt."
+      ],
+      [
+       [
+        [
+         "Esett,",
+         "1. állítás"
+        ],
+        [
+         "ezért otthon maradtunk.",
+         "belőle következik: következtető"
+        ]
+       ],
+       "Más kötőszó, más viszony."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4117,7 +7432,28 @@
     "kv": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "füst",
+         "index: a tűz okozza"
+        ],
+        [
+         "térkép",
+         "ikon: hasonlít rá"
+        ],
+        [
+         "ló",
+         "szimbólum: megegyeztünk benne"
+        ]
+       ],
+       "A ló angolul horse, németül Pferd: a szóban semmi lószerű nincs."
+      ]
+     ]
+    }
    },
    {
     "r": "Nyelvváltozatok",
@@ -4146,7 +7482,32 @@
      1,
      2,
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "pityóka",
+         "egy tájé"
+        ],
+        [
+         "diagnózis",
+         "egy szakmáé"
+        ],
+        [
+         "tök jó",
+         "egy korosztályé"
+        ],
+        [
+         "burgonya",
+         "mindenkié: köznyelv"
+        ]
+       ],
+       "Egyik sem hibás, csak máshol van a helye."
+      ]
+     ]
+    }
    },
    {
     "r": "Nyelvjárások",
@@ -4164,7 +7525,28 @@
     ],
     "kv": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "köröszt",
+         "más a hang: kereszt"
+        ],
+        [
+         "a szomszédnál megyek",
+         "más a rag: szomszédhoz"
+        ],
+        [
+         "pityóka",
+         "más a szó: burgonya"
+        ]
+       ],
+       "Mindig írd mellé a köznyelvi alakot."
+      ]
+     ]
+    }
    },
    {
     "r": "A Kárpát-medencében",
@@ -4188,7 +7570,34 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1920",
+       "Trianon",
+       "Nagy magyar közösségek kerülnek ==más államba==."
+      ],
+      [
+       "",
+       "Kétnyelvűség",
+       "Otthon magyarul, a hivatalban gyakran ==az állam nyelvén== beszélnek.",
+       "ezért"
+      ],
+      [
+       "",
+       "Nyelvcsere",
+       "Ha a közösség feladja a nyelvét, ==az identitása is veszélybe kerül==.",
+       "de"
+      ],
+      [
+       "",
+       "Magyarországon",
+       "==13 elismert nemzetiség== élhet a saját nyelvével.",
+       "közben"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4219,7 +7628,32 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "kala – hal",
+         "k helyett h"
+        ],
+        [
+         "kolme – három",
+         "k helyett h"
+        ],
+        [
+         "pää – fej",
+         "p helyett f"
+        ],
+        [
+         "puu – fa",
+         "p helyett f"
+        ]
+       ],
+       "Ugyanaz a csere sok finn és magyar szóban: ez rendszer, nem véletlen."
+      ]
+     ]
+    }
    },
    {
     "r": "Nyelvemlékek",
@@ -4246,7 +7680,28 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "1055",
+       "Tihanyi alapítólevél",
+       "Latin oklevél ==magyar szavakkal==: szórványemlék."
+      ],
+      [
+       "1192–1195",
+       "Halotti beszéd",
+       "Az első ==összefüggő magyar szöveg==.",
+       "majd"
+      ],
+      [
+       "1300 körül",
+       "Ómagyar Mária-siralom",
+       "Az első fennmaradt ==magyar vers==.",
+       "majd"
+      ]
+     ]
+    }
    },
    {
     "r": "Szókészlet",
@@ -4267,7 +7722,34 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "Ősi örökség",
+       "Uráli, finnugor, ugor",
+       "Testrészek, rokonság, természet: ==kéz, hal==."
+      ],
+      [
+       "vándorlás",
+       "Iráni és török",
+       "Állattartás, földművelés: ==tehén, tej, alma, búza==.",
+       "majd"
+      ],
+      [
+       "honfoglalás után",
+       "Szláv",
+       "A letelepült élet szavai: ==asztal, ablak, király==.",
+       "majd"
+      ],
+      [
+       "középkortól",
+       "Német és latin",
+       "Város, egyház, iskola: ==polgár, templom, tinta==.",
+       "közben"
+      ]
+     ]
+    }
    },
    {
     "r": "Nyelvújítás",
@@ -4290,7 +7772,34 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "18. század vége",
+       "Hiányzó szavak",
+       "Magyarul ==nem lehetett tudományt írni==."
+      ],
+      [
+       "1790–1820 körül",
+       "Szócsinálás",
+       "Kazinczy vezetésével ==több ezer új szó== születik.",
+       "ezért"
+      ],
+      [
+       "1813–1815",
+       "Vita",
+       "==Mondolat== az újítók ellen, ==Felelet a Mondolatra== mellettük.",
+       "de"
+      ],
+      [
+       "",
+       "Kiegyezés",
+       "A jó szavak megmaradnak: ==tanár, könyvtár, ábránd==.",
+       "végül"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4322,7 +7831,28 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "„A mérések szerint sokat segít,",
+         "logosz: érv"
+        ],
+        [
+         "húsz éve ezzel foglalkozom,",
+         "ethosz: hitelesség"
+        ],
+        [
+         "és féltem a gyerekeinket.”",
+         "pathosz: érzelem"
+        ]
+       ],
+       "Egy mondat, három meggyőzési forrás."
+      ]
+     ]
+    }
    },
    {
     "r": "Érvelés",
@@ -4347,7 +7877,28 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Érdemes naponta olvasni,",
+         "tétel"
+        ],
+        [
+         "mert bővül tőle a szókincsed.",
+         "érv"
+        ],
+        [
+         "Nekem fél év után könnyebben ment a fogalmazás.",
+         "bizonyíték"
+        ]
+       ],
+       "A bizonyíték nélkül csak állítás lenne."
+      ]
+     ]
+    }
    },
    {
     "r": "Érvelési hibák",
@@ -4369,7 +7920,24 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "„Több szünet kellene.”",
+         "állítás"
+        ],
+        [
+         "„Ezt pont te mondod, aki mindig elkésel?”",
+         "személyeskedés"
+        ]
+       ],
+       "A válasz nem a szünetről szól: itt a hiba."
+      ]
+     ]
+    }
    },
    {
     "r": "A beszéd",
@@ -4391,7 +7959,41 @@
     "kv": [
      2,
      7
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Mit mondjak?",
+       "==Anyaggyűjtés==: tétel, érvek, példák."
+      ],
+      [
+       "",
+       "Milyen sorrendben?",
+       "==Elrendezés==: vázlat, erős érv elöl és a végén.",
+       "majd"
+      ],
+      [
+       "",
+       "Hogyan fogalmazzam meg?",
+       "==Kidolgozás==: a hallgatóhoz illő szavak.",
+       "majd"
+      ],
+      [
+       "",
+       "Hogyan jegyzem meg?",
+       "==Emlékezetbe vésés==: kulcsszavak, hangos próba.",
+       "majd"
+      ],
+      [
+       "",
+       "Hogyan adjam elő?",
+       "==Előadás==: tempó, szünet, szemkontaktus.",
+       "végül"
+      ]
+     ],
+     "tb": 1
+    }
    }
   ],
   "ki": [
@@ -4421,7 +8023,28 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "elhunyt",
+         "gyászjelentésbe"
+        ],
+        [
+         "meghalt",
+         "hétköznapi hírbe"
+        ],
+        [
+         "elpatkolt",
+         "legfeljebb tréfába"
+        ]
+       ],
+       "Ugyanaz történt, a helyzet dönti el, melyik szó illik oda."
+      ]
+     ]
+    }
    },
    {
     "r": "Stílusérték",
@@ -4445,7 +8068,24 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "srác",
+         "állandó: a szóban van"
+        ],
+        [
+         "„Már megint csicsereg a főnök.”",
+         "alkalmi: a mondat adja"
+        ]
+       ],
+       "Vedd ki a mondatból: ha úgy is érződik, állandó."
+      ]
+     ]
+    }
    },
    {
     "r": "Szójelentés",
@@ -4472,7 +8112,24 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "a testem feje, a szög feje",
+         "összefügg: többjelentésű"
+        ],
+        [
+         "várok valakit, várak a hegyen",
+         "nem függ össze: azonos alakú"
+        ]
+       ],
+       "El tudod magyarázni, hogyan lett az egyikből a másik?"
+      ]
+     ]
+    }
    },
    {
     "r": "Stílusrétegek",
@@ -4495,7 +8152,28 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Tisztelettel kérem…",
+         "hivatalos"
+        ],
+        [
+         "Hát, izé…",
+         "társalgási"
+        ],
+        [
+         "definíció, hivatkozás",
+         "tudományos"
+        ]
+       ],
+       "Már egy jegy is irányt mutat, de kettőt idézz."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4524,7 +8202,24 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "az idő rohan",
+         "szókép: nincs lába"
+        ],
+        [
+         "rohan, rohan, rohan",
+         "alakzat: ismétlés"
+        ]
+       ],
+       "Az elsőnél a jelentés szokatlan, a másodiknál a forma."
+      ]
+     ]
+    }
    },
    {
     "r": "Szóképek",
@@ -4552,7 +8247,24 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Az élet: utazás.",
+         "csak hasonlít: metafora"
+        ],
+        [
+         "A ház elcsendesedett.",
+         "a lakói, összetartoznak: metonímia"
+        ]
+       ],
+       "Hasonlít, vagy a valóságban is összetartozik?"
+      ]
+     ]
+    }
    },
    {
     "r": "Allegória, szimbólum",
@@ -4561,7 +8273,7 @@
     "k": [
      "Helyzetnek megfelelő stíluseszközök a szövegalkotásban; mondatstilisztika (verbális és nominális stílus, körmondat); hangszimbolika, hangutánzás, hangulatfestés; szóképek (hasonlat, metafora, megszemélyesítés, szinesztézia, metonímia, szinekdoché, allegória, szimbólum); metaforikus jelentés; egyszerűbb alakzatok."
     ],
-    "l": "==Az allegóriát megfejted, a szimbólumot értelmezed.==",
+    "l": "==Az allegóriának egy megfejtése van==, ==a szimbólumnak több jelentése==.",
     "x": [
      2
     ],
@@ -4574,7 +8286,37 @@
     ],
     "hi": [
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "hajó",
+         "az állam"
+        ],
+        [
+         "vihar",
+         "a háború"
+        ],
+        [
+         "kikötő",
+         "a béke"
+        ]
+       ],
+       "Minden elemnek egy megfejtése van: allegória."
+      ],
+      [
+       [
+        [
+         "ugar",
+         "elmaradottság, elvesztegetett tehetség és még más is"
+        ]
+       ],
+       "Egy kép, több jelentés: szimbólum."
+      ]
+     ]
+    }
    },
    {
     "r": "Alakzatok",
@@ -4600,7 +8342,28 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "fáj,",
+         "erős"
+        ],
+        [
+         "sajog,",
+         "erősebb"
+        ],
+        [
+         "gyötör",
+         "a legerősebb"
+        ]
+       ],
+       "Fokozás. A hatása: a szöveg egyre jobban szorít."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4634,7 +8397,36 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Kölcsey",
+         "név"
+        ],
+        [
+         "Csekén írta a Himnuszt.",
+         ""
+        ],
+        [
+         "A költő",
+         "körülírás: ugyanő"
+        ],
+        [
+         "ekkor",
+         "visszautal az időre"
+        ],
+        [
+         "magányosan élt.",
+         "új információ"
+        ]
+       ],
+       "Két mondat, két kapocs: ettől szöveg."
+      ]
+     ]
+    }
    },
    {
     "r": "Téma és réma",
@@ -4655,7 +8447,28 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Állt ott egy ház.",
+         "új: réma"
+        ],
+        [
+         "A házban",
+         "már ismert: téma"
+        ],
+        [
+         "egy öregember lakott.",
+         "új: réma"
+        ]
+       ],
+       "Az előző mondat újdonsága lesz a következő kiindulása."
+      ]
+     ]
+    }
    },
    {
     "r": "Szerkezet",
@@ -4679,7 +8492,28 @@
     "hi": [
      1,
      2
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "A reggeli futás bevált nekem.",
+         "tételmondat"
+        ],
+        [
+         "Frissebben ülök be az órára,",
+         "kifejti"
+        ],
+        [
+         "és este hamarabb elalszom.",
+         "kifejti"
+        ]
+       ],
+       "Az a tételmondat, amelyet a többi magyaráz."
+      ]
+     ]
+    }
    },
    {
     "r": "Szövegtípusok",
@@ -4706,7 +8540,24 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "érvelő",
+         "közlésmód: mit csinál?"
+        ],
+        [
+         "publicisztikai",
+         "színtér: hol jelenik meg?"
+        ]
+       ],
+       "Egy újságcikk, amely meg akar győzni: így nevezd meg, példával."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4738,7 +8589,40 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Szempontok",
+       "Számozd meg a feladat kéréseit, ==mindegyikre felelj==."
+      ],
+      [
+       "",
+       "Három olvasás",
+       "Történet, aztán szerkezet, végül ==elbeszélő és szereplők==.",
+       "majd"
+      ],
+      [
+       "",
+       "Tézis",
+       "Egy mondat arról, ==mi a mű központi problémája==.",
+       "majd"
+      ],
+      [
+       "",
+       "Bekezdések",
+       "Állítás, idézet, magyarázat. ==A cselekmény csak bizonyíték==.",
+       "majd"
+      ],
+      [
+       "",
+       "Ellenőrzés",
+       "==500–800 szó==, puszta tartalommondás nélkül.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Mit figyelj meg?",
@@ -4768,7 +8652,27 @@
      1,
      2,
      3
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Ki beszél?",
+       "Szereplő vagy külső hang? ==Nem a szerző==."
+      ],
+      [
+       "Honnan látja?",
+       "Mindent tud, vagy ==csak azt, ami látszik==?"
+      ],
+      [
+       "Hogyan halad?",
+       "Időrend, visszatekintés, ==fordulópont==."
+      ],
+      [
+       "Mi tér vissza?",
+       "Tárgy, kép, helyzet: ==ez a motívum==."
+      ]
+     ]
+    }
    },
    {
     "r": "Dráma és ballada",
@@ -4789,7 +8693,30 @@
     "kv": [
      4,
      5
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Dráma",
+      "Ballada"
+     ],
+     "r": [
+      [
+       "Ki mondja el?",
+       "==nincs elbeszélő==, a szereplők beszélnek",
+       "==szűkszavú elbeszélő== és párbeszédek"
+      ],
+      [
+       "Mit figyelj?",
+       "szerzői utasítás, ki uralja a beszélgetést",
+       "==kihagyás, ismétlés=="
+      ],
+      [
+       "Mi a mag?",
+       "==a konfliktus==",
+       "==bűn és bűnhődés=="
+      ]
+     ]
+    }
    },
    {
     "r": "Sablon és pontozás",
@@ -4804,7 +8731,27 @@
     ],
     "sa": 1,
     "va": 1,
-    "mi": 1
+    "mi": 1,
+    "vz": {
+     "p": [
+      [
+       "Minden szempont",
+       "==Mindegyikre kifejtve== felelsz."
+      ],
+      [
+       "Bizonyíték",
+       "Az állítás mellett ==szöveghely== áll."
+      ],
+      [
+       "Fogalom",
+       "==Pontosan== használod: elbeszélő, nézőpont, motívum."
+      ],
+      [
+       "Tágabb jelentés",
+       "A végén kimondod, ==mit mond a mű az emberről==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4833,7 +8780,46 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Szempontok",
+       "Számozd meg a kéréseket, ==mindegyikre felelj==."
+      ],
+      [
+       "",
+       "Első olvasás",
+       "Egy szó a hangulatra. ==Ki beszél, kihez?==",
+       "majd"
+      ],
+      [
+       "",
+       "Második olvasás",
+       "Versszakonként egy mondat, és ==hol fordul a vers?==",
+       "majd"
+      ],
+      [
+       "",
+       "Harmadik olvasás",
+       "Eszközök, mindegyik mellé ==a hatása==.",
+       "majd"
+      ],
+      [
+       "",
+       "Tézis",
+       "Egy mondat ==a vers alapproblémájáról==.",
+       "majd"
+      ],
+      [
+       "",
+       "Megírás",
+       "Állítás, idézet, magyarázat, ==500–800 szó==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Mit figyelj meg?",
@@ -4856,7 +8842,27 @@
     ],
     "hi": [
      0
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Beszédhelyzet",
+       "==Ki, kihez, hol, mikor== szól?"
+      ],
+      [
+       "Hangnem",
+       "Ünnepi, gúnyos, szomorú? ==Változik-e közben==?"
+      ],
+      [
+       "Fordulópont",
+       "Gyakran egy szó jelzi: ==de, ám, mégis==."
+      ],
+      [
+       "Zárlat",
+       "==Mi lett más== az első sorokhoz képest?"
+      ]
+     ]
+    }
    },
    {
     "r": "Eszköz és hatás",
@@ -4880,7 +8886,28 @@
     "hi": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Az anafora",
+         "eszköz"
+        ],
+        [
+         "a sorok elején ugyanazt a szót hozza vissza,",
+         "mit csinál?"
+        ],
+        [
+         "ezzel nyomatékosítja a felejtést.",
+         "hatás"
+        ]
+       ],
+       "A pont a harmadik részért jár."
+      ]
+     ]
+    }
    },
    {
     "r": "Sablon és pontozás",
@@ -4889,7 +8916,7 @@
     "k": [
      "értelmező bemutatása adott szempontok szerint, 500–800 szóban"
     ],
-    "l": "==A szerző ismerete nem elvárás==; a pontot ==a szövegből igazolt értelmezés== hozza.",
+    "l": "==A szövegből igazolt értelmezés== hoz pontot, ==nem a szerző életrajza==.",
     "b": [
      2
     ],
@@ -4898,7 +8925,27 @@
     "mi": 1,
     "kv": [
      5
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Minden szempont",
+       "==Mindegyikre kifejtve== felelsz."
+      ],
+      [
+       "Pontos megértés",
+       "==Nem olvasol bele== olyat, ami nincs ott."
+      ],
+      [
+       "Bizonyíték",
+       "Rövid idézet, ==mellette magyarázat==."
+      ],
+      [
+       "Saját ítélet",
+       "Más értelmezés is teljes értékű, ==ha a szöveg igazolja==."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -4938,7 +8985,23 @@
     ],
     "hi": [
      1
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Két tétel",
+       "==Egy irodalom, egy nyelvtan==, együtt kb. 15 perc."
+      ],
+      [
+       "Felkészülés",
+       "==30 perc== gondolkodási idő, jegyzetelhetsz."
+      ],
+      [
+       "50 pont",
+       "==25== irodalom, ==15== nyelvtan, ==10== a beszéded."
+      ]
+     ]
+    }
    },
    {
     "r": "Felkészülés",
@@ -4947,7 +9010,7 @@
     "k": [
      "memoriterek szöveghű és kifejező előadása"
     ],
-    "l": "A tételcímek nyilvánosak, ==a feladatok nem==: minden tételnél készülj ==több lehetséges szempontra==.",
+    "l": "A címet előre tudod, ==a feladatot nem==: ezért egy tételhez ==több szempontot== gyakorolj.",
     "mo": 1,
     "b": [
      0
@@ -4955,7 +9018,28 @@
     "fo": [
      9,
      13
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "Hetekkel előtte",
+       "Vázlat",
+       "Tételenként ==5–7 kulcsszavas pont==."
+      ],
+      [
+       "",
+       "Szempontok",
+       "Mindegyikhez ==két-három lehetséges kérdés==.",
+       "majd"
+      ],
+      [
+       "naponta",
+       "Hangosan",
+       "==Órával mérve== mondd el, a memoritert is.",
+       "majd"
+      ]
+     ]
+    }
    },
    {
     "r": "Irodalmi felelet",
@@ -4978,7 +9062,40 @@
     "hi": [
      0,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "30 mp",
+       "Nyitás",
+       "Mondd ki ==a feladatot és a szempontot==."
+      ],
+      [
+       "1 perc",
+       "Kontextus",
+       "Korszak, életmű: ==csak amennyi kell==.",
+       "majd"
+      ],
+      [
+       "5–6 perc",
+       "Kifejtés",
+       "Állítás, ==szöveghely==, értelmezés.",
+       "majd"
+      ],
+      [
+       "1 perc",
+       "Kapcsolódás",
+       "Másik mű és ==saját vélemény==.",
+       "majd"
+      ],
+      [
+       "30 mp",
+       "Összegzés",
+       "==Válasz a szempontra== egy-két mondatban.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Nyelvi felelet",
@@ -4996,7 +9113,34 @@
     ],
     "kv": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "",
+       "Nyitás",
+       "Megnevezed ==a jelenséget==."
+      ],
+      [
+       "",
+       "Fogalmak",
+       "Meghatározod, és ==elhelyezed a rendszerben==.",
+       "majd"
+      ],
+      [
+       "",
+       "A melléklet",
+       "==Példákat keresel benne==, ez a felelet fő része.",
+       "majd"
+      ],
+      [
+       "",
+       "Kiegészítés",
+       "==Saját példa== és összegzés.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Előadásmód",
@@ -5023,7 +9167,28 @@
     ],
     "sa": 1,
     "va": 1,
-    "mi": 1
+    "mi": 1,
+    "vz": {
+     "s": [
+      [
+       "",
+       "Elakadsz",
+       "Ne hallgass el: ==foglald össze az utolsó gondolatot==."
+      ],
+      [
+       "",
+       "Vázlat",
+       "==Lépj a következő pontra==.",
+       "majd"
+      ],
+      [
+       "",
+       "Bizottság",
+       "Segítő kérdést tehet fel, ==használd kapaszkodónak==.",
+       "közben"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -5056,7 +9221,40 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "10 perc",
+       "Választás",
+       "Számozd meg a szempontokat, és ==jelöld a választott feladatot==."
+      ],
+      [
+       "15 perc",
+       "Anyaggyűjtés",
+       "Minden szemponthoz ==szöveghely vagy mű==.",
+       "majd"
+      ],
+      [
+       "10 perc",
+       "Vázlat",
+       "==Tézis==, 4–6 bekezdés sorrendje.",
+       "majd"
+      ],
+      [
+       "80–90 perc",
+       "Megírás",
+       "==500–800 szó==, és legyen befejezése.",
+       "majd"
+      ],
+      [
+       "15–20 perc",
+       "Ellenőrzés",
+       "Tartalom, nyelv, ==helyesírás==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Pontozás",
@@ -5080,7 +9278,27 @@
      0,
      1,
      5
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Tartalom, 30 pont",
+       "==Minden szempontra== felelsz, bizonyítékkal."
+      ],
+      [
+       "Szerkezet, 5 pont",
+       "Bevezetés, bekezdések, ==befejezés==."
+      ],
+      [
+       "Nyelv, 5 pont",
+       "==Pontos, választékos== mondatok."
+      ],
+      [
+       "Nulla pont",
+       "Ha ==nem a feladat témájáról== szól, a szép szöveg sem ér semmit."
+      ]
+     ]
+    }
    },
    {
     "r": "Tézis és bekezdés",
@@ -5105,7 +9323,28 @@
      1
     ],
     "sa": 1,
-    "va": 1
+    "va": 1,
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Babitsnál az este nem pihenés.",
+         "állítás"
+        ],
+        [
+         "A vers kérdést kérdésre halmoz.",
+         "példa a szövegből"
+        ],
+        [
+         "Így lesz az estéből a gondolkodás ideje.",
+         "magyarázat"
+        ]
+       ],
+       "Ebből a három részből áll minden jó bekezdés."
+      ]
+     ]
+    }
    },
    {
     "r": "Ellenőrzés",
@@ -5125,7 +9364,28 @@
      2,
      4
     ],
-    "mi": 1
+    "mi": 1,
+    "vz": {
+     "s": [
+      [
+       "1. kör",
+       "Tartalom",
+       "Megvan ==minden szempont== és a véleményed?"
+      ],
+      [
+       "2. kör",
+       "Szerkezet, nyelv",
+       "Bekezdések, ==szóismétlések==, pongyola szavak.",
+       "majd"
+      ],
+      [
+       "3. kör",
+       "Helyesírás",
+       "Kétes szavak ==a szótárban==, vesszők, idézőjelek.",
+       "végül"
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -5154,7 +9414,19 @@
      0,
      1,
      2
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Szövegértés, 40 pont",
+       "Kb. ==60 perc==."
+      ],
+      [
+       "Irodalom, 20 pont",
+       "Kb. ==30 perc==. Hagyd meg rá az időt."
+      ]
+     ]
+    }
    },
    {
     "r": "Olvasás",
@@ -5163,7 +9435,7 @@
     "k": [
      "A szövegértés és szövegfeldolgozás technikái, olvasási típusok és stratégiák"
     ],
-    "l": "Váltogasd ==az átfutó, a keresgélő és a részletező== olvasást.",
+    "l": "Háromféleképpen olvasol: ==átfutsz==, ==megkeresel==, ==alaposan elolvasol==.",
     "mo": 1,
     "b": [
      1
@@ -5176,7 +9448,34 @@
     ],
     "kv": [
      4
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "2–3 perc",
+       "Cím és kérdések",
+       "Tudd, ==mit fogsz keresni==."
+      ],
+      [
+       "10–12 perc",
+       "Átfutó olvasás",
+       "Bekezdésenként ==egy kulcsszó a margóra==.",
+       "majd"
+      ],
+      [
+       "40 perc",
+       "Kérdésenként",
+       "Keresd meg a helyét, és ==ott olvass lassan==.",
+       "majd"
+      ],
+      [
+       "3–5 perc",
+       "Ellenőrzés",
+       "==Minden kérdésre legyen válasz==, a tipp nem von le.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Feladattípusok",
@@ -5207,7 +9506,27 @@
      2,
      3,
      4
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Keresd ki",
+       "Adat, évszám, név: ==szó szerint ott van==."
+      ],
+      [
+       "Indokold",
+       "Kezdd így: ==mert…==, és tegyél mellé szöveghelyet."
+      ],
+      [
+       "Vesd össze",
+       "==Mindkettőről== írj, ne csak az egyikről."
+      ],
+      [
+       "Számold meg",
+       "Két elemet kér? ==Kettőt írj==, a többit nem nézik."
+      ]
+     ]
+    }
    },
    {
     "r": "Információforrások",
@@ -5222,7 +9541,27 @@
     ],
     "fo": [
      10
-    ]
+    ],
+    "vz": {
+     "p": [
+      [
+       "Mit jelent egy szó?",
+       "==Egynyelvű (értelmező) szótár==."
+      ],
+      [
+       "Ki volt, mi az?",
+       "==Lexikon, enciklopédia==."
+      ],
+      [
+       "Hol a teljes mű?",
+       "==Magyar Elektronikus Könyvtár==."
+      ],
+      [
+       "Honnan vetted?",
+       "==Forrás== nélkül plágium."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -5259,7 +9598,30 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "o": [
+      "Életmű",
+      "Verstípus"
+     ],
+     "r": [
+      [
+       "A kérdés",
+       "==mi változik== egy költőnél?",
+       "==mi közös== több költőnél?"
+      ],
+      [
+       "A művek",
+       "egy szerző, ==különböző korszakok==",
+       "==különböző szerzők=="
+      ],
+      [
+       "A sorrend",
+       "időrend",
+       "a típus meghatározásával kezdesz"
+      ]
+     ]
+    }
    },
    {
     "r": "Lépések",
@@ -5288,7 +9650,40 @@
     "hi": [
      2,
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "5–8 perc",
+       "Szétszeded",
+       "Mit ír elő, és ==mit kérdez==? Számozd meg."
+      ],
+      [
+       "10 perc",
+       "Váz",
+       "Életműnél ==idővonal==, verstípusnál ==3–4 ismertetőjegy==.",
+       "majd"
+      ],
+      [
+       "15–20 perc",
+       "Művek és tézis",
+       "Művenként ==egy-két idézhető hely==.",
+       "majd"
+      ],
+      [
+       "75–85 perc",
+       "Megírás",
+       "Bekezdésenként egy korszak vagy mű, ==köztük a változás==.",
+       "majd"
+      ],
+      [
+       "15 perc",
+       "Ellenőrzés",
+       "==Pontos időrend==, minden szempont.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Ív és tézis",
@@ -5306,7 +9701,28 @@
     ],
     "hi": [
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "elkülönülő művész",
+         "indulás"
+        ],
+        [
+         "a közösségért felelős költő",
+         "háború"
+        ],
+        [
+         "próféta",
+         "végül"
+        ]
+       ],
+       "Babits útja: honnan indul, mitől fordul, hová jut. Ez a dolgozat gerince."
+      ]
+     ]
+    }
    },
    {
     "r": "Sablon és pontozás",
@@ -5321,7 +9737,23 @@
     ],
     "sa": 1,
     "va": 1,
-    "mi": 1
+    "mi": 1,
+    "vz": {
+     "p": [
+      [
+       "A változás",
+       "==Végigköveted==, nem csak felsorolod a műveket."
+      ],
+      [
+       "Eltérő korszakok",
+       "==Valóban különböző== szakaszból választasz."
+      ],
+      [
+       "Időrend",
+       "==Pontos==: a tévedés itt sokat árt."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
@@ -5354,7 +9786,46 @@
     ],
     "hi": [
      3
-    ]
+    ],
+    "vz": {
+     "s": [
+      [
+       "5–8 perc",
+       "Szétszeded",
+       "Két oszlop: ==mit ír elő==, ==mit kérdez==."
+      ],
+      [
+       "5 perc",
+       "A téma",
+       "Írj le ==3–5 lehetséges jelentést==.",
+       "majd"
+      ],
+      [
+       "10–15 perc",
+       "Művek",
+       "Amit ==biztosan ismersz==, és ahol a téma központi.",
+       "majd"
+      ],
+      [
+       "10 perc",
+       "Kártyák",
+       "Mű, jelentés, szöveghely. ==Két egyforma? Cserélj.==",
+       "majd"
+      ],
+      [
+       "75–85 perc",
+       "Megírás",
+       "Művenként egy bekezdés, ==összevető átmenettel==.",
+       "majd"
+      ],
+      [
+       "15 perc",
+       "Ellenőrzés",
+       "Művek száma, szempontok, ==500–800 szó==.",
+       "végül"
+      ]
+     ]
+    }
    },
    {
     "r": "Motívum, toposz, téma",
@@ -5363,7 +9834,7 @@
     "k": [
      "Témák, motívumok, toposzok változatainak felismerése, értelmezése"
     ],
-    "l": "Olyan műveket válassz, amelyekben ==a téma központi==, és ==eltérő jelentést== mutat.",
+    "l": "Két jó mű kell: a motívum ==mindkettőben központi==, de ==mást jelent==.",
     "fo": [
      1,
      2,
@@ -5379,7 +9850,28 @@
     "hi": [
      2,
      4
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "hazatérés",
+         "Odüsszeusz"
+        ],
+        [
+         "megtisztulás",
+         "Dante"
+        ],
+        [
+         "menekülés",
+         "Jónás"
+        ]
+       ],
+       "Ugyanaz a motívum, az út, három műben három jelentéssel."
+      ]
+     ]
+    }
    },
    {
     "r": "Összevetés",
@@ -5401,7 +9893,28 @@
     "hi": [
      0,
      1
-    ]
+    ],
+    "vz": {
+     "e": [
+      [
+       [
+        [
+         "Az egyik versben az éjszaka menedék,",
+         "1. mű"
+        ],
+        [
+         "a másikban fenyegetés.",
+         "2. mű"
+        ],
+        [
+         "Az egyik beszélő szeret, a másik fél.",
+         "miért más?"
+        ]
+       ],
+       "A harmadik rész az összevetés, ettől esszé."
+      ]
+     ]
+    }
    },
    {
     "r": "Sablon és pontozás",
@@ -5410,13 +9923,33 @@
     "k": [
      "Témakifejtő dolgozat vagy esszé írása"
     ],
-    "l": "Ha a kiírás véleményt kér, annak ==külön, érvelő bekezdés== jár.",
+    "l": "A saját véleményed ==külön bekezdést== kap, ==érvekkel==, ha a kiírás kéri.",
     "b": [
      2
     ],
     "sa": 1,
     "va": 1,
-    "mi": 1
+    "mi": 1,
+    "vz": {
+     "p": [
+      [
+       "Elég mű",
+       "==Legalább annyi, amennyit kér==."
+      ],
+      [
+       "Jelentés",
+       "Mindegyikben kimondod, ==mit jelent a téma==."
+      ],
+      [
+       "Összevetés",
+       "==Hasonlóság és különbség== is van benne."
+      ],
+      [
+       "Vélemény",
+       "Ha kérik, ==külön bekezdést== kap."
+      ]
+     ]
+    }
    }
   ],
   "ki": [
