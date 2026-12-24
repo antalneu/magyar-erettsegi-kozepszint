@@ -1273,9 +1273,12 @@ a.badge:hover{background:var(--btn2-hover)}
 .pick-h{margin-top:28px}
 .offpick{margin:8px 0 22px}
 .offpick .topics>li{padding-bottom:10px}
-.tc-ls{margin:-4px 0 6px;gap:6px}
-.tc-ls a{min-height:var(--tap);font-size:.9375rem}
-@media (pointer:coarse){.tc-ls a{min-height:var(--tap)}}
+.tc-ls{list-style:none;margin:0 0 8px;padding:0 0 0 24px}
+.tc-ls li{margin:0;border-top:1px solid var(--line)}
+.tc-ls a{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:var(--tap);padding:8px 0;color:var(--ink2);line-height:1.4;text-decoration:none!important}
+.tc-ls a:hover{color:var(--ink)}
+.tc-ls a:hover>span:first-child{text-decoration:underline;text-underline-offset:4px}
+.tc-ls .n{flex:none;font-size:.9375rem}
 .tc-ls .n,.sgnav .n{color:var(--muted);font-variant-numeric:tabular-nums}
 .fchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
 .fchip{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:var(--pill);background:var(--bg2);color:var(--ink);text-decoration:none!important;font-size:.9375rem;border:1px solid var(--line)}
@@ -1631,13 +1634,13 @@ mark.mk mark.mk{border-bottom-style:dotted}
 .f-wd .f-mn .prose>*+:is(h3,h4,h5),.f-wd .f-mn .f-b .lx-leads+*{margin-top:32px}
 .f-wd .solution:not(.given){padding:20px 24px;background:var(--raised)}
 @media (max-width:640px){.f-st{grid-template-columns:none;gap:0;margin-top:10px}.f-st li{display:grid;grid-template-columns:28px 1fr;padding:9px 0;border-top:1px solid var(--line)}.f-st li::before{margin:0}}
-.f-wk{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.f-wk li{padding:7px 14px;background:var(--raised);line-height:1.4}
+.f-wk{margin:0;max-width:42rem;line-height:1.6;color:var(--ink2)}
+.f-wk b{font-weight:600;color:var(--ink)}
 .f-w>.ers-more{margin:26px 0 0}
 .f-w>.ers-more+.ers-more{margin-top:-1px}
 .f-wf{margin-top:32px}
 .f-w .ers-more :is(ol,ul)+h4{margin-top:26px}
-.f-wb .f-wk{margin-top:18px}
+.f-wb .f-wk{margin-top:12px}
 @media (min-width:1001px){
   .f-w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:0 48px}
   .f-w>:not(.f-wh,.f-wb){grid-column:1/-1}

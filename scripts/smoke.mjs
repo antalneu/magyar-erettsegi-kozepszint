@@ -54,7 +54,7 @@ async function goHash(page, h) { await page.evaluate(x => { location.hash = x; }
 async function checkLayout(page, tag) {
   const r = await page.evaluate(() => {
     const out = { overflow: (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - document.documentElement.clientWidth, h1: !!document.querySelector('main h1'), small: [], err: !!document.querySelector('main [role=alert]') && /Hoppá/.test(document.querySelector('main h1')?.textContent || '') };
-    const sel = '.ers-bb a,.ers-hd a,.ers-hd button,.seg a,.erajump a,.chips a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.steps a,.opt,.check,.iconbtn,.tile';
+    const sel = '.ers-bb a,.ers-hd a,.ers-hd button,.seg a,.erajump a,.chips a,.tc-ls a,.topiccard,.notebook,a.btn,button,select,input:not([type=checkbox]):not([type=radio]):not(.sr-only),textarea,summary,.rowlink,.steps a,.opt,.check,.iconbtn,.tile';
     document.querySelectorAll(sel).forEach(el => { const b = el.getBoundingClientRect(); const st = getComputedStyle(el); if (!b.width || !b.height || st.visibility === 'hidden' || el.closest('[hidden]') || el.closest('dialog:not([open])')) return; if (b.height < 43.5 || (el.matches('button,.iconbtn,a.btn') && b.width < 43.5)) out.small.push((el.className || el.tagName) + ' ' + Math.round(b.width) + 'x' + Math.round(b.height) + ' "' + (el.textContent || '').trim().slice(0, 30) + '"'); });
     // vízszintesen kilógó elemek
     out.wide = []; const W = document.documentElement.clientWidth;
@@ -226,6 +226,10 @@ if (!quick) {
     const ms = await page.evaluate(() => { const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], hs = T.map(t => [...t.querySelectorAll('.f-b > h3')].map(h => h.textContent.trim())), v = document.querySelector('.lxc[data-sec]:not([hidden])'); return { sh: hs.flat().filter(x => x === 'A módszer').length, order: hs.some(h => { const a = h.indexOf('A módszer'); return a >= 0 && h.indexOf('Minden lépés részletesen') > a; }), vis: !!v && !!v.querySelector('.f-mn > .f-out .f-va') && !!v.querySelector('.f-de:not([open])') && [...v.querySelectorAll('.f-de h3')].some(h => h.textContent.trim() === 'A módszer') }; });
     const got = L1.tem.t.flatMap(t => t.b || []).sort((a, b) => a - b), blocks = L1.method.split(/\n{2,}/).length;
     if (ms.sh !== 1 || !ms.order || !ms.vis || got.length !== blocks || got.some((x, i) => x !== i)) F(`Szövegalkotás (${sid}): a módszer nem pontosan egyszer, a lépések előtt áll, nincs előtte vázlat, vagy hiányzik egy bekezdés ${JSON.stringify(ms)}`); }
+  /* telefonon a téma oldalán a lecke neve egyetlen keskeny sor, nem marad alatta a rejtett leckekép helye */
+  { const vp = page.viewportSize(); await page.setViewportSize({ width: 390, height: 844 });
+    for (const h of ['ir-petofi/tananyag-2', 'ny-mondattan/tananyag']) { await goHash(page, '#/tananyag/' + h); const m = await page.evaluate(() => { const e = document.querySelector('.lx.lx-np > .lx-head'); return e ? Math.round(e.getBoundingClientRect().height) : -1; }); if (m < 40 || m > 60) F(`Lecke, 390 px (${h}): a fejléc sora ${m} px magas (40–60 kell)`); }
+    await page.setViewportSize(vp); }
   /* a vázlat kifejtése minden témában kint van, és minden műnél ott az értelmezése (verseknél az elemzésből) */
   for (const sid of ['ir-petofi', 'ir-hataron-tul', 'sz-szobeli', 'ny-nyelvtortenet']) {
     const L1 = D.lessons.find(l => l.id === sid), W1 = (L1.literature || {}).works || []; await goHash(page, '#/tananyag/' + sid + '/tananyag');

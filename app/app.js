@@ -1734,11 +1734,11 @@ function lxWork(l, w, big) {
   var poem = (l.fullTexts || []).filter(function (p) { var x = poemWork(p); return x && x.id === w.id; });
   var fel = !st ? '' : steps.length > 1 ? (m && body !== st ? '<p>' + inline(m[1]) + ':</p>' : '') + '<ol class="f-st">' + steps.map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ol>' : '<p>' + inline(st) + '</p>', up = big && steps.length > 1;
   /* hat kulcsszónál többől az első öt marad elöl, a többi a részletek közt */
-  var kn = sp.keys.length > 6 ? 5 : 6, more = sp.keys.slice(kn), ks = function (a, at) { return a.length ? '<ul class="f-wk"' + at + '>' + a.map(function (k) { return '<li>' + inline(k) + '</li>'; }).join('') + '</ul>' : ''; };
+  var kn = sp.keys.length > 6 ? 5 : 6, more = sp.keys.slice(kn), ks = function (a, at) { return a.length ? '<p class="f-wk">' + (at ? '<b>' + at + '</b> ' : '') + a.map(inline).join('; ') + '</p>' : ''; };
   var itp = w.interp || (D.interp || {})[w.id] || '';
   return '<article class="f-w"><div class="f-wh"><h3><a href="#/szerzok/mu/' + esc(w.id) + '"><i>' + esc(w.title) + '</i></a>' + (yearLabel(w.published) ? '<small>' + esc(yearLabel(w.published)) + '</small>' : '') + '</h3>' + (w.genre ? '<p class="f-wg">' + esc(w.genre) + '</p>' : '') + '</div>' +
     '<div class="f-wb">' + (w.theme ? '<p class="f-wt">' + inline(w.theme) + '</p>' : '') + (itp ? '<p class="f-wi">' + inline(itp) + '</p>' : '') +
-    ks(sp.keys.slice(0, kn), ' aria-label="Ezekre építsd az értelmezést"') + '</div>' +
+    ks(sp.keys.slice(0, kn), 'Kulcsszavak:') + '</div>' +
     (up ? '<div class="f-wf"><h4>Hogyan épül fel?</h4>' + fel + '</div>' : '') +
     (sp.nt || more.length || (fel && !up) ? ERS.more('Bővebben a műről', (up || !fel ? '' : '<h4>Hogyan épül fel?</h4>' + fel) + (more.length ? '<h4>Erre is építhetsz</h4>' + ks(more, '') : '') + (sp.nt ? lxStruct(sp.nt, 'leads') : '')) : '') +
     (poem.length ? ERS.more('A teljes szöveg', poemsBlock({ fullTexts: poem })) : '') +
@@ -1780,7 +1780,7 @@ function lxTopic(l, c, im) {
     /* ami egy itt tárgyalt mű kulcsai közt szó szerint szerepel, az ott olvasható */
     var mk = {}; lxTopics(l).forEach(function (t) { (t.mu || []).forEach(function (n) { var w = W[lit.works[n]]; (w && w.keys || []).forEach(function (k) { mk[norm(k)] = 1; }); }); });
     var mo = (lit.motifs || []).filter(function (m) { return !mk[norm(m)]; });
-    if (mo.length) mn += F.b('Visszatérő motívumok', '<ul class="f-wk">' + mo.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>');
+    if (mo.length) mn += F.b('Visszatérő motívumok', '<p class="f-wk">' + mo.map(esc).join('; ') + '</p>');
     /* akinek saját leckéje van, azt itt csak összevetéshez említjük (Jókainál Petőfi és Mikszáth) */
     var oth = (lit.authors || []).filter(function (a, i) { return A[a] && !lxTopics(l).some(function (t) { return (t.sz || []).indexOf(i) >= 0; }); });
     if (lit.connections || oth.length) de += F.b('Mivel vetheted össze?', (lit.connections ? lxPts(lit.connections) : '') + (oth.length ? '<p class="lx-note">Kapcsolódó szerző' + (oth.length > 1 ? 'k' : '') + ': ' + oth.map(function (a) { return '<a href="#/szerzok/' + esc(a) + '">' + esc(A[a].name) + '</a>'; }).join(', ') + '.</p>' : ''), 'hlx');
@@ -2156,7 +2156,7 @@ function offChooser() {
     h += '<section class="offpick ' + areaCls(a.id) + '" aria-labelledby="op-' + esc(a.id) + '"><h3 id="op-' + esc(a.id) + '">' + esc(a.title) + '</h3><ul class="topics">' + tps.map(function (t) {
       var ts = topicOffs(t.id), st = offStats(ts), lsW = t.lessons.filter(function (x) { return has(L, x) && lessonOffs(x).length; });
       return '<li><a class="topiccard ' + areaCls(t.area) + '" href="#/erettsegi?topic=' + esc(t.id) + '"><strong>' + esc(t.title) + '</strong><span class="tc-meta"><span>' + ts.length + ' feladat</span>' + (lsW.length ? '<span>' + lsW.length + ' leckében</span>' : '') + '</span><span class="tc-prog"><span>' + offProgTxt(st) + '</span><span class="progress" aria-hidden="true"><span style="width:' + pct(st.ok, st.n) + '%"></span></span></span></a>' +
-        (lsW.length > 1 ? '<div class="chips tc-ls" role="group" aria-label="Leckék: ' + esc(t.title) + '">' + lsW.map(function (x) { return '<a href="#/erettsegi?lesson=' + esc(x) + '">' + esc(L[x].title) + ' <span class="n">' + lessonOffs(x).length + '</span></a>'; }).join('') + '</div>' : '') + '</li>';
+        (lsW.length > 1 ? '<ul class="tc-ls" aria-label="Leckék: ' + esc(t.title) + '">' + lsW.map(function (x) { return '<li><a href="#/erettsegi?lesson=' + esc(x) + '"><span>' + esc(L[x].title) + '</span> <span class="n">' + lessonOffs(x).length + ' feladat</span></a></li>'; }).join('') + '</ul>' : '') + '</li>';
     }).join('') + '</ul></section>';
   });
   h += '<h2>Más nézetek</h2><ol class="rows">' + row('#/erettsegi?mind=1', '', 'Az összes feladat listája', scored.length + ' feladat, szűrőkkel és kereséssel', '') + row('#/erettsegi?csop=sor', '', 'Feladatsoronként', 'A teljes vizsgák sorban, a legújabb elöl', '') + row('#/erettsegi?csop=tipus', '', 'Fogalmazás típusa szerint', 'Vers, novella, dráma, témakifejtés – a vizsgaleírás típusai', '') + row('#/erettsegi?status=fail', '', 'Amit elrontottál', failN ? failN + ' feladat vár újrapróbálásra' : 'Ha egy feladatot „nem sikerült”-nek jelölsz, itt találod', '') + row('#/proba', '', 'Próbaérettségi', 'Egy teljes feladatsor időre, a vizsga rendje szerint, a végén pontozással', '') + '</ol>';
