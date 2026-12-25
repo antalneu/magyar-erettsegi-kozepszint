@@ -45,7 +45,7 @@ const R = [
   ['tori/index.html#/', '.ers-ob [data-ob="open"]', async p => { await p.click('.ers-ob [data-ob="open"]'); await p.waitForSelector('dialog[open]'); }, 'eligazító párbeszédablak'],
   ['tori/index.html#/tananyag', 'main h1'],
   ['tori/index.html#/tananyag/hideghaboru-1956', 'main .lx'],
-  ['tori/index.html#/tananyag/okor-gorog-romai-epiteszet', '.f-kp'],
+  ['tori/index.html#/tananyag/okor-gorog-romai-epiteszet/tananyag', '.f-kp'],
   ['tori/index.html#/tananyag/koraujkor-alkotmanyos-allamok-felvilagosodas/tananyag', '.ab-tb'],
   ['tori/index.html#/tananyag/vilaghaboruk-totalis-diktaturak/tananyag-2', '.ab-hat'],
   ['tori/index.html#/tananyag/jelenkor-alaptorveny-europai-unio/tananyag', '.ab-pk'],
