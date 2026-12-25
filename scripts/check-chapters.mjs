@@ -120,17 +120,22 @@ if (fs.existsSync(TD)) {
   await br.close(); srv.close();
   console.log(`matek: ${w.LESSONS.length} lecke, ${Object.values(TEM).reduce((a, x) => a + x.length, 0)} téma`);
 }
-// ---- témaképek (shared/img/temak.json): témánként egy kép, leckén belül nincs ismétlés (null: a lecke saját képe), minden kép megvan és szerepel a források közt
+// ---- csempeképek (shared/img/temak.json): minden magyar és töri téma csempéjén kép van, leckén belül nincs ismétlés (null: a lecke saját képe), minden kép megvan és szerepel a források közt
 {
-  const TP = J(path.join(ROOT, 'shared/img/temak.json')), PX = J(path.join(ROOT, 'shared/img/kepek.json')), SRC = fs.readFileSync(path.join(ROOT, 'shared/img/FORRASOK.md'), 'utf8'), w = {};
-  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'matek/src/parts/62b-temak.js'), 'utf8'), { window: w });
-  const N = {}; for (const T of [J(path.join(ROOT, 'data/fejezetek.json')), J(path.join(ROOT, '../tori-erettsegi/src/data/fejezetek.json')), w.TEMAK]) for (const [id, x] of Object.entries(T)) N[id] = (Array.isArray(x) ? x : x.t).length;
-  for (const [id, a] of Object.entries(TP)) {
-    const k = a.filter(Boolean); if (a.length !== N[id]) F(`${id}: ${a.length} témakép, ${N[id]} téma`);
-    if (new Set(k).size !== k.length || k.includes(id)) F(`${id}: ismétlődő témakép`);
-    k.forEach(x => { if (!PX[x] || !SRC.includes('| ' + x)) F(`${id}: a(z) ${x} képnek nincs forrása`); });
+  const TP = J(path.join(ROOT, 'shared/img/temak.json')), PX = J(path.join(ROOT, 'shared/img/kepek.json')), SRC = fs.readFileSync(path.join(ROOT, 'shared/img/FORRASOK.md'), 'utf8'), w = {}, LK = new Set();
+  const N = {}; for (const T of [J(path.join(ROOT, 'data/fejezetek.json')), J(path.join(TD, 'fejezetek.json'))]) for (const [id, x] of Object.entries(T)) N[id] = (Array.isArray(x) ? x : x.t).length;
+  for (const id of Object.keys(TP)) if (!N[id]) F(`temak.json: ismeretlen lecke: ${id}`);
+  for (const [id, n] of Object.entries(N)) {
+    const a = (TP[id] || []).map(k => k || id); if (a.length !== n) F(`${id}: ${a.length} csempekép, ${n} téma`);
+    if (new Set(a).size !== a.length) F(`${id}: ismétlődő csempekép`);
+    a.forEach(x => { LK.add(x); if (!PX[x] || !SRC.includes('| ' + x + ' |')) F(`${id}: a(z) ${x} képnek nincs forrása`); if (!fs.existsSync(path.join(ROOT, 'shared/img', x + '-800.webp'))) F(`${id}: hiányzó kép: ${x}`); });
   }
-  console.log(`témaképek: ${Object.keys(TP).length} lecke`);
+  for (const k of Object.keys(PX)) if (k.startsWith('k-') && !LK.has(k)) F(`fölösleges csempekép: ${k}`);
+  console.log(`csempeképek: ${Object.keys(N).length} lecke`);
+  // matek: minden téma csempéjén kis ábra
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'matek/src/parts/62b-temak.js'), 'utf8'), { window: w });
+  const kis = new Set(fs.readdirSync(path.join(ROOT, 'matek/src/parts')).filter(f => /^58[b-g]-kisabrak/.test(f)).flatMap(f => [...fs.readFileSync(path.join(ROOT, 'matek/src/parts', f), 'utf8').matchAll(/^\s*"([a-z0-9-]+:t?\d+)":/gm)].map(m => m[1])));
+  for (const [id, x] of Object.entries(w.TEMAK)) (Array.isArray(x) ? x : x.t).forEach((t, i) => { if (![`t${i}`, ...(t.f || [])].some(n => kis.has(id + ':' + n))) F(`matek ${id}: a(z) ${i + 1}. témának nincs kis ábrája`); });
 }
 // ---- fogalomképek (töri, src/data/fogalomkepek.json): minden kép megvan, van felirata és forrása; a feliratok a képen belül vannak; az ábrák képei is léteznek
 if (fs.existsSync(path.join(TD, 'fogalomkepek.json'))) {

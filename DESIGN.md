@@ -17,15 +17,15 @@ A 9. változatot („Együtt”) váltja. A diák 2026. december 22-én azt kér
 | Felület | Felépítés |
 |---|---|
 | Kezdőoldal (portál) | „Nagy betűk”: tárgyanként egy sor hatalmas betűkkel, a nyitott sor (elsőnek az, ahol legutóbb jártál) kinyílik a képével, a folytatással és a leckénkénti haladással; negyedik sor az Ismétlés. A képek fekvők és szélétől széléig kitöltik a sávot (álló kép ide nem kerül), a sorok magassága a szövegből jön. Alatta a mai idő, az időválasztó, közös terv, telepítés és mentés |
-| Ma | kép és a következő lecke → világos: „Ma három dolog vár” és mellette „Itt tartasz” → sötét: „Mit nézel át később?” |
+| Ma | kép és a következő lecke → világos: „Ma három dolog vár” és mellette „Itt tartasz” → világosszürke: „Mit nézel át később?” |
 | Tananyag | balra ragadós kép a nyitott témakörrel, jobbra lenyíló témakörök a leckékkel |
-| Gyakorlás | sötét: „Mennyi időd van gyakorolni?” → világos: három képes csempe és sorok |
-| Haladás | világos: „12 lecke kész a 47-ből”, leckénként egy szakaszból álló csíkok → sötét: „Ezt érdemes átnézni” → világos: a többi |
-| Lecke | balra a részek számozott listája, jobbra a rész: képes nyitó a kérdéssel, kiemelt mondat, anyag; mellette keskeny oszlop azzal, amit fejből kell tudni |
+| Gyakorlás | világosszürke: „Mennyi időd van gyakorolni?” → világos: három képes csempe és sorok |
+| Haladás | világos: „12 lecke kész a 47-ből”, leckénként egy szakaszból álló csíkok → világosszürke: „Ezt érdemes átnézni” → világos: a többi |
+| Lecke | balra a részek számozott listája, jobbra a rész: cím és vezető kérdés (kép és fekete sáv nélkül), kiemelt mondat, anyag; mellette keskeny oszlop azzal, amit fejből kell tudni |
 | Műelemzés | mint a lecke, kép nélküli fejjel |
-| Témakör | képes fej (`he`), alatta világos listák |
-| Érettségi feladatok, próbák, szóbeli tételek | kettéosztva (`ls`): keskeny sötét rész balra (cím, mi ez, fő gomb), világos lista jobbra |
-| Egy érettségi feladat | kettéosztva (`ts`): széles sötét rész a feladatlappal, világos rész a megoldással |
+| Témakör | fej (`he`): balra a cím világos alapon, jobbra a kép; alatta világos listák |
+| Érettségi feladatok, próbák, szóbeli tételek | kettéosztva (`ls`): keskeny világosszürke rész balra (cím, mi ez, fő gomb), világos lista jobbra |
+| Egy érettségi feladat | kettéosztva (`ts`): széles világosszürke rész a feladatlappal, világos rész a megoldással |
 | Kézikönyv, keresés, beállítások, terv, vizsga, idővonal, kvíz, futó próba | világos olvasóoldal |
 
 ## Tokenek
@@ -126,12 +126,12 @@ Az oldalak az `ERS.view` függvényeiből épülnek (`shared/ers-core.js`), a st
 
 | Függvény | Mit ad |
 |---|---|
-| `hero`, `band`, `bt` | képes fej, sötét vagy világos sáv, gomb |
+| `hero`, `band`, `bt` | képes fej, világosszürke (`dk`) vagy fehér (`lt`) sáv, gomb |
 | `tiles`, `rows`, `stats` | képes csempék (telefonon a négyes csoport keskeny sor), hajszálvonalas sorok, név–érték lista csíkkal |
 | `topics` | ragadós kép és lenyíló témakörök |
 | `time` | időválasztó a Gyakorlás tetején |
 | `prog`, `segs` | leckénként egy szakaszból álló haladáscsík |
-| `wrap` | egy kész oldal kettéosztása sötét és világos részre (`ls`, `ts`, `he`) |
+| `wrap` | egy kész oldal kettéosztása világosszürke és fehér részre (`ls`, `ts`, `he`) |
 | `pic`, `credits` | kép két méretben, és a lap alján a képek forrása |
 
 - **Lenyíló sor:** mindegyik végén ugyanaz a kis nyíl áll, nyitva megfordul. A választómezők nyila is egységes.
@@ -143,12 +143,12 @@ Az oldalak az `ERS.view` függvényeiből épülnek (`shared/ers-core.js`), a st
 Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/img/<lecke>-800.webp` és `-1600.webp`). A témakörök és a csempék ezek közül választanak egyet.
 
 - Tartalom: a lecke szerzője, korszaka, helyszíne vagy tárgya. Elvontabb témánál (nyelvtan, matek) hangulatban illő festmény vagy épület. A kép legyen önmagában is szép: szobor hátulról, poros műszer, gyenge fotó nem kerül be. Generált kép és 3D-tárgy nincs.
-- **Témaképek:** ha a lecke képe álló, vagy a témák nagyon eltérnek, a `shared/img/temak.json` témánként ad képet (`t-…`: csak témákhoz készült képek). Fekvő képnél a témák ugyanannak a képnek más-más sávját mutatják.
+- **Csempeképek:** az „Ezt tanulod meg” minden csempéjén kép van, minden magyar és töri leckében. A `shared/img/temak.json` témánként ad kulcsot (`null`: a lecke saját képe), leckén belül egy kép csak egyszer szerepel. Lehet más lecke képe, fogalomkép (`f-…`), hangulatkép (`t-…`) vagy csak ide készült kép (`k-…`, egy méret, 800×560). A kép a témára utaljon, elvont témánál hasonlattal (érvelés: sakk, kohézió: szövőszék). A csempe fekvő (kb. 2:1), telefonon közel négyzetes: az arc mindkettőben látszódjon. Matekban a téma kis ábrája áll a csempén; ha egyik fogalmának sincs, a téma kap egyet (`58g-kisabrak-temak.js`). A `check-chapters` mindezt ellenőrzi.
 - Jog: csak közkincs vagy szabad licenc, a forrás a `shared/img/FORRASOK.md` táblában. Minden használt kép forrása kiíródik a lap alján, a licenc linkkel.
 - Adat: `shared/img/kepek.json`, soronként forrásszöveg, a kivágás helye (`object-position`), és álló képnél `1`. A build megáll, ha egy leckének nincs képe.
-- Fekvő kép kitölti a fejlécet. Álló kép (portré, torony, magas festmény) a jobb szélen ül, a szélesség 40%-án, hogy az arc ne vágódjon le; telefonon a szélesség 78%-án.
+- **Fejlécek: nincs nagy fekete felület.** A lecke, a tárgy kezdőlapja és a témakör fejléce kettéosztott: balra a szöveg a lap színén, jobbra a kép, sötétítés nélkül. A lecke képe a szélesség 40%-a, álló képnél 22%-a, hogy az arc ne vágódjon le. Telefonon a kép felül van, alatta a szöveg. A témák címe fölött nincs kép. Fekete csak a legfelső menüsor, és a portál nagybetűs sora.
 - A nagyobb méret csak igény szerint töltődik; internet nélkül a kisebb jelenik meg.
-- A sötétítés a legvilágosabb képen is ≥ 4,5:1 kontrasztot ad a címnek, a leírásnak és a menünek. Az axe kép fölött nem mér, ezt külön kell ellenőrizni.
+- Ahol szöveg kerül képre (portál), a sötétítés a legvilágosabb képen is ≥ 4,5:1 kontrasztot ad a címnek, a leírásnak és a menünek. Az axe kép fölött nem mér, ezt külön kell ellenőrizni.
 - Új képnél nézd meg a feliratot és a kivágást 390 és 1280 px-en is.
 
 ### Fogalomképek és ábrák a töriben

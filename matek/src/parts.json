@@ -325,6 +325,11 @@
   "group": "data"
  },
  {
+  "file": "58g-kisabrak-temak.js",
+  "tag": "script",
+  "group": "data"
+ },
+ {
   "file": "60-mtables.js",
   "tag": "script",
   "group": "data"

@@ -83,7 +83,7 @@ let EXAMS = null, TOTALS = null;
 const PICS = JSON.parse(fs.readFileSync(P('shared/img/kepek.json'), 'utf8'));
 const picsFor = (ids) => Object.fromEntries(ids.map(k => {
   if (!PICS[k]) throw new Error('shared/img/kepek.json: nincs kép ehhez: ' + k);
-  for (const s of k.startsWith('f-') ? [800] : [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
+  for (const s of /^[fk]-/.test(k) ? [800] : [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
   return [k, PICS[k]];
 }));
 // Témaképek: shared/img/temak.json – a lecke témáinak képe sorrendben (null: a lecke saját képe)

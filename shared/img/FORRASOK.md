@@ -175,11 +175,112 @@ A `temak.json` mondja meg, hogy egy lecke témáinak melyik kép jut (`null`: a 
 | t-naplemente | Frederic Edwin Church: Twilight in the Wilderness, 1860 | CC0 | Cleveland Museum of Art, 1965.233 |
 | t-durer | Albrecht Dürer: Melencolia I, 1514 | CC0 | Cleveland Museum of Art, 1926.211 |
 | t-rom | Hubert Robert: Roman Ruins, Villa Pamfili, 1774 | CC0 | Cleveland Museum of Art, 1951.485 |
-| t-velence | Jacopo de’ Barbari: View of Venice, 1500 | CC0 | Cleveland Museum of Art, 1949.565.1 |
 | t-lovas | Adolf Schreyer: Man with Lance Riding through the Snow, 1880 körül | CC0 | Art Institute of Chicago, 1894.1067 |
 | t-jeg | John Henry Twachtman: Icebound, 1889 körül | CC0 | Art Institute of Chicago, 1917.200 |
 | t-egmond | Jacob van Ruisdael: Landscape with the Ruins of the Castle of Egmond, 1650–55 | CC0 | Art Institute of Chicago, 1947.475 |
 | t-templom | Hubert Robert: The Old Temple, 1787–88 | CC0 | Art Institute of Chicago, 1900.382 |
+
+## Csempeképek („Ezt tanulod meg”)
+
+Kivágva, 800 képpontosra kicsinyítve; más módosítás nincs rajtuk.
+
+| kulcs | kép | jog | forrás |
+|---|---|---|---|
+| k-adakale | Ada Kaleh szigete, képeslap, 1909 | közkincs | [Adakaleh1909.jpg](https://commons.wikimedia.org/wiki/File:Adakaleh1909.jpg) |
+| k-antigone | Nikiforosz Litrasz: Antigoné Polüneikész teste mellett | közkincs | [Lytras nikiforos antigone polynices.jpeg](https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg) |
+| k-apollinaire | Vaszilij Kandinszkij: VII. kompozíció | közkincs | [Composition VII - Wassily Kandinsky, GAC.jpg](https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg) |
+| k-arany | Barabás Miklós: Arany János | közkincs | [Barabas-arany.jpg](https://commons.wikimedia.org/wiki/File:Barabas-arany.jpg) |
+| k-aratas | Pieter Bruegel: Aratás | közkincs | [Pieter Bruegel the Elder- The Harvesters - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg) |
+| k-arviz | John Hürlimann: Az 1838-as pesti árvíz | közkincs | [Budapesti árvíz John Hürlimann 1838.jpg](https://commons.wikimedia.org/wiki/File:Budapesti_%C3%A1rv%C3%ADz_John_H%C3%BCrlimann_1838.jpg) |
+| k-bagoly | Bagoly, fotó: Martin Mecnarowski | CC BY-SA 3.0 | [Bubo bubo 3 (Martin Mecnarowski).jpg](https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_%28Martin_Mecnarowski%29.jpg) |
+| k-balassi | Balassi Bálint, 17. századi festmény | közkincs | [Portrait of Bálint Balassi 17. c..jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_B%C3%A1lint_Balassi_17._c..jpg) |
+| k-beszelg | Pierre-Auguste Renoir: Evezősök reggelije | közkincs | [Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg) |
+| k-bet | A budapesti tőzsde egykori székháza a Krisztina körúton, fotó: Soós Bertalan | CC BY-SA 4.0 | [BET szekhaz Krisztinakrt.jpg](https://commons.wikimedia.org/wiki/File:BET_szekhaz_Krisztinakrt.jpg) |
+| k-buso | Busójárás Mohácson, fotó: Themightyquill | CC BY-SA 2.5 | [Busojaras-Buso and Son.jpg](https://commons.wikimedia.org/wiki/File:Busojaras-Buso_and_Son.jpg) |
+| k-buvesz | Hieronymus Bosch követője: A szemfényvesztő | közkincs | [Hieronymus Bosch 051.jpg](https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_051.jpg) |
+| k-ceruza | Piros-kék ceruza, fotó: Simon A. Eugster | CC BY-SA 3.0 | [Caran d'Ache BICOLOR with shadow.jpg](https://commons.wikimedia.org/wiki/File:Caran_d%27Ache_BICOLOR_with_shadow.jpg) |
+| k-ceruza2 | Ceruzák, fotó: Dmgerman | CC BY 3.0 | [Pencils hb.jpg](https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg) |
+| k-compiegne | William Orpen: A béke aláírása Versailles-ban, 1919 | közkincs | [William Orpen - The Signing of Peace in the Hall of Mirrors.jpg](https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg) |
+| k-csehov | Anton Csehov, 1889 | közkincs | [Anton Chekhov 1889.jpg](https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg) |
+| k-dosztoj | Vaszilij Perov: Dosztojevszkij | közkincs | [Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg) |
+| k-faluw | Hollókő, fotó: Krzyżówki | CC BY 3.0 | [Hollókő Ófalu Fő utca (részlet) 002.jpg](https://commons.wikimedia.org/wiki/File:Holl%C3%B3k%C5%91_%C3%93falu_F%C5%91_utca_%28r%C3%A9szlet%29_002.jpg) |
+| k-feketesereg | Benczúr Gyula: A diadalmas Mátyás | közkincs | [Benczúr Gyula – A diadalmas Mátyás.jpg](https://commons.wikimedia.org/wiki/File:Bencz%C3%BAr_Gyula_%E2%80%93_A_diadalmas_M%C3%A1ty%C3%A1s.jpg) |
+| k-forth | A Forth híd Skóciában, fotó: MrMasterKeyboard | CC BY-SA 4.0 | [Forth Bridge 2022.jpg](https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg) |
+| k-hamlet | Eugène Delacroix: Hamlet és Horatio a temetőben | közkincs | [Hamlet et Horatio au cimetière - Eugène Delacroix - Musée du Louvre Peintures RF 1942 - photo 2.jpg](https://commons.wikimedia.org/wiki/File:Hamlet_et_Horatio_au_cimeti%C3%A8re_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1942_-_photo_2.jpg) |
+| k-hangvilla | Hangvilla | közkincs | [TuningFork659Hz.jpg](https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg) |
+| k-haynau | Josef Kriehuber: Julius von Haynau | közkincs | [Julius von Haynau.jpg](https://commons.wikimedia.org/wiki/File:Julius_von_Haynau.jpg) |
+| k-hegeso | Hégészó sírköve Athénból, i. e. 5. század, fotó: Kallimachos | CC BY 2.5 | [NAMA Stèle d'Hègèsô.jpg](https://commons.wikimedia.org/wiki/File:NAMA_St%C3%A8le_d%27H%C3%A8g%C3%A8s%C3%B4.jpg) |
+| k-hid | A mostari híd, fotó: Ramirez | CC BY-SA 4.0 | [Mostar Old Town Panorama 2007.jpg](https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg) |
+| k-homokora | Homokóra, Metropolitan Museum of Art | CC0 | [Half-hour sand glass MET ES268.jpg](https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg) |
+| k-ikrek | A Cholmondeley hölgyek, 17. századi festmény | közkincs | [British School 17th century - The Cholmondeley Ladies - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:British_School_17th_century_-_The_Cholmondeley_Ladies_-_Google_Art_Project.jpg) |
+| k-impresszio | Claude Monet: A felkelő nap impressziója | közkincs | [Monet - Impression, Sunrise.jpg](https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg) |
+| k-janus | Janus Pannonius, kódexkép | CC0 | [Portrait de Janus Pannonius.jpg](https://commons.wikimedia.org/wiki/File:Portrait_de_Janus_Pannonius.jpg) |
+| k-jegyzet | Töltőtoll és kézírás, fotó: Petar Milošević | CC BY-SA 4.0 | [Fountain pen writing (literacy).jpg](https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_%28literacy%29.jpg) |
+| k-juhasz | Juhász Gyula, 1924, fotó: Homonnai Nándor | közkincs | [Homonnai Juhász 1924.jpg](https://commons.wikimedia.org/wiki/File:Homonnai_Juh%C3%A1sz_1924.jpg) |
+| k-kafka | Franz Kafka, 1923 | közkincs | [Franz Kafka, 1923.jpg](https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg) |
+| k-kalap | Edgar Degas: A kalapüzlet | közkincs | [Edgar Degas - The Millinery Shop - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Millinery_Shop_-_Google_Art_Project.jpg) |
+| k-kalotaszeg | Kalotaszegi táj, fotó: Petru suciu | CC BY-SA 3.0 | [Kalotaszeg.jpg](https://commons.wikimedia.org/wiki/File:Kalotaszeg.jpg) |
+| k-karavan | Kereskedőhajó: a brémai kogge mai mása, fotó: VollwertBIT | CC BY-SA 2.5 | [Ubena von Bremen Kiel2007 1 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Ubena_von_Bremen_Kiel2007_1_%28cropped%29.jpg) |
+| k-karinthy | Karinthy Frigyes, 1930 körül | közkincs | [Karinthy Frigyes c 1930.jpeg](https://commons.wikimedia.org/wiki/File:Karinthy_Frigyes_c_1930.jpeg) |
+| k-kezirat | A Szózat kézirata | közkincs | [A Szózat kézirata.jpg](https://commons.wikimedia.org/wiki/File:A_Sz%C3%B3zat_k%C3%A9zirata.jpg) |
+| k-keztartas | Albrecht Dürer: Imádkozó kezek | közkincs | [Albrecht Dürer - Praying Hands, 1508 - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands,_1508_-_Google_Art_Project.jpg) |
+| k-kitchen | Az egymilliomodik Volkswagen Bogár, 1955 | közkincs | [1000000th Beetle.jpg](https://commons.wikimedia.org/wiki/File:1000000th_Beetle.jpg) |
+| k-kohlhaas | Hans Kohlhase, metszet | közkincs | [Hans-Kohlhase.jpg](https://commons.wikimedia.org/wiki/File:Hans-Kohlhase.jpg) |
+| k-komuves | Maria Wiik: Ballada | közkincs | [Maria Wiik - Ballad.jpg](https://commons.wikimedia.org/wiki/File:Maria_Wiik_-_Ballad.jpg) |
+| k-kontener | Konténerszállító hajó, fotó: kees torn | CC BY-SA 2.0 | [MAERSK MC KINNEY MÖLLER & MARSEILLE MAERSK (48694054418).jpg](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_%2848694054418%29.jpg) |
+| k-konyvhalom | A párizsi Mazarine könyvtár, fotó: Moonik | CC BY-SA 3.0 | [Interior of Bibliothèque Mazarine 003.JPG](https://commons.wikimedia.org/wiki/File:Interior_of_Biblioth%C3%A8que_Mazarine_003.JPG) |
+| k-korte | Körték | közkincs | [Pears.jpg](https://commons.wikimedia.org/wiki/File:Pears.jpg) |
+| k-kotorok | Gustave Courbet: Kőtörők | közkincs | [Gustave Courbet - The Stonebreakers - WGA05457.jpg](https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg) |
+| k-kukhonved | Rudolf Alfred Höger: Harcok a doberdói fennsíkon | közkincs | [Kämpfe auf dem Doberdo.JPG](https://commons.wikimedia.org/wiki/File:K%C3%A4mpfe_auf_dem_Doberdo.JPG) |
+| k-lajos2 | Hans Krell: II. Lajos király | közkincs | [Hans Krell 001.jpg](https://commons.wikimedia.org/wiki/File:Hans_Krell_001.jpg) |
+| k-lampa | Gyertyatartó égő gyertyával, fotó: LA2 | CC BY-SA 3.0 | [LA2 Skultuna kontorsljusstake.jpg](https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg) |
+| k-lepcso | A Vatikáni Múzeum csigalépcsője, fotó: Colin | CC BY-SA 3.0 | [Vatican Museums Spiral Staircase Looking Up 2012.jpg](https://commons.wikimedia.org/wiki/File:Vatican_Museums_Spiral_Staircase_Looking_Up_2012.jpg) |
+| k-lo | George Stubbs: Whistlejacket | közkincs | [Whistlejacket by George Stubbs edit.jpg](https://commons.wikimedia.org/wiki/File:Whistlejacket_by_George_Stubbs_edit.jpg) |
+| k-madach | Madách Imre, Morelli Gusztáv metszete | közkincs | [Madach Morelli (127620886).jpg](https://commons.wikimedia.org/wiki/File:Madach_Morelli_%28127620886%29.jpg) |
+| k-maszk | Álarcosok a velencei karneválon, fotó: Frank Kovalchek | CC BY 2.0 | [Venice Carnival - Masked Lovers (2010).jpg](https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_%282010%29.jpg) |
+| k-matroska | Matrjoska babák, fotó: Fanghong | CC BY-SA 3.0 | [Russian-Matroshka.jpg](https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg) |
+| k-matsys | Quentin Massys: A pénzváltó és felesége | közkincs | [Le prêteur et sa femme - Quentin Metsys - Musée du Louvre Peintures INV 1444 ; MR 821.jpg](https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg) |
+| k-menekult | Menedékkérők vonulása, 2015, fotó: Dmitry Vinogradov | CC BY-SA 3.0 | [2015 European migrant crisis.jpg](https://commons.wikimedia.org/wiki/File:2015_European_migrant_crisis.jpg) |
+| k-merleg | Johannes Vermeer: Mérleget tartó nő | közkincs | [Johannes Vermeer - Woman Holding a Balance - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg) |
+| k-mikes | Mikes Kelemen, festmény | közkincs | [Mikes Kelemen olajkép.jpg](https://commons.wikimedia.org/wiki/File:Mikes_Kelemen_olajk%C3%A9p.jpg) |
+| k-mikrofon | Mikrofon, fotó: Holger.Ellgaard | CC BY-SA 3.0 | [Shure mikrofon 55S.jpg](https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg) |
+| k-moliere | Pierre Mignard: Molière | közkincs | [Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg](https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_%281622-1673%29_-_Google_Art_Project_%28cropped%29.jpg) |
+| k-nagyimreu | Nagy Imre újratemetése a Hősök terén, 1989, fotó: Fortepan | CC BY-SA 3.0 | [Nagy Imre újratemetése fortepan 77275.jpg](https://commons.wikimedia.org/wiki/File:Nagy_Imre_%C3%BAjratemet%C3%A9se_fortepan_77275.jpg) |
+| k-nagyito | Nagyító | közkincs | [Magnifying glass 20101113.jpg](https://commons.wikimedia.org/wiki/File:Magnifying_glass_20101113.jpg) |
+| k-nagylajos | Nagy Lajos király, Képes krónika | közkincs | [Louis I (Chronicon Pictum).jpg](https://commons.wikimedia.org/wiki/File:Louis_I_%28Chronicon_Pictum%29.jpg) |
+| k-nagylaszlo | Nagy László, fotó: Csigó László | CC BY-SA 3.0 | [Nagy László (költő).JPG](https://commons.wikimedia.org/wiki/File:Nagy_L%C3%A1szl%C3%B3_%28k%C3%B6lt%C5%91%29.JPG) |
+| k-nevet | Frans Hals: Malle Babbe | közkincs | [Frans Hals 021.jpg](https://commons.wikimedia.org/wiki/File:Frans_Hals_021.jpg) |
+| k-newyork | A New York-palota Budapesten, fotó: Attila Terbócs | CC BY 2.5 | [New York-palota 01.jpg](https://commons.wikimedia.org/wiki/File:New_York-palota_01.jpg) |
+| k-orkeny | Örkény István, 1974, fotó: Vahl Ottó | CC BY-SA 3.0 | [Örkény István 1974.jpg](https://commons.wikimedia.org/wiki/File:%C3%96rk%C3%A9ny_Istv%C3%A1n_1974.jpg) |
+| k-papa3 | III. Ince pápa, freskó Subiacóban, 13. század | közkincs | [Pope Innocent III (Monastery of Subiaco).jpg](https://commons.wikimedia.org/wiki/File:Pope_Innocent_III_%28Monastery_of_Subiaco%29.jpg) |
+| k-poitiers | Charles de Steuben: A poitiers-i csata | közkincs | [Steuben - Bataille de Poitiers.png](https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png) |
+| k-primavera | Sandro Botticelli: A tavasz | közkincs | [Botticelli-primavera.jpg](https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg) |
+| k-puzzle | Kirakós játék, fotó: Scouten | CC BY-SA 3.0 | [Jigsaw puzzle 01 by Scouten.jpg](https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg) |
+| k-rakosi2 | Rákosi Mátyás | közkincs | [Mátyás Rákosi General Secretary of the Hungarian Communist Party (cropped).jpg](https://commons.wikimedia.org/wiki/File:M%C3%A1ty%C3%A1s_R%C3%A1kosi_General_Secretary_of_the_Hungarian_Communist_Party_%28cropped%29.jpg) |
+| k-redon | Arnold Böcklin: A holtak szigete | közkincs | [Arnold Böcklin - Die Toteninsel I (Basel, Kunstmuseum).jpg](https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_%28Basel,_Kunstmuseum%29.jpg) |
+| k-reteg | Az Antilop-kanyon Arizonában | közkincs | [USA Antelope-Canyon.jpg](https://commons.wikimedia.org/wiki/File:USA_Antelope-Canyon.jpg) |
+| k-rozgony | A rozgonyi csata, Képes krónika | közkincs | [Rozgony Battle.jpg](https://commons.wikimedia.org/wiki/File:Rozgony_Battle.jpg) |
+| k-sakk | Sakkfigurák, fotó: Aaaatu | CC BY-SA 4.0 | [Chess pieces close up.jpg](https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg) |
+| k-schuman | Robert Schuman, 1958, fotó: Európai Bizottság | CC BY 4.0 | [Robert Schuman 1958.jpg](https://commons.wikimedia.org/wiki/File:Robert_Schuman_1958.jpg) |
+| k-szlaszlo | Szent László, Képes krónika | közkincs | [Képes krónika - 93.oldal - Szent László, a lovagkirály.jpg](https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_93.oldal_-_Szent_L%C3%A1szl%C3%B3,_a_lovagkir%C3%A1ly.jpg) |
+| k-szolon | Szolón mellszobra, római másolat, fotó: Sailko | CC BY-SA 3.0 | [Ignoto, c.d. solone, replica del 90 dc ca da orig. greco del 110 ac. ca, 6143.JPG](https://commons.wikimedia.org/wiki/File:Ignoto,_c.d._solone,_replica_del_90_dc_ca_da_orig._greco_del_110_ac._ca,_6143.JPG) |
+| k-szotar | Lap a Czuczor–Fogarasi-szótárból, 1865 | közkincs | [Czuczor Gergely Fogarasi János A magyar nyelv szótára 1865 - Kolbász.jpg](https://commons.wikimedia.org/wiki/File:Czuczor_Gergely_Fogarasi_J%C3%A1nos_A_magyar_nyelv_sz%C3%B3t%C3%A1ra_1865_-_Kolb%C3%A1sz.jpg) |
+| k-szovoszek | Szövőszék, fotó: G-Lignum | CC BY-SA 4.0 | [Loom 2, Lesbos (Skala Sykamias).jpg](https://commons.wikimedia.org/wiki/File:Loom_2,_Lesbos_%28Skala_Sykamias%29.jpg) |
+| k-tegla | Kőfalak Yorkshire-ben, fotó: Peter K Burian | CC BY-SA 4.0 | [Dry stone fences in the Yorkshire Dales, England.jpg](https://commons.wikimedia.org/wiki/File:Dry_stone_fences_in_the_Yorkshire_Dales,_England.jpg) |
+| k-tekozlo | Rembrandt: A tékozló fiú hazatérése | közkincs | [Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg) |
+| k-telefonos | Mobiltelefonok 1992 és 2014 között | közkincs | [Mobile Phone Evolution 1992 - 2014.jpg](https://commons.wikimedia.org/wiki/File:Mobile_Phone_Evolution_1992_-_2014.jpg) |
+| k-tomeg | A sibujai kereszteződés Tokióban, fotó: David Kernan | CC BY 4.0 | [Shibuya Crossing, Aerial.jpg](https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg) |
+| k-ujsag | A Cărturești könyvesbolt Bukarestben, fotó: Mihai Petre | CC BY-SA 4.0 | [Libraria Carturesti Carusel - Interior ziua.jpg](https://commons.wikimedia.org/wiki/File:Libraria_Carturesti_Carusel_-_Interior_ziua.jpg) |
+| k-ujsagos | Újságolvasók egy tanzániai standnál, fotó: Adam Jones | CC BY-SA 3.0 | [Perusing Papers at a Newsstand - Near Mwenge - Tanzania.jpg](https://commons.wikimedia.org/wiki/File:Perusing_Papers_at_a_Newsstand_-_Near_Mwenge_-_Tanzania.jpg) |
+| k-urna | Szavazólap az urnában, fotó: Rama | CC BY-SA 2.0 | [Election MG 3455.JPG](https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG) |
+| k-ut | Meindert Hobbema: Fasor Middelharnisnál | közkincs | [Meindert Hobbema 001.jpg](https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_001.jpg) |
+| k-vaskapu | A Vaskapu-szoros a Dunán, fotó: Cornelius Bechtler | CC BY-SA 3.0 | [Danube near Iron Gate 2006.JPG](https://commons.wikimedia.org/wiki/File:Danube_near_Iron_Gate_2006.JPG) |
+| k-vergilius | Vergilius és két múzsa, római mozaik | közkincs | [Virgil mosaic in the Bardo National Museum (Tunis) (12241228546).jpg](https://commons.wikimedia.org/wiki/File:Virgil_mosaic_in_the_Bardo_National_Museum_%28Tunis%29_%2812241228546%29.jpg) |
+| k-visegradp | A visegrádi királyi palota, fotó: Elamy | CC BY-SA 2.5 | [Királyi palota maradványai (7594. számú műemlék) 6.jpg](https://commons.wikimedia.org/wiki/File:Kir%C3%A1lyi_palota_maradv%C3%A1nyai_%287594._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_6.jpg) |
+| k-vitam | III. Károly király, festmény | közkincs | [Portrait of Emperor Charles VI in armour.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Emperor_Charles_VI_in_armour.jpg) |
+| k-vizsoly | A vizsolyi Biblia címlapja, 1590 | közkincs | [Vizsolyi biblia.jpg](https://commons.wikimedia.org/wiki/File:Vizsolyi_biblia.jpg) |
+| k-voltaire | Anicet Charles Gabriel Lemonnier: Irodalmi szalon a 18. században | közkincs | [Les salons au XVIIIe siècle - Histoire Image.jpg](https://commons.wikimedia.org/wiki/File:Les_salons_au_XVIIIe_si%C3%A8cle_-_Histoire_Image.jpg) |
+| k-zaroko | A Delicate Arch Utah államban, fotó: Palacemusic | CC BY-SA 3.0 | [Delicate arch sunset.jpg](https://commons.wikimedia.org/wiki/File:Delicate_arch_sunset.jpg) |
 
 ## Fogalomképek (töri, „Képekben” és az ábrák képei)
 
