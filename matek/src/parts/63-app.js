@@ -1100,13 +1100,15 @@ const fig = window.kisabraHTML(id + ":" + j);
     h += '<ul class="results">' + res.slice(0, 150).map(r => '<li><span class="kind">' + esc(r[1]) + '</span><div class="rt">' + r[2] + "</div>" + (r[3] ? '<div class="small muted">' + r[3] + "</div>" : "") + "</li>").join("") + "</ul></div>";
     return h;
   }
+  // a találat helye az eredeti szövegben: betűnként hasonlítunk, mert norm() a képletjeleket is kiveszi, és elcsúszna a kiemelés
+  const plainIdx = (s, nq) => Array.from(s, ch => ch.length === 1 ? (ch.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "") || " ").charAt(0) : "  ").join("").indexOf(nq);
   // keresési kivonat: a képleteket ($…$) nem vágjuk el és nem bontjuk szét, hanem KaTeX-szel jelenítjük meg
   function snippet(html, nq) { return snippetX(html, nq, ""); }
   function snippetX(html, nq, lq) {
     const s = String(html || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
     const segs = []; s.replace(/\$\$[^$]+\$\$|\$[^$]+\$/g, (m, off) => { segs.push([off, off + m.length]); return m; });
     const inSeg = x => segs.find(g => x > g[0] && x < g[1]);
-    let i = lq ? s.toLowerCase().indexOf(lq) : norm(s).indexOf(nq); if (i >= 0 && inSeg(i)) i = -1; // képleten belüli találatot nem jelölünk
+    let i = lq ? s.toLowerCase().indexOf(lq) : plainIdx(s, nq); if (i >= 0 && inSeg(i)) i = -1; // képleten belüli találatot nem jelölünk
     let a = i < 0 ? 0 : Math.max(0, i - 60), b = i < 0 ? Math.min(s.length, 170) : Math.min(s.length, i + nq.length + 90);
     let g; if ((g = inSeg(a))) a = g[0]; if ((g = inSeg(b))) b = g[1];
     const mark = i < 0 ? null : [i, i + nq.length];
@@ -1729,7 +1731,7 @@ const fig = window.kisabraHTML(id + ":" + j);
   }
   function pageNotFound() {
     setTitle("Nem található");
-    return '<div class="page prose"><h1>Ez az oldal nem található</h1><p>Lehet, hogy elírás van a címben. <a href="#/">Vissza a főoldalra</a> vagy <a href="#/tananyag">a tananyaghoz</a>.</p></div>';
+    return '<div class="page prose"><h1>Ez az oldal nem található</h1><p>A cím hibás vagy elavult.</p><p class="btnrow"><a class="btn primary" href="#/">Kezdőlap</a> <a class="btn ghost" href="#/tananyag">Tananyag</a> <a class="btn ghost" href="#/kereses">Keresés</a></p></div>';
   }
 
   function xFilterGo(form) {

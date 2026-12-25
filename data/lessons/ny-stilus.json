@@ -52,7 +52,7 @@
     },
     {
       "title": "Állandó és alkalmi stílusérték",
-      "short": "- **Állandó** stílusérték: ==a szóhoz tapad, a szövegtől függetlenül is érződik== (*srác* bizalmas, *vala* régies); a szótár minősítéssel jelzi (*biz, rég, vál, táj*).\n- **Alkalmi** stílusérték: csak az adott szövegben jön létre (*csicsereg*: madárról semleges, főnökről gúnyos).\n- Próba: ha a hangulat egyedül is érződik, állandó; ha csak a mondatban, alkalmi.",
+      "short": "- **Állandó** stílusérték: a ==szóhoz tapad, a szövegtől függetlenül is érződik== (*srác* bizalmas, *vala* régies); a szótár minősítéssel jelzi (*biz, rég, vál, táj*).\n- **Alkalmi** stílusérték: csak az adott szövegben jön létre (*csicsereg*: madárról semleges, főnökről gúnyos).\n- Próba: ha a hangulat egyedül is érződik, állandó; ha csak a mondatban, alkalmi.",
       "text": "A szavak hangulata két forrásból jöhet. Az **állandó stílusérték** a szóhoz tapad, a szövegtől függetlenül is érezhető: a *srác* mindig bizalmas, a *vala* mindig régies, a *hölgy* mindig választékos. Az értelmező szótár ezt **minősítéssel** jelzi (*biz, rég, vál, táj*).\n\nAz **alkalmi stílusérték** csak az adott szövegkörnyezetben jön létre. A *csicsereg* a madárról szólva semleges, egy kislányról kedveskedő, egy főnök „csicsergő” hangjáról gúnyos. A szépirodalom és a publicisztika különösen gyakran él ezzel: a semleges szót olyan helyre teszi, ahol új hangulatot kap.",
       "table": {
         "caption": "A kétféle stílusérték összevetése",

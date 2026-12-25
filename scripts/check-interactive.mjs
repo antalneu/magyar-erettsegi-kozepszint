@@ -3,6 +3,7 @@
 //  2. magyar mondatelemző (ny-mondattan) – szavas visszajelzés, hiányzó szó, „nincs tárgy”, többszavas mondatrész, ágrajz, mentés;
 //  3. matek „Próbáld ki” feladatok mind a 12 ábránál – rossz és jó beállítás, Következő, billentyűzetes csúszka;
 //  4. töri ok-okozati ábra mind a 44 leckében – pontosan egy ábra, az elemszám egyezik a felirattal, nincs túlcsordulás.
+//  5. a böngésző Vissza és Előre gombja a leckében részenként lép, a lap nem épül újra; az első részről a leckéből visz ki.
 // Használat: node scripts/build-combined.mjs && node scripts/check-interactive.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -227,16 +228,29 @@ async function okok(b, base, W) {
   ok(!errs.length, `ok-okozat (${W} px): JS-hiba ` + errs.join(' | '));
   await ctx.close(); return n;
 }
+async function vissza(b, base, W) {
+  await Promise.all([['magyar', 'ir-ady'], ['tori', 'okor-athen-demokracia'], ['matek', 'halmazok']].map(async ([a, id]) => {
+    const ctx = await b.newContext({ viewport: { width: W, height: 844 }, serviceWorkers: 'block' }), p = await ctx.newPage(), N = `Vissza gomb (${W} px) ${a}`; const errs = []; p.on('pageerror', e => errs.push(e.message));
+    const at = (sec, mi) => p.waitForFunction(x => { const v = [...document.querySelectorAll('.lxc[data-sec]')].filter(e => !e.hidden).map(e => e.dataset.sec); return x ? v.length === 1 && v[0] === x : !v.length; }, sec, { timeout: 8000 }).catch(() => ok(false, `${N}: ${mi}`));
+    await p.goto(base + a + '/index.html#/tananyag'); await p.waitForSelector('main h1'); await p.evaluate(x => { location.hash = '#/tananyag/' + x; }, id); await at('lenyeg', 'nem az Áttekintés nyílik');
+    await p.evaluate(() => { document.querySelector('.lx-main').dataset.proba = '1'; }); const next = () => p.click('.lxc:not([hidden]) [data-ch="next"]');
+    await next(); await at('tananyag', 'a Tovább nem az 1. témára visz'); await next(); await at('tananyag-2', 'a Tovább nem a 2. témára visz');
+    await p.goBack(); await at('tananyag', 'a Vissza nem az előző részre visz'); ok(p.url().endsWith(id + '/tananyag'), N + ': a cím nem követi a részt');
+    await p.goForward(); await at('tananyag-2', 'az Előre nem a következő részre visz'); await p.goBack(); await at('tananyag', 'a második Vissza nem lép'); await p.goBack(); await at('lenyeg', 'a Vissza nem ér az első részre');
+    ok(await p.evaluate(() => !!document.querySelector('.lx-main[data-proba]')), N + ': a lap újraépült, a megkezdett válaszok elvesznének');
+    await p.goBack(); await at('', 'az első részről nem a leckéből visz ki'); ok(!errs.length, N + ': JS-hiba ' + errs.join(' | ')); await ctx.close();
+  }));
+}
 srv.listen(0, async () => {
   const base = `http://localhost:${srv.address().port}/`;
   const b = await chromium.launch(); let nTry = 0, nOk = 0, nKep = 0;
   for (const W of [390, 1280]) {
     for (const [name, url, prep] of LADDER) await ladderCase(b, base, W, name, url, prep);
-    await mondat(b, base, W);
+    await mondat(b, base, W); await vissza(b, base, W);
     nTry = await probald(b, base, W);
     [nOk, nKep] = await Promise.all([okok(b, base, W), kepek(b, base, W)]);
   }
   await b.close(); srv.close();
-  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok–okozati rész, ${nKep} fogalomkép; 390 és 1280 px)`);
+  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok–okozati rész, ${nKep} fogalomkép, Vissza gomb; 390 és 1280 px)`);
   process.exit(fails ? 1 : 0);
 });
