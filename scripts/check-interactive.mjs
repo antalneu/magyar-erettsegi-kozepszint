@@ -185,7 +185,7 @@ async function probald(b, base, W) {
   ok(!errs.length, 'JS-hiba: ' + errs.join(' | '));
   await ctx.close(); return n; }
 }
-/* fogalomképek a töriben: minden kép ott van a témájában (a „Képekben” részben vagy egy kint lévő ábra mellett), be is töltődik, és nem lóg ki; minden ábra kirajzolódik */
+/* fogalomképek a töriben: minden kép pontosan egyszer ott van a témájában (a „Képekben” részben, egy kint lévő ábra mellett vagy a téma nyitó sávjában, ott a címével és a teljes mondatával), be is töltődik, és nem lóg ki; minden ábra kirajzolódik */
 async function kepek(b, base, W) {
   const DIR = path.join(ROOT, '../tori-erettsegi/src/data'), FK = JSON.parse(fs.readFileSync(path.join(DIR, 'fogalomkepek.json'), 'utf8')), q = Object.entries(FK); let n = 0;
   await Promise.all([0, 1].map(async () => {
@@ -194,12 +194,12 @@ async function kepek(b, base, W) {
     while (q.length) {
       const [id, x] = q.shift(); cur = id; await p.goto('about:blank'); await p.goto(base + 'tori/index.html#/tananyag/' + id); await p.waitForSelector('.lxc[data-sec^="tananyag"]', { state: 'attached' });
       const r = await p.evaluate(async () => {
-        const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], I = T.flatMap(t => [...t.querySelectorAll('.f-kf img')]), key = i => i.getAttribute('src').replace(/^.*\/|-800\.webp$/g, '');
+        const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], I = T.flatMap(t => [...t.querySelectorAll('.f-kf img, .f-op>.eg-im img')]), key = i => i.getAttribute('src').replace(/^.*\/|-800\.webp$/g, '');
         await Promise.all(I.map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); }));
         const h = document.documentElement, d = document.body; h.style.overflowX = d.style.overflowX = 'visible'; const ov = h.scrollWidth > innerWidth; h.style.overflowX = d.style.overflowX = '';
-        return { ov, bad: I.filter(i => !i.naturalWidth).map(key), t: T.map(t => [...t.querySelectorAll('.f-kp .f-kf img, .ab-me .ab-kk img')].filter(i => !i.closest('details')).map(key)), ures: [...document.querySelectorAll('.abra')].filter(a => a.textContent.trim().length < 20).length };
+        return { ov, bad: I.filter(i => !i.naturalWidth).map(key), t: T.map(t => [...t.querySelectorAll('.f-kp .f-kf img, .ab-me .ab-kk img')].filter(i => !i.closest('details')).map(key)), sav: T.map(t => { const i = t.querySelector('.f-op>.eg-im img'), c = t.querySelector('.f-op>.f-oc'); return i && c ? [key(i), c.textContent] : null; }), ures: [...document.querySelectorAll('.abra')].filter(a => a.textContent.trim().length < 20).length };
       });
-      for (const [i, a] of Object.entries(x.t || {})) { const van = r.t[i] || []; ok(van.length === a.length && a.every(k => van.includes(k[0])), `fogalomkép (${W} px) ${id}/${i}: az oldalon ${van.join(', ')}, az adatban ${a.map(k => k[0]).join(', ')}`); n += a.length; }
+      for (const [i, a] of Object.entries(x.t || {})) { const van = r.t[i] || [], sv = r.sav[i], bet = z => String(z).replace(/\[\[[^\]|]*\|/g, '').replace(/[^\p{L}\d]/gu, ''), sk = sv && a.find(k => k[0] === sv[0] && bet(sv[1]).endsWith(bet(k[1] + k[2]))); if (sk) van.push(sk[0]); ok(van.length === a.length && a.every(k => van.includes(k[0])), `fogalomkép (${W} px) ${id}/${i}: az oldalon ${van.join(', ')}, az adatban ${a.map(k => k[0]).join(', ')}`); n += a.length; }
       ok(!r.bad.length, `fogalomkép (${W} px) ${id}: nem töltődik be: ${r.bad.join(', ')}`); ok(!r.ov, `fogalomkép (${W} px) ${id}: túlcsordulás`); ok(!r.ures, `fogalomkép (${W} px) ${id}: üres ábra`);
     }
     await ctx.close();

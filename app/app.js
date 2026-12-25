@@ -1793,7 +1793,7 @@ function lxTopic(l, c) {
   if ((x.fo || []).length) mn += F.memo('Ezt fejből tudd', [['Fogalmak', F.dl(x.fo.map(function (i) { var d = l.concepts[i], sp = l.literature ? null : defSplit(d.def); return { k: inline(d.term), v: sp ? inline(sp[0]) + '<details class="lx-defmore"><summary>Bővebben</summary><p>' + inline(sp[1]) + '</p></details>' : inline(d.def), c: 'concept fog-' + i }; }), 'f-cn')]], '', 1);
   if ((x.kv || []).length) mn += F.quiz('Megy már?', x.kv.map(function (i) { return quizField(l.id + ':q' + i, l.check.quick[i], 0); }));
   if (de) mn += F.deep('Részletesen', de);
-  return lxSec({ id: c.id, i: c.i, n: x.r, t: inline(x.c), k: esc(x.q || ''), kov: (x.k || []).map(esc), mn: mn, wide: 1 }, n);
+  return lxSec({ id: c.id, i: c.i, n: x.r, t: inline(x.c), k: esc(x.q || ''), im: V.tp(l.id, c.i, V.key(l.id, topicImg(l.topic))), kov: (x.k || []).map(esc), mn: mn, wide: 1 }, n);
 }
 /* nyelvi lecke egy magyarázata: [ami elöl áll: szabályok, táblázat és döntési tipp, ami a részletek közt: példák, magyarázat]; tb: a táblázatot a vázlat már elmondja;
    sz: a vázlat csak egy kidolgozott példa, ezért a szabályok is elöl kellenek (különben a vázlat pontjai kifejtve elmondják őket) */
