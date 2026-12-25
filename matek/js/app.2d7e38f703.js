@@ -562,7 +562,7 @@
     const ns = (t.n || []).length ? lxTopicProbs(l, i) : [];
     if (ns.length) mn += F.b("Próbáld ki", lxProblems(l, ns), "f-g");
     const cs = (l.cards || []).map((c, n) => home[n] >= 0 && (t.f || []).includes(home[n]) ? lxFormula(l, n, 1) : home[n] === -1 && (t.ka || []).includes(n) ? lxFormula(l, n, 1, 1) : null).filter(Boolean);
-    return F.sec({ id: s[0], i, n: strip(t.r), t: M(t.c || t.r, "inline"), k: M(t.q, "inline"), kov: (t.k || []).map(n => REQ[l.reqs[n]]).filter(Boolean).map(r => esc(String(r.text).replace(/\.\s*$/, "")) + (r.level === "E" ? " (emelt)" : "")), mn, as: F.box("Ezt fejből tudd", F.dl(cs)) }).replace(/<p class="f-rq"><b>Követelmény:<\/b> ([\s\S]*?)<\/p>/, '<details class="f-rq lx-kov"><summary>Mit kér ebből a követelmény?</summary><p>$1</p></details>');
+    return F.sec({ id: s[0], i, im: V.key(id, TIMG[l.topic]), de: i + 1, n: strip(t.r), t: M(t.c || t.r, "inline"), k: M(t.q, "inline"), kov: (t.k || []).map(n => REQ[l.reqs[n]]).filter(Boolean).map(r => esc(String(r.text).replace(/\.\s*$/, "")) + (r.level === "E" ? " (emelt)" : "")), mn, as: F.box("Ezt fejből tudd", F.dl(cs)) }).replace(/<p class="f-rq"><b>Követelmény:<\/b> ([\s\S]*?)<\/p>/, '<details class="f-rq lx-kov"><summary>Mit kér ebből a követelmény?</summary><p>$1</p></details>');
   }
   /* Így oldd meg: a megoldás lépései, melyik módszer mikor kell, hogyan ellenőrizd */
   function lxIgy(l) {
