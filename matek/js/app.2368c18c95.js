@@ -273,7 +273,9 @@
     } else return null;
     return lines;
   }
-  const rowsTeX = (lines, punct) => "\\begin{aligned}" + lines.map(l => l[0] + " &" + l[1] + " " + l[2]).join(" \\\\ ") + (punct ? "\\text{" + punct + "}" : "") + "\\end{aligned}";
+  // két egymás alatti tört közé levegő kell, különben a nevező és a következő számláló összeér
+  const fr = l => /\\[dt]?frac/.test(l.join(""));
+  const rowsTeX = (lines, punct) => "\\begin{aligned}" + lines.map((l, i) => l[0] + " &" + l[1] + " " + l[2] + (i < lines.length - 1 ? (fr(l) && fr(lines[i + 1]) ? " \\\\[.75em] " : " \\\\ ") : "")).join("") + (punct ? "\\text{" + punct + "}" : "") + "\\end{aligned}";
   function layout(src, punct, maxW) { const r = layoutRows(src, maxW); return r ? rowsTeX(r, punct) : null; }
   const chainToAligned = (src, punct) => layout(src, punct, 1e9);
   // „magas” képlet: kiemelt méretű tört, hosszú számlálójú/nevezőjű tört, határokkal írt összeg, integrál, határérték.
