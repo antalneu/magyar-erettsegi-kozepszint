@@ -185,6 +185,27 @@ async function probald(b, base, W) {
   ok(!errs.length, 'JS-hiba: ' + errs.join(' | '));
   await ctx.close(); return n; }
 }
+/* fogalomképek a töriben: minden kép ott van a témájában (a „Képekben” részben vagy egy kint lévő ábra mellett), be is töltődik, és nem lóg ki; minden ábra kirajzolódik */
+async function kepek(b, base, W) {
+  const DIR = path.join(ROOT, '../tori-erettsegi/src/data'), FK = JSON.parse(fs.readFileSync(path.join(DIR, 'fogalomkepek.json'), 'utf8')), q = Object.entries(FK); let n = 0;
+  await Promise.all([0, 1].map(async () => {
+    const ctx = await b.newContext({ viewport: { width: W, height: 900 }, serviceWorkers: 'block' }); await ctx.addInitScript(() => { try { localStorage.setItem('erettsegi:one', '1'); } catch (e) { /* about:blank */ } });
+    const p = await ctx.newPage(); let cur = ''; p.on('pageerror', e => ok(false, `fogalomkép (${W} px) ${cur}: JS-hiba ` + e.message));
+    while (q.length) {
+      const [id, x] = q.shift(); cur = id; await p.goto('about:blank'); await p.goto(base + 'tori/index.html#/tananyag/' + id); await p.waitForSelector('.lxc[data-sec^="tananyag"]', { state: 'attached' });
+      const r = await p.evaluate(async () => {
+        const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], I = T.flatMap(t => [...t.querySelectorAll('.f-kf img')]), key = i => i.getAttribute('src').replace(/^.*\/|-800\.webp$/g, '');
+        await Promise.all(I.map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); }));
+        const h = document.documentElement, d = document.body; h.style.overflowX = d.style.overflowX = 'visible'; const ov = h.scrollWidth > innerWidth; h.style.overflowX = d.style.overflowX = '';
+        return { ov, bad: I.filter(i => !i.naturalWidth).map(key), t: T.map(t => [...t.querySelectorAll('.f-kp .f-kf img, .ab-me .ab-kk img')].filter(i => !i.closest('details')).map(key)), ures: [...document.querySelectorAll('.abra')].filter(a => a.textContent.trim().length < 20).length };
+      });
+      for (const [i, a] of Object.entries(x.t || {})) { const van = r.t[i] || []; ok(van.length === a.length && a.every(k => van.includes(k[0])), `fogalomkép (${W} px) ${id}/${i}: az oldalon ${van.join(', ')}, az adatban ${a.map(k => k[0]).join(', ')}`); n += a.length; }
+      ok(!r.bad.length, `fogalomkép (${W} px) ${id}: nem töltődik be: ${r.bad.join(', ')}`); ok(!r.ov, `fogalomkép (${W} px) ${id}: túlcsordulás`); ok(!r.ures, `fogalomkép (${W} px) ${id}: üres ábra`);
+    }
+    await ctx.close();
+  }));
+  ok(n > 150, `fogalomkép (${W} px): csak ${n} kép`); return n;
+}
 async function okok(b, base, W) {
   const ctx = await b.newContext({ viewport: { width: W, height: 900 }, serviceWorkers: 'block' }); const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
@@ -208,14 +229,14 @@ async function okok(b, base, W) {
 }
 srv.listen(0, async () => {
   const base = `http://localhost:${srv.address().port}/`;
-  const b = await chromium.launch(); let nTry = 0, nOk = 0;
+  const b = await chromium.launch(); let nTry = 0, nOk = 0, nKep = 0;
   for (const W of [390, 1280]) {
     for (const [name, url, prep] of LADDER) await ladderCase(b, base, W, name, url, prep);
     await mondat(b, base, W);
     nTry = await probald(b, base, W);
-    nOk = await okok(b, base, W);
+    [nOk, nKep] = await Promise.all([okok(b, base, W), kepek(b, base, W)]);
   }
   await b.close(); srv.close();
-  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok–okozati rész; 390 és 1280 px)`);
+  console.log(fails ? `INTERAKTÍV ELEMEK: ${fails} hiba` : `INTERAKTÍV ELEMEK: minden rendben (${LADDER.length} lépcső-eset, mondatelemző, ${nTry} „Próbáld ki” feladat, ${nOk} ok–okozati rész, ${nKep} fogalomkép; 390 és 1280 px)`);
   process.exit(fails ? 1 : 0);
 });

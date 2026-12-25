@@ -151,6 +151,16 @@ Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/i
 - A sötétítés a legvilágosabb képen is ≥ 4,5:1 kontrasztot ad a címnek, a leírásnak és a menünek. Az axe kép fölött nem mér, ezt külön kell ellenőrizni.
 - Új képnél nézd meg a feliratot és a kivágást 390 és 1280 px-en is.
 
+### Fogalomképek és ábrák a töriben
+
+Ahol egy fogalmat látni kell (oszlop, boltív, amfiteátrum, céh, lövészárok, légihíd), a téma vázlata alatt „Képekben” rész áll. Adat: a töri repó `src/data/fogalomkepek.json` fájlja; `t`: témánként `[kulcs, név, mondat, feliratok]`, `ab`: az ábrák formája és képei. A képfájl `f-…-800.webp`, a forrása a `FORRASOK.md` külön táblájában.
+
+- Csak valódi kép: fotó, festmény, metszet, plakát. Rajzolt pótlék nincs. A mondat azt mondja, mit nézz rajta, és honnan való.
+- A felirat a képen (`[x%, y%, szöveg, 'b']`) csak épületrésznél vagy részletnél kell, képenként legfeljebb négy.
+- **Az ábra a tartalomhoz igazodik, nincs közös sablon:** portrék egymás mellett (`tabla`), széles kép a főszereplővel (`fej`), kép és mellette a lista (`kep`, `mellett`), sötétített fotó előtt a hatalom lánca (`hatter`), képkártyák (`kartya`), két fél alkuja (`csere`), ülésrend (`patko`, `tanacs`), határvonal (`vam`), egymásba foglalt területek (`beagy`), lépcső (`lepcso`), idővonal (`vonal`), szintek (`piramis`), oszlopok (`sor`), tükör (`tukor`).
+- **Nincs nyíl, keretes doboz és színes oldalsáv.** A kapcsolatot a szereplő saját mondata mondja ki, sárga szöveggel: „Király: kinevezi a miniszterelnököt”. A tagolás hajszálvonal, méret és hely.
+- Ugyanaz a kép egy témán belül kétszer nem látszik.
+
 ## Térképek
 
 A töri 17 saját térképe ugyanabban a fekete, letisztult világban van, mint az oldal. A rajz a töri repó `src/maps/` mappájában van, a színek a `src/styles.css` `--map-*` változóiban, külön a világos és a sötét témához.

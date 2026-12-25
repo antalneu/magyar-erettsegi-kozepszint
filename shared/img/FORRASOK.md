@@ -180,3 +180,240 @@ A `temak.json` mondja meg, hogy egy lecke témáinak melyik kép jut (`null`: a 
 | t-jeg | John Henry Twachtman: Icebound, 1889 körül | CC0 | Art Institute of Chicago, 1917.200 |
 | t-egmond | Jacob van Ruisdael: Landscape with the Ruins of the Castle of Egmond, 1650–55 | CC0 | Art Institute of Chicago, 1947.475 |
 | t-templom | Hubert Robert: The Old Temple, 1787–88 | CC0 | Art Institute of Chicago, 1900.382 |
+
+## Fogalomképek (töri, „Képekben” és az ábrák képei)
+
+Kivágva, 800 képpontosra kicsinyítve; más módosítás nincs rajtuk.
+
+| kulcs | kép | jog | forrás |
+|---|---|---|---|
+| f-osztrakon | Osztrakon, fotó: Marsyas | CC BY-SA 2.5 | [AGMA Ostrakon Cimon.jpg](https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Cimon.jpg) |
+| f-ekklesia | A Pnüx dombja, fotó: Tomisti | CC BY-SA 4.0 | [Pnyx Bema 2.jpg](https://commons.wikimedia.org/wiki/File:Pnyx_Bema_2.jpg) |
+| f-periklesz | Periklész | közkincs | [Pericles Pio-Clementino Inv269 n2.jpg](https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269_n2.jpg) |
+| f-dor | Dór oszlop, fotó: Berthold Werner | CC BY-SA 3.0 | [Agrigent BW 2012-10-07 12-52-27.JPG](https://commons.wikimedia.org/wiki/File:Agrigent_BW_2012-10-07_12-52-27.JPG) |
+| f-ion | Ión oszlop, fotó: Benjamín Núñez González | CC BY-SA 4.0 | [Capiteles de la fachada este del Erecteón, Atenas, Grecia, 2019 06.jpg](https://commons.wikimedia.org/wiki/File:Capiteles_de_la_fachada_este_del_Erecte%C3%B3n,_Atenas,_Grecia,_2019_06.jpg) |
+| f-korinth | Korinthoszi oszlop, fotó: Jean-Pierre Dalbéra | CC BY 2.0 | [L'Olympieion (Athènes) (30776483926).jpg](https://commons.wikimedia.org/wiki/File:L%27Olympieion_%28Ath%C3%A8nes%29_%2830776483926%29.jpg) |
+| f-templom | A templom részei, fotó: Oliver-Bonjoch | CC BY-SA 3.0 | [Veduta di Paestum 2010.jpg](https://commons.wikimedia.org/wiki/File:Veduta_di_Paestum_2010.jpg) |
+| f-parthenon | Parthenón, fotó: George E. Koronaios | CC BY-SA 4.0 | [The Parthenon (west facade) on May 19, 2020.jpg](https://commons.wikimedia.org/wiki/File:The_Parthenon_%28west_facade%29_on_May_19,_2020.jpg) |
+| f-akropolisz | Akropolisz, fotó: Giles Laurent | CC BY-SA 4.0 | [1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg) |
+| f-boltivf | Boltív, fotó: Bernard Gagnon | CC BY-SA 3.0 | [Aqueduct of Segovia 08.jpg](https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg) |
+| f-kupola | Kupola | közkincs | [Giovanni Paolo Panini - Interior of the Pantheon, Rome - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg) |
+| f-vizvezetek | Vízvezeték, fotó: Benh LIEU SONG | CC BY-SA 3.0 | [Pont du Gard BLS.jpg](https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg) |
+| f-diadaliv | Diadalív, fotó: NikonZ7II | CC BY-SA 4.0 | [Arch of Constantine (Rome) - South side, from Via triumphalis.jpg](https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_%28Rome%29_-_South_side,_from_Via_triumphalis.jpg) |
+| f-furdo | Közfürdő, fotó: Ethan Doyle White | CC BY-SA 4.0 | [Baths of Caracalla, facing Caldarium.jpg](https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla,_facing_Caldarium.jpg) |
+| f-bazilika | Bazilika, fotó: MumblerJamie | CC BY-SA 2.0 | [Largest Arches 02.jpg](https://commons.wikimedia.org/wiki/File:Largest_Arches_02.jpg) |
+| f-mozes | Mózes a kőtáblákkal | közkincs | [Rembrandt Harmensz. van Rijn 079.jpg](https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_079.jpg) |
+| f-tora | Tóratekercs | közkincs | [SeferTorah.jpg](https://commons.wikimedia.org/wiki/File:SeferTorah.jpg) |
+| f-siratofal | A Siratófal, fotó: Golasso | CC BY-SA 4.0 | [Westernwall2.jpg](https://commons.wikimedia.org/wiki/File:Westernwall2.jpg) |
+| f-hegyibeszed | A hegyi beszéd | közkincs | [Bloch-SermonOnTheMount.jpg](https://commons.wikimedia.org/wiki/File:Bloch-SermonOnTheMount.jpg) |
+| f-szentharomsag | Szentháromság | közkincs | [Angelsatmamre-trinity-rublev-1410.jpg](https://commons.wikimedia.org/wiki/File:Angelsatmamre-trinity-rublev-1410.jpg) |
+| f-pal | Szent Pál | közkincs | [Fresco of Saint Paul at Ephesus.jpg](https://commons.wikimedia.org/wiki/File:Fresco_of_Saint_Paul_at_Ephesus.jpg) |
+| f-vertanu | Keresztényüldözés | közkincs | [The Christian Martyrs' Last Prayer GA&C.jpg](https://commons.wikimedia.org/wiki/File:The_Christian_Martyrs%27_Last_Prayer_GA%26C.jpg) |
+| f-constantinus | Constantinus, fotó: Apaleutos25 | CC BY-SA 4.0 | [Constantine I the Great.jpg](https://commons.wikimedia.org/wiki/File:Constantine_I_the_Great.jpg) |
+| f-kaba | A Kába szentély, fotó: Richard Mortel | CC BY 2.0 | [The Ka'ba, Great Mosque of Mecca, Saudi Arabia (4).jpg](https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_%284%29.jpg) |
+| f-koran | A Korán | közkincs | [Birmingham Quran manuscript full.jpg](https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg) |
+| f-mecset | Mecset és minaret, fotó: MAREK SZAREJKO | CC BY-SA 2.0 | [Great Mosque of Kairouan Panorama - Grande Mosquée de Kairouan Panorama.jpg](https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg) |
+| f-minaret | Minaret Egerben, fotó: Mykee78 | CC BY-SA 2.5 hu | [Minaret (5528. számú műemlék) 4.jpg](https://commons.wikimedia.org/wiki/File:Minaret_%285528._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_4.jpg) |
+| f-hagia | Hagia Szophia, fotó: Adli Wahid | CC BY-SA 3.0 | [Hagia Sophia (228968325).jpeg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg) |
+| f-huberesku | Hűbéri eskü | közkincs | [Hommage au Moyen Age - miniature.jpg](https://commons.wikimedia.org/wiki/File:Hommage_au_Moyen_Age_-_miniature.jpg) |
+| f-ceh | A posztósok céhe | közkincs | [Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg) |
+| f-kodex | Kódexmásoló | közkincs | [BL Royal Vincent of Beauvais.jpg](https://commons.wikimedia.org/wiki/File:BL_Royal_Vincent_of_Beauvais.jpg) |
+| f-ferenc | Assisi Szent Ferenc | közkincs | [StFrancis part.jpg](https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg) |
+| f-pannonhalma | Pannonhalma, fotó: ismeretlen fotós | CC BY-SA 2.5 | [Pannonhalma - Bencés apátság.jpg](https://commons.wikimedia.org/wiki/File:Pannonhalma_-_Benc%C3%A9s_ap%C3%A1ts%C3%A1g.jpg) |
+| f-invesztitura | Invesztitúra, rajz: Philip Van Ness Myers, színezte: ReneeWrites | CC BY 4.0 | [Investiturewoodcut.png](https://commons.wikimedia.org/wiki/File:Investiturewoodcut.png) |
+| f-donga | Dongaboltozat, fotó: Carole Raddato | CC BY-SA 2.0 | [Temple of Jupiter, Diocletians Palace, Split (11944057914).jpg](https://commons.wikimedia.org/wiki/File:Temple_of_Jupiter,_Diocletians_Palace,_Split_%2811944057914%29.jpg) |
+| f-bordas | Bordás keresztboltozat | CC0 | [Peterborough Cathedral, south aisle 01.jpg](https://commons.wikimedia.org/wiki/File:Peterborough_Cathedral,_south_aisle_01.jpg) |
+| f-tamiv | Támív, fotó: Andreas Praefcke | CC BY 3.0 | [Lübeck Marienkirche Strebebögen.jpg](https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_Marienkirche_Strebeb%C3%B6gen.jpg) |
+| f-rozsa | Rózsaablak, fotó: Magadan | CC BY-SA 3.0 | [Strassburg Rose exterior.jpg](https://commons.wikimedia.org/wiki/File:Strassburg_Rose_exterior.jpg) |
+| f-masaccio | Perspektíva | közkincs | [Masaccio, trinità.jpg](https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg) |
+| f-vitruvius | Az ember a mérték | közkincs | [Da Vinci Vitruve Luc Viatour.jpg](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg) |
+| f-david | Dávid, fotó: Commonists | CC BY-SA 4.0 | [Michelangelo's David - right view 2.jpg](https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg) |
+| f-jak | Ják | CC0 | [Jáki templom (2025.04) - 1.jpg](https://commons.wikimedia.org/wiki/File:J%C3%A1ki_templom_%282025.04%29_-_1.jpg) |
+| f-kassa | Kassa, fotó: Ingo Mehling | CC BY-SA 3.0 | [St Elisabeth Cathedral Kosice.jpeg](https://commons.wikimedia.org/wiki/File:St_Elisabeth_Cathedral_Kosice.jpeg) |
+| f-matyastemplom | Budavári Mátyás-templom, fotó: Thaler Tamas | CC BY-SA 4.0 | [MatyasTemplomFotoThalerTamas20162.JPG](https://commons.wikimedia.org/wiki/File:MatyasTemplomFotoThalerTamas20162.JPG) |
+| f-bakocz | Bakócz-kápolna, fotó: Thaler Tamas | CC BY-SA 4.0 | [EsztergomFotoThalerTamas30.jpg](https://commons.wikimedia.org/wiki/File:EsztergomFotoThalerTamas30.jpg) |
+| f-verszerzodes | Vérszerződés | közkincs | [Székely Bertalan Vérszerződés.jpg](https://commons.wikimedia.org/wiki/File:Sz%C3%A9kely_Bertalan_V%C3%A9rszerz%C5%91d%C3%A9s.jpg) |
+| f-kalandozas | A Lech-mezei csata | közkincs | [Lechfeld1457.jpg](https://commons.wikimedia.org/wiki/File:Lechfeld1457.jpg) |
+| f-koppany | Koppány legyőzése | közkincs | [Koppany.jpg](https://commons.wikimedia.org/wiki/File:Koppany.jpg) |
+| f-istvan | István király | közkincs | [Portrayal of Stephen I, King of Hungary on the coronation pall.jpg](https://commons.wikimedia.org/wiki/File:Portrayal_of_Stephen_I,_King_of_Hungary_on_the_coronation_pall.jpg) |
+| f-korona | A Szent Korona, fotó: granada_turnier | CC BY 2.0 | [Hungarian Parliament 002 - Flickr - granada turnier.jpg](https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_002_-_Flickr_-_granada_turnier.jpg) |
+| f-tatarok | A muhi csata | közkincs | [Battle of Mohi 1241.PNG](https://commons.wikimedia.org/wiki/File:Battle_of_Mohi_1241.PNG) |
+| f-visegradvar | Kővár Visegrádon, fotó: Szvitek Péter | CC BY 2.5 hu | [Fellegvár (7612. számú műemlék) 6.jpg](https://commons.wikimedia.org/wiki/File:Fellegv%C3%A1r_%287612._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_6.jpg) |
+| f-aranyforint | Aranyforint, fotó: Classical Numismatic Group | CC BY-SA 3.0 | [Fiorino 1347.jpg](https://commons.wikimedia.org/wiki/File:Fiorino_1347.jpg) |
+| f-szendro | Szendrő vára, fotó: Duja | CC BY-SA 3.0 | [Smederevo small town panorama 1.jpg](https://commons.wikimedia.org/wiki/File:Smederevo_small_town_panorama_1.jpg) |
+| f-janicsar | Janicsárok | CC0 | [Lambert Wyts - Agha of the Janissaries and a Bölük of the Janissaries.jpg](https://commons.wikimedia.org/wiki/File:Lambert_Wyts_-_Agha_of_the_Janissaries_and_a_B%C3%B6l%C3%BCk_of_the_Janissaries.jpg) |
+| f-szpahi | Szpáhik | közkincs | [Secaatname 0179 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Secaatname_0179_%28cropped%29.jpg) |
+| f-szekervar | Szekérvár | közkincs | [Wagenburg.jpg](https://commons.wikimedia.org/wiki/File:Wagenburg.jpg) |
+| f-corvina | Corvina | közkincs | [Corvina Codex Mathias rex portrait.jpg](https://commons.wikimedia.org/wiki/File:Corvina_Codex_Mathias_rex_portrait.jpg) |
+| f-kolumbusz | A Santa María | közkincs | [Kolumbus-Santa-Maria.jpg](https://commons.wikimedia.org/wiki/File:Kolumbus-Santa-Maria.jpg) |
+| f-cantino | Világtérkép 1502-ből | közkincs | [Cantino planisphere (1502).jpg](https://commons.wikimedia.org/wiki/File:Cantino_planisphere_%281502%29.jpg) |
+| f-konkvisztador | Tenochtitlan ostroma | közkincs | [Conquista-de-México-por-Cortés-Tenochtitlan-Painting.png](https://commons.wikimedia.org/wiki/File:Conquista-de-M%C3%A9xico-por-Cort%C3%A9s-Tenochtitlan-Painting.png) |
+| f-rabszolga | Rabszolgahajó | közkincs | [Slaveshipposter.jpg](https://commons.wikimedia.org/wiki/File:Slaveshipposter.jpg) |
+| f-tetelek | A 95 tétel | közkincs | [Luther 95 Thesen.png](https://commons.wikimedia.org/wiki/File:Luther_95_Thesen.png) |
+| f-trident | A tridenti zsinat, fotó: Laurom | CC BY-SA 3.0 | [Concilio Trento Museo Buonconsiglio.jpg](https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg) |
+| f-index | Index | közkincs | [Index Librorum Prohibitorum 1.jpg](https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg) |
+| f-reftemplom | Református templom Tákoson, fotó: Szilas | CC BY-SA 4.0 | [Tákos, reformed church, belltower 01.jpg](https://commons.wikimedia.org/wiki/File:T%C3%A1kos,_reformed_church,_belltower_01.jpg) |
+| f-gesu | Il Gesù, fotó: Rione Colonna | CC BY 4.0 | [Jesus Church.jpg](https://commons.wikimedia.org/wiki/File:Jesus_Church.jpg) |
+| f-karlskirche | Karlskirche, fotó: Thomas Ledl | CC BY-SA 4.0 | [Karlskirche Abendsonne 1.jpg](https://commons.wikimedia.org/wiki/File:Karlskirche_Abendsonne_1.jpg) |
+| f-baldachin | Bernini baldachinja | CC0 | [Baldaquin Bernin Saint-Pierre Vatican.jpg](https://commons.wikimedia.org/wiki/File:Baldaquin_Bernin_Saint-Pierre_Vatican.jpg) |
+| f-szulejman | I. Szulejmán | közkincs | [EmperorSuleiman.jpg](https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg) |
+| f-mohacs | A mohácsi csata | közkincs | [A mohácsi csata (Des Türckischen Keysers Solymon schlacht - So mit dem Künig von Hungern gethan, Bamberg, 1526).jpg](https://commons.wikimedia.org/wiki/File:A_moh%C3%A1csi_csata_%28Des_T%C3%BCrckischen_Keysers_Solymon_schlacht_-_So_mit_dem_K%C3%BCnig_von_Hungern_gethan,_Bamberg,_1526%29.jpg) |
+| f-buda1541 | Buda, 1541 | közkincs | [Budavár ostroma 1541.jpg](https://commons.wikimedia.org/wiki/File:Budav%C3%A1r_ostroma_1541.jpg) |
+| f-egrinok | Az egri nők | közkincs | [Székely, Bertalan - The Women of Eger - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Sz%C3%A9kely,_Bertalan_-_The_Women_of_Eger_-_Google_Art_Project.jpg) |
+| f-szigetvar | Zrínyi kirohanása | közkincs | [Johann Peter Krafft 005.jpg](https://commons.wikimedia.org/wiki/File:Johann_Peter_Krafft_005.jpg) |
+| f-berethalom | Erődtemplom Berethalmon | közkincs | [Kirchenburg Birthälm.jpg](https://commons.wikimedia.org/wiki/File:Kirchenburg_Birth%C3%A4lm.jpg) |
+| f-gyulafehervar | Gyulafehérvár, fotó: Ela Vaida | CC BY-SA 3.0 ro | [Catedrala romano-catolica "Sf. Mihail".jpg](https://commons.wikimedia.org/wiki/File:Catedrala_romano-catolica_%22Sf._Mihail%22.jpg) |
+| f-bocskai | Bocskai István | közkincs | [4k ref portre bocskai.jpg](https://commons.wikimedia.org/wiki/File:4k_ref_portre_bocskai.jpg) |
+| f-hajdu | Hajdú | közkincs | [Welt-Galleria T063.jpg](https://commons.wikimedia.org/wiki/File:Welt-Galleria_T063.jpg) |
+| f-buda1686 | Buda visszavétele | közkincs | [Reprise château Buda 1686 (cropped1).jpg](https://commons.wikimedia.org/wiki/File:Reprise_ch%C3%A2teau_Buda_1686_%28cropped1%29.jpg) |
+| f-kuruc | Kuruc és labanc | közkincs | [Madarász Kuruc és labanc 1855.jpg](https://commons.wikimedia.org/wiki/File:Madar%C3%A1sz_Kuruc_%C3%A9s_labanc_1855.jpg) |
+| f-napkiraly | XIV. Lajos | közkincs | [Louis XIV of France.jpg](https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg) |
+| f-karoly1 | I. Károly kivégzése | közkincs | [The execution of King Charles I from NPG.jpg](https://commons.wikimedia.org/wiki/File:The_execution_of_King_Charles_I_from_NPG.jpg) |
+| f-fuggetlensegi | A Függetlenségi nyilatkozat | közkincs | [United States Declaration of Independence.jpg](https://commons.wikimedia.org/wiki/File:United_States_Declaration_of_Independence.jpg) |
+| f-enciklopedia | Enciklopédia | közkincs | [Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg](https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg) |
+| f-bastille | A Bastille ostroma | közkincs | [Anonymous - Prise de la Bastille.jpg](https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg) |
+| f-jognyilatkozat | Emberi és polgári jogok | közkincs | [Declaration of the Rights of Man and of the Citizen in 1789.jpg](https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg) |
+| f-guillotine | A guillotine | közkincs | [Execution of Louis XVI.jpg](https://commons.wikimedia.org/wiki/File:Execution_of_Louis_XVI.jpg) |
+| f-barikad | Barikád Párizsban | közkincs | [Horace Vernet-Barricade rue Soufflot.jpg](https://commons.wikimedia.org/wiki/File:Horace_Vernet-Barricade_rue_Soufflot.jpg) |
+| f-lamartine | A két zászló | CC0 | [Philippoteaux - Lamartine in front of the Town Hall of Paris rejects the red flag (cropped 3x2).jpg](https://commons.wikimedia.org/wiki/File:Philippoteaux_-_Lamartine_in_front_of_the_Town_Hall_of_Paris_rejects_the_red_flag_%28cropped_3x2%29.jpg) |
+| f-jenny | Fonó Jenny, fotó: Markus Schweiß | CC BY-SA 3.0 | [Spinning jenny.jpg](https://commons.wikimedia.org/wiki/File:Spinning_jenny.jpg) |
+| f-gozgep | Gőzgép, fotó: Nicolás Pérez | CC BY-SA 3.0 | [Maquina vapor Watt ETSIIM.jpg](https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg) |
+| f-vasut | Vasút | közkincs | [Opening Liverpool and Manchester Railway.jpg](https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg) |
+| f-futoszalag | Futószalag | közkincs | [Ford assembly line - 1913 (restored).jpg](https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_%28restored%29.jpg) |
+| f-izzo | Villanykörte, fotó: KMJ, kivágás: Edokter | CC BY-SA 3.0 | [Gluehlampe 01 KMJ.png](https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.png) |
+| f-wright | Az első repülés | közkincs | [First flight2.jpg](https://commons.wikimedia.org/wiki/File:First_flight2.jpg) |
+| f-gyerekek | Gyermekmunka | közkincs | [Mill Children in Macon 2.jpg](https://commons.wikimedia.org/wiki/File:Mill_Children_in_Macon_2.jpg) |
+| f-luddita | Géprombolók | közkincs | [Luddite.jpg](https://commons.wikimedia.org/wiki/File:Luddite.jpg) |
+| f-pozsony | A pozsonyi országgyűlés | közkincs | [Lower Table of the Pozsony Diet 19. c..jpg](https://commons.wikimedia.org/wiki/File:Lower_Table_of_the_Pozsony_Diet_19._c..jpg) |
+| f-lanchid | Lánchíd | CC0 | [Széchenyi Chain Bridge in Budapest at night.jpg](https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg) |
+| f-mta | A Tudományos Akadémia, fotó: Aisano | CC BY-SA 4.0 | [Budapest, Magyar Tudományos Akadémia 24.jpeg](https://commons.wikimedia.org/wiki/File:Budapest,_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg) |
+| f-pilvax | A Pilvax kávéház | közkincs | [Pilvax Pest Preiszler.jpg](https://commons.wikimedia.org/wiki/File:Pilvax_Pest_Preiszler.jpg) |
+| f-tizenket | A 12 pont | közkincs | [12 pont.jpg](https://commons.wikimedia.org/wiki/File:12_pont.jpg) |
+| f-jelacic | Jellasics | közkincs | [Ban-josip-jelacic.jpg](https://commons.wikimedia.org/wiki/File:Ban-josip-jelacic.jpg) |
+| f-gorgei | Görgei Artúr | közkincs | [Görgei Artúr portré.jpg](https://commons.wikimedia.org/wiki/File:G%C3%B6rgei_Art%C3%BAr_portr%C3%A9.jpg) |
+| f-budavara | Buda bevétele | közkincs | [Than Buda ostroma.jpg](https://commons.wikimedia.org/wiki/File:Than_Buda_ostroma.jpg) |
+| f-vilagos | A világosi fegyverletétel | közkincs | [Világosi fegyverletétel.jpg](https://commons.wikimedia.org/wiki/File:Vil%C3%A1gosi_fegyverlet%C3%A9tel.jpg) |
+| f-arad | Arad, október 6. | közkincs | [Thorma János painter (1870-1937.12.05).jpg](https://commons.wikimedia.org/wiki/File:Thorma_J%C3%A1nos_painter_%281870-1937.12.05%29.jpg) |
+| f-versailles71 | A német császárság kikiáltása | közkincs | [A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg](https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_%283._Fassung_1885%29.jpg) |
+| f-lincoln | Abraham Lincoln | közkincs | [Abraham Lincoln O-77 matte collodion print.jpg](https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg) |
+| f-gettysburg | Gettysburg | közkincs | [Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden (cropped).jpg](https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg) |
+| f-szegregacio | Szegregáció | közkincs | [1943 Colored Waiting Room Sign.jpg](https://commons.wikimedia.org/wiki/File:1943_Colored_Waiting_Room_Sign.jpg) |
+| f-marx | Karl Marx | közkincs | [Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png](https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png) |
+| f-kialtvany | A kommunista kiáltvány | közkincs | [Communist-manifesto.png](https://commons.wikimedia.org/wiki/File:Communist-manifesto.png) |
+| f-sztrajk | Sztrájk | közkincs | [Munkácsy Sztrájk 1895.JPG](https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG) |
+| f-deak | Deák Ferenc | közkincs | [Portrait of Ferenc Deák.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Ferenc_De%C3%A1k.jpg) |
+| f-andrassy | Andrássy Gyula | közkincs | [Andrássy Gyula foto.jpg](https://commons.wikimedia.org/wiki/File:Andr%C3%A1ssy_Gyula_foto.jpg) |
+| f-ellis | Kivándorlók New Yorkban | közkincs | [Arriving at Ellis Island LCCN2014710704.jpg](https://commons.wikimedia.org/wiki/File:Arriving_at_Ellis_Island_LCCN2014710704.jpg) |
+| f-zsinagoga | A Dohány utcai zsinagóga, fotó: OsvátA | CC BY-SA 3.0 | [Synagogue-Budapest.jpg](https://commons.wikimedia.org/wiki/File:Synagogue-Budapest.jpg) |
+| f-ferencferd | A szarajevói merénylet | közkincs | [DC-1914-27-d-Sarajevo-cropped.jpg](https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg) |
+| f-arokleg | Állóháború | közkincs | [Aerial view Loos-Hulluch trench system July 1917.jpg](https://commons.wikimedia.org/wiki/File:Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg) |
+| f-gaz | Gáztámadás | közkincs | [Flanders WWI gas attack.jpg](https://commons.wikimedia.org/wiki/File:Flanders_WWI_gas_attack.jpg) |
+| f-tank | Harckocsi | közkincs | [British Mark I male tank Somme 25 September 1916.jpg](https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg) |
+| f-oszirozsa | Őszirózsás katonák | közkincs | [800px-Oszirozsas forradalmarok.jpg](https://commons.wikimedia.org/wiki/File:800px-Oszirozsas_forradalmarok.jpg) |
+| f-karolyi | Károlyi Mihály | közkincs | [Károlyi Mihály köztársasági elnök.png](https://commons.wikimedia.org/wiki/File:K%C3%A1rolyi_Mih%C3%A1ly_k%C3%B6zt%C3%A1rsas%C3%A1gi_eln%C3%B6k.png) |
+| f-fegyverbe | „Fegyverbe!” | közkincs | [Fegyverbe!.png](https://commons.wikimedia.org/wiki/File:Fegyverbe%21.png) |
+| f-horthy20 | Horthy Budapesten | közkincs | [Arrival of Horthy 1920-03.jpg](https://commons.wikimedia.org/wiki/File:Arrival_of_Horthy_1920-03.jpg) |
+| f-negyek | A négy nagy | közkincs | [Council of Four Versailles.jpg](https://commons.wikimedia.org/wiki/File:Council_of_Four_Versailles.jpg) |
+| f-trianonal | A magyar küldöttség | közkincs | [Signature de la Paix avec la Hongrie, en tête Benárd Ágost hongrois(passant devant un piquet d'honneur à Versailles).jpg](https://commons.wikimedia.org/wiki/File:Signature_de_la_Paix_avec_la_Hongrie,_en_t%C3%AAte_Ben%C3%A1rd_%C3%81gost_hongrois%28passant_devant_un_piquet_d%27honneur_%C3%A0_Versailles%29.jpg) |
+| f-hiszekegy | Magyar Hiszekegy | közkincs | [Magyar hiszekegy.jpg](https://commons.wikimedia.org/wiki/File:Magyar_hiszekegy.jpg) |
+| f-konyvegetes | Könyvégetés Berlinben, fotó: Georg Pahl | CC BY-SA 3.0 de | [Bundesarchiv Bild 102-14597, Berlin, Opernplatz, Bücherverbrennung.jpg](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14597,_Berlin,_Opernplatz,_B%C3%BCcherverbrennung.jpg) |
+| f-kolhoz | Kolhozplakát | közkincs | [“Strengthen working discipline in collective farms” – Uzbek, Tashkent, 1933 (Mardjani).jpg](https://commons.wikimedia.org/wiki/File:%E2%80%9CStrengthen_working_discipline_in_collective_farms%E2%80%9D_%E2%80%93_Uzbek,_Tashkent,_1933_%28Mardjani%29.jpg) |
+| f-holodomor | Éhínség Harkivban | közkincs | [HolodomorKharkiv 1933 Wienerberger.jpg](https://commons.wikimedia.org/wiki/File:HolodomorKharkiv_1933_Wienerberger.jpg) |
+| f-gulag2 | Kényszermunka | közkincs | [Yagoda kanal Moskva Volga.jpg](https://commons.wikimedia.org/wiki/File:Yagoda_kanal_Moskva_Volga.jpg) |
+| f-pengo | Pengő | közkincs | [HUP 5 1928 obverse.jpg](https://commons.wikimedia.org/wiki/File:HUP_5_1928_obverse.jpg) |
+| f-klebelsberg | Klebelsberg Kuno | közkincs | [Klebelsberg Kuno Portrait.jpg](https://commons.wikimedia.org/wiki/File:Klebelsberg_Kuno_Portrait.jpg) |
+| f-valsag | Sorban állás ételért | közkincs | [Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg](https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg) |
+| f-munchen | A müncheni egyezmény, fotó: ismeretlen fotós | CC BY-SA 3.0 de | [Munich Agreement Bundesarchiv Bild 183-R69173.jpg](https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg) |
+| f-london | Bombázó London fölött | közkincs | [Heinkel He 111 over Wapping, East London.jpg](https://commons.wikimedia.org/wiki/File:Heinkel_He_111_over_Wapping,_East_London.jpg) |
+| f-pearl | Pearl Harbor | közkincs | [Attack on Pearl Harbor Japanese planes view.jpg](https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg) |
+| f-sztalingrad | Sztálingrád | közkincs | [Расчет советской 76,2-мм пушки ЗиС-3 ведет огонь в Сталинграде. Ноябрь 1942 г.jpg](https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76,2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg) |
+| f-hirosima | Atombomba | közkincs | [Atomic bombing of Japan.jpg](https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg) |
+| f-teheran | Teherán, 1943 | közkincs | [Teheran conference-1943.jpg](https://commons.wikimedia.org/wiki/File:Teheran_conference-1943.jpg) |
+| f-jalta | Jalta, 1945 február | közkincs | [Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg](https://commons.wikimedia.org/wiki/File:Yalta_Conference_%28Churchill,_Roosevelt,_Stalin%29_%28B%26W%29.jpg) |
+| f-potsdam | Potsdam, 1945 nyara | közkincs | [Attlee, Truman and Stalin at Potsdam.jpg](https://commons.wikimedia.org/wiki/File:Attlee,_Truman_and_Stalin_at_Potsdam.jpg) |
+| f-bevonulas | Bevonulás Székelyföldön, Fortepan | közkincs | [Gábor Áron tér a magyar csapatok bevonulása idején, szemben a Malom utca. A felvétel 1940. szeptember 13-án készült. Fortepan 3974.jpg](https://commons.wikimedia.org/wiki/File:G%C3%A1bor_%C3%81ron_t%C3%A9r_a_magyar_csapatok_bevonul%C3%A1sa_idej%C3%A9n,_szemben_a_Malom_utca._A_felv%C3%A9tel_1940._szeptember_13-%C3%A1n_k%C3%A9sz%C3%BClt._Fortepan_3974.jpg) |
+| f-don | A 2. magyar hadsereg, Fortepan | CC BY-SA 3.0 | [Krupp Kfz. 70 (Protze) teherautók és tüzérségi vontatók. Fortepan 25176.jpg](https://commons.wikimedia.org/wiki/File:Krupp_Kfz._70_%28Protze%29_teheraut%C3%B3k_%C3%A9s_t%C3%BCz%C3%A9rs%C3%A9gi_vontat%C3%B3k._Fortepan_25176.jpg) |
+| f-szalasi | Szálasi Ferenc | közkincs | [Ferenc Szálasi.jpg](https://commons.wikimedia.org/wiki/File:Ferenc_Sz%C3%A1lasi.jpg) |
+| f-szovjetbp | Utcai harc Budapesten, fotó: ismeretlen fotós | CC BY-SA 3.0 | [Soviet soldiers in Budapest 1945.jpg](https://commons.wikimedia.org/wiki/File:Soviet_soldiers_in_Budapest_1945.jpg) |
+| f-kristaly | Kristályéjszaka | közkincs | [Interior view of the destroyed Fasanenstrasse Synagogue, Berlin.jpg](https://commons.wikimedia.org/wiki/File:Interior_view_of_the_destroyed_Fasanenstrasse_Synagogue,_Berlin.jpg) |
+| f-gettofal | A varsói gettó fala, fotó: Ludwig Knobloch | CC BY-SA 3.0 de | [Bundesarchiv Bild 101I-134-0791-29A, Polen, Ghetto Warschau, Ghettomauer.jpg](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg) |
+| f-csillag | Sárga csillag, fotó: Rama | CC BY-SA 3.0 | [Juif.JPG](https://commons.wikimedia.org/wiki/File:Juif.JPG) |
+| f-munkaszolg | Munkaszolgálatosok, Fortepan | CC BY-SA 3.0 | [Munkaszolgálat. Fortepan 25379.jpg](https://commons.wikimedia.org/wiki/File:Munkaszolg%C3%A1lat._Fortepan_25379.jpg) |
+| f-auschwitz | Auschwitz, fotó: xiquinhosilva, Georgfotoart | CC BY 2.0 | [Auschwitz I (22 May 2010) b.jpg](https://commons.wikimedia.org/wiki/File:Auschwitz_I_%2822_May_2010%29_b.jpg) |
+| f-bpgetto | A pesti gettó fala, fotó: Zello | CC BY-SA 3.0 | [BudapestGhettowall.jpg](https://commons.wikimedia.org/wiki/File:BudapestGhettowall.jpg) |
+| f-wallenberg | Raoul Wallenberg | közkincs | [Raoul Wallenberg.jpg](https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg.jpg) |
+| f-cipok | Cipők a Duna-parton, fotó: Nikodem Nijaki | CC BY-SA 3.0 | [Shoes Danube Promenade IMGP1297.jpg](https://commons.wikimedia.org/wiki/File:Shoes_Danube_Promenade_IMGP1297.jpg) |
+| f-vasfuggony | A vasfüggöny | közkincs | [Iron curtain in Czech Republic 2007.jpg](https://commons.wikimedia.org/wiki/File:Iron_curtain_in_Czech_Republic_2007.jpg) |
+| f-marshall | Marshall-terv | közkincs | [Marshall Plan poster.JPG](https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG) |
+| f-legihid | A berlini légihíd | közkincs | [C-54 landing at Tempelhof.jpg](https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg) |
+| f-berlinfal | A berlini fal | közkincs | [Berlin Wall 1961-11-20.jpg](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) |
+| f-koreai | Koreai háború | közkincs | [KoreanWarRefugeeWithBaby (cropped).jpg](https://commons.wikimedia.org/wiki/File:KoreanWarRefugeeWithBaby_%28cropped%29.jpg) |
+| f-szuez | Szuezi válság | közkincs | [Port Said from air.jpg](https://commons.wikimedia.org/wiki/File:Port_Said_from_air.jpg) |
+| f-kuba | Kubai rakétaválság | közkincs | [Cuba Missiles Crisis U-2 photo.jpg](https://commons.wikimedia.org/wiki/File:Cuba_Missiles_Crisis_U-2_photo.jpg) |
+| f-recsk | A recski tábor, fotó: Both Előd | CC BY-SA 3.0 | [Recsk-Őrtorony.jpg](https://commons.wikimedia.org/wiki/File:Recsk-%C5%90rtorony.jpg) |
+| f-rajk | Rajk László | közkincs | [Rajk Laszlo.jpg](https://commons.wikimedia.org/wiki/File:Rajk_Laszlo.jpg) |
+| f-sztahanov | Sztahanov | közkincs | [Stakhanov.JPG](https://commons.wikimedia.org/wiki/File:Stakhanov.JPG) |
+| f-sztalinszobor | A Sztálin-szobor, fotó: Gyula Nagy | CC BY-SA 3.0 | [Sztálin szobor Budapest.jpg](https://commons.wikimedia.org/wiki/File:Szt%C3%A1lin_szobor_Budapest.jpg) |
+| f-partvar | „A párt a mi várunk”, Fortepan | CC BY-SA 3.0 | [A párt a mi várunk fortepan 105430.jpg](https://commons.wikimedia.org/wiki/File:A_p%C3%A1rt_a_mi_v%C3%A1runk_fortepan_105430.jpg) |
+| f-nagyimre | Nagy Imre | közkincs | [Imre Nagy portrait.jpg](https://commons.wikimedia.org/wiki/File:Imre_Nagy_portrait.jpg) |
+| f-corvin | A Corvin köz, Fortepan | CC BY-SA 3.0 | [Corvin-köz 1956 fortepan 6412.jpg](https://commons.wikimedia.org/wiki/File:Corvin-k%C3%B6z_1956_fortepan_6412.jpg) |
+| f-korut | A Ferenc körút, Fortepan | CC BY-SA 3.0 | [Ferenc körút a Tompa utca felől az Üllői út irányába nézve. Fortepan 24872.jpg](https://commons.wikimedia.org/wiki/File:Ferenc_k%C3%B6r%C3%BAt_a_Tompa_utca_fel%C5%91l_az_%C3%9Cll%C5%91i_%C3%BAt_ir%C3%A1ny%C3%A1ba_n%C3%A9zve._Fortepan_24872.jpg) |
+| f-barsonyos | Bársonyos forradalom, fotó: ŠJů | CC BY-SA 3.0 | [Praha 1989-11-25, Letná, dav (01).jpg](https://commons.wikimedia.org/wiki/File:Praha_1989-11-25,_Letn%C3%A1,_dav_%2801%29.jpg) |
+| f-bukarest | Bukarest, fotó: Lklundin | CC BY-SA 4.0 | [Burnt out buildings on nothern edge of Revolution Square, Bucharest.jpg](https://commons.wikimedia.org/wiki/File:Burnt_out_buildings_on_nothern_edge_of_Revolution_Square,_Bucharest.jpg) |
+| f-fal89 | A fal tetején, fotó: ismeretlen fotós, Lear 21 | CC BY-SA 3.0 | [West and East Germans at the Brandenburg Gate in 1989.jpg](https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg) |
+| f-gorbacsov | Mihail Gorbacsov, fotó: RIA Novosti, Vlagyimir Vjatkin | CC BY-SA 3.0 | [RIAN archive 850809 General Secretary of the CPSU CC M. Gorbachev (crop).jpg](https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg) |
+| f-olaj | „Nincs benzin” | közkincs | [No gas 1974.jpg](https://commons.wikimedia.org/wiki/File:No_gas_1974.jpg) |
+| f-parl90 | Az új Országgyűlés, Fortepan | CC BY-SA 3.0 | [Parlament.1990.Vörös Vince.jpg](https://commons.wikimedia.org/wiki/File:Parlament.1990.V%C3%B6r%C3%B6s_Vince.jpg) |
+| f-antall | Antall József, fotó: Antall család archívuma | CC BY-SA 3.0 | [József Antall (cropped).jpg](https://commons.wikimedia.org/wiki/File:J%C3%B3zsef_Antall_%28cropped%29.jpg) |
+| f-euro | Euró | CC0 | [Euro banknotes, Europa series.png](https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png) |
+| f-svabok | Kitelepített németek, fotó: Otto Donath | CC BY-SA 3.0 de | [Bundesarchiv Bild 183-1983-0422-315, Umsiedler auf dem Güterbahnhof Berlin-Pankow.jpg](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0422-315,_Umsiedler_auf_dem_G%C3%BCterbahnhof_Berlin-Pankow.jpg) |
+| f-szekelykapu | Székelykapu, fotó: Tóth Ildikó | CC BY-SA 3.0 | [Szejkefürdői székelykapuk.jpg](https://commons.wikimedia.org/wiki/File:Szejkef%C3%BCrd%C5%91i_sz%C3%A9kelykapuk.jpg) |
+| f-bt | Az ENSZ Biztonsági Tanácsa, 2023, fotó: Wikiweeki | CC BY 4.0 | [UN Security Council Nov 16 2023.jpg](https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg) |
+| f-majus | Május elsejei felvonulás Rákosi képével, 1949, Fortepan | CC BY-SA 3.0 | [1st of May parade, march, personality cult, Mátyás Rákosi portrayal Fortepan 94357.jpg](https://commons.wikimedia.org/wiki/File:1st_of_May_parade,_march,_personality_cult,_M%C3%A1ty%C3%A1s_R%C3%A1kosi_portrayal_Fortepan_94357.jpg) |
+| f-eutanacs | Az Európai Tanács épülete, Brüsszel, fotó: Samynandpartners | CC BY-SA 4.0 | [Europa building February 2016 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Europa_building_February_2016_%28cropped%29.jpg) |
+| f-miniszterek | A pénzügyminiszterek tanácsa, 2024, fotó: belgium24.eu | CC BY 2.0 | [EU2024BE 240412 ECOFIN Council European Convention Center Luxembourg - 135.jpg](https://commons.wikimedia.org/wiki/File:EU2024BE_240412_ECOFIN_Council_European_Convention_Center_Luxembourg_-_135.jpg) |
+| f-euparl | Az Európai Parlament ülésterme, fotó: European Parliament | CC BY 2.0 | [European Parliament hemicycle.jpg](https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg) |
+| f-berlaymont | Az Európai Bizottság székháza, Brüsszel, fotó: EmDee | CC BY-SA 4.0 | [Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg](https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg) |
+| f-eubirosag | Az Európai Unió Bíróságának táblája, Luxembourg, fotó: Luxofluxo | CC BY-SA 4.0 | [Sign in front of the CJEU complex March 2023.png](https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png) |
+| f-gyorgy3 | III. György | közkincs | [Allan Ramsay - King George III in coronation robes - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg) |
+| f-walpole | Robert Walpole | közkincs | [Robert-Walpole-1st-Earl-of-Orford.jpg](https://commons.wikimedia.org/wiki/File:Robert-Walpole-1st-Earl-of-Orford.jpg) |
+| f-commons | Karl Anton Hickel: A brit alsóház, 1793–94 | közkincs | [The House of Commons 1793-94 by Karl Anton Hickel.jpg](https://commons.wikimedia.org/wiki/File:The_House_of_Commons_1793-94_by_Karl_Anton_Hickel.jpg) |
+| f-valasztas | William Hogarth: Szavazás, 1754–55 | közkincs | [William Hogarth 031.jpg](https://commons.wikimedia.org/wiki/File:William_Hogarth_031.jpg) |
+| f-locke | John Locke, 1697 | közkincs | [Godfrey Kneller - Portrait of John Locke (Hermitage).jpg](https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg) |
+| f-montesquieu | Montesquieu | közkincs | [Charles Montesquieu.jpg](https://commons.wikimedia.org/wiki/File:Charles_Montesquieu.jpg) |
+| f-rousseau | Jean-Jacques Rousseau, 1753 | közkincs | [Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg](https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg) |
+| f-bethlen | Bethlen Gábor, 17. század | közkincs | [Gabor Bethlen-Hungary National Musem.jpg](https://commons.wikimedia.org/wiki/File:Gabor_Bethlen-Hungary_National_Musem.jpg) |
+| f-mterezia | Mária Terézia, 1759 | közkincs | [Kaiserin Maria Theresia (HRR).jpg](https://commons.wikimedia.org/wiki/File:Kaiserin_Maria_Theresia_%28HRR%29.jpg) |
+| f-jozsef2 | II. József, 1775 | közkincs | [Anton von Maron 006.png](https://commons.wikimedia.org/wiki/File:Anton_von_Maron_006.png) |
+| f-pazmany | Pázmány Péter, 17. század | közkincs | [Pazmany Peter ismeretlen mester alkotasan.JPG](https://commons.wikimedia.org/wiki/File:Pazmany_Peter_ismeretlen_mester_alkotasan.JPG) |
+| f-luther | Luther Márton, 1528 | közkincs | [Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg](https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_%28Veste_Coburg%29.jpg) |
+| f-kalvin | Kálvin János, 1550 körül | közkincs | [John Calvin Museum Catharijneconvent RMCC s84 cropped.png](https://commons.wikimedia.org/wiki/File:John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png) |
+| f-palast | A magyar koronázási palást, 1031 | közkincs | [Weltliche Schatzkammer Wienc.jpg](https://commons.wikimedia.org/wiki/File:Weltliche_Schatzkammer_Wienc.jpg) |
+| f-aranybulla | Az Aranybulla pecsétje, 1222 | közkincs | [II. András aranybullája.jpg](https://commons.wikimedia.org/wiki/File:II._Andr%C3%A1s_aranybull%C3%A1ja.jpg) |
+| f-speyer | Maria Laach apátsága, fotó: Nikanos | CC BY-SA 2.5 | [Maria Laach 02.jpg](https://commons.wikimedia.org/wiki/File:Maria_Laach_02.jpg) |
+| f-notredame | Notre-Dame, Párizs | CC0 | [Notre-Dame de Paris, 4 October 2017.jpg](https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg) |
+| f-firenze | A firenzei dóm, fotó: Gary Campbell-Hall | CC BY 2.0 | [Cattedrale di Santa Maria del Fiore – Il Duomo di Firenze.jpg](https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg) |
+| f-zsigmond | Luxemburgi Zsigmond | közkincs | [Pisanello 024.jpg](https://commons.wikimedia.org/wiki/File:Pisanello_024.jpg) |
+| f-hunyadi | Hunyadi János, Thuróczy-krónika, 1488 | közkincs | [John Hunyadi (Chronica Hungarorum).jpg](https://commons.wikimedia.org/wiki/File:John_Hunyadi_%28Chronica_Hungarorum%29.jpg) |
+| f-matyas | Mátyás király | közkincs | [Andrea Mantegna - King Matthias Corvinus of Hungary.jpg](https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_King_Matthias_Corvinus_of_Hungary.jpg) |
+| f-marcius | Berry herceg hóráskönyve, március, 15. század | közkincs | [Les Très Riches Heures du duc de Berry mars.jpg](https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg) |
+| f-gszinhaz | Az epidauroszi színház, fotó: Carole Raddato | CC BY-SA 2.0 | [The great theater of Epidaurus, designed by Polykleitos the Younger in the 4th century BC, Sanctuary of Asklepeios at Epidaurus, Greece (14015010416).jpg](https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus,_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC,_Sanctuary_of_Asklepeios_at_Epidaurus,_Greece_%2814015010416%29.jpg) |
+| f-colosseum | Colosseum, Róma, fotó: FeaturedPics | CC BY-SA 4.0 | [Colosseo 2020.jpg](https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg) |
+| f-ferdinand5 | V. Ferdinánd, 1843 | közkincs | [Kaiser Ferdinand I.jpg](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_I.jpg) |
+| f-batthyany | Batthyány Lajos, 1840-es évek | közkincs | [Barabas-batthyany.jpg](https://commons.wikimedia.org/wiki/File:Barabas-batthyany.jpg) |
+| f-becsparl | A bécsi parlament, fotó: C.Stadler/Bwag | CC BY-SA 4.0 | [Wien - Parlamentsgebäude.JPG](https://commons.wikimedia.org/wiki/File:Wien_-_Parlamentsgeb%C3%A4ude.JPG) |
+| f-garibaldi | Giuseppe Garibaldi, 1866 | közkincs | [Garibaldi (1866).jpg](https://commons.wikimedia.org/wiki/File:Garibaldi_%281866%29.jpg) |
+| f-bismarck | Otto von Bismarck, 1885 | közkincs | [Otto von Bismarck 1885 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_%28cropped%29.jpg) |
+| f-szechenyi | Széchenyi István, 1848 | közkincs | [Gróf Széchenyi István.jpg](https://commons.wikimedia.org/wiki/File:Gr%C3%B3f_Sz%C3%A9chenyi_Istv%C3%A1n.jpg) |
+| f-kossuth | Kossuth Lajos, 1852 | közkincs | [Portrait of Lajos Kossuth, 1852.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Lajos_Kossuth,_1852.jpg) |
+| f-kikialtas | A Tanácsköztársaság kikiáltása, 1919. március 21. | közkincs | [A Tanácsköztársaság kikiáltása - 1919. március 21, Kossuth tér.jpg](https://commons.wikimedia.org/wiki/File:A_Tan%C3%A1csk%C3%B6zt%C3%A1rsas%C3%A1g_kiki%C3%A1lt%C3%A1sa_-_1919._m%C3%A1rcius_21,_Kossuth_t%C3%A9r.jpg) |
+| f-bethleni | Bethlen István, 1930-as évek | közkincs | [Bethlen István 1930s.jpg](https://commons.wikimedia.org/wiki/File:Bethlen_Istv%C3%A1n_1930s.jpg) |
+| f-gombos | Gömbös Gyula | közkincs | [Gombos Gyula.png](https://commons.wikimedia.org/wiki/File:Gombos_Gyula.png) |
+| f-teleki | Teleki Pál, 1930 | közkincs | [Teleki pál portré (cropped).jpg](https://commons.wikimedia.org/wiki/File:Teleki_p%C3%A1l_portr%C3%A9_%28cropped%29.jpg) |
+| f-bardossy | Bárdossy László, 1941 | közkincs | [Bárdossy László miniszterelnök.png](https://commons.wikimedia.org/wiki/File:B%C3%A1rdossy_L%C3%A1szl%C3%B3_minisztereln%C3%B6k.png) |
+| f-kallay | Kállay Miklós, 1941 | közkincs | [Kállay Miklós portré.png](https://commons.wikimedia.org/wiki/File:K%C3%A1llay_Mikl%C3%B3s_portr%C3%A9.png) |
+| f-nurnberg | A náci párt nagygyűlése Nürnbergben, 1934, fotó: Georg Pahl | CC BY-SA 3.0 de | [Bundesarchiv Bild 102-04062A, Nürnberg, Reichsparteitag, SA- und SS-Appell.jpg](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-04062A,_N%C3%BCrnberg,_Reichsparteitag,_SA-_und_SS-Appell.jpg) |
+| f-hitler | Adolf Hitler, 1923 körül | közkincs | [Hitler as young man.jpg](https://commons.wikimedia.org/wiki/File:Hitler_as_young_man.jpg) |
+| f-sztalin | Sztálin, 1943 | közkincs | [StalinCropped1943.jpg](https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg) |
+| f-praga68 | Égő szovjet harckocsi Prágában, 1968 | közkincs | [10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg](https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg) |
+| f-gdansk | Sztrájk a gdański hajógyárban, 1980, fotó: Zygmunt Błażek | CC BY-SA 3.0 pl | [Strajk sierpniowy w Stoczni Gdańskiej im. Lenina 05.jpg](https://commons.wikimedia.org/wiki/File:Strajk_sierpniowy_w_Stoczni_Gda%C5%84skiej_im._Lenina_05.jpg) |

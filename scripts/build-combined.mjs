@@ -83,13 +83,16 @@ let EXAMS = null, TOTALS = null;
 const PICS = JSON.parse(fs.readFileSync(P('shared/img/kepek.json'), 'utf8'));
 const picsFor = (ids) => Object.fromEntries(ids.map(k => {
   if (!PICS[k]) throw new Error('shared/img/kepek.json: nincs kép ehhez: ' + k);
-  for (const s of [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
+  for (const s of k.startsWith('f-') ? [800] : [800, 1600]) if (!fs.existsSync(P('shared/img', `${k}-${s}.webp`))) throw new Error(`Hiányzó kép: shared/img/${k}-${s}.webp`);
   return [k, PICS[k]];
 }));
 // Témaképek: shared/img/temak.json – a lecke témáinak képe sorrendben (null: a lecke saját képe)
 const TPICS = JSON.parse(fs.readFileSync(P('shared/img/temak.json'), 'utf8'));
 const tpFor = (ids) => Object.fromEntries(ids.filter(id => TPICS[id]).map(id => [id, TPICS[id]]));
-const withTopics = (ids) => picsFor([...new Set([...ids, ...Object.values(tpFor(ids)).flat().filter(Boolean)])]);
+// Fogalomképek (töri): src/data/fogalomkepek.json – a „Képekben” rész és az összevetések fejlécképei
+const FPICS = JSON.parse(fs.readFileSync(path.join(TSITE, '../../src/data/fogalomkepek.json'), 'utf8'));
+const fpFor = (ids) => ids.filter(id => FPICS[id]).flatMap(id => [...Object.values(FPICS[id].t || {}).flat().map(x => x[0]), ...Object.values(FPICS[id].ab || {}).flatMap(x => (x.k || []).filter(Boolean))]);
+const withTopics = (ids) => picsFor([...new Set([...ids, ...Object.values(tpFor(ids)).flat().filter(Boolean), ...fpFor(ids)])]);
 const site = (sibling, pics, tp) => `<script>window.__SITE__=${JSON.stringify({ home: '../index.html', img: '../shared/img/', pics, tp, sibling, subjects: SUBJECTS, exams: EXAMS, totals: TOTALS, review: '../ismetles.html' })};</script>`;
 // telepíthető app: manifest + ikon + a service worker regisztrálása (portal/pwa.js) mindhárom lapon
 const PWA_JS = fs.readFileSync(P('portal/pwa.js'), 'utf8');

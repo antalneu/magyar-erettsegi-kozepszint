@@ -132,4 +132,22 @@ if (fs.existsSync(TD)) {
   }
   console.log(`témaképek: ${Object.keys(TP).length} lecke`);
 }
+// ---- fogalomképek (töri, src/data/fogalomkepek.json): minden kép megvan, van felirata és forrása; a feliratok a képen belül vannak; az ábrák képei is léteznek
+if (fs.existsSync(path.join(TD, 'fogalomkepek.json'))) {
+  const FK = J(path.join(TD, 'fogalomkepek.json')), PX = J(path.join(ROOT, 'shared/img/kepek.json')), SRC = fs.readFileSync(path.join(ROOT, 'shared/img/FORRASOK.md'), 'utf8'), FT = J(path.join(TD, 'fejezetek.json')), LK = new Set(); let n = 0;
+  const van = (hol, k) => { LK.add(k); if (!PX[k] || !SRC.includes('| ' + k)) F(`${hol}: a(z) ${k} képnek nincs forrása`); if (!fs.existsSync(path.join(ROOT, 'shared/img', k + '-800.webp'))) F(`${hol}: hiányzó kép: ${k}`); };
+  const jel = (hol, j) => (j || []).forEach(q => { if (!(q[0] >= 0 && q[0] <= 100 && q[1] >= 0 && q[1] <= 100 && q[2])) F(`${hol}: rossz helyen álló felirat`); });
+  for (const [id, x] of Object.entries(FK)) {
+    if (!FT[id]) { F(`fogalomképek: nincs ilyen lecke: ${id}`); continue; }
+    for (const [i, a] of Object.entries(x.t || {})) {
+      if (!FT[id].t[i]) F(`${id}: nincs ${i}. téma`);
+      if (new Set(a.map(q => q[0])).size !== a.length) F(`${id}/${i}: ismétlődő kép`);
+      a.forEach(q => { n++; van(`${id}/${i}`, q[0]); if (!q[1] || !q[2]) F(`${id}/${i}: ${q[0]} felirat nélkül`); jel(id, q[3]); });
+    }
+    const ids = new Set(J(path.join(TD, 'abrak', id + '.json')).abrak.map(a => a.id));
+    for (const [aid, f] of Object.entries(x.ab || {})) { if (!ids.has(aid)) F(`${id}: nincs ${aid} ábra`); (f.k || []).filter(Boolean).forEach(k => van(`${id}/${aid}`, k)); jel(id + '/' + aid, f.j); }
+  }
+  for (const k of Object.keys(PX)) if (k.startsWith('f-') && !LK.has(k)) F(`fölösleges fogalomkép: ${k}`);
+  console.log(`fogalomképek: ${n} feliratos kép, ${LK.size} fájl`);
+}
 console.log(bad ? `TÉMÁK: ${bad} hiba` : 'TÉMÁK: minden rendben'); process.exit(bad ? 1 : 0);
